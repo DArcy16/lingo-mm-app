@@ -23,9 +23,12 @@ jobs:
       - name: Install & Sync Capacitor
         run: |
           npm install
-          mkdir -p out
-          echo "<!doctype html><html><body>Lingo MM</body></html>" > out/index.html
-          npx cap sync android
+         
+      - name: Build static web app
+        run: npm run build
+
+      - name: Sync Capacitor Android
+        run: npx cap sync android
 
       - name: Build Debug APK
         run: |

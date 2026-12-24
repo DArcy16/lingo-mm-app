@@ -7,9 +7,9 @@ const config: CapacitorConfig = {
 	appName: "Lingo MM",
 	webDir: "out",
 	server: {
-		url: "https://lingo-mm.vercel.app/",
+		// url: "https://lingo-mm.vercel.app/",
 		androidScheme: "https",
-		cleartext: false,
+		// cleartext: false,
 	},
 	android: {
 		allowMixedContent: false,
