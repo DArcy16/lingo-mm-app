@@ -1,0 +1,196 @@
+{
+  "lessonId": "a2-u4-l1",
+  "unitId": "a2-u4",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Health, Clinic & Advice: Foundation & Core Vocab",
+  "titleMm": "ကျန်းမာရေး၊ ဆေးခန်းနှင့် အကြံပေးခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u4-l2",
+  "slides": [
+    {
+      "id": "a2-u4-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to A2 Unit 4",
+      "titleMm": "A2 အခန်း ၄ မှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "You wake up with a bad cough and need to book a clinic visit, explain your symptoms, and follow the doctor's advice.",
+      "scenarioMm": "ချောင်းအရမ်းဆိုးပြီး နိုးလာတဲ့အခါ ဆေးခန်းရက်ချိန်းယူဖို့၊ ရောဂါလက္ခဏာတွေ ပြောပြဖို့နဲ့ ဆရာဝန်ရဲ့ အကြံပေးချက်တွေကို နားလည်ဖို့ လိုအပ်ပါတယ်။",
+      "goalEn": "Learn 6 essential clinic words and master 'should / shouldn't' (advice) vs 'have to / don't have to' (rules & necessity).",
+      "goalMm": "ဆေးခန်းသုံး အရေးကြီးဝေါဟာရ ၆ လုံးနဲ့ အကြံပေးတဲ့ 'should / shouldn't'၊ လုပ်ကိုလုပ်ရမယ့် 'have to / don't have to' အသုံးအနှုန်းတွေကို ကျွမ်းကျင်အောင် လေ့လာပါမယ်။",
+      "previewWords": [
+        { "word": "appointment", "mm": "ဆေးခန်းရက်ချိန်း", "phonetic": "/əˈpɔɪnt.mənt/" },
+        { "word": "symptom", "mm": "ရောဂါလက္ခဏာ", "phonetic": "/ˈsɪmp.təm/" },
+        { "word": "prescription", "mm": "ဆရာဝန်ဆေးညွှန်း", "phonetic": "/prɪˈskrɪp.ʃən/" },
+        { "word": "pharmacy", "mm": "ဆေးဆိုင်", "phonetic": "/ˈfɑːr.mə.si/" }
+      ]
+    },
+    {
+      "id": "a2-u4-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Clinic & Health Vocabulary",
+      "titleMm": "ဆေးခန်းနှင့် ကျန်းမာရေး ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "appointment",
+          "partOfSpeech": "noun",
+          "phonetic": "/əˈpɔɪnt.mənt/",
+          "mm": "ရက်ချိန်း (ဆေးခန်း/တွေ့ဆုံရန်)",
+          "exampleEn": "I booked a clinic appointment for 3:00 PM.",
+          "exampleMm": "ညနေ ၃ နာရီအတွက် ဆေးခန်းရက်ချိန်း ယူထားပါတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "symptom",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈsɪmp.təm/",
+          "mm": "ရောဂါလက္ခဏာ",
+          "exampleEn": "My main symptoms are a fever and a sore throat.",
+          "exampleMm": "ကျွန်တော့်ရဲ့ အဓိက ရောဂါလက္ခဏာတွေက ဖျားတာနဲ့ လည်ချောင်းနာတာပါ။"
+        },
+        {
+          "id": "v3",
+          "word": "prescription",
+          "partOfSpeech": "noun",
+          "phonetic": "/prɪˈskrɪp.ʃən/",
+          "mm": "ဆရာဝန်ရေးပေးသော ဆေးညွှန်း",
+          "exampleEn": "Please take this prescription to the pharmacy.",
+          "exampleMm": "ဒီဆေးညွှန်းကို ဆေးဆိုင်မှာ သွားပြပြီး ဆေးဝယ်လိုက်ပါ။"
+        },
+        {
+          "id": "v4",
+          "word": "pharmacy",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈfɑːr.mə.si/",
+          "mm": "ဆေးဆိုင်",
+          "exampleEn": "The pharmacy next to the clinic is open until 9 PM.",
+          "exampleMm": "ဆေးခန်းဘေးက ဆေးဆိုင်က ည ၉ နာရီအထိ ဖွင့်ပါတယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "allergy",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈæl.ər.dʒi/",
+          "mm": "ဓာတ်မတည့်ခြင်း",
+          "exampleEn": "Do you have any medicine allergies?",
+          "exampleMm": "မတည့်တဲ့ ဆေးဝါး တစ်ခုခု ရှိပါသလား။"
+        },
+        {
+          "id": "v6",
+          "word": "recover",
+          "partOfSpeech": "verb",
+          "phonetic": "/rɪˈkʌv.ər/",
+          "mm": "ပြန်လည်သက်သာလာသည် / နာလန်ထူသည်",
+          "exampleEn": "With enough rest, you will recover in three days.",
+          "exampleMm": "လုံလုံလောက်လောက် အနားယူရင် ၃ ရက်အတွင်း ပြန်သက်သာလာပါလိမ့်မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Advice vs Necessity: should vs have to",
+      "titleMm": "အကြံပေးခြင်းနှင့် မဖြစ်မနေလုပ်ရန် — should နှင့် have to",
+      "ruleTitleEn": "should / shouldn't vs have to / don't have to",
+      "ruleTitleMm": "should / shouldn't (သင့်တယ်) နှင့် have to / don't have to (လုပ်ရမယ် / မလိုဘူး)",
+      "explanationEn": "Use 'should / shouldn't + base verb' to give friendly advice. Use 'have to + base verb' for rules or strict medical necessity, and 'don't have to' when something is NOT necessary.",
+      "explanationMm": "အကြံပေးချင်တဲ့အခါ 'should / shouldn't + ကြိယာမူရင်း' (လုပ်သင့်တယ် / မလုပ်သင့်ဘူး) ကို သုံးပါ။ စည်းကမ်းအရ ဒါမှမဟုတ် မဖြစ်မနေ လုပ်ရမယ့်အခါ 'have to' (လုပ်ရမယ်) ကို သုံးပြီး၊ လုပ်ဖို့မလိုအပ်ဘူးဆိုရင် 'don't have to' (မလိုဘူး) ကို သုံးပါ။",
+      "formula": "Subject + should(n't) / have to / don't have to + Base Verb",
+      "examples": [
+        {
+          "en": "You should drink warm water and rest today.",
+          "mm": "ဒီနေ့ ရေနွေးသောက်ပြီး အနားယူသင့်ပါတယ်။",
+          "highlight": "should drink"
+        },
+        {
+          "en": "You shouldn't stay up late when you have a fever.",
+          "mm": "ဖျားနေတဲ့အချိန် ညဉ့်နက်တဲ့အထိ မနေသင့်ပါဘူး။",
+          "highlight": "shouldn't stay"
+        },
+        {
+          "en": "You have to show your prescription at the pharmacy.",
+          "mm": "ဆေးဆိုင်မှာ ဆရာဝန်ဆေးညွှန်းကို မဖြစ်မနေ ပြရပါမယ်။",
+          "highlight": "have to show"
+        },
+        {
+          "en": "You don't have to fast before this checkup.",
+          "mm": "ဒီစစ်ဆေးမှုမတိုင်ခင် အစာဖြတ်ထားဖို့ မလိုပါဘူး။",
+          "highlight": "don't have to fast"
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l1-s4",
+      "type": "mcq",
+      "titleEn": "Quick Check: Advice or Necessity?",
+      "titleMm": "အမြန်စစ်ဆေးချက် — အကြံပေးတာလား၊ မလိုအပ်တာလား",
+      "promptEn": "Choose the best sentence to tell a friend it is NOT necessary to come to the office while sick.",
+      "promptMm": "နေမကောင်းနေချိန် ရုံးလာဖို့ မလိုအပ်ဘူးလို့ သူငယ်ချင်းကို ပြောဖို့ အမှန်ဆုံးဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "You don't have to come to the office today.", "textMm": "ဒီနေ့ ရုံးလာဖို့ မလိုပါဘူး။" },
+        { "id": "b", "textEn": "You have to come to the office today.", "textMm": "ဒီနေ့ ရုံးကို မဖြစ်မနေ လာရမယ်။" },
+        { "id": "c", "textEn": "You should coming to the office today.", "textMm": "သဒ္ဒါမှား (should + -ing)" },
+        { "id": "d", "textEn": "You doesn't have to come today.", "textMm": "သဒ္ဒါမှား (You + doesn't)" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'don't have to' means something is not necessary.",
+      "feedbackMm": "မှန်ပါတယ်! 'don't have to' က လုပ်ဖို့မလိုအပ်ဘူးလို့ အဓိပ္ပာယ်ရပါတယ်။",
+      "srsSeed": {
+        "term": "don't have to",
+        "meaningMm": "လုပ်ဖို့မလိုဘူး",
+        "exampleEn": "You don't have to come to the office today."
+      }
+    },
+    {
+      "id": "a2-u4-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Doctor's Advice",
+      "titleMm": "ဆရာဝန်ရဲ့ အကြံပေးချက်ကို ဖြည့်ပါ",
+      "promptEn": "Fill in the blanks with the right modal verb and clinic word.",
+      "promptMm": "သင့်တော်တဲ့ ကြိယာနဲ့ ဆေးခန်းဝေါဟာရကို ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "You ",
+        " take this medicine after meals, and bring your ",
+        " to the pharmacy."
+      ],
+      "correctAnswers": ["should", "prescription"],
+      "wordBank": ["should", "shouldn't", "prescription", "allergy"],
+      "hintMm": "အစာစားပြီးမှ ဆေးသောက်သင့်တယ် (should) + ဆေးညွှန်း (prescription)",
+      "feedbackEn": "Great! 'should take' gives clear health advice, and 'prescription' is the doctor's written medicine order.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! 'should take' က သောက်သင့်တယ်လို့ အကြံပေးတာဖြစ်ပြီး 'prescription' က ဆရာဝန်ဆေးညွှန်းပါ။",
+      "srsSeed": {
+        "term": "prescription",
+        "meaningMm": "ဆရာဝန်ဆေးညွှန်း",
+        "exampleEn": "Bring your prescription to the pharmacy."
+      }
+    },
+    {
+      "id": "a2-u4-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an Advice Sentence",
+      "titleMm": "အကြံပေးဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to give polite health advice.",
+      "promptMm": "ကျန်းမာရေး အကြံပေးဝါကျ မှန်ကန်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မင်း ရေအေးတွေ မသောက်သင့်ဘူး။",
+      "scrambledWords": ["water.", "shouldn't", "cold", "drink", "You"],
+      "correctOrder": ["You", "shouldn't", "drink", "cold", "water."],
+      "feedbackEn": "Well done! English keeps the order Subject (You) + shouldn't + Verb (drink) + Object (cold water).",
+      "feedbackMm": "တော်လိုက်တာ! အင်္ဂလိပ်လို Subject (You) + shouldn't + Verb (drink) + Object (cold water) အစီအစဉ်အတိုင်း စီရပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "You should rest and drink warm water.", "mm": "အနားယူပြီး ရေနွေးသောက်သင့်ပါတယ်။" },
+        { "en": "You shouldn't skip your medicine.", "mm": "ဆေးသောက်ဖို့ မပျက်ကွက်သင့်ပါဘူး။" },
+        { "en": "You have to book an appointment first.", "mm": "အရင်ဆုံး ရက်ချိန်းယူရပါမယ်။" },
+        { "en": "You don't have to wait in the long line.", "mm": "တန်းရှည်ကြီးထဲမှာ စောင့်ဖို့ မလိုပါဘူး။" }
+      ],
+      "closingNoteEn": "Next up: Listen to a real clinic visit between a patient, doctor, and nurse!",
+      "closingNoteMm": "နောက်တစ်ခုမှာ လူနာ၊ ဆရာဝန်နဲ့ သူနာပြုတို့ ဆေးခန်းမှာ ပြောတဲ့ စကားဝိုင်းကို နားထောင်ကြည့်ကြမယ်!"
+    }
+  ]
+}

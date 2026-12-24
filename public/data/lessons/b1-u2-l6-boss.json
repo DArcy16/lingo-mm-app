@@ -1,0 +1,256 @@
+{
+  "lessonId": "b1-u2-l6",
+  "unitId": "b1-u2",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Opinions & Everyday Debates: Unit Boss Quiz",
+  "titleMm": "အမြင်များနှင့် နေ့စဉ်ဆွေးနွေးမှုများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u3-l1",
+  "slides": [
+    {
+      "id": "b1-u2-l6-q1",
+      "type": "mcq",
+      "titleEn": "Boss Question 1",
+      "titleMm": "Boss မေးခွန်း (၁)",
+      "promptEn": "Choose the grammatically correct contrast sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော ဆန့်ကျင်ဘက်ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Although the app is free, but it shows too many ads."
+        },
+        {
+          "id": "b",
+          "textEn": "Despite the app is free, it shows too many ads."
+        },
+        {
+          "id": "c",
+          "textEn": "Although the app is free, it shows too many ads."
+        },
+        {
+          "id": "d",
+          "textEn": "In spite of it is free, it shows too many ads."
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! 'Although + S + V, S + V' with no 'but'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Although' နောက်မှာ ဝါကျအပြည့်လိုက်ပြီး 'but' မထည့်ရပါဘူး။"
+    },
+    {
+      "id": "b1-u2-l6-q2",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 2",
+      "titleMm": "Boss မေးခွန်း (၂)",
+      "promptEn": "Type 'Although' or 'Despite' to complete the sentence accurately.",
+      "promptMm": "ဝါကျသဒ္ဒါနဲ့ကိုက်ညီအောင် 'Although' သို့မဟုတ် 'Despite' ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " working long hours, she still finds time to study English."
+      ],
+      "correctAnswers": [
+        "Despite"
+      ],
+      "hintMm": "'working long hours' က V-ing ဖြစ်လို့ 'Despite' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! Use 'Despite' before a V-ing phrase or noun.",
+      "feedbackMm": "မှန်ပါတယ်။ V-ing ရှေ့မှာ 'Despite' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l6-q3",
+      "type": "word_order",
+      "titleEn": "Boss Question 3",
+      "titleMm": "Boss မေးခွန်း (၃)",
+      "promptEn": "Arrange the words to politely acknowledge a point before disagreeing.",
+      "promptMm": "တစ်ဖက်လူရဲ့အချက်ကို အသိအမှတ်ပြုပြီး ယဉ်ကျေးစွာ သဘောထားကွဲလွဲတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "မင်းပြောတဲ့အချက်ကို နားလည်ပါတယ်၊ ဒါပေမဲ့ ကုန်ကျစရိတ်အတွက် စိုးရိမ်မိတယ်။",
+      "scrambledWords": [
+        "worried",
+        "I",
+        "point,",
+        "see",
+        "about",
+        "I'm",
+        "but",
+        "your",
+        "the",
+        "cost."
+      ],
+      "correctOrder": [
+        "I",
+        "see",
+        "your",
+        "point,",
+        "but",
+        "I'm",
+        "worried",
+        "about",
+        "the",
+        "cost."
+      ],
+      "feedbackEn": "Great diplomatic English! Acknowledging first keeps discussions constructive.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ယဉ်ကျေးပြီး အပြုသဘောဆောင်တဲ့ ဆွေးနွေးပုံပါ။"
+    },
+    {
+      "id": "b1-u2-l6-q4",
+      "type": "true_false",
+      "titleEn": "Boss Question 4",
+      "titleMm": "Boss မေးခွန်း (၄)",
+      "promptEn": "Decide if the following grammar rule is True or False.",
+      "promptMm": "အောက်ပါ သဒ္ဒါစည်းမျဉ်း မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "statementEn": "The sentence 'Despite having a tight budget, the team delivered a great product' is grammatically correct.",
+      "statementMm": "'Despite having a tight budget, the team delivered a great product' ဆိုတဲ့ဝါကျက သဒ္ဒါမှန်ကန်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! 'Despite + V-ing' ('Despite having...') is completely grammatical.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Despite + V-ing' ပုံစံ လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l6-q5",
+      "type": "match_pairs",
+      "titleEn": "Boss Question 5",
+      "titleMm": "Boss မေးခွန်း (၅)",
+      "promptEn": "Match each B1 opinion word with its meaning.",
+      "promptMm": "B1 အမြင်ဆွေးနွေးပွဲသုံး ဝေါဟာရတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "drawback",
+          "rightText": "A disadvantage or negative side"
+        },
+        {
+          "id": "b2",
+          "leftText": "compromise",
+          "rightText": "An agreement where both sides meet in the middle"
+        },
+        {
+          "id": "b3",
+          "leftText": "convince",
+          "rightText": "Persuade someone to agree with you"
+        },
+        {
+          "id": "b4",
+          "leftText": "reliable",
+          "rightText": "Consistent and trustworthy"
+        }
+      ],
+      "feedbackEn": "Awesome vocabulary mastery!",
+      "feedbackMm": "ဝေါဟာရအားလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l6-q6",
+      "type": "mcq",
+      "titleEn": "Boss Question 6 (Audio)",
+      "titleMm": "Boss မေးခွန်း (၆ — အသံနားထောင်ပါ)",
+      "promptEn": "Listen to the speaker's opinion about public buses. What is her overall view?",
+      "promptMm": "ဘတ်စ်ကားစီးခြင်းအပေါ် ပြောသူရဲ့အမြင်ကို နားထောင်ပါ။ သူမရဲ့ ခြုံငုံအမြင်က ဘာလဲ။",
+      "audioText": "Although public buses are very affordable, they can be painfully crowded during rush hour. On the other hand, driving a car every day is expensive and stressful. In my view, improving bus lanes is the best solution.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Everyone should buy a private car."
+        },
+        {
+          "id": "b",
+          "textEn": "Public buses should be shut down."
+        },
+        {
+          "id": "c",
+          "textEn": "Improving bus lanes is the best solution."
+        },
+        {
+          "id": "d",
+          "textEn": "Buses are never crowded during rush hour."
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! After weighing both pros and cons, she concludes that improving bus lanes is the best solution.",
+      "feedbackMm": "မှန်ပါတယ်။ နှစ်ဖက်ချိန်ဆပြီး ဘတ်စ်ကားလမ်းကြောင်းတွေ တိုးတက်အောင်လုပ်တာက အကောင်းဆုံးအဖြေလို့ နိဂုံးချုပ်သွားပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l6-q7",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 7",
+      "titleMm": "Boss မေးခွန်း (၇)",
+      "promptEn": "Type the missing word to complete this common contrast transition.",
+      "promptMm": "ဆန့်ကျင်ဘက်အမြင်ပြ စကားစုမှာ လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Living in the suburbs is peaceful. On the other ",
+        ", commuting takes much longer."
+      ],
+      "correctAnswers": [
+        "hand"
+      ],
+      "hintMm": "'On the other ___' (တစ်ဖက်မှာတော့) ကို ဖြည့်ပါ။",
+      "feedbackEn": "Perfect! 'On the other hand' smoothly introduces a contrasting point.",
+      "feedbackMm": "မှန်ပါတယ်။ 'On the other hand' ကို မှန်ကန်စွာ ဖြည့်နိုင်ပါပြီ။"
+    },
+    {
+      "id": "b1-u2-l6-q8",
+      "type": "mcq",
+      "titleEn": "Boss Question 8",
+      "titleMm": "Boss မေးခွန်း (၈)",
+      "promptEn": "Which phrase means 'enjoying the advantages of two different options at the same time'?",
+      "promptMm": "'ရွေးချယ်စရာနှစ်ခုစလုံးရဲ့ အကောင်းဆုံးအားသာချက်တွေကို တစ်ပြိုင်တည်းရရှိခြင်း' လို့ အဓိပ္ပာယ်ရတဲ့ စကားစုက ဘယ်ဟာလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "run into a small bug"
+        },
+        {
+          "id": "b",
+          "textEn": "get the best of both worlds"
+        },
+        {
+          "id": "c",
+          "textEn": "follow up on a deadline"
+        },
+        {
+          "id": "d",
+          "textEn": "at your earliest convenience"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'Get the best of both worlds' is a favorite idiom in everyday English debates.",
+      "feedbackMm": "မှန်ပါတယ်။ 'get the best of both worlds' က နေ့စဉ်ဆွေးနွေးမှုတွေမှာ အရမ်းအသုံးများတဲ့ အီဒီယမ်တစ်ခုပါ။"
+    },
+    {
+      "id": "b1-u2-l6-q9",
+      "type": "word_order",
+      "titleEn": "Boss Question 9",
+      "titleMm": "Boss မေးခွန်း (၉)",
+      "promptEn": "Arrange the words to state a balanced conclusion.",
+      "promptMm": "မျှတသော နိဂုံးချုပ်ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ကျွန်တော့်အမြင်အရ နည်းလမ်းနှစ်မျိုးလုံးကို ဖွင့်ထားတာက အမျှတဆုံးပါ။",
+      "scrambledWords": [
+        "is",
+        "view,",
+        "both",
+        "keeping",
+        "my",
+        "options",
+        "In",
+        "the",
+        "open",
+        "best",
+        "balance."
+      ],
+      "correctOrder": [
+        "In",
+        "my",
+        "view,",
+        "keeping",
+        "both",
+        "options",
+        "open",
+        "is",
+        "the",
+        "best",
+        "balance."
+      ],
+      "feedbackEn": "B1 Unit 2 Boss Quiz mastered! You can now weigh pros and cons, disagree politely, and build balanced arguments.",
+      "feedbackMm": "B1 Unit 2 Boss Quiz ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။ အခု နှစ်ဖက်အမြင်ကို မျှတစွာ ဆွေးနွေးတတ်သွားပါပြီ။"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "lessonId": "a2-u5-l2",
+  "unitId": "a2-u5",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Technology & Comparisons: Listening Practice",
+  "titleMm": "နည်းပညာနှင့် နှိုင်းယှဉ်ပြောဆိုခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u5-l3",
+  "slides": [
+    {
+      "id": "a2-u5-l2-s1",
+      "type": "intro",
+      "titleEn": "Choosing a Study Laptop",
+      "titleMm": "စာလေ့လာဖို့ လက်ပ်တော့ ရွေးချယ်ခြင်း",
+      "scenarioEn": "May Thu and her brother Htet Aung visit a tech shop to upgrade her old laptop. Listen to Tech Advisor Ko Zin compare two popular models.",
+      "scenarioMm": "မေသူနဲ့ သူ့အစ်ကို ထက်အောင်တို့ဟာ လက်ပ်တော့အသစ်လဲဖို့ နည်းပညာဆိုင်ကို ရောက်နေပါတယ်။ အရောင်းအကြံပေး ကိုဇင်က လူကြိုက်များတဲ့ မော်ဒယ် ၂ မျိုးကို နှိုင်းယှဉ်ရှင်းပြတာကို နားထောင်ပါ။",
+      "goalEn": "Catch comparative details (weight, battery, price) and notice how 'than' sounds in natural speech.",
+      "goalMm": "အလေးချိန်၊ ဘက်ထရီနဲ့ ဈေးနှုန်း နှိုင်းယှဉ်ချက်တွေကို နားထောင်ဖမ်းယူပြီး စကားပြောထဲက 'than' အသံထွက်ကို သတိထားနားထောင်ပါမယ်။"
+    },
+    {
+      "id": "a2-u5-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Catch the Main Difference",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကကွာခြားချက်ကို ဖမ်းပါ",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen without reading first. Which model is lighter, and which one has bigger storage?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ ဘယ်မော်ဒယ်က ပိုပေါ့ပြီး ဘယ်မော်ဒယ်က storage ပိုများသလဲ။",
+      "transcript": [
+        {
+          "speaker": "May Thu",
+          "gender": "female",
+          "en": "Hi! I want to upgrade my laptop for online classes. Which model is better for students?",
+          "mm": "မင်္ဂလာပါရှင့်! အွန်လိုင်းအတန်းတွေအတွက် လက်ပ်တော့အသစ်လဲချင်လို့ပါ။ ကျောင်းသားတွေအတွက် ဘယ်မော်ဒယ်က ပိုကောင်းမလဲ။"
+        },
+        {
+          "speaker": "Ko Zin",
+          "gender": "male",
+          "en": "We have two great choices: the AirBook 13 and the ProMate 15. The AirBook 13 is much lighter and has a longer battery life.",
+          "mm": "ရွေးချယ်စရာကောင်း ၂ မျိုးရှိပါတယ် — AirBook 13 နဲ့ ProMate 15 ပါ။ AirBook 13 က အများကြီးပိုပေါ့ပြီး ဘက်ထရီလည်း ပိုခံပါတယ်။"
+        },
+        {
+          "speaker": "Htet Aung",
+          "gender": "male",
+          "en": "What about storage and speed? May Thu saves a lot of lecture videos.",
+          "mm": "Storage နဲ့ မြန်နှုန်းကရော ဘယ်လိုလဲ။ မေသူက သင်ခန်းစာဗီဒီယိုတွေ အများကြီးသိမ်းထားတတ်လို့ပါ။"
+        },
+        {
+          "speaker": "Ko Zin",
+          "gender": "male",
+          "en": "The ProMate 15 is faster and has twice the storage, so it's more useful for video editing. However, it is heavier and more expensive.",
+          "mm": "ProMate 15 က ပိုမြန်ပြီး storage လည်း နှစ်ဆပိုများတော့ ဗီဒီယိုတည်းဖြတ်ဖို့ ပိုအသုံးဝင်ပါတယ်။ ဒါပေမဲ့ ပိုလေးပြီး ဈေးလည်း ပိုများပါတယ်။"
+        },
+        {
+          "speaker": "May Thu",
+          "gender": "female",
+          "en": "I carry my laptop to campus every day, so the AirBook 13 sounds like the most practical choice for me.",
+          "mm": "ကျွန်မက နေ့တိုင်းကျောင်းကို သယ်သွားရတာဆိုတော့ AirBook 13 က ကျွန်မအတွက် လက်တွေ့အကျဆုံး ရွေးချယ်မှုပဲထင်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနဲ့ တွဲပြီး နားထောင်ပါ",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice the short comparatives (lighter, longer, faster, heavier) vs long ones (more useful, more expensive, the most practical).",
+      "contextHintMm": "အသံတိုနှိုင်းယှဉ်စကားလုံးတွေ (lighter, longer, faster, heavier) နဲ့ အသံရှည်တွေ (more useful, more expensive, the most practical) ကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "May Thu",
+          "gender": "female",
+          "en": "Hi! I want to upgrade my laptop for online classes. Which model is better for students?",
+          "mm": "မင်္ဂလာပါရှင့်! အွန်လိုင်းအတန်းတွေအတွက် လက်ပ်တော့အသစ်လဲချင်လို့ပါ။ ကျောင်းသားတွေအတွက် ဘယ်မော်ဒယ်က ပိုကောင်းမလဲ။"
+        },
+        {
+          "speaker": "Ko Zin",
+          "gender": "male",
+          "en": "We have two great choices: the AirBook 13 and the ProMate 15. The AirBook 13 is much lighter and has a longer battery life.",
+          "mm": "ရွေးချယ်စရာကောင်း ၂ မျိုးရှိပါတယ် — AirBook 13 နဲ့ ProMate 15 ပါ။ AirBook 13 က အများကြီးပိုပေါ့ပြီး ဘက်ထရီလည်း ပိုခံပါတယ်။"
+        },
+        {
+          "speaker": "Htet Aung",
+          "gender": "male",
+          "en": "What about storage and speed? May Thu saves a lot of lecture videos.",
+          "mm": "Storage နဲ့ မြန်နှုန်းကရော ဘယ်လိုလဲ။ မေသူက သင်ခန်းစာဗီဒီယိုတွေ အများကြီးသိမ်းထားတတ်လို့ပါ။"
+        },
+        {
+          "speaker": "Ko Zin",
+          "gender": "male",
+          "en": "The ProMate 15 is faster and has twice the storage, so it's more useful for video editing. However, it is heavier and more expensive.",
+          "mm": "ProMate 15 က ပိုမြန်ပြီး storage လည်း နှစ်ဆပိုများတော့ ဗီဒီယိုတည်းဖြတ်ဖို့ ပိုအသုံးဝင်ပါတယ်။ ဒါပေမဲ့ ပိုလေးပြီး ဈေးလည်း ပိုများပါတယ်။"
+        },
+        {
+          "speaker": "May Thu",
+          "gender": "female",
+          "en": "I carry my laptop to campus every day, so the AirBook 13 sounds like the most practical choice for me.",
+          "mm": "ကျွန်မက နေ့တိုင်းကျောင်းကို သယ်သွားရတာဆိုတော့ AirBook 13 က ကျွန်မအတွက် လက်တွေ့အကျဆုံး ရွေးချယ်မှုပဲထင်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Quick 'than' & '-er / -est' Endings",
+      "titleMm": "မြန်မာနားအတွက် အသံထွက်လျှို့ဝှက်ချက် — 'than' နှင့် '-er / -est'",
+      "focusSound": "Weak 'than' (/ðən/) & clear '-est' (/ɪst/)",
+      "tipEn": "In fast English, 'than' is pronounced softly like /ðən/ ('faster-than'), never stressed loudly. Also keep the final /t/ clear on '-est' words like 'fastest' and 'cheapest'.",
+      "tipMm": "သဘာဝကျတဲ့ အင်္ဂလိပ်စကားပြောမှာ 'than' ကို ခပ်ဖွဖွ မြန်မြန်လေး (/ðən/) ပဲ ထွက်ပါတယ်။ '-est' နဲ့ဆုံးတဲ့ fastest, cheapest တို့မှာတော့ အဆုံးသတ် 'စ်တ်' သံကို ပီအောင်ထွက်ပေးပါ။",
+      "examples": [
+        { "text": "faster than", "mmPhonetic": "ဖားစ်-တာ-ဒန်", "noteMm": "than ကို ဖွဖွလေး ဆက်ထွက်ပါ" },
+        { "text": "lighter than", "mmPhonetic": "လိုက်-တာ-ဒန်", "noteMm": "light + er ကို ချောချောလေး ဆက်ပါ" },
+        { "text": "the fastest", "mmPhonetic": "သ-ဖားစ်-တက်စ်တ်", "noteMm": "အဆုံးသတ် -st သံကို ပီအောင်ထွက်ပါ" },
+        { "text": "reliable", "mmPhonetic": "ရီ-လိုင်း-အ-ဘယ်လ်", "noteMm": "ဒုတိယအသံ LI ကို ဖိထွက်ပါ" }
+      ]
+    },
+    {
+      "id": "a2-u5-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Comparing Models",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — မော်ဒယ် နှိုင်းယှဉ်ချက်",
+      "promptEn": "Listen to Ko Zin again. Which two advantages does the AirBook 13 have?",
+      "promptMm": "ကိုဇင်ပြောတာကို ပြန်နားထောင်ပါ။ AirBook 13 ရဲ့ အားသာချက် ၂ ခုက ဘာတွေလဲ။",
+      "audioText": "The AirBook 13 is much lighter and has a longer battery life.",
+      "options": [
+        { "id": "a", "textEn": "Lighter weight and longer battery life", "textMm": "ပိုပေါ့ပြီး ဘက်ထရီပိုခံတယ်" },
+        { "id": "b", "textEn": "Bigger screen and twice the storage", "textMm": "မျက်နှာပြင်ပိုကြီးပြီး storage နှစ်ဆပိုများတယ်" },
+        { "id": "c", "textEn": "Faster speed for video editing", "textMm": "ဗီဒီယိုတည်းဖြတ်ဖို့ ပိုမြန်တယ်" },
+        { "id": "d", "textEn": "Heavier body and higher price", "textMm": "ပိုလေးပြီး ဈေးပိုကြီးတယ်" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Ko Zin highlighted that the AirBook 13 is much lighter and has a longer battery life.",
+      "feedbackMm": "မှန်ပါတယ်! AirBook 13 က အများကြီးပိုပေါ့ပြီး ဘက်ထရီပိုခံတယ်လို့ ကိုဇင်က ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Price & Weight",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — ဈေးနှုန်းနှင့် အလေးချိန်",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "The ProMate 15 is faster and has twice the storage, so it's more useful for video editing. However, it is heavier and more expensive.",
+      "statementEn": "The ProMate 15 is cheaper and lighter than the AirBook 13.",
+      "statementMm": "ProMate 15 က AirBook 13 ထက် ဈေးပိုသက်သာပြီး ပိုပေါ့ပါတယ်။",
+      "excerptEn": "However, it is heavier and more expensive.",
+      "correctAnswer": false,
+      "feedbackEn": "False! The ProMate 15 is actually heavier and more expensive.",
+      "feedbackMm": "မှားပါတယ်! ProMate 15 က ပိုလေးပြီး ဈေးလည်းပိုများ (heavier and more expensive) ပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: May Thu's Decision",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — မေသူရဲ့ ဆုံးဖြတ်ချက်",
+      "promptEn": "Listen and fill in the missing words from May Thu's reply.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မေသူပြောတဲ့ စကားလုံးတွေကို ဖြည့်ပါ။",
+      "audioText": "I carry my laptop to campus every day, so the AirBook 13 sounds like the most practical choice for me.",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "The AirBook 13 sounds like ",
+        " practical ",
+        " for me."
+      ],
+      "correctAnswers": ["the most", "choice"],
+      "wordBank": ["the most", "more", "choice", "storage"],
+      "hintMm": "အလက်တွေ့အကျဆုံး (the most practical) + ရွေးချယ်မှု (choice)",
+      "feedbackEn": "Great ear! 'the most practical choice' uses the superlative with a 3-syllable adjective.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! 'the most practical choice' (လက်တွေ့အကျဆုံး ရွေးချယ်မှု) ပါ။"
+    },
+    {
+      "id": "a2-u5-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "Which model is better for students?", "mm": "ကျောင်းသားတွေအတွက် ဘယ်မော်ဒယ်က ပိုကောင်းလဲ။" },
+        { "en": "It is much lighter and has a longer battery life.", "mm": "အများကြီးပိုပေါ့ပြီး ဘက်ထရီပိုခံပါတယ်။" },
+        { "en": "It is heavier and more expensive.", "mm": "ပိုလေးပြီး ဈေးပိုများပါတယ်။" },
+        { "en": "the most practical choice", "mm": "လက်တွေ့အကျဆုံး ရွေးချယ်မှု" }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, practice comparing phones and Wi-Fi plans out loud!",
+      "closingNoteMm": "စကားပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ ဖုန်းနဲ့ Wi-Fi ပလန်တွေကို အသံထွက်နှိုင်းယှဉ်ပြောကြည့်ကြမယ်!"
+    }
+  ]
+}

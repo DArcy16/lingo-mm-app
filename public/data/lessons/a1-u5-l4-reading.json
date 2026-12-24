@@ -1,0 +1,195 @@
+{
+  "lessonId": "a1-u5-l4",
+  "unitId": "a1-u5",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Numbers, Prices & Shopping: Reading Comprehension",
+  "titleMm": "ကိန်းဂဏန်း၊ ဈေးနှုန်းနှင့် ဈေးဝယ်ခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u5-l5",
+  "slides": [
+    {
+      "id": "a1-u5-l4-s1",
+      "type": "intro",
+      "titleEn": "Read a Shop Sale Sign",
+      "titleMm": "ဆိုင်လျှော့ဈေးကြော်ငြာ ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a weekend sale notice at Yangon Style Shop to catch prices, bundle deals, and exchange rules.",
+      "scenarioMm": "Yangon Style Shop ရဲ့ ပိတ်ရက်လျှော့ဈေးကြော်ငြာထဲက ဈေးနှုန်းတွေ၊ ပရိုမိုးရှင်းတွေနဲ့ ပစ္စည်းလဲလှယ်ခွင့် စည်းကမ်းလေးတွေကို ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Tap highlighted shopping terms and answer 4 quick comprehension questions.",
+      "goalMm": "အရောင်တင်ထားတဲ့ ဈေးဝယ်ဝေါဟာရတွေကို နှိပ်ကြည့်ပြီး ဖတ်ရှုနားလည်မှု မေးခွန်း ၄ ခုကို ဖြေဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u5-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Weekend Sale — Yangon Style Shop",
+      "titleMm": "ပိတ်ရက်အထူးလျှော့ဈေး — Yangon Style Shop",
+      "format": "sign",
+      "senderOrAuthor": "Saturday & Sunday · 9:00 AM – 8:00 PM",
+      "paragraphs": [
+        {
+          "en": "WEEKEND SPECIALS: Cotton T-Shirts — 12,000 MMK each (sizes S, M, L, XL). Canvas Tote Bags — 8,000 MMK. Running Shoes — 35,000 MMK per pair.",
+          "mm": "ပိတ်ရက်အထူးဈေးများ — ချည်သားတီရှပ် တစ်ထည် ၁၂,၀၀၀ ကျပ် (ဆိုက်ဒ် S, M, L, XL)။ ကင်းဗတ်အိတ် တစ်လုံး ၈,၀၀၀ ကျပ်။ ပြေးဖိနပ် တစ်ရန် ၃၅,၀၀၀ ကျပ်။"
+        },
+        {
+          "en": "BUNDLE DISCOUNT: Buy any 2 items and get 10% off your total bill! Fitting rooms are located next to the cashier.",
+          "mm": "အတွဲလိုက်လျှော့ဈေး — မည်သည့်ပစ္စည်းမဆို ၂ မျိုးဝယ်လျှင် စုစုပေါင်းကျသင့်ငွေမှ ၁၀% လျှော့ပေးပါမည်။ အဝတ်လဲခန်းများသည် ငွေရှင်းကောင်တာဘေးတွင် ရှိပါသည်။"
+        },
+        {
+          "en": "PAYMENT & EXCHANGE: We accept cash, KBZPay, and WavePay. Please keep your receipt — size exchanges are free within 7 days!",
+          "mm": "ငွေပေးချေမှုနှင့် လဲလှယ်ခြင်း — ငွေသား၊ KBZPay နှင့် WavePay တို့ဖြင့် ရှင်းနိုင်ပါသည်။ ပြေစာကို သိမ်းထားပေးပါ — ၇ ရက်အတွင်း ဆိုက်ဒ်အခမဲ့ လဲလှယ်နိုင်ပါသည်။"
+        }
+      ],
+      "glossary": [
+        {
+          "word": "sizes",
+          "partOfSpeech": "noun",
+          "mm": "အရွယ်အစားများ (ဆိုက်ဒ်)",
+          "phonetic": "/ˈsaɪ.zɪz/"
+        },
+        {
+          "word": "per pair",
+          "partOfSpeech": "phrase",
+          "mm": "တစ်ရန်လျှင် / တစ်စုံလျှင်",
+          "phonetic": "/pɜːr peər/"
+        },
+        {
+          "word": "discount",
+          "partOfSpeech": "noun",
+          "mm": "လျှော့ဈေး",
+          "phonetic": "/ˈdɪs.kaʊnt/"
+        },
+        {
+          "word": "Fitting rooms",
+          "partOfSpeech": "noun phrase",
+          "mm": "အဝတ်လဲခန်းများ",
+          "phonetic": "/ˈfɪt.ɪŋ ruːmz/"
+        },
+        {
+          "word": "receipt",
+          "partOfSpeech": "noun",
+          "mm": "ငွေရှင်းပြေစာ",
+          "phonetic": "/rɪˈsiːt/"
+        },
+        {
+          "word": "exchanges",
+          "partOfSpeech": "noun",
+          "mm": "ပစ္စည်းလဲလှယ်ခြင်း",
+          "phonetic": "/ɪksˈtʃeɪn.dʒɪz/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l4-s3",
+      "type": "true_false",
+      "promptEn": "Check the sale sign: Is this statement True or False?",
+      "promptMm": "ကြော်ငြာစာအရ ဒီအချက် မှန်လား မှားလား ရွေးပါ။",
+      "statementEn": "The shop only accepts cash and does not accept mobile pay.",
+      "statementMm": "ဆိုင်က ငွေသားတစ်မျိုးတည်းပဲ လက်ခံပြီး မိုဘိုင်းပေး လက်မခံပါဘူး။",
+      "excerptEn": "We accept cash, KBZPay, and WavePay.",
+      "correctAnswer": false,
+      "feedbackEn": "False! They accept cash, KBZPay, and WavePay.",
+      "feedbackMm": "မှားပါတယ်။ ငွေသားအပြင် KBZPay နဲ့ WavePay တို့နဲ့ပါ ရှင်းလို့ရပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l4-s4",
+      "type": "mcq",
+      "promptEn": "How much is one Canvas Tote Bag?",
+      "promptMm": "ကင်းဗတ်အိတ် (Canvas Tote Bag) တစ်လုံး ဘယ်လောက်လဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "8,000 MMK",
+          "textMm": "၈,၀၀၀ ကျပ်"
+        },
+        {
+          "id": "b",
+          "textEn": "12,000 MMK",
+          "textMm": "၁၂,၀၀၀ ကျပ်"
+        },
+        {
+          "id": "c",
+          "textEn": "35,000 MMK",
+          "textMm": "၃၅,၀၀၀ ကျပ်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Canvas Tote Bags are 8,000 MMK each.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ကင်းဗတ်အိတ်တစ်လုံး ၈,၀၀၀ ကျပ်ပါ။"
+    },
+    {
+      "id": "a1-u5-l4-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the rule for free size exchanges.",
+      "promptMm": "ဆိုက်ဒ်အခမဲ့လဲလှယ်ဖို့ လိုအပ်တဲ့စည်းကမ်းကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Please keep your ",
+        " — size exchanges are free within 7 days!"
+      ],
+      "correctAnswers": [
+        "receipt"
+      ],
+      "wordBank": [
+        "receipt",
+        "cashier",
+        "shoes"
+      ],
+      "hintMm": "ငွေရှင်းပြေစာ ဆိုတဲ့စကားလုံးကို ရွေးပါ။",
+      "feedbackEn": "Spot on! Keep your receipt in case you want to exchange sizes.",
+      "feedbackMm": "မှန်ပါတယ်။ ဆိုက်ဒ်လဲချင်ရင် ငွေရှင်းပြေစာ (receipt) ကို သိမ်းထားဖို့ လိုပါတယ်။",
+      "srsSeed": {
+        "term": "receipt",
+        "meaningMm": "ငွေရှင်းပြေစာ",
+        "exampleEn": "Please keep your receipt for size exchanges."
+      }
+    },
+    {
+      "id": "a1-u5-l4-s6",
+      "type": "mcq",
+      "promptEn": "How do you get the 10% discount?",
+      "promptMm": "၁၀% လျှော့ဈေးရဖို့ ဘယ်လိုဝယ်ရမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Buy any 2 items",
+          "textMm": "မည်သည့်ပစ္စည်းမဆို ၂ မျိုးဝယ်ရမယ်"
+        },
+        {
+          "id": "b",
+          "textEn": "Shop on Monday morning",
+          "textMm": "တနင်္လာနေ့မနက် လာဝယ်ရမယ်"
+        },
+        {
+          "id": "c",
+          "textEn": "Only buy running shoes",
+          "textMm": "ပြေးဖိနပ်တစ်မျိုးတည်း ဝယ်ရမယ်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Buying any 2 items gives you 10% off your total bill.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ မည်သည့်ပစ္စည်းမဆို ၂ မျိုးဝယ်ရင် ၁၀% လျှော့ပေးပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l4-s7",
+      "type": "recap",
+      "titleEn": "Sign Reading Complete!",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Buy any 2 items and get 10% off!",
+          "mm": "၂ မျိုးဝယ်ရင် ၁၀% လျှော့ပေးမယ်!"
+        },
+        {
+          "en": "Fitting rooms are next to the cashier.",
+          "mm": "အဝတ်လဲခန်းတွေက ငွေရှင်းကောင်တာဘေးမှာ ရှိတယ်။"
+        },
+        {
+          "en": "Keep your receipt for free exchanges.",
+          "mm": "အခမဲ့လဲလှယ်ဖို့ ပြေစာကို သိမ်းထားပါ။"
+        }
+      ],
+      "closingNoteEn": "Next: practice writing clear online shopping messages in Writing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ အွန်လိုင်းရှော့ပ်တွေဆီ ဈေးမေး၊ ဆိုက်ဒ်မေးတဲ့ မက်ဆေ့ချ်ရေးနည်းကို လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

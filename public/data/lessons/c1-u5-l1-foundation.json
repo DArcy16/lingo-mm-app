@@ -1,0 +1,225 @@
+{
+  "lessonId": "c1-u5-l1",
+  "unitId": "c1-u5",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Trade Dynamics, Volatility & Absolute Clauses",
+  "titleMm": "ကုန်သွယ်ရေးလားရာ၊ ဈေးကွက်မတည်ငြိမ်မှုနှင့် Absolute Clauses",
+  "xpReward": 20,
+  "nextLessonId": "c1-u5-l2",
+  "slides": [
+    {
+      "id": "c1-u5-l1-s1",
+      "type": "intro",
+      "titleEn": "C1 Unit 5: Geopolitics, Trade & Supply Chains",
+      "titleMm": "C1 ယူနစ် ၅ - ပထဝီနိုင်ငံရေး၊ ကုန်သွယ်ရေးနှင့် ကမ္ဘာလုံးဆိုင်ရာ ထောက်ပံ့ရေးကွင်းဆက်များ",
+      "scenarioEn": "Global trade briefings pack complex geopolitical shifts, tariffs, and logistics bottlenecks into concise executive prose. Master C1 trade lexis and dense syntactic linkers to analyze global supply chains with authority.",
+      "scenarioMm": "ကမ္ဘာလုံးဆိုင်ရာ ကုန်သွယ်ရေးအစီရင်ခံစာများတွင် ပထဝီနိုင်ငံရေးအပြောင်းအလဲများ၊ အကောက်ခွန်နှင့် သယ်ယူပို့ဆောင်ရေးပိတ်ဆို့မှုများကို ကျစ်လျစ်စွာတင်ပြကြသည်။ C1 ကုန်သွယ်ရေးဝေါဟာရနှင့် အဆင့်မြင့်ဝါကျဆက်စပ်ပုံများကို ကျွမ်းကျင်စေမည်။",
+      "goalEn": "Learn 6 geopolitics & trade terms and use 'Notwithstanding…', 'Coupled with…', and 'With + N + V-ing' clauses.",
+      "goalMm": "ပထဝီနိုင်ငံရေးနှင့် ကုန်သွယ်ရေး ဝေါဟာရ ၆ လုံးနှင့် 'Notwithstanding…' ၊ 'Coupled with…' ၊ 'With + N + V-ing' သဒ္ဒါပုံစံများကို တိကျစွာအသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "tariff",
+        "bottleneck",
+        "volatility",
+        "diversify",
+        "sovereignty",
+        "interdependence"
+      ]
+    },
+    {
+      "id": "c1-u5-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Global Trade & Geopolitics Lexis",
+      "titleMm": "ကမ္ဘာ့ကုန်သွယ်ရေးနှင့် ပထဝီနိုင်ငံရေး ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "tariff",
+          "ipa": "/ˈtær.ɪf/",
+          "mm": "သွင်းကုန်/ပို့ကုန် အကောက်ခွန်",
+          "exampleEn": "Sudden tariff hikes on raw components forced regional assemblers to reprice contracts.",
+          "exampleMm": "ကုန်ကြမ်းအစိတ်အပိုင်းများအပေါ် ရုတ်တရက်အကောက်ခွန်တိုးမြှင့်မှုက ဒေသတွင်းစက်ရုံများကို စာချုပ်ဈေးနှုန်းပြန်လည်သတ်မှတ်ရန် တွန်းအားပေးခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "bottleneck",
+          "ipa": "/ˈbɒt.əl.nek/",
+          "mm": "ပိတ်ဆို့နှောင့်နှေးစေသော အတားအဆီး",
+          "exampleEn": "Customs bottlenecks at the border delayed perishable agricultural exports by four days.",
+          "exampleMm": "နယ်စပ်အကောက်ခွန်ပိတ်ဆို့နှောင့်နှေးမှုကြောင့် ပျက်စီးလွယ်သော စိုက်ပျိုးရေးပို့ကုန်များ လေးရက်ကြန့်ကြာသွားခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "volatility",
+          "ipa": "/ˌvɒl.əˈtɪl.ə.ti/",
+          "mm": "မတည်ငြိမ်ဘဲ အတက်အကျမြန်ဆန်မှု",
+          "exampleEn": "Currency volatility makes long-term import budgeting unusually challenging.",
+          "exampleMm": "ငွေလဲနှုန်း အတက်အကျမြန်ဆန်မတည်ငြိမ်မှုက ရေရှည်သွင်းကုန်ဘတ်ဂျက်ရေးဆွဲရန် အလွန်ခက်ခဲစေသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "diversify",
+          "ipa": "/daɪˈvɜː.sɪ.faɪ/",
+          "mm": "တစ်နေရာတည်းမမှီခိုဘဲ အမျိုးမျိုးဖြန့်ကြက်သည်",
+          "exampleEn": "Exporters are rushing to diversify their supplier networks across ASEAN.",
+          "exampleMm": "ပို့ကုန်လုပ်ငန်းရှင်များသည် အာဆီယံတစ်ခွင်တွင် ပေးသွင်းသူကွန်ရက်များကို ဖြန့်ကြက်ထားရန် အလျင်အမြန်လုပ်ဆောင်နေကြသည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "sovereignty",
+          "ipa": "/ˈsɒv.rən.ti/",
+          "mm": "အချုပ်အခြာအာဏာပိုင်ဆိုင်မှု",
+          "exampleEn": "Trade treaties often balance market integration with regulatory sovereignty.",
+          "exampleMm": "ကုန်သွယ်ရေးစာချုပ်များသည် ဈေးကွက်ပေါင်းစည်းမှုနှင့် စည်းမျဉ်းဆိုင်ရာ အချုပ်အခြာအာဏာပိုင်ဆိုင်မှုကြား ချိန်ညှိလေ့ရှိသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "interdependence",
+          "ipa": "/ˌɪn.tə.dɪˈpen.dəns/",
+          "mm": "အပြန်အလှန်မှီခိုဆက်စပ်နေမှု",
+          "exampleEn": "Deep economic interdependence means a factory shutdown in one country ripples across the region.",
+          "exampleMm": "နက်ရှိုင်းသော စီးပွားရေးအပြန်အလှန်မှီခိုဆက်စပ်မှုကြောင့် နိုင်ငံတစ်ခုတွင် စက်ရုံပိတ်ရုံဖြင့် ဒေသတစ်ခုလုံးသို့ ဂယက်ရိုက်ခတ်သည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Absolute Clauses, 'Coupled with' & 'Notwithstanding'",
+      "titleMm": "Absolute Clauses ၊ 'Coupled with' နှင့် 'Notwithstanding' သဒ္ဒါ",
+      "ruleTitleEn": "Compressing Complex Macro Cause & Concession",
+      "ruleTitleMm": "ရှုပ်ထွေးသော စီးပွားရေးအကြောင်းအကျိုးနှင့် ချိန်ညှိချက်များကို ကျစ်လျစ်စွာဖွဲ့စည်းခြင်း",
+      "explanationEn": "C1 analysts pack background conditions into nominative absolute clauses ('With + noun + V-ing/V3'), combine dual pressures with 'Coupled with + noun', and introduce formal concessions with 'Notwithstanding + noun' (= Despite).",
+      "explanationMm": "C1 သုံးသပ်သူများသည် နောက်ခံအခြေအနေများကို 'With + noun + V-ing/V3' ဖြင့် ကျစ်လျစ်စွာဖွဲ့စည်းပြီး ဖိအားနှစ်ခုပေါင်းစပ်ခြင်းကို 'Coupled with + noun' (... နှင့်ပေါင်းစပ်လိုက်သောအခါ)၊ တရားဝင်ချိန်ညှိချက်ကို 'Notwithstanding + noun' (... ရှိနေသော်ငြားလည်း) ဖြင့် ဖော်ပြကြသည်။",
+      "formula": "With + N + V-ing/V3, ... | Coupled with + N, ... | Notwithstanding + N, ...",
+      "examples": [
+        {
+          "en": "With maritime freight rates surging, manufacturers are diversifying into nearby ports.",
+          "mm": "ရေကြောင်းကုန်စည်ပို့ဆောင်ခများ မြင့်တက်လာခြင်းနှင့်အတူ ထုတ်လုပ်သူများသည် အနီးအနားဆိပ်ကမ်းများသို့ ဖြန့်ကြက်အသုံးပြုနေကြသည်။"
+        },
+        {
+          "en": "Coupled with currency volatility, sudden tariffs have squeezed export margins.",
+          "mm": "ငွေလဲနှုန်းမတည်ငြိမ်မှုနှင့် ပေါင်းစပ်လိုက်သောအခါ ရုတ်တရက်အကောက်ခွန်များက ပို့ကုန်အမြတ်အစွန်းကို ကျဉ်းမြောင်းစေခဲ့သည်။"
+        },
+        {
+          "en": "Notwithstanding short-term costs, building supplier redundancy protects long-term stability.",
+          "mm": "ရေတိုကုန်ကျစရိတ်များ ရှိနေသော်ငြားလည်း အရန်ပေးသွင်းသူများထားရှိခြင်းက ရေရှည်တည်ငြိမ်မှုကို ကာကွယ်ပေးသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l1-s4",
+      "type": "mcq",
+      "titleEn": "Precision Check: Trade Lexis",
+      "titleMm": "တိကျမှုစစ်ဆေးခြင်း - ကုန်သွယ်ရေးဝေါဟာရ",
+      "promptEn": "Which noun refers to rapid, unpredictable swings in exchange rates, commodity prices, or freight costs?",
+      "promptMm": "ငွေလဲနှုန်း၊ ကုန်စည်ဈေးနှုန်း သို့မဟုတ် ပို့ဆောင်ခများ အတက်အကျမြန်ဆန်ပြီး ခန့်မှန်းရခက်သော မတည်ငြိမ်မှုကို မည်သည့်စကားလုံးခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "volatility",
+          "textMm": "မတည်ငြိမ်ဘဲ အတက်အကျမြန်ဆန်မှု"
+        },
+        {
+          "id": "b",
+          "textEn": "sovereignty",
+          "textMm": "အချုပ်အခြာအာဏာပိုင်ဆိုင်မှု"
+        },
+        {
+          "id": "c",
+          "textEn": "bottleneck",
+          "textMm": "ပိတ်ဆို့နှောင့်နှေးစေသော အတားအဆီး"
+        },
+        {
+          "id": "d",
+          "textEn": "interdependence",
+          "textMm": "အပြန်အလှန်မှီခိုဆက်စပ်နေမှု"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'Volatility' captures sharp, unpredictable price or market fluctuations.",
+      "feedbackMm": "မှန်ပါတယ်။ 'volatility' ဆိုသည်မှာ ဈေးကွက်နှင့် ငွေလဲနှုန်း အတက်အကျမြန်ဆန်မတည်ငြိမ်မှုဖြစ်သည်။",
+      "srsSeed": {
+        "en": "volatility",
+        "mm": "မတည်ငြိမ်ဘဲ အတက်အကျမြန်ဆန်မှု",
+        "exampleEn": "Currency volatility makes long-term import budgeting unusually challenging."
+      }
+    },
+    {
+      "id": "c1-u5-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Formal Concession Linker",
+      "titleMm": "တရားဝင် ချိန်ညှိဆက်စပ်စကားလုံး",
+      "promptEn": "Type the single formal C1 preposition meaning 'in spite of / despite'.",
+      "promptMm": "'... ရှိနေသော်ငြားလည်း' (despite) ဟု အဓိပ္ပာယ်ရသော C1 တရားဝင်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " temporary port bottlenecks, regional trade volume grew by six percent."
+      ],
+      "correctAnswers": [
+        "Notwithstanding"
+      ],
+      "hintMm": "Not + with + standing (N... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'Notwithstanding + noun phrase' is a staple of C1 trade treaties and macro briefs.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an Absolute Clause",
+      "titleMm": "Absolute Clause ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the words to construct a crisp 'With + N + V-ing' macro-trade sentence.",
+      "promptMm": "'With + N + V-ing' ကုန်သွယ်ရေးဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "အကောက်ခွန်များ မြင့်တက်လာခြင်းနှင့်အတူ ကုမ္ပဏီများသည် မိမိတို့၏ပေးသွင်းသူများကို ဖြန့်ကြက်နေကြသည်။",
+      "scrambledWords": [
+        "are",
+        "tariffs",
+        "their",
+        "With",
+        "rising,",
+        "diversifying",
+        "firms",
+        "suppliers."
+      ],
+      "correctOrder": [
+        "With",
+        "tariffs",
+        "rising,",
+        "firms",
+        "are",
+        "diversifying",
+        "their",
+        "suppliers."
+      ],
+      "feedbackEn": "Compact, fluid, and unmistakably C1!",
+      "feedbackMm": "ကျစ်လျစ်သွက်လက်သော C1 ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "tariff / bottleneck / volatility",
+          "mm": "အကောက်ခွန် / ပိတ်ဆို့နှောင့်နှေးမှု / အတက်အကျမတည်ငြိမ်မှု"
+        },
+        {
+          "en": "diversify / sovereignty / interdependence",
+          "mm": "ဖြန့်ကြက်သည် / အချုပ်အခြာအာဏာပိုင်ဆိုင်မှု / အပြန်အလှန်မှီခိုဆက်စပ်မှု"
+        },
+        {
+          "en": "With + N + V-ing/V3 | Coupled with + N",
+          "mm": "... ဖြစ်ပေါ်လာခြင်းနှင့်အတူ | ... နှင့်ပေါင်းစပ်လိုက်သောအခါ"
+        },
+        {
+          "en": "Notwithstanding + N, ...",
+          "mm": "... ရှိနေသော်ငြားလည်း ..."
+        }
+      ],
+      "closingNoteEn": "Next, listen to a regional trade & logistics risk briefing navigating tariffs and port bottlenecks at 1.05x.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အကောက်ခွန်နှင့် ဆိပ်ကမ်းပိတ်ဆို့မှုများကို သုံးသပ်သည့် ဒေသတွင်းကုန်သွယ်ရေးအစည်းအဝေးကို 1.05x ဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

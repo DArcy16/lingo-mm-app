@@ -1,0 +1,225 @@
+{
+  "lessonId": "c1-u10-l1",
+  "unitId": "c1-u10",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Literary Criticism Lexicon & Analytical Emphasis",
+  "titleMm": "စာပေဝေဖန်ရေး ဝေါဟာရများနှင့် သုံးသပ်ချက်အလေးပေး ဝါကျတည်ဆောက်ပုံ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u10-l2",
+  "slides": [
+    {
+      "id": "c1-u10-l1-s1",
+      "type": "intro",
+      "titleEn": "Articulating Aesthetic & Philosophical Depth",
+      "titleMm": "အနုပညာနှင့် ဒဿနိကနက်ရှိုင်းမှုကို ဖော်ထုတ်သုံးသပ်ခြင်း",
+      "scenarioEn": "You are contributing a critical essay and joining a literary salon discussing modern Southeast Asian fiction, translation, and cinema.",
+      "scenarioMm": "သင်သည် ခေတ်သစ်အရှေ့တောင်အာရှ ဝတ္ထုစာပေ၊ ဘာသာပြန်ခြင်းနှင့် ရုပ်ရှင်အနုပညာအကြောင်း ဆွေးနွေးသည့် စာပေဝိုင်းနှင့် ဝေဖန်ရေးဆောင်းပါးကဏ္ဍတွင် ပါဝင်ရေးသားပြောဆိုနေပါသည်။",
+      "goalEn": "Master 6 high-register literary-criticism terms and sharpen arguments using 'It is precisely… that', 'However + Adj + S + may + V', and 'Rather than merely + V-ing'.",
+      "goalMm": "အဆင့်မြင့် စာပေဝေဖန်ရေး ဝေါဟာရ ၆ လုံးကို ကျွမ်းကျင်စွာ အသုံးပြုပြီး 'It is precisely… that'၊ 'However + Adj + S + may + V' နှင့် 'Rather than merely + V-ing' တို့ဖြင့် သုံးသပ်ချက်များကို ထက်မြက်စွာ ရေးသားပြောဆိုနိုင်ရန်။",
+      "previewWords": [
+        "ambiguity",
+        "allegory",
+        "nuance",
+        "subvert",
+        "canon",
+        "juxtapose"
+      ]
+    },
+    {
+      "id": "c1-u10-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Literary & Cultural Criticism Vocabulary",
+      "titleMm": "အဓိက စာပေနှင့် ယဉ်ကျေးမှုဝေဖန်ရေး ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "ambiguity",
+          "ipa": "/ˌæm.bɪˈɡjuː.ə.ti/",
+          "mm": "အနက်အဓိပ္ပာယ် နှစ်ခွဖြစ်နေမှု / တစ်သမတ်တည်း မသတ်မှတ်ထားသော မရေရာမှု",
+          "exampleEn": "It is precisely the ending's moral ambiguity that invites readers to revisit the novel.",
+          "exampleMm": "ဇာတ်သိမ်း၏ ကိုယ်ကျင့်တရားဆိုင်ရာ အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှုသည်သာလျှင် စာဖတ်သူများကို ဝတ္ထုအား ပြန်လည်တွေးတောဖတ်ရှုစေခြင်း ဖြစ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "allegory",
+          "ipa": "/ˈæl.ə.ɡər.i/",
+          "mm": "ပုံဆောင်ဝတ္ထု / လူမှုနိုင်ငံရေးအဓိပ္ပာယ်ကို သင်္ကေတဖြင့် ဖော်ပြသော ဇာတ်လမ်း",
+          "exampleEn": "On the surface it reads like a village fable, yet beneath it operates as a sharp political allegory.",
+          "exampleMm": "အပေါ်ယံကြည့်လျှင် ရွာပုံပြင်တစ်ပုဒ်ကဲ့သို့ ဖတ်ရသော်လည်း အတွင်းပိုင်းတွင် ထက်မြက်သော နိုင်ငံရေးပုံဆောင်ဝတ္ထုအဖြစ် ရေးဖွဲ့ထားသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "nuance",
+          "ipa": "/ˈnjuː.ɑːns/",
+          "mm": "သိမ်မွေ့သော ကွဲပြားချက် / အနုစိတ်အဓိပ္ပာယ်",
+          "exampleEn": "Skilled translators preserve emotional nuance rather than merely converting literal dictionary meanings.",
+          "exampleMm": "ကျွမ်းကျင်သော ဘာသာပြန်သူများသည် အဘိဓာန်အဓိပ္ပာယ်ကို တိုက်ရိုက်ပြန်ဆိုရုံမျှမကဘဲ ခံစားချက်၏ သိမ်မွေ့သော အနုစိတ်အဓိပ္ပာယ်ကိုပါ ထိန်းသိမ်းပေးကြသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "subvert",
+          "ipa": "/səbˈvɜːt/",
+          "mm": "အစဉ်အလာအယူအဆ သို့မဟုတ် ပုံစံခွက်ကို တွန်းလှန်ပြောင်းပြန်လှန်သည်",
+          "exampleEn": "The filmmaker deliberately subverts romantic clichés to expose quiet generational loneliness.",
+          "exampleMm": "ရုပ်ရှင်ဒါရိုက်တာသည် တိတ်ဆိတ်သော မျိုးဆက်ကွာဟမှုအထီးကျန်ခြင်းကို ဖော်ထုတ်ရန် အချစ်ဇာတ်လမ်းပုံစံခွက်ဟောင်းများကို တမင်ပြောင်းပြန်လှန် ရိုက်ကူးထားသည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "canon",
+          "ipa": "/ˈkæn.ən/",
+          "mm": "ဂန္ထဝင်စံပြုစာပေစာရင်း (အသိအမှတ်ပြုခံထားရသော အဓိကလက်ရာများ)",
+          "exampleEn": "Contemporary critics are expanding the literary canon to include overlooked regional voices.",
+          "exampleMm": "ခေတ်ပြိုင်ဝေဖန်ရေးသမားများသည် လျစ်လျူရှုခံခဲ့ရသော ဒေသန္တရစာပေလက်ရာများ ပါဝင်လာစေရန် ဂန္ထဝင်စာပေစာရင်းကို ချဲ့ထွင်နေကြသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "juxtapose",
+          "ipa": "/ˌdʒʌk.stəˈpəʊz/",
+          "mm": "ကွာခြားမှုပေါ်လွင်စေရန် ဘေးချင်းယှဉ်တွဲဖော်ပြသည်",
+          "exampleEn": "The director juxtaposes serene pagoda courtyards with neon-lit traffic to capture urban tension.",
+          "exampleMm": "ဒါရိုက်တာသည် မြို့ပြ၏ တင်းမာမှုကို ပေါ်လွင်စေရန် ငြိမ်းချမ်းသော ဘုရားရင်ပြင်နှင့် နီယွန်မီးရောင်စုံယာဉ်ကြောပိတ်ဆို့မှုကို ယှဉ်တွဲပြသထားသည်။",
+          "partOfSpeech": "verb"
+        }
+      ]
+    },
+    {
+      "id": "c1-u10-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Pinpoint Clefts, Concessive 'However' & Analytical Reframing",
+      "titleMm": "တိကျအလေးပေး Cleft၊ 'However' လိုက်လျောမှုနှင့် သုံးသပ်ချက်ပြန်လည်ပုံဖော်ခြင်း",
+      "ruleTitleEn": "It is precisely [X] that… | However + Adj + S + may + V | Rather than merely + V-ing, …",
+      "ruleTitleMm": "It is precisely [X] that… (...သည်သာလျှင် အတိအကျ) | However + Adj + S + may + V (မည်မျှပင်...ဖြစ်စေကာမူ) | Rather than merely + V-ing (...ရုံမျှမကဘဲ)",
+      "explanationEn": "In C1 humanities writing, 'It is precisely [X] that…' spotlights the exact ironic or thematic feature you want to prove. 'However + adjective + subject + (may) + verb' ('However simple the plot may appear,…') concedes a surface impression elegantly. 'Rather than merely + V-ing' elevates analysis from literal summary to deeper interpretation.",
+      "explanationMm": "C1 စာပေနှင့် ဒဿနိကအရေးအသားများတွင် 'It is precisely [X] that…' သည် သင်သက်သေပြလိုသော အဓိကအချက်ကို အတိအကျ မီးမောင်းထိုးပြသည်။ 'However + နာမဝိသေသန + ကတ္တား + (may) + ကြိယာ' ('However simple the plot may appear,…') သည် အပေါ်ယံအမြင်ကို ယဉ်ကျေးသိမ်မွေ့စွာ လိုက်လျောဖော်ပြသည်။ 'Rather than merely + V-ing' သည် ရိုးရိုးအကျဉ်းချုပ်မှ နက်နဲသော သုံးသပ်ချက်အဆင့်သို့ မြှင့်တင်ပေးသည်။",
+      "formula": "It is precisely [X] that [V]  |  However [Adj] [S] may [V], …  |  Rather than merely [V-ing], [S + V]",
+      "examples": [
+        {
+          "en": "It is precisely this quiet restraint that gives the film its emotional weight.",
+          "mm": "ဤတိတ်ဆိတ်သော ထိန်းချုပ်မှုသည်သာလျှင် ရုပ်ရှင်ကို ခံစားချက်လေးနက်မှု ပေးစွမ်းနေခြင်းဖြစ်သည်။"
+        },
+        {
+          "en": "However minimalist the dialogue may seem, every pause carries heavy subtext.",
+          "mm": "စကားပြောခန်းများ မည်မျှပင် ရိုးရှင်းနည်းပါးပုံပေါ်စေကာမူ ရပ်တန့်မှုတိုင်းတွင် နက်နဲသော ဆိုလိုရင်းများ ပါဝင်နေသည်။"
+        },
+        {
+          "en": "Rather than merely retelling history, the novel subverts official memory.",
+          "mm": "သမိုင်းကို ပြန်လည်ပြောပြရုံမျှမကဘဲ ဤဝတ္ထုသည် တရားဝင်မှတ်တမ်းအယူအဆများကိုပါ စိန်ခေါ်ပြောင်းပြန်လှန်ထားသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u10-l1-s4",
+      "type": "mcq",
+      "titleEn": "Check 1: Concessive 'However + Adjective' Word Order",
+      "titleMm": "စစ်ဆေးချက် ၁ - 'However + Adjective' ဝါကျစီစဉ်ပုံ",
+      "promptEn": "Which sentence uses the concessive 'However + adjective' structure accurately?",
+      "promptMm": "'However + နာမဝိသေသန' လိုက်လျောမှုပုံစံကို သဒ္ဒါမှန်ကန်စွာ အသုံးပြုထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "However the allegory may appear subtle, attentive readers recognize its critique.",
+          "textMm": "subtle ကို However နောက်တွင် တိုက်ရိုက်မထားထားပါ"
+        },
+        {
+          "id": "b",
+          "textEn": "However subtle the allegory may appear, attentive readers recognize its critique.",
+          "textMm": "ပုံဆောင်ဇာတ်လမ်းသည် မည်မျှပင် သိမ်မွေ့ပုံပေါ်စေကာမူ ဂရုတစိုက်ဖတ်ရှုသူများက ၎င်း၏ ဝေဖန်ချက်ကို သတိပြုမိကြသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "However subtly the allegory may appear, attentive readers recognize its critique.",
+          "textMm": "appear သည် linking verb ဖြစ်၍ adverb 'subtly' မသုံးရ"
+        },
+        {
+          "id": "d",
+          "textEn": "However subtle appears the allegory, attentive readers recognize its critique.",
+          "textMm": "ကတ္တားနှင့်ကြိယာ နေရာမှားနေသည်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Place the adjective directly after 'However', followed by normal subject + verb order: 'However subtle the allegory may appear,…'.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'However' နောက်တွင် နာမဝိသေသနကို တိုက်ရိုက်ထားပြီးမှ ပုံမှန် ကတ္တား+ကြိယာ ('However subtle the allegory may appear,…') ဟု စီရပါသည်။",
+      "srsSeed": {
+        "en": "juxtapose",
+        "mm": "ကွာခြားမှုပေါ်လွင်စေရန် ဘေးချင်းယှဉ်တွဲဖော်ပြသည်",
+        "exampleEn": "The director juxtaposes quiet courtyards with neon traffic to capture urban tension."
+      }
+    },
+    {
+      "id": "c1-u10-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Check 2: Type the Analytical Focus Linkers",
+      "titleMm": "စစ်ဆေးချက် ၂ - သုံးသပ်ချက်အလေးပေး စကားလုံးများ ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two exact words to complete this C1 literary-criticism sentence.",
+      "promptMm": "C1 စာပေဝေဖန်ရေးဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "It is ",
+        " the refusal to offer easy answers ",
+        " elevates the novel into the modern canon."
+      ],
+      "correctAnswers": [
+        "precisely",
+        "that"
+      ],
+      "hintMm": "ပထမကွက်လပ် 'အတိအကျ' (p...) နှင့် ဒုတိယကွက်လပ် cleft ဆက်စကားလုံး (t...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp critical prose! 'It is precisely [X] that [V]' spotlights the exact thesis without sounding heavy-handed.",
+      "feedbackMm": "စာပေဝေဖန်ရေး အရေးအသား အလွန်ထက်မြက်ပါသည်။ 'It is precisely [X] that [V]' သည် အဓိကဆိုလိုရင်းကို တိကျစွာ မီးမောင်းထိုးပြနိုင်သည်။"
+    },
+    {
+      "id": "c1-u10-l1-s6",
+      "type": "word_order",
+      "titleEn": "Check 3: Assemble an Analytical Reframing",
+      "titleMm": "စစ်ဆေးချက် ၃ - သုံးသပ်ချက်ပြန်လည်ပုံဖော်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a polished C1 critical sentence.",
+      "promptMm": "စကားစုများကို သပ်ရပ်သော C1 ဝေဖန်သုံးသပ်ချက်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ဂန္ထဝင်ပုံစံခွက်များကို အတုခိုးရုံမျှမကဘဲ စာရေးဆရာသည် ၎င်းတို့ကို သိမ်မွေ့စွာ ပြောင်းပြန်လှန်ထားသည်။",
+      "scrambledWords": [
+        "subverts them",
+        "the author subtly",
+        "Rather than merely",
+        "imitating classical tropes,",
+        "from within."
+      ],
+      "correctOrder": [
+        "Rather than merely",
+        "imitating classical tropes,",
+        "the author subtly",
+        "subverts them",
+        "from within."
+      ],
+      "feedbackEn": "Elegant C1 criticism! 'Rather than merely + V-ing' moves smoothly from surface expectation to critical insight.",
+      "feedbackMm": "C1 စာပေဝေဖန်ရေးဟန် အလွန်လှပပါသည်။ 'Rather than merely + V-ing' ဖြင့် အပေါ်ယံအမြင်မှ နက်နဲသော သုံးသပ်ချက်သို့ ချောမွေ့စွာ ကူးပြောင်းထားသည်။"
+    },
+    {
+      "id": "c1-u10-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Complete",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "ambiguity / allegory / nuance",
+          "mm": "အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှု / ပုံဆောင်ဝတ္ထု / သိမ်မွေ့သောကွဲပြားချက်"
+        },
+        {
+          "en": "subvert / canon / juxtapose",
+          "mm": "ပုံစံခွက်ကို ပြောင်းပြန်လှန်သည် / ဂန္ထဝင်စံပြုစာပေစာရင်း / ယှဉ်တွဲဖော်ပြသည်"
+        },
+        {
+          "en": "It is precisely [X] that [V]",
+          "mm": "...သည်သာလျှင် အတိအကျ..."
+        },
+        {
+          "en": "However [Adj] [S] may [V], …",
+          "mm": "မည်မျှပင်...ဖြစ်စေကာမူ..."
+        },
+        {
+          "en": "Rather than merely [V-ing], [S + V]",
+          "mm": "...ရုံမျှမကဘဲ / ...မည့်အစား..."
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-speaker Yangon Literary & Film Salon debating a realist novel adaptation and literary translation at 1.05x.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဝတ္ထုမှရုပ်ရှင်အဖြစ် ပြန်လည်ဖန်တီးမှုနှင့် စာပေဘာသာပြန်ခြင်းအကြောင်း ဆွေးနွေးနေသည့် ရန်ကုန်စာပေနှင့် ရုပ်ရှင်ဝေဖန်ရေးဝိုင်းကို နားထောင်ကြည့်ပါမည်။"
+    }
+  ]
+}

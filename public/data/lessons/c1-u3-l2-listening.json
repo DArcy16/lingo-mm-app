@@ -1,0 +1,210 @@
+{
+  "lessonId": "c1-u3-l2",
+  "unitId": "c1-u3",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Inside the Crisis War Room",
+  "titleMm": "အရေးပေါ်အကျပ်အတည်း စီမံခန့်ခွဲမှုအစည်းအဝေး",
+  "xpReward": 25,
+  "nextLessonId": "c1-u3-l3",
+  "slides": [
+    {
+      "id": "c1-u3-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening Under Crisis Pressure",
+      "titleMm": "အကျပ်အတည်းဖိအားအောက်မှ ဆွေးနွေးခန်း နားထောင်ခြင်း",
+      "scenarioEn": "Listen to Daw May Zin (CCO), U Thura (CEO), and Ko Htet Lin (Head of Engineering) coordinating an urgent public response after a three-hour wallet outage.",
+      "scenarioMm": "သုံးနာရီကြာ ဝန်ဆောင်မှုပြတ်တောက်မှုအပြီး အရေးပေါ်လူထုထုတ်ပြန်ချက် ပြင်ဆင်နေသည့် ဒေါ်မေဇင် (CCO)၊ ဦးသူရ (CEO) နှင့် ကိုထက်လင်း (အင်ဂျင်နီယာမှူး) တို့၏ အစည်းအဝေးကို နားထောင်ပါ။",
+      "goalEn": "Distinguish rumor from verified technical fact and capture exact remediation commitments at 1.05x speed.",
+      "goalMm": "1.05x အမြန်နှုန်းတွင် ကောလာဟလနှင့် အတည်ပြုပြီးအချက်အလက်ကို ခွဲခြားပြီး တိကျသောပြုပြင်ရေးကတိကဝတ်များကို ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u3-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Track the Facts & Remedies",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - အချက်အလက်နှင့် ဖြေရှင်းချက်များကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Focus on what actually caused the outage, what U Thura offers customers, and Daw May Zin's Friday deadline.",
+      "contextHintMm": "ပြတ်တောက်မှု၏ တကယ့်အကြောင်းရင်း၊ ဦးသူရပေးမည့် ကုစားမှုနှင့် ဒေါ်မေဇင်၏ သောကြာနေ့သတ်မှတ်ချက်ကို ဖမ်းယူပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw May Zin",
+          "gender": "female",
+          "en": "The social media backlash is escalating fast. Rumors are circulating that customer wallet balances vanished during the three-hour outage. Our first statement cannot sound evasive.",
+          "mm": "လူမှုကွန်ရက်က ကန့်ကွက်တုံ့ပြန်မှုတွေ အရမ်းမြန်မြန်ဆန်ဆန် ကြီးထွားလာနေတယ်။ သုံးနာရီကြာ ဝန်ဆောင်မှုပြတ်တောက်ချိန်မှာ ဖောက်သည်တွေရဲ့ ပိုက်ဆံအိတ်လက်ကျန်ငွေတွေ ပျောက်သွားတယ်ဆိုတဲ့ ကောလာဟလတွေ ပျံ့နေတယ်။ ကျွန်မတို့ရဲ့ ပထမဆုံးထုတ်ပြန်ချက်က ရှောင်လွှဲတဲ့ပုံစံ လုံးဝမဖြစ်သင့်ဘူး။"
+        },
+        {
+          "speaker": "Ko Htet Lin",
+          "gender": "male",
+          "en": "Let me give you the exact technical facts so we can address that allegation directly: at no point were customer funds exposed or altered. A database routing fault froze display balances, and we have already rectified it.",
+          "mm": "အဲဒီစွပ်စွဲချက်ကို တိုက်ရိုက်ရှင်းလင်းနိုင်အောင် တိကျတဲ့နည်းပညာအချက်အလက် ပေးပါ့မယ်—မည်သည့်အချိန်တွင်မျှ ဖောက်သည်ငွေကြေးတွေ ထိခိုက်ပျောက်ဆုံးခြင်းမရှိခဲ့ပါဘူး။ ဒေတာဘေ့စ်လမ်းကြောင်းချို့ယွင်းမှုကြောင့် မျက်နှာပြင်ပေါ်ကလက်ကျန်ငွေ ရပ်တန့်သွားတာဖြစ်ပြီး အခုပြန်လည်ပြုပြင်ပြီးပါပြီ။"
+        },
+        {
+          "speaker": "U Thura",
+          "gender": "male",
+          "en": "Good. What matters most at this juncture is issuing an unequivocal apology for the disruption and waiving transfer fees for forty-eight hours. Any delay would carry far worse reputational repercussions.",
+          "mm": "ကောင်းပါတယ်။ အခုအချိန်မှာ အရေးကြီးဆုံးက ဝန်ဆောင်မှုပြတ်တောက်မှုအတွက် ပြတ်သားရှင်းလင်းစွာတောင်းပန်ပြီး ၄၈ နာရီအတွင်း ငွေလွှဲခတွေ ကင်းလွတ်ခွင့်ပေးဖို့ပါပဲ။ နှောင့်နှေးနေရင် ဂုဏ်သိက္ခာပိုင်းမှာ ပိုဆိုးတဲ့နောက်ဆက်တွဲဆိုးကျိုးတွေ ဖြစ်လာနိုင်တယ်။"
+        },
+        {
+          "speaker": "Daw May Zin",
+          "gender": "female",
+          "en": "Agreed. Only by publishing a full technical post-mortem by Friday can we truly rebuild credibility. I'll release the holding statement within fifteen minutes.",
+          "mm": "သဘောတူပါတယ်။ သောကြာနေ့နောက်ဆုံးထားပြီး နည်းပညာပိုင်းသုံးသပ်ချက်အပြည့်အစုံ ထုတ်ပြန်မှသာ ယုံကြည်စိတ်ချရမှုကို တကယ်ပြန်လည်တည်ဆောက်နိုင်ပါမယ်။ ၁၅ မိနစ်အတွင်း ကနဦးထုတ်ပြန်ချက် တင်လိုက်ပါ့မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Crisis Inversion & Cleft Focus",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - အကျပ်အတည်းသဒ္ဒါပုံစံများ",
+      "speechRate": 1.05,
+      "contextHintEn": "Notice 'at no point were…', 'What matters most at this juncture is…', and 'Only by publishing… can we…'.",
+      "contextHintMm": "'at no point were…' ၊ 'What matters most at this juncture is…' နှင့် 'Only by publishing… can we…' သုံးသွားပုံကို လေ့လာပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw May Zin",
+          "gender": "female",
+          "en": "The social media backlash is escalating fast. Rumors are circulating that customer wallet balances vanished during the three-hour outage. Our first statement cannot sound evasive.",
+          "mm": "လူမှုကွန်ရက်က ကန့်ကွက်တုံ့ပြန်မှုတွေ အရမ်းမြန်မြန်ဆန်ဆန် ကြီးထွားလာနေတယ်။ သုံးနာရီကြာ ဝန်ဆောင်မှုပြတ်တောက်ချိန်မှာ ဖောက်သည်တွေရဲ့ ပိုက်ဆံအိတ်လက်ကျန်ငွေတွေ ပျောက်သွားတယ်ဆိုတဲ့ ကောလာဟလတွေ ပျံ့နေတယ်။ ကျွန်မတို့ရဲ့ ပထမဆုံးထုတ်ပြန်ချက်က ရှောင်လွှဲတဲ့ပုံစံ လုံးဝမဖြစ်သင့်ဘူး။"
+        },
+        {
+          "speaker": "Ko Htet Lin",
+          "gender": "male",
+          "en": "Let me give you the exact technical facts so we can address that allegation directly: at no point were customer funds exposed or altered. A database routing fault froze display balances, and we have already rectified it.",
+          "mm": "အဲဒီစွပ်စွဲချက်ကို တိုက်ရိုက်ရှင်းလင်းနိုင်အောင် တိကျတဲ့နည်းပညာအချက်အလက် ပေးပါ့မယ်—မည်သည့်အချိန်တွင်မျှ ဖောက်သည်ငွေကြေးတွေ ထိခိုက်ပျောက်ဆုံးခြင်းမရှိခဲ့ပါဘူး။ ဒေတာဘေ့စ်လမ်းကြောင်းချို့ယွင်းမှုကြောင့် မျက်နှာပြင်ပေါ်ကလက်ကျန်ငွေ ရပ်တန့်သွားတာဖြစ်ပြီး အခုပြန်လည်ပြုပြင်ပြီးပါပြီ။"
+        },
+        {
+          "speaker": "U Thura",
+          "gender": "male",
+          "en": "Good. What matters most at this juncture is issuing an unequivocal apology for the disruption and waiving transfer fees for forty-eight hours. Any delay would carry far worse reputational repercussions.",
+          "mm": "ကောင်းပါတယ်။ အခုအချိန်မှာ အရေးကြီးဆုံးက ဝန်ဆောင်မှုပြတ်တောက်မှုအတွက် ပြတ်သားရှင်းလင်းစွာတောင်းပန်ပြီး ၄၈ နာရီအတွင်း ငွေလွှဲခတွေ ကင်းလွတ်ခွင့်ပေးဖို့ပါပဲ။ နှောင့်နှေးနေရင် ဂုဏ်သိက္ခာပိုင်းမှာ ပိုဆိုးတဲ့နောက်ဆက်တွဲဆိုးကျိုးတွေ ဖြစ်လာနိုင်တယ်။"
+        },
+        {
+          "speaker": "Daw May Zin",
+          "gender": "female",
+          "en": "Agreed. Only by publishing a full technical post-mortem by Friday can we truly rebuild credibility. I'll release the holding statement within fifteen minutes.",
+          "mm": "သဘောတူပါတယ်။ သောကြာနေ့နောက်ဆုံးထားပြီး နည်းပညာပိုင်းသုံးသပ်ချက်အပြည့်အစုံ ထုတ်ပြန်မှသာ ယုံကြည်စိတ်ချရမှုကို တကယ်ပြန်လည်တည်ဆောက်နိုင်ပါမယ်။ ၁၅ မိနစ်အတွင်း ကနဦးထုတ်ပြန်ချက် တင်လိုက်ပါ့မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Stressing High-Register Crisis Vocabulary",
+      "titleMm": "အဆင့်မြင့် အကျပ်အတည်းဝေါဟာရ ဖိသံစည်းမျဉ်းများ",
+      "focusSound": "Stress in 'repercussion', 'allegation', & 'unequivocal'",
+      "tipEn": "Words ending in '-tion' / '-sion' ALWAYS stress the syllable immediately before the ending: re-per-CUS-sion, al-le-GA-tion. In 'unequivocal', stress the third syllable (un-e-QUIV-o-cal).",
+      "tipMm": "'-tion' / '-sion' ဆုံးစကားလုံးတိုင်း ၎င်းရှေ့ဝဏ္ဏကို ဖိထွက်ရသည် (re-per-CUS-sion ၊ al-le-GA-tion)။ 'unequivocal' တွင် တတိယဝဏ္ဏ (-QUIV-) ကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "repercussion",
+          "ipa": "/ˌriː.pəˈkʌʃ.ən/",
+          "mmGuide": "ရီ-ပ-ကပ်-ရှင်"
+        },
+        {
+          "word": "allegation",
+          "ipa": "/ˌæl.əˈɡeɪ.ʃən/",
+          "mmGuide": "အယ်-လ-ဂေး-ရှင်"
+        },
+        {
+          "word": "unequivocal",
+          "ipa": "/ˌʌn.ɪˈkwɪv.ə.kəl/",
+          "mmGuide": "အန်-အီ-ကွစ်ဗ်-ဗ-ကယ်လ်"
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Technical Root Cause",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - နည်းပညာအကြောင်းရင်း",
+      "promptEn": "What actually caused customer balances to appear frozen during the outage?",
+      "promptMm": "ဝန်ဆောင်မှုပြတ်တောက်ချိန်တွင် ဖောက်သည်လက်ကျန်ငွေများ ရပ်တန့်နေရခြင်း၏ တကယ့်အကြောင်းရင်းမှာ အဘယ်နည်း။",
+      "audioText": "At no point were customer funds exposed or altered. A database routing fault froze display balances, and we have already rectified it.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Hackers stole money from customer wallets.",
+          "textMm": "ဟက်ကာများက ဖောက်သည်ပိုက်ဆံအိတ်များမှ ငွေခိုးယူသွားသောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "A database routing fault temporarily froze display balances.",
+          "textMm": "ဒေတာဘေ့စ်လမ်းကြောင်းချို့ယွင်းမှုကြောင့် မျက်နှာပြင်လက်ကျန်ငွေ ခေတ္တရပ်တန့်သွားခြင်းဖြစ်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The finance team manually locked all accounts.",
+          "textMm": "ဘဏ္ဍာရေးအဖွဲ့က အကောင့်အားလုံးကို ကိုယ်တိုင်ပိတ်ထားသောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "The engineering team deleted historical transaction logs.",
+          "textMm": "အင်ဂျင်နီယာအဖွဲ့က ငွေလွှဲမှတ်တမ်းဟောင်းများကို ဖျက်မိသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Ko Htet Lin confirms funds were never exposed or altered—a database routing fault froze display balances.",
+      "feedbackMm": "မှန်ပါတယ်။ ငွေကြေးများ ထိခိုက်ပျောက်ဆုံးခြင်းမရှိဘဲ ဒေတာဘေ့စ်လမ်းကြောင်းချို့ယွင်းမှုကြောင့် မျက်နှာပြင်လက်ကျန်ငွေ ရပ်တန့်သွားခြင်းသာဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u3-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check: CEO's Strategy",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - CEO ၏ ဗျူဟာ",
+      "promptEn": "Listen to U Thura and decide if the statement is True or False.",
+      "promptMm": "ဦးသူရ၏ စကားကို နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "What matters most at this juncture is issuing an unequivocal apology for the disruption and waiving transfer fees for forty-eight hours. Any delay would carry far worse reputational repercussions.",
+      "statementEn": "U Thura wants to wait until next week before apologizing so the backlash dies down on its own.",
+      "statementMm": "ဦးသူရက လူထုကန့်ကွက်မှု အလိုအလျောက်ငြိမ်သွားစေရန် နောက်အပတ်အထိ စောင့်ပြီးမှ တောင်းပန်လိုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He insists on an immediate, unequivocal apology plus a 48-hour fee waiver, warning that delay carries worse repercussions.",
+      "feedbackMm": "မှားပါတယ်။ နှောင့်နှေးနေပါက ပိုဆိုးသောနောက်ဆက်တွဲဆိုးကျိုးများ ဖြစ်လာနိုင်သဖြင့် ချက်ချင်းပြတ်သားစွာတောင်းပန်ပြီး ၄၈ နာရီ ငွေလွှဲခကင်းလွတ်ခွင့်ပေးရန် ဆုံးဖြတ်ထားသည်။"
+    },
+    {
+      "id": "c1-u3-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Detail: Rebuilding Trust",
+      "titleMm": "နားထောင်မှုအသေးစိတ် - ယုံကြည်မှုပြန်လည်တည်ဆောက်ခြင်း",
+      "promptEn": "Listen to Daw May Zin and type the exact noun she says they must rebuild.",
+      "promptMm": "ဒေါ်မေဇင်၏ စကားကို နားထောင်ပြီး ပြန်လည်တည်ဆောက်ရမည့်အရာအတွက် သုံးသွားသည့်နာမ်ကို ရိုက်ထည့်ပါ။",
+      "audioText": "Only by publishing a full technical post-mortem by Friday can we truly rebuild credibility.",
+      "mode": "type",
+      "sentenceParts": [
+        "Publishing a full technical post-mortem is essential to rebuild ",
+        "."
+      ],
+      "correctAnswers": [
+        "credibility"
+      ],
+      "hintMm": "ယုံကြည်စိတ်ချရမှု (c... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'Rebuild credibility' is the central goal of effective crisis communication.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "At no point were customer funds exposed or altered.",
+          "mm": "မည်သည့်အချိန်တွင်မျှ ဖောက်သည်ငွေကြေးများ ထိခိုက်ပျောက်ဆုံးခြင်း မရှိခဲ့ပါ"
+        },
+        {
+          "en": "What matters most at this juncture is...",
+          "mm": "ဤအချိန်ကာလတွင် အရေးကြီးဆုံးမှာ ..."
+        },
+        {
+          "en": "Only by publishing a full post-mortem can we rebuild credibility.",
+          "mm": "သုံးသပ်ချက်အပြည့်အစုံ ထုတ်ပြန်မှသာ ယုံကြည်စိတ်ချရမှု ပြန်လည်တည်ဆောက်နိုင်ပါမည်"
+        }
+      ],
+      "closingNoteEn": "Next, face tough media and boardroom questions calmly in Lesson 3.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ တွင် ခက်ခဲသော သတင်းထောက်မေးခွန်းများနှင့် ဘုတ်အဖွဲ့မေးခွန်းများကို တည်ငြိမ်စွာဖြေကြားလေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

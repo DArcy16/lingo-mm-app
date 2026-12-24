@@ -1,0 +1,205 @@
+{
+  "lessonId": "a1-u9-l1",
+  "unitId": "a1-u9",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Hobbies & Free Time: Foundation & Core Vocab",
+  "titleMm": "ဝါသနာနှင့် အားလပ်ချိန် — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u9-l2",
+  "slides": [
+    {
+      "id": "a1-u9-l1-s1",
+      "type": "intro",
+      "titleEn": "What Do You Do for Fun?",
+      "titleMm": "အားလပ်ချိန်မှာ ဘာလုပ်ရတာ ကြိုက်လဲ?",
+      "scenarioEn": "Talking about hobbies is the easiest way to make new friends in English. Let's learn everyday hobby words and how to say what you enjoy.",
+      "scenarioMm": "ဝါသနာအကြောင်း ပြောဆိုတာဟာ သူငယ်ချင်းအသစ်တွေနဲ့ ရင်းနှီးဖို့ အလွယ်ကူဆုံးနည်းလမ်းပါ။ နေ့စဉ်သုံး ဝါသနာဝေါဟာရတွေနဲ့ ကိုယ်နှစ်သက်တာကို ဘယ်လိုပြောမလဲ လေ့လာကြရအောင်။",
+      "goalEn": "Name common hobbies and use 'like / love + Verb-ing' accurately.",
+      "goalMm": "အသုံးများတဲ့ ဝါသနာအမည်တွေကို ပြောတတ်ပြီး 'like / love + Verb-ing' ကို မှန်ကန်စွာ သုံးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "hobby", "mm": "ဝါသနာ", "phonetic": "ဟော့ဘီ" },
+        { "word": "listen to music", "mm": "သီချင်းနားထောင်သည်", "phonetic": "လစ်စင် တူ မြူးဇစ်" },
+        { "word": "play football", "mm": "ဘောလုံးကန်သည်", "phonetic": "ပလေး ဖွတ်ဘောလ်" },
+        { "word": "weekend", "mm": "စနေ၊ တနင်္ဂနွေ ပိတ်ရက်", "phonetic": "ဝိခ်အန့်ဒ်" }
+      ]
+    },
+    {
+      "id": "a1-u9-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Hobbies & Free Time",
+      "titleMm": "အဓိက ဝါသနာနှင့် အားလပ်ချိန် ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "hobby",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈhɒb.i/",
+          "mm": "ဝါသနာ",
+          "exampleEn": "My favorite hobby is drawing.",
+          "exampleMm": "ကျွန်တော့်အကြိုက်ဆုံး ဝါသနာက ပုံဆွဲတာပါ။"
+        },
+        {
+          "id": "v2",
+          "word": "read books",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/riːd bʊks/",
+          "mm": "စာအုပ်ဖတ်သည်",
+          "exampleEn": "I like reading books before bed.",
+          "exampleMm": "ကျွန်တော် အိပ်ရာမဝင်ခင် စာအုပ်ဖတ်ရတာ ကြိုက်တယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "listen to music",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/ˈlɪs.ən tuː ˈmjuː.zɪk/",
+          "mm": "သီချင်းနားထောင်သည်",
+          "exampleEn": "She listens to music on the bus.",
+          "exampleMm": "သူမက ဘတ်စ်ကားပေါ်မှာ သီချင်းနားထောင်တယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "play football",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/pleɪ ˈfʊt.bɔːl/",
+          "mm": "ဘောလုံးကန်သည်",
+          "exampleEn": "We play football every Saturday.",
+          "exampleMm": "ကျွန်တော်တို့ စနေနေ့တိုင်း ဘောလုံးကန်ကြတယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "cook",
+          "partOfSpeech": "verb",
+          "phonetic": "/kʊk/",
+          "mm": "ချက်ပြုတ်သည်",
+          "exampleEn": "He loves cooking noodle soup.",
+          "exampleMm": "သူက ခေါက်ဆွဲပြုတ်ချက်ရတာ အရမ်းကြိုက်တယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "draw",
+          "partOfSpeech": "verb",
+          "phonetic": "/drɔː/",
+          "mm": "ပုံဆွဲသည်",
+          "exampleEn": "My sister likes drawing flowers.",
+          "exampleMm": "ကျွန်တော့်ညီမက ပန်းပုံဆွဲရတာ ကြိုက်တယ်။"
+        },
+        {
+          "id": "v7",
+          "word": "watch movies",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/wɒtʃ ˈmuː.viz/",
+          "mm": "ရုပ်ရှင်ကြည့်သည်",
+          "exampleEn": "They like watching movies at home.",
+          "exampleMm": "သူတို့က အိမ်မှာ ရုပ်ရှင်ကြည့်ရတာ ကြိုက်ကြတယ်။"
+        },
+        {
+          "id": "v8",
+          "word": "weekend",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˌwiːkˈend/",
+          "mm": "စနေ၊ တနင်္ဂနွေ ပိတ်ရက်",
+          "exampleEn": "I relax with my family on the weekend.",
+          "exampleMm": "ပိတ်ရက်မှာ မိသားစုနဲ့ အတူအနားယူတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u9-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Using 'like / love + Verb-ing'",
+      "titleMm": "'like / love + Verb-ing' သုံးနည်း",
+      "ruleTitleEn": "Expressing What You Enjoy Doing",
+      "ruleTitleMm": "ကိုယ်နှစ်သက်တဲ့ အလုပ်ကို ပြောပြခြင်း",
+      "explanationEn": "After 'like', 'love', or 'enjoy', add '-ing' to the action verb. Remember to add '-s' for He/She (likes / loves).",
+      "explanationMm": "'like'၊ 'love' နဲ့ 'enjoy' တို့နောက်မှာ လုပ်ဆောင်ချက်ကြိယာ (Verb) လိုက်ရင် '-ing' ထည့်ပေးရပါတယ်။ 'He / She' နဲ့တွဲရင်တော့ 'likes / loves' လို့ '-s' ထည့်ဖို့ မမေ့ပါနဲ့။",
+      "formula": "Subject + like(s) / love(s) + Verb-ing",
+      "examples": [
+        {
+          "en": "I like listening to music.",
+          "mm": "ကျွန်တော် သီချင်းနားထောင်ရတာ ကြိုက်တယ်။",
+          "highlight": "like listening"
+        },
+        {
+          "en": "She loves cooking on weekends.",
+          "mm": "သူမက ပိတ်ရက်တွေမှာ ဟင်းချက်ရတာ အရမ်းကြိုက်တယ်။",
+          "highlight": "loves cooking"
+        },
+        {
+          "en": "We don't like waking up early.",
+          "mm": "ကျွန်တော်တို့ မနက်အစောကြီးထရတာ မကြိုက်ဘူး။",
+          "highlight": "don't like waking"
+        }
+      ]
+    },
+    {
+      "id": "a1-u9-l1-s4",
+      "type": "match_pairs",
+      "titleEn": "Match the Hobbies",
+      "titleMm": "ဝါသနာများကို တွဲပါ",
+      "promptEn": "Match each English hobby phrase to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဝါသနာစကားစုတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "read books", "rightText": "စာအုပ်ဖတ်သည်", "audioText": "read books" },
+        { "id": "p2", "leftText": "listen to music", "rightText": "သီချင်းနားထောင်သည်", "audioText": "listen to music" },
+        { "id": "p3", "leftText": "play football", "rightText": "ဘောလုံးကန်သည်", "audioText": "play football" },
+        { "id": "p4", "leftText": "draw", "rightText": "ပုံဆွဲသည်", "audioText": "draw" },
+        { "id": "p5", "leftText": "watch movies", "rightText": "ရုပ်ရှင်ကြည့်သည်", "audioText": "watch movies" }
+      ],
+      "feedbackEn": "Awesome! You matched all five everyday hobbies.",
+      "feedbackMm": "အရမ်းကောင်းတယ်! နေ့စဉ်သုံး ဝါသနာ ၅ ခုလုံးကို မှန်အောင်တွဲနိုင်ခဲ့တယ်။",
+      "srsSeed": {
+        "term": "listen to music",
+        "meaningMm": "သီချင်းနားထောင်သည်",
+        "exampleEn": "I like listening to music in the evening."
+      }
+    },
+    {
+      "id": "a1-u9-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Add the '-ing' Form",
+      "titleMm": "'-ing' ပုံစံကို ရွေးဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb form after 'like'.",
+      "promptMm": "'like' နောက်မှာ မှန်ကန်တဲ့ ကြိယာပုံစံကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["I like ", " to music in the evening."],
+      "correctAnswers": ["listening"],
+      "wordBank": ["listening", "listen", "listened"],
+      "hintMm": "'like' နောက်မှာ Verb ကို '-ing' ထည့်ပေးရပါတယ်။",
+      "feedbackEn": "Spot on! After 'like', use the '-ing' form: 'like listening'.",
+      "feedbackMm": "မှန်ပါတယ်! 'like' နောက်မှာ '-ing' ပုံစံဖြစ်တဲ့ 'listening' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "like listening",
+        "meaningMm": "နားထောင်ရတာ ကြိုက်တယ်",
+        "exampleEn": "I like listening to music in the evening."
+      }
+    },
+    {
+      "id": "a1-u9-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build the Sentence",
+      "titleMm": "ဝါကျစီကြည့်ရအောင်",
+      "promptEn": "Tap the tiles in order to make a natural English sentence.",
+      "promptMm": "စကားလုံးတွေကို အစီအစဉ်မှန်အောင် နှိပ်ပြီး ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "သူမက ပိတ်ရက်တွေမှာ ဟင်းချက်ရတာ အရမ်းကြိုက်တယ်။",
+      "scrambledWords": ["on weekends.", "cooking", "She", "loves"],
+      "correctOrder": ["She", "loves", "cooking", "on weekends."],
+      "feedbackEn": "Great! Subject ('She') + 'loves' + 'cooking' + time ('on weekends.').",
+      "feedbackMm": "တော်လိုက်တာ! ကတ္တား ('She') + 'loves' + 'cooking' + အချိန် ('on weekends.') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u9-l1-s7",
+      "type": "recap",
+      "titleEn": "Lesson 1 Cheat Sheet",
+      "titleMm": "သင်ခန်းစာ (၁) အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "read books / listen to music / watch movies", "mm": "စာအုပ်ဖတ် / သီချင်းနားထောင် / ရုပ်ရှင်ကြည့်" },
+        { "en": "play football / cook / draw", "mm": "ဘောလုံးကန် / ဟင်းချက် / ပုံဆွဲ" },
+        { "en": "I like + Verb-ing", "mm": "ကျွန်တော် ...ရတာ ကြိုက်တယ်" },
+        { "en": "She loves + Verb-ing", "mm": "သူမက ...ရတာ အရမ်းကြိုက်တယ်" }
+      ],
+      "closingNoteEn": "Next, listen to three friends chatting about their weekend plans at a café!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ကော်ဖီဆိုင်မှာ သူငယ်ချင်းသုံးယောက် ပိတ်ရက်အစီအစဉ်အကြောင်း ပြောနေတာကို နားထောင်ကြမယ်!"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "lessonId": "b2-u5-l3",
+  "unitId": "b2-u5",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Advocating Practical Green Solutions",
+  "titleMm": "လက်တွေ့ကျသော သဘာဝပတ်ဝန်းကျင်ဖြေရှင်းနည်းများ ဆွေးနွေးတင်ပြခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u5-l4",
+  "slides": [
+    {
+      "id": "b2-u5-l3-s1",
+      "type": "intro",
+      "titleEn": "Turning Climate Concerns into Practical Proposals",
+      "titleMm": "ရာသီဥတုစိုးရိမ်မှုများကို လက်တွေ့ကျသော အဆိုပြုချက်များအဖြစ် ပြောဆိုခြင်း",
+      "scenarioEn": "In community forums, workplace ESG meetings, or IELTS-style discussions, strong B2 speakers move past vague complaints ('The weather is too hot!') to structured causes and feasible green steps.",
+      "scenarioMm": "ရပ်ရွာဆွေးနွေးပွဲတွေ၊ လုပ်ငန်းခွင် ESG အစည်းအဝေးတွေနဲ့ IELTS စကားပြောစာမေးပွဲတွေမှာ 'ရာသီဥတုအရမ်းပူတယ်' လို့ ညည်းတွားရုံသက်သက်မဟုတ်ဘဲ အကြောင်းရင်းနဲ့ လက်တွေ့ဖြေရှင်းနည်းကို စနစ်တကျပြောဆိုတတ်ဖို့ လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Practice urgent-action phrasing, 1.0x shadowing, and two realistic urban-sustainability roleplays.",
+      "goalMm": "အရေးတကြီးတိုက်တွန်းပြောဆိုပုံ၊ 1.0x အသံတုလေ့ကျင့်ခန်းနှင့် မြို့ပြရေရှည်တည်တံ့ရေး Roleplay (၂) ခုကို လေ့ကျင့်ရန်။"
+    },
+    {
+      "id": "b2-u5-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "The Urgent Policy Model",
+      "titleMm": "အရေးတကြီးမူဝါဒ တိုက်တွန်းပုံ စံပြဝါကျ",
+      "targetPhrase": "It is high time cities invested in shaded walkways and reliable public transit.",
+      "syllables": [
+        "It is HIGH time",
+        "CIT-ies in-VES-ted",
+        "in SHA-ded WALK-ways",
+        "and re-LI-a-ble",
+        "PUB-lic TRAN-sit."
+      ],
+      "mmPhonetic": "အစ် အစ်စ် ဟိုင်း တိုင်းမ် စစ်-တီးစ် အင်-ဗက်စ်-တက်ဒ် အင် ရှေး-ဒက်ဒ် ဝေါ့ခ်-ဝေးစ် အန် ရီ-လိုင်း-ယ-ဘယ်လ် ပပ်ဘ်-လစ်ခ် ထရန်-ဇစ်တ်။",
+      "meaningMm": "မြို့ကြီးတွေအနေနဲ့ အရိပ်ရလူသွားလမ်းတွေနဲ့ စိတ်ချရတဲ့ အများပြည်သူသယ်ယူပို့ဆောင်ရေးမှာ ရင်းနှီးမြှုပ်နှံသင့်ချိန် တန်နေပါပြီ။",
+      "usageTipMm": "'HIGH time' ကို ခပ်ပြတ်ပြတ်အလေးပေးထွက်ဆိုပြီး 'invested' (Past Simple) ကို ရှင်းရှင်းလင်းလင်းထွက်ပါ။"
+    },
+    {
+      "id": "b2-u5-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Linking Root Cause to Solution",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — အကြောင်းရင်းနှင့် ဖြေရှင်းနည်း ချိတ်ဆက်ပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.0x speed, giving clear stress to 'stems from' and 'mitigate'.",
+      "promptMm": "'stems from' နှင့် 'mitigate' ကို ရှင်းလင်းစွာဖိထွက်ပြီး 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Since downtown heat largely stems from dense concrete, expanding street trees is the fastest way to mitigate it.",
+      "mmPhonetic": "ဆင့်စ် ဒေါင်းန်-တောင်းန် ဟိ(တ်) လာ့ဂျ်-လီ စတမ်စ် ဖရွမ် ဒန့်စ် ကွန်-ကရိ(တ်)၊ အစ်ခ်စ်-ပန်-ဒင်း စထရိ(တ်) ထရီးစ် အစ်စ် ဒီ ဖတ်စ်-တက်စ်တ် ဝေး တူ မစ်-တီ-ဂိတ် အစ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u5-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Expressing Constructive Policy Regret",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — အပြုသဘောဆောင်သော ပြန်လည်သုံးသပ်ချက် ပြောဆိုခြင်း",
+      "promptEn": "Link 'ought to have' smoothly (/ˈɔːt tə əv/) without pausing between words.",
+      "promptMm": "'ought to have' ကို စကားလုံးတစ်လုံးချင်း မပြတ်ဘဲ ချောမွေ့စွာ တွဲဖက်လိုက်ဆိုပါ။",
+      "targetText": "We ought to have upgraded our drainage infrastructure earlier so low-lying streets would be more resilient today.",
+      "mmPhonetic": "ဝီ အော့တ် တူ ဟက်ဖ် အပ်-ဂရိတ်-ဒက်ဒ် အာဝါ ဒရိန်း-နစ်ဂျ် အင်း-ဖရ-စထရပ်ခ်-ချာ အား-လီ-ယာ ဆို လိုး-လိုင်း-ယင်း စထရိ(တ်)စ် ဝွတ်ဒ် ဘီ မော ရီ-ဇီးလ်-ယန့်တ် တူ-ဒေး။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u5-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Individual Habits vs. Systemic Infrastructure",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၁) — တစ်ဦးချင်းအလေ့အကျင့်နှင့် မြို့ပြအခြေခံအဆောက်အအုံ",
+      "partnerName": "Ko Naing",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Don't you think climate problems would disappear if individuals simply recycled plastic bottles and turned off lights?",
+      "partnerLineMm": "တစ်ဦးချင်းစီက ပလတ်စတစ်ဘူးတွေ ပြန်သုံးပြီး မီးတွေပိတ်ထားရုံနဲ့ ရာသီဥတုပြဿနာတွေ ပျောက်သွားမယ်မထင်ဘူးလား။",
+      "userPromptEn": "Acknowledge personal habits politely, then explain that lowering emissions also requires sustainable transit and green infrastructure.",
+      "userPromptMm": "တစ်ဦးချင်းအလေ့အကျင့်က အရေးပါကြောင်း အသိအမှတ်ပြုပြီး မီးခိုးငွေ့ထုတ်လွှတ်မှုလျှော့ချဖို့ ရေရှည်တည်တံ့တဲ့ သယ်ယူပို့ဆောင်ရေးနဲ့ အခြေခံအဆောက်အအုံလည်း လိုအပ်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "emissions",
+        "infrastructure",
+        "sustainable",
+        "transit"
+      ]
+    },
+    {
+      "id": "b2-u5-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Practical Green Step for an Office Building",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၂) — ရုံးအဆောက်အအုံအတွက် လက်တွေ့ကျသော အစိမ်းရောင်ခြေလှမ်း",
+      "partnerName": "Ma Yin",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our office wants to go greener this quarter, but we don't have the budget for a full solar roof yet. What's a realistic first step?",
+      "partnerLineMm": "ကျွန်မတို့ရုံးက ဒီသုံးလပတ်မှာ သဘာဝပတ်ဝန်းကျင်နဲ့ ပိုသဟဇာတဖြစ်အောင် လုပ်ချင်ပေမယ့် ဆိုလာခေါင်မိုးတပ်ဖို့ ဘတ်ဂျက်မလုံလောက်သေးဘူး။ လက်တွေ့ကျတဲ့ ပထမခြေလှမ်းက ဘာဖြစ်မလဲ။",
+      "userPromptEn": "Suggest auditing air-conditioning waste, switching to LED lighting, and shading west-facing windows to mitigate both heat and power bills.",
+      "userPromptMm": "အဲယားကွန်းစွမ်းအင်လေလွင့်မှုစစ်ဆေးခြင်း၊ LED မီးပြောင်းလဲခြင်းနှင့် အနောက်ဘက်ပြတင်းပေါက်များ အရိပ်ကာခြင်းဖြင့် အပူရော မီတာခပါ လျှော့ချနိုင်ကြောင်း အကြံပြုပါ။",
+      "expectedKeywords": [
+        "mitigate",
+        "sustainable",
+        "energy",
+        "costs"
+      ]
+    },
+    {
+      "id": "b2-u5-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Strongest B2 Policy Statement",
+      "titleMm": "အထိရောက်ဆုံး B2 မူဝါဒတင်ပြချက်ကို ရွေးပါ",
+      "promptEn": "Which spoken statement uses B2 grammar accurately to urge faster transit investment?",
+      "promptMm": "သယ်ယူပို့ဆောင်ရေးတွင် ပိုမိုမြန်ဆန်စွာ ရင်းနှီးမြှုပ်နှံရန် တိုက်တွန်းရာ၌ B2 သဒ္ဒါမှန်ကန်သော ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It is high time the city invests in reliable electric buses.",
+          "textMm": "It is high time the city invests in reliable electric buses."
+        },
+        {
+          "id": "b",
+          "textEn": "It is high time the city invested in reliable electric buses.",
+          "textMm": "မြို့တော်အနေနဲ့ စိတ်ချရတဲ့ လျှပ်စစ်ဘတ်စ်ကားတွေမှာ ရင်းနှီးမြှုပ်နှံသင့်ချိန် တန်နေပါပြီ။"
+        },
+        {
+          "id": "c",
+          "textEn": "It is high time the city will invest in reliable electric buses.",
+          "textMm": "It is high time the city will invest in reliable electric buses."
+        },
+        {
+          "id": "d",
+          "textEn": "It is high time for investing the city in electric buses.",
+          "textMm": "It is high time for investing the city in electric buses."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'It is high time + subject + Past Simple (invested)' is the exact B2/C1 rule.",
+      "feedbackMm": "မှန်ပါတယ်။ 'It is high time + subject' နောက်မှာ Past Simple (invested) ကိုသာ အမြဲသုံးရပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Urban Problems to B2 Solutions",
+      "titleMm": "မြို့ပြပြဿနာများနှင့် B2 ဖြေရှင်းနည်းများကို တွဲပါ",
+      "promptEn": "Pair each urban challenge with the matching sustainability measure.",
+      "promptMm": "မြို့ပြစိန်ခေါ်မှုတစ်ခုစီကို ကိုက်ညီသော ရေရှည်တည်တံ့ရေးဖြေရှင်းနည်းနှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Extreme street-level heat",
+          "right": "Tree-lined shaded walkways & reflective roofs"
+        },
+        {
+          "id": "p2",
+          "left": "Monsoon street flooding",
+          "right": "Upgraded drainage & permeable pavements"
+        },
+        {
+          "id": "p3",
+          "left": "Peak-hour traffic congestion",
+          "right": "Dedicated bus lanes & reliable public transit"
+        },
+        {
+          "id": "p4",
+          "left": "High building power bills",
+          "right": "Solar lighting & cooling energy audits"
+        }
+      ],
+      "feedbackEn": "All four paired cleanly! You can draw on these exact pairings in any sustainability discussion.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ ရေရှည်တည်တံ့ရေး ဆွေးနွေးပွဲတိုင်းမှာ ဒီအတွဲအဖက်တွေကို အသင့်သုံးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a Cause-and-Effect Spoken Argument",
+      "titleMm": "အကြောင်းအကျိုး ပြောဆိုချက် တည်ဆောက်ပါ",
+      "promptEn": "Order the chunks to explain how dedicated bus lanes improve city air.",
+      "promptMm": "သီးသန့်ဘတ်စ်ကားလမ်းကြောင်းများက မြို့တွင်းလေထုကို မည်သို့ကောင်းမွန်စေကြောင်း ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "သီးသန့်ဘတ်စ်ကားလမ်းကြောင်းများသည် လမ်းပေါ်တွင် ကိုယ်ပိုင်ကားနည်းပါးစေပြီး မီးခိုးငွေ့ထုတ်လွှတ်မှုကို သိသိသာသာ လျော့ကျစေပါသည်။",
+      "scrambledWords": [
+        "in fewer private cars",
+        "Dedicated bus lanes",
+        "and lower emissions.",
+        "directly result"
+      ],
+      "correctOrder": [
+        "Dedicated bus lanes",
+        "directly result",
+        "in fewer private cars",
+        "and lower emissions."
+      ],
+      "feedbackEn": "Crisp delivery! 'Directly result in…' expresses a strong, measurable policy outcome.",
+      "feedbackMm": "ရှင်းလင်းထိရောက်ပါတယ်။ 'directly result in…' က တိုက်ရိုက်အကျိုးသက်ရောက်မှုကို ထင်ရှားစေပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "It is high time cities invested in…",
+          "mm": "မြို့ကြီးတွေ …မှာ ရင်းနှီးမြှုပ်နှံသင့်ချိန် တန်နေပါပြီ"
+        },
+        {
+          "en": "We ought to have upgraded… earlier",
+          "mm": "စောစောကတည်းက …ကို အဆင့်မြှင့်ခဲ့သင့်တာ"
+        },
+        {
+          "en": "directly result in lower emissions",
+          "mm": "မီးခိုးငွေ့ထုတ်လွှတ်မှုကို တိုက်ရိုက်လျော့ကျစေသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read an urban-policy feature on how green infrastructure pays for itself over time.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ စိမ်းလန်းအခြေခံအဆောက်အအုံတွေက ရေရှည်မှာ ဘယ်လိုကုန်ကျစရိတ်ပြန်ကာမိစေလဲဆိုတဲ့ ဆောင်းပါးကို ဖတ်ရှုကြပါမယ်။"
+    }
+  ]
+}

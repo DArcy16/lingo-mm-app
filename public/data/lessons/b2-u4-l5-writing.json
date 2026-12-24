@@ -1,0 +1,158 @@
+{
+  "lessonId": "b2-u4-l5",
+  "unitId": "b2-u4",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Writing a Balanced Tech Policy Recommendation",
+  "titleMm": "မျှတသော နည်းပညာမူဝါဒ အကြံပြုချက် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u4-l6",
+  "slides": [
+    {
+      "id": "b2-u4-l5-s1",
+      "type": "intro",
+      "titleEn": "Drafting an Executive Tech Recommendation",
+      "titleMm": "လုပ်ငန်းခွင် နည်းပညာမူဝါဒ အကြံပြုချက် ရေးသားခြင်း",
+      "scenarioEn": "Your director asked for a short written recommendation on whether your department should adopt an AI drafting assistant. At B2, you synthesize context, pros, risks, and concrete safeguards in one tight paragraph.",
+      "scenarioMm": "သင့်ဌာနတွင် AI စာမူကြမ်းကူရေးစနစ် အသုံးပြုသင့်မသင့် အကျဉ်းချုပ် အကြံပြုချက်တစ်စောင် ရေးပေးရန် ဒါရိုက်တာက တောင်းဆိုထားပါသည်။ B2 အဆင့်တွင် နောက်ခံအကြောင်းရင်း၊ အားသာချက်၊ အန္တရာယ်နှင့် ထိန်းချုပ်မှုစည်းကမ်းများကို ကျစ်လျစ်စွာ ရေးသားတတ်ရန် လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Apply the 3-part B2 policy blueprint (Participle Context → Balanced Contrast → Concrete Safeguard) in a 40+ word memo.",
+      "goalMm": "အဆင့် (၃) ဆင့်ပါ B2 မူဝါဒအကြံပြုချက်ပုံစံဖြင့် စကားလုံး ၄၀ အထက် မှတ်စုတို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u4-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Part B2 Policy Blueprint",
+      "titleMm": "အဆင့် (၃) ဆင့်ပါ B2 မူဝါဒအကြံပြုချက် ရေးသားပုံ",
+      "patternTitleEn": "B1 Simple Opinion vs. B2 Analytical Recommendation",
+      "patternTitleMm": "B1 ရိုးရိုးအမြင်ရေးပုံနှင့် B2 သုံးသပ်အကြံပြုရေးပုံ နှိုင်းယှဉ်ချက်",
+      "burmeseOrderBlocks": [
+        "B1 (ရိုးရိုး): AI is fast, but it can make mistakes. We should be careful.",
+        "B2 အဆင့် ၁ (Participle နောက်ခံ): Driven by rising workload… / Having reviewed…",
+        "B2 အဆင့် ၂ (မျှတနှိုင်းယှဉ်): While the tool can automate…, human oversight remains essential…",
+        "B2 အဆင့် ၃ (လက်တွေ့စည်းကမ်း): I recommend a four-week pilot paired with upskilling…"
+      ],
+      "englishOrderBlocks": [
+        "1. Frame context cleanly: Driven by a sharp rise in client inquiries, our team should pilot an AI drafting tool.",
+        "2. Balance gain with risk: While automation can cut routine drafting time, strict human oversight is essential to prevent factual errors.",
+        "3. Specify safeguards: I recommend a four-week pilot paired with staff upskilling and manual approval before any message is sent."
+      ],
+      "noteMm": "Participle clause ('Driven by…' သို့မဟုတ် 'Having reviewed…') ဖြင့် စတင်ပြီး 'While…' သို့မဟုတ် 'Despite…' ဖြင့် အကျိုးအပြစ်ချိန်ခွင်လျှာညှိခြင်းက စာပိုဒ်တစ်ခုတည်းဖြင့် ခေါင်းဆောင်မှုအမြင်ကို ပေါ်လွင်စေပါသည်။"
+    },
+    {
+      "id": "b2-u4-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Opening with a Past Participle",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၁) — Past Participle ဖြင့် စတင်ခြင်း",
+      "promptEn": "Order the chunks to open your memo with a concise business driver.",
+      "promptMm": "လုပ်ငန်းလိုအပ်ချက်ကို ကျစ်လျစ်စွာဖော်ပြသည့် အဖွင့်ဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "ဖောက်သည်မေးမြန်းချက် များပြားလာမှုကြောင့် ကျွန်တော်တို့အဖွဲ့သည် AI စာမူကြမ်းကူရေးစနစ်ကို စမ်းသပ်အသုံးပြုသင့်ပါသည်။",
+      "scrambledWords": [
+        "our team should pilot",
+        "an AI drafting tool.",
+        "Driven by",
+        "rising client inquiries,"
+      ],
+      "correctOrder": [
+        "Driven by",
+        "rising client inquiries,",
+        "our team should pilot",
+        "an AI drafting tool."
+      ],
+      "feedbackEn": "Sharp executive opening! 'Driven by…' links the business problem directly to the proposed action.",
+      "feedbackMm": "အဖွင့်အလွန်သပ်ရပ်ပါတယ်။ 'Driven by…' နဲ့စတာက လုပ်ငန်းပြဿနာနဲ့ အကြံပြုချက်ကို တိုက်ရိုက်ချိတ်ဆက်ပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Balancing Speed & Accuracy",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၂) — မြန်ဆန်မှုနှင့် တိကျမှုကို ချိန်ညှိခြင်း",
+      "promptEn": "Choose the two best words from the word bank to highlight human-AI balance.",
+      "promptMm": "လူနှင့် AI မျှတစွာပူးပေါင်းမှုကို ဖော်ပြရန် သင့်လျော်သော စကားလုံး (၂) လုံးကို ရွေးပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "The software should ",
+        " our support agents, while mandatory human ",
+        " prevents inaccurate replies."
+      ],
+      "correctAnswers": [
+        "augment",
+        "oversight"
+      ],
+      "wordBank": [
+        "augment",
+        "oversight",
+        "redundant",
+        "hallucinate"
+      ],
+      "hintMm": "ပံ့ပိုးအားဖြည့်သည် (augment) + ကြီးကြပ်စစ်ဆေးမှု (oversight)။",
+      "feedbackEn": "Clean and persuasive! Pairing 'augment' with 'mandatory human oversight' reassures both executives and staff.",
+      "feedbackMm": "ရှင်းလင်းပြီး ဆွဲဆောင်မှုရှိပါတယ်။ 'augment' နဲ့ 'mandatory human oversight' တွဲသုံးတာက မန်နေဂျာရော ဝန်ထမ်းတွေပါ စိတ်ချစေပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Adding a Perfect Participle",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၃) — Perfect Participle ထည့်သွင်းခြင်း",
+      "promptEn": "Type the missing verb (V3) to complete the perfect participle clause.",
+      "promptMm": "Perfect Participle ဝါကျပြည့်စုံစေရန် လိုအပ်သော V3 ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Having ",
+        " the pilot results after four weeks, we can decide whether to deploy the tool company-wide."
+      ],
+      "correctAnswers": [
+        "reviewed"
+      ],
+      "hintMm": "ပြန်လည်သုံးသပ်သည် (review -> V3) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Having reviewed the pilot results…' signals a disciplined, evidence-based rollout.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Having reviewed…' ကိုသုံးတာက စမ်းသပ်ရလဒ်ကိုကြည့်ပြီးမှ ဆုံးဖြတ်မယ့် စနစ်ကျမှုကို ပြသပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your Tech Policy Memo (40+ Words)",
+      "titleMm": "နည်းပညာမူဝါဒ အကြံပြုချက် ရေးသားပါ (စကားလုံး ၄၀ အထက်)",
+      "promptEn": "Your company is considering an AI tool to draft customer replies and summarize internal meetings. Write a 40+ word B2 recommendation memo explaining why the tool should augment rather than replace staff, requiring human oversight to prevent errors, and proposing a short pilot with team upskilling.",
+      "promptMm": "သင့်ကုမ္ပဏီသည် ဖောက်သည်အကြောင်းပြန်စာများနှင့် အစည်းအဝေးမှတ်တမ်းများအတွက် AI ကိရိယာတစ်ခု အသုံးပြုရန် စဉ်းစားနေပါသည်။ ဝန်ထမ်းများကို အစားထိုးခြင်းထက် ပံ့ပိုးအားဖြည့်ရန်၊ အမှားကာကွယ်ရန် လူ့ကြီးကြပ်မှုထားရှိရန်နှင့် ကျွမ်းကျင်မှုမြှင့်တင်ရေးပါဝင်သော စမ်းသပ်ကာလတိုတစ်ခုဖြင့် စတင်ရန် စကားလုံး ၄၀ အထက် B2 အကြံပြုချက်တစ်စောင် ရေးသားပါ။",
+      "minWords": 40,
+      "placeholderEn": "Driven by growing customer inquiries, I recommend piloting an AI drafting assistant...",
+      "requiredKeywords": [
+        "augment",
+        "oversight",
+        "upskill"
+      ],
+      "selfCheckItems": [
+        "Opened with a participle clause or clear business driver (e.g., Driven by… / Having reviewed…)",
+        "Balanced automation speed against accuracy risk using 'While' or 'Despite'",
+        "Explicitly recommended augmenting staff with mandatory human oversight",
+        "Included a concrete next step (pilot period + staff upskilling)"
+      ],
+      "modelAnswerEn": "Driven by growing customer inquiries and heavy meeting workloads, I recommend piloting an AI drafting assistant to augment our existing team rather than making any roles redundant. While the tool can automate routine summaries in seconds, mandatory human oversight must remain in place so models never send inaccurate policies to clients. Starting with a four-week pilot paired with practical workshops will help staff upskill safely before any wider deployment.",
+      "modelAnswerMm": "တိုးပွားလာသော ဖောက်သည်မေးမြန်းချက်များနှင့် များပြားသော အစည်းအဝေးလုပ်ငန်းတာဝန်များကြောင့် မည်သည့်ရာထူးကိုမျှ လျှော့ချခြင်းမပြုဘဲ လက်ရှိအဖွဲ့ကို ပံ့ပိုးအားဖြည့်ရန် AI စာမူကြမ်းကူရေးစနစ်တစ်ခု စမ်းသပ်အသုံးပြုရန် အကြံပြုအပ်ပါသည်။ အဆိုပါကိရိယာသည် ပုံမှန်အနှစ်ချုပ်များကို စက္ကန့်ပိုင်းအတွင်း အလိုအလျောက်ရေးသားပေးနိုင်သော်လည်း ဖောက်သည်များထံ မှားယွင်းသောမူဝါဒများ မရောက်ရှိစေရန် လူကိုယ်တိုင်ကြီးကြပ်စစ်ဆေးမှုကို မဖြစ်မနေ ဆက်လက်ထားရှိရပါမည်။ လက်တွေ့အလုပ်ရုံဆွေးနွေးပွဲများနှင့် တွဲဖက်ထားသော လေးပတ်စာ စမ်းသပ်ကာလဖြင့် စတင်ခြင်းက ပိုမိုကျယ်ပြန့်စွာ အသုံးမချမီ ဝန်ထမ်းများ ဘေးကင်းစွာ ကျွမ်းကျင်မှုမြှင့်တင်နိုင်ရန် ကူညီပေးပါလိမ့်မည်။",
+      "feedbackEn": "Well argued! Compare your memo against the model answer to check your participle opener and balanced tone.",
+      "feedbackMm": "သုံးသပ်ချက် ကောင်းမွန်ပါတယ်! မိမိရေးထားသော မှတ်စုတိုကို စံပြအဖြေနှင့် နှိုင်းယှဉ်ပြီး Participle အဖွင့်နှင့် မျှတသောလေသံကို စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u4-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Driven by… / Having reviewed…",
+          "mm": "…၏ တွန်းအားကြောင့် / …ကို ပြန်လည်သုံးသပ်ပြီးနောက်"
+        },
+        {
+          "en": "While automation can…, mandatory human oversight…",
+          "mm": "အလိုအလျောက်စနစ်က …လုပ်နိုင်သော်လည်း လူ့ကြီးကြပ်မှုက မဖြစ်မနေ…"
+        },
+        {
+          "en": "before any wider deployment",
+          "mm": "ပိုမိုကျယ်ပြန့်စွာ အသုံးမချမီ"
+        }
+      ],
+      "closingNoteEn": "You're ready for the B2 Unit 4 Boss Quiz! Score 80% or higher to complete Technology, AI & the Future of Work.",
+      "closingNoteMm": "B2 Unit 4 အပြီးသတ် Boss Quiz ဖြေဆိုဖို့ အသင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရရှိအောင် ကြိုးစားလိုက်ပါ။"
+    }
+  ]
+}

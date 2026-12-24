@@ -1,0 +1,136 @@
+{
+  "lessonId": "a2-u10-l4",
+  "unitId": "a2-u10",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Stories & Interrupted Moments: Reading Comprehension",
+  "titleMm": "အဖြစ်အပျက်များနှင့် ဇာတ်လမ်းပြန်ပြောပြခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u10-l5",
+  "slides": [
+    {
+      "id": "a2-u10-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Short Personal Story",
+      "titleMm": "ကိုယ်တွေ့ဇာတ်လမ်းတို ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a short story about a sudden monsoon downpour at a lively night market, where a small kindness turned a chaotic evening into a favorite memory.",
+      "scenarioMm": "စည်ကားနေတဲ့ ညဈေးတစ်ခုမှာ ရုတ်တရက်မိုးအရမ်းသည်းချလာတုန်း ကြင်နာမှုလေးတစ်ခုကြောင့် အမှတ်တရကောင်းဖြစ်သွားတဲ့ ကိုယ်တွေ့ဇာတ်လမ်းတိုကို ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Read the story, tap 6 highlighted vocabulary words, and follow the exact timeline of events.",
+      "goalMm": "ဇာတ်လမ်းတိုကို ဖတ်ပြီး မျဉ်းသားထားတဲ့ ဝေါဟာရ ၆ လုံးကို နှိပ်ကြည့်ကာ ဖြစ်စဉ်အစီအစဉ်ကို မှန်ကန်စွာ စစ်ဆေးပါမယ်။"
+    },
+    {
+      "id": "a2-u10-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "The Night Market Rainstorm",
+      "titleMm": "ညဈေးက မိုးသည်းတဲ့ည",
+      "format": "article",
+      "senderOrAuthor": "Everyday Myanmar Stories",
+      "paragraphs": [
+        {
+          "en": "Last Friday evening, my cousin Htet and I were strolling through the night market near the river. The air was warm, vendors were grilling skewers, and families were laughing under bright string lights.",
+          "mm": "ပြီးခဲ့တဲ့ သောကြာနေ့ညနေက ကျွန်တော်နဲ့ ဝမ်းကွဲအစ်ကိုထက်တို့ မြစ်ကမ်းဘေးက ညဈေးထဲမှာ လမ်းလျှောက်နေကြပါတယ်။ ရာသီဥတုက နွေးနွေးလေးနဲ့ ဈေးသည်တွေက အကင်တွေကင်နေကြပြီး မိသားစုတွေက မီးလုံးတန်းတွေအောက်မှာ ရယ်မောနေကြပါတယ်။"
+        },
+        {
+          "en": "While we were waiting for our grilled corn, a strong wind suddenly blew across the street, and fat raindrops started to pour. Within thirty seconds, everyone was running for shelter under the shop awnings.",
+          "mm": "ပြောင်းဖူးကင်စောင့်နေတုန်း လေပြင်းတစ်ချက် ရုတ်တရက်တိုက်လာပြီး မိုးစက်ကြီးတွေ သည်းထန်စွာ ရွာချလာပါတယ်။ စက္ကန့် ၃၀ အတွင်းမှာပဲ လူတိုင်း ဆိုင်အမိုးအောက်တွေဆီ မိုးခိုဖို့ ပြေးဝင်ကြပါတော့တယ်။"
+        },
+        {
+          "en": "Just as we reached a small tea stall, a sudden blackout turned the whole street dark. While the shopkeeper was lighting three small candles, I realized my phone battery was at 2%—so I couldn't book a taxi home.",
+          "mm": "လက်ဖက်ရည်ဆိုင်သေးသေးလေးတစ်ဆိုင်ဆီ ရောက်လိုက်တာနဲ့ ရုတ်တရက် မီးပျက်သွားပြီး လမ်းတစ်ခုလုံး မှောင်သွားပါတယ်။ ဆိုင်ရှင်က ဖယောင်းတိုင် ၃ တိုင် ထွန်းနေတုန်း ကျွန်တော့်ဖုန်းဘက်ထရီ ၂% ပဲကျန်တော့မှန်း သတိထားမိလိုက်လို့ အိမ်ပြန်ဖို့ တက္ကစီခေါ်လို့မရတော့ပါဘူး။"
+        },
+        {
+          "en": "Seeing our worried faces, a cheerful student sitting nearby lent me her power bank. We shared hot tea and stories by candlelight until the rain stopped forty minutes later. What a relief—and what a memorable night!",
+          "mm": "ကျွန်တော်တို့ စိုးရိမ်နေတဲ့မျက်နှာတွေကို မြင်တော့ ဘေးမှာထိုင်နေတဲ့ ဖော်ရွေတဲ့ကျောင်းသူတစ်ယောက်က သူ့ power bank ငှားပေးခဲ့ပါတယ်။ မိနစ် ၄၀ အကြာ မိုးတိတ်သွားတဲ့အထိ ဖယောင်းတိုင်မီးရောင်အောက်မှာ လက်ဖက်ရည်ပူပူသောက်ရင်း စကားတွေပြောဖြစ်ခဲ့ကြတယ်။ စိတ်သက်သာရာရသွားသလို အမှတ်တရအရမ်းဖြစ်တဲ့ ညတစ်ညပါပဲ!"
+        }
+      ],
+      "glossary": [
+        { "word": "strolling", "partOfSpeech": "verb (-ing)", "mm": "အေးအေးဆေးဆေး လမ်းလျှောက်နေသည်", "phonetic": "/ˈstroʊ.lɪŋ/" },
+        { "word": "vendors", "partOfSpeech": "noun", "mm": "လမ်းဘေးဈေးသည်များ", "phonetic": "/ˈven.dərz/" },
+        { "word": "shelter", "partOfSpeech": "noun", "mm": "မိုးခိုရာနေရာ / အကာအကွယ်", "phonetic": "/ˈʃel.tər/" },
+        { "word": "awnings", "partOfSpeech": "noun", "mm": "ဆိုင်ရှေ့အမိုးအဖီများ", "phonetic": "/ˈɔː.nɪŋz/" },
+        { "word": "candlelight", "partOfSpeech": "noun", "mm": "ဖယောင်းတိုင်မီးရောင်", "phonetic": "/ˈkæn.dəl.laɪt/" },
+        { "word": "memorable", "partOfSpeech": "adjective", "mm": "အမှတ်တရဖြစ်သော / မမေ့နိုင်သော", "phonetic": "/ˈmem.ər.ə.bəl/" }
+      ]
+    },
+    {
+      "id": "a2-u10-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: When the Rain Started",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၁ — မိုးစရွာချိန်",
+      "promptEn": "What were the writer and his cousin doing when the rain suddenly started to pour?",
+      "promptMm": "မိုးရုတ်တရက်သည်းချလာတုန်း စာရေးသူနဲ့ သူ့ဝမ်းကွဲအစ်ကို ဘာလုပ်နေကြသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Booking a taxi home", "textMm": "အိမ်ပြန်ဖို့ တက္ကစီခေါ်နေတာ" },
+        { "id": "b", "textEn": "Waiting for their grilled corn", "textMm": "ပြောင်းဖူးကင် စောင့်နေတာ" },
+        { "id": "c", "textEn": "Lighting three small candles", "textMm": "ဖယောင်းတိုင် ၃ တိုင် ထွန်းနေတာ" },
+        { "id": "d", "textEn": "Charging their phones at a tea stall", "textMm": "လက်ဖက်ရည်ဆိုင်မှာ ဖုန်းအားသွင်းနေတာ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'While we were waiting for our grilled corn, a strong wind suddenly blew...'",
+      "feedbackMm": "မှန်ပါတယ်! ပြောင်းဖူးကင်စောင့်နေတုန်း ရုတ်တရက် လေပြင်းတိုက်ပြီး မိုးသည်းချလာတာပါ။"
+    },
+    {
+      "id": "a2-u10-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: The Phone Problem",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၂ — ဖုန်းဘက်ထရီပြဿနာ",
+      "promptEn": "Based on the story, is this statement True or False?",
+      "promptMm": "ဇာတ်လမ်းအရ အောက်ပါအချက် မှန်သလား၊ မှားသလား။",
+      "statementEn": "A cheerful student lent the writer her power bank because his phone battery was at 2%.",
+      "statementMm": "စာရေးသူရဲ့ ဖုန်းဘက်ထရီ ၂% ပဲကျန်တော့လို့ ဖော်ရွေတဲ့ကျောင်းသူတစ်ယောက်က သူ့ power bank ငှားပေးခဲ့ပါတယ်။",
+      "excerptEn": "I realized my phone battery was at 2%... a cheerful student sitting nearby lent me her power bank.",
+      "correctAnswer": true,
+      "feedbackEn": "True! That kind student lent him her power bank so he could charge his phone.",
+      "feedbackMm": "မှန်ပါတယ်! ဖုန်းဘက်ထရီ ၂% ပဲကျန်တော့လို့ ကျောင်းသူတစ်ယောက်က power bank ငှားပေးခဲ့တာပါ။"
+    },
+    {
+      "id": "a2-u10-l4-s5",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 3: Story Timeline",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၃ — ဇာတ်လမ်းအကျဉ်းချုပ်",
+      "promptEn": "Complete the summary using details from the story.",
+      "promptMm": "ဇာတ်လမ်းထဲက အချက်အလက်တွေနဲ့ အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "While the shopkeeper was lighting ",
+        ", they shared hot tea until the rain stopped ",
+        " minutes later."
+      ],
+      "correctAnswers": ["candles", "forty"],
+      "wordBank": ["candles", "awnings", "thirty", "forty"],
+      "hintMm": "ဖယောင်းတိုင်များ (candles) + မိနစ် ၄၀ အကြာ (forty)",
+      "feedbackEn": "Spot on! The shopkeeper lit three candles, and the rain stopped forty minutes later.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! ဖယောင်းတိုင်ထွန်းခဲ့ပြီး မိနစ် ၄၀ အကြာမှာ မိုးတိတ်သွားပါတယ်။"
+    },
+    {
+      "id": "a2-u10-l4-s6",
+      "type": "match_pairs",
+      "titleEn": "Reading Check 4: Glossary Match",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၄ — ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each story word to its Myanmar meaning.",
+      "promptMm": "ဇာတ်လမ်းထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "g1", "leftText": "strolling", "rightText": "အေးအေးဆေးဆေး လမ်းလျှောက်နေသည်" },
+        { "id": "g2", "leftText": "shelter", "rightText": "မိုးခိုရာနေရာ / အကာအကွယ်" },
+        { "id": "g3", "leftText": "vendors", "rightText": "လမ်းဘေးဈေးသည်များ" },
+        { "id": "g4", "leftText": "memorable", "rightText": "အမှတ်တရဖြစ်သော" }
+      ],
+      "feedbackEn": "4/4! Great reading comprehension.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! ဖတ်ရှုနားလည်မှု အရမ်းကောင်းပါတယ်။"
+    },
+    {
+      "id": "a2-u10-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "We were strolling through the night market.", "mm": "ညဈေးထဲမှာ အေးအေးဆေးဆေး လမ်းလျှောက်နေကြတယ်။" },
+        { "en": "While we were waiting, a strong wind suddenly blew.", "mm": "စောင့်နေတုန်း လေပြင်းရုတ်တရက် တိုက်လာတယ်။" },
+        { "en": "While the shopkeeper was lighting candles, I realized...", "mm": "ဖယောင်းတိုင်ထွန်းနေတုန်း သတိထားမိလိုက်တာက..." },
+        { "en": "What a memorable night!", "mm": "အမှတ်တရအရမ်းဖြစ်တဲ့ ညတစ်ညပါပဲ!" }
+      ],
+      "closingNoteEn": "Next in Lesson 5: Write your own short story about a surprising or funny interrupted moment!",
+      "closingNoteMm": "သင်ခန်းစာ ၅ မှာ ကိုယ်ကြုံခဲ့ဖူးတဲ့ အံ့ဩစရာ ဒါမှမဟုတ် ရယ်စရာအဖြစ်အပျက်တိုတစ်ခု ကိုယ်တိုင်ရေးကြည့်ကြမယ်!"
+    }
+  ]
+}

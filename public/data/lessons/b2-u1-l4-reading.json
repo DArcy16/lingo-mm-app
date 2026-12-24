@@ -1,0 +1,161 @@
+{
+  "lessonId": "b2-u1-l4",
+  "unitId": "b2-u1",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "Why Data Alone Rarely Persuades a Room",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — ဒေတာသက်သက်ဖြင့်သာ ဘာကြောင့် ဆွဲဆောင်ရန်မလုံလောက်သနည်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u1-l5",
+  "slides": [
+    {
+      "id": "b2-u1-l4-s1",
+      "type": "intro",
+      "titleEn": "Analyzing Persuasive Business Writing",
+      "titleMm": "ဆွဲဆောင်မှုရှိသော စီးပွားရေးဆောင်းပါးကို လေ့လာဖတ်ရှုခြင်း",
+      "scenarioEn": "At B2, reading isn't just about finding facts—it's about recognizing an author's argument, tone, and rhetorical devices. Read this short commentary on executive persuasion.",
+      "scenarioMm": "B2 အဆင့် ဖတ်ရှုခြင်းမှာ အချက်အလက်ရှာရုံတင်မကဘဲ စာရေးသူရဲ့ အဓိကအာဘော်၊ လေသံနဲ့ ဆွဲဆောင်ရေးနည်းဗျူဟာတွေကိုပါ သုံးသပ်နားလည်ဖို့ လိုပါတယ်။",
+      "goalEn": "Identify implicit arguments, rhetorical contrast, and key B2 persuasive vocabulary in an article.",
+      "goalMm": "ဆောင်းပါးထဲက စာရေးသူရဲ့ အဓိကအမြင်၊ နှိုင်းယှဉ်အလေးပေးချက်နဲ့ B2 ဝေါဟာရတွေကို တိကျစွာ နားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "b2-u1-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Why Data Alone Rarely Persuades a Room",
+      "titleMm": "ဒေတာသက်သက်ဖြင့်သာ ဘာကြောင့် ဆွဲဆောင်ရန်မလုံလောက်သနည်း",
+      "format": "article",
+      "senderOrAuthor": "Asia-Pacific Workplace Review",
+      "paragraphs": [
+        "Walk into almost any quarterly pitch and you will see slides packed with spreadsheets, yet many solid proposals still stall. What decision-makers lack is rarely more data; it is a concise framework that connects numbers to a clear human or commercial outcome.",
+        "Research on persuasive leadership shows that audiences build credibility fastest when a speaker names potential risks before anyone asks. Not only does acknowledging a skeptical viewpoint disarm tension, but it also signals that the presenter has stress-tested the plan thoroughly.",
+        "Ultimately, it is clarity—not slide count—that builds consensus. Teams that open with one sharp takeaway, signpost every transition, and leave room for honest Q&A win approval far more consistently than those who recite thirty dense slides from memory."
+      ],
+      "glossary": [
+        {
+          "word": "concise",
+          "partOfSpeech": "adjective",
+          "mm": "ကျစ်လျစ်တိုတောင်း၍ ထိမိသော",
+          "phonetic": "/kənˈsaɪs/"
+        },
+        {
+          "word": "framework",
+          "partOfSpeech": "noun",
+          "mm": "စနစ်တကျ ဖွဲ့စည်းထားသော မူဘောင်",
+          "phonetic": "/ˈfreɪm.wɜːk/"
+        },
+        {
+          "word": "persuasive",
+          "partOfSpeech": "adjective",
+          "mm": "ဆွဲဆောင်မှုအားကောင်းသော",
+          "phonetic": "/pəˈsweɪ.sɪv/"
+        },
+        {
+          "word": "credibility",
+          "partOfSpeech": "noun",
+          "mm": "ယုံကြည်စိတ်ချရမှု / ဂုဏ်သိက္ခာ",
+          "phonetic": "/ˌkred.əˈbɪl.ə.ti/"
+        },
+        {
+          "word": "skeptical",
+          "partOfSpeech": "adjective",
+          "mm": "သံသယရှိသော / အလွယ်တကူမယုံသော",
+          "phonetic": "/ˈskep.tɪ.kəl/"
+        },
+        {
+          "word": "consensus",
+          "partOfSpeech": "noun",
+          "mm": "အများသဘောတူညီချက်",
+          "phonetic": "/kənˈsen.səs/"
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check: Core Argument",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — အဓိကအာဘော်",
+      "promptEn": "According to the first paragraph, why do many data-rich proposals still stall?",
+      "promptMm": "ပထမစာပိုဒ်အရ ဒေတာအများကြီးပါတဲ့ အဆိုပြုချက်တွေ ဘာကြောင့် ရပ်တန့်သွားတတ်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Because executives refuse to look at spreadsheets" },
+        { "id": "b", "textEn": "Because they lack a concise framework linking numbers to a clear outcome" },
+        { "id": "c", "textEn": "Because the presenters didn't include enough slides" },
+        { "id": "d", "textEn": "Because financial data is usually inaccurate" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'What decision-makers lack is rarely more data; it is a concise framework that connects numbers to a clear human or commercial outcome.'",
+      "feedbackMm": "မှန်ပါတယ်။ ကိန်းဂဏန်းတွေကို ရှင်းလင်းတဲ့ရလဒ်နဲ့ ချိတ်ဆက်ပေးတဲ့ ကျစ်လျစ်တဲ့မူဘောင် မပါလို့ဖြစ်ကြောင်း ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Naming Risks Early",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — အန္တရာယ်များကို ကြိုတင်ဖော်ပြခြင်း",
+      "promptEn": "Check the excerpt and decide if the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "excerptEn": "Not only does acknowledging a skeptical viewpoint disarm tension, but it also signals that the presenter has stress-tested the plan thoroughly.",
+      "statementEn": "The author advises presenters to hide potential risks so the audience won't become skeptical.",
+      "statementMm": "နားထောင်သူတွေ သံသယမဝင်အောင် ဖြစ်နိုင်ခြေရှိတဲ့ အန္တရာယ်တွေကို ဖုံးကွယ်ထားဖို့ စာရေးသူက အကြံပြုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The author argues the exact opposite: naming risks early builds credibility and disarms tension.",
+      "feedbackMm": "မှားပါတယ်။ ဖြစ်နိုင်ခြေရှိတဲ့အန္တရာယ်တွေကို ကြိုတင်ထုတ်ပြောခြင်းက တင်းမာမှုလျော့စေပြီး ယုံကြည်မှုတည်ဆောက်ပေးတယ်လို့ ဆိုထားပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check: Winning Approval",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — သဘောတူညီချက်ရယူခြင်း",
+      "promptEn": "Which combination of habits does the final paragraph link to building consensus?",
+      "promptMm": "နောက်ဆုံးစာပိုဒ်မှာ အများသဘောတူညီချက်ရဖို့ ဘယ်အလေ့အထတွေကို တွဲဖက်ဖော်ပြထားသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Reciting thirty dense slides from memory without pauses" },
+        { "id": "b", "textEn": "Opening with one sharp takeaway, signposting transitions, and leaving room for Q&A" },
+        { "id": "c", "textEn": "Avoiding Q&A so the presentation ends early" },
+        { "id": "d", "textEn": "Replacing all numbers with personal stories" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Clarity, signposting, and honest Q&A outperform long, dense slide decks.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ ထိမိတဲ့အဓိကအချက်နဲ့စခြင်း၊ လမ်းညွှန်ပြောခြင်းနဲ့ ပွင့်လင်းတဲ့ အမေးအဖြေအချိန်ပေးခြင်းတို့က အထိရောက်ဆုံးပါ။"
+    },
+    {
+      "id": "b2-u1-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Recall the It-Cleft Payoff",
+      "titleMm": "It-Cleft ဝါကျ ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Type the two words ('It is' or 'it is' + 'that') used to emphasize clarity in the final paragraph.",
+      "promptMm": "နောက်ဆုံးစာပိုဒ်မှာ 'clarity' ကို အလေးပေးဖို့ သုံးထားတဲ့ စကားလုံးများ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Ultimately, ",
+        " clarity—not slide count—",
+        " builds consensus."
+      ],
+      "correctAnswers": ["it is", "that"],
+      "hintMm": "It-cleft ပုံစံ 'it is [X] that [verb]' ပါ။",
+      "feedbackEn": "Exact! 'Ultimately, it is clarity—not slide count—that builds consensus.'",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'it is ... that ...' နဲ့ အဓိကအချက်ကို ပြတ်ပြတ်သားသား အလေးပေးထားပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Notice how B2 essays pair clefts with contrast ('It is clarity—not slide count—that...').",
+          "mm": "B2 ဆောင်းပါးတွေမှာ Cleft နဲ့ နှိုင်းယှဉ်ချက် ('clarity—not slide count') တွဲသုံးပုံကို သတိထားဖတ်ပါ။"
+        },
+        {
+          "en": "'disarm tension' & 'stress-test a plan' are high-value executive collocations.",
+          "mm": "'disarm tension' (တင်းမာမှုလျော့စေသည်) နဲ့ 'stress-test a plan' (အစီအစဉ်ကို ခိုင်မာမှုစမ်းသပ်သည်) တို့ကို မှတ်ထားပါ။"
+        },
+        {
+          "en": "Key vocabulary: concise, framework, persuasive, credibility, skeptical, consensus.",
+          "mm": "အဓိကဝေါဟာရများ — concise, framework, persuasive, credibility, skeptical, consensus"
+        }
+      ],
+      "closingNoteEn": "Next, upgrade flat B1 sentences into persuasive B2 pitch copy in Lesson 5!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ မှာ သာမန်ဝါကျတွေကို ဆွဲဆောင်မှုအားကောင်းတဲ့ B2 တင်ဆက်မှုစာသားအဖြစ် အဆင့်မြှင့်ရေးသား လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

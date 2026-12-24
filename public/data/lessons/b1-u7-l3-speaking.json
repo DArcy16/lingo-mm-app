@@ -1,0 +1,164 @@
+{
+  "lessonId": "b1-u7-l3",
+  "unitId": "b1-u7",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Describing People & Places Naturally",
+  "titleMm": "လူများနှင့် နေရာများကို သဘာဝကျကျ ဖော်ပြပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u7-l4",
+  "slides": [
+    {
+      "id": "b1-u7-l3-s1",
+      "type": "intro",
+      "titleEn": "Sound Fluent When Explaining",
+      "titleMm": "ရှင်းပြပြောဆိုရာတွင် သွက်လက်ချောမွေ့စွာ ပြောဆိုခြင်း",
+      "scenarioEn": "When friends or coworkers ask for recommendations—a reliable repair shop, a quiet café, or a skilled designer—relative clauses let you sound natural and confident.",
+      "scenarioMm": "သူငယ်ချင်းတွေ ဒါမှမဟုတ် လုပ်ဖော်ကိုင်ဖက်တွေက စိတ်ချရတဲ့ စက်ပြင်ဆိုင်၊ တိတ်ဆိတ်တဲ့ ကော်ဖီဆိုင် ဒါမှမဟုတ် တော်တဲ့ ဒီဇိုင်နာတစ်ယောက် ညွှန်းခိုင်းတဲ့အခါ Relative Clauses တွေနဲ့ ယုံကြည်မှုရှိရှိ ပြောပြနိုင်ပါတယ်။",
+      "goalEn": "Deliver defining and non-defining clauses with natural stress and rhythm at 1.0x speed.",
+      "goalMm": "Defining နဲ့ Non-Defining Clauses တွေကို ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် စည်းချက်ကျကျ အသံထွက်ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u7-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Stress Pattern: Smooth Linking",
+      "titleMm": "အသံဖိအားပုံစံ — ချောမွေ့စွာ ဆက်ပြောခြင်း",
+      "targetPhrase": "That's the café where our team meets every Friday.",
+      "syllables": [
+        { "text": "That's", "stressed": true },
+        { "text": "the", "stressed": false },
+        { "text": "ca-", "stressed": false },
+        { "text": "FÉ", "stressed": true },
+        { "text": "where", "stressed": false },
+        { "text": "our", "stressed": false },
+        { "text": "TEAM", "stressed": true },
+        { "text": "MEETS", "stressed": true },
+        { "text": "ev-", "stressed": false },
+        { "text": "ery", "stressed": false },
+        { "text": "FRI-", "stressed": true },
+        { "text": "day.", "stressed": false }
+      ],
+      "mmPhonetic": "သက်စ် သ ကဖေး ဝှဲ အာဝါ တီးမ် မိစ် အဲဗရီ ဖရိုင်းဒေး",
+      "meaningMm": "အဲဒါက ကျွန်တော်တို့အဖွဲ့ သောကြာနေ့တိုင်း ဆုံလေ့ရှိတဲ့ ကော်ဖီဆိုင်ပါ။",
+      "usageTipMm": "'where' ကို အလေးမပေးဘဲ 'café', 'team', 'meets', 'Friday' တို့ကိုသာ အသံဖိပြောပါ။"
+    },
+    {
+      "id": "b1-u7-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Describing a Person",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၁ — လူတစ်ဦးအကြောင်း ဖော်ပြခြင်း",
+      "promptEn": "Listen and repeat at natural speed, keeping 'who' light and connected.",
+      "promptMm": "နားထောင်ပြီး ပုံမှန်အမြန်နှုန်းအတိုင်း 'who' ကို ပေါ့ပေါ့ပါးပါး ဆက်ရွတ်လိုက်ဆိုပါ။",
+      "targetText": "She's the designer who created our new brand logo.",
+      "mmPhonetic": "ရှီးစ် သ ဒီဇိုင်းနာ ဟူ ခရီအေးတစ် အာဝါ နယူး ဘရန်း လိုဂို",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u7-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Adding Extra Detail with Pauses",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၂ — ကော်မာရပ်နားချက်ဖြင့် အပိုရှင်းပြခြင်း",
+      "promptEn": "Pause lightly before and after the middle clause to separate the extra detail.",
+      "promptMm": "အလယ်က အပိုရှင်းပြချက် ရှေ့နောက်မှာ ခဏလေး ရပ်နားပြီး လိုက်ဆိုပါ။",
+      "targetText": "My backpack, which is completely waterproof, fits a fifteen-inch laptop.",
+      "mmPhonetic": "မိုင် ဘက်ပက် — ဝှစ်ချ် အစ်စ် ကမ်ပလိလီ ဝါတာပရုဖ် — ဖစ်စ် အ ဖစ်ဖ်တင်း-အင့်ချ် လက်ပ်တော့",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u7-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Recommending a Repair Shop",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — စက်ပြင်ဆိုင် ညွှန်းပေးခြင်း",
+      "partnerName": "Hnin Wai",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "My laptop charger stopped working! Do you know a reliable shop near Hledan?",
+      "partnerLineMm": "ကျွန်မ လက်ပ်တော့ အားသွင်းကြိုး ပျက်သွားပြီ။ လှည်းတန်းနားမှာ စိတ်ချရတဲ့ ဆိုင်သိလား။",
+      "userPromptEn": "Recommend a shop where you bought your adapter, and mention a technician who is honest and fast.",
+      "userPromptMm": "သင် အားသွင်းကြိုးဝယ်ခဲ့တဲ့ ဆိုင် ('where') နဲ့ ရိုးသားမြန်ဆန်တဲ့ စက်ပြင်ဆရာ ('who') အကြောင်း ညွှန်းပြောပါ။",
+      "expectedKeywords": ["where", "who", "shop", "reliable"]
+    },
+    {
+      "id": "b1-u7-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Explaining a Favorite App",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — ကြိုက်နှစ်သက်သော အက်ပ်အကြောင်း ရှင်းပြခြင်း",
+      "partnerName": "Aung Ko",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "What's that note-taking app you were using in today's meeting?",
+      "partnerLineMm": "ဒီနေ့အစည်းအဝေးမှာ မင်းသုံးနေတဲ့ မှတ်စုရေးတဲ့ အက်ပ်က ဘာလဲ။",
+      "userPromptEn": "Explain that it's a free app which works offline and lets you customize folders easily.",
+      "userPromptMm": "အော့ဖ်လိုင်းသုံးလို့ရပြီး ('which' သို့မဟုတ် 'that') ဖိုလ်ဒါတွေ စိတ်ကြိုက်ပြင်လို့ရတဲ့ အခမဲ့အက်ပ်ဖြစ်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": ["which", "that", "offline", "customize"]
+    },
+    {
+      "id": "b1-u7-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Most Natural Spoken Reply",
+      "titleMm": "သဘာဝအကျဆုံး ပြောစကားအဖြေကို ရွေးပါ",
+      "promptEn": "Someone asks: 'Who is Ko Zayar?' Which reply sounds clearest and most accurate?",
+      "promptMm": "'ကိုဇေယျာက ဘယ်သူလဲ' လို့ မေးတဲ့အခါ ဘယ်အဖြေက အရှင်းလင်းဆုံးနဲ့ အမှန်ကန်ဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "He's the engineer which fixed our server." },
+        { "id": "b", "textEn": "He's the engineer who fixed our server." },
+        { "id": "c", "textEn": "He's the engineer where fixed our server." },
+        { "id": "d", "textEn": "He's the engineer whose fixed our server." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Use 'who' (or 'that') for people, never 'which' or 'where'.",
+      "feedbackMm": "မှန်ပါတယ်။ လူအတွက် 'who' (သို့မဟုတ် 'that') ကိုပဲ သုံးရပါမယ်။"
+    },
+    {
+      "id": "b1-u7-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match the Starter to Its Clause",
+      "titleMm": "ဝါကျအစနှင့် Relative Clause ကို တွဲပါ",
+      "promptEn": "Match each opening phrase with the relative clause that completes it naturally.",
+      "promptMm": "ဝါကျအစတစ်ခုချင်းစီကို သဘာဝကျကျ ဆက်စပ်တဲ့ Relative Clause နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "She is the mentor", "rightText": "who helped me prepare for my interview." },
+        { "id": "p2", "leftText": "That's the bakery", "rightText": "where they make fresh sourdough bread." },
+        { "id": "p3", "leftText": "We chose a supplier", "rightText": "whose delivery times are always accurate." },
+        { "id": "p4", "leftText": "I bought a monitor", "rightText": "which reduces eye strain at night." }
+      ],
+      "feedbackEn": "All four matched cleanly! Notice how each pronoun fits its noun type: person, place, possession, thing.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။ လူ၊ နေရာ၊ ပိုင်ဆိုင်မှု၊ ပစ္စည်းအလိုက် Relative Pronoun တွေ ကိုက်ညီနေတာ တွေ့ရပါမယ်။"
+    },
+    {
+      "id": "b1-u7-l3-s9",
+      "type": "word_order",
+      "titleEn": "Spoken Sentence Builder",
+      "titleMm": "ပြောစကား ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Put the words in order to make a smooth recommendation.",
+      "promptMm": "ချောမွေ့တဲ့ ညွှန်းဆိုချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်တော် လစဉ်သုံးနေတဲ့ အက်ပ်က သုံးရတာ အရမ်းလွယ်ပါတယ်။",
+      "scrambledWords": ["is", "every", "The", "easy", "that", "use", "month", "app", "I", "very", "to", "use."],
+      "correctOrder": ["The", "app", "that", "I", "use", "every", "month", "is", "very", "easy", "to", "use."],
+      "feedbackEn": "Great rhythm! Keep the relative clause right after the noun ('The app') before the main verb ('is').",
+      "feedbackMm": "စည်းချက်ကောင်းပါတယ်။ နာမ် ('The app') ရဲ့ နောက်မှာ Relative Clause ကို ချက်ချင်းထားပြီးမှ အဓိကကြိယာ ('is') ကို ဆက်ပြောရပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Keep who / that / where light and unstressed; stress the key nouns and verbs.",
+          "mm": "who / that / where တို့ကို ပေါ့ပေါ့ရွတ်ပြီး အဓိက နာမ်နဲ့ ကြိယာတွေကိုသာ အသံဖိပြောပါ။"
+        },
+        {
+          "en": "Use brief pauses around non-defining clauses (, which ... ,) so listeners catch the extra info.",
+          "mm": "ကော်မာပါတဲ့ အပိုရှင်းပြချက်တွေမှာ ရှေ့နောက် ခဏရပ်နားပြောပါ။"
+        },
+        {
+          "en": "Never split the noun from its relative clause in English.",
+          "mm": "အင်္ဂလိပ်စာမှာ နာမ်နဲ့ Relative Clause ကို တွဲလျက်ထားပြောပါ။"
+        }
+      ],
+      "closingNoteEn": "Next, you'll read a feature article about a Yangon creative hub packed with real-world relative clauses.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်က ဖန်တီးမှုစင်တာတစ်ခုအကြောင်း ဆောင်းပါးကို ဖတ်ရှုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

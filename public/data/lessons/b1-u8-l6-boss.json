@@ -1,0 +1,244 @@
+{
+  "lessonId": "b1-u8-l6",
+  "unitId": "b1-u8",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 8 Boss Quiz: Logical Deductions",
+  "titleMm": "Unit 8 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက်",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u9-l1",
+  "slides": [
+    {
+      "id": "b1-u8-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Present Impossibility",
+      "titleMm": "မေးခွန်း ၁ — မဖြစ်နိုင်ကြောင်း သုံးသပ်ချက်",
+      "promptEn": "Choose the correct sentence: 'He just ate a huge lunch ten minutes ago, so he ___ be hungry already!'",
+      "promptMm": "မှန်ကန်သော စကားလုံးရွေးပါ — 'He just ate a huge lunch ten minutes ago, so he ___ be hungry already!'",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "mustn't"
+        },
+        {
+          "id": "b",
+          "textEn": "can't"
+        },
+        {
+          "id": "c",
+          "textEn": "must"
+        },
+        {
+          "id": "d",
+          "textEn": "mightn't"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'can't be' expresses ~95% certainty that something is not true.",
+      "feedbackMm": "မှန်ပါတယ်။ ကျိုးကြောင်းအရ လုံးဝမဖြစ်နိုင်ဘူးလို့ ပြောတဲ့အခါ 'can't be' ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Past Certainty",
+      "titleMm": "မေးခွန်း ၂ — အတိတ်သေချာမှု ခန့်မှန်းချက်",
+      "promptEn": "Type two words (modal + have) to show strong certainty about the past.",
+      "promptMm": "အတိတ်က ဖြစ်ခဲ့တာ သေချာကြောင်းပြဖို့ စကားလုံးနှစ်လုံး (modal + have) ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "All the chairs are stacked neatly—the cleaning staff ",
+        " finished early."
+      ],
+      "correctAnswers": [
+        "must have"
+      ],
+      "hintMm": "အထောက်အထားအရ သေချာသလောက် ဖြစ်တာမို့ 'must have' ကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'must have finished' matches the clear visual evidence.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ ထိုင်ခုံတွေ သပ်သပ်ရပ်ရပ် စီထားတာမို့ 'must have finished' ပါ။"
+    },
+    {
+      "id": "b1-u8-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Past Possibility Order",
+      "titleMm": "မေးခွန်း ၃ — အတိတ်ဖြစ်နိုင်ခြေ ဝါကျစီခြင်း",
+      "promptEn": "Arrange the words into a natural past possibility sentence.",
+      "promptMm": "သဘာဝကျတဲ့ အတိတ်ဖြစ်နိုင်ခြေဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "သူတို့ အစည်းအဝေးလင့်ခ်ကို သတိမထားမိဘဲ ကျော်သွားမိတာ ဖြစ်နိုင်တယ်။",
+      "scrambledWords": [
+        "overlooked",
+        "the",
+        "might",
+        "They",
+        "meeting",
+        "have",
+        "link."
+      ],
+      "correctOrder": [
+        "They",
+        "might",
+        "have",
+        "overlooked",
+        "the",
+        "meeting",
+        "link."
+      ],
+      "feedbackEn": "Clean and natural! Subject + might + have + V3 ('overlooked').",
+      "feedbackMm": "သဘာဝကျပြီး မှန်ကန်ပါတယ်။ Subject + might + have + V3 ('overlooked') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u8-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Missing 'have' Trap",
+      "titleMm": "မေးခွန်း ၄ — 'have' ကျန်ခဲ့ခြင်း အမှားစစ်ဆေးခြင်း",
+      "promptEn": "Is this sentence grammatically correct in standard English?",
+      "promptMm": "အောက်ပါဝါကျက စံအင်္ဂလိပ်သဒ္ဒါအရ မှန်ကန်ပါသလား။",
+      "statementEn": "'The driver must took the wrong turn at the roundabout.'",
+      "statementMm": "'The driver must took the wrong turn at the roundabout.'",
+      "correctAnswer": false,
+      "feedbackEn": "False! Past deductions require 'modal + have + V3': 'The driver must have taken the wrong turn.'",
+      "feedbackMm": "မှားပါတယ်။ အတိတ်ခန့်မှန်းချက်မှာ 'modal + have + V3' ဖြစ်ရမှာမို့ 'must have taken' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Troubleshooting Vocabulary",
+      "titleMm": "မေးခွန်း ၅ — ပြဿနာဖြေရှင်းရေး ဝေါဟာရတွဲခြင်း",
+      "promptEn": "Match each problem-solving word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "glitch",
+          "rightText": "စနစ်ချို့ယွင်းချက်ငယ်"
+        },
+        {
+          "id": "m2",
+          "leftText": "overlook",
+          "rightText": "သတိမထားမိဘဲ ကျော်သွားသည်"
+        },
+        {
+          "id": "m3",
+          "leftText": "outage",
+          "rightText": "စနစ် သို့မဟုတ် မီး ပြတ်တောက်မှု"
+        },
+        {
+          "id": "m4",
+          "leftText": "verify",
+          "rightText": "တိုက်ဆိုင်စစ်ဆေး အတည်ပြုသည်"
+        }
+      ],
+      "feedbackEn": "All four vocabulary terms matched accurately!",
+      "feedbackMm": "ဝေါဟာရ လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Audio Deduction Check",
+      "titleMm": "မေးခွန်း ၆ — အသံနားထောင်မှု စစ်ဆေးချက်",
+      "promptEn": "Listen to the speaker and pick the statement that matches their conclusion.",
+      "promptMm": "ပြောသူရဲ့ စကားကို နားထောင်ပြီး ကောက်ချက်နဲ့ ကိုက်ညီတဲ့အချက်ကို ရွေးပါ။",
+      "audioText": "The warehouse team can't have shipped that box yet—the barcode label is still sitting on my desk.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The box has definitely left the warehouse."
+        },
+        {
+          "id": "b",
+          "textEn": "The speaker is sure the box has NOT been shipped yet."
+        },
+        {
+          "id": "c",
+          "textEn": "The barcode label was lost on the truck."
+        },
+        {
+          "id": "d",
+          "textEn": "The warehouse team shipped the wrong box."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'can't have shipped' expresses strong certainty that it has not happened yet.",
+      "feedbackMm": "မှန်ပါတယ်။ 'can't have shipped' က မပို့ရသေးတာ သေချာတယ်လို့ ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u8-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Past Impossibility",
+      "titleMm": "မေးခွန်း ၇ — အတိတ်မဖြစ်နိုင်ကြောင်း ခန့်မှန်းချက်",
+      "promptEn": "Type two words (modal + have) to express that a past event was impossible.",
+      "promptMm": "အတိတ်က မဖြစ်နိုင်ကြောင်း သေချာစွာပြောဖို့ စကားလုံးနှစ်လုံး (modal + have) ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "They ",
+        " received the invoice yet because I forgot to press send!"
+      ],
+      "correctAnswers": [
+        "can't have"
+      ],
+      "hintMm": "ပို့ဖို့မေ့သွားတာမို့ လက်ခံရရှိပြီးသား 'မဖြစ်နိုင်ဘူး' (can't have) ပါ။",
+      "feedbackEn": "Exact! 'can't have received' clearly rules out that possibility.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'can't have received' က လက်ခံရရှိဖို့ လုံးဝမဖြစ်နိုင်ကြောင်း ပြပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Choosing the Right Degree of Certainty",
+      "titleMm": "မေးခွန်း ၈ — သေချာမှုအဆင့် မှန်ကန်စွာ ရွေးချယ်ခြင်း",
+      "promptEn": "You aren't sure why the app crashed—it could be a network drop or a phone update. Which sentence is most accurate?",
+      "promptMm": "အက်ပ်ဘာကြောင့် ပိတ်သွားလဲ မသေချာသေးဘူး — လိုင်းကျတာ ဒါမှမဟုတ် ဖုန်းအပ်ဒိတ်ကြောင့် ဖြစ်နိုင်တယ်။ ဘယ်ဝါကျက အတိကျဆုံးလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A network drop must have caused the crash."
+        },
+        {
+          "id": "b",
+          "textEn": "A network drop might have caused the crash."
+        },
+        {
+          "id": "c",
+          "textEn": "A network drop can't have caused the crash."
+        },
+        {
+          "id": "d",
+          "textEn": "A network drop mustn't cause the crash."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Right! When there are multiple possible causes and you aren't sure yet, use 'might have' (or 'could have').",
+      "feedbackMm": "မှန်ပါတယ်။ ဖြစ်နိုင်တဲ့အကြောင်းရင်း များနေပြီး မသေချာသေးရင် 'might have' (သို့မဟုတ် 'could have') ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Final Challenge",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးစိန်ခေါ်မှု",
+      "promptEn": "Assemble this polished B1 troubleshooting conclusion.",
+      "promptMm": "သပ်ရပ်တဲ့ B1 အဆင့် ပြဿနာသုံးသပ်ချက်ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ဖိုင်ပျက်စီးနေတဲ့ အပ်ဒိတ်ကြောင့် စနစ်ပြတ်တောက်သွားတာ ဖြစ်ရမယ်။",
+      "scrambledWords": [
+        "triggered",
+        "must",
+        "The",
+        "outage.",
+        "have",
+        "corrupted",
+        "the",
+        "update"
+      ],
+      "correctOrder": [
+        "The",
+        "corrupted",
+        "update",
+        "must",
+        "have",
+        "triggered",
+        "the",
+        "outage."
+      ],
+      "feedbackEn": "Nailed it! Subject ('The corrupted update') + 'must have triggered' + 'the outage.'",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ Subject + must have + V3 ('triggered') + Object အစီအစဉ် အတိအကျ မှန်ကန်ပါတယ်။"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "lessonId": "a1-u7-l5",
+  "unitId": "a1-u7",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Weather & Seasons: Sentence Writing",
+  "titleMm": "ရာသီဥတုနှင့် ဥတုများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u7-l6",
+  "slides": [
+    {
+      "id": "a1-u7-l5-s1",
+      "type": "intro",
+      "titleEn": "Write About Today's Weather",
+      "titleMm": "ဒီနေ့ရာသီဥတုနှင့် အကြိုက်ဆုံးရာသီအကြောင်း ရေးသားခြင်း",
+      "scenarioEn": "In Burmese, you can say 'Today very hot' without 'It is'. In English, always start with 'It is...' and put 'today' at the end!",
+      "scenarioMm": "မြန်မာလိုမှာ 'ဒီနေ့ အရမ်းပူတယ်' လို့ 'It is' မပါဘဲ ပြောနိုင်ပေမဲ့ အင်္ဂလိပ်လိုမှာတော့ 'It is' နဲ့ စပြီး 'today' ကို ဝါကျအဆုံးမှာ ထားရေးရပါတယ်။",
+      "goalEn": "Build clean weather sentences and write 2–3 sentences about today's weather and your favorite season.",
+      "goalMm": "ရာသီဥတုဝါကျတွေ တည်ဆောက်ပြီး ဒီနေ့ရာသီဥတုနဲ့ ကိုယ်အကြိုက်ဆုံးရာသီအကြောင်း စာပိုဒ်တိုလေး ရေးနိုင်မည်။"
+    },
+    {
+      "id": "a1-u7-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese Time-First → English 'It is...' + Time",
+      "titleMm": "မြန်မာပုံစံမှ အင်္ဂလိပ် 'It is...' + အချိန် ပုံစံသို့",
+      "patternTitleEn": "It + is + [Weather Adjective] + [Time].",
+      "patternTitleMm": "It + is + [ရာသီဥတုဝိသေသ] + [အချိန်]",
+      "burmeseOrderBlocks": [
+        {
+          "label": "Time",
+          "textMm": "ဒီနေ့",
+          "role": "time"
+        },
+        {
+          "label": "Weather",
+          "textMm": "အရမ်းပူ",
+          "role": "object"
+        },
+        {
+          "label": "Verb",
+          "textMm": "တယ်",
+          "role": "verb"
+        }
+      ],
+      "englishOrderBlocks": [
+        {
+          "label": "Subject",
+          "textEn": "It",
+          "role": "subject"
+        },
+        {
+          "label": "Verb",
+          "textEn": "is",
+          "role": "verb"
+        },
+        {
+          "label": "Weather",
+          "textEn": "very hot",
+          "role": "object"
+        },
+        {
+          "label": "Time",
+          "textEn": "today.",
+          "role": "time"
+        }
+      ],
+      "noteMm": "အင်္ဂလိပ်လို ရာသီဥတုရေးတိုင်း 'It is' ကို ရှေ့ဆုံးမှာ မဖြစ်မနေထည့်ပြီး 'today / in April' စတဲ့ အချိန်ကို ဝါကျအဆုံးမှာ ထားရေးပါ။"
+    },
+    {
+      "id": "a1-u7-l5-s3",
+      "type": "word_order",
+      "promptEn": "Guided Builder 1: Arrange the tiles to describe a sunny day.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၁) — နေသာပြီး နွေးတဲ့နေ့အကြောင်း ဝါကျစီပါ။",
+      "meaningMm": "ဒီနေ့ နေသာပြီး နွေးနွေးလေး ဖြစ်နေတယ်။",
+      "scrambledWords": [
+        "today.",
+        "sunny",
+        "and",
+        "warm",
+        "is",
+        "It"
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "warm",
+        "and",
+        "sunny",
+        "today."
+      ],
+      "feedbackEn": "Clean structure! 'It is' + weather adjectives + 'today'.",
+      "feedbackMm": "ဝါကျတည်ဆောက်ပုံ လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l5-s4",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Guided Builder 2: Complete this sentence about your favorite season.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၂) — အကြိုက်ဆုံးရာသီအကြောင်း ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "My favorite ",
+        " is December because ",
+        " is cool and sunny."
+      ],
+      "correctAnswers": [
+        "season",
+        "it"
+      ],
+      "wordBank": [
+        "season",
+        "it",
+        "umbrella",
+        "are"
+      ],
+      "hintMm": "ရာသီ (season) နဲ့ ရာသီဥတုပြ 'it' ကို ရွေးပါ။",
+      "feedbackEn": "Awesome! Clear reason using 'because it is...'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'because it is...' နဲ့ အကြောင်းပြချက်ကို ရှင်းရှင်းလင်းလင်း တွဲရေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l5-s5",
+      "type": "mcq",
+      "promptEn": "Which sentence is grammatically complete in English?",
+      "promptMm": "အင်္ဂလိပ်သဒ္ဒါအရ အပြည့်စုံဆုံးနဲ့ အမှန်ကန်ဆုံး ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Today very rainy in Yangon.",
+          "textMm": "Today very rainy in Yangon."
+        },
+        {
+          "id": "b",
+          "textEn": "It is very rainy in Yangon today.",
+          "textMm": "It is very rainy in Yangon today."
+        },
+        {
+          "id": "c",
+          "textEn": "Is very rainy Yangon today.",
+          "textMm": "Is very rainy Yangon today."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Never skip the subject 'It' before 'is'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'is' ရှေ့မှာ 'It' ကို ဘယ်တော့မှ မချန်ထားပါနဲ့။"
+    },
+    {
+      "id": "a1-u7-l5-s6",
+      "type": "short_answer",
+      "promptEn": "Write 2–3 sentences describing today's weather where you live and your favorite season of the year.",
+      "promptMm": "သင်နေထိုင်တဲ့မြို့ရဲ့ ဒီနေ့ရာသီဥတုနဲ့ သင်အကြိုက်ဆုံးရာသီအကြောင်း ဝါကျ ၂–၃ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 12,
+      "placeholderEn": "Example: It is sunny and warm in Mandalay today. My favorite season is the cool season because it is fresh and pleasant.",
+      "requiredKeywords": [
+        "It is",
+        "season"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Started weather sentences with 'It is...'",
+          "mm": "ရာသီဥတုဝါကျကို 'It is...' နဲ့ စရေးထားတယ်"
+        },
+        {
+          "en": "Used at least two weather adjectives (sunny, rainy, cool, hot)",
+          "mm": "ရာသီဥတုဝိသေသ အနည်းဆုံး ၂ ခု ထည့်ရေးထားတယ်"
+        },
+        {
+          "en": "Named your favorite season and gave a short reason",
+          "mm": "အကြိုက်ဆုံးရာသီနဲ့ အကြောင်းပြချက်အတိုလေး ထည့်ရေးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "It is sunny and cool in Mandalay today. My favorite season is the cool season from November to February because it is fresh and great for traveling.",
+      "modelAnswerMm": "ဒီနေ့ မန္တလေးမှာ နေသာပြီး အေးမြနေတယ်။ ကျွန်တော့်အကြိုက်ဆုံးရာသီက နိုဝင်ဘာကနေ ဖေဖော်ဝါရီအထိ ဆောင်းရာသီဖြစ်ပြီး လတ်ဆတ်ကာ ခရီးသွားလို့အရမ်းကောင်းလို့ပါ။",
+      "feedbackEn": "Great writing! Clear, natural, and ready for any travel chat.",
+      "feedbackMm": "ရေးသားမှု ကောင်းမွန်ပါတယ်။ ဘယ်သူနဲ့မဆို ရာသီဥတုအကြောင်း စကားပြောဖို့ အဆင်သင့်ဖြစ်ပါပြီ။"
+    },
+    {
+      "id": "a1-u7-l5-s7",
+      "type": "recap",
+      "titleEn": "Weather Writing Complete!",
+      "titleMm": "ဝါကျရေးသားခြင်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "It is [sunny / rainy / cool] today.",
+          "mm": "ဒီနေ့ [နေသာ / မိုးရွာ / အေးမြ] နေတယ်။"
+        },
+        {
+          "en": "It is raining, so bring an umbrella.",
+          "mm": "မိုးရွာနေတယ်၊ ထီးယူသွားနော်။"
+        },
+        {
+          "en": "My favorite season is the cool season.",
+          "mm": "ကျွန်တော့်အကြိုက်ဆုံးရာသီက ဆောင်းရာသီပါ။"
+        }
+      ],
+      "closingNoteEn": "Ready for the Unit 7 Boss Quiz? Score 80%+ to unlock Unit 8: Home & Rooms!",
+      "closingNoteMm": "အခန်း (၇) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပါပြီ! ၈၀% အထက်ရရင် အခန်း (၈) ပွင့်သွားပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "lessonId": "c2-u11-l2",
+  "unitId": "c2-u11",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "AI Governance, Algorithmic Accountability & Technological Futures: Listening Practice",
+  "titleMm": "AI အုပ်ချုပ်မှု၊ အယ်လ်ဂိုရီသမ် တာဝန်ခံမှုနှင့် နည်းပညာအနာဂတ် — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u11-l3",
+  "slides": [
+    {
+      "id": "c2-u11-l2-s1",
+      "type": "intro",
+      "titleEn": "Hearing on Automated Public Services",
+      "titleMm": "အလိုအလျောက် ပြည်သူ့ဝန်ဆောင်မှုများဆိုင်ရာ ကြားနာပွဲ",
+      "scenarioEn": "Dr. Ye Htut, Daw Phyu Sin, and U Hein Latt review citizen complaints after automated benefit scoring launched.",
+      "scenarioMm": "အလိုအလျောက် ထောက်ပံ့ကြေးအမှတ်ပေးစနစ် စတင်ပြီးနောက် နိုင်ငံသားများ၏ တိုင်ကြားချက်များကို ဒေါက်တာရဲထွဋ်၊ ဒေါ်ဖြူစင်နှင့် ဦးဟိန်းလတ်တို့က ပြန်လည်သုံးသပ်နေကြပါသည်။",
+      "goalEn": "Follow rapid 1.1x testimony and catch inversion, rebuttal, and proportionality cues.",
+      "goalMm": "1.1x အမြန်နှုန်းဖြင့် တင်ပြချက်များကို နားထောင်ပြီး အဓိက သဒ္ဒါချိတ်ဆက်မှုများကို ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u11-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Full Hearing (1.1x)",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း (1.1x)",
+      "speechRate": 1.1,
+      "contextHintEn": "Track how each speaker frames the problem before U Hein Latt proposes the standard.",
+      "contextHintMm": "ဦးဟိန်းလတ်က စံနှုန်းကို အဆိုမပြုမီ ပြောဆိုသူတစ်ဦးချင်းစီက ပြဿနာကို မည်သို့ ရှုမြင်ကြောင်း သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Ye Htut",
+          "gender": "male",
+          "en": "No sooner had regional agencies deployed automated benefit scoring than citizens began challenging the opacity of rejected claims.",
+          "mm": "ဒေသဆိုင်ရာ အေဂျင်စီများက အလိုအလျောက် ထောက်ပံ့ကြေးအမှတ်ပေးစနစ်ကို အသုံးပြုလိုက်သည်နှင့်တစ်ပြိုင်နက် နိုင်ငံသားများသည် ပယ်ချခံရသော လျှောက်လွှာများ၏ မပွင့်လင်းမှုကို စတင်ကန့်ကွက်လာကြပါတယ်။"
+        },
+        {
+          "speaker": "Daw Phyu Sin",
+          "gender": "female",
+          "en": "Far from speeding up fair delivery, black-box models simply move bottlenecks into appeals tribunals.",
+          "mm": "တရားမျှတစွာ ဝန်ဆောင်မှုပေးခြင်းကို မြန်ဆန်စေမည့်အစား နားလည်ရခက်သော မော်ဒယ်များသည် အခက်အခဲများကို အယူခံခုံရုံးများဆီသို့ ရွှေ့ပြောင်းပေးလိုက်ရုံသာ ဖြစ်ပါတယ်။"
+        },
+        {
+          "speaker": "U Hein Latt",
+          "gender": "male",
+          "en": "That is precisely why rules should scale with impact. To the extent that a tool determines eligibility, independent auditability and human override must remain non-negotiable.",
+          "mm": "ဒါကြောင့် စည်းမျဉ်းတွေကို သက်ရောက်မှုအတိုင်းအတာနဲ့ ချိန်ညှိသင့်တာပါ။ ကိရိယာတစ်ခုက အကျိုးခံစားခွင့်ကို ဆုံးဖြတ်ပေးသည့် အတိုင်းအတာအထိ လွတ်လပ်စွာ စစ်ဆေးနိုင်စွမ်းနဲ့ လူသားက ပြင်ဆင်ပယ်ဖျက်နိုင်ခွင့်ဟာ ညှိနှိုင်းလို့မရတဲ့ စံနှုန်းဖြစ်ရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u11-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Risk-Scaled Oversight",
+      "titleMm": "လမ်းညွှန် နားထောင်ခြင်း — အန္တရာယ်အလိုက် ချိန်ညှိစောင့်ကြည့်မှု",
+      "speechRate": 1.1,
+      "contextHintEn": "Listen for 'To the extent that' linking eligibility decisions to non-negotiable safeguards.",
+      "contextHintMm": "'To the extent that' ဖြင့် အကျိုးခံစားခွင့်ဆုံးဖြတ်ချက်နှင့် အကာအကွယ်များကို မည်သို့ ချိတ်ဆက်ထားကြောင်း နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Ye Htut",
+          "gender": "male",
+          "en": "No sooner had regional agencies deployed automated benefit scoring than citizens began challenging the opacity of rejected claims.",
+          "mm": "ဒေသဆိုင်ရာ အေဂျင်စီများက အလိုအလျောက် ထောက်ပံ့ကြေးအမှတ်ပေးစနစ်ကို အသုံးပြုလိုက်သည်နှင့်တစ်ပြိုင်နက် နိုင်ငံသားများသည် ပယ်ချခံရသော လျှောက်လွှာများ၏ မပွင့်လင်းမှုကို စတင်ကန့်ကွက်လာကြပါတယ်။"
+        },
+        {
+          "speaker": "Daw Phyu Sin",
+          "gender": "female",
+          "en": "Far from speeding up fair delivery, black-box models simply move bottlenecks into appeals tribunals.",
+          "mm": "တရားမျှတစွာ ဝန်ဆောင်မှုပေးခြင်းကို မြန်ဆန်စေမည့်အစား နားလည်ရခက်သော မော်ဒယ်များသည် အခက်အခဲများကို အယူခံခုံရုံးများဆီသို့ ရွှေ့ပြောင်းပေးလိုက်ရုံသာ ဖြစ်ပါတယ်။"
+        },
+        {
+          "speaker": "U Hein Latt",
+          "gender": "male",
+          "en": "That is precisely why rules should scale with impact. To the extent that a tool determines eligibility, independent auditability and human override must remain non-negotiable.",
+          "mm": "ဒါကြောင့် စည်းမျဉ်းတွေကို သက်ရောက်မှုအတိုင်းအတာနဲ့ ချိန်ညှိသင့်တာပါ။ ကိရိယာတစ်ခုက အကျိုးခံစားခွင့်ကို ဆုံးဖြတ်ပေးသည့် အတိုင်းအတာအထိ လွတ်လပ်စွာ စစ်ဆေးနိုင်စွမ်းနဲ့ လူသားက ပြင်ဆင်ပယ်ဖျက်နိုင်ခွင့်ဟာ ညှိနှိုင်းလို့မရတဲ့ စံနှုန်းဖြစ်ရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u11-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Long Governance Nouns",
+      "titleMm": "အသံရှည် အုပ်ချုပ်မှုနာမ်ပုဒ်များ",
+      "focusSound": "Clear secondary and primary stress in accountability, opacity, and auditability",
+      "tipEn": "Group syllables cleanly around the primary stress peak so long '-ility' nouns stay crisp instead of blurring together.",
+      "tipMm": "'-ility' ဖြင့် ဆုံးသော ရှည်လျားသည့် နာမ်ပုဒ်များကို ရွတ်ဆိုရာတွင် အဓိကအလေးထားသံ (primary stress) ကို ထိန်းထားပြီး ရှင်းလင်းပြတ်သားစွာ ရွတ်ပါ။",
+      "examples": [
+        {
+          "word": "accountability",
+          "guide": "uh-kown-tuh-BIL-i-tee",
+          "mmNote": "'BIL' ကို အလေးထားရွတ်ပါ"
+        },
+        {
+          "word": "opacity",
+          "guide": "oh-PAS-i-tee",
+          "mmNote": "ဒုတိယဝဏ္ဏ 'PAS' ကို ပြတ်သားစွာ ရွတ်ပါ"
+        },
+        {
+          "word": "auditability",
+          "guide": "aw-di-tuh-BIL-i-tee",
+          "mmNote": "'BIL' ကို အလေးထားပြီး အဆုံး '-tee' ကို ခပ်သွက်သွက်ပိတ်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "c2-u11-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Daw Phyu Sin's Critique",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — ဒေါ်ဖြူစင်၏ ဝေဖန်ချက်",
+      "promptEn": "What happens to bottlenecks when black-box models replace transparent review?",
+      "promptMm": "ပွင့်လင်းမြင်သာသော စစ်ဆေးမှုနေရာတွင် နားလည်ရခက်သော မော်ဒယ်များကို သုံးပါက အခက်အခဲများ မည်သို့ ဖြစ်သွားသနည်း။",
+      "audioText": "Far from speeding up fair delivery, black-box models simply move bottlenecks into appeals tribunals.",
+      "options": [
+        {
+          "id": "a",
+          "text": "They shift downstream into appeals tribunals."
+        },
+        {
+          "id": "b",
+          "text": "They vanish completely within days."
+        },
+        {
+          "id": "c",
+          "text": "They lower citizen complaints to zero."
+        },
+        {
+          "id": "d",
+          "text": "They eliminate the need for human staff."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. She notes that black-box models simply move bottlenecks into appeals tribunals.",
+      "feedbackMm": "မှန်ပါတယ်။ အခက်အခဲများသည် ပျောက်မသွားဘဲ အယူခံခုံရုံးများဆီသို့သာ ရွှေ့ပြောင်းသွားကြောင်း ပြောကြားခြင်း ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u11-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Non-Negotiable Safeguards",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — ညှိနှိုင်းမရသော အကာအကွယ်များ",
+      "promptEn": "Listen to U Hein Latt and evaluate the statement.",
+      "promptMm": "ဦးဟိန်းလတ်၏ စကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မမှန် ဆုံးဖြတ်ပါ။",
+      "audioText": "That is precisely why rules should scale with impact. To the extent that a tool determines eligibility, independent auditability and human override must remain non-negotiable.",
+      "statementEn": "U Hein Latt recommends identical heavy regulation for both trivial tools and eligibility-determining systems.",
+      "statementMm": "ဦးဟိန်းလတ်က သာမန်ကိရိယာများနှင့် အကျိုးခံစားခွင့်ဆုံးဖြတ်သည့်စနစ်များကို တစ်ပြေးညီ တင်းကျပ်စွာ ထိန်းချုပ်ရန် အကြံပြုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. He argues rules should scale with impact ('To the extent that a tool determines eligibility...').",
+      "feedbackMm": "မှားပါတယ်။ သက်ရောက်မှုအတိုင်းအတာနှင့်အညီ စည်းမျဉ်းများကို ချိန်ညှိသင့်ကြောင်း ပြောကြားခြင်း ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u11-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Catch the Rebuttal",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — ချေပစကားစု ဖြည့်ပါ",
+      "promptEn": "Type the missing words from Daw Phyu Sin's remark.",
+      "promptMm": "ဒေါ်ဖြူစင်၏ စကားထဲမှ လိုအပ်နေသော စကားလုံးများကို ဖြည့်ပါ။",
+      "audioText": "Far from speeding up fair delivery, black-box models simply move bottlenecks into appeals tribunals.",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " speeding up fair delivery, ",
+        " models simply move bottlenecks into appeals tribunals."
+      ],
+      "correctAnswers": [
+        "Far from",
+        "black-box"
+      ],
+      "hintMm": "'Far from' နှင့် 'black-box' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Sharp listening at 1.1x speed.",
+      "feedbackMm": "1.1x အမြန်နှုန်းတွင် တိကျစွာ ဖမ်းယူနိုင်ခဲ့ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "black-box models",
+          "mm": "အတွင်းပိုင်းလုပ်ဆောင်ပုံ နားလည်ရခက်သော မော်ဒယ်များ"
+        },
+        {
+          "en": "human override",
+          "mm": "လူသားက ပြန်လည်ပြင်ဆင်/ပယ်ဖျက်နိုင်ခွင့်"
+        },
+        {
+          "en": "scale with impact",
+          "mm": "သက်ရောက်မှုအတိုင်းအတာအလိုက် ချိန်ညှိသည်"
+        }
+      ],
+      "closingNoteEn": "Next, practice defending accountable automation aloud in two roleplays.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် တာဝန်ခံမှုရှိသော အလိုအလျောက်စနစ်များအတွက် ဇာတ်ရုပ်သရုပ်ဆောင်မှု ၂ ခုဖြင့် လေ့ကျင့်ရပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "lessonId": "b2-u10-l2",
+  "unitId": "b2-u10",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Pre-Launch Privacy & Compliance Audit",
+  "titleMm": "အက်ပ်မမိတ်ဆက်မီ ကိုယ်ရေးလုံခြုံမှုနှင့် စည်းမျဉ်းစစ်ဆေးခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u10-l3",
+  "slides": [
+    {
+      "id": "b2-u10-l2-s1",
+      "type": "intro",
+      "titleEn": "Inside a Compliance Review",
+      "titleMm": "စည်းမျဉ်းလိုက်နာမှု စစ်ဆေးဆွေးနွေးခန်း",
+      "scenarioEn": "Listen to U Kyaw Swar (Legal Lead), Ma Su Myat (Product Manager), and Ko Ye Htet (Security Engineer) reviewing privacy risks before an app launch.",
+      "scenarioMm": "အက်ပ်မမိတ်ဆက်မီ ကိုယ်ရေးလုံခြုံမှုဆိုင်ရာ အန္တရာယ်များကို စစ်ဆေးဆွေးနွေးနေသည့် ဦးကျော်စွာ (ဥပဒေရေးရာ)၊ မစုမြတ် (ထုတ်ကုန်မန်နေဂျာ) နှင့် ကိုရဲထက် (လုံခြုံရေးအင်ဂျင်နီယာ) တို့၏ စကားဝိုင်းကို နားထောင်ပါ။",
+      "goalEn": "Catch exact legal obligations, security safeguards, and action items at natural B2 speed (1.0x).",
+      "goalMm": "သဘာဝ B2 အမြန်နှုန်း (1.0x) ဖြင့် ဥပဒေဆိုင်ရာ တာဝန်များ၊ လုံခြုံရေးအစီအမံများနှင့် ဆောင်ရွက်ရမည့်အချက်များကို ဖမ်းယူနားလည်ရန်။"
+    },
+    {
+      "id": "b2-u10-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Core Issue",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - အဓိကပြဿနာကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Focus on what U Kyaw Swar objects to and what Ko Ye Htet has already secured.",
+      "contextHintMm": "ဦးကျော်စွာ ကန့်ကွက်သည့်အချက်နှင့် ကိုရဲထက် ကြိုတင်လုံခြုံအောင် လုပ်ထားပြီးသားအချက်ကို အာရုံစိုက်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "U Kyaw Swar",
+          "gender": "male",
+          "en": "Before we submit version two to the app stores, we need a quick compliance review. Ma Su Myat, how are we collecting user consent during sign-up?",
+          "mm": "ဗားရှင်း ၂ ကို အက်ပ်စတိုးတွေဆီ မတင်ခင် စည်းမျဉ်းလိုက်နာမှု အမြန်စစ်ဆေးဖို့ လိုပါတယ်။ မစုမြတ်၊ အကောင့်ဖွင့်တဲ့အချိန် အသုံးပြုသူ သဘောတူညီချက်ကို ဘယ်လိုယူထားလဲ။"
+        },
+        {
+          "speaker": "Ma Su Myat",
+          "gender": "female",
+          "en": "Right now, the marketing box is pre-checked by default so users can finish onboarding faster.",
+          "mm": "လောလောဆယ်တော့ အသုံးပြုသူတွေ အကောင့်မြန်မြန်ဖွင့်နိုင်အောင် မားကတ်တင်းသဘောတူညီချက်အကွက်ကို အလိုအလျောက် အမှန်ခြစ်ပေးထားပါတယ်။"
+        },
+        {
+          "speaker": "U Kyaw Swar",
+          "gender": "male",
+          "en": "We have to change that immediately. Under no circumstances should marketing consent be pre-checked—it has to be an explicit opt-in, otherwise we face legal liability.",
+          "mm": "အဲဒါကို ချက်ချင်းပြင်ရပါမယ်။ မည်သည့်အခြေအနေမျိုးတွင်မျှ မားကတ်တင်းသဘောတူညီချက်ကို ကြိုပြီးအမှန်ခြစ်မထားသင့်ပါဘူး—တိကျတဲ့ ရွေးချယ်သဘောတူမှု ဖြစ်ရမယ်၊ မဟုတ်ရင် ဥပဒေအရ တာဝန်ရှိမှုနဲ့ ရင်ဆိုင်ရနိုင်တယ်။"
+        },
+        {
+          "speaker": "Ko Ye Htet",
+          "gender": "male",
+          "en": "On the security side, all payment tokens and chat logs now use end-to-end encryption. Even our own support staff are prohibited from viewing raw user records.",
+          "mm": "လုံခြုံရေးပိုင်းမှာတော့ ငွေပေးချေမှုတိုကင်တွေနဲ့ ချက်တင်မှတ်တမ်းအားလုံးကို အစအဆုံး ကုဒ်ဝှက်ကာကွယ်ထားပါပြီ။ ကျွန်တော်တို့ရဲ့ ဝန်ဆောင်မှုဝန်ထမ်းတွေတောင် မူရင်းအသုံးပြုသူမှတ်တမ်းတွေကို ကြည့်ခွင့်တားမြစ်ထားပါတယ်။"
+        },
+        {
+          "speaker": "Ma Su Myat",
+          "gender": "female",
+          "en": "That's reassuring. I'll update the sign-up screen today and add a clear 72-hour breach notification clause so our team stays fully accountable.",
+          "mm": "အဲဒါဆို စိတ်ချရတာပေါ့။ ဒီနေ့ပဲ အကောင့်ဖွင့်မျက်နှာပြင်ကို ပြင်လိုက်ပါမယ်၊ ပြီးတော့ ကျွန်မတို့အဖွဲ့ အပြည့်အဝတာဝန်ခံမှုရှိအောင် ၇၂ နာရီအတွင်း ဒေတာပေါက်ကြားမှု အကြောင်းကြားရေးအချက်ကိုပါ ထည့်လိုက်ပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Full Transcript & Details",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - စာသားအပြည့်အစုံနှင့် အသေးစိတ်",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice the formal prohibition phrasing ('Under no circumstances', 'prohibited from') and the 72-hour breach rule.",
+      "contextHintMm": "တရားဝင်တားမြစ်ချက် အသုံးအနှုန်းများ ('Under no circumstances', 'prohibited from') နှင့် ၇၂ နာရီအတွင်း အကြောင်းကြားရေးစည်းကမ်းကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "U Kyaw Swar",
+          "gender": "male",
+          "en": "Before we submit version two to the app stores, we need a quick compliance review. Ma Su Myat, how are we collecting user consent during sign-up?",
+          "mm": "ဗားရှင်း ၂ ကို အက်ပ်စတိုးတွေဆီ မတင်ခင် စည်းမျဉ်းလိုက်နာမှု အမြန်စစ်ဆေးဖို့ လိုပါတယ်။ မစုမြတ်၊ အကောင့်ဖွင့်တဲ့အချိန် အသုံးပြုသူ သဘောတူညီချက်ကို ဘယ်လိုယူထားလဲ။"
+        },
+        {
+          "speaker": "Ma Su Myat",
+          "gender": "female",
+          "en": "Right now, the marketing box is pre-checked by default so users can finish onboarding faster.",
+          "mm": "လောလောဆယ်တော့ အသုံးပြုသူတွေ အကောင့်မြန်မြန်ဖွင့်နိုင်အောင် မားကတ်တင်းသဘောတူညီချက်အကွက်ကို အလိုအလျောက် အမှန်ခြစ်ပေးထားပါတယ်။"
+        },
+        {
+          "speaker": "U Kyaw Swar",
+          "gender": "male",
+          "en": "We have to change that immediately. Under no circumstances should marketing consent be pre-checked—it has to be an explicit opt-in, otherwise we face legal liability.",
+          "mm": "အဲဒါကို ချက်ချင်းပြင်ရပါမယ်။ မည်သည့်အခြေအနေမျိုးတွင်မျှ မားကတ်တင်းသဘောတူညီချက်ကို ကြိုပြီးအမှန်ခြစ်မထားသင့်ပါဘူး—တိကျတဲ့ ရွေးချယ်သဘောတူမှု ဖြစ်ရမယ်၊ မဟုတ်ရင် ဥပဒေအရ တာဝန်ရှိမှုနဲ့ ရင်ဆိုင်ရနိုင်တယ်။"
+        },
+        {
+          "speaker": "Ko Ye Htet",
+          "gender": "male",
+          "en": "On the security side, all payment tokens and chat logs now use end-to-end encryption. Even our own support staff are prohibited from viewing raw user records.",
+          "mm": "လုံခြုံရေးပိုင်းမှာတော့ ငွေပေးချေမှုတိုကင်တွေနဲ့ ချက်တင်မှတ်တမ်းအားလုံးကို အစအဆုံး ကုဒ်ဝှက်ကာကွယ်ထားပါပြီ။ ကျွန်တော်တို့ရဲ့ ဝန်ဆောင်မှုဝန်ထမ်းတွေတောင် မူရင်းအသုံးပြုသူမှတ်တမ်းတွေကို ကြည့်ခွင့်တားမြစ်ထားပါတယ်။"
+        },
+        {
+          "speaker": "Ma Su Myat",
+          "gender": "female",
+          "en": "That's reassuring. I'll update the sign-up screen today and add a clear 72-hour breach notification clause so our team stays fully accountable.",
+          "mm": "အဲဒါဆို စိတ်ချရတာပေါ့။ ဒီနေ့ပဲ အကောင့်ဖွင့်မျက်နှာပြင်ကို ပြင်လိုက်ပါမယ်၊ ပြီးတော့ ကျွန်မတို့အဖွဲ့ အပြည့်အဝတာဝန်ခံမှုရှိအောင် ၇၂ နာရီအတွင်း ဒေတာပေါက်ကြားမှု အကြောင်းကြားရေးအချက်ကိုပါ ထည့်လိုက်ပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Pronouncing Legal & Tech Terms Clearly",
+      "titleMm": "ဥပဒေနှင့် နည်းပညာဝေါဟာရများကို ရှင်းလင်းစွာအသံထွက်ခြင်း",
+      "focusSound": "Long /iː/ in 'breach' & Word Stress in 'liability' / 'compliance'",
+      "tipEn": "Keep the vowel in 'breach' (/briːtʃ/) long and crisp so it doesn't sound like 'bridge' (/brɪdʒ/). In 'liability', stress the third syllable (li-a-BIL-i-ty), and in 'compliance', stress the second syllable (com-PLI-ance).",
+      "tipMm": "'breach' (/briːtʃ/) ကို အသံရှည် 'ဘရိချ်' ဟု ရှင်းလင်းစွာထွက်မှ 'bridge' (တံတား) နှင့် မရောထွေးမည်ဖြစ်သည်။ 'liability' တွင် တတိယဝဏ္ဏ (-BIL-) နှင့် 'compliance' တွင် ဒုတိယဝဏ္ဏ (-PLI-) ကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "breach",
+          "ipa": "/briːtʃ/",
+          "mmGuide": "ဘရိချ် (အသံရှည်)"
+        },
+        {
+          "word": "liability",
+          "ipa": "/ˌlaɪ.əˈbɪl.ə.ti/",
+          "mmGuide": "လိုင်-အ-ဘီလ်-လ-တီ"
+        },
+        {
+          "word": "compliance",
+          "ipa": "/kəmˈplaɪ.əns/",
+          "mmGuide": "ကမ်-ပလိုင်း-အန့်စ်"
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Consent Issue",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - သဘောတူညီချက်ပြဿနာ",
+      "promptEn": "Why does U Kyaw Swar insist on changing the sign-up screen?",
+      "promptMm": "ဦးကျော်စွာက အကောင့်ဖွင့်မျက်နှာပြင်ကို ဘာကြောင့် ချက်ချင်းပြင်ခိုင်းတာလဲ။",
+      "audioText": "Under no circumstances should marketing consent be pre-checked—it has to be an explicit opt-in, otherwise we face legal liability.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The onboarding flow takes too long for new users.",
+          "textMm": "အသုံးပြုသူအသစ်များအတွက် အကောင့်ဖွင့်ချိန် ကြာလွန်းသောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Pre-checked marketing consent creates legal liability.",
+          "textMm": "ကြိုတင်အမှန်ခြစ်ထားသော မားကတ်တင်းသဘောတူညီချက်က ဥပဒေအရတာဝန်ရှိမှု ဖြစ်စေသောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The app stores rejected the color of the sign-up button.",
+          "textMm": "အက်ပ်စတိုးများက ခလုတ်အရောင်ကို ပယ်ချသောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Support staff cannot see the sign-up screen.",
+          "textMm": "ဝန်ဆောင်မှုဝန်ထမ်းများ မျက်နှာပြင်ကို မမြင်ရသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Pre-checked boxes do not count as explicit opt-in consent and create legal liability.",
+      "feedbackMm": "မှန်ပါတယ်။ ကြိုတင်အမှန်ခြစ်ထားခြင်းသည် တိကျသောသဘောတူညီချက်မဟုတ်သဖြင့် ဥပဒေအရ တာဝန်ရှိမှုဖြစ်စေနိုင်သည်။"
+    },
+    {
+      "id": "b2-u10-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check: Internal Access",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - အတွင်းပိုင်းဝင်ရောက်ခွင့်",
+      "promptEn": "Listen to Ko Ye Htet's update and decide if the statement is True or False.",
+      "promptMm": "ကိုရဲထက်၏ ရှင်းပြချက်ကို နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "On the security side, all payment tokens and chat logs now use end-to-end encryption. Even our own support staff are prohibited from viewing raw user records.",
+      "statementEn": "Customer support staff are allowed to read raw user chat records when troubleshooting.",
+      "statementMm": "ဖောက်သည်ဝန်ဆောင်မှုဝန်ထမ်းများသည် ပြဿနာဖြေရှင်းချိန်တွင် မူရင်းအသုံးပြုသူချက်တင်မှတ်တမ်းများကို ဖတ်ခွင့်ရှိသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Ko Ye Htet clearly states that even their own support staff are prohibited from viewing raw user records.",
+      "feedbackMm": "မှားပါတယ်။ ကိုရဲထက်က မိမိတို့၏ ဝန်ဆောင်မှုဝန်ထမ်းများပင် မူရင်းအသုံးပြုသူမှတ်တမ်းများကို ကြည့်ခွင့်တားမြစ်ထားကြောင်း အတိအလင်းပြောထားသည်။"
+    },
+    {
+      "id": "b2-u10-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Detail: Breach Window",
+      "titleMm": "နားထောင်မှုအသေးစိတ် - အကြောင်းကြားချိန်",
+      "promptEn": "Listen to Ma Su Myat and type the exact word she uses for notifying users of a security incident.",
+      "promptMm": "မစုမြတ်၏ စကားကို နားထောင်ပြီး လုံခြုံရေးပေါက်ကြားမှုအတွက် သုံးသွားသော စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "I'll update the sign-up screen today and add a clear 72-hour breach notification clause so our team stays fully accountable.",
+      "mode": "type",
+      "sentenceParts": [
+        "Ma Su Myat will add a clear 72-hour ",
+        " notification clause."
+      ],
+      "correctAnswers": [
+        "breach"
+      ],
+      "hintMm": "ဒေတာပေါက်ကြားမှု (b... ဖြင့်စသည်)",
+      "feedbackEn": "Exactly right! A '72-hour breach notification clause' is a widely recognized privacy compliance benchmark.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ '72-hour breach notification clause' သည် နိုင်ငံတကာ ကိုယ်ရေးလုံခြုံမှုစံနှုန်းတစ်ခုဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u10-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "explicit opt-in consent",
+          "mm": "အသုံးပြုသူကိုယ်တိုင် တိကျစွာရွေးချယ်သဘောတူခြင်း"
+        },
+        {
+          "en": "end-to-end encryption",
+          "mm": "အစအဆုံး ဒေတာကုဒ်ဝှက်ကာကွယ်ခြင်း"
+        },
+        {
+          "en": "72-hour breach notification clause",
+          "mm": "၇၂ နာရီအတွင်း ဒေတာပေါက်ကြားမှု အကြောင်းကြားရေးအချက်"
+        }
+      ],
+      "closingNoteEn": "Next, practice speaking up firmly and diplomatically when privacy or ethical boundaries are tested.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ကိုယ်ရေးလုံခြုံမှုနှင့် ကျင့်ဝတ်ဆိုင်ရာ စည်းမျဉ်းများကို ယဉ်ကျေးခိုင်မာစွာ ပြောဆိုကာကွယ်နည်းကို လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

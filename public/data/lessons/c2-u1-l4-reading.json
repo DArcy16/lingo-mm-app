@@ -1,0 +1,186 @@
+{
+  "lessonId": "c2-u1-l4",
+  "unitId": "c2-u1",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "Nuance, Tone & Rhetoric: Reading Comprehension",
+  "titleMm": "အနုစိတ်အဓိပ္ပာယ်၊ လေသံနှင့် စကားအလှ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u1-l5",
+  "slides": [
+    {
+      "id": "c2-u1-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Between the Lines of High-Stakes Prose",
+      "titleMm": "အဆင့်မြင့်စာပေ၏ စာကြောင်းများကြားမှ အဓိပ္ပာယ်ကို ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a critical essay from the Rhetoric & Public Discourse Review examining why seasoned leaders favor understatement and rhythmic contrast over noisy superlatives.",
+      "scenarioMm": "အတွေ့အကြုံရင့် ခေါင်းဆောင်များသည် ဆူညံသော အလွန်အကျွံချီးမွမ်းစကားများထက် တမင်လျှော့ပြောခြင်းနှင့် စည်းချက်ညီနှိုင်းယှဉ်မှုကို အဘယ်ကြောင့် ပိုမိုနှစ်သက်ကြောင်း ဆွေးနွေးသည့် ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Analyze rhetorical devices, authorial tone, and pragmatic nuance across an authentic C2 essay.",
+      "goalMm": "C2 အဆင့် ဆောင်းပါးအတွင်းရှိ စကားအလှနည်းစနစ်များ၊ စာရေးသူ၏ လေသံနှင့် အနုစိတ်အဓိပ္ပာယ်များကို ခွဲခြမ်းစိတ်ဖြာနိုင်မည်။"
+    },
+    {
+      "id": "c2-u1-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "The Architecture of Subtext: Tone, Litotes, and Persuasion",
+      "titleMm": "အတွင်းသဘော၏ ဗိသုကာပညာ — လေသံ၊ Litotes နှင့် ဆွဲဆောင်မှု",
+      "format": "article",
+      "senderOrAuthor": "Prof. Aung Myo — Rhetoric & Public Discourse Review",
+      "paragraphs": [
+        "In an era saturated with hyperbole, the most formidable persuaders rarely shout. Seasoned diplomats, jurists, and essayists understand that an inflated superlative often betrays insecurity, whereas disciplined understatement projects immediate gravitas. When a central bank governor notes that inflationary pressures remain 'not altogether benign,' attentive readers recognize an unmistakable warning—precisely because the register stays cool.",
+        "This rhetorical restraint relies heavily on litotes: asserting a serious point by negating its opposite. Yet restraint must never be confused with doublespeak. While litotes sharpens meaning for an informed audience, bureaucratic euphemisms—describing a failed policy as an 'evolving alignment'—blur accountability and breed cynicism. Equivocal prose may buy a spokesperson forty-eight hours of quiet, but it erodes institutional credibility far more swiftly than candid error.",
+        "Equally decisive is cadence. Ideas gain permanence when structured through antithesis—placing contrasting clauses in balanced grammatical symmetry. 'To postpone reform is to subsidize fragility; to confront it is to purchase resilience' lingers in memory because rhythm reinforces logic. Subtle though these instruments appear on the page, they draw the boundary between forgettable hedging and trenchant public leadership."
+      ],
+      "glossary": [
+        {
+          "word": "litotes",
+          "mm": "ဆန့်ကျင်ဘက်စကားကို ငြင်းပယ်ခြင်းဖြင့် လျှော့ပြော၍ အလေးအနက်ပြုသော စကားအလှ (ဥပမာ — not insignificant)"
+        },
+        {
+          "word": "register",
+          "mm": "အခြေအနေနှင့် ပရိသတ်အလိုက် ရွေးချယ်သုံးနှုန်းသော ဘာသာစကားအဆင့်အတန်း / လေသံ"
+        },
+        {
+          "word": "antithesis",
+          "mm": "ဆန့်ကျင်ဘက်အတွေးနှစ်ခုကို ဝါကျတည်ဆောက်ပုံတူညီစွာ ယှဉ်တွဲဖော်ပြခြင်း"
+        },
+        {
+          "word": "doublespeak",
+          "mm": "အမှန်တရားကို တမင်ဖုံးကွယ်ရန် လှည့်ပတ်သုံးနှုန်းသော အဓိပ္ပာယ်နှစ်ခွစကား"
+        },
+        {
+          "word": "hedging",
+          "mm": "တာဝန်ယူမှုမရှိအောင် သို့မဟုတ် ပြတ်ပြတ်သားသားမဖြစ်အောင် ရှောင်လွှဲကာကွယ်ပြောဆိုခြင်း"
+        },
+        {
+          "word": "gravitas",
+          "mm": "တည်ကြည်လေးနက်မှု / ဩဇာတိက္ကမ"
+        }
+      ]
+    },
+    {
+      "id": "c2-u1-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: Author's Core Distinction",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၁ — စာရေးသူ၏ အဓိကခွဲခြားချက်",
+      "promptEn": "How does Prof. Aung Myo distinguish litotes from bureaucratic euphemism (doublespeak)?",
+      "promptMm": "ပါမောက္ခအောင်မျိုးသည် litotes နှင့် ဗျူရိုကရက်တစ် ယဉ်ကျေးစကား (doublespeak) တို့ကို မည်သို့ခွဲခြားထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Litotes sharpens meaning with restraint, whereas bureaucratic euphemism blurs accountability.",
+          "textMm": "Litotes သည် ထိန်းချုပ်ဟန်ဖြင့် အဓိပ္ပာယ်ကို ထက်မြက်စေပြီး ဗျူရိုကရက်တစ် ယဉ်ကျေးစကားက တာဝန်ခံမှုကို ဝေဝါးစေသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Litotes is only used in casual conversation, while doublespeak is required in finance.",
+          "textMm": "Litotes ကို သာမန်စကားပြောတွင်သာ သုံးပြီး doublespeak ကို ဘဏ္ဍာရေးတွင် မဖြစ်မနေသုံးရသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Both devices are equally harmful because they avoid direct superlatives.",
+          "textMm": "နည်းစနစ်နှစ်ခုစလုံးသည် တိုက်ရိုက်ချီးမွမ်းစကားကို ရှောင်ရှားသဖြင့် အတူတူအန္တရာယ်ရှိသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Doublespeak builds long-term institutional credibility faster than candid error.",
+          "textMm": "Doublespeak သည် ပွင့်လင်းစွာဝန်ခံခြင်းထက် အဖွဲ့အစည်းယုံကြည်မှုကို ပိုမြန်စွာ တည်ဆောက်ပေးသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—litotes communicates a sharp warning to attentive listeners, while doublespeak obscures responsibility.",
+      "feedbackMm": "မှန်ကန်ပါသည် — litotes က အာရုံစိုက်သူများထံ ထိမိသောသတိပေးချက်ကို ပေးပို့ပြီး doublespeak က တာဝန်ခံမှုကို ဖုံးကွယ်ပစ်သည်။"
+    },
+    {
+      "id": "c2-u1-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Evaluating Short-Term vs. Long-Term Impact",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၂ — ရေတိုနှင့် ရေရှည်သက်ရောက်မှု",
+      "promptEn": "Evaluate this claim against the excerpt.",
+      "promptMm": "ကောက်နုတ်ချက်နှင့် နှိုင်းယှဉ်၍ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "excerptEn": "Equivocal prose may buy a spokesperson forty-eight hours of quiet, but it erodes institutional credibility far more swiftly than candid error.",
+      "statementEn": "The author argues that admitting an honest mistake damages credibility less rapidly than using equivocal language.",
+      "statementMm": "ရိုးသားစွာ အမှားဝန်ခံခြင်းသည် မပြတ်မသား နှစ်ခွစကားသုံးခြင်းထက် ယုံကြည်စိတ်ချရမှုကို ပိုမိုနှေးကွေးစွာ (သို့မဟုတ် လျော့နည်းစွာ) ထိခိုက်စေကြောင်း စာရေးသူက ဆိုသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True—equivocal prose erodes credibility 'far more swiftly than candid error.'",
+      "feedbackMm": "မှန်ပါသည် — မပြတ်မသားစကားသည် ပွင့်လင်းသောအမှားထက် ယုံကြည်မှုကို ပိုမိုလျင်မြန်စွာ တိုက်စားပစ်ကြောင်း ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c2-u1-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Analyzing Antithesis",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၃ — Antithesis ကို ခွဲခြမ်းစိတ်ဖြာခြင်း",
+      "promptEn": "Why does the sentence 'To postpone reform is to subsidize fragility; to confront it is to purchase resilience' remain memorable, according to paragraph 3?",
+      "promptMm": "အပိုဒ် ၃ အရ ထိုနှိုင်းယှဉ်ဝါကျသည် အဘယ်ကြောင့် မှတ်မိလွယ်စေသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It relies on rare technical jargon from macroeconomics.",
+          "textMm": "မက်ခရိုစီးပွားရေးမှ ရှားပါးနည်းပညာစကားလုံးများကို မှီခိုထားသောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Balanced grammatical symmetry allows rhythm to reinforce the underlying logic.",
+          "textMm": "ညီမျှသော သဒ္ဒါတည်ဆောက်ပုံကြောင့် စည်းချက်က အကျိုးအကြောင်းဆင်ခြင်မှုကို ပိုမိုခိုင်မာစေသောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "It avoids taking any clear position on whether reform is necessary.",
+          "textMm": "ပြုပြင်ပြောင်းလဲမှု လိုအပ်ခြင်း ရှိ၊ မရှိ ပြတ်သားစွာ မရပ်တည်သောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "It uses an informal register suited to social media captions.",
+          "textMm": "ဆိုရှယ်မီဒီယာစာသားများနှင့် ကိုက်ညီသော အလွတ်သဘောလေသံကို သုံးထားသောကြောင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exactly—antithesis pairs parallel grammar with contrasting ideas so cadence reinforces logic.",
+      "feedbackMm": "မှန်ကန်ပါသည် — antithesis သည် တူညီသောသဒ္ဒါပုံစံဖြင့် ဆန့်ကျင်ဘက်အတွေးကို တွဲဖက်ပေးသဖြင့် စည်းချက်က အကျိုးအကြောင်းကို ပိုမိုအားဖြည့်ပေးသည်။"
+    },
+    {
+      "id": "c2-u1-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Lexical Synthesis",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၄ — ဝေါဟာရပေါင်းစပ်ဖြည့်သွင်းခြင်း",
+      "promptEn": "Complete the summary sentence using exact terms from the passage.",
+      "promptMm": "ဆောင်းပါးမှ စကားလုံးအတိအကျများဖြင့် အနှစ်ချုပ်ဝါကျကို ဖြည့်သွင်းပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Disciplined understatement projects immediate ",
+        ", while balanced ",
+        " ensures that rhetorical ",
+        " reinforces logic."
+      ],
+      "correctAnswers": [
+        "gravitas",
+        "antithesis",
+        "cadence"
+      ],
+      "hintMm": "အရိပ်အမြွက် — တည်ကြည်လေးနက်မှု / ဆန့်ကျင်ဘက်ယှဉ်တွဲမှု / စကားစည်းချက်",
+      "feedbackEn": "Well done—'gravitas', 'antithesis', and 'cadence' capture the essay's three pillars of C2 persuasion.",
+      "feedbackMm": "ကောင်းမွန်ပါသည် — 'gravitas'၊ 'antithesis' နှင့် 'cadence' တို့က ဆောင်းပါး၏ အဓိကတိုင်ကြီး ၃ ခုကို အတိအကျဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u1-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "not altogether benign",
+          "mm": "လုံးဝအန္တရာယ်ကင်းတာမဟုတ် (ဘဏ်လုပ်ငန်း litotes)"
+        },
+        {
+          "en": "litotes vs. doublespeak",
+          "mm": "အဓိပ္ပာယ်ထက်မြက်စေသော လျှော့ပြောမှု နှင့် တာဝန်ရှောင်လွှဲစကား"
+        },
+        {
+          "en": "To V1 is to A; to V2 is to B",
+          "mm": "Antithetical parallelism (စည်းချက်ညီ နှိုင်းယှဉ်မှု)"
+        }
+      ],
+      "closingNoteEn": "Next, you will synthesize all three rhetorical devices into a 60+ word C2 editorial commentary.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဤစကားအလှနည်းစနစ် ၃ ခုလုံးကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါသော C2 အယ်ဒီတာ့သုံးသပ်ချက်တစ်ပုဒ် ရေးသားပါမည်။"
+    }
+  ]
+}

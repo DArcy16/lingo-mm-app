@@ -1,0 +1,136 @@
+{
+  "lessonId": "a2-u9-l4",
+  "unitId": "a2-u9",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Describing People & Places: Reading Comprehension",
+  "titleMm": "လူနှင့် နေရာများ ဖော်ပြပြောဆိုခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u9-l5",
+  "slides": [
+    {
+      "id": "a2-u9-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Local Neighborhood Blog",
+      "titleMm": "ရပ်ကွက်အကြောင်း ဘလော့ဂ်ပို့စ် ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a short blog post by a local writer recommending three favorite spots in her neighborhood—a morning tea shop, a bookstore cafe, and an evening walking path.",
+      "scenarioMm": "ဒေသခံစာရေးသူတစ်ဦးက သူမရဲ့ရပ်ကွက်ထဲက အကြိုက်ဆုံးနေရာ ၃ ခု (မနက်ခင်းလက်ဖက်ရည်ဆိုင်၊ စာအုပ်ဆိုင်ကော်ဖီဆိုင်နဲ့ ညနေခင်းလမ်းလျှောက်လမ်း) အကြောင်း ညွှန်းရေးထားတဲ့ ဘလော့ဂ်ပို့စ်ကို ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Read the blog post, tap 6 highlighted descriptive words, and match each spot to its special feature.",
+      "goalMm": "ဘလော့ဂ်ပို့စ်ကို ဖတ်ပြီး မျဉ်းသားထားတဲ့ ဝေါဟာရ ၆ လုံးကို နှိပ်ကြည့်ကာ နေရာတစ်ခုချင်းစီရဲ့ ထူးခြားချက်ကို ခွဲခြားပါမယ်။"
+    },
+    {
+      "id": "a2-u9-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Three Favorite Spots in My Neighborhood",
+      "titleMm": "ကျွန်မရပ်ကွက်ထဲက အကြိုက်ဆုံးနေရာ ၃ ခု",
+      "format": "article",
+      "senderOrAuthor": "Explore Mandalay Blog",
+      "paragraphs": [
+        {
+          "en": "Every neighborhood has hidden gems that tourists rarely see. Here are three local places where I spend almost every weekend.",
+          "mm": "ရပ်ကွက်တိုင်းမှာ ခရီးသွားတွေသိပ်မသိတဲ့ နေရာကောင်းလေးတွေ ရှိတတ်ပါတယ်။ စနေတနင်္ဂနွေတိုင်းလိုလို ကျွန်မသွားဖြစ်တဲ့ ဒေသခံနေရာ ၃ ခုကို မျှဝေပေးချင်ပါတယ်။"
+        },
+        {
+          "en": "First is U Ba's Tea Shop, a lively corner stall where neighbors gather at 6:30 AM. U Ba is a generous owner who remembers every regular customer's favorite order. I always recommend the crispy samosas that his wife makes fresh every morning.",
+          "mm": "ပထမဆုံးကတော့ မနက် ၆:၃၀ မှာ အိမ်နီးချင်းတွေဆုံကြတဲ့ ဦးဘလက်ဖက်ရည်ဆိုင်ပါ။ ဦးဘက ပုံမှန်ဖောက်သည်တိုင်း ဘာမှာတတ်လဲ မှတ်မိနေတဲ့ သဘောကောင်းတဲ့ဆိုင်ရှင်ပါ။ သူ့ဇနီး မနက်တိုင်းလတ်လတ်ဆတ်ဆတ်ကြော်တဲ့ ကြွပ်ရွတဲ့စမူဆာတွေကို အမြဲညွှန်းချင်ပါတယ်။"
+        },
+        {
+          "en": "Second is Page & Pour, a cozy two-story bookstore cafe that opened last year. Upstairs is a peaceful balcony where students read, study English, and enjoy cold brew coffee without any traffic noise.",
+          "mm": "ဒုတိယတစ်ခုက မနှစ်ကမှဖွင့်တဲ့ နှစ်ထပ်စာအုပ်ဆိုင်ကော်ဖီဆိုင်လေး Page & Pour ပါ။ အပေါ်ထပ်မှာ ကားသံတွေမကြားရဘဲ ကျောင်းသားတွေစာဖတ်၊ အင်္ဂလိပ်စာလေ့လာပြီး cold brew ကော်ဖီသောက်လို့ရတဲ့ အေးချမ်းတဲ့ဝရန်တာလေး ရှိပါတယ်။"
+        },
+        {
+          "en": "Finally, at 5:30 PM, I walk along the moat path—a scenic landmark where families jog, cycle, and watch the sunset turn the water gold. It's the best place to relax after a busy week.",
+          "mm": "နောက်ဆုံးအနေနဲ့ ညနေ ၅:၃၀ မှာ ကျုံးဘေးလမ်းအတိုင်း လမ်းလျှောက်ဖြစ်ပါတယ်။ မိသားစုတွေ ပြေးလွှား၊ စက်ဘီးစီးပြီး ရေပြင်ရွှေရောင်တောက်တဲ့နေဝင်ချိန်ကို ကြည့်လို့ရတဲ့ ရှုခင်းသာအထင်ကရနေရာပါ။ အလုပ်ရှုပ်တဲ့တစ်ပတ်ပြီးနောက် အပန်းဖြေဖို့ အကောင်းဆုံးနေရာပါပဲ။"
+        }
+      ],
+      "glossary": [
+        { "word": "hidden gems", "partOfSpeech": "noun phrase", "mm": "လူသိနည်းသော နေရာကောင်းလေးများ", "phonetic": "/ˈhɪd.ən dʒemz/" },
+        { "word": "lively", "partOfSpeech": "adjective", "mm": "စည်ကားသက်ဝင်သော", "phonetic": "/ˈlaɪv.li/" },
+        { "word": "regular", "partOfSpeech": "adjective", "mm": "ပုံမှန်လာနေကျဖြစ်သော", "phonetic": "/ˈreɡ.jə.lər/" },
+        { "word": "crispy", "partOfSpeech": "adjective", "mm": "ကြွပ်ရွသော", "phonetic": "/ˈkrɪs.pi/" },
+        { "word": "peaceful", "partOfSpeech": "adjective", "mm": "အေးချမ်းတိတ်ဆိတ်သော", "phonetic": "/ˈpiːs.fəl/" },
+        { "word": "scenic", "partOfSpeech": "adjective", "mm": "ရှုခင်းသာယာလှပသော", "phonetic": "/ˈsiː.nɪk/" }
+      ]
+    },
+    {
+      "id": "a2-u9-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: U Ba's Tea Shop",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၁ — ဦးဘလက်ဖက်ရည်ဆိုင်",
+      "promptEn": "What special thing does U Ba do for his regular customers?",
+      "promptMm": "ဦးဘက သူ့ပုံမှန်ဖောက်သည်တွေအတွက် ဘာထူးခြားတာ လုပ်ပေးတတ်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "He offers free Wi-Fi on a balcony", "textMm": "ဝရန်တာမှာ အခမဲ့ Wi-Fi ပေးတယ်" },
+        { "id": "b", "textEn": "He remembers every regular customer's favorite order", "textMm": "ပုံမှန်ဖောက်သည်တိုင်း အကြိုက်ဆုံးမှာနေကျကို မှတ်မိတယ်" },
+        { "id": "c", "textEn": "He opens only at 5:30 PM for sunset", "textMm": "ညနေ ၅:၃၀ နေဝင်ချိန်မှ ဖွင့်တယ်" },
+        { "id": "d", "textEn": "He lends English storybooks", "textMm": "အင်္ဂလိပ်ပုံပြင်စာအုပ်တွေ ငှားပေးတယ်" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! U Ba remembers every regular customer's favorite order.",
+      "feedbackMm": "မှန်ပါတယ်! ဦးဘက ပုံမှန်ဖောက်သည်တိုင်းရဲ့ အကြိုက်ဆုံးအမှာကို မှတ်မိနေတတ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Page & Pour Balcony",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၂ — Page & Pour ဝရန်တာ",
+      "promptEn": "Based on the blog post, is this statement True or False?",
+      "promptMm": "ဘလော့ဂ်ပို့စ်အရ အောက်ပါအချက် မှန်သလား၊ မှားသလား။",
+      "statementEn": "The upstairs balcony at Page & Pour is noisy because of heavy traffic.",
+      "statementMm": "Page & Pour အပေါ်ထပ်ဝရန်တာက ကားသံတွေကြောင့် ဆူညံနေပါတယ်။",
+      "excerptEn": "Upstairs is a peaceful balcony where students read, study English, and enjoy cold brew coffee without any traffic noise.",
+      "correctAnswer": false,
+      "feedbackEn": "False! It is a peaceful balcony without any traffic noise.",
+      "feedbackMm": "မှားပါတယ်! ကားသံမကြားရဘဲ အေးချမ်းတိတ်ဆိတ်တဲ့ ဝရန်တာ (peaceful balcony without any traffic noise) ပါ။"
+    },
+    {
+      "id": "a2-u9-l4-s5",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 3: Spot Summary",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၃ — နေရာများ အကျဉ်းချုပ်",
+      "promptEn": "Complete the summary using details from the blog post.",
+      "promptMm": "ဘလော့ဂ်ပို့စ်ထဲက အချက်အလက်တွေနဲ့ အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Page & Pour is a ",
+        " two-story bookstore cafe, and the moat path is a ",
+        " landmark for watching the sunset."
+      ],
+      "correctAnswers": ["cozy", "scenic"],
+      "wordBank": ["cozy", "crispy", "scenic", "regular"],
+      "hintMm": "သက်သောင့်သက်သာရှိသော (cozy) + ရှုခင်းသာယာသော (scenic)",
+      "feedbackEn": "Spot on! 'cozy' for Page & Pour and 'scenic' for the moat path.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! Page & Pour က 'cozy'၊ ကျုံးဘေးလမ်းက 'scenic' ပါ။"
+    },
+    {
+      "id": "a2-u9-l4-s6",
+      "type": "match_pairs",
+      "titleEn": "Reading Check 4: Glossary Match",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၄ — ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each descriptive word from the blog to its Myanmar meaning.",
+      "promptMm": "ဘလော့ဂ်ထဲက ဖော်ပြဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "g1", "leftText": "lively", "rightText": "စည်ကားသက်ဝင်သော" },
+        { "id": "g2", "leftText": "peaceful", "rightText": "အေးချမ်းတိတ်ဆိတ်သော" },
+        { "id": "g3", "leftText": "crispy", "rightText": "ကြွပ်ရွသော" },
+        { "id": "g4", "leftText": "hidden gems", "rightText": "လူသိနည်းသော နေရာကောင်းလေးများ" }
+      ],
+      "feedbackEn": "4/4! Using vivid adjectives like 'lively', 'peaceful', and 'scenic' makes your English shine.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! ဒီလိုသက်ဝင်တဲ့ နာမဝိသေသနတွေ သုံးတတ်ရင် အင်္ဂလိပ်စာ ပိုလှပလာပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "hidden gems that tourists rarely see", "mm": "ခရီးသွားတွေသိပ်မသိတဲ့ နေရာကောင်းလေးများ" },
+        { "en": "a generous owner who remembers every order", "mm": "အမှာတိုင်းကို မှတ်မိနေတဲ့ သဘောကောင်းတဲ့ဆိုင်ရှင်" },
+        { "en": "a peaceful balcony where students study", "mm": "ကျောင်းသားတွေစာလေ့လာတဲ့ အေးချမ်းတဲ့ဝရန်တာ" },
+        { "en": "a scenic landmark where families watch the sunset", "mm": "မိသားစုတွေ နေဝင်ချိန်ကြည့်တဲ့ ရှုခင်းသာအထင်ကရနေရာ" }
+      ],
+      "closingNoteEn": "Next in Lesson 5: Write your own vivid description of a favorite local place and person!",
+      "closingNoteMm": "သင်ခန်းစာ ၅ မှာ ကိုယ်ကြိုက်တဲ့နေရာနဲ့ လူတစ်ယောက်အကြောင်း ကိုယ်တိုင်ဖော်ပြရေးကြည့်ကြမယ်!"
+    }
+  ]
+}

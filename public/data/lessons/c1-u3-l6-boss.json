@@ -1,0 +1,264 @@
+{
+  "lessonId": "c1-u3-l6",
+  "unitId": "c1-u3",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "C1 Unit 3 Boss Challenge: Crisis Communication",
+  "titleMm": "C1 Unit 3 စိန်ခေါ်မှုစာမေးပွဲ - အကျပ်အတည်းကာလ ဆက်သွယ်ပြောဆိုမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u4-l1",
+  "slides": [
+    {
+      "id": "c1-u3-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: 'At no point' Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၁ - 'At no point' ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "promptEn": "Which sentence applies C1 crisis inversion accurately?",
+      "promptMm": "C1 အကျပ်အတည်း ရှေ့နောက်ပြောင်းသဒ္ဒါကို မှန်ကန်စွာသုံးထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "At no point the engineering team concealed the routing fault.",
+          "textMm": "At no point the engineering team concealed the routing fault."
+        },
+        {
+          "id": "b",
+          "textEn": "At no point did the engineering team conceal the routing fault.",
+          "textMm": "At no point did the engineering team conceal the routing fault."
+        },
+        {
+          "id": "c",
+          "textEn": "At no point did the engineering team concealed the routing fault.",
+          "textMm": "At no point did the engineering team concealed the routing fault."
+        },
+        {
+          "id": "d",
+          "textEn": "At no point concealed the engineering team the routing fault.",
+          "textMm": "At no point concealed the engineering team the routing fault."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'At no point did + Subject + base verb (conceal)' is the exact inverted form.",
+      "feedbackMm": "မှန်ပါတယ်။ 'At no point did + Subject + V1 (conceal)' သည် မှန်ကန်သောပုံစံဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u3-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Precision Action Verb",
+      "titleMm": "စိန်ခေါ်မှု ၂ - တိကျသောပြုပြင်ရေးကြိယာ",
+      "promptEn": "Type the formal verb meaning 'to correct or fix an error or fault'.",
+      "promptMm": "'အမှား သို့မဟုတ် ချို့ယွင်းချက်ကို ပြန်လည်ပြုပြင်တည့်မတ်သည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Engineers worked overnight to ",
+        " the billing discrepancy."
+      ],
+      "correctAnswers": [
+        "rectify"
+      ],
+      "hintMm": "r... ဖြင့်စသည်",
+      "feedbackEn": "Spot on! 'Rectify a fault / discrepancy' is crisp C1 executive usage.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: 'Only by' Remediation Pledge",
+      "titleMm": "စိန်ခေါ်မှု ၃ - 'Only by' ကတိကဝတ်ဝါကျ",
+      "promptEn": "Arrange the words to build an inverted C1 remediation commitment.",
+      "promptMm": "'Only by' ရှေ့နောက်ပြောင်း ကတိကဝတ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ပွင့်လင်းမြင်သာသော သုံးသပ်ချက်ထုတ်ပြန်မှသာလျှင် ကျွန်ုပ်တို့သည် ယုံကြည်စိတ်ချရမှုကို ပြန်လည်တည်ဆောက်နိုင်ပါမည်။",
+      "scrambledWords": [
+        "we",
+        "post-mortem",
+        "Only",
+        "credibility.",
+        "by",
+        "can",
+        "a",
+        "publishing",
+        "rebuild",
+        "full"
+      ],
+      "correctOrder": [
+        "Only",
+        "by",
+        "publishing",
+        "a",
+        "full",
+        "post-mortem",
+        "can",
+        "we",
+        "rebuild",
+        "credibility."
+      ],
+      "feedbackEn": "Flawless C1 inversion!",
+      "feedbackMm": "C1 ရှေ့နောက်ပြောင်းဝါကျ အလွန်တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Crisis Strategy",
+      "titleMm": "စိန်ခေါ်မှု ၄ - အကျပ်အတည်းဗျူဟာ",
+      "promptEn": "Decide if the following communications principle is True or False.",
+      "promptMm": "အောက်ပါ ဆက်သွယ်ရေးမူဝါဒ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Using evasive passive phrases like 'mistakes were made' usually calms public backlash faster than an unequivocal apology.",
+      "statementMm": "'mistakes were made' ကဲ့သို့ ရှောင်လွှဲသော Passive စကားစုများသုံးခြင်းက ပြတ်သားသောတောင်းပန်မှုထက် လူထုကန့်ကွက်မှုကို ပိုမြန်မြန်ငြိမ်စေသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Evasive phrasing and blame deflection almost always amplify public backlash.",
+      "feedbackMm": "မှားပါတယ်။ ရှောင်လွှဲသောအသုံးအနှုန်းများက လူထုကန့်ကွက်မှုကို ပိုမိုကြီးထွားစေလေ့ရှိသည်။"
+    },
+    {
+      "id": "c1-u3-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Crisis & Reputation Lexis",
+      "titleMm": "စိန်ခေါ်မှု ၅ - အကျပ်အတည်းနှင့် ဂုဏ်သိက္ခာဝေါဟာရများ",
+      "promptEn": "Match each C1 crisis term with its Myanmar meaning.",
+      "promptMm": "C1 အကျပ်အတည်းဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "repercussion",
+          "rightMm": "နောက်ဆက်တွဲဆိုးကျိုး / ဂယက်ရိုက်ခတ်မှု"
+        },
+        {
+          "id": "m2",
+          "leftEn": "redress",
+          "rightMm": "နစ်နာမှုအတွက် လက်တွေ့ပြန်လည်ကုစားပေးမှု"
+        },
+        {
+          "id": "m3",
+          "leftEn": "deflect",
+          "rightMm": "အပြစ် သို့မဟုတ် အာရုံကို တခြားဘက်လွှဲချသည်"
+        },
+        {
+          "id": "m4",
+          "leftEn": "candor",
+          "rightMm": "ပွင့်လင်းရိုးသားမှု"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်စွာ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Press Briefing Listening Check",
+      "titleMm": "စိန်ခေါ်မှု ၆ - သတင်းစာရှင်းလင်းပွဲ နားထောင်မှုစစ်ဆေးခြင်း",
+      "promptEn": "Listen to the spokesperson's update. What has the company already completed, and what is still pending?",
+      "promptMm": "ပြောရေးဆိုခွင့်ရှိသူ၏ ရှင်းလင်းချက်ကို နားထောင်ပါ။ ကုမ္ပဏီက ဘာလုပ်ပြီးပြီလဲ၊ ဘာစောင့်ဆိုင်းနေဆဲလဲ။",
+      "audioText": "Pending the independent security audit due next week, we have already rectified the server fault and issued automatic refunds to every affected subscriber.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The audit is finished, but refunds have not been issued yet.",
+          "textMm": "စစ်ဆေးမှုပြီးသွားပြီဖြစ်သော်လည်း ငွေပြန်မအမ်းရသေးပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "The server fault is fixed and refunds are issued; the independent audit is still pending.",
+          "textMm": "ဆာဗာချို့ယွင်းချက်ပြုပြင်ပြီး ငွေပြန်အမ်းပြီးဖြစ်ကာ သီးခြားလုံခြုံရေးစစ်ဆေးမှုကို စောင့်ဆိုင်းနေဆဲဖြစ်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Neither the server fault nor the refunds have started yet.",
+          "textMm": "ဆာဗာပြုပြင်မှုနှင့် ငွေပြန်အမ်းမှု နှစ်ခုစလုံး မစတင်ရသေးပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "The company canceled the independent security audit.",
+          "textMm": "ကုမ္ပဏီက သီးခြားလုံခြုံရေးစစ်ဆေးမှုကို ဖျက်သိမ်းလိုက်သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! 'Pending the independent security audit' tells us the audit is still awaited while the fix and refunds are done.",
+      "feedbackMm": "မှန်ပါတယ်။ ဆာဗာပြုပြင်ခြင်းနှင့် ငွေပြန်အမ်းခြင်းပြီးစီးပြီး သီးခြားလုံခြုံရေးစစ်ဆေးမှုကို စောင့်ဆိုင်းနေဆဲဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u3-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Core Crisis Noun",
+      "titleMm": "စိန်ခေါ်မှု ၇ - အဓိကအကျပ်အတည်းဝေါဟာရ",
+      "promptEn": "Type the noun meaning 'a strong, sudden negative public reaction'.",
+      "promptMm": "'ပြင်းထန်သော လူထုကန့်ကွက်တုံ့ပြန်မှု' ဟု အဓိပ္ပာယ်ရသော နာမ်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "The evasive apology sparked an immediate ",
+        " across social media."
+      ],
+      "correctAnswers": [
+        "backlash"
+      ],
+      "hintMm": "back + lash (b... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Spark / trigger a backlash' is an essential C1 media collocation.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Executive Tone Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အမှုဆောင်လေသံ စစ်ဆေးခြင်း",
+      "promptEn": "Which public sentence best reflects C1 crisis-leadership credibility?",
+      "promptMm": "C1 အဆင့် အကျပ်အတည်းခေါင်းဆောင်မှု ယုံကြည်စိတ်ချရမှုကို အကောင်းဆုံးဖော်ပြထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "What matters most at this juncture is rectifying every affected account and publishing an unvarnished post-mortem.",
+          "textMm": "What matters most at this juncture is rectifying every affected account and publishing an unvarnished post-mortem."
+        },
+        {
+          "id": "b",
+          "textEn": "We regret if anyone felt annoyed by circumstances beyond our control.",
+          "textMm": "We regret if anyone felt annoyed by circumstances beyond our control."
+        },
+        {
+          "id": "c",
+          "textEn": "Stop spreading fake allegations—our app is fine now.",
+          "textMm": "Stop spreading fake allegations—our app is fine now."
+        },
+        {
+          "id": "d",
+          "textEn": "Mistakes were unfortunately made somewhere in the system.",
+          "textMm": "Mistakes were unfortunately made somewhere in the system."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Peak C1 crisis leadership—focused, candid, and tied to verifiable remediation!",
+      "feedbackMm": "C1 အကျပ်အတည်းခေါင်းဆောင်မှု စံချိန်စံညွှန်းအပြည့်အဝ ရှိပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Closing Crisis Principle",
+      "titleMm": "စိန်ခေါ်မှု ၉ - အကျပ်အတည်းနိဂုံးချုပ်ဝါကျ",
+      "promptEn": "Order the words to complete this C1 leadership maxim.",
+      "promptMm": "C1 ခေါင်းဆောင်မှုနိဂုံးချုပ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "မည်သည့်အချိန်တွင်မျှ ခေါင်းဆောင်များသည် ပွင့်လင်းရိုးသားမှုကို အားနည်းမှုနှင့် မရောထွေးသင့်ပါ။",
+      "scrambledWords": [
+        "confuse",
+        "At",
+        "with",
+        "point",
+        "candor",
+        "should",
+        "no",
+        "leaders",
+        "weakness."
+      ],
+      "correctOrder": [
+        "At",
+        "no",
+        "point",
+        "should",
+        "leaders",
+        "confuse",
+        "candor",
+        "with",
+        "weakness."
+      ],
+      "feedbackEn": "Brilliant finish! You've mastered C1 Unit 3 Crisis Communication & Reputation Management!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါတယ်! C1 Unit 3 အကျပ်အတည်းကာလ ဆက်သွယ်ပြောဆိုမှုကို ကျွမ်းကျင်သွားပါပြီ!"
+    }
+  ]
+}

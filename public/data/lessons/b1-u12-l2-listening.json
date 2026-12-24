@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u12-l2",
+  "unitId": "b1-u12",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Launch Week Milestone Sync",
+  "titleMm": "Launch Week မှတ်တိုင်များ ညှိနှိုင်းဆွေးနွေးခြင်းကို နားထောင်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u12-l3",
+  "slides": [
+    {
+      "id": "b1-u12-l2-s1",
+      "type": "intro",
+      "titleEn": "Tracking Deadlines in a Planning Call",
+      "titleMm": "စီမံကိန်းညှိနှိုင်းခေါ်ဆိုမှုတွင် သတ်မှတ်ရက်များ ဖမ်းယူနားထောင်ခြင်း",
+      "scenarioEn": "May Myat, Ko Zwe, and Thant Sin are syncing on Monday morning to confirm what each team will be doing during launch week and what they will have wrapped up by Friday's demo.",
+      "scenarioMm": "မေမြတ်၊ ကိုဇွဲနဲ့ သန့်စင်တို့ တနင်္လာနေ့မနက် အစည်းအဝေးမှာ launch week အတွင်း အဖွဲ့တစ်ခုချင်းစီ ဘာလုပ်နေကြမလဲနဲ့ သောကြာနေ့ demo မတိုင်ခင် ဘာတွေပြီးစီးထားမလဲ ညှိနှိုင်းနေကြပါတယ်။",
+      "goalEn": "Distinguish 'we'll be + V-ing' from 'we'll have + V3' at natural 1.0x speed.",
+      "goalMm": "ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် ပြောသော 'we'll be + V-ing' နဲ့ 'we'll have + V3' ကွာခြားချက်ကို ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "b1-u12-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Countdown to Demo Day",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — Demo Day အတွက် ပြင်ဆင်မှု",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for what will be happening on Wednesday afternoon and what will be completed by Thursday evening.",
+      "contextHintMm": "ဗုဒ္ဓဟူးနေ့နေ့လယ်မှာ ဘာလုပ်နေမလဲနဲ့ ကြာသပတေးနေ့ညနေအမီ ဘာတွေပြီးစီးထားမလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "May Myat",
+          "gender": "female",
+          "en": "Morning everyone! Are we still on track for Friday's public demo?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ အားလုံး။ သောကြာနေ့ demo ပွဲအတွက် အစီအစဉ်အတိုင်း ချောမွေ့နေသေးလား။"
+        },
+        {
+          "speaker": "Ko Zwe",
+          "gender": "male",
+          "en": "Yes! By tomorrow evening, the engineering team will have fixed the last three payment bugs.",
+          "mm": "ဟုတ်ကဲ့။ မနက်ဖြန်ညနေအမီ အင်ဂျင်နီယာအဖွဲ့က ကျန်နေတဲ့ ငွေပေးချေမှု bug သုံးခုကို ပြင်ပြီးသား ဖြစ်နေပါလိမ့်မယ်။"
+        },
+        {
+          "speaker": "Thant Sin",
+          "gender": "male",
+          "en": "Awesome. On Wednesday afternoon, my team will be recording the walkthrough videos for new users.",
+          "mm": "အရမ်းကောင်းတယ်။ ဗုဒ္ဓဟူးနေ့နေ့လယ်မှာ ကျွန်တော့်အဖွဲ့က အသုံးပြုသူအသစ်တွေအတွက် လမ်းညွှန်ဗီဒီယိုတွေ ရိုက်ကူးနေကြပါလိမ့်မယ်။"
+        },
+        {
+          "speaker": "May Myat",
+          "gender": "female",
+          "en": "Great. By the time we rehearse on Thursday at 4 p.m., we'll have finalized the slide deck and uploaded all clips.",
+          "mm": "ကောင်းပါတယ်။ ကြာသပတေးနေ့ ညနေ ၄ နာရီ အစမ်းလေ့ကျင့်တဲ့အချိန်ကျရင် slide deck ကို အပြီးသတ်ပြီး ဗီဒီယိုအားလုံး တင်ပြီးသား ဖြစ်နေပါမယ်။"
+        },
+        {
+          "speaker": "Ko Zwe",
+          "gender": "male",
+          "en": "Sounds solid. As soon as Thursday's rehearsal wraps up, we'll lock the code so nothing breaks before Friday.",
+          "mm": "သေချာပါတယ်။ ကြာသပတေးနေ့ အစမ်းလေ့ကျင့်မှု ပြီးဆုံးတာနဲ့ သောကြာနေ့မတိုင်ခင် ဘာမှမပျက်အောင် ကုဒ်ကို lock ချထားလိုက်ပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Contrast 'will be' vs. 'will have'",
+      "titleMm": "စာသားနှင့်တွဲ၍ နားထောင်ခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice how 'By [deadline]' pairs with 'will have + V3', while 'On Wednesday afternoon' pairs with 'will be + V-ing'.",
+      "contextHintMm": "'By + သတ်မှတ်ချိန်' က 'will have + V3' နဲ့ တွဲပြီး 'On Wednesday afternoon' က 'will be + V-ing' နဲ့ တွဲသုံးထားတာ သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "May Myat",
+          "gender": "female",
+          "en": "Morning everyone! Are we still on track for Friday's public demo?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ အားလုံး။ သောကြာနေ့ demo ပွဲအတွက် အစီအစဉ်အတိုင်း ချောမွေ့နေသေးလား။"
+        },
+        {
+          "speaker": "Ko Zwe",
+          "gender": "male",
+          "en": "Yes! By tomorrow evening, the engineering team will have fixed the last three payment bugs.",
+          "mm": "ဟုတ်ကဲ့။ မနက်ဖြန်ညနေအမီ အင်ဂျင်နီယာအဖွဲ့က ကျန်နေတဲ့ ငွေပေးချေမှု bug သုံးခုကို ပြင်ပြီးသား ဖြစ်နေပါလိမ့်မယ်။"
+        },
+        {
+          "speaker": "Thant Sin",
+          "gender": "male",
+          "en": "Awesome. On Wednesday afternoon, my team will be recording the walkthrough videos for new users.",
+          "mm": "အရမ်းကောင်းတယ်။ ဗုဒ္ဓဟူးနေ့နေ့လယ်မှာ ကျွန်တော့်အဖွဲ့က အသုံးပြုသူအသစ်တွေအတွက် လမ်းညွှန်ဗီဒီယိုတွေ ရိုက်ကူးနေကြပါလိမ့်မယ်။"
+        },
+        {
+          "speaker": "May Myat",
+          "gender": "female",
+          "en": "Great. By the time we rehearse on Thursday at 4 p.m., we'll have finalized the slide deck and uploaded all clips.",
+          "mm": "ကောင်းပါတယ်။ ကြာသပတေးနေ့ ညနေ ၄ နာရီ အစမ်းလေ့ကျင့်တဲ့အချိန်ကျရင် slide deck ကို အပြီးသတ်ပြီး ဗီဒီယိုအားလုံး တင်ပြီးသား ဖြစ်နေပါမယ်။"
+        },
+        {
+          "speaker": "Ko Zwe",
+          "gender": "male",
+          "en": "Sounds solid. As soon as Thursday's rehearsal wraps up, we'll lock the code so nothing breaks before Friday.",
+          "mm": "သေချာပါတယ်။ ကြာသပတေးနေ့ အစမ်းလေ့ကျင့်မှု ပြီးဆုံးတာနဲ့ သောကြာနေ့မတိုင်ခင် ဘာမှမပျက်အောင် ကုဒ်ကို lock ချထားလိုက်ပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: 'we'll have' (/wiːləv/) & 'I'll be' (/aɪlbi/)",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်မှတ်ချက် — 'we'll have' နှင့် 'I'll be'",
+      "focusSound": "we'll have /wiːləv/ • I'll be /aɪlbi/",
+      "tipEn": "In fast workplace updates, 'we will have' shrinks to two quick beats: 'we'll-əv' (/wiːləv/), and 'I will be' becomes a smooth 'I'll-be' (/aɪlbi/). Listen to the main verb right after it ('finalized' = V3 vs. 'recording' = V-ing) to confirm the tense immediately.",
+      "tipMm": "လုပ်ငန်းခွင်မှာ မြန်မြန်ပြောတဲ့အခါ 'we will have' ကို 'ဝီးလဗ်' (/wiːləv/)၊ 'I will be' ကို 'အိုင်းလ်ဘီ' (/aɪlbi/) လို့ တိုတိုဆက်ထွက်ကြပါတယ်။ နောက်ကလိုက်တဲ့ ကြိယာက V3 ('finalized') လား၊ V-ing ('recording') လား ဖမ်းနားထောင်ရင် ကာလကို ချက်ချင်းသိနိုင်ပါတယ်။",
+      "examples": [
+        {
+          "text": "we'll have finalized the slide deck",
+          "mmPhonetic": "ဝီးလဗ် ဖိုင်နယ်လိုက်ဇ်တ် သ စလိုက် ဒက်ခ်",
+          "noteMm": "'we'll have' ကို ဝီးလဗ် လို့ တစ်ဆက်တည်း ကြားရပါမယ်"
+        },
+        {
+          "text": "my team will be recording the videos",
+          "mmPhonetic": "မိုင် တီးမ် ဝီလ် ဘီ ရီကော့ဒင်း သ ဗီဒီယိုစ်",
+          "noteMm": "'will be + -ing' က အဲဒီအချိန်မှာ လုပ်နေဆဲဖြစ်ကြောင်း ပြပါတယ်"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Wednesday Afternoon",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် — ဗုဒ္ဓဟူးနေ့နေ့လယ် အစီအစဉ်",
+      "promptEn": "What will Thant Sin's team be doing on Wednesday afternoon?",
+      "promptMm": "ဗုဒ္ဓဟူးနေ့နေ့လယ်မှာ သန့်စင်ရဲ့အဖွဲ့က ဘာလုပ်နေကြမှာလဲ။",
+      "audioText": "On Wednesday afternoon, my team will be recording the walkthrough videos for new users.",
+      "options": [
+        { "id": "a", "textEn": "Fixing the last three payment bugs" },
+        { "id": "b", "textEn": "Recording walkthrough videos for new users" },
+        { "id": "c", "textEn": "Rehearsing the public demo" },
+        { "id": "d", "textEn": "Locking the production code" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'will be recording' tells us what will be in progress on Wednesday afternoon.",
+      "feedbackMm": "မှန်ပါတယ်။ ဗုဒ္ဓဟူးနေ့နေ့လယ်မှာ အသုံးပြုသူအသစ်တွေအတွက် လမ်းညွှန်ဗီဒီယိုတွေ ရိုက်ကူးနေကြမှာပါ။"
+    },
+    {
+      "id": "b1-u12-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Code Lock Timing",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ကုဒ် lock ချမည့်အချိန်",
+      "promptEn": "Listen to Ko Zwe's last line and decide if the statement is true or false.",
+      "promptMm": "ကိုဇွဲရဲ့ နောက်ဆုံးစကားကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "As soon as Thursday's rehearsal wraps up, we'll lock the code so nothing breaks before Friday.",
+      "statementEn": "The engineering team will lock the code right after Thursday's rehearsal finishes.",
+      "statementMm": "ကြာသပတေးနေ့ အစမ်းလေ့ကျင့်မှု ပြီးဆုံးတာနဲ့ အင်ဂျင်နီယာအဖွဲ့က ကုဒ်ကို lock ချထားမည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! 'As soon as Thursday's rehearsal wraps up' means immediately after it finishes.",
+      "feedbackMm": "မှန်ပါတယ်။ ကြာသပတေးနေ့ အစမ်းလေ့ကျင့်မှု ပြီးဆုံးတာနဲ့ ချက်ချင်း lock ချမှာပါ။"
+    },
+    {
+      "id": "b1-u12-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listen & Type the Present Simple Verb",
+      "titleMm": "နားထောင်ပြီး Present Simple ကြိယာ ရိုက်ထည့်ပါ",
+      "promptEn": "Listen to May Myat and type the exact Present Simple verb she uses after 'By the time we'.",
+      "promptMm": "မေမြတ်ရဲ့ စကားကို နားထောင်ပြီး 'By the time we' နောက်က Present Simple ကြိယာကို ရိုက်ထည့်ပါ။",
+      "audioText": "By the time we rehearse on Thursday at 4 p.m., we'll have finalized the slide deck and uploaded all clips.",
+      "mode": "type",
+      "sentenceParts": [
+        "By the time we ",
+        " on Thursday at 4 p.m., we'll have finalized the slide deck."
+      ],
+      "correctAnswers": ["rehearse"],
+      "hintMm": "အစမ်းလေ့ကျင့်သည် ('rehearse') — 'by the time' နောက်မှာ 'will' မပါပါ။",
+      "feedbackEn": "Spot on! Notice how 'by the time' takes Present Simple ('rehearse') even when talking about Thursday.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ ကြာသပတေးနေ့အကြောင်း ပြောနေပေမဲ့ 'by the time' နောက်မှာ Present Simple ('rehearse') ကိုပဲ သုံးပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်ခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Catch compressed 'we'll have' (/wiːləv/) + V3 for deadlines ('By tomorrow evening...').",
+          "mm": "သတ်မှတ်ရက်အတွက် 'we'll have' (/wiːləv/) + V3 ကို ဖမ်းနားထောင်ပါ။"
+        },
+        {
+          "en": "Catch 'will be + V-ing' for scheduled work in progress ('On Wednesday afternoon...').",
+          "mm": "အချိန်အတိအကျမှာ လုပ်နေမယ့်အလုပ်အတွက် 'will be + V-ing' ကို ဖမ်းနားထောင်ပါ။"
+        },
+        {
+          "en": "'As soon as' + Present Simple signals an immediate next step.",
+          "mm": "'As soon as' + Present Simple ဟာ ချက်ချင်းဆက်လုပ်မယ့် အဆင့်ကို ညွှန်ပြပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, practice speaking clearly about your own milestones and deadlines in Lesson 3!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ မှာ သင့်ရဲ့ မှတ်တိုင်တွေနဲ့ သတ်မှတ်ရက်တွေအကြောင်း အသံထွက်ပြောဆို လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

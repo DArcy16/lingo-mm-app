@@ -1,0 +1,149 @@
+{
+  "lessonId": "a2-u12-l5",
+  "unitId": "a2-u12",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Past Habits, Childhood & Life Changes: Sentence Writing",
+  "titleMm": "ငယ်ဘဝအလေ့အထများနှင့် ဘဝအပြောင်းအလဲများ — အရေးစွမ်းရည် လေ့ကျင့်ခန်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u12-l6",
+  "slides": [
+    {
+      "id": "a2-u12-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing 'Then & Now' Contrasts",
+      "titleMm": "'အရင်တုန်းကနဲ့ အခု' နှိုင်းယှဉ်ဝါကျများ ရေးသားခြင်း",
+      "scenarioEn": "In Burmese, 'အရင်က ... လုပ်လေ့ရှိခဲ့တယ်' puts the habit phrase at the end of the verb. In English, put 'used to' right before the base verb (V1) and connect the present change with ', but now...'.",
+      "scenarioMm": "မြန်မာလို 'အရင်က ... လုပ်လေ့ရှိခဲ့တယ်' မှာ 'လေ့ရှိခဲ့တယ်' က ဝါကျအဆုံးမှာနေပေမဲ့ အင်္ဂလိပ်လိုမှာ 'used to' ကို V1 ရှေ့တည့်တည့်မှာထားပြီး လက်ရှိအပြောင်းအလဲကို ', but now...' နဲ့ ဆက်ရေးပါတယ်။",
+      "goalEn": "Build clean 'used to' sentences and write a 3-sentence 'Then & Now' mini paragraph.",
+      "goalMm": "'used to' ဝါကျများကို မှန်ကန်စွာ တည်ဆောက်ပြီး စာကြောင်း (၃) ကြောင်းပါ 'အရင်ကနဲ့ အခု' စာပိုဒ်တို ရေးသားမည်။"
+    },
+    {
+      "id": "a2-u12-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English Past Habit Order",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် အတိတ်အလေ့အထ ဝါကျအစီအစဉ် နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "Subject + used to + V1 + Object + Time",
+      "patternTitleMm": "ကတ္တား + used to + V1 + ကံ + အချိန်",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော်", "role": "subject" },
+        { "label": "Time", "textMm": "ညတိုင်း", "role": "time" },
+        { "label": "Object", "textMm": "ကာတွန်းစာအုပ်တွေ", "role": "object" },
+        { "label": "Verb + Habit End", "textMm": "ဖတ်လေ့ရှိခဲ့တယ်", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "I", "role": "subject" },
+        { "label": "used to + Verb", "textEn": "used to read", "role": "verb" },
+        { "label": "Object", "textEn": "comic books", "role": "object" },
+        { "label": "Time", "textEn": "every night.", "role": "time" }
+      ],
+      "noteMm": "အင်္ဂလိပ်လိုရေးတဲ့အခါ Subject နောက်မှာ 'used to + V1' ကို ချက်ချင်းလိုက်ရေးပြီး Object နဲ့ Time ကို နောက်ကနေ အစဉ်အတိုင်း ထည့်ပေးပါ။"
+    },
+    {
+      "id": "a2-u12-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Past vs. Present",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁) — အတိတ်နှင့် ပစ္စုပ္ပန်",
+      "promptEn": "Arrange the words to describe a past habit that stopped.",
+      "promptMm": "အရင်ကလုပ်ခဲ့ပေမဲ့ အခုမလုပ်တော့တဲ့ အလေ့အထဝါကျ တည်ဆောက်ပါ။",
+      "meaningMm": "ကျွန်တော် အရင်က ညတိုင်း ဂိမ်းဆော့လေ့ရှိခဲ့တယ်။",
+      "scrambledWords": ["every", "used", "games", "I", "play", "to", "night."],
+      "correctOrder": ["I", "used", "to", "play", "games", "every", "night."],
+      "feedbackEn": "Clean SVO order! 'I used to play' + 'games' + 'every night.'",
+      "feedbackMm": "ဝါကျအစီအစဉ် အရမ်းသေသပ်မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Negative Past Habit",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂) — အတိတ်အငြင်းဝါကျ",
+      "promptEn": "Fill in the blanks to contrast what she didn't do before with what she does now.",
+      "promptMm": "အရင်က မလုပ်ခဲ့တာနဲ့ အခုလုပ်နေတာကို နှိုင်းယှဉ်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "She didn't ",
+        " to wake up early, ",
+        " now she jogs at 6 AM every morning."
+      ],
+      "correctAnswers": ["use", "but"],
+      "wordBank": ["use", "used", "but", "anymore"],
+      "hintMm": "'didn't' နောက်မှာ 'use' (d မပါ) နဲ့ ဆန့်ကျင်ဘက်ဆက်စကားလုံး 'but' ကို ရွေးပါ။",
+      "feedbackEn": "Great! 'didn't use to..., but now...' is a clear and natural contrast pattern.",
+      "feedbackMm": "မှန်ပါတယ်။ 'didn't use to..., but now...' က အပြောင်းအလဲကို ပြောရာမှာ အရှင်းဆုံးပုံစံပါ။"
+    },
+    {
+      "id": "a2-u12-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Practice",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃) — ကိုယ်တိုင်ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two missing words to complete the sentence about a town that changed.",
+      "promptMm": "မြို့တစ်မြို့ ပြောင်းလဲသွားပုံအကြောင်း လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "There ",
+        " to be a small market here, but it isn't here ",
+        "."
+      ],
+      "correctAnswers": ["used", "anymore"],
+      "hintMm": "ပထမကွက်လပ်မှာ 'used' နဲ့ ဒုတိယကွက်လပ်မှာ 'မရှိတော့ဘူး' (anymore) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'There used to be..., but it isn't here anymore.'",
+      "feedbackMm": "တော်လိုက်တာ။ 'There used to be...' နဲ့ 'anymore' ကို မှန်ကန်စွာ ရိုက်ထည့်နိုင်ပါပြီ။",
+      "srsSeed": {
+        "term": "not ... anymore",
+        "meaningMm": "(အခု) မ...တော့ဘူး",
+        "exampleEn": "There used to be a small market here, but it isn't here anymore."
+      }
+    },
+    {
+      "id": "a2-u12-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Then & Now",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — အရင်တုန်းကနဲ့ အခု",
+      "promptEn": "Write a short 3-sentence paragraph about how your life or habits have changed. Include: (1) something you 'used to' do, (2) something you 'didn't use to' do, and (3) what you do 'now'.",
+      "promptMm": "ကိုယ့်ဘဝ ဒါမှမဟုတ် အလေ့အထတွေ ဘယ်လိုပြောင်းလဲသွားသလဲ စာကြောင်း (၃) ကြောင်းရေးပါ။ (၁) အရင်ကလုပ်လေ့ရှိခဲ့တာ ('used to')၊ (၂) အရင်ကမလုပ်ခဲ့ဖူးတာ ('didn't use to')၊ (၃) အခုလုပ်နေတာ ('now') ထည့်ရေးပါ။",
+      "minWords": 18,
+      "placeholderEn": "When I was younger, I used to... I didn't use to..., but now...",
+      "requiredKeywords": ["used to", "didn't use to", "now"],
+      "selfCheckItems": [
+        {
+          "en": "I used 'used to + V1' for a past habit.",
+          "mm": "အတိတ်အလေ့အထအတွက် 'used to + V1' ကို သုံးထားသည်။"
+        },
+        {
+          "en": "I wrote 'didn't use to + V1' (without '-d' on 'use').",
+          "mm": "'didn't use to + V1' ကို ('use' မှာ -d မပါဘဲ) မှန်ကန်စွာ ရေးထားသည်။"
+        },
+        {
+          "en": "I contrasted it with my life 'now'.",
+          "mm": "လက်ရှိအခြေအနေ ('now') နှင့် နှိုင်းယှဉ်ဖော်ပြထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "When I was a student, I used to stay up past midnight every day. I didn't use to exercise or cook my own meals. Now I wake up early, go for a walk, and cook healthy food at home.",
+      "modelAnswerMm": "ကျောင်းသားဘဝတုန်းက နေ့တိုင်း ညသန်းခေါင်ကျော်အထိ မအိပ်ဘဲနေလေ့ရှိခဲ့တယ်။ လေ့ကျင့်ခန်းလည်း မလုပ်ခဲ့သလို ကိုယ်တိုင်လည်း မချက်စားခဲ့ဘူး။ အခုတော့ စောစောထ၊ လမ်းလျှောက်ပြီး အိမ်မှာပဲ ကျန်းမာရေးနဲ့ညီညွတ်တဲ့ အစားအစာတွေ ချက်စားနေပါပြီ။",
+      "feedbackEn": "Wonderful writing! Check your sentences against the model answer and self-check list.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ကိုယ်ရေးထားတာကို နမူနာအဖြေနဲ့ တိုက်စစ်ပြီး အမှန်ခြစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "a2-u12-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးစွမ်းရည် အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "S + used to + V1..., but now S + Present Simple.",
+          "mm": "အရင်က ... လုပ်လေ့ရှိခဲ့ပေမဲ့ အခုတော့ ... လုပ်နေပြီ။"
+        },
+        {
+          "en": "S + didn't use to + V1..., but now...",
+          "mm": "အရင်က ... မလုပ်ခဲ့ဖူးဘူး၊ ဒါပေမဲ့ အခုတော့..."
+        },
+        {
+          "en": "There used to be..., but it isn't here anymore.",
+          "mm": "အရင်က ... ရှိခဲ့ဖူးပေမဲ့ အခုတော့ မရှိတော့ဘူး။"
+        }
+      ],
+      "closingNoteEn": "Time for the final A2 Boss Quiz! Pass with 80% or higher to complete CEFR A2 and unlock B1.",
+      "closingNoteMm": "A2 အဆင့်ရဲ့ နောက်ဆုံး Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက်ရပြီး CEFR A2 ကို အောင်မြင်စွာ ပြီးဆုံးလိုက်ပါ။"
+    }
+  ]
+}

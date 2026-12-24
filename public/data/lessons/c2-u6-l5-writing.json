@@ -1,0 +1,167 @@
+{
+  "lessonId": "c2-u6-l5",
+  "unitId": "c2-u6",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Literary Stylistics, Irony & Aesthetic Criticism: Sentence Writing",
+  "titleMm": "စာပေဟန်ပန်ဗေဒ၊ သရော်မှုအနုပညာနှင့် အလှဗေဒဝေဖန်ရေး — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u6-l6",
+  "slides": [
+    {
+      "id": "c2-u6-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing a C2 Cultural & Literary Review",
+      "titleMm": "C2 အဆင့် ယဉ်ကျေးမှုနှင့် စာပေဝေဖန်ချက် ရေးသားခြင်း",
+      "scenarioEn": "Imagine you are writing the lead capsule review for an international arts journal covering a quiet regional film or novel about a disappearing riverside town. Craft a 60+ word C2 review capturing style, irony, and lasting resonance.",
+      "scenarioMm": "ပျောက်ကွယ်လုနီးပါး မြစ်ကမ်းမြို့လေးအကြောင်း ရိုက်ကူးထားသော ရုပ်ရှင် သို့မဟုတ် ဝတ္ထုတစ်ပုဒ်ကို နိုင်ငံတကာအနုပညာဂျာနယ်အတွက် စကားလုံး ၆၀ ကျော်ပါ C2 ဝေဖန်ချက်တစ်ပိုဒ် ရေးသားပါ။",
+      "goalEn": "Compose a 60+ word review combining 'Seldom has', 'What [V] is…' pseudo-cleft, and 'More than merely…'.",
+      "goalMm": "'Seldom has'၊ 'What [V] is…' pseudo-cleft နှင့် 'More than merely…' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါ ဝေဖန်ချက် ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "c2-u6-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C2 Aesthetic Review Blueprint",
+      "titleMm": "C2 အလှဗေဒဝေဖန်ရေး ၃ ဆင့်ပုံစံ",
+      "patternTitleEn": "Praise Craft (Seldom has…) → Isolate Device (What… is…) → Elevate Theme (More than merely…)",
+      "patternTitleMm": "လက်ရာချီးကျူး (Seldom has…) → နည်းစနစ်ထုတ်ပြ (What… is…) → အကြောင်းအရာမြှင့်တင် (More than merely…)",
+      "burmeseOrderBlocks": [
+        "၁။ ရိုးရှင်းတည်ကြည်သော အနုပညာလက်ရာကို ချီးကျူးဖွင့်လှစ်ခြင်း (Seldom has...)",
+        "၂။ ထိုလက်ရာ၏ အဓိကဆွဲဆောင်အားဖြစ်သော ယှဉ်တွဲမှု သို့မဟုတ် နိမိတ်ပုံကို တိကျစွာ မီးမောင်းထိုးပြခြင်း (What... is...)",
+        "၃။ လွမ်းဆွတ်မှုကို ပေးရုံထက် ကျော်လွန်၍ နက်ရှိုင်းသော သရော်မှုအဓိပ္ပာယ်ကို ပိတ်သိမ်းဖော်ပြခြင်း (More than merely...)"
+      ],
+      "englishOrderBlocks": [
+        "1. Seldom has a [work] rendered [subject] with such austere [verisimilitude/grace].",
+        "2. What distinguishes the piece is its [juxtaposition / recurring motif].",
+        "3. More than merely [evoking nostalgia], it [exposes/interrogates deeper irony]."
+      ],
+      "noteMm": "ဝေဖန်ချက်ကောင်းတစ်ပုဒ်သည် အလွန်အကျွံချီးမွမ်းစကားများထက် လက်ရာ၏ တိကျသော ဟန်ပန်နည်းစနစ်နှင့် စိတ်ခံစားမှုအနက်ရှိုင်းမှုကိုသာ ဟန်ချက်ညီစွာ ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u6-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Opening with Emphatic Inversion",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — Emphatic Inversion ဖြင့် ဖွင့်လှစ်ခြင်း",
+      "promptEn": "Assemble Move 1 to launch your review with critical authority.",
+      "promptMm": "ဩဇာရှိသော ဝေဖန်ချက်စတင်ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ကျေးလက်ပြောင်းလဲမှုကို ဤမျှရိုးရှင်းတည်ကြည်စွာ သရုပ်ဖော်နိုင်ခဲ့သည့် ဝတ္ထုမှာ ရှားပါးလှသည်။",
+      "scrambledWords": [
+        "captured rural change",
+        "Seldom has",
+        "with such austere verisimilitude.",
+        "a debut novel"
+      ],
+      "correctOrder": [
+        "Seldom has",
+        "a debut novel",
+        "captured rural change",
+        "with such austere verisimilitude."
+      ],
+      "feedbackEn": "Clean opening—immediately signals high-register literary criticism.",
+      "feedbackMm": "အဆင့်မြင့် စာပေဝေဖန်ရေးဟန်ကို ချက်ချင်းပေါ်လွင်စေသော စတင်ပုံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u6-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Isolating the Stylistic Device",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — ဟန်ပန်နည်းစနစ် မီးမောင်းထိုးပြခြင်း",
+      "promptEn": "Select the exact words to complete the pseudo-cleft focus sentence.",
+      "promptMm": "pseudo-cleft ဝါကျပြည့်စုံစေရန် စကားလုံးများ ရွေးချယ်ဖြည့်သွင်းပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "",
+        " prevents melodrama is the writer's ",
+        " ",
+        " of celebration and quiet loss."
+      ],
+      "correctAnswers": [
+        "What",
+        "deadpan",
+        "juxtaposition"
+      ],
+      "wordBank": [
+        "What",
+        "deadpan",
+        "juxtaposition",
+        "Which",
+        "noisy"
+      ],
+      "hintMm": "အရိပ်အမြွက် — pseudo-cleft (What) / မျက်နှာတည်သရော်ဟန် / ယှဉ်တွဲဖော်ပြမှု",
+      "feedbackEn": "Exact—clean pseudo-cleft control and sharp aesthetic terminology.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — သဒ္ဒါနှင့် အလှဗေဒဝေါဟာရများ ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u6-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Elevating the Thematic Close",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — အကြောင်းအရာမြှင့်တင် ပိတ်သိမ်းခြင်း",
+      "promptEn": "Type the missing words to elevate your review's final sentence.",
+      "promptMm": "ဝေဖန်ချက်၏ နောက်ဆုံးဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "More than ",
+        " offering ",
+        " beauty, the recurring ferry ",
+        " interrogates what modernization erases."
+      ],
+      "correctAnswers": [
+        "merely",
+        "pastoral",
+        "motif"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...ရုံသက်သက် (merely) / ကျေးလက်သဘာဝဆိုင်ရာ / နိမိတ်ပုံ",
+      "feedbackEn": "Memorable, elevated critical closing.",
+      "feedbackMm": "မှတ်မိလွယ်ပြီး နက်ရှိုင်းသော ဝေဖန်ရေးပိတ်သိမ်းဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u6-l5-s6",
+      "type": "short_answer",
+      "titleEn": "C2 Free-Write: Aesthetic Review (60+ Words)",
+      "titleMm": "C2 ကိုယ်တိုင်ရေးသားခြင်း — အလှဗေဒဝေဖန်ချက် (စကားလုံး ၆၀ နှင့်အထက်)",
+      "promptEn": "Write a 60+ word critical review of a film or novel depicting a disappearing riverside town. Include (1) 'Seldom has' emphatic inversion, (2) a 'What… is…' pseudo-cleft focusing on juxtaposition or motif, and (3) a 'More than merely…' thematic elevation.",
+      "promptMm": "ပျောက်ကွယ်လုနီးပါး မြစ်ကမ်းမြို့လေးအကြောင်း ရုပ်ရှင် သို့မဟုတ် ဝတ္ထုတစ်ပုဒ်ကို ဝေဖန်သည့် စကားလုံး ၆၀ နှင့်အထက် ဆောင်းပါးတိုတစ်ပိုဒ် ရေးသားပါ။ (၁) 'Seldom has' inversion၊ (၂) 'What… is…' pseudo-cleft နှင့် (၃) 'More than merely…' တို့ ပါဝင်ရမည်။",
+      "minWords": 60,
+      "placeholderEn": "Seldom has a regional debut rendered pastoral transformation with such austere verisimilitude...",
+      "requiredKeywords": [
+        "seldom",
+        "what",
+        "more than merely",
+        "irony",
+        "motif"
+      ],
+      "selfCheckItems": [
+        "Opened with 'Seldom has + S + V3' emphatic inversion",
+        "Used 'What [V] is…' pseudo-cleft to isolate juxtaposition or recurring motif",
+        "Referenced tonal restraint (austere, deadpan, evocative, or verisimilitude)",
+        "Closed with 'More than merely…' thematic elevation beyond surface plot",
+        "Reached at least 60 words in polished, publication-ready C2 prose"
+      ],
+      "modelAnswerEn": "Seldom has a regional debut rendered pastoral transformation with such austere verisimilitude. Steering clear of melodrama and accidental bathos, the film trusts evocative visual omission—weathered oars, shuttered teashops, and quiet rain—to convey grief. What distinguishes its craft is the deadpan juxtaposition of a gleaming concrete bridge against the recurring motif of a rusted ferry. More than merely mourning a vanishing town, the closing frame exposes the subtle irony of progress measured purely by speed.",
+      "modelAnswerMm": "ဒေသတွင်း ပွဲဦးထွက်လက်ရာတစ်ခုက ကျေးလက်အသွင်ကူးပြောင်းမှုကို ဤမျှရိုးရှင်းတည်ကြည်ပြီး သဘာဝကျစွာ ပုံဖော်နိုင်ခဲ့သည်မှာ ရှားပါးလှပါသည်။ အလွန်အကျွံ melodrama နှင့် မတော်တဆ ရယ်စရာဖြစ်သွားမှု (bathos) ကို ရှောင်ကြဉ်၍ ဤရုပ်ရှင်သည် ဟောင်းနွမ်းသောလှော်တက်များ၊ ပိတ်ထားသောလက်ဖက်ရည်ဆိုင်များနှင့် တိတ်ဆိတ်သောမိုးရေစက်များကဲ့သို့ တမင်ချန်လှပ်ထားသော ပုံရိပ်များဖြင့် ဝမ်းနည်းမှုကို ဖော်ပြသည်။ လက်ရာကို ထူးခြားစေသည်မှာ တောက်ပသောကွန်ကရစ်တံတားသစ်နှင့် သံချေးတက်ကူးတို့ဆိပ် နိမိတ်ပုံကို မျက်နှာတည်သရော်ဟန်ဖြင့် ယှဉ်တွဲထားခြင်းဖြစ်သည်။ ပျောက်ကွယ်နေသော မြို့လေးအတွက် ဝမ်းနည်းရုံထက် ကျော်လွန်၍ နောက်ဆုံးရိုက်ချက်က အမြန်နှုန်းတစ်ခုတည်းဖြင့် တိုင်းတာသော တိုးတက်မှု၏ သိမ်မွေ့သော သရော်မှုကို ဖော်ထုတ်ပြသထားပါသည်။",
+      "feedbackEn": "Publication-ready C2 criticism—rhythmic, perceptive, and richly textured.",
+      "feedbackMm": "ပုံနှိပ်ထုတ်ဝေရန် အသင့်ဖြစ်သော C2 ဝေဖန်ရေးအရေးအသားဖြစ်သည် — စည်းချက်ညီပြီး ထက်မြက်နက်ရှိုင်းပါသည်။"
+    },
+    {
+      "id": "c2-u6-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Seldom has a work rendered...",
+          "mm": "အနုပညာလက်ရာကို ချီးကျူးဖွင့်လှစ်ခြင်း"
+        },
+        {
+          "en": "Move 2: What distinguishes it is...",
+          "mm": "အဓိကဟန်ပန်နည်းစနစ်ကို မီးမောင်းထိုးပြခြင်း"
+        },
+        {
+          "en": "Move 3: More than merely..., it exposes...",
+          "mm": "နက်ရှိုင်းသော အကြောင်းအရာအဓိပ္ပာယ်သို့ မြှင့်တင်ခြင်း"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C2 Unit 6 Boss Quiz (80% pass threshold)!",
+      "closingNoteMm": "C2 Unit 6 အခန်းဆုံး စစ်ဆေးမှု (အောင်မှတ် ၈၀%) အတွက် အသင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

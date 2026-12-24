@@ -1,0 +1,158 @@
+{
+  "lessonId": "b2-u6-l5",
+  "unitId": "b2-u6",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Writing a Quarterly Budget Outlook Summary",
+  "titleMm": "သုံးလပတ် ဘတ်ဂျက်လားရာ အကျဉ်းချုပ် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u6-l6",
+  "slides": [
+    {
+      "id": "b2-u6-l5-s1",
+      "type": "intro",
+      "titleEn": "Summarizing Financial Trends Clearly",
+      "titleMm": "ဘဏ္ဍာရေးလားရာများကို ရှင်းလင်းကျစ်လျစ်စွာ အကျဉ်းချုပ်ရေးသားခြင်း",
+      "scenarioEn": "Managers and investors don't want vague worries like 'Costs are high and maybe sales will go up.' At B2, you deliver a crisp 3-step outlook: Current Trend → Hedged Forecast → Concrete Safeguard.",
+      "scenarioMm": "မန်နေဂျာတွေနဲ့ ရင်းနှီးမြှုပ်နှံသူတွေက 'စရိတ်တွေများနေတယ်၊ ရောင်းအားတက်လောက်မယ်ထင်တယ်' ဆိုတဲ့ မရေရာတဲ့စကားတွေကို မလိုချင်ပါဘူး။ B2 အဆင့်မှာ လက်ရှိအခြေအနေ → သတိထားခန့်မှန်းချက် → ငွေကြေးကာကွယ်ရေးအစီအစဉ် ဆိုတဲ့ အဆင့် (၃) ဆင့်နဲ့ ကျစ်လျစ်စွာ ရေးသားတတ်အောင် လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Use trend adverbs, hedged projections, and Double Comparatives to write a 40+ word quarterly financial outlook.",
+      "goalMm": "လားရာပြစကားလုံးများ၊ ခန့်မှန်းဖော်ပြပုံများနှင့် Double Comparatives ကိုသုံး၍ စကားလုံး ၄၀ အထက် သုံးလပတ်ဘဏ္ဍာရေးအကျဉ်းချုပ် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u6-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Step B2 Financial Outlook Formula",
+      "titleMm": "အဆင့် (၃) ဆင့်ပါ B2 ဘဏ္ဍာရေးအကျဉ်းချုပ် ရေးသားပုံ",
+      "patternTitleEn": "B1 Vague Update vs. B2 Analytical Outlook",
+      "patternTitleMm": "B1 သာမန်အစီရင်ခံပုံနှင့် B2 ဘဏ္ဍာရေးသုံးသပ်ရေးပုံ နှိုင်းယှဉ်ချက်",
+      "burmeseOrderBlocks": [
+        "B1 (သာမန်): Costs went up a lot, so profit was small. We should save money.",
+        "B2 အဆင့် ၁ (လက်ရှိလားရာ): Operating overhead rose sharply while input prices fluctuated…",
+        "B2 အဆင့် ၂ (ခန့်မှန်းချက်): Inflation is projected to remain elevated in Q3…",
+        "B2 အဆင့် ၃ (ကာကွယ်ရေးအစီအစဉ်): To protect liquidity and margins, we will diversify… and hold a buffer…"
+      ],
+      "englishOrderBlocks": [
+        "1. State observed trend: In Q2, imported supply costs fluctuated sharply and squeezed our operating margin.",
+        "2. Give hedged forecast: Because inflation is projected to remain elevated in Q3, overhead is expected to rise marginally.",
+        "3. Name concrete safeguards: To protect liquidity, we will diversify local suppliers, adjust prices marginally, and maintain a three-month cash buffer."
+      ],
+      "noteMm": "ကိန်းဂဏန်းမပါဘဲပင် 'sharply', 'marginally', 'steadily' နှင့် 'is projected to / is expected to' တို့ကို တိကျစွာသုံးခြင်းက ဘဏ္ဍာရေးအစီရင်ခံစာကို ပရော်ဖက်ရှင်နယ်ကျစေပါသည်။"
+    },
+    {
+      "id": "b2-u6-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Describing a Q2 Pressure",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၁) — Q2 ကုန်ကျစရိတ်ဖိအား ဖော်ပြခြင်း",
+      "promptEn": "Order the chunks to open your budget outlook cleanly.",
+      "promptMm": "ဘတ်ဂျက်အကျဉ်းချုပ် အဖွင့်ဝါကျကို ရှင်းလင်းစွာ စီပါ။",
+      "meaningMm": "ဒုတိယသုံးလပတ်တွင် ကုန်ကြမ်းဈေးနှုန်းများ သိသိသာသာ အတက်အကျဖြစ်ခဲ့ပြီး ကျွန်တော်တို့၏ အမြတ်အစွန်းကို ကျုံ့သွားစေခဲ့သည်။",
+      "scrambledWords": [
+        "and squeezed",
+        "our net margin.",
+        "Input prices",
+        "fluctuated sharply"
+      ],
+      "correctOrder": [
+        "Input prices",
+        "fluctuated sharply",
+        "and squeezed",
+        "our net margin."
+      ],
+      "feedbackEn": "Crisp financial prose! 'Squeezed our net margin' is an idiomatic, accurate business phrase.",
+      "feedbackMm": "ဘဏ္ဍာရေးရေးဟန် သပ်ရပ်ပါတယ်။ 'squeezed our net margin' ဆိုတာ အမြတ်အစွန်းကျုံ့သွားတာကို ဖော်ပြတဲ့ ပရော်ဖက်ရှင်နယ်အသုံးပါ။"
+    },
+    {
+      "id": "b2-u6-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Naming Cash-Flow Safeguards",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၂) — ငွေသားကာကွယ်ရေးအစီအစဉ် ဖော်ပြခြင်း",
+      "promptEn": "Select the two best B2 finance words from the word bank.",
+      "promptMm": "သင့်လျော်သော B2 ဘဏ္ဍာရေးဝေါဟာရ (၂) လုံးကို ရွေးချယ်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "To protect our ",
+        ", we will pause branch expansion and ",
+        " our supplier base."
+      ],
+      "correctAnswers": [
+        "liquidity",
+        "diversify"
+      ],
+      "wordBank": [
+        "liquidity",
+        "diversify",
+        "erode",
+        "volatile"
+      ],
+      "hintMm": "ငွေသားအဆင်သင့်ရှိမှု (liquidity) + ပေးသွင်းသူခွဲဝေသည် (diversify)။",
+      "feedbackEn": "Spot on! Both terms fit seamlessly into an executive budget update.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ စကားလုံးနှစ်လုံးစလုံးက ဘတ်ဂျက်အစီရင်ခံစာနဲ့ အံဝင်ခွင်ကျပါပဲ။"
+    },
+    {
+      "id": "b2-u6-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Hedged Recovery Forecast",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၃) — သတိထားခန့်မှန်းချက်",
+      "promptEn": "Type the missing verb to complete the cautious Q4 recovery forecast.",
+      "promptMm": "Q4 ပြန်လည်ဦးမော့လာမည့် ခန့်မှန်းချက်ပြည့်စုံစေရန် လိုအပ်သော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "With local sourcing in place, our operating margin is expected to ",
+        " steadily by Q4."
+      ],
+      "correctAnswers": [
+        "recover"
+      ],
+      "hintMm": "ပြန်လည်ဦးမော့/ပြန်တက်လာသည် (r- ဖြင့်စသော ကြိယာ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Expected to recover steadily' gives stakeholders realistic confidence without overpromising.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'expected to recover steadily' က အလွန်အကျွံကတိမပေးဘဲ လက်တွေ့ကျတဲ့ ယုံကြည်မှုကို ပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your Quarterly Budget Outlook (40+ Words)",
+      "titleMm": "သုံးလပတ် ဘတ်ဂျက်အကျဉ်းချုပ် ရေးသားပါ (စကားလုံး ၄၀ အထက်)",
+      "promptEn": "Write a 40+ word quarterly budget outlook for a small retail or cafe business facing rising fuel overhead and fluctuating supplier prices. Include one observed trend, one hedged Q3 forecast ('is projected to' / 'is expected to'), and two concrete steps to protect liquidity and margins (such as diversifying suppliers, adjusting prices marginally, or holding a cash buffer).",
+      "promptMm": "လောင်စာဆီစရိတ်မြင့်တက်မှုနှင့် ကုန်ပစ္စည်းပေးသွင်းသူဈေးနှုန်း အတက်အကျများ ရင်ဆိုင်နေရသော လက်လီဆိုင် သို့မဟုတ် ကော်ဖီဆိုင်ငယ်တစ်ခုအတွက် စကားလုံး ၄၀ အထက် သုံးလပတ်ဘတ်ဂျက်အကျဉ်းချုပ်တစ်စောင် ရေးသားပါ။ လက်ရှိအခြေအနေ၊ Q3 ခန့်မှန်းချက် ('is projected to' / 'is expected to') နှင့် liquidity နှင့် အမြတ်အစွန်းကာကွယ်မည့် ခြေလှမ်း (၂) ခု ထည့်သွင်းပါ။",
+      "minWords": 40,
+      "placeholderEn": "During Q2, imported supply costs fluctuated sharply and squeezed our operating margin...",
+      "requiredKeywords": [
+        "margin",
+        "liquidity",
+        "diversify"
+      ],
+      "selfCheckItems": [
+        "Described a clear Q2 cost trend using precise verbs/adverbs (e.g., fluctuated sharply / squeezed our margin)",
+        "Included a hedged Q3 forecast ('is projected to' or 'is expected to')",
+        "Proposed concrete safeguards to protect liquidity (e.g., cash buffer, pausing expansion, diversifying suppliers)",
+        "Maintained a calm, analytical B2 business tone throughout"
+      ],
+      "modelAnswerEn": "During Q2, imported supply costs fluctuated sharply while rising fuel overhead squeezed our net margin. Because inflation is projected to remain elevated in Q3, the more volatile input prices become, the more essential it is to protect our liquidity. Next month, we will diversify into local suppliers, adjust menu prices marginally by four percent, and maintain a three-month cash buffer so our operating margin is expected to recover steadily by Q4.",
+      "modelAnswerMm": "ဒုတိယသုံးလပတ်အတွင်း တင်သွင်းကုန်ကြမ်းဈေးနှုန်းများ သိသိသာသာ အတက်အကျဖြစ်ခဲ့ပြီး လောင်စာဆီလည်ပတ်စရိတ် မြင့်တက်မှုက ကျွန်တော်တို့၏ အသားတင်အမြတ်အစွန်းကို ကျုံ့သွားစေခဲ့ပါသည်။ တတိယသုံးလပတ်တွင် ငွေကြေးဖောင်းပွမှု ဆက်လက်မြင့်တက်နေမည်ဟု ခန့်မှန်းရသဖြင့် ကုန်ကြမ်းဈေးနှုန်းများ ပိုမိုမတည်ငြိမ်လာလေ၊ ကျွန်တော်တို့၏ ငွေသားအဆင်သင့်ရှိမှု (liquidity) ကို ကာကွယ်ရန် ပိုမိုအရေးကြီးလေဖြစ်ပါသည်။ နောက်လတွင် ပြည်တွင်းပေးသွင်းသူများထံ ခွဲဝေဝယ်ယူခြင်း၊ မီနူးဈေးနှုန်းကို ၄% အနည်းငယ်ညှိနှိုင်းခြင်းနှင့် သုံးလစာ အရန်ငွေသားထားရှိခြင်းတို့ ဆောင်ရွက်မည်ဖြစ်ရာ စတုတ္ထသုံးလပတ်အရောက်တွင် လုပ်ငန်းအမြတ်အစွန်း တဖြည်းဖြည်း ပြန်လည်ဦးမော့လာမည်ဟု မျှော်မှန်းရပါသည်။",
+      "feedbackEn": "Strong executive writing! Compare your outlook with the model answer to check your hedged forecasts and finance vocabulary.",
+      "feedbackMm": "အစီရင်ခံစာရေးဟန် ကောင်းမွန်ပါတယ်! မိမိရေးထားသောစာကို စံပြအဖြေနှင့် နှိုင်းယှဉ်ပြီး ခန့်မှန်းဖော်ပြပုံနှင့် ဘဏ္ဍာရေးဝေါဟာရများ စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u6-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Observed Trend → Hedged Forecast → Safeguard",
+          "mm": "လက်ရှိအခြေအနေ → သတိထားခန့်မှန်းချက် → ငွေကြေးကာကွယ်ရေးအစီအစဉ်"
+        },
+        {
+          "en": "squeezed our net margin",
+          "mm": "အသားတင်အမြတ်အစွန်းကို ကျုံ့သွားစေခဲ့သည်"
+        },
+        {
+          "en": "is expected to recover steadily",
+          "mm": "တဖြည်းဖြည်း ပြန်လည်ဦးမော့လာမည်ဟု မျှော်မှန်းရသည်"
+        }
+      ],
+      "closingNoteEn": "You're ready for the B2 Unit 6 Boss Quiz! Score 80% or higher to complete Personal Finance, Markets & Economic Trends.",
+      "closingNoteMm": "B2 Unit 6 အပြီးသတ် Boss Quiz ဖြေဆိုဖို့ အသင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရရှိအောင် ကြိုးစားလိုက်ပါ။"
+    }
+  ]
+}

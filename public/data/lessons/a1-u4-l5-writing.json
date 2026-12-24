@@ -1,0 +1,200 @@
+{
+  "lessonId": "a1-u4-l5",
+  "unitId": "a1-u4",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Food & Tea Shop English: Sentence Writing",
+  "titleMm": "အစားအစာနှင့် လက်ဖက်ရည်ဆိုင် အင်္ဂလိပ်စာ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u4-l6",
+  "slides": [
+    {
+      "id": "a1-u4-l5-s1",
+      "type": "intro",
+      "titleEn": "Write Polite Food Orders",
+      "titleMm": "ယဉ်ကျေးသော အစားအသောက်မှာယူမှု ဝါကျများ ရေးသားခြင်း",
+      "scenarioEn": "Learn to put the ordering verb ('would like') right after the subject and add 'please' at the end.",
+      "scenarioMm": "မြန်မာလို 'မှာချင်ပါတယ်' ကို နောက်ဆုံးထားပေမဲ့ အင်္ဂလိပ်လိုမှာ 'I would like' ကို ရှေ့ဆုံးမှာထားပြီး 'please' နဲ့ အဆုံးသတ်ရေးနည်းကို လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Build polite orders and write a short takeaway message to a café or friend.",
+      "goalMm": "ယဉ်ကျေးတဲ့အမှာဝါကျတွေ တည်ဆောက်ပြီး ကော်ဖီဆိုင်မှာယူတဲ့ စာတိုလေး ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "a1-u4-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese SOV → English Polite Order SVO",
+      "titleMm": "မြန်မာ SOV မှ အင်္ဂလိပ် SVO မှာယူပုံစံသို့",
+      "patternTitleEn": "Subject + would like + [Food/Drink], please.",
+      "patternTitleMm": "ကတ္တား + would like + [အစားအသောက်] + please",
+      "burmeseOrderBlocks": [
+        {
+          "label": "Subject",
+          "textMm": "ကျွန်တော်",
+          "role": "subject"
+        },
+        {
+          "label": "Object",
+          "textMm": "လက်ဖက်ရည်တစ်ခွက်",
+          "role": "object"
+        },
+        {
+          "label": "Verb",
+          "textMm": "မှာချင်ပါတယ်",
+          "role": "verb"
+        }
+      ],
+      "englishOrderBlocks": [
+        {
+          "label": "Subject",
+          "textEn": "I",
+          "role": "subject"
+        },
+        {
+          "label": "Verb",
+          "textEn": "would like",
+          "role": "verb"
+        },
+        {
+          "label": "Object",
+          "textEn": "a cup of milk tea,",
+          "role": "object"
+        },
+        {
+          "label": "Polite",
+          "textEn": "please.",
+          "role": "other"
+        }
+      ],
+      "noteMm": "အင်္ဂလိပ်လိုမှာ 'I would like' ကို အရင်ရေးပြီးမှ မှာချင်တဲ့အစားအသောက်နဲ့ နောက်ဆုံးမှာ ', please.' ကို ထည့်ရေးပါ။"
+    },
+    {
+      "id": "a1-u4-l5-s3",
+      "type": "word_order",
+      "promptEn": "Guided Builder 1: Arrange the words into a polite drink order.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၁) — ယဉ်ကျေးစွာ အအေးမှာတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "ကျွန်တော် ကော်ဖီအေးတစ်ခွက် မှာချင်ပါတယ်။",
+      "scrambledWords": [
+        "please.",
+        "coffee,",
+        "iced",
+        "an",
+        "like",
+        "would",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "would",
+        "like",
+        "an",
+        "iced",
+        "coffee,",
+        "please."
+      ],
+      "feedbackEn": "Clean and polite! Notice 'an' before 'iced' because 'iced' starts with a vowel sound.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'iced' က သရသံနဲ့စလို့ ရှေ့မှာ 'an' သုံးထားတာကိုလည်း မှတ်ထားပါ။"
+    },
+    {
+      "id": "a1-u4-l5-s4",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Guided Builder 2: Complete this takeaway order with the right containers.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၂) — မှန်ကန်သော အခွက်/အပွဲ စကားလုံးများကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Can I have a ",
+        " of noodle soup and a ",
+        " of milk tea for takeaway?"
+      ],
+      "correctAnswers": [
+        "bowl",
+        "cup"
+      ],
+      "wordBank": [
+        "bowl",
+        "cup",
+        "spicy",
+        "bill"
+      ],
+      "hintMm": "ခေါက်ဆွဲပြုတ်အတွက် 'bowl' (ပန်းကန်လုံး) နဲ့ လက်ဖက်ရည်အတွက် 'cup' (ခွက်) ကို ရွေးပါ။",
+      "feedbackEn": "Awesome! 'a bowl of noodle soup' and 'a cup of milk tea'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ခေါက်ဆွဲပြုတ်ကို 'a bowl of'၊ လက်ဖက်ရည်ကို 'a cup of' လို့ တွဲသုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l5-s5",
+      "type": "mcq",
+      "promptEn": "Which written order message is clear and polite?",
+      "promptMm": "ဆိုင်ကို မက်ဆေ့ချ်ပို့မှာတဲ့အခါ ဘယ်ဝါကျက အရှင်းလင်းဆုံးနဲ့ အယဉ်ကျေးဆုံးလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I fried rice want less spicy.",
+          "textMm": "I fried rice want less spicy."
+        },
+        {
+          "id": "b",
+          "textEn": "I would like one chicken fried rice, not spicy, please.",
+          "textMm": "I would like one chicken fried rice, not spicy, please."
+        },
+        {
+          "id": "c",
+          "textEn": "Give chicken rice not spicy.",
+          "textMm": "Give chicken rice not spicy."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Clear SVO order + customization ('not spicy') + 'please'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'I would like...' နဲ့ မှာပြီး 'not spicy, please' လို့ ထည့်ရေးတာ အရမ်းယဉ်ကျေးပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l5-s6",
+      "type": "short_answer",
+      "promptEn": "Write a short 2-sentence café order for one drink (with your sweetness preference) and one food item.",
+      "promptMm": "အအေးတစ်ခွက် (အချိုအပေါ့အကြိုက်ပါ) နဲ့ အစားအစာတစ်ပွဲ မှာတဲ့ဝါကျ ၂ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 12,
+      "placeholderEn": "Example: Hello! I would like a cup of milk tea with less sugar, please. Can I also have one bowl of noodle soup for takeaway?",
+      "requiredKeywords": [
+        "would like",
+        "please"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'I would like...' or 'Can I have...?'",
+          "mm": "'I would like...' သို့မဟုတ် 'Can I have...?' ကို သုံးထားတယ်"
+        },
+        {
+          "en": "Included both a drink and a food item",
+          "mm": "အအေးတစ်မျိုးနဲ့ အစားအစာတစ်မျိုး နှစ်ခုလုံး ပါဝင်တယ်"
+        },
+        {
+          "en": "Added 'please' to keep the order polite",
+          "mm": "ယဉ်ကျေးအောင် 'please' ထည့်ရေးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "Hello! I would like a cup of hot milk tea with less sugar, please. Can I also have one plate of chicken fried rice for takeaway?",
+      "modelAnswerMm": "မင်္ဂလာပါ! လက်ဖက်ရည်ပူပူ အချိုလျှော့တစ်ခွက် မှာချင်ပါတယ်။ ကြက်သားထမင်းကြော်တစ်ပွဲပါ ပါဆယ်ထည့်ပေးလို့ ရမလားခင်ဗျာ။",
+      "feedbackEn": "Great job! That order is ready to use in any real café or chat app.",
+      "feedbackMm": "ရေးသားမှု ကောင်းမွန်ပါတယ်။ တကယ့်ဆိုင်မှာရော အွန်လိုင်းကနေမှာတဲ့အခါမှာပါ ချက်ချင်းသုံးလို့ရပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l5-s7",
+      "type": "recap",
+      "titleEn": "Order Writing Complete!",
+      "titleMm": "ဝါကျရေးသားခြင်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "I would like a cup of milk tea, please.",
+          "mm": "လက်ဖက်ရည်တစ်ခွက် မှာချင်ပါတယ်။"
+        },
+        {
+          "en": "Can I have a bowl of noodle soup for takeaway?",
+          "mm": "ခေါက်ဆွဲပြုတ်တစ်ပွဲ ပါဆယ်ရနိုင်မလား။"
+        },
+        {
+          "en": "Not spicy, please.",
+          "mm": "မစပ်အောင် လုပ်ပေးပါ။"
+        }
+      ],
+      "closingNoteEn": "Ready for the Unit 4 Boss Quiz? Score 80%+ to unlock Unit 5: Numbers, Prices & Shopping!",
+      "closingNoteMm": "အခန်း (၄) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပါပြီ! ၈၀% အထက်ရရင် အခန်း (၅) ပွင့်သွားပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "lessonId": "b2-u6-l2",
+  "unitId": "b2-u6",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "SME Quarterly Finance Review",
+  "titleMm": "အသေးစားလုပ်ငန်း သုံးလပတ် ဘဏ္ဍာရေးသုံးသပ်ချက်",
+  "xpReward": 25,
+  "nextLessonId": "b2-u6-l3",
+  "slides": [
+    {
+      "id": "b2-u6-l2-s1",
+      "type": "intro",
+      "titleEn": "Managing Costs & Cash Flow in a Volatile Quarter",
+      "titleMm": "မတည်ငြိမ်သောသုံးလပတ်တွင် ကုန်ကျစရိတ်နှင့် ငွေသားစီးဆင်းမှု စီမံခြင်း",
+      "scenarioEn": "Cafe chain founder U Myint, financial advisor Ma Sandar, and accountant Ko Pyae review Q2 figures after imported bean and packaging costs rose sharply.",
+      "scenarioMm": "ကော်ဖီဆိုင်လုပ်ငန်းရှင် ဦးမြင့်၊ ဘဏ္ဍာရေးအကြံပေး မစန္ဒာနှင့် စာရင်းကိုင် ကိုပြည့်တို့ တင်သွင်းကော်ဖီစေ့နှင့် ထုပ်ပိုးစရိတ်များ မြင့်တက်လာပြီးနောက် Q2 စာရင်းများကို သုံးသပ်နေကြပုံကို နားထောင်ပါ။",
+      "goalEn": "Track margin shifts, hedged forecasts, and liquidity decisions at natural 1.0x speed.",
+      "goalMm": "သဘာဝအမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုသော အမြတ်အစွန်းအပြောင်းအလဲ၊ ခန့်မှန်းချက်နှင့် ငွေသားအရန်ထားရှိရေး ဆုံးဖြတ်ချက်များကို ဖမ်းယူနားထောင်နိုင်ရန်။"
+    },
+    {
+      "id": "b2-u6-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Action Plan",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကလုပ်ဆောင်မည့် အစီအစဉ်ကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Focus on why the profit margin shrank and the three financial steps the team agrees on.",
+      "contextHintMm": "အမြတ်အစွန်း ဘာကြောင့်ကျုံ့သွားသနည်းနှင့် အဖွဲ့သဘောတူလိုက်သော ဘဏ္ဍာရေးခြေလှမ်း (၃) ခုကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "U Myint",
+          "gender": "male",
+          "en": "Sales grew fifteen percent in Q2, Ko Pyae, so why does our net margin look noticeably thinner than last quarter?",
+          "mm": "ကိုပြည့်ရေ၊ Q2 မှာ ရောင်းအား ၁၅% တက်ခဲ့တာတောင် အသားတင်အမြတ်အစွန်းက ပြီးခဲ့တဲ့သုံးလပတ်ထက် ဘာလို့ သိသိသာသာပါးသွားတာလဲ။"
+        },
+        {
+          "speaker": "Ko Pyae",
+          "gender": "male",
+          "en": "Two reasons, U Myint. Imported bean prices continued to fluctuate sharply, and generator fuel pushed our store overhead up by eighteen percent.",
+          "mm": "အကြောင်းရင်း နှစ်ခုပါ ဦးမြင့်။ တင်သွင်းကော်ဖီစေ့ဈေးတွေက အတက်အကျကြမ်းနေပြီး မီးစက်ဆီဖိုးကြောင့် ဆိုင်လည်ပတ်စရိတ် ၁၈% တက်သွားပါတယ်။"
+        },
+        {
+          "speaker": "Ma Sandar",
+          "gender": "female",
+          "en": "The more volatile input costs become, the riskier it is to rely on a single overseas supplier. Sourcing forty percent of your blend from Shan State growers would diversify risk and stabilize pricing.",
+          "mm": "ကုန်ကြမ်းဈေးနှုန်းတွေ ပိုမတည်မငြိမ်ဖြစ်လာလေ၊ ပြည်ပပေးသွင်းသူ တစ်ဦးတည်းအပေါ် မှီခိုရတာ ပိုအန္တရာယ်များလေပါပဲ။ ရှမ်းပြည်နယ်စိုက်ပျိုးသူတွေဆီက ၄၀% ဝယ်ယူခြင်းက အန္တရာယ်ကို ခွဲဝေပေးပြီး ဈေးနှုန်းကို တည်ငြိမ်စေပါလိမ့်မယ်။"
+        },
+        {
+          "speaker": "U Myint",
+          "gender": "male",
+          "en": "That's smart. Should we also open our fourth branch next month while customer traffic is strong?",
+          "mm": "အဲဒါ အကြံကောင်းပဲ။ ဖောက်သည်ဝင်ရောက်မှု ကောင်းနေတုန်း နောက်လထဲမှာ စတုတ္ထဆိုင်ခွဲ ထပ်ဖွင့်လိုက်သင့်သလား။"
+        },
+        {
+          "speaker": "Ma Sandar",
+          "gender": "female",
+          "en": "I'd pause expansion until Q4. Inflation is projected to remain elevated this quarter, so protecting your liquidity with a three-month cash buffer matters more than rapid expansion.",
+          "mm": "Q4 အထိ ဆိုင်ခွဲချဲ့တာ ခဏရပ်ထားဖို့ အကြံပြုချင်ပါတယ်။ ဒီသုံးလပတ်မှာ ငွေကြေးဖောင်းပွမှု ဆက်မြင့်နေမယ်လို့ ခန့်မှန်းရလို့ အမြန်ချဲ့တာထက် သုံးလစာ ငွေသားအရန်နဲ့ liquidity ကို ကာကွယ်ထားတာ ပိုအရေးကြီးပါတယ်။"
+        },
+        {
+          "speaker": "Ko Pyae",
+          "gender": "male",
+          "en": "Agreed. If we adjust menu prices marginally—around four percent—and diversify our bean sourcing, our margin is expected to recover within two months.",
+          "mm": "သဘောတူပါတယ်။ မီနူးဈေးနှုန်းကို ၄% လောက် အနည်းငယ်ညှိပြီး ကော်ဖီစေ့ရင်းမြစ် ခွဲဝေဝယ်ယူလိုက်ရင် နှစ်လအတွင်း အမြတ်အစွန်း ပြန်တက်လာမယ်လို့ မျှော်မှန်းရပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot the Forecasts & Comparatives",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — ခန့်မှန်းချက်များနှင့် Double Comparatives ကို ရှာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice 'The more volatile…, the riskier…', 'is projected to remain elevated', and 'is expected to recover'.",
+      "contextHintMm": "'The more volatile…, the riskier…'၊ 'is projected to remain elevated' နှင့် 'is expected to recover' တို့ကို သတိပြုနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "U Myint",
+          "gender": "male",
+          "en": "Sales grew fifteen percent in Q2, Ko Pyae, so why does our net margin look noticeably thinner than last quarter?",
+          "mm": "ကိုပြည့်ရေ၊ Q2 မှာ ရောင်းအား ၁၅% တက်ခဲ့တာတောင် အသားတင်အမြတ်အစွန်းက ပြီးခဲ့တဲ့သုံးလပတ်ထက် ဘာလို့ သိသိသာသာပါးသွားတာလဲ။"
+        },
+        {
+          "speaker": "Ko Pyae",
+          "gender": "male",
+          "en": "Two reasons, U Myint. Imported bean prices continued to fluctuate sharply, and generator fuel pushed our store overhead up by eighteen percent.",
+          "mm": "အကြောင်းရင်း နှစ်ခုပါ ဦးမြင့်။ တင်သွင်းကော်ဖီစေ့ဈေးတွေက အတက်အကျကြမ်းနေပြီး မီးစက်ဆီဖိုးကြောင့် ဆိုင်လည်ပတ်စရိတ် ၁၈% တက်သွားပါတယ်။"
+        },
+        {
+          "speaker": "Ma Sandar",
+          "gender": "female",
+          "en": "The more volatile input costs become, the riskier it is to rely on a single overseas supplier. Sourcing forty percent of your blend from Shan State growers would diversify risk and stabilize pricing.",
+          "mm": "ကုန်ကြမ်းဈေးနှုန်းတွေ ပိုမတည်မငြိမ်ဖြစ်လာလေ၊ ပြည်ပပေးသွင်းသူ တစ်ဦးတည်းအပေါ် မှီခိုရတာ ပိုအန္တရာယ်များလေပါပဲ။ ရှမ်းပြည်နယ်စိုက်ပျိုးသူတွေဆီက ၄၀% ဝယ်ယူခြင်းက အန္တရာယ်ကို ခွဲဝေပေးပြီး ဈေးနှုန်းကို တည်ငြိမ်စေပါလိမ့်မယ်။"
+        },
+        {
+          "speaker": "U Myint",
+          "gender": "male",
+          "en": "That's smart. Should we also open our fourth branch next month while customer traffic is strong?",
+          "mm": "အဲဒါ အကြံကောင်းပဲ။ ဖောက်သည်ဝင်ရောက်မှု ကောင်းနေတုန်း နောက်လထဲမှာ စတုတ္ထဆိုင်ခွဲ ထပ်ဖွင့်လိုက်သင့်သလား။"
+        },
+        {
+          "speaker": "Ma Sandar",
+          "gender": "female",
+          "en": "I'd pause expansion until Q4. Inflation is projected to remain elevated this quarter, so protecting your liquidity with a three-month cash buffer matters more than rapid expansion.",
+          "mm": "Q4 အထိ ဆိုင်ခွဲချဲ့တာ ခဏရပ်ထားဖို့ အကြံပြုချင်ပါတယ်။ ဒီသုံးလပတ်မှာ ငွေကြေးဖောင်းပွမှု ဆက်မြင့်နေမယ်လို့ ခန့်မှန်းရလို့ အမြန်ချဲ့တာထက် သုံးလစာ ငွေသားအရန်နဲ့ liquidity ကို ကာကွယ်ထားတာ ပိုအရေးကြီးပါတယ်။"
+        },
+        {
+          "speaker": "Ko Pyae",
+          "gender": "male",
+          "en": "Agreed. If we adjust menu prices marginally—around four percent—and diversify our bean sourcing, our margin is expected to recover within two months.",
+          "mm": "သဘောတူပါတယ်။ မီနူးဈေးနှုန်းကို ၄% လောက် အနည်းငယ်ညှိပြီး ကော်ဖီစေ့ရင်းမြစ် ခွဲဝေဝယ်ယူလိုက်ရင် နှစ်လအတွင်း အမြတ်အစွန်း ပြန်တက်လာမယ်လို့ မျှော်မှန်းရပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Pronouncing Key Finance Vocabulary Clearly",
+      "titleMm": "အသံထွက်လေ့ကျင့်ချက် — ဘဏ္ဍာရေးဝေါဟာရများကို ရှင်းလင်းစွာထွက်ဆိုခြင်း",
+      "focusSound": "Clear stress on VOL-a-tile, di-VER-si-fy & li-QUID-i-ty",
+      "tipEn": "Finance words often contain tricky vowel reductions. Keep the first syllable punchy in 'VOL-a-tile' and 'FLUC-tu-ate', and stress the second syllable clearly in 'di-VER-si-fy' and 'li-QUID-i-ty'.",
+      "tipMm": "ဘဏ္ဍာရေးစကားလုံးတွေမှာ အလေးသံမှန်မှ နားထောင်သူက ချက်ချင်းနားလည်နိုင်ပါတယ်။ 'VOL-a-tile' နဲ့ 'FLUC-tu-ate' မှာ ပထမအသံကိုဖိပြီး 'di-VER-si-fy' နဲ့ 'li-QUID-i-ty' မှာ ဒုတိယအသံကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "en": "VOL-a-tile (/ˈvɒl.ə.taɪl/)",
+          "mm": "ဗော့-လ-တိုင်းလ် (VOL ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "di-VER-si-fy (/daɪˈvɜː.sɪ.faɪ/)",
+          "mm": "ဒိုင်-ဗား-ဆီ-ဖိုင်း (VER ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "li-QUID-i-ty (/lɪˈkwɪd.ə.ti/)",
+          "mm": "လီ-ကွစ်-ဒ-တီ (QUID ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l2-s5",
+      "type": "mcq",
+      "titleEn": "Advisor's Recommendation",
+      "titleMm": "ဘဏ္ဍာရေးအကြံပေး၏ အကြံပြုချက်",
+      "promptEn": "Why does Ma Sandar advise pausing the fourth branch until Q4?",
+      "promptMm": "စတုတ္ထဆိုင်ခွဲဖွင့်မည့်အစီအစဉ်ကို Q4 အထိ ခဏရပ်ထားရန် မစန္ဒာက ဘာကြောင့် အကြံပြုသနည်း။",
+      "audioText": "I'd pause expansion until Q4. Inflation is projected to remain elevated this quarter, so protecting your liquidity with a three-month cash buffer matters more than rapid expansion.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Customer traffic fell sharply in Q2.",
+          "textMm": "Q2 တွင် ဖောက်သည်ဝင်ရောက်မှု သိသိသာသာ ကျဆင်းသွားသောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Inflation is projected to stay high, so protecting liquidity with a cash buffer is the priority.",
+          "textMm": "ငွေကြေးဖောင်းပွမှု ဆက်မြင့်နေမည်ဟု ခန့်မှန်းရသဖြင့် ငွေသားအရန်ဖြင့် liquidity ကို ကာကွယ်ထားရန် ပိုအရေးကြီးသောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Shan State coffee growers cannot supply beans until Q4.",
+          "textMm": "ရှမ်းပြည်နယ်ကော်ဖီစိုက်ပျိုးသူများက Q4 မတိုင်မီ မပို့နိုင်သောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "The team plans to close two older branches.",
+          "textMm": "ဆိုင်ခွဲဟောင်းနှစ်ခု ပိတ်သိမ်းရန် စီစဉ်ထားသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Protecting liquidity with a three-month cash buffer outweighs rushing into expansion during high inflation.",
+      "feedbackMm": "မှန်ပါတယ်။ ငွေကြေးဖောင်းပွမှုမြင့်နေချိန်မှာ ဆိုင်ခွဲအမြန်ချဲ့တာထက် သုံးလစာ ငွေသားအရန်ထားပြီး liquidity ကို ကာကွယ်တာ ပိုအရေးကြီးလို့ပါ။"
+    },
+    {
+      "id": "b2-u6-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Menu Pricing",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — မီနူးဈေးနှုန်း",
+      "promptEn": "Listen to Ko Pyae and decide whether the statement is true or false.",
+      "promptMm": "ကိုပြည့်၏ ပြောစကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "audioText": "Agreed. If we adjust menu prices marginally—around four percent—and diversify our bean sourcing, our margin is expected to recover within two months.",
+      "statementEn": "Ko Pyae recommends raising menu prices sharply by twenty-five percent immediately.",
+      "statementMm": "မီနူးဈေးနှုန်းများကို ၂၅% ချက်ချင်း သိသိသာသာတိုးမြှင့်ရန် ကိုပြည့်က အကြံပြုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Ko Pyae suggests adjusting menu prices marginally—around four percent—alongside diversifying suppliers.",
+      "feedbackMm": "မှားပါတယ်။ ကိုပြည့်က ၄% လောက်ပဲ အနည်းငယ် (marginally) ညှိဖို့ အကြံပြုခဲ့တာပါ။"
+    },
+    {
+      "id": "b2-u6-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Exact Adverb Recall",
+      "titleMm": "ကြားလိုက်ရသော ကြိယာဝိသေသနကို ပြန်လည်ဖြည့်စွက်ပါ",
+      "promptEn": "Listen and type the exact adverb Ko Pyae uses meaning 'by a small, modest amount'.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး 'အနည်းငယ်မျှသာ' ဟု အဓိပ္ပာယ်ရသော ကိုပြည့်သုံးလိုက်သည့် စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "Agreed. If we adjust menu prices marginally—around four percent—and diversify our bean sourcing, our margin is expected to recover within two months.",
+      "mode": "type",
+      "sentenceParts": [
+        "If we adjust menu prices ",
+        "—around four percent—our margin is expected to recover."
+      ],
+      "correctAnswers": [
+        "marginally"
+      ],
+      "hintMm": "m- ဖြင့်စသော ကြိယာဝိသေသန (marginally) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Marginally' is a sharp B2 adverb for describing modest, controlled increases or decreases.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'marginally' ဆိုတာ အနည်းငယ်မျှသာ ပြောင်းလဲတာကို ဖော်ပြတဲ့ B2 စကားလုံးပါ။"
+    },
+    {
+      "id": "b2-u6-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "adjust prices marginally",
+          "mm": "ဈေးနှုန်းများကို အနည်းငယ်မျှသာ ညှိနှိုင်းပြောင်းလဲသည်"
+        },
+        {
+          "en": "a three-month cash buffer",
+          "mm": "သုံးလစာ အရန်ငွေသား"
+        },
+        {
+          "en": "is projected to remain elevated",
+          "mm": "ဆက်လက်မြင့်တက်နေမည်ဟု ခန့်မှန်းရသည်"
+        }
+      ],
+      "closingNoteEn": "Next, practice talking calmly about financial risk, diversification, and trade-offs out loud.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ငွေကြေးအန္တရာယ်၊ ခွဲဝေရင်းနှီးမှုနဲ့ စီးပွားရေးရွေးချယ်မှုတွေအကြောင်း ကိုယ်တိုင်ပြောဆိုလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

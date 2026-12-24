@@ -1,0 +1,162 @@
+{
+  "lessonId": "c2-u9-l5",
+  "unitId": "c2-u9",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Constitutional Design, Jurisprudence & Comparative Law: Sentence Writing",
+  "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ရေးဆွဲခြင်း၊ ဥပဒေသဘောတရားနှင့် နှိုင်းယှဉ်ဥပဒေပညာ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u9-l6",
+  "slides": [
+    {
+      "id": "c2-u9-l5-s1",
+      "type": "intro",
+      "titleEn": "Drafting a Constitutional Advisory Note",
+      "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ အကြံပေးမှတ်စု ရေးသားခြင်း",
+      "scenarioEn": "Legal advisors do not merely summarize rules—they chain authority, scope, and oversight into airtight prose.",
+      "scenarioMm": "ဥပဒေအကြံပေးများသည် စည်းမျဉ်းများကို အနှစ်ချုပ်ရုံသာမက အာဏာအရင်းအမြစ်၊ အတိုင်းအတာနှင့် စောင့်ကြည့်စစ်ဆေးခွင့်တို့ကို ဟာကွက်မရှိ ချိတ်ဆက်ရေးသားကြပါသည်။",
+      "goalEn": "Build and write a 60+ word advisory note using By virtue of, Insofar as, and Subject to.",
+      "goalMm": "By virtue of၊ Insofar as နှင့် Subject to တို့ကို အသုံးပြု၍ စကားလုံး ၆၀ ကျော်ပါသော အကြံပေးမှတ်စုတစ်စောင် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u9-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Move Legal Analysis Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ ဥပဒေသုံးသပ်ချက် ရေးနည်းပုံစံ",
+      "patternTitleEn": "Cite Authority → Bound Scope → Preserve Limit",
+      "patternTitleMm": "အာဏာကိုကိုးကား → အတိုင်းအတာကိုကန့်သတ် → ထိန်းကျောင်းမှုကိုထိန်းသိမ်း",
+      "burmeseOrderBlocks": [
+        "အာဏာ၏ အရင်းအမြစ်ကို ဖော်ပြပါ",
+        "သက်ရောက်မှု အတိုင်းအတာကို ကန့်သတ်ပါ",
+        "အထက်စစ်ဆေးခွင့်အောက်တွင် ထားရှိပါ"
+      ],
+      "englishOrderBlocks": [
+        "By virtue of [charter/statute],",
+        "only insofar as [condition holds],",
+        "subject to [judicial review/due process]."
+      ],
+      "noteMm": "မြန်မာဘာသာတွင် အကြောင်းပြချက်ကို ရှေ့ထားပြီး ကန့်သတ်ချက်ကို နောက်ပိုင်းမှ ပိတ်တတ်သကဲ့သို့ အင်္ဂလိပ်ဥပဒေစာအရေးအသားတွင်လည်း 'By virtue of → insofar as → subject to' အစီအစဉ်က စာဖတ်သူကို အလွယ်တကူ နားလည်စေပါသည်။"
+    },
+    {
+      "id": "c2-u9-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Cite Authority",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — အာဏာကို ကိုးကားခြင်း",
+      "promptEn": "Assemble the opening authority sentence.",
+      "promptMm": "အဖွင့်အာဏာကိုးကားဝါကျကို ပြန်စီပါ။",
+      "meaningMm": "ဥပဒေပြဋ္ဌာန်းချက်အရ ကော်မရှင်သည် စည်းကမ်းချိုးဖောက်မှုများကို စစ်ဆေးနိုင်သည်။",
+      "scrambledWords": [
+        "statutory mandate,",
+        "investigate breaches.",
+        "By virtue of",
+        "its",
+        "the commission may"
+      ],
+      "correctOrder": [
+        "By virtue of",
+        "its",
+        "statutory mandate,",
+        "the commission may",
+        "investigate breaches."
+      ],
+      "feedbackEn": "Clean opening anchor.",
+      "feedbackMm": "ပြတ်သားသော အဖွင့်ဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Word-Bank Precision",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — စကားလုံးရွေးဖြည့်ခြင်း",
+      "promptEn": "Choose the right terms to complete the proportionality sentence.",
+      "promptMm": "အချိုးကျမျှတမှုဝါကျကို အောက်ပါစကားလုံးများမှ ရွေးချယ်ဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "Emergency directives remain valid only ",
+        " they satisfy a strict ",
+        " test."
+      ],
+      "correctAnswers": [
+        "insofar as",
+        "proportionality"
+      ],
+      "wordBank": [
+        "insofar as",
+        "proportionality",
+        "sovereignty",
+        "ultra vires"
+      ],
+      "hintMm": "အတိုင်းအတာကန့်သတ်သည့် စကားစုနှင့် အချိုးကျမျှတမှုမူကို ရွေးပါ။",
+      "feedbackEn": "Crisp doctrinal pairing.",
+      "feedbackMm": "တိကျမှန်ကန်သော တွဲစပ်မှု ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Oversight Clause",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — စစ်ဆေးခွင့်ဝါကျ ရိုက်ထည့်ခြင်း",
+      "promptEn": "Type the missing legal phrases without a word bank.",
+      "promptMm": "အကူအညီစကားလုံးများမပါဘဲ လိုအပ်နေသော ဥပဒေစကားစုများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "All delegated powers remain ",
+        " independent ",
+        " to prevent abuse."
+      ],
+      "correctAnswers": [
+        "subject to",
+        "judicial review"
+      ],
+      "hintMm": "အထက်ကန့်သတ်ချက်ပြ 'subject to' နှင့် 'judicial review' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Strong closing safeguard.",
+      "feedbackMm": "ခိုင်မာသော အာဏာထိန်းကျောင်းရေးဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free-Write: Constitutional Advisory Note",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — ဖွဲ့စည်းပုံအခြေခံဥပဒေ အကြံပေးမှတ်စု",
+      "promptEn": "Write a formal advisory note (at least 60 words) explaining why emergency regulatory powers must stay limited by proportionality and judicial oversight.",
+      "promptMm": "အရေးပေါ် စည်းမျဉ်းထိန်းသိမ်းရေး အာဏာများကို အချိုးကျမျှတမှုမူနှင့် တရားစီရင်ရေးဆိုင်ရာ စောင့်ကြည့်စစ်ဆေးခွင့်တို့ဖြင့် အဘယ်ကြောင့် ကန့်သတ်ထားသင့်ကြောင်း အနည်းဆုံး စကားလုံး ၆၀ ပါသော တရားဝင်အကြံပေးမှတ်စု ရေးသားပါ။",
+      "minWords": 60,
+      "placeholderEn": "By virtue of the constitutional charter, ...",
+      "requiredKeywords": [
+        "By virtue of",
+        "insofar as",
+        "subject to",
+        "proportionality"
+      ],
+      "selfCheckItems": [
+        "Cited the source of authority using 'By virtue of'",
+        "Narrowed scope with 'insofar as'",
+        "Subordinated emergency power using 'subject to'",
+        "Included 'proportionality' or 'judicial review' in at least 60 words"
+      ],
+      "modelAnswerEn": "By virtue of the constitutional charter, the regulatory ministry holds emergency authority to safeguard public infrastructure during acute disruptions. Nevertheless, such measures remain lawful only insofar as they serve a documented, time-bound necessity and pass a rigorous proportionality test. Any administrative directive extending beyond that statutory mandate must remain strictly subject to independent judicial review and due process safeguards. Without enforceable oversight, exceptional powers inevitably erode institutional credibility and weaken the separation of powers.",
+      "modelAnswerMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေအရ စည်းမျဉ်းထိန်းသိမ်းရေး ဝန်ကြီးဌာနသည် ပြင်းထန်သော အနှောင့်အယှက်ကာလများတွင် အများပြည်သူဆိုင်ရာ အခြေခံအဆောက်အအုံကို ကာကွယ်ရန် အရေးပေါ်အာဏာကို ကိုင်စွဲထားသည်။ သို့သော် ထိုအစီအမံများသည် မှတ်တမ်းတင်ထားပြီး အချိန်ကန့်သတ်ချက်ရှိသော လိုအပ်ချက်ကို ဖြည့်ဆည်းပေးသည့်အပြင် တင်းကျပ်သော အချိုးကျမျှတမှု စစ်ဆေးချက်ကို အောင်မြင်သည့် အတိုင်းအတာအထိသာ တရားဝင်သည်။ ထိုဥပဒေလုပ်ပိုင်ခွင့်ဘောင်ကို ကျော်လွန်သော မည်သည့်အုပ်ချုပ်ရေး ညွှန်ကြားချက်မဆို လွတ်လပ်သော တရားစီရင်ရေးဆိုင်ရာ ပြန်လည်စစ်ဆေးခွင့်နှင့် တရားဥပဒေလုပ်ထုံးလုပ်နည်းဆိုင်ရာ အကာအကွယ်များအောက်တွင် တင်းကျပ်စွာ ရှိနေရမည်။ လက်တွေ့အကောင်အထည်ဖော်နိုင်သော စောင့်ကြည့်စစ်ဆေးမှု မရှိပါက ခြွင်းချက်အာဏာများသည် အဖွဲ့အစည်းဆိုင်ရာ ယုံကြည်စိတ်ချရမှုကို ယုတ်လျော့စေပြီး အာဏာခွဲဝေကျင့်သုံးမှုကို အားနည်းစေမည်မှာ မလွဲပေ။",
+      "feedbackEn": "Review your draft against the model note to see how each legal connector locks the next clause into place.",
+      "feedbackMm": "ဥပဒေချိတ်ဆက်စကားလုံးတစ်ခုချင်းစီက နောက်ဆက်တွဲဝါကျကို မည်သို့ ဟာကွက်မရှိ ချိတ်ဆက်ထားကြောင်း စံပြအကြံပေးမှတ်စုနှင့် တိုက်ဆိုင်စစ်ဆေးပါ။"
+    },
+    {
+      "id": "c2-u9-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: By virtue of...",
+          "mm": "အာဏာ၏ တရားဝင်အရင်းအမြစ်ကို ကိုးကားပါ"
+        },
+        {
+          "en": "Move 2: only insofar as...",
+          "mm": "သက်ရောက်မှု အတိုင်းအတာကို ကန့်သတ်ပါ"
+        },
+        {
+          "en": "Move 3: subject to...",
+          "mm": "စောင့်ကြည့်စစ်ဆေးခွင့်နှင့် အကာအကွယ်များအောက် ထားရှိပါ"
+        }
+      ],
+      "closingNoteEn": "Ready for the Unit 9 Boss Quiz? You need 80% across 9 mixed-skill questions to clear it.",
+      "closingNoteMm": "အခန်း ၉ အခန်းဆုံး စစ်ဆေးမှုအတွက် အဆင်သင့်ဖြစ်ပြီလား။ မေးခွန်း ၉ ခုတွင် အနည်းဆုံး ၈၀% ရရှိမှ အောင်မြင်ပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "lessonId": "c2-u2-l5",
+  "unitId": "c2-u2",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Cross-Cultural Synthesis: Sentence Writing",
+  "titleMm": "ယဉ်ကျေးမှုစုံ ပေါင်းစပ်နားလည်မှု — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u2-l6",
+  "slides": [
+    {
+      "id": "c2-u2-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing an Executive Cross-Cultural Briefing Note",
+      "titleMm": "ယဉ်ကျေးမှုစုံ အမှုဆောင်ရှင်းလင်းချက် မှတ်တမ်းရေးသားခြင်း",
+      "scenarioEn": "You are advising the leadership of a newly formed Myanmar–European engineering alliance. Friction has emerged over how risks are raised in weekly calls. Draft a C2 briefing note that reframes the conflict and proposes hybrid calibration.",
+      "scenarioMm": "အသစ်ဖွဲ့စည်းထားသော မြန်မာ-ဥရောပ အင်ဂျင်နီယာမဟာမိတ်အဖွဲ့၏ ခေါင်းဆောင်ပိုင်းကို အကြံပေးနေသည်ဟု မြင်ယောင်ပါ။ အပတ်စဉ်အစည်းအဝေးများတွင် အန္တရာယ်တင်ပြပုံနှင့်ပတ်သက်၍ ပွတ်တိုက်မှုဖြစ်နေရာ C2 အဆင့် ရှင်းလင်းချက်မှတ်တမ်းတစ်ပိုဒ် ရေးသားရပါမည်။",
+      "goalEn": "Write a 60+ word C2 synthesis combining 'Far from + V-ing', neutral 'Whereas' contrast, and 'Only when' inversion.",
+      "goalMm": "'Far from + V-ing'၊ ဘက်မလိုက်သော 'Whereas' နှိုင်းယှဉ်ချက်နှင့် 'Only when' inversion တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါသော C2 မှတ်တမ်းတစ်ပိုဒ် ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "c2-u2-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C2 Cross-Cultural Synthesis Blueprint",
+      "titleMm": "C2 ယဉ်ကျေးမှုစုံ ပေါင်းစပ်ရေးသားမှု ၃ ဆင့်ပုံစံ",
+      "patternTitleEn": "Reframe (Far from...) → Contrast Neutrally (Whereas...) → Anchor Action (Only when + inversion)",
+      "patternTitleMm": "အမြင်ပြောင်းရှင်းလင်း (Far from...) → ဘက်မလိုက်နှိုင်းယှဉ် (Whereas...) → ဖြေရှင်းချက်ပိတ်သိမ်း (Only when + inversion)",
+      "burmeseOrderBlocks": [
+        "၁။ ပုဂ္ဂိုလ်ရေးအားနည်းချက် လုံးဝမဟုတ်ဘဲ ယဉ်ကျေးမှုကွာဟချက်ဖြစ်ကြောင်း ရှင်းလင်းခြင်း (Far from...)",
+        "၂။ တိုက်ရိုက်ဆက်သွယ်ရေးနှင့် အရိပ်အမြွက်ဆက်သွယ်ရေး နှစ်ခုလုံး၏ တန်ဖိုးကို ဘက်မလိုက်နှိုင်းယှဉ်ခြင်း (Whereas...)",
+        "၃။ ယဉ်ကျေးမှုချိန်ညှိမှုကို လုပ်ထုံးလုပ်နည်းအဖြစ် ချမှတ်မှသာ ရေရှည်အောင်မြင်မည်ဟု ပိတ်သိမ်းခြင်း (Only when...)"
+      ],
+      "englishOrderBlocks": [
+        "1. Far from reflecting [flaw], the friction stems from [pragmatic divergence].",
+        "2. Whereas [low-context norm] foregrounds [X], [high-context norm] privileges [Y].",
+        "3. Only when [hybrid calibration action] can [durable syncretism/trust] emerge."
+      ],
+      "noteMm": "မြန်မာဘာသာတွင် ပဋိပက္ခကို ညှိနှိုင်းရာ၌ နှစ်ဖက်မျက်နှာမပျက်စေရန် အရေးကြီးသကဲ့သို့ C2 အင်္ဂလိပ်စာတွင်လည်း 'Far from...' နှင့် 'Whereas...' တို့ကို တွဲဖက်သုံးခြင်းဖြင့် မည်သည့်ဘက်ကိုမျှ အပြစ်မတင်ဘဲ ပြတ်သားသော ဖြေရှင်းချက်သို့ ဦးတည်နိုင်သည်။"
+    },
+    {
+      "id": "c2-u2-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Reframing the Root Cause",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — အရင်းအမြစ်ကို အမြင်ပြောင်းရှင်းလင်းခြင်း",
+      "promptEn": "Assemble Move 1 to remove blame and diagnose the pragmatic divergence.",
+      "promptMm": "အပြစ်တင်မှုမပါဘဲ ဘာသာစကားအသုံးချပုံ ကွာဟချက်ကို ရှင်းလင်းသည့် ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "မကြာသေးမီက ပွတ်တိုက်မှုသည် ယုံကြည်မှုကင်းမဲ့ခြင်းကို ထင်ဟပ်သည်မဟုတ်ဘဲ ဖော်ထုတ်မဆွေးနွေးရသေးသော ဘာသာစကားအသုံးချမှု ကွာဟချက်မှ ဖြစ်ပေါ်လာခြင်းဖြစ်သည်။",
+      "scrambledWords": [
+        "a lack of trust,",
+        "Far from",
+        "unexamined pragmatic divergence.",
+        "reflecting",
+        "recent friction stems from"
+      ],
+      "correctOrder": [
+        "Far from",
+        "reflecting",
+        "a lack of trust,",
+        "recent friction stems from",
+        "unexamined pragmatic divergence."
+      ],
+      "feedbackEn": "Clean opening—immediately lowers defensiveness and frames the issue analytically.",
+      "feedbackMm": "ခုခံကာကွယ်လိုစိတ်ကို လျှော့ချပြီး ပြဿနာကို သုံးသပ်ချက်အမြင်ဖြင့် ချက်ချင်းတင်ပြနိုင်သော စတင်ပုံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Neutral Cultural Contrast",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — ဘက်မလိုက်သော ယဉ်ကျေးမှုနှိုင်းယှဉ်ချက်",
+      "promptEn": "Select the exact words to balance both cultural norms neutrally.",
+      "promptMm": "ယဉ်ကျေးမှုစံနှုန်းနှစ်ခုလုံးကို ဘက်မလိုက်ဘဲ နှိုင်းယှဉ်ရန် စကားလုံးများ ရွေးချယ်ဖြည့်သွင်းပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "",
+        " our European counterparts foreground explicit risk escalation, our Yangon ",
+        " privilege ",
+        " dialogue."
+      ],
+      "correctAnswers": [
+        "Whereas",
+        "interlocutors",
+        "face-saving"
+      ],
+      "wordBank": [
+        "Whereas",
+        "interlocutors",
+        "face-saving",
+        "However",
+        "aggressive"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...ချိန်တွင် (Whereas) / စကားပြောဖက်များ / မျက်နှာထိန်းသိမ်းသော",
+      "feedbackEn": "Balanced, non-judgmental contrast—ideal for executive cross-border writing.",
+      "feedbackMm": "တစ်ဖက်သတ်မဆန်ဘဲ ဟန်ချက်ညီသော နှိုင်းယှဉ်ချက်ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Closing with 'Only when' Inversion",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — 'Only when' Inversion ဖြင့် ပိတ်သိမ်းခြင်း",
+      "promptEn": "Type the missing words to complete the inverted C2 closing sentence.",
+      "promptMm": "C2 inversion ပိတ်သိမ်းဝါကျ ပြည့်စုံစေရန် ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Only when we institutionalize pragmatic ",
+        " ",
+        " genuine operational ",
+        " take hold."
+      ],
+      "correctAnswers": [
+        "calibration",
+        "can",
+        "syncretism"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ချိန်ညှိခြင်း / inversion ကြိယာအကူ (can) / ယဉ်ကျေးမှုပေါင်းစပ်မှု",
+      "feedbackEn": "Authoritative close—'Only when we institutionalize pragmatic calibration can genuine operational syncretism take hold.'",
+      "feedbackMm": "ဩဇာရှိပြီး တိကျပြတ်သားသော ပိတ်သိမ်းဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l5-s6",
+      "type": "short_answer",
+      "titleEn": "C2 Free-Write: Cross-Cultural Briefing Note (60+ Words)",
+      "titleMm": "C2 ကိုယ်တိုင်ရေးသားခြင်း — ယဉ်ကျေးမှုစုံ ရှင်းလင်းချက်မှတ်တမ်း (စကားလုံး ၆၀ နှင့်အထက်)",
+      "promptEn": "Write a 60+ word executive briefing note advising a Myanmar–international joint venture on resolving high-context vs. low-context friction. Include (1) 'Far from + V-ing', (2) a neutral 'Whereas' contrast, and (3) an 'Only when' inversion recommending hybrid calibration.",
+      "promptMm": "မြန်မာ-နိုင်ငံတကာ ဖက်စပ်လုပ်ငန်းတစ်ခုအတွင်း high-context နှင့် low-context ပွတ်တိုက်မှုကို ဖြေရှင်းရန် စကားလုံး ၆၀ နှင့်အထက် အမှုဆောင်ရှင်းလင်းချက်မှတ်တမ်းတစ်ပိုဒ် ရေးသားပါ။ (၁) 'Far from + V-ing'၊ (၂) ဘက်မလိုက်သော 'Whereas' နှိုင်းယှဉ်ချက်နှင့် (၃) ပေါင်းစပ်ချိန်ညှိမှုကို အကြံပြုသည့် 'Only when' inversion တို့ ပါဝင်ရမည်။",
+      "minWords": 60,
+      "placeholderEn": "Far from signaling a lack of commitment, the recent communication friction between our Yangon and European teams...",
+      "requiredKeywords": [
+        "far from",
+        "whereas",
+        "only when",
+        "calibration",
+        "pragmatics"
+      ],
+      "selfCheckItems": [
+        "Opened by reframing the issue without blame ('Far from + V-ing...')",
+        "Contrasted low-context and high-context norms neutrally ('Whereas...')",
+        "Proposed a concrete hybrid ritual (e.g., written risk checks + relational debriefs)",
+        "Closed with accurate 'Only when + [clause] + Aux + S + V' inversion",
+        "Reached at least 60 words in polished, executive C2 prose"
+      ],
+      "modelAnswerEn": "Far from reflecting bad faith or weak commitment, the recent friction in our Yangon–Munich engineering reviews stems from unexamined pragmatics. Whereas our European interlocutors equate explicit risk escalation with professional respect, our Myanmar team privileges face-saving indirection to safeguard long-term harmony. To counter quiet ethnocentrism, we should adopt hybrid rituals that pair anonymous pre-meeting risk logs with informal relational debriefs. Only when both sides treat cultural calibration as a shared operational discipline can genuine syncretism—and faster delivery—take root.",
+      "modelAnswerMm": "ကျွန်ုပ်တို့၏ ရန်ကုန်-မြူးနစ် အင်ဂျင်နီယာသုံးသပ်ပွဲများတွင် မကြာသေးမီက ဖြစ်ပေါ်ခဲ့သော ပွတ်တိုက်မှုသည် စေတနာမမှန်ခြင်း သို့မဟုတ် တာဝန်ယူမှုအားနည်းခြင်းကို ထင်ဟပ်သည်မှာ လုံးဝမဟုတ်ဘဲ ဖော်ထုတ်မဆွေးနွေးရသေးသော ဘာသာစကားအသုံးချပုံ (pragmatics) မှ မြစ်ဖျားခံခြင်းဖြစ်သည်။ ဥရောပစကားပြောဖက်များက အန္တရာယ်ကို တိုက်ရိုက်တင်ပြခြင်းအား ပရော်ဖက်ရှင်နယ်လေးစားမှုဟု ယူဆချိန်တွင် မြန်မာအဖွဲ့က ရေရှည်သဟဇာတဖြစ်မှုကို ထိန်းသိမ်းရန် မျက်နှာထိန်းသိမ်းသော သွယ်ဝိုက်ပြောဆိုမှုကို ဦးစားပေးသည်။ မသိမသာဖြစ်ပေါ်နေသော ethnocentrism ကို တန်ပြန်ရန် အစည်းအဝေးမတိုင်မီ အမည်မဖော်သော အန္တရာယ်မှတ်တမ်းများကို အလွတ်သဘော ဆက်ဆံရေးဆွေးနွေးမှုများနှင့် တွဲဖက်သည့် ပေါင်းစပ်လုပ်ထုံးလုပ်နည်းများ ကျင့်သုံးသင့်သည်။ နှစ်ဖက်စလုံးက ယဉ်ကျေးမှုချိန်ညှိမှုကို မျှဝေတာဝန်ယူရမည့် လုပ်ငန်းစည်းကမ်းအဖြစ် သတ်မှတ်မှသာ စစ်မှန်သော ပေါင်းစပ်ဖွဲ့စည်းမှုနှင့် ပိုမိုမြန်ဆန်သော လုပ်ငန်းပြီးမြောက်မှုတို့ အမြစ်တွယ်နိုင်မည်ဖြစ်သည်။",
+      "feedbackEn": "Exemplary C2 synthesis: calm, blame-free reframing paired with concrete operational syncretism and crisp inversion.",
+      "feedbackMm": "စံနမူနာထားဖွယ် C2 ပေါင်းစပ်ရေးသားမှုဖြစ်သည် — အပြစ်တင်မှုမပါသော ရှင်းလင်းချက်၊ လက်တွေ့ပေါင်းစပ်ဖြေရှင်းနည်းနှင့် ပြတ်သားသော inversion တို့ ပြည့်စုံစွာ ပါဝင်သည်။"
+    },
+    {
+      "id": "c2-u2-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Far from reflecting X, ...",
+          "mm": "အပြစ်တင်မှုမပါဘဲ အမြင်ပြောင်းရှင်းလင်းခြင်း"
+        },
+        {
+          "en": "Move 2: Whereas A foregrounds..., B privileges...",
+          "mm": "ဓလေ့နှစ်ခုကို ဘက်မလိုက်နှိုင်းယှဉ်ခြင်း"
+        },
+        {
+          "en": "Move 3: Only when [clause] can [result] take root.",
+          "mm": "ပေါင်းစပ်ဖြေရှင်းချက်ကို inversion ဖြင့် ပိတ်သိမ်းခြင်း"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C2 Unit 2 Boss Quiz (80% pass threshold) to complete Cross-Cultural Synthesis.",
+      "closingNoteMm": "Cross-Cultural Synthesis အခန်းကို ပြီးမြောက်ရန် C2 Unit 2 အခန်းဆုံး စစ်ဆေးမှု (အောင်မှတ် ၈၀%) အတွက် အသင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

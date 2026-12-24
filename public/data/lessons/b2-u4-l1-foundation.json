@@ -1,0 +1,221 @@
+{
+  "lessonId": "b2-u4-l1",
+  "unitId": "b2-u4",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Automation Vocab & Participle Clauses",
+  "titleMm": "အလိုအလျောက်စနစ် ဝေါဟာရများနှင့် Participle Clauses",
+  "xpReward": 20,
+  "nextLessonId": "b2-u4-l2",
+  "slides": [
+    {
+      "id": "b2-u4-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to Technology, AI & the Future of Work",
+      "titleMm": "နည်းပညာ၊ AI နှင့် အနာဂတ်အလုပ်အကိုင်လောက သင်ခန်းစာမှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Workplaces across Asia are adopting AI tools rapidly. At B2 level, you need precise vocabulary to discuss automation without hype, plus participle clauses and concession linkers to express complex cause-and-effect smoothly.",
+      "scenarioMm": "အာရှတစ်ဝှမ်း လုပ်ငန်းခွင်များတွင် AI ကိရိယာများကို လျင်မြန်စွာ အသုံးပြုလာကြပါသည်။ B2 အဆင့်တွင် အလိုအလျောက်စနစ်အကြောင်း မျှတတိကျစွာ ဆွေးနွေးနိုင်မည့် ဝေါဟာရများနှင့် ကျစ်လျစ်လှပသော Participle Clauses သဒ္ဒါပုံစံများကို လေ့လာကြပါမယ်။",
+      "goalEn": "Master 6 modern workplace-tech terms and compact participle clauses (Having + V3, Driven by…, Despite + V-ing).",
+      "goalMm": "ခေတ်မီလုပ်ငန်းခွင်နည်းပညာ ဝေါဟာရ (၆) လုံးနှင့် Participle Clauses သဒ္ဒါပုံစံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "automate",
+        "workflow",
+        "upskill",
+        "redundant",
+        "augment",
+        "oversight"
+      ]
+    },
+    {
+      "id": "b2-u4-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Future-of-Work Terms",
+      "titleMm": "အနာဂတ်အလုပ်အကိုင်လောကအတွက် မရှိမဖြစ် ဝေါဟာရ (၆) လုံး",
+      "cards": [
+        {
+          "id": "b2-u4-v1",
+          "word": "automate",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈɔː.tə.meɪt/",
+          "mm": "စက် သို့မဟုတ် ဆော့ဖ်ဝဲဖြင့် အလိုအလျောက်လုပ်ဆောင်စေသည်",
+          "exampleEn": "We automated monthly invoice checks to cut manual data-entry errors.",
+          "exampleMm": "လူကိုယ်တိုင်စာရင်းသွင်းရာတွင် ဖြစ်တတ်သောအမှားများကို လျှော့ချရန် လစဉ်ဘေလ်စစ်ဆေးမှုကို အလိုအလျောက်စနစ်ပြောင်းခဲ့သည်။"
+        },
+        {
+          "id": "b2-u4-v2",
+          "word": "workflow",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈwɜːk.fləʊ/",
+          "mm": "လုပ်ငန်းအဆင့်ဆင့် စီးဆင်းပုံစနစ်",
+          "exampleEn": "Any new software must fit into our existing workflow without slowing the team down.",
+          "exampleMm": "ဆော့ဖ်ဝဲအသစ်တိုင်းသည် အဖွဲ့ကို နှောင့်နှေးမစေဘဲ လက်ရှိလုပ်ငန်းစီးဆင်းပုံနှင့် အံဝင်ခွင်ကျဖြစ်ရမည်။"
+        },
+        {
+          "id": "b2-u4-v3",
+          "word": "upskill",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈʌp.skɪl/",
+          "mm": "ခေတ်နှင့်အညီ ကျွမ်းကျင်မှုအသစ်များ မြှင့်တင်သင်ယူသည်",
+          "exampleEn": "The company funded workshops to help support staff upskill in data analysis.",
+          "exampleMm": "ဝန်ထမ်းများ ဒေတာခွဲခြမ်းစိတ်ဖြာမှုတွင် ကျွမ်းကျင်မှုမြှင့်တင်နိုင်ရန် ကုမ္ပဏီက အလုပ်ရုံဆွေးနွေးပွဲများ ပံ့ပိုးပေးခဲ့သည်။"
+        },
+        {
+          "id": "b2-u4-v4",
+          "word": "redundant",
+          "partOfSpeech": "adjective",
+          "phonetic": "/rɪˈdʌn.dənt/",
+          "mm": "မလိုအပ်တော့သော၊ အလုပ်နေရာဖျက်သိမ်းခံရသော",
+          "exampleEn": "Workers worry that rapid automation could make repetitive roles redundant.",
+          "exampleMm": "လျင်မြန်သော အလိုအလျောက်စနစ်ကြောင့် ထပ်တလဲလဲလုပ်ရသည့် ရာထူးများ မလိုအပ်တော့မည်ကို ဝန်ထမ်းများ စိုးရိမ်ကြသည်။"
+        },
+        {
+          "id": "b2-u4-v5",
+          "word": "augment",
+          "partOfSpeech": "verb",
+          "phonetic": "/ɔːɡˈment/",
+          "mm": "လူ့စွမ်းဆောင်ရည်ကို ပိုမိုအားကောင်းအောင် ပံ့ပိုးဖြည့်စွက်သည်",
+          "exampleEn": "Good AI tools augment human judgment rather than replacing it completely.",
+          "exampleMm": "ကောင်းမွန်သော AI ကိရိယာများသည် လူ့ဆုံးဖြတ်ချက်ကို လုံးဝအစားထိုးခြင်းထက် ပံ့ပိုးအားဖြည့်ပေးသည်။"
+        },
+        {
+          "id": "b2-u4-v6",
+          "word": "oversight",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈəʊ.və.saɪt/",
+          "mm": "ကြီးကြပ်စစ်ဆေးမှု",
+          "exampleEn": "Human oversight is mandatory before any AI-drafted reply reaches a customer.",
+          "exampleMm": "AI ရေးသားထားသော အကြောင်းပြန်စာတိုင်း ဖောက်သည်ထံမရောက်မီ လူကိုယ်တိုင် ကြီးကြပ်စစ်ဆေးမှု မဖြစ်မနေလိုအပ်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Participle Clauses & Concession Linkers",
+      "titleMm": "Participle Clauses နှင့် နှိုင်းယှဉ်ကန့်သတ် ဆက်စပ်စကားလုံးများ",
+      "ruleTitleEn": "Compressing Cause, Sequence & Contrast at B2",
+      "ruleTitleMm": "အကြောင်းရင်း၊ အစီအစဉ်နှင့် ဆန့်ကျင်ဘက်အချက်များကို ကျစ်လျစ်စွာ ရေးသားခြင်း",
+      "explanationEn": "Participle clauses let you combine two ideas with the same subject into one crisp B2 sentence: use 'Having + V3' for a completed prior action, 'V3 (Driven by / Designed to)' for passive cause, and 'Despite + noun/V-ing' or 'Whereas + clause' to balance pros and cons.",
+      "explanationMm": "ကတ္တားတူသော ဝါကျနှစ်ကြောင်းကို ကျစ်လျစ်စွာပေါင်းရန် Participle Clauses ကို သုံးနိုင်ပါသည်။ ပြီးစီးသွားသော ရှေ့လုပ်ရပ်အတွက် 'Having + V3'၊ ခံရသောအကြောင်းရင်းအတွက် 'V3 (Driven by…)' နှင့် အကျိုးအပြစ်နှိုင်းယှဉ်ရန် 'Despite + V-ing / noun' သို့မဟုတ် 'Whereas' ကို သုံးပါ။",
+      "formula": "Having + V3, Subject + Verb  |  Driven / Designed by…, Subject + Verb  |  Despite + V-ing / Noun, Subject + Verb",
+      "examples": [
+        {
+          "en": "Having automated basic ticket sorting, the team cut response times by 40%.",
+          "mm": "အခြေခံတိုင်ကြားစာခွဲခြားမှုကို အလိုအလျောက်ပြောင်းလဲပြီးနောက် အဖွဲ့သည် တုံ့ပြန်ချိန်ကို ၄၀% လျှော့ချနိုင်ခဲ့သည်။"
+        },
+        {
+          "en": "Driven by rising customer volume, the bank introduced an AI assistant.",
+          "mm": "တိုးပွားလာသော ဖောက်သည်ပမာဏ၏ တွန်းအားကြောင့် ဘဏ်သည် AI အကူစနစ်တစ်ခုကို မိတ်ဆက်ခဲ့သည်။"
+        },
+        {
+          "en": "Despite automating routine drafts, we still require human oversight.",
+          "mm": "ပုံမှန်မူကြမ်းများကို အလိုအလျောက်ရေးသားစေသော်လည်း လူကိုယ်တိုင် ကြီးကြပ်စစ်ဆေးမှု လိုအပ်နေဆဲဖြစ်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l1-s4",
+      "type": "mcq",
+      "titleEn": "Distinguish 'Augment' from 'Replace'",
+      "titleMm": "'Augment' ၏ တိကျသောအဓိပ္ပာယ်ကို ရွေးပါ",
+      "promptEn": "Which verb means 'to enhance or support human capability rather than eliminating the worker'?",
+      "promptMm": "ဝန်ထမ်းကို ဖယ်ရှားခြင်းမဟုတ်ဘဲ လူ့စွမ်းဆောင်ရည်ကို ပိုမိုအားကောင်းအောင် ပံ့ပိုးဖြည့်စွက်ပေးသည်ဟု အဓိပ္ပာယ်ရသော ကြိယာမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "augment",
+          "textMm": "ပံ့ပိုးအားဖြည့်သည်"
+        },
+        {
+          "id": "b",
+          "textEn": "eliminate",
+          "textMm": "ဖယ်ရှားပစ်သည်"
+        },
+        {
+          "id": "c",
+          "textEn": "outsource",
+          "textMm": "ပြင်ပသို့ အပ်နှံသည်"
+        },
+        {
+          "id": "d",
+          "textEn": "stall",
+          "textMm": "ရပ်တန့်စေသည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'Augment' highlights human-AI collaboration rather than replacement.",
+      "feedbackMm": "မှန်ပါတယ်။ 'augment' ဆိုတာ လူကိုအစားထိုးတာမဟုတ်ဘဲ လူ့စွမ်းဆောင်ရည်ကို ပံ့ပိုးမြှင့်တင်ပေးတာကို ဆိုလိုပါတယ်။",
+      "srsSeed": {
+        "word": "augment",
+        "mm": "လူ့စွမ်းဆောင်ရည်ကို ပိုမိုအားကောင်းအောင် ပံ့ပိုးဖြည့်စွက်သည်",
+        "exampleEn": "Good AI tools augment human judgment rather than replacing it completely."
+      }
+    },
+    {
+      "id": "b2-u4-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Form a Perfect Participle Clause",
+      "titleMm": "Perfect Participle Clause ဝါကျဖြည့်စွက်ပါ",
+      "promptEn": "Type the two missing words to show one action finished before the main result.",
+      "promptMm": "ပထမလုပ်ရပ်ပြီးစီးပြီးမှ ဒုတိယရလဒ်ဖြစ်ပေါ်ကြောင်း ဖော်ပြရန် လိုအပ်သော စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " ",
+        " the new workflow for a month, the staff felt far more confident."
+      ],
+      "correctAnswers": [
+        "Having",
+        "tested"
+      ],
+      "hintMm": "Having + V3 (test -> tested) ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'Having tested…' neatly compresses 'After they had tested…' into two crisp words.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Having tested…' က 'After they had tested…' ကို ကျစ်ကျစ်လျစ်လျစ် ချုံ့ရေးထားတဲ့ B2 ပုံစံပါ။"
+    },
+    {
+      "id": "b2-u4-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Balanced Concession Sentence",
+      "titleMm": "အကျိုးအပြစ် နှိုင်းယှဉ်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the chunks to balance automation speed with human oversight.",
+      "promptMm": "အလိုအလျောက်စနစ်၏ မြန်ဆန်မှုနှင့် လူ့ကြီးကြပ်မှုကို မျှတစွာဖော်ပြသည့် ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ပုံမှန်အစီရင်ခံစာများကို အလိုအလျောက်ထုတ်ပေးသော်လည်း မန်နေဂျာများသည် တင်းကျပ်သော ကြီးကြပ်စစ်ဆေးမှုကို ဆက်လက်ထားရှိကြသည်။",
+      "scrambledWords": [
+        "maintain strict oversight.",
+        "routine reports,",
+        "Despite automating",
+        "managers still"
+      ],
+      "correctOrder": [
+        "Despite automating",
+        "routine reports,",
+        "managers still",
+        "maintain strict oversight."
+      ],
+      "feedbackEn": "Crisp and accurate! Remember that 'Despite' is followed directly by a gerund ('automating') or noun, never 'of'.",
+      "feedbackMm": "သပ်ရပ်မှန်ကန်ပါတယ်။ 'Despite' နောက်မှာ 'of' မထည့်ဘဲ V-ing (automating) သို့မဟုတ် နာမ်ကို တိုက်ရိုက်သုံးရတာ သတိပြုပါ။"
+    },
+    {
+      "id": "b2-u4-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "automate / workflow / upskill",
+          "mm": "အလိုအလျောက်လုပ်စေသည် / လုပ်ငန်းစီးဆင်းပုံ / ကျွမ်းကျင်မှုမြှင့်တင်သည်"
+        },
+        {
+          "en": "augment vs. make redundant",
+          "mm": "ပံ့ပိုးအားဖြည့်သည် နှင့် မလိုအပ်တော့အောင်လုပ်သည်"
+        },
+        {
+          "en": "Having + V3, … / Despite + V-ing, …",
+          "mm": "…ပြီးနောက် … / …သော်လည်း …"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a company town hall where managers and staff discuss an upcoming AI pilot.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ကုမ္ပဏီဆွေးနွေးပွဲတစ်ခုမှာ AI စမ်းသပ်စနစ်အကြောင်း ဝန်ထမ်းတွေနဲ့ မန်နေဂျာတွေ ဘယ်လိုဆွေးနွေးကြလဲ နားထောင်ကြပါမယ်။"
+    }
+  ]
+}

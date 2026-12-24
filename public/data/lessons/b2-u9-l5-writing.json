@@ -1,0 +1,158 @@
+{
+  "lessonId": "b2-u9-l5",
+  "unitId": "b2-u9",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Writing a Product Update & Pivot Brief",
+  "titleMm": "ထုတ်ကုန်အဆင့်မြှင့်တင်မှုနှင့် Pivot အကျဉ်းချုပ် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u9-l6",
+  "slides": [
+    {
+      "id": "b2-u9-l5-s1",
+      "type": "intro",
+      "titleEn": "Communicating a Smart Pivot to Stakeholders",
+      "titleMm": "ဗျူဟာမြောက် Pivot ကို မိတ်ဖက်များထံ ရှင်းလင်းစွာ ရေးသားတင်ပြခြင်း",
+      "scenarioEn": "Your indie product team tested an early prototype, realized the original broad target wasn't sticking, and pivoted to a high-retention niche. Write a confident 40+ word B2 product update for mentors or investors.",
+      "scenarioMm": "သင့်ထုတ်ကုန်အဖွဲ့သည် နမူနာပုံစံကိုစမ်းသပ်ပြီးနောက် မူလကျယ်ပြန့်သောဈေးကွက်ထက် ပြန်လည်အသုံးပြုမှုမြင့်မားသော သီးသန့်ဈေးကွက် (niche) သို့ ပြောင်းလဲလိုက်ပါသည်။ လမ်းညွှန်ပညာရှင် သို့မဟုတ် ရင်းနှီးမြှုပ်နှံသူများထံ စကားလုံး ၄၀ အထက် B2 ထုတ်ကုန်အစီရင်ခံစာတိုတစ်စောင် ရေးသားကြပါမယ်။",
+      "goalEn": "Apply the 3-step pivot update pattern (Original Plan → Prototype Evidence → Scalable New Model with 'whereby') in 40+ words.",
+      "goalMm": "အဆင့် (၃) ဆင့်ပါ Pivot အစီရင်ခံစာပုံစံဖြင့် စကားလုံး ၄၀ အထက် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u9-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Step B2 Product Pivot Update",
+      "titleMm": "အဆင့် (၃) ဆင့်ပါ B2 ထုတ်ကုန် Pivot အစီရင်ခံစာ ရေးသားပုံ",
+      "patternTitleEn": "B1 Defensive Excuse vs. B2 Evidence-Driven Pivot",
+      "patternTitleMm": "B1 ဆင်ခြေပေးရေးပုံနှင့် B2 ဒေတာအခြေပြု Pivot ရေးပုံ နှိုင်းယှဉ်ချက်",
+      "burmeseOrderBlocks": [
+        "B1 (ဆင်ခြေ): Our first idea didn't work well, so we changed it.",
+        "B2 အဆင့် ၁ (မူလအစီအစဉ်): We were going to build…, but prototype testing showed…",
+        "B2 အဆင့် ၂ (Pivot နှင့် စနစ်အသစ်): We pivoted to a focused niche and built a scalable portal whereby…",
+        "B2 အဆင့် ၃ (ရလဒ်သက်သေ): Since iterating, we've gained steady traction and strong retention…"
+      ],
+      "englishOrderBlocks": [
+        "1. State original plan cleanly: We were going to launch a broad 40-category consumer app, but prototype testing revealed high acquisition costs.",
+        "2. Explain the pivot & mechanism: Based on user interviews, we pivoted to a corporate gifting niche and built a scalable portal whereby offices automate monthly orders.",
+        "3. Cite concrete traction: Since iterating, we have validated strong demand with twelve recurring clients and 90% retention."
+      ],
+      "noteMm": "'We were going to…, but prototype testing revealed…' ဖြင့် စတင်ပြီး 'whereby' ဖြင့် စနစ်အသစ်ကို ရှင်းပြခြင်းက စွန့်ဦးတည်ထောင်သူတစ်ဦး၏ ရင့်ကျက်မှုနှင့် ဒေတာအခြေပြုဆုံးဖြတ်နိုင်စွမ်းကို ပြသပါသည်။"
+    },
+    {
+      "id": "b2-u9-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Framing the Original Plan",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၁) — မူလအစီအစဉ်ကို ဖော်ပြခြင်း",
+      "promptEn": "Order the chunks using 'were going to' to open your founder update cleanly.",
+      "promptMm": "'were going to' ကိုသုံး၍ ထုတ်ကုန်အစီရင်ခံစာ အဖွင့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ ကျယ်ပြန့်တဲ့ စားသုံးသူအက်ပ်တစ်ခု တည်ဆောက်ဖို့စီစဉ်ခဲ့ပေမယ့် နမူနာစမ်းသပ်မှုက ပိုကောင်းတဲ့ သီးသန့်ဈေးကွက်ကို ဖော်ထုတ်ပေးခဲ့တယ်။",
+      "scrambledWords": [
+        "revealed a stronger niche.",
+        "a broad consumer app,",
+        "We were going to build",
+        "but prototype testing"
+      ],
+      "correctOrder": [
+        "We were going to build",
+        "a broad consumer app,",
+        "but prototype testing",
+        "revealed a stronger niche."
+      ],
+      "feedbackEn": "Clean opener! It turns a change of direction into a story of smart discovery.",
+      "feedbackMm": "အဖွင့်သပ်ရပ်ပါတယ်။ ဦးတည်ချက်ပြောင်းလဲမှုကို စမတ်ကျတဲ့ရှာဖွေတွေ့ရှိမှုအဖြစ် ပုံဖော်ပေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u9-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Describing the Pivot & Growth",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၂) — Pivot နှင့် တိုးတက်မှု ဖော်ပြခြင်း",
+      "promptEn": "Select the two best B2 startup words from the word bank.",
+      "promptMm": "သင့်လျော်သော B2 Startup ဝေါဟာရ (၂) လုံးကို ရွေးချယ်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "After we decided to ",
+        " toward local schools, our learning app gained steady ",
+        " within three weeks."
+      ],
+      "correctAnswers": [
+        "pivot",
+        "traction"
+      ],
+      "wordBank": [
+        "pivot",
+        "traction",
+        "friction",
+        "assumption"
+      ],
+      "hintMm": "ဦးတည်ချက်ပြောင်းသည် (pivot) + တိုးတက်မှုအရှိန် (traction)။",
+      "feedbackEn": "Spot on! Both words fit seamlessly into a crisp investor update.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ စကားလုံးနှစ်လုံးစလုံးက ရင်းနှီးမြှုပ်နှံသူအစီရင်ခံစာနဲ့ အံဝင်ခွင်ကျပါပဲ။"
+    },
+    {
+      "id": "b2-u9-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Explaining the Scalable Model",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၃) — တိုးချဲ့နိုင်သော စနစ်ပုံစံ ရှင်းပြခြင်း",
+      "promptEn": "Type the formal relative adverb ('whereby') to connect the platform to how users interact with it.",
+      "promptMm": "ပလက်ဖောင်းလည်ပတ်ပုံကို ချိတ်ဆက်ရှင်းပြရန် တရားဝင်စကားလုံး ('whereby') ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "We launched a scalable subscription model ",
+        " teams renew training seats automatically each quarter."
+      ],
+      "correctAnswers": [
+        "whereby"
+      ],
+      "hintMm": "w- ဖြင့်စသော စကားလုံး (whereby) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Polished and clear! 'A scalable subscription model whereby…' is top-notch B2 business prose.",
+      "feedbackMm": "ရှင်းလင်းသပ်ရပ်ပါတယ်။ 'whereby' ကို မှန်ကန်စွာ အသုံးပြုနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u9-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your Product Pivot Update (40+ Words)",
+      "titleMm": "ထုတ်ကုန် Pivot အကျဉ်းချုပ် ရေးသားပါ (စကားလုံး ၄၀ အထက်)",
+      "promptEn": "Write a 40+ word product update to a mentor or investor about an app or small business that originally planned to target everyone, discovered user friction or a stronger niche during prototype testing, pivoted to a scalable model (use 'whereby'), and is now gaining early traction and retention.",
+      "promptMm": "မူလက လူတိုင်းကိုဦးတည်ရန် စီစဉ်ခဲ့သော်လည်း နမူနာစမ်းသပ်မှုအတွင်း ပိုမိုအားကောင်းသော သီးသန့်ဈေးကွက် (niche) တစ်ခုတွေ့ရှိကာ တိုးချဲ့နိုင်သောစနစ်အသစ် ('whereby' သုံးပါ) သို့ Pivot လုပ်လိုက်ပြီး လက်ရှိတွင် တိုးတက်မှုအရှိန် (traction) ရရှိနေကြောင်း လမ်းညွှန်ပညာရှင် သို့မဟုတ် ရင်းနှီးမြှုပ်နှံသူထံ စကားလုံး ၄၀ အထက် အစီရင်ခံစာတိုတစ်စောင် ရေးသားပါ။",
+      "minWords": 40,
+      "placeholderEn": "We were going to launch a broad consumer app, but early prototype testing showed...",
+      "requiredKeywords": [
+        "prototype",
+        "pivot",
+        "traction"
+      ],
+      "selfCheckItems": [
+        "Opened with Future in the Past (e.g., We were going to… / was supposed to…)",
+        "Cited prototype testing or user feedback as the reason for the pivot",
+        "Explained the new scalable model using 'whereby' or 'in which'",
+        "Ended with concrete evidence of traction or retention"
+      ],
+      "modelAnswerEn": "We were going to launch a broad consumer marketplace this quarter, but early prototype testing revealed high acquisition costs and weak repeat visits. After interviewing active users, we decided to pivot into a focused corporate gifting niche and built a scalable portal whereby HR teams automate monthly orders. Since iterating on our checkout flow, we have validated strong demand and gained steady traction with twelve recurring accounts and 90% retention.",
+      "modelAnswerMm": "ယခုသုံးလပတ်အတွင်း ကျယ်ပြန့်သော စားသုံးသူဈေးကွက်အက်ပ်တစ်ခု မိတ်ဆက်ရန် ကျွန်တော်တို့ စီစဉ်ခဲ့သော်လည်း အစောပိုင်းနမူနာစမ်းသပ်မှုအရ ဖောက်သည်သစ်ရှာစရိတ်မြင့်မားပြီး ပြန်လည်ဝယ်ယူမှုအားနည်းကြောင်း တွေ့ရှိခဲ့ရပါသည်။ တက်ကြွသောအသုံးပြုသူများကို အင်တာဗျူးပြီးနောက် ကုမ္ပဏီလက်ဆောင်ပို့ဆောင်ရေး သီးသန့်ဈေးကွက် (niche) သို့ Pivot လုပ်ရန် ဆုံးဖြတ်ခဲ့ပြီး HR အဖွဲ့များ လစဉ်အမှာစာများကို အလိုအလျောက်စီစဉ်နိုင်သည့် တိုးချဲ့နိုင်စွမ်းရှိသော ပေါ်တယ်တစ်ခု တည်ဆောက်ခဲ့ပါသည်။ အမှာစာစနစ်ကို ပြင်ဆင်တိုးတက်စေပြီးနောက် ပုံမှန်ဖောက်သည်ကုမ္ပဏီ ၁၂ ခုနှင့် ၉၀% ပြန်လည်ဝယ်ယူမှုနှုန်းဖြင့် တည်ငြိမ်သောတိုးတက်မှုအရှိန် (traction) ရရှိနေပြီဖြစ်ပါသည်။",
+      "feedbackEn": "Crisp founder communication! Compare your update against the model answer to check your Future-in-the-Past opener and 'whereby' clause.",
+      "feedbackMm": "တည်ထောင်သူအစီရင်ခံစာ ရေးဟန်အလွန်ကောင်းပါတယ်! မိမိရေးထားသောစာကို စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u9-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Original Plan → Prototype Evidence → Scalable Pivot",
+          "mm": "မူလအစီအစဉ် → နမူနာစမ်းသပ်တွေ့ရှိချက် → တိုးချဲ့နိုင်သော Pivot"
+        },
+        {
+          "en": "We were going to…, but prototype testing revealed…",
+          "mm": "…လုပ်ဖို့စီစဉ်ခဲ့ပေမယ့် နမူနာစမ်းသပ်မှုအရ…"
+        },
+        {
+          "en": "a scalable portal whereby…",
+          "mm": "…လုပ်ဆောင်နိုင်သည့် တိုးချဲ့နိုင်စွမ်းရှိသော ပေါ်တယ်"
+        }
+      ],
+      "closingNoteEn": "You're ready for the B2 Unit 9 Boss Quiz! Score 80% or higher to complete Innovation, Entrepreneurship & Product Launches.",
+      "closingNoteMm": "B2 Unit 9 အပြီးသတ် Boss Quiz ဖြေဆိုဖို့ အသင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရရှိအောင် ကြိုးစားလိုက်ပါ။"
+    }
+  ]
+}

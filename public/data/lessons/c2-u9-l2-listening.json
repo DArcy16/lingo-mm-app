@@ -1,0 +1,200 @@
+{
+  "lessonId": "c2-u9-l2",
+  "unitId": "c2-u9",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Constitutional Design, Jurisprudence & Comparative Law: Listening Practice",
+  "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ရေးဆွဲခြင်း၊ ဥပဒေသဘောတရားနှင့် နှိုင်းယှဉ်ဥပဒေပညာ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u9-l3",
+  "slides": [
+    {
+      "id": "c2-u9-l2-s1",
+      "type": "intro",
+      "titleEn": "Colloquium on Emergency Oversight",
+      "titleMm": "အရေးပေါ်အာဏာ စောင့်ကြည့်စစ်ဆေးရေး ဆွေးနွေးပွဲ",
+      "scenarioEn": "Three legal scholars—Dr. Thiha Aung, Daw Su Hlaing, and U Min Htet—debate whether judicial review undermines democratic legitimacy during emergencies.",
+      "scenarioMm": "ဥပဒေပညာရှင် ၃ ဦးဖြစ်သော ဒေါက်တာသီဟအောင်၊ ဒေါ်စုလှိုင်နှင့် ဦးမင်းထက်တို့က အရေးပေါ်အခြေအနေတွင် တရားစီရင်ရေးဆိုင်ရာ ပြန်လည်စစ်ဆေးခွင့်သည် ဒီမိုကရေစီ တရားဝင်မှုကို ထိခိုက်စေခြင်း ရှိမရှိ ဆွေးနွေးနေကြပါသည်။",
+      "goalEn": "Distinguish each speaker's position at 1.1x speed and catch exact legal scoping cues.",
+      "goalMm": "1.1x အမြန်နှုန်းဖြင့် ပြောဆိုသူတစ်ဦးချင်းစီ၏ ရပ်တည်ချက်နှင့် ဥပဒေအသုံးအနှုန်းများကို ခွဲခြားနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c2-u9-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Full Colloquium (1.1x)",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း (1.1x)",
+      "speechRate": 1.1,
+      "contextHintEn": "Focus on the core disagreement between judicial review and executive discretion.",
+      "contextHintMm": "တရားရုံး၏ ပြန်လည်စစ်ဆေးခွင့်နှင့် အုပ်ချုပ်ရေးလုပ်ပိုင်ခွင့်အကြား အဓိက သဘောထားကွဲလွဲချက်ကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Thiha Aung",
+          "gender": "male",
+          "en": "By virtue of our comparative survey of twelve charters, emergency decrees rarely stay temporary unless courts keep real oversight.",
+          "mm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ၁၂ ခုကို နှိုင်းယှဉ်လေ့လာချက်အရ တရားရုံးများက လက်တွေ့ကျသော စောင့်ကြည့်စစ်ဆေးခွင့် မထားရှိပါက အရေးပေါ်အမိန့်များသည် ယာယီအဆင့်တွင်သာ ရပ်တန့်နေလေ့ မရှိပါဘူး။"
+        },
+        {
+          "speaker": "Daw Su Hlaing",
+          "gender": "female",
+          "en": "Agreed. Yet defenders argue that courts lack democratic legitimacy to adjudicate urgent security trade-offs.",
+          "mm": "သဘောတူပါတယ်။ ဒါပေမဲ့ ထောက်ခံသူတွေကတော့ အရေးပေါ်လုံခြုံရေးဆိုင်ရာ ချိန်ညှိဆုံးဖြတ်ချက်တွေကို တရားစီရင်ဖို့ တရားရုံးတွေမှာ ဒီမိုကရေစီ တရားဝင်မှု အားနည်းတယ်လို့ စောဒကတက်ကြပါတယ်။"
+        },
+        {
+          "speaker": "U Min Htet",
+          "gender": "male",
+          "en": "Only insofar as courts rewrite policy. Under proportionality review, judges merely check whether executive limits remain subject to statutory bounds.",
+          "mm": "တရားရုံးတွေက မူဝါဒကို ကိုယ်တိုင်ပြန်ရေးမှသာ အဲဒီလိုဖြစ်မှာပါ။ အချိုးကျမျှတမှု ပြန်လည်စစ်ဆေးခြင်းအောက်မှာ တရားသူကြီးတွေက အုပ်ချုပ်ရေးကန့်သတ်ချက်တွေ ဥပဒေဘောင်အတွင်း ရှိမရှိကိုသာ စစ်ဆေးကြတာ ဖြစ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u9-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Key Legal Framing",
+      "titleMm": "လမ်းညွှန် နားထောင်ခြင်း — အဓိက ဥပဒေအသုံးအနှုန်းများ",
+      "speechRate": 1.1,
+      "contextHintEn": "Notice how U Min Htet uses 'Only insofar as' to narrow Daw Su Hlaing's objection.",
+      "contextHintMm": "ဦးမင်းထက်က ဒေါ်စုလှိုင်၏ ကန့်ကွက်ချက်ကို 'Only insofar as' ဖြင့် မည်သို့ အတိုင်းအတာပြန်သတ်မှတ်ကြောင်း သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Thiha Aung",
+          "gender": "male",
+          "en": "By virtue of our comparative survey of twelve charters, emergency decrees rarely stay temporary unless courts keep real oversight.",
+          "mm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ၁၂ ခုကို နှိုင်းယှဉ်လေ့လာချက်အရ တရားရုံးများက လက်တွေ့ကျသော စောင့်ကြည့်စစ်ဆေးခွင့် မထားရှိပါက အရေးပေါ်အမိန့်များသည် ယာယီအဆင့်တွင်သာ ရပ်တန့်နေလေ့ မရှိပါဘူး။"
+        },
+        {
+          "speaker": "Daw Su Hlaing",
+          "gender": "female",
+          "en": "Agreed. Yet defenders argue that courts lack democratic legitimacy to adjudicate urgent security trade-offs.",
+          "mm": "သဘောတူပါတယ်။ ဒါပေမဲ့ ထောက်ခံသူတွေကတော့ အရေးပေါ်လုံခြုံရေးဆိုင်ရာ ချိန်ညှိဆုံးဖြတ်ချက်တွေကို တရားစီရင်ဖို့ တရားရုံးတွေမှာ ဒီမိုကရေစီ တရားဝင်မှု အားနည်းတယ်လို့ စောဒကတက်ကြပါတယ်။"
+        },
+        {
+          "speaker": "U Min Htet",
+          "gender": "male",
+          "en": "Only insofar as courts rewrite policy. Under proportionality review, judges merely check whether executive limits remain subject to statutory bounds.",
+          "mm": "တရားရုံးတွေက မူဝါဒကို ကိုယ်တိုင်ပြန်ရေးမှသာ အဲဒီလိုဖြစ်မှာပါ။ အချိုးကျမျှတမှု ပြန်လည်စစ်ဆေးခြင်းအောက်မှာ တရားသူကြီးတွေက အုပ်ချုပ်ရေးကန့်သတ်ချက်တွေ ဥပဒေဘောင်အတွင်း ရှိမရှိကိုသာ စစ်ဆေးကြတာ ဖြစ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u9-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Stressing Polysyllabic Legal Terms",
+      "titleMm": "အသံများစွာပါသော ဥပဒေဝေါဟာရများ၏ အလေးထားသံ",
+      "focusSound": "Secondary & primary stress in jurisprudence, proportionality, and adjudicate",
+      "tipEn": "Do not flatten every syllable to equal length. Anchor the primary stressed syllable cleanly so rapid legal speech remains effortless to parse.",
+      "tipMm": "ဝဏ္ဏတိုင်းကို တူညီသောအသံအလေးချိန်ဖြင့် မရွတ်ပါနှင့်။ အဓိကအလေးထားသံ (Primary stress) ကို ပြတ်သားစွာ ထားရွတ်မှသာ မြန်ဆန်သော ဥပဒေဆွေးနွေးပွဲများတွင် နားလည်ရလွယ်ကူပါမည်။",
+      "examples": [
+        {
+          "word": "jurisprudence",
+          "guide": "joor-is-PROO-dense",
+          "mmNote": "တတိယဝဏ္ဏ 'PROO' ကို အလေးထားရွတ်ပါ"
+        },
+        {
+          "word": "proportionality",
+          "guide": "pro-por-shuh-NAL-i-tee",
+          "mmNote": "'NAL' ကို အလေးထားပြီး '-i-tee' ကို ခပ်သွက်သွက်ဆက်ပါ"
+        },
+        {
+          "word": "adjudicate",
+          "guide": "uh-JOO-di-kate",
+          "mmNote": "ဒုတိယဝဏ္ဏ 'JOO' ကို ပြတ်သားစွာ ရွတ်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "c2-u9-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: U Min Htet's Rebuttal",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — ဦးမင်းထက်၏ တုံ့ပြန်ချက်",
+      "promptEn": "How does U Min Htet distinguish proportionality review from rewriting policy?",
+      "promptMm": "အချိုးကျမျှတမှု စစ်ဆေးခြင်းနှင့် မူဝါဒကို ပြန်ရေးခြင်းအကြား ဦးမင်းထက်က မည်သို့ ခွဲခြားပြောကြားသနည်း။",
+      "audioText": "Only insofar as courts rewrite policy. Under proportionality review, judges merely check whether executive limits remain subject to statutory bounds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Judges only verify whether executive limits stay within statutory bounds."
+        },
+        {
+          "id": "b",
+          "text": "Judges replace parliament during declared emergencies."
+        },
+        {
+          "id": "c",
+          "text": "Courts defer entirely whenever national security is cited."
+        },
+        {
+          "id": "d",
+          "text": "Judges draft alternative security budgets directly."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact. Proportionality review polices statutory bounds rather than authoring new policy.",
+      "feedbackMm": "မှန်ပါတယ်။ တရားသူကြီးများသည် မူဝါဒအသစ်ရေးခြင်းမဟုတ်ဘဲ အုပ်ချုပ်ရေးကန့်သတ်ချက်များ ဥပဒေဘောင်အတွင်း ရှိမရှိကိုသာ စစ်ဆေးခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u9-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Comparative Survey Finding",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — နှိုင်းယှဉ်လေ့လာတွေ့ရှိချက်",
+      "promptEn": "Listen to Dr. Thiha Aung's opening remark and judge the statement.",
+      "promptMm": "ဒေါက်တာသီဟအောင်၏ အဖွင့်စကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မမှန် ဆုံးဖြတ်ပါ။",
+      "audioText": "By virtue of our comparative survey of twelve charters, emergency decrees rarely stay temporary unless courts keep real oversight.",
+      "statementEn": "Dr. Thiha Aung states that emergency decrees naturally expire on their own without judicial oversight.",
+      "statementMm": "တရားရုံးစစ်ဆေးမှု မပါလည်း အရေးပေါ်အမိန့်များသည် အလိုအလျောက် သက်တမ်းကုန်ဆုံးသွားလေ့ရှိသည်ဟု ဒေါက်တာသီဟအောင်က ပြောသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. He argues the opposite: emergency decrees rarely remain temporary unless courts keep real oversight.",
+      "feedbackMm": "မှားပါတယ်။ တရားရုံးများ၏ လက်တွေ့စစ်ဆေးမှု မရှိပါက အရေးပေါ်အမိန့်များသည် ယာယီအဆင့်တွင်သာ ရပ်တန့်နေလေ့မရှိဟု ပြောကြားခြင်း ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u9-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Catch the Scoping Phrase",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — ကန့်သတ်စကားစု ဖြည့်ပါ",
+      "promptEn": "Type the exact phrase U Min Htet uses to narrow the objection.",
+      "promptMm": "ဦးမင်းထက်က ကန့်ကွက်ချက်ကို အတိုင်းအတာပြန်ကန့်သတ်ရန် သုံးလိုက်သော စကားစုအတိအကျကို ဖြည့်ပါ။",
+      "audioText": "Only insofar as courts rewrite policy. Under proportionality review, judges merely check whether executive limits remain subject to statutory bounds.",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " courts rewrite policy. Under proportionality review, judges merely check whether executive limits remain ",
+        " statutory bounds."
+      ],
+      "correctAnswers": [
+        "Only insofar as",
+        "subject to"
+      ],
+      "hintMm": "'Only insofar as' နှင့် 'subject to' တို့ကို ဖြည့်ပါ။",
+      "feedbackEn": "Sharp ear. Both scoping markers appear cleanly in natural rapid legal debate.",
+      "feedbackMm": "နားထောင်မှု စွမ်းရည် အလွန်ကောင်းမွန်ပါတယ်။ မြန်ဆန်သော ဥပဒေဆွေးနွေးပွဲထဲမှ ကန့်သတ်စကားစုနှစ်ခုလုံးကို တိကျစွာ ဖမ်းယူနိုင်ခဲ့ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "judicial oversight",
+          "mm": "တရားစီရင်ရေးဆိုင်ရာ စောင့်ကြည့်စစ်ဆေးမှု"
+        },
+        {
+          "en": "democratic legitimacy",
+          "mm": "ဒီမိုကရေစီ တရားဝင်မှု"
+        },
+        {
+          "en": "statutory bounds",
+          "mm": "ဥပဒေပြဋ္ဌာန်းချက်ဆိုင်ရာ ကန့်သတ်ဘောင်များ"
+        },
+        {
+          "en": "Only insofar as...",
+          "mm": "ထိုအခြေအနေဖြစ်မှသာလျှင် / ထိုအတိုင်းအတာအထိသာ"
+        }
+      ],
+      "closingNoteEn": "Next, practice delivering crisp constitutional arguments aloud through shadowing and gendered roleplay.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် ဖွဲ့စည်းပုံအခြေခံဥပဒေဆိုင်ရာ အငြင်းအခုံများကို အသံတုလေ့ကျင့်ခန်းနှင့် ဇာတ်ရုပ်သရုပ်ဆောင်ခြင်းဖြင့် လေ့ကျင့်ရပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "lessonId": "a2-u5-l4",
+  "unitId": "a2-u5",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Technology & Comparisons: Reading Comprehension",
+  "titleMm": "နည်းပညာနှင့် နှိုင်းယှဉ်ပြောဆိုခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u5-l5",
+  "slides": [
+    {
+      "id": "a2-u5-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Tech Buying Guide",
+      "titleMm": "နည်းပညာ ဝယ်ယူမှုလမ်းညွှန် ဆောင်းပါးဖတ်ရှုခြင်း",
+      "scenarioEn": "Before buying a laptop for online courses and remote work, you read a short review comparing three popular models.",
+      "scenarioMm": "အွန်လိုင်းသင်တန်းနဲ့ အိမ်ကနေအလုပ်လုပ်ဖို့ လက်ပ်တော့မဝယ်ခင် လူကြိုက်များတဲ့ မော်ဒယ် ၃ မျိုးကို နှိုင်းယှဉ်ရေးသားထားတဲ့ ဆောင်းပါးတိုတစ်ပုဒ်ကို ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Read the comparison article, tap highlighted tech terms, and identify which model fits each need.",
+      "goalMm": "နှိုင်းယှဉ်ဆောင်းပါးကို ဖတ်ပြီး မျဉ်းသားထားတဲ့ နည်းပညာဝေါဟာရတွေကို နှိပ်ကြည့်ကာ လိုအပ်ချက်အလိုက် အသင့်တော်ဆုံး မော်ဒယ်ကို ခွဲခြားပါမယ်။"
+    },
+    {
+      "id": "a2-u5-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Choosing the Best Study Laptop",
+      "titleMm": "စာလေ့လာရန် အကောင်းဆုံး လက်ပ်တော့ ရွေးချယ်ခြင်း",
+      "format": "article",
+      "senderOrAuthor": "Yangon Tech Guide",
+      "paragraphs": [
+        {
+          "en": "Buying a new laptop can feel confusing, so we tested three popular models for students and remote workers: the LiteBook 13, the WorkPro 15, and the BudgetGo 14.",
+          "mm": "လက်ပ်တော့အသစ်တစ်လုံး ဝယ်ရတာ ခေါင်းရှုပ်စရာကောင်းနိုင်လို့ ကျောင်းသားတွေနဲ့ အိမ်ကအလုပ်လုပ်သူတွေအတွက် လူကြိုက်များတဲ့ မော်ဒယ် ၃ မျိုး (LiteBook 13, WorkPro 15, BudgetGo 14) ကို စမ်းသပ်နှိုင်းယှဉ်ပေးထားပါတယ်။"
+        },
+        {
+          "en": "The LiteBook 13 is the lightest model at only 1.1 kg, and its battery lasts up to 14 hours. It is the most convenient laptop if you travel or study in cafes, though its screen is smaller than the other two.",
+          "mm": "LiteBook 13 က ၁.၁ ကီလိုဂရမ်သာရှိလို့ အပေါ့ဆုံးမော်ဒယ်ဖြစ်ပြီး ဘက်ထရီက ၁၄ နာရီအထိ ခံပါတယ်။ ခရီးသွားရင်း ဒါမှမဟုတ် ကော်ဖီဆိုင်မှာ စာလေ့လာရင် အဆင်အပြေဆုံးဖြစ်ပေမယ့် မျက်နှာပြင်က ကျန်နှစ်လုံးထက် ပိုသေးပါတယ်။"
+        },
+        {
+          "en": "The WorkPro 15 has the fastest processor and 1 TB of storage. It is much more powerful for graphic design and video editing, but it is also the heaviest and the most expensive model.",
+          "mm": "WorkPro 15 မှာ အမြန်ဆုံး processor နဲ့ 1 TB storage ပါဝင်ပါတယ်။ ဂရပ်ဖစ်ဒီဇိုင်းနဲ့ ဗီဒီယိုတည်းဖြတ်ဖို့ အများကြီးပိုအားကောင်းပေမယ့် အလေးဆုံးနဲ့ ဈေးအကြီးဆုံး မော်ဒယ်လည်း ဖြစ်ပါတယ်။"
+        },
+        {
+          "en": "Finally, the BudgetGo 14 is the most affordable choice. While its speakers are worse than the WorkPro 15, it is still reliable enough for daily web browsing, Zoom calls, and writing assignments.",
+          "mm": "နောက်ဆုံးအနေနဲ့ BudgetGo 14 က ဈေးအသက်သာဆုံး ရွေးချယ်မှုပါ။ သူ့စပီကာအသံက WorkPro 15 ထက် ပိုညံ့ပေမယ့် နေ့စဉ်အင်တာနက်သုံးဖို့၊ Zoom အတန်းတက်ဖို့နဲ့ စာစီစာရိုက်လုပ်ဖို့တော့ လုံလောက်အောင် စိတ်ချရပါတယ်။"
+        }
+      ],
+      "glossary": [
+        { "word": "convenient", "partOfSpeech": "adjective", "mm": "အဆင်ပြေလွယ်ကူသော", "phonetic": "/kənˈviː.ni.ənt/" },
+        { "word": "processor", "partOfSpeech": "noun", "mm": "စက်ဦးနှောက် (CPU)", "phonetic": "/ˈprɑː.ses.ər/" },
+        { "word": "powerful", "partOfSpeech": "adjective", "mm": "စွမ်းဆောင်ရည်အားကောင်းသော", "phonetic": "/ˈpaʊ.ər.fəl/" },
+        { "word": "affordable", "partOfSpeech": "adjective", "mm": "ဈေးနှုန်းသင့်တင့်သော", "phonetic": "/əˈfɔːr.də.bəl/" },
+        { "word": "speakers", "partOfSpeech": "noun", "mm": "စပီကာများ", "phonetic": "/ˈspiː.kərz/" },
+        { "word": "browsing", "partOfSpeech": "noun", "mm": "အင်တာနက်ဝက်ဘ်ဆိုက်ကြည့်ရှုခြင်း", "phonetic": "/ˈbraʊ.zɪŋ/" }
+      ]
+    },
+    {
+      "id": "a2-u5-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Best for Cafe Studying",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၁ — ကော်ဖီဆိုင်မှာ စာလေ့လာရန်",
+      "promptEn": "Which laptop is the lightest and best for studying in cafes?",
+      "promptMm": "ဘယ်လက်ပ်တော့က အပေါ့ဆုံးဖြစ်ပြီး ကော်ဖီဆိုင်မှာ စာလေ့လာဖို့ အသင့်တော်ဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "The LiteBook 13", "textMm": "LiteBook 13" },
+        { "id": "b", "textEn": "The WorkPro 15", "textMm": "WorkPro 15" },
+        { "id": "c", "textEn": "The BudgetGo 14", "textMm": "BudgetGo 14" },
+        { "id": "d", "textEn": "All three weigh the same", "textMm": "သုံးလုံးလုံး အလေးချိန်တူတူပဲ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! The LiteBook 13 is the lightest at 1.1 kg and lasts up to 14 hours.",
+      "feedbackMm": "မှန်ပါတယ်! LiteBook 13 က ၁.၁ ကီလိုဂရမ်နဲ့ အပေါ့ဆုံးဖြစ်ပြီး ဘက်ထရီ ၁၄ နာရီခံပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: BudgetGo 14 Speakers",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၂ — BudgetGo 14 စပီကာ",
+      "promptEn": "Based on the article, is this statement True or False?",
+      "promptMm": "ဆောင်းပါးအရ အောက်ပါအချက် မှန်သလား၊ မှားသလား။",
+      "statementEn": "The BudgetGo 14 has better speakers than the WorkPro 15.",
+      "statementMm": "BudgetGo 14 ရဲ့ စပီကာက WorkPro 15 ထက် ပိုကောင်းပါတယ်။",
+      "excerptEn": "While its speakers are worse than the WorkPro 15, it is still reliable enough for daily web browsing.",
+      "correctAnswer": false,
+      "feedbackEn": "False! The article says its speakers are worse than the WorkPro 15.",
+      "feedbackMm": "မှားပါတယ်! BudgetGo 14 ရဲ့ စပီကာက WorkPro 15 ထက် ပိုညံ့တယ် (worse than) လို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l4-s5",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 3: Model Facts",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၃ — မော်ဒယ် အချက်အလက်များ",
+      "promptEn": "Complete the summary using details from the guide.",
+      "promptMm": "ဆောင်းပါးထဲက အချက်အလက်တွေနဲ့ အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "The WorkPro 15 is the ",
+        " for video editing, while the BudgetGo 14 is the most ",
+        " choice."
+      ],
+      "correctAnswers": ["fastest", "affordable"],
+      "wordBank": ["fastest", "lightest", "affordable", "smaller"],
+      "hintMm": "ဗီဒီယိုတည်းဖြတ်ဖို့ အမြန်ဆုံး (fastest) + ဈေးအသက်သာဆုံး (affordable)",
+      "feedbackEn": "Spot on! WorkPro 15 has the fastest processor, and BudgetGo 14 is the most affordable.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! WorkPro 15 က အမြန်ဆုံးဖြစ်ပြီး BudgetGo 14 က ဈေးအသက်သာဆုံးပါ။"
+    },
+    {
+      "id": "a2-u5-l4-s6",
+      "type": "match_pairs",
+      "titleEn": "Reading Check 4: Glossary Match",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၄ — ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each English word from the review to its Myanmar meaning.",
+      "promptMm": "ဆောင်းပါးထဲက အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "g1", "leftText": "convenient", "rightText": "အဆင်ပြေလွယ်ကူသော" },
+        { "id": "g2", "leftText": "affordable", "rightText": "ဈေးနှုန်းသင့်တင့်သော" },
+        { "id": "g3", "leftText": "powerful", "rightText": "စွမ်းဆောင်ရည်အားကောင်းသော" },
+        { "id": "g4", "leftText": "processor", "rightText": "စက်ဦးနှောက် (CPU)" }
+      ],
+      "feedbackEn": "Awesome! These words make tech reviews much easier to read.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! ဒီဝေါဟာရတွေ သိထားရင် နည်းပညာဆောင်းပါးတွေ ဖတ်ရတာ အများကြီးပိုလွယ်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u5-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "the lightest / the heaviest", "mm": "အပေါ့ဆုံး / အလေးဆုံး" },
+        { "en": "the most convenient / the most affordable", "mm": "အဆင်အပြေဆုံး / ဈေးအသက်သာဆုံး" },
+        { "en": "much more powerful for video editing", "mm": "ဗီဒီယိုတည်းဖြတ်ဖို့ အများကြီးပိုအားကောင်းသော" },
+        { "en": "worse than ... / better than ...", "mm": "...ထက် ပိုညံ့သော / ...ထက် ပိုကောင်းသော" }
+      ],
+      "closingNoteEn": "Next in Lesson 5: Write your own tech comparison and recommendation!",
+      "closingNoteMm": "သင်ခန်းစာ ၅ မှာ နည်းပညာပစ္စည်းတွေကို ကိုယ်တိုင်နှိုင်းယှဉ်ပြီး အကြံပေးစာ ရေးကြည့်ကြမယ်!"
+    }
+  ]
+}

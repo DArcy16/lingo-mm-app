@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u5-l5",
+  "unitId": "b1-u5",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "News, Processes & Passive Voice: Sentence Writing",
+  "titleMm": "သတင်းများ၊ လုပ်ငန်းစဉ်များနှင့် Passive Voice — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u5-l6",
+  "slides": [
+    {
+      "id": "b1-u5-l5-s1",
+      "type": "intro",
+      "titleEn": "Turning Active into Clean Passive",
+      "titleMm": "Active ဝါကျမှ သပ်ရပ်သော Passive ဝါကျသို့ ပြောင်းလဲရေးသားခြင်း",
+      "scenarioEn": "To switch from Active to Passive, move the Object to the front as the new Subject, add the matching tense of 'be', and change the main verb to V3.",
+      "scenarioMm": "Active ကနေ Passive ပြောင်းဖို့ Object ကို ရှေ့ဆုံးမှာ Subject အသစ်အဖြစ်တင်၊ ကာလနဲ့ကိုက်ညီတဲ့ 'be' ထည့်ပြီး အဓိကကြိယာကို V3 ပြောင်းရေးရုံပါပဲ။",
+      "goalEn": "Build accurate Passive sentences across tenses and write a 4-sentence process or status update.",
+      "goalMm": "ကာလအလိုက် မှန်ကန်သော Passive ဝါကျများ တည်ဆောက်ပြီး စာကြောင်း (၄) ကြောင်းပါ လုပ်ငန်းစဉ် သို့မဟုတ် status update ရေးသားမည်။"
+    },
+    {
+      "id": "b1-u5-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Active vs. Passive Transformation",
+      "titleMm": "Active နှင့် Passive ဝါကျပြောင်းလဲပုံ နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "Object -> New Subject + be (Tense) + V3",
+      "patternTitleMm": "ကံ -> ကတ္တားအသစ် + be (ကာလ) + V3",
+      "burmeseOrderBlocks": [
+        { "label": "Active Subject", "textMm": "ကုမ္ပဏီက", "role": "subject" },
+        { "label": "Active Object", "textMm": "App အသစ်ကို", "role": "object" },
+        { "label": "Time", "textMm": "နောက်လမှာ", "role": "time" },
+        { "label": "Active Verb", "textMm": "ဖြန့်ချိမယ်", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "New Subject", "textEn": "The new app", "role": "object" },
+        { "label": "be (Future)", "textEn": "will be", "role": "other" },
+        { "label": "V3", "textEn": "launched", "role": "verb" },
+        { "label": "Time", "textEn": "next month.", "role": "time" }
+      ],
+      "noteMm": "လုပ်ဆောင်သူ ('by the company') က သိသာပြီးသားဖြစ်ရင် ချန်ထားခဲ့နိုင်ပြီး 'The new app will be launched next month.' လို့ တိုတိုရှင်းရှင်း ရေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Present Perfect Passive",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁) — Present Perfect Passive",
+      "promptEn": "Arrange the words to report that a software update is complete.",
+      "promptMm": "ဆော့ဖ်ဝဲအပ်ဒိတ် ထည့်သွင်းပြီးကြောင်း Passive ဝါကျ စီပါ။",
+      "meaningMm": "လုံခြုံရေးအပ်ဒိတ်အသစ်ကို စက်အားလုံးမှာ ထည့်သွင်းပြီးဖြစ်ပါသည်။",
+      "scrambledWords": ["installed", "security", "on", "The", "been", "all", "update", "has", "devices."],
+      "correctOrder": ["The", "security", "update", "has", "been", "installed", "on", "all", "devices."],
+      "feedbackEn": "Clean and professional! 'has been installed' is ideal for IT and work status reports.",
+      "feedbackMm": "အရမ်းသပ်ရပ်ပါတယ်။ 'has been installed' က ရုံးသုံး status report တွေမှာ အသုံးများပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Past vs. Present Passive",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂) — အတိတ်နှင့် ပစ္စုပ္ပန် Passive",
+      "promptEn": "Choose the right passive verb forms to complete this company history.",
+      "promptMm": "ကုမ္ပဏီသမိုင်းကြောင်းအတွက် မှန်ကန်တဲ့ Passive ပုံစံတွေ ရွေးပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "The workshop ",
+        " founded in 2018, and today its crafts ",
+        " sold in five countries."
+      ],
+      "correctAnswers": ["was", "are"],
+      "wordBank": ["was", "are", "were", "is"],
+      "hintMm": "'The workshop' (တစ်ခုတည်း + 2018) အတွက် 'was' နဲ့ 'its crafts' (အများကိန်း + today) အတွက် 'are' ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! Match 'be' to both singular/plural AND past/present.",
+      "feedbackMm": "မှန်ပါတယ်။ ဧကဝုစ်/ဗဟုဝုစ်နဲ့ အတိတ်/ပစ္စုပ္ပန် နှစ်ခုလုံး ကိုက်ညီပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Active-to-Passive",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃) — ကိုယ်တိုင်ရိုက်ထည့်ပါ",
+      "promptEn": "Rewrite in Passive Voice: 'The team has approved the schedule.' Type the two missing words.",
+      "promptMm": "'The team has approved the schedule.' ကို Passive ပြောင်းဖို့ လိုနေတဲ့ စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "The schedule has ",
+        " ",
+        " by the team."
+      ],
+      "correctAnswers": ["been", "approved"],
+      "hintMm": "Present Perfect Passive: 'has + been + V3' (been approved) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent! 'has been approved' is 100% accurate.",
+      "feedbackMm": "တော်လိုက်တာ။ 'been approved' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Process or Project Status Report",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — လုပ်ငန်းစဉ် သို့မဟုတ် ပရောဂျက်အခြေအနေအစီရင်ခံစာ",
+      "promptEn": "Write a 4-sentence paragraph describing EITHER (A) how a local product/food is made OR (B) a project status update for work. Use at least THREE Passive Voice verbs (e.g., 'is/are + V3', 'has been + V3', or 'will be + V3') and clear sequence words ('First', 'Next', 'Finally').",
+      "promptMm": "(က) ပြည်တွင်းထုတ်ကုန်/အစားအစာတစ်ခု ထုတ်လုပ်ပုံ သို့မဟုတ် (ခ) အလုပ်ပရောဂျက် status update တစ်ခုကို စာကြောင်း (၄) ကြောင်းရေးပါ။ Passive Voice ကြိယာ အနည်းဆုံး (၃) ခု ('is/are + V3', 'has been + V3', 'will be + V3') နဲ့ အစီအစဉ်ပြစကားလုံးတွေ ထည့်ရေးပါ။",
+      "minWords": 30,
+      "placeholderEn": "First, ... is/are ... Next, ... has been ... Finally, ... will be ...",
+      "requiredKeywords": ["been", "will be"],
+      "selfCheckItems": [
+        {
+          "en": "I used at least three Passive Voice verbs ('be + V3').",
+          "mm": "Passive Voice ကြိယာ ('be + V3') အနည်းဆုံး (၃) ခု သုံးထားသည်။"
+        },
+        {
+          "en": "I matched 'is/are', 'was/were', 'has/have been', or 'will be' accurately.",
+          "mm": "ကာလနှင့် ဧကဝုစ်/ဗဟုဝုစ်အလိုက် 'be' ကို မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "My sentences flow clearly using sequence connectors.",
+          "mm": "အစီအစဉ်ပြ ဆက်စကားလုံးများဖြင့် ရှင်းလင်းချောမွေ့စွာ ရေးထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Here is our weekly update on the mobile app redesign. First, all user feedback from last month was reviewed by the design team. Next, the new home screen has been approved by our product lead and tested on both Android and iOS. Finally, the updated version will be released to customers next Monday morning.",
+      "modelAnswerMm": "မိုဘိုင်း app ဒီဇိုင်းအသစ်အတွက် အပတ်စဉ်အခြေအနေတင်ပြချက် ဖြစ်ပါတယ်။ ပထမဦးစွာ ပြီးခဲ့တဲ့လက အသုံးပြုသူအကြံပြုချက်အားလုံးကို ဒီဇိုင်းအဖွဲ့က ပြန်လည်သုံးသပ်ခဲ့ပါတယ်။ နောက်တစ်ဆင့်အနေနဲ့ home screen အသစ်ကို product lead က အတည်ပြုပြီး Android နဲ့ iOS နှစ်မျိုးလုံးမှာ စမ်းသပ်ပြီးဖြစ်ပါတယ်။ နောက်ဆုံးမှာတော့ ဗားရှင်းအသစ်ကို နောက်တစ်ပတ် တနင်္လာမနက်မှာ အသုံးပြုသူတွေဆီ ဖြန့်ချိသွားပါမယ်။",
+      "feedbackEn": "Crisp B1 report writing! Check every passive verb for both 'be' and V3.",
+      "feedbackMm": "B1 အစီရင်ခံစာ အရမ်းသပ်ရပ်ပါတယ်။ Passive ကြိယာတိုင်းမှာ 'be' နဲ့ V3 နှစ်ခုလုံးပါမပါ ပြန်စစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u5-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Active Object -> Passive Subject + be + V3",
+          "mm": "Active မှ Passive ပြောင်းနည်း"
+        },
+        {
+          "en": "First... Next... Finally... + Passive Voice",
+          "mm": "လုပ်ငန်းစဉ်နှင့် Status Report ရေးသားပုံ"
+        },
+        {
+          "en": "Omit 'by + agent' when the doer is obvious or unimportant.",
+          "mm": "လုပ်ဆောင်သူ သိသာပြီးသားဖြစ်လျှင် 'by...' ကို ချန်ထားနိုင်သည်"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 5 Boss Quiz? Score 80%+ to master Passive Voice!",
+      "closingNoteMm": "B1 Unit 5 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက်ရအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

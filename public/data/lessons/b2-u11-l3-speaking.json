@@ -1,0 +1,213 @@
+{
+  "lessonId": "b2-u11-l3",
+  "unitId": "b2-u11",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Delivering Balanced Creative Feedback",
+  "titleMm": "မျှတပြီး အပြုသဘောဆောင်သော အနုပညာဝေဖန်ချက် ပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u11-l4",
+  "slides": [
+    {
+      "id": "b2-u11-l3-s1",
+      "type": "intro",
+      "titleEn": "Articulating Taste with Precision",
+      "titleMm": "အနုပညာအမြင်ကို တိကျသိမ်မွေ့စွာ ဖော်ပြခြင်း",
+      "scenarioEn": "Artists and filmmakers value honest feedback when it is specific and balanced. Practice combining genuine praise with constructive suggestions using natural B2 concessions.",
+      "scenarioMm": "အနုပညာရှင်များနှင့် ရုပ်ရှင်ဖန်တီးသူများသည် တိကျမျှတသော အကြံပြုချက်ကို တန်ဖိုးထားကြသည်။ ချီးကျူးမှုနှင့် အပြုသဘောဆောင်သော ဝေဖန်ချက်ကို သဘာဝကျကျ ပေါင်းစပ်ပြောဆိုနည်းကို လေ့ကျင့်ပါ။",
+      "goalEn": "Deliver nuanced praise, critique pacing constructively, and defend original creative work.",
+      "goalMm": "အနုစိတ်ချီးကျူးမှု၊ ဇာတ်လမ်းအရှိန်အဟုန်အပေါ် အပြုသဘောဝေဖန်မှုနှင့် မူရင်းဖန်တီးမှုကို ထောက်ခံပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u11-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Balanced Critique Model Phrase",
+      "titleMm": "မျှတသော ဝေဖန်သုံးသပ်ချက် စံပြစကားစု",
+      "targetPhrase": "Much as I admired the evocative cinematography, the pacing felt slightly uneven in the second half.",
+      "syllables": "MUCH as I ad-MIRED the e-VOC-a-tive ci-ne-ma-TOG-ra-phy, the PA-cing felt SLIGHT-ly un-E-ven in the SE-cond HALF.",
+      "mmPhonetic": "မတ်ချ် အက်စ် အိုင် အဒ်မိုင်းယားဒ် သယ် အီဗော့ကတစ်ဗ် ဆီနမတော့ဂ်ရဖီ၊ သယ် ပေ့စ်ဆင်း ဖဲ့လ်တ် စလိုက်တလီ အန်အီးဗင်း အင် သယ် ဆက်ကန့် ဟာ့ဖ်။",
+      "meaningMm": "ခံစားချက်ကို နိုးထစေတဲ့ ရိုက်ကူးမှုအနုပညာကို အလွန်သဘောကျသော်လည်း ဒုတိယပိုင်းမှာ ဇာတ်လမ်းအရှိန်အဟုန်က နည်းနည်းမညီမညာဖြစ်နေတယ်။",
+      "usageTipMm": "'slightly uneven' ကဲ့သို့သော ပျော့ပျောင်းသည့်အသုံး ('softener') ထည့်ပြောခြင်းက ဝေဖန်ချက်ကို မရင့်သီးစေဘဲ ပရော်ဖက်ရှင်နယ်ကျစေသည်။"
+    },
+    {
+      "id": "b2-u11-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Praising Originality",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၁ - မူရင်းဖန်တီးမှုကို ချီးကျူးခြင်း",
+      "promptEn": "Shadow this confident defense of an artist's originality at 1.0x speed.",
+      "promptMm": "အနုပညာရှင်၏ မူရင်းဖန်တီးမှုကို ထောက်ခံချီးကျူးသော ဝါကျကို 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Far from being derivative, her sculpture blends classical motifs with bold modern resonance.",
+      "mmPhonetic": "ဖား ဖရွမ် ဘီးအင်း ဒီရစ်ဗတစ်ဗ်၊ ဟာ စကာ့လ်ပ်ချာ ဘလန့်ဒ်စ် ကလက်ဆီကယ် မိုတိဖ်စ် ဝစ်သ် ဘိုးလ်ဒ် မော်ဒန် ရက်ဇနန့်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u11-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Offering Constructive Critique",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၂ - အပြုသဘောဝေဖန်ချက် ပေးခြင်း",
+      "promptEn": "Shadow this tactful fronted-concession critique.",
+      "promptMm": "ယဉ်ကျေးသိမ်မွေ့သော ရှေ့ထုတ်ချိန်ညှိဝေဖန်ချက်ကို လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "Compelling though the opening scene is, tightening the dialogue would give the ending stronger resonance.",
+      "mmPhonetic": "ကမ်ပဲလင်း သိုး သယ် အိုးပနင်း ဆင်း အစ်စ်၊ တိုက်တနင်း သယ် ဒိုင်ယာလော့ဂ် ဝုဒ် ဂစ်ဗ် သယ် အန်းဒင်း စထရောင်းဂါ ရက်ဇနန့်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u11-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Giving Feedback to a Filmmaker",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၁ - ရုပ်ရှင်ဖန်တီးသူကို အကြံပြုခြင်း",
+      "partnerName": "Ko Zayar",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Thanks for watching the rough cut of my short film! Be honest—what worked for you, and what still needs tightening?",
+      "partnerLineMm": "ကျွန်တော့်ရဲ့ ဇာတ်လမ်းတိုအကြမ်းကို ကြည့်ပေးလို့ ကျေးဇူးပါ! ပွင့်ပွင့်လင်းလင်းပြောပါ—ဘယ်အပိုင်းက အလုပ်ဖြစ်ပြီး ဘယ်အပိုင်းကို ထပ်ကျစ်လျစ်အောင် ပြင်ဖို့လိုသေးလဲ။",
+      "userPromptEn": "Give balanced feedback: praise the evocative visuals, note that the middle pacing drags slightly, and mention the ending's emotional resonance.",
+      "userPromptMm": "ခံစားချက်နိုးထစေသော ရုပ်ပိုင်းကို ချီးကျူးပြီး အလယ်ပိုင်းအရှိန်အဟုန် နည်းနည်းနှေးကြောင်းနှင့် ဇာတ်သိမ်း၏ ရင်ထဲစွဲထင်မှုအကြောင်း မျှတစွာအကြံပြုပါ။",
+      "expectedKeywords": [
+        "evocative",
+        "pacing",
+        "resonance"
+      ]
+    },
+    {
+      "id": "b2-u11-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Defending a Contemporary Exhibition",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၂ - ခေတ်ပြိုင်ပြပွဲတစ်ခုကို ထောက်ခံဆွေးနွေးခြင်း",
+      "partnerName": "Ma Nilar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Some visitors worried that mixing traditional Bagan lacquerware patterns with digital projections might feel gimmicky or derivative. What's your take?",
+      "partnerLineMm": "ဧည့်သည်တချို့က ပုဂံရိုးရာယွန်းထည်ပန်းကနုတ်တွေကို ဒစ်ဂျစ်တယ်ပရိုဂျက်ရှင်းနဲ့ ရောထားတာက ကူးယူဖန်တီးမှုသက်သက် ဖြစ်နေမလားလို့ စိုးရိမ်ကြတယ်။ ရှင်ဘယ်လိုမြင်လဲ။",
+      "userPromptEn": "Defend the exhibition using 'far from', 'derivative', and 'nuanced' to explain how thoughtfully it respects heritage.",
+      "userPromptMm": "'far from', 'derivative', နှင့် 'nuanced' တို့ကိုသုံးပြီး ရိုးရာအမွေအနှစ်ကို သိမ်မွေ့စွာလေးစားဖန်တီးထားကြောင်း ထောက်ခံပြောဆိုပါ။",
+      "expectedKeywords": [
+        "far from",
+        "derivative",
+        "nuanced"
+      ]
+    },
+    {
+      "id": "b2-u11-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Most Constructive Critique",
+      "titleMm": "အပြုသဘောဆောင်ဆုံး ဝေဖန်ချက်ကို ရွေးပါ",
+      "promptEn": "A designer shows you a poster with great colors but cluttered typography. Which comment sounds most natural and constructive at B2 level?",
+      "promptMm": "ဒီဇိုင်နာတစ်ဦးပြသည့် ပိုစတာတွင် အရောင်ကောင်းသော်လည်း စာလုံးအစီအစဉ် ရှုပ်နေသည်။ B2 အဆင့်တွင် အသဘာဝကျဆုံးနှင့် အပြုသဘောဆောင်ဆုံး မှတ်ချက်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The text is a total mess, you need to redo the whole poster.",
+          "textMm": "စာသားတွေက ရှုပ်ပွနေတာပဲ၊ တစ်ခုလုံးပြန်လုပ်လိုက်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Evocative though the color palette is, simplifying the typography would make the message much clearer.",
+          "textMm": "အရောင်အတွဲအစပ်က ခံစားချက်ကို နိုးထစေပေမဲ့ စာလုံးဒီဇိုင်းကို ပိုရှင်းလင်းအောင်လုပ်လိုက်ရင် ဆိုလိုရင်းပိုပေါ်လွင်သွားမယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "It is okay I guess, nothing special.",
+          "textMm": "မဆိုးပါဘူး၊ ဘာမှတော့မထူးခြားဘူး။"
+        },
+        {
+          "id": "d",
+          "textEn": "Your poster is derivative and boring.",
+          "textMm": "မင်းပိုစတာက ကူးယူထားပြီး ပျင်းစရာကြီး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Fronting 'Evocative though…' highlights a real strength before offering a specific, actionable improvement.",
+      "feedbackMm": "အလွန်ကောင်းပါတယ်။ အားသာချက်ကို အရင်ချီးကျူးပြီးမှ တိကျသော ပြုပြင်ရန်အကြံပြုချက်ပေးခြင်းက အထိရောက်ဆုံးဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u11-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Review Phrases to Intent",
+      "titleMm": "ဝေဖန်ရေးစကားစုများကို ရည်ရွယ်ချက်နှင့် တွဲစပ်ပါ",
+      "promptEn": "Match each spoken expression to what the speaker is doing.",
+      "promptMm": "စကားစုတစ်ခုချင်းစီကို ပြောသူ၏ ရည်ရွယ်ချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "Much as I admired the visuals...",
+          "rightMm": "အားသာချက်ကို ချီးကျူးပြီးမှ အားနည်းချက်ပြောရန် စကားခံခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "Far from being derivative...",
+          "rightMm": "မူရင်းမဟုတ်ဟူသော ဝေဖန်ချက်ကို ပြတ်သားစွာ ချေပခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "It carries real emotional resonance.",
+          "rightMm": "လက်ရာက ရင်ထဲစွဲထင်ကျန်ရစ်ကြောင်း ချီးကျူးခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "The pacing dragged slightly.",
+          "rightMm": "ဇာတ်လမ်းအရှိန်အဟုန် နှေးကြောင်း ယဉ်ကျေးစွာထောက်ပြခြင်း"
+        }
+      ],
+      "feedbackEn": "Great job! These four expressions give you the core toolkit of any thoughtful arts discussion.",
+      "feedbackMm": "အားလုံးမှန်ကန်ပါတယ်။ ဒီစကားစု ၄ မျိုးက အနုပညာဆွေးနွေးပွဲတိုင်းမှာ အသုံးဝင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u11-l3-s9",
+      "type": "word_order",
+      "titleEn": "Construct a Balanced Review Sentence",
+      "titleMm": "မျှတသော ဝေဖန်ချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Put the words in order to form a 'Much as…' concession.",
+      "promptMm": "'Much as…' ချိန်ညှိဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဇာတ်ညွှန်းကို အလွန်နှစ်သက်သော်လည်း နောက်ခံတေးဂီတက အနည်းငယ်ကျယ်လွန်းသည်ဟု ခံစားရသည်။",
+      "scrambledWords": [
+        "the",
+        "Much",
+        "script,",
+        "soundtrack",
+        "as",
+        "loved",
+        "felt",
+        "I",
+        "the",
+        "overwhelming."
+      ],
+      "correctOrder": [
+        "Much",
+        "as",
+        "I",
+        "loved",
+        "the",
+        "script,",
+        "the",
+        "soundtrack",
+        "felt",
+        "overwhelming."
+      ],
+      "feedbackEn": "Natural and expressive! 'Much as I loved…' is one of the smoothest ways to introduce a balanced critique.",
+      "feedbackMm": "သဘာဝကျပြီး အသက်ဝင်သော ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u11-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Much as I admired..., the pacing felt slightly uneven.",
+          "mm": "... ကို အလွန်သဘောကျသော်လည်း အရှိန်အဟုန်က နည်းနည်းမညီမညာဖြစ်နေတယ်"
+        },
+        {
+          "en": "Evocative though the palette is, ...",
+          "mm": "အရောင်အတွဲအစပ်က ခံစားချက်နိုးထစေပေမဲ့ ..."
+        },
+        {
+          "en": "Far from being derivative, it...",
+          "mm": "ကူးယူထားတာမဟုတ်ဘဲ ..."
+        }
+      ],
+      "closingNoteEn": "Next, read a cultural essay on how contemporary Southeast Asian artists reimagine traditional heritage.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ခေတ်ပြိုင်အနုပညာရှင်များက ရိုးရာအမွေအနှစ်ကို အသစ်တစ်ဖန် ပုံဖော်နေပုံအကြောင်း ယဉ်ကျေးမှုဆောင်းပါးတစ်ပုဒ် ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

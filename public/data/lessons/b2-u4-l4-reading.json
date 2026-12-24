@@ -1,0 +1,183 @@
+{
+  "lessonId": "b2-u4-l4",
+  "unitId": "b2-u4",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "Why Augmentation Beats Replacement in the Modern Workplace",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — ခေတ်သစ်လုပ်ငန်းခွင်တွင် အစားထိုးခြင်းထက် ပံ့ပိုးအားဖြည့်ခြင်းက ဘာကြောင့် ပိုမိုအောင်မြင်သနည်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u4-l5",
+  "slides": [
+    {
+      "id": "b2-u4-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Workplace-Technology Analysis",
+      "titleMm": "လုပ်ငန်းခွင်နည်းပညာ သုံးသပ်ချက်ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Some firms rush to deploy AI to slash headcount, only to face costly errors and frustrated customers. Read this B2 analysis to see why human-in-the-loop teams consistently outperform fully automated ones.",
+      "scenarioMm": "ကုမ္ပဏီအချို့သည် ဝန်ထမ်းလျှော့ချရန် AI ကို အလျင်စလိုအသုံးပြုရာမှ အမှားအယွင်းများနှင့် ဖောက်သည်မကျေနပ်မှုများ ကြုံတွေ့ရတတ်ပါသည်။ လူနှင့် AI ပူးပေါင်းသောအဖွဲ့များ ဘာကြောင့် ပိုမိုအောင်မြင်သနည်း ဖတ်ရှုလေ့လာပါ။",
+      "goalEn": "Evaluate evidence, spot contrast arguments, and master 6 workplace-AI vocabulary items.",
+      "goalMm": "အထောက်အထားများကို ချင့်ချိန်ဖတ်ရှုပြီး လုပ်ငန်းခွင် AI ဝေါဟာရ (၆) လုံးကို ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "b2-u4-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Why Augmentation Beats Replacement in the Modern Workplace",
+      "titleMm": "ခေတ်သစ်လုပ်ငန်းခွင်တွင် အစားထိုးခြင်းထက် ပံ့ပိုးအားဖြည့်ခြင်းက ဘာကြောင့် ပိုမိုအောင်မြင်သနည်း",
+      "format": "article",
+      "senderOrAuthor": "Southeast Asia Tech & Talent Journal",
+      "paragraphs": [
+        "When generative AI first entered corporate offices, many executives assumed the fastest return on investment would come from replacing entire junior teams. Yet early case studies tell a very different story. Companies that deploy autonomous tools without clear guardrails frequently run into silent bottlenecks—most notably when models hallucinate plausible-sounding figures or misread local cultural context.",
+        "By contrast, high-performing organizations treat AI as a co-pilot designed to augment skilled workers. In logistics, finance, and customer operations, software excels at summarizing transcripts, flagging anomalies, and drafting first passes. Humans, meanwhile, supply the judgment, empathy, and accountability required whenever a decision carries financial or reputational risk.",
+        "Having learned from rocky early rollouts, leading employers now pair every software launch with structured reskilling. Rather than leaving staff anxious about redundancy, they train teams to audit AI outputs, refine prompts, and redesign workflows around higher-value problem solving.",
+        "Ultimately, technology rarely transforms a business on its own. Whereas rushed replacement erodes trust both inside and outside the company, thoughtful augmentation multiplies what experienced people can accomplish."
+      ],
+      "glossary": [
+        {
+          "word": "deploy",
+          "mm": "စနစ် သို့မဟုတ် နည်းပညာကို လက်တွေ့လုပ်ငန်းခွင်တွင် စတင်အသုံးချသည်"
+        },
+        {
+          "word": "bottleneck",
+          "mm": "လုပ်ငန်းစီးဆင်းမှုကို နှောင့်နှေးပိတ်ဆို့စေသော အတားအဆီး"
+        },
+        {
+          "word": "hallucinate",
+          "mm": "AI က မရှိသောအချက်အလက်ကို အမှန်သဖွယ် မှားယွင်းဖန်တီးဖော်ပြသည်"
+        },
+        {
+          "word": "judgment",
+          "mm": "အတွေ့အကြုံအပေါ်အခြေခံသော ချင့်ချိန်ဆုံးဖြတ်နိုင်စွမ်း"
+        },
+        {
+          "word": "accountability",
+          "mm": "ရလဒ်အတွက် တာဝန်ယူမှု၊ တာဝန်ခံမှု"
+        },
+        {
+          "word": "reskilling",
+          "mm": "လုပ်ငန်းအသစ်အတွက် ကျွမ်းကျင်မှုအသစ်များ ပြန်လည်သင်ယူလေ့ကျင့်ခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l4-s3",
+      "type": "mcq",
+      "titleEn": "Identify the Hidden Risk",
+      "titleMm": "ဖုံးကွယ်နေသော အန္တရာယ်ကို ဖော်ထုတ်ပါ",
+      "promptEn": "According to paragraph 1, what problem do companies face when they deploy autonomous AI without clear guardrails?",
+      "promptMm": "ပထမစာပိုဒ်အရ ထိန်းချုပ်မှုစည်းကမ်းမရှိဘဲ AI ကို အလိုအလျောက်အသုံးချသော ကုမ္ပဏီများသည် မည်သည့်ပြဿနာနှင့် ကြုံရတတ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The software refuses to summarize transcripts.",
+          "textMm": "ဆော့ဖ်ဝဲက မှတ်တမ်းများကို အနှစ်ချုပ်မပေးခြင်း။"
+        },
+        {
+          "id": "b",
+          "textEn": "Models may hallucinate plausible-sounding figures or misread local context.",
+          "textMm": "AI မော်ဒယ်များက ဟုတ်သယောင်ထင်ရသော ကိန်းဂဏန်းအမှားများ ဖန်တီးခြင်း သို့မဟုတ် ဒေသဆိုင်ရာအခြေအနေကို လွဲမှားနားလည်ခြင်း။"
+        },
+        {
+          "id": "c",
+          "textEn": "Employees refuse to attend reskilling workshops.",
+          "textMm": "ဝန်ထမ်းများက ကျွမ်းကျင်မှုသင်တန်း မတက်လိုခြင်း။"
+        },
+        {
+          "id": "d",
+          "textEn": "Internet speeds drop across corporate offices.",
+          "textMm": "ရုံးအတွင်း အင်တာနက်အမြန်နှုန်း ကျဆင်းသွားခြင်း။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Without guardrails, AI models can hallucinate convincing errors or miss local cultural nuances.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ထိန်းချုပ်စစ်ဆေးမှုမရှိရင် AI က ဟုတ်သယောင်ထင်ရတဲ့ ကိန်းဂဏန်းအမှားတွေ ထုတ်ပေးတတ်သလို ဒေသန္တရအခြေအနေကိုလည်း လွဲမှားနားလည်တတ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Human vs. Software Roles",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — လူနှင့် ဆော့ဖ်ဝဲ၏ အခန်းကဏ္ဍ",
+      "promptEn": "Read the excerpt and decide whether the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "excerptEn": "In logistics, finance, and customer operations, software excels at summarizing transcripts, flagging anomalies, and drafting first passes. Humans, meanwhile, supply the judgment, empathy, and accountability required whenever a decision carries financial or reputational risk.",
+      "statementEn": "The author recommends letting AI handle high-risk financial decisions independently without human accountability.",
+      "statementMm": "ဘဏ္ဍာရေးအန္တရာယ်ရှိသော ဆုံးဖြတ်ချက်များကို လူ့တာဝန်ခံမှုမပါဘဲ AI ကိုသာ လွတ်လပ်စွာ ဆုံးဖြတ်ခိုင်းသင့်ကြောင်း စာရေးသူက အကြံပြုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The excerpt states that humans must supply judgment, empathy, and accountability whenever decisions carry financial or reputational risk.",
+      "feedbackMm": "မှားပါတယ်။ ဘဏ္ဍာရေး သို့မဟုတ် ဂုဏ်သတင်းထိခိုက်နိုင်တဲ့ ဆုံးဖြတ်ချက်တိုင်းမှာ လူ့ဆုံးဖြတ်ချက်၊ စာနာနားလည်မှုနဲ့ တာဝန်ခံမှု မဖြစ်မနေလိုအပ်တယ်လို့ ဆိုထားပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l4-s5",
+      "type": "mcq",
+      "titleEn": "Author's Core Argument",
+      "titleMm": "စာရေးသူ၏ အဓိကအာဘော်",
+      "promptEn": "What is the main contrast the author draws in the final paragraph?",
+      "promptMm": "နောက်ဆုံးစာပိုဒ်တွင် စာရေးသူက မည်သည့်အချက်နှစ်ခုကို အဓိက နှိုင်းယှဉ်ပြထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Rushed replacement erodes trust, whereas thoughtful augmentation multiplies human impact.",
+          "textMm": "အလျင်စလို အစားထိုးခြင်းက ယုံကြည်မှုကို ပျက်ပြားစေပြီး စနစ်တကျ ပံ့ပိုးအားဖြည့်ခြင်းက လူ့စွမ်းဆောင်ရည်ကို တိုးပွားစေသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Small startups adopt AI faster than large banks.",
+          "textMm": "လုပ်ငန်းငယ်များက ဘဏ်ကြီးများထက် AI ကို ပိုမြန်စွာ သုံးကြသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Remote workers prefer AI tools more than office staff.",
+          "textMm": "အိမ်မှအလုပ်လုပ်သူများက ရုံးဝန်ထမ်းများထက် AI ကို ပိုကြိုက်ကြသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Software subscriptions cost more than employee salaries.",
+          "textMm": "ဆော့ဖ်ဝဲကြေးများက ဝန်ထမ်းလစာထက် ပိုကုန်ကျသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exactly right! The closing 'Whereas…' sentence crystallizes the entire article's thesis.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ နောက်ဆုံးဝါကျက 'Whereas…' နှိုင်းယှဉ်ချက်ဟာ ဆောင်းပါးတစ်ခုလုံးရဲ့ အဓိကအနှစ်ချုပ်ပါပဲ။"
+    },
+    {
+      "id": "b2-u4-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Key Term in Context",
+      "titleMm": "စာသားအတွင်းမှ အဓိကဝေါဟာရ ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing noun from paragraph 2 meaning 'responsibility for the outcome of a decision'.",
+      "promptMm": "ဒုတိယစာပိုဒ်ထဲမှ 'ဆုံးဖြတ်ချက်တစ်ခု၏ ရလဒ်အတွက် တာဝန်ယူမှု၊ တာဝန်ခံမှု' ဟု အဓိပ္ပာယ်ရသော နာမ်ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Humans supply the judgment, empathy, and ",
+        " required for high-risk decisions."
+      ],
+      "correctAnswers": [
+        "accountability"
+      ],
+      "hintMm": "a- ဖြင့်စသော နာမ် (accountability) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Nailed it! 'Accountability' is one of the strongest B2/C1 words in governance and tech ethics.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'accountability' ဆိုတာ စီမံခန့်ခွဲမှုနဲ့ နည်းပညာကျင့်ဝတ်မှာ အလွန်အရေးကြီးတဲ့ စကားလုံးပါ။"
+    },
+    {
+      "id": "b2-u4-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "deploy without guardrails / hallucinate",
+          "mm": "ထိန်းချုပ်စည်းကမ်းမရှိဘဲ အသုံးချသည် / AI က မှားယွင်းဖန်တီးဖော်ပြသည်"
+        },
+        {
+          "en": "judgment, empathy, and accountability",
+          "mm": "ချင့်ချိန်ဆုံးဖြတ်နိုင်စွမ်း၊ စာနာနားလည်မှုနှင့် တာဝန်ခံမှု"
+        },
+        {
+          "en": "structured reskilling",
+          "mm": "စနစ်တကျ ကျွမ်းကျင်မှုအသစ် ပြန်လည်သင်ယူလေ့ကျင့်ခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, write a concise B2 tech policy recommendation balancing efficiency with human oversight.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ထိရောက်မှုနဲ့ လူ့ကြီးကြပ်မှုကို မျှတစွာပေါင်းစပ်ထားတဲ့ B2 နည်းပညာမူဝါဒ အကြံပြုချက်တစ်စောင် ရေးသားကြပါမယ်။"
+    }
+  ]
+}

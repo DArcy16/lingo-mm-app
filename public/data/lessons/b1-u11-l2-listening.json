@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u11-l2",
+  "unitId": "b1-u11",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Booking Home Repairs Before Summer",
+  "titleMm": "နွေရာသီမတိုင်ခင် အိမ်ပြုပြင်ရေးဝန်ဆောင်မှု မှာယူခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u11-l3",
+  "slides": [
+    {
+      "id": "b1-u11-l2-s1",
+      "type": "intro",
+      "titleEn": "Arranging Repairs Over the Phone",
+      "titleMm": "ဖုန်းဖြင့် ပြုပြင်ရေးဝန်ဆောင်မှု စီစဉ်ခြင်းကို နားထောင်ခြင်း",
+      "scenarioEn": "Flatmates Yu Ya and Hlaing Min call maintenance coordinator U Kyaw to schedule AC servicing, a kitchen tap repair, and a Wi-Fi router move before the hot season hits.",
+      "scenarioMm": "အတူနေသူငယ်ချင်းတွေဖြစ်တဲ့ ယုယနဲ့ လှိုင်မင်းတို့ နွေရာသီမဝင်ခင် အဲကွန်းဆေးဖို့၊ မီးဖိုချောင်ရေပိုက်ပြင်ဖို့နဲ့ Wi-Fi router နေရာရွှေ့ဖို့ ပြုပြင်ရေးတာဝန်ခံ ဦးကျော်ဆီ ဖုန်းဆက်စီစဉ်နေကြပါတယ်။",
+      "goalEn": "Catch linked 'get it + V3' and 'have it + V3' phrases smoothly at 1.0x B1 speed.",
+      "goalMm": "ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် ပြောသော 'get it + V3' နဲ့ 'have it + V3' အသံဆက်တွေကို ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "b1-u11-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Scheduling the Technician",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ပြုပြင်ရေးပညာရှင် ချိန်းဆိုခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for the three jobs they want done and when the technician can visit.",
+      "contextHintMm": "သူတို့ လုပ်ခိုင်းချင်တဲ့ အလုပ်သုံးခုနဲ့ ပညာရှင် ဘယ်တော့လာနိုင်မလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Yu Ya",
+          "gender": "female",
+          "en": "Hello U Kyaw! We'd like to get both of our air conditioners serviced before the heat wave starts.",
+          "mm": "မင်္ဂလာပါ ဦးကျော်။ အပူလှိုင်းမစခင် ကျွန်မတို့ အဲကွန်းနှစ်လုံးစလုံးကို ဆေးကြောစစ်ဆေးခိုင်းချင်လို့ပါ။"
+        },
+        {
+          "speaker": "U Kyaw",
+          "gender": "male",
+          "en": "Sure thing, Ma Yu Ya. We can have a two-person team sent over on Thursday morning at ten.",
+          "mm": "ရပါတယ် မယုယ။ ကြာသပတေးနေ့ မနက် ၁၀ နာရီမှာ ပညာရှင်နှစ်ယောက်အဖွဲ့ လွှတ်ပေးလို့ရပါတယ်။"
+        },
+        {
+          "speaker": "Hlaing Min",
+          "gender": "male",
+          "en": "That works! Also, our kitchen tap is dripping nonstop—could we get it fixed during the same visit?",
+          "mm": "အဆင်ပြေပါတယ်။ ပြီးတော့ မီးဖိုချောင်ရေပိုက်က တစက်စက် ယိုနေလို့ — တစ်ခါတည်း လာရင်း ပြင်ခိုင်းလို့ ရမလားဗျ။"
+        },
+        {
+          "speaker": "U Kyaw",
+          "gender": "male",
+          "en": "Yes, I'll include a plumber so you can have the washer replaced on the spot. Anything else?",
+          "mm": "ရပါတယ်၊ ပိုက်ပြင်သမားတစ်ယောက် ထည့်ပေးလိုက်မယ်၊ ရေပိုက်ဝါရှာကို တစ်ခါတည်း လဲပေးလိမ့်မယ်။ တခြားဘာရှိသေးလဲ။"
+        },
+        {
+          "speaker": "Yu Ya",
+          "gender": "female",
+          "en": "We already had our Wi-Fi router moved last month, so that's all! Could you message us a quick estimate first?",
+          "mm": "Wi-Fi router ကတော့ ပြီးခဲ့တဲ့လက ရွှေ့ခိုင်းပြီးသွားပြီမို့ ဒါပါပဲ။ ခန့်မှန်းကုန်ကျစရိတ်လေး အရင်မက်ဆေ့ချ်ပို့ပေးလို့ ရမလားရှင့်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Every Causative",
+      "titleMm": "စာသားနှင့်တွဲ၍ နားထောင်ခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice how 'get it fixed', 'have the washer replaced', and 'had our Wi-Fi router moved' flow naturally.",
+      "contextHintMm": "'get it fixed', 'have the washer replaced', 'had our Wi-Fi router moved' တို့ ဘယ်လိုသဘာဝကျကျ ဆက်ထွက်သွားလဲ လိုက်ကြည့်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Yu Ya",
+          "gender": "female",
+          "en": "Hello U Kyaw! We'd like to get both of our air conditioners serviced before the heat wave starts.",
+          "mm": "မင်္ဂလာပါ ဦးကျော်။ အပူလှိုင်းမစခင် ကျွန်မတို့ အဲကွန်းနှစ်လုံးစလုံးကို ဆေးကြောစစ်ဆေးခိုင်းချင်လို့ပါ။"
+        },
+        {
+          "speaker": "U Kyaw",
+          "gender": "male",
+          "en": "Sure thing, Ma Yu Ya. We can have a two-person team sent over on Thursday morning at ten.",
+          "mm": "ရပါတယ် မယုယ။ ကြာသပတေးနေ့ မနက် ၁၀ နာရီမှာ ပညာရှင်နှစ်ယောက်အဖွဲ့ လွှတ်ပေးလို့ရပါတယ်။"
+        },
+        {
+          "speaker": "Hlaing Min",
+          "gender": "male",
+          "en": "That works! Also, our kitchen tap is dripping nonstop—could we get it fixed during the same visit?",
+          "mm": "အဆင်ပြေပါတယ်။ ပြီးတော့ မီးဖိုချောင်ရေပိုက်က တစက်စက် ယိုနေလို့ — တစ်ခါတည်း လာရင်း ပြင်ခိုင်းလို့ ရမလားဗျ။"
+        },
+        {
+          "speaker": "U Kyaw",
+          "gender": "male",
+          "en": "Yes, I'll include a plumber so you can have the washer replaced on the spot. Anything else?",
+          "mm": "ရပါတယ်၊ ပိုက်ပြင်သမားတစ်ယောက် ထည့်ပေးလိုက်မယ်၊ ရေပိုက်ဝါရှာကို တစ်ခါတည်း လဲပေးလိမ့်မယ်။ တခြားဘာရှိသေးလဲ။"
+        },
+        {
+          "speaker": "Yu Ya",
+          "gender": "female",
+          "en": "We already had our Wi-Fi router moved last month, so that's all! Could you message us a quick estimate first?",
+          "mm": "Wi-Fi router ကတော့ ပြီးခဲ့တဲ့လက ရွှေ့ခိုင်းပြီးသွားပြီမို့ ဒါပါပဲ။ ခန့်မှန်းကုန်ကျစရိတ်လေး အရင်မက်ဆေ့ချ်ပို့ပေးလို့ ရမလားရှင့်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Linking 'get it' & 'have it'",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်မှတ်ချက် — 'get it' နှင့် 'have it' အသံဆက်ခြင်း",
+      "focusSound": "get it /ˈɡetɪt/ • have it /ˈhævɪt/ • -ed endings",
+      "tipEn": "In fast speech, 'get it' blends smoothly into one quick beat ('get-it' or 'ged-it'), and 'have it' blends into 'hav-it'. Also listen for the final /t/ or /d/ on the V3 ('fixed', 'moved', 'replaced')—that ending signals the passive/causative meaning.",
+      "tipMm": "မြန်မြန်ပြောတဲ့အခါ 'get it' ကို 'ဂက်တစ်' (သို့) 'ဂက်ဒစ်'၊ 'have it' ကို 'ဟက်ဗစ်' လို့ တစ်ဆက်တည်း ရွတ်ကြပါတယ်။ V3 နောက်ဆုံးက /t/ နဲ့ /d/ အသံ ('fixed', 'moved', 'replaced') ကို ဖမ်းနားထောင်ရင် Causative အဓိပ္ပာယ်ကို ရှင်းရှင်းလင်းလင်း သိနိုင်ပါတယ်။",
+      "examples": [
+        {
+          "text": "Could we get it fixed?",
+          "mmPhonetic": "ကွဒ် ဝီ ဂက်ဒစ် ဖစ်က်စ်တ်",
+          "noteMm": "'get it' ကို တစ်ဆက်တည်း ဂက်ဒစ် လို့ ကြားရပါမယ်"
+        },
+        {
+          "text": "We had our router moved.",
+          "mmPhonetic": "ဝီ ဟက် အာဝါ ရောက်တာ မုဗ်တ်",
+          "noteMm": "V3 'moved' ရဲ့ နောက်ဆုံး /d/ သံကို သတိထားပါ"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Thursday Visit",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် — ကြာသပတေးနေ့ ချိန်းဆိုမှု",
+      "promptEn": "Which two jobs will U Kyaw's team handle on Thursday morning?",
+      "promptMm": "ကြာသပတေးနေ့မနက်မှာ ဦးကျော်ရဲ့အဖွဲ့က ဘယ်အလုပ်နှစ်ခုကို လုပ်ပေးမှာလဲ။",
+      "audioText": "We'd like to get both of our air conditioners serviced before the heat wave starts. Also, our kitchen tap is dripping nonstop—could we get it fixed during the same visit?",
+      "options": [
+        { "id": "a", "textEn": "Moving the Wi-Fi router and painting the kitchen" },
+        { "id": "b", "textEn": "Servicing both air conditioners and fixing the kitchen tap" },
+        { "id": "c", "textEn": "Installing a new fridge and replacing the front door" },
+        { "id": "d", "textEn": "Servicing one air conditioner and wiring a generator" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! They booked AC servicing for both units plus fixing the dripping kitchen tap.",
+      "feedbackMm": "မှန်ပါတယ်။ အဲကွန်းနှစ်လုံးဆေးဖို့နဲ့ ရေယိုနေတဲ့ မီးဖိုချောင်ရေပိုက်ပြင်ဖို့ နှစ်ခုကို ချိန်းဆိုခဲ့တာပါ။"
+    },
+    {
+      "id": "b1-u11-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Wi-Fi Router",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — Wi-Fi Router",
+      "promptEn": "Listen to Yu Ya's final line and decide if the statement is true or false.",
+      "promptMm": "ယုယရဲ့ နောက်ဆုံးစကားကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "We already had our Wi-Fi router moved last month, so that's all! Could you message us a quick estimate first?",
+      "statementEn": "They still need U Kyaw's team to move their Wi-Fi router on Thursday.",
+      "statementMm": "ကြာသပတေးနေ့မှာ ဦးကျော်ရဲ့အဖွဲ့ကို Wi-Fi router ရွှေ့ခိုင်းဖို့ လိုသေးသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She says 'We already had our Wi-Fi router moved last month.'",
+      "feedbackMm": "မှားပါတယ်။ ပြီးခဲ့တဲ့လကတည်းက ရွှေ့ခိုင်းပြီးသွားပြီလို့ ပြောထားပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listen & Type the Causative Verb",
+      "titleMm": "နားထောင်ပြီး V3 ကြိယာကို ရိုက်ထည့်ပါ",
+      "promptEn": "Listen to U Kyaw and type the exact V3 word he uses.",
+      "promptMm": "ဦးကျော်ရဲ့ စကားကို နားထောင်ပြီး သူသုံးသွားတဲ့ V3 စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "Yes, I'll include a plumber so you can have the washer replaced on the spot.",
+      "mode": "type",
+      "sentenceParts": [
+        "I'll include a plumber so you can have the washer ",
+        " on the spot."
+      ],
+      "correctAnswers": ["replaced"],
+      "hintMm": "အသစ်လဲလှယ်သည် ('replace') ရဲ့ V3 ပုံစံပါ။",
+      "feedbackEn": "Great listening! 'have the washer replaced' uses the V3 right after the object.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်။ 'have the washer replaced' ကို မှန်ကန်စွာ ဖမ်းမိပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်ခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Listen for linked 'get it + V3' and 'have it + V3' in service phone calls.",
+          "mm": "ဝန်ဆောင်မှုဖုန်းခေါ်ဆိုမှုတွေမှာ တစ်ဆက်တည်းထွက်တဲ့ 'get it + V3' နဲ့ 'have it + V3' ကို ဖမ်းနားထောင်ပါ။"
+        },
+        {
+          "en": "Track tense markers ('already had... moved' vs. 'would like to get... serviced') to separate done vs. upcoming tasks.",
+          "mm": "ပြီးပြီးသားအလုပ် ('already had... moved') နဲ့ လုပ်ခိုင်းဦးမယ့်အလုပ် ('would like to get...') ကို ကာလအလိုက် ခွဲနားထောင်ပါ။"
+        },
+        {
+          "en": "'on the spot' = immediately, right then and there.",
+          "mm": "'on the spot' = ချက်ချင်း / အဲဒီနေရာမှာတင်"
+        }
+      ],
+      "closingNoteEn": "Next, practice requesting repairs and services out loud in Lesson 3!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ မှာ ပြုပြင်ရေးနဲ့ ဝန်ဆောင်မှုတွေ မှာယူပြောဆိုတာကို အသံထွက်လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

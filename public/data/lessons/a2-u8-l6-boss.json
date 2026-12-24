@@ -1,0 +1,269 @@
+{
+  "lessonId": "a2-u8-l6",
+  "unitId": "a2-u8",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Rules, Signs & Conditions: Unit Boss Quiz",
+  "titleMm": "စည်းကမ်းများ၊ ဆိုင်းဘုတ်များနှင့် အခြေအနေပြဝါကျများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u9-l1",
+  "slides": [
+    {
+      "id": "a2-u8-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Public Sign Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — အများသုံးဆိုင်းဘုတ် ဝေါဟာရ",
+      "promptEn": "A sign at a museum reads: 'Flash photography is strictly prohibited.' What does this mean?",
+      "promptMm": "ပြတိုက်ဆိုင်းဘုတ်မှာ 'Flash photography is strictly prohibited.' လို့ ရေးထားရင် ဘာအဓိပ္ပာယ်လဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "You mustn't use flash when taking photos.",
+          "textMm": "ဓာတ်ပုံရိုက်တဲ့အခါ ဖလက်ရှ်မီး လုံးဝမသုံးရပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "You don't have to pay for photos.",
+          "textMm": "ဓာတ်ပုံရိုက်ခ ပေးဖို့မလိုပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Flash photography is free.",
+          "textMm": "ဖလက်ရှ်နဲ့ရိုက်တာ အခမဲ့ပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "You should use flash in dark rooms.",
+          "textMm": "မှောင်တဲ့အခန်းမှာ ဖလက်ရှ်သုံးသင့်တယ်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'Strictly prohibited' means completely forbidden ('mustn't').",
+      "feedbackMm": "မှန်ပါတယ်! 'strictly prohibited' ဆိုတာ တင်းကျပ်စွာ တားမြစ်ထားတယ် ('mustn't') လို့ အဓိပ္ပာယ်ရပါတယ်။"
+    },
+    {
+      "id": "a2-u8-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: First Conditional Accuracy",
+      "titleMm": "စိန်ခေါ်မှု ၂ — First Conditional တိကျမှု",
+      "promptEn": "Complete the First Conditional sentence accurately.",
+      "promptMm": "First Conditional ဝါကျကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "If the bus ",
+        " late, we ",
+        " take a taxi to the station."
+      ],
+      "correctAnswers": [
+        "is",
+        "will"
+      ],
+      "wordBank": [
+        "is",
+        "will be",
+        "will",
+        "won't"
+      ],
+      "hintMm": "If + Present Simple (is) + ရလဒ် (will)",
+      "feedbackEn": "Spot on! Never put 'will' after 'If' — use 'is' + 'will take'.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'If' နောက်မှာ Present Simple ('is') နဲ့ ရလဒ်ဘက်မှာ 'will' ပါ။"
+    },
+    {
+      "id": "a2-u8-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 3: Listening — Keycard Rule",
+      "titleMm": "စိန်ခေါ်မှု ၃ — နားထောင်မှု (ဝင်ခွင့်ကတ် စည်းကမ်း)",
+      "promptEn": "Listen to the staff member. What happens if you lose your keycard?",
+      "promptMm": "ဝန်ထမ်းပြောတာကို နားထောင်ပါ။ ဝင်ခွင့်ကတ် ပျောက်သွားရင် ဘာဖြစ်မလဲ။",
+      "audioText": "Please keep your keycard safe—if you lose it, you will have to pay a 5,000-kyat replacement fine.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "You get a free replacement card",
+          "textMm": "ကတ်အသစ် အခမဲ့ပြန်ရမယ်"
+        },
+        {
+          "id": "b",
+          "textEn": "You have to pay a 5,000-kyat fine",
+          "textMm": "ဒဏ်ငွေ ၅,၀၀၀ ကျပ် ပေးရမယ်"
+        },
+        {
+          "id": "c",
+          "textEn": "You must rent a locker",
+          "textMm": "လော့ကာငှားရမယ်"
+        },
+        {
+          "id": "d",
+          "textEn": "You cannot enter for one week",
+          "textMm": "တစ်ပတ်ဝင်ခွင့်ပိတ်ခံရမယ်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Sharp listening! Losing the keycard costs a 5,000-kyat replacement fine.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! ကတ်ပျောက်ရင် ဒဏ်ငွေ ၅,၀၀၀ ကျပ် ပေးရပါမယ်။"
+    },
+    {
+      "id": "a2-u8-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Listening — Emergency Safety",
+      "titleMm": "စိန်ခေါ်မှု ၄ — နားထောင်မှု (အရေးပေါ် ဘေးကင်းရေး)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "If the fire alarm rings, leave your belongings behind and exit calmly via the green stairs.",
+      "statementEn": "If the fire alarm rings, you should stop to pack all your belongings first.",
+      "statementMm": "မီးဘေးအချက်ပေးခေါင်းလောင်းမြည်ရင် ကိုယ့်ပစ္စည်းတွေအားလုံးကို အရင်သိမ်းဆည်းသင့်တယ်။",
+      "excerptEn": "leave your belongings behind and exit calmly via the green stairs.",
+      "correctAnswer": false,
+      "feedbackEn": "False! Leave your belongings behind and exit calmly right away.",
+      "feedbackMm": "မှားပါတယ်! ပစ္စည်းတွေထားခဲ့ပြီး (leave your belongings behind) အစိမ်းရောင်လှေကားကနေ တည်ငြိမ်စွာ ထွက်ရပါမယ်။"
+    },
+    {
+      "id": "a2-u8-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 5: Build a Safety Rule",
+      "titleMm": "စိန်ခေါ်မှု ၅ — လုံခြုံရေးစည်းကမ်း ဝါကျစီပါ",
+      "promptEn": "Arrange the words to state an important safety rule.",
+      "promptMm": "အရေးပေါ်ထွက်ပေါက်ကို လုံးဝမပိတ်ဆို့ရဘူးဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "မင်း အရေးပေါ်ထွက်ပေါက်ကို လုံးဝမပိတ်ဆို့ရဘူး။",
+      "scrambledWords": [
+        "exit.",
+        "mustn't",
+        "the",
+        "You",
+        "emergency",
+        "block"
+      ],
+      "correctOrder": [
+        "You",
+        "mustn't",
+        "block",
+        "the",
+        "emergency",
+        "exit."
+      ],
+      "feedbackEn": "Clean rule: You mustn't block the emergency exit.",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! You mustn't block the emergency exit."
+    },
+    {
+      "id": "a2-u8-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 6: Rules & Signs Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၆ — စည်းကမ်းနှင့် ဆိုင်းဘုတ်ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "permission",
+          "rightText": "ခွင့်ပြုချက်"
+        },
+        {
+          "id": "m2",
+          "leftText": "fine",
+          "rightText": "ဒဏ်ငွေ"
+        },
+        {
+          "id": "m3",
+          "leftText": "entrance",
+          "rightText": "ဝင်ပေါက်"
+        },
+        {
+          "id": "m4",
+          "leftText": "belongings",
+          "rightText": "ကိုယ်ပိုင်ပစ္စည်းများ"
+        }
+      ],
+      "feedbackEn": "4/4! You've got every essential sign and rule word down.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! စည်းကမ်းနဲ့ ဆိုင်းဘုတ်ဝေါဟာရတွေ အကုန်ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u8-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 7: mustn't vs don't have to",
+      "titleMm": "စိန်ခေါ်မှု ၇ — mustn't နှင့် don't have to ခွဲခြားခြင်း",
+      "promptEn": "Coffee is free in the pantry, so bringing your own coffee is optional. Which sentence is right?",
+      "promptMm": "မီးဖိုခန်းမှာ ကော်ဖီအခမဲ့ရှိလို့ ကိုယ်တိုင်ယူလာစရာမလိုဘူးဆိုရင် ဘယ်ဝါကျက မှန်သလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "You don't have to bring your own coffee.",
+          "textMm": "ကိုယ်ပိုင်ကော်ဖီ ယူလာဖို့ မလိုပါဘူး။"
+        },
+        {
+          "id": "b",
+          "textEn": "You mustn't bring your own coffee.",
+          "textMm": "ကိုယ်ပိုင်ကော်ဖီ လုံးဝမယူလာရဘူး (တားမြစ်ချက်)"
+        },
+        {
+          "id": "c",
+          "textEn": "You must bring your own coffee.",
+          "textMm": "ကိုယ်ပိုင်ကော်ဖီ မဖြစ်မနေ ယူလာရမယ်"
+        },
+        {
+          "id": "d",
+          "textEn": "You won't to bring your own coffee.",
+          "textMm": "သဒ္ဒါမှား"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'don't have to' = not necessary (optional); 'mustn't' = forbidden.",
+      "feedbackMm": "မှန်ပါတယ်! မလိုအပ်ဘူး (optional) ဆိုရင် 'don't have to' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u8-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 8: Pronunciation & Grammar Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ — ဝါကျဖြည့်စွက်ခြင်း",
+      "promptEn": "Complete the reminder with the right modal and verb.",
+      "promptMm": "သတိပေးစာကြောင်းကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "If you ",
+        " a visitor for a meeting, they ",
+        " register at the front desk."
+      ],
+      "correctAnswers": [
+        "invite",
+        "must"
+      ],
+      "wordBank": [
+        "invite",
+        "will invite",
+        "must",
+        "mustn't"
+      ],
+      "hintMm": "If + Present Simple (invite) + မဖြစ်မနေ စာရင်းသွင်းရမယ် (must)",
+      "feedbackEn": "Spot on! 'If you invite ... they must register.'",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'If you invite ... they must register' ပါ။"
+    },
+    {
+      "id": "a2-u8-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Challenge 9: Write a Rule & Condition",
+      "titleMm": "စိန်ခေါ်မှု ၉ — စည်းကမ်းနှင့် အခြေအနေပြဝါကျ ရေးပါ",
+      "promptEn": "Write 2 sentences for a study room: one strict rule using 'mustn't' and one First Conditional sentence using 'If ..., ... will ...'.",
+      "promptMm": "စာကြည့်ခန်းတစ်ခုအတွက် စာကြောင်း ၂ ကြောင်း ရေးပါ — 'mustn't' ပါတဲ့ တားမြစ်ချက် ၁ ခုနဲ့ 'If ..., ... will ...' ပါတဲ့ အခြေအနေပြဝါကျ ၁ ခု ထည့်ရေးပါ။",
+      "minWords": 12,
+      "placeholderEn": "You mustn't... If you...",
+      "requiredKeywords": [
+        "mustn't",
+        "If"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'mustn't' + base verb for a strict rule",
+          "mm": "တားမြစ်ချက်အတွက် 'mustn't' + ကြိယာမူရင်း သုံးထားသလား"
+        },
+        {
+          "en": "Used 'If + Present Simple, ... will ...' correctly",
+          "mm": "'If + Present Simple, ... will ...' ကို မှန်ကန်စွာ သုံးထားသလား"
+        }
+      ],
+      "modelAnswerEn": "You mustn't talk loudly in the study room. If you need to take a phone call, you will find quiet phone booths near the main entrance.",
+      "modelAnswerMm": "စာကြည့်ခန်းထဲမှာ အသံကျယ်ကျယ် လုံးဝမပြောရပါဘူး။ ဖုန်းပြောဖို့လိုရင် ပင်မဝင်ပေါက်အနားမှာ တိတ်ဆိတ်တဲ့ ဖုန်းခန်းလေးတွေ တွေ့ပါလိမ့်မယ်။",
+      "feedbackEn": "Unit 8 Boss Quiz complete! You can now read public signs, explain rules, and use First Conditional with confidence.",
+      "feedbackMm": "အခန်း ၈ Boss Quiz ပြီးဆုံးပါပြီ! အခုဆို အများသုံးဆိုင်းဘုတ်တွေဖတ်တာ၊ စည်းကမ်းရှင်းပြတာနဲ့ First Conditional တွေကို ယုံကြည်မှုရှိရှိ သုံးနိုင်ပါပြီ။"
+    }
+  ]
+}

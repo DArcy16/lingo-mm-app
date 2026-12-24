@@ -1,0 +1,167 @@
+{
+  "lessonId": "c2-u7-l5",
+  "unitId": "c2-u7",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Scientific Synthesis, Peer Review & Frontier Research: Sentence Writing",
+  "titleMm": "သိပ္ပံနည်းကျ ပေါင်းစပ်သုံးသပ်မှု၊ သုတေသနစိစစ်ချက်နှင့် ရှေ့ပြေးသုတေသန — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u7-l6",
+  "slides": [
+    {
+      "id": "c2-u7-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing a C2 Peer-Review Verdict",
+      "titleMm": "C2 အဆင့် သုတေသနစိစစ်ဆုံးဖြတ်ချက် ရေးသားခြင်း",
+      "scenarioEn": "As an associate editor evaluating a multi-country climate-health meta-analysis, write a 60+ word editorial decision note praising reproducibility while flagging confounding limits and requesting granular revisions.",
+      "scenarioMm": "နိုင်ငံပေါင်းစုံ ရာသီဥတုနှင့် ကျန်းမာရေး meta-analysis စာတမ်းကို စိစစ်နေသော အယ်ဒီတာအနေဖြင့် ပြန်လည်စမ်းသပ်နိုင်မှုကို ချီးကျူးပြီး ရောထွေးအချက်ကန့်သတ်ချက်များနှင့် အသေးစိတ်အချက်အလက် ထပ်မံတောင်းခံသည့် စကားလုံး ၆၀ ကျော်ပါ ဆုံးဖြတ်ချက်မှတ်တမ်း ရေးသားပါ။",
+      "goalEn": "Compose a 60+ word decision note combining 'Consistent with', 'Notwithstanding the limitations of', and 'It remains to be seen whether'.",
+      "goalMm": "'Consistent with'၊ 'Notwithstanding the limitations of' နှင့် 'It remains to be seen whether' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါ စိစစ်ချက် ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "c2-u7-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C2 Peer-Review Synthesis Blueprint",
+      "titleMm": "C2 သုတေသနစိစစ်ချက် ၃ ဆင့်ပုံစံ",
+      "patternTitleEn": "Align Signal (Consistent with…) → Concede Limits (Notwithstanding…) → Frame Next Check (It remains to be seen…)",
+      "patternTitleMm": "အထောက်အထားချိတ်ဆက် (Consistent with…) → ကန့်သတ်ချက်လက်ခံ (Notwithstanding…) → နောက်စမ်းသပ်မှုသတ်မှတ် (It remains to be seen…)",
+      "burmeseOrderBlocks": [
+        "၁။ ယခင်စုစည်းသုံးသပ်ချက်များနှင့်အညီ လေ့လာခံအုပ်စုတွင် ခိုင်မာသောတွေ့ရှိချက်ရှိကြောင်း ဖော်ပြခြင်း (Consistent with)",
+        "၂။ ကန့်သတ်ချက်များရှိသည့်တိုင် ကုဒ်မျှဝေမှုကြောင့် ပြန်လည်စမ်းသပ်နိုင်မှု တိုးတက်ကြောင်း ချီးကျူးခြင်း (Notwithstanding)",
+        "၃။ အသေးစိတ်အချက်အလက်နှင့် ထိန်းချုပ်မှုများ ထည့်သွင်းပြီးနောက် ထူးခြားချက်ဆက်ရှိမရှိ စောင့်ကြည့်ရမည်ဟု ပိတ်သိမ်းခြင်း (It remains to be seen whether)"
+      ],
+      "englishOrderBlocks": [
+        "1. Consistent with prior [meta-analyses], the [cohort] demonstrates [durable signal].",
+        "2. Notwithstanding the limitations of [confounding/sample], open code strengthens reproducibility.",
+        "3. It remains to be seen whether [the anomaly persists] once [granular controls] are integrated."
+      ],
+      "noteMm": "ဂျာနယ်အယ်ဒီတာ့မှတ်တမ်းတွင် ချီးကျူးမှုနှင့် ဝေဖန်မှုကို မျှတစွာ ချိန်ညှိ၍ စာရေးသူလုပ်ဆောင်ရမည့် ပြင်ဆင်ချက်ကို ရှင်းလင်းစွာ ညွှန်ပြပါ။"
+    },
+    {
+      "id": "c2-u7-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Situating the Finding",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — ယခင်သုတေသနနှင့် ချိတ်ဆက်ခြင်း",
+      "promptEn": "Assemble Move 1 to situate the study within prior scholarship.",
+      "promptMm": "ယခင်သုတေသနများနှင့် ချိတ်ဆက်ဖော်ပြသည့် ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "ယခင်စုစည်းသုံးသပ်ချက်များနှင့်အညီ နှစ်ရှည်လေ့လာခံအုပ်စုသည် အဓိပ္ပာယ်ရှိသော ဒေသတွင်းသက်ရောက်မှုကို ဖော်ပြနေသည်။",
+      "scrambledWords": [
+        "shows meaningful regional effects.",
+        "the longitudinal cohort",
+        "prior meta-analyses,",
+        "Consistent with"
+      ],
+      "correctOrder": [
+        "Consistent with",
+        "prior meta-analyses,",
+        "the longitudinal cohort",
+        "shows meaningful regional effects."
+      ],
+      "feedbackEn": "Clean scholarly opening anchoring the finding in established literature.",
+      "feedbackMm": "ခိုင်မာသော ယခင်သုတေသနများနှင့် တိုက်ရိုက်ချိတ်ဆက်နိုင်သည့် စတင်ပုံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Balanced Concession",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — ကန့်သတ်ချက်နှင့် အားသာချက် ချိန်ညှိခြင်း",
+      "promptEn": "Select the exact words to acknowledge limitations while praising open science.",
+      "promptMm": "ကန့်သတ်ချက်ကို လက်ခံရင်း ပွင့်လင်းသိပ္ပံကို ချီးကျူးသည့် စကားလုံးများ ရွေးချယ်ဖြည့်သွင်းပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "",
+        " the limitations of ",
+        " variables, full raw scripts bolster ",
+        "."
+      ],
+      "correctAnswers": [
+        "Notwithstanding",
+        "confounding",
+        "reproducibility"
+      ],
+      "wordBank": [
+        "Notwithstanding",
+        "confounding",
+        "reproducibility",
+        "Despite",
+        "rumor"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...ရှိသည့်တိုင်အောင် / ရောထွေးအချက် / ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှု",
+      "feedbackEn": "Exact—balanced editorial poise.",
+      "feedbackMm": "တိကျမှန်ကန်ပြီး ဟန်ချက်ညီသော အယ်ဒီတာ့လေသံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Naming the Open Question",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — မဖြေရှင်းရသေးသော မေးခွန်းဖော်ပြခြင်း",
+      "promptEn": "Type the missing words to complete the editorial closing.",
+      "promptMm": "အယ်ဒီတာ့ပိတ်သိမ်းဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "It remains to be ",
+        " whether the coastal ",
+        " persists once ",
+        " logs are analyzed."
+      ],
+      "correctAnswers": [
+        "seen",
+        "anomaly",
+        "granular"
+      ],
+      "hintMm": "အရိပ်အမြွက် — seen / ထူးခြားချက် (anomaly) / အသေးစိတ်တိကျသော",
+      "feedbackEn": "Crisp, precise research close.",
+      "feedbackMm": "တိကျပြတ်သားသော သုတေသနပိတ်သိမ်းဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l5-s6",
+      "type": "short_answer",
+      "titleEn": "C2 Free-Write: Editorial Peer-Review Note (60+ Words)",
+      "titleMm": "C2 ကိုယ်တိုင်ရေးသားခြင်း — အယ်ဒီတာ့သုတေသနစိစစ်ချက် (စကားလုံး ၆၀ နှင့်အထက်)",
+      "promptEn": "Write a 60+ word editorial decision note on a multi-country climate-health meta-analysis requesting 'major revision.' Include (1) 'Consistent with', (2) 'Notwithstanding the limitations of', and (3) 'It remains to be seen whether'.",
+      "promptMm": "နိုင်ငံပေါင်းစုံ ရာသီဥတုနှင့် ကျန်းမာရေး meta-analysis စာတမ်းအား 'major revision' တောင်းခံသည့် စကားလုံး ၆၀ ကျော်ပါ အယ်ဒီတာ့ဆုံးဖြတ်ချက်မှတ်တမ်း ရေးသားပါ။ (၁) 'Consistent with'၊ (၂) 'Notwithstanding the limitations of' နှင့် (၃) 'It remains to be seen whether' တို့ ပါဝင်ရမည်။",
+      "minWords": 60,
+      "placeholderEn": "Consistent with prior meta-analyses, the authors' longitudinal cohort offers compelling evidence...",
+      "requiredKeywords": [
+        "consistent with",
+        "notwithstanding",
+        "it remains to be seen",
+        "reproducibility",
+        "granular"
+      ],
+      "selfCheckItems": [
+        "Opened with 'Consistent with…' situating the paper in existing scholarship",
+        "Used 'Notwithstanding the limitations of…' while crediting reproducibility/open code",
+        "Flagged confounding factors or anomaly clearly without dismissive tone",
+        "Closed with 'It remains to be seen whether…' naming granular revision needs",
+        "Reached at least 60 words in crisp, scholarly C2 prose"
+      ],
+      "modelAnswerEn": "Consistent with prior meta-analyses, the authors' fourteen-country longitudinal cohort offers compelling evidence that adaptive scheduling mitigates heat-related output loss. Notwithstanding the limitations of uneven weather stations and confounding irrigation access, releasing pre-registered protocols and full raw scripts markedly strengthens reproducibility. Before issuing final acceptance, however, our board requests granular monthly temperature records to test sensitivity. It remains to be seen whether the coastal anomaly persists once those controls are fully integrated.",
+      "modelAnswerMm": "ယခင် စုစည်းခွဲခြမ်းစိတ်ဖြာမှုများနှင့်အညီ စာရေးသူများ၏ နိုင်ငံ ၁၄ နိုင်ငံ နှစ်ရှည်လေ့လာခံအုပ်စုသည် အချိန်ညှိအလုပ်ချိန်စနစ်က အပူဒဏ်ကြောင့် ထွက်ကုန်ကျဆင်းမှုကို လျှော့ချပေးနိုင်ကြောင်း ခိုင်လုံသော အထောက်အထားများ ပေးစွမ်းသည်။ မညီညာသော မိုးလေဝသစခန်းများနှင့် ရေသွင်းနိုင်မှု ရောထွေးအချက်များ၏ ကန့်သတ်ချက်များရှိသည့်တိုင် ကြိုတင်မှတ်ပုံတင်ထားသော နည်းလမ်းများနှင့် ကုဒ်မူရင်းအားလုံးကို ပွင့်လင်းစွာမျှဝေပေးခြင်းက ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှုကို သိသိသာသာ အားကောင်းစေသည်။ သို့သော်လည်း အပြီးသတ်လက်ခံအတည်မပြုမီ အာရုံခံစမ်းသပ်မှုပြုလုပ်ရန် လစဉ်အပူချိန်မှတ်တမ်း အသေးစိတ်များကို ကျွန်ုပ်တို့ဘုတ်အဖွဲ့က တောင်းခံပါသည်။ ထိုထိန်းချုပ်မှုများကို အပြည့်အဝထည့်သွင်းပြီးနောက် ကမ်းရိုးတန်းထူးခြားချက် ဆက်လက်တည်ရှိမည်၊ မတည်ရှိမည်ကို စောင့်ကြည့်ရဦးမည်ဖြစ်သည်။",
+      "feedbackEn": "Editorial-grade C2 prose—balanced, transparent, and rigorously reasoned.",
+      "feedbackMm": "ဂျာနယ်အယ်ဒီတာအဆင့် C2 အရေးအသားဖြစ်သည် — မျှတပွင့်လင်းပြီး တိကျခိုင်မာပါသည်။"
+    },
+    {
+      "id": "c2-u7-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Consistent with prior meta-analyses…",
+          "mm": "ယခင်သုတေသနများနှင့် ချိတ်ဆက်ဖော်ပြခြင်း"
+        },
+        {
+          "en": "Move 2: Notwithstanding the limitations of…",
+          "mm": "ကန့်သတ်ချက်ကို လက်ခံ၍ အားသာချက်ကို အသိအမှတ်ပြုခြင်း"
+        },
+        {
+          "en": "Move 3: It remains to be seen whether…",
+          "mm": "မဖြေရှင်းရသေးသော မေးခွန်းဖြင့် ပိတ်သိမ်းခြင်း"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C2 Unit 7 Boss Quiz (80% pass threshold)!",
+      "closingNoteMm": "C2 Unit 7 အခန်းဆုံး စစ်ဆေးမှု (အောင်မှတ် ၈၀%) အတွက် အသင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

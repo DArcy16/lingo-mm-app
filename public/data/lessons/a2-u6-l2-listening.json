@@ -1,0 +1,200 @@
+{
+  "lessonId": "a2-u6-l2",
+  "unitId": "a2-u6",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Life Experiences & Achievements: Listening Practice",
+  "titleMm": "ဘဝအတွေ့အကြုံများနှင့် အောင်မြင်မှုများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u6-l3",
+  "slides": [
+    {
+      "id": "a2-u6-l2-s1",
+      "type": "intro",
+      "titleEn": "Preparing for an Interview",
+      "titleMm": "အင်တာဗျူးအတွက် ကြိုတင်လေ့ကျင့်ခြင်း",
+      "scenarioEn": "Thandar has a customer-support interview tomorrow. Her friends Lin Htet and Ko Aung help her practice talking about her past experiences and achievements.",
+      "scenarioMm": "သန္တာက မနက်ဖြန် customer-support အလုပ်အင်တာဗျူး ရှိပါတယ်။ သူငယ်ချင်း လင်းထက်နဲ့ ကိုအောင်တို့က သူမရဲ့ အတွေ့အကြုံနဲ့ အောင်မြင်မှုတွေအကြောင်း ဖြေတတ်အောင် ကူလေ့ကျင့်ပေးနေပါတယ်။",
+      "goalEn": "Hear how speakers switch smoothly from Present Perfect (general experience) to Past Simple (specific details).",
+      "goalMm": "ယေဘုယျအတွေ့အကြုံ (Present Perfect) ကနေ အသေးစိတ်အချိန် (Past Simple) ကို ဘယ်လိုပြောင်းပြောသွားလဲဆိုတာ နားထောင်ဖမ်းယူပါမယ်။"
+    },
+    {
+      "id": "a2-u6-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Catch the Main Experience",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကအတွေ့အကြုံကို ဖမ်းပါ",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen without reading first. What volunteer work has Thandar done, and has she ever worked in an office?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ သန္တာက ဘယ်လိုစေတနာ့ဝန်ထမ်းအလုပ် လုပ်ဖူးလဲ၊ ရုံးအလုပ်ရော လုပ်ဖူးလား။",
+      "transcript": [
+        {
+          "speaker": "Lin Htet",
+          "gender": "male",
+          "en": "Okay Thandar, let's practice! First question: Have you ever worked with international customers?",
+          "mm": "ကဲ သန္တာ၊ လေ့ကျင့်ကြရအောင်! ပထမမေးခွန်း — နိုင်ငံတကာဖောက်သည်တွေနဲ့ အလုပ်တွဲလုပ်ဖူးပါသလား။"
+        },
+        {
+          "speaker": "Thandar",
+          "gender": "female",
+          "en": "Well, I've never worked in an office before, but I've volunteered at two tourism events in Mandalay.",
+          "mm": "အင်း... ရုံးထဲမှာတော့ တစ်ခါမှ အလုပ်မလုပ်ဖူးသေးဘူး၊ ဒါပေမဲ့ မန္တလေးက ခရီးသွားပွဲ ၂ ခုမှာ စေတနာ့ဝန်ထမ်း လုပ်ဖူးပါတယ်။"
+        },
+        {
+          "speaker": "Ko Aung",
+          "gender": "male",
+          "en": "That's a strong answer! Tell us a specific example. When did you volunteer?",
+          "mm": "အဲဒီအဖြေ အရမ်းကောင်းတယ်! အသေးစိတ်ဥပမာတစ်ခု ထည့်ပြောကြည့်ပါဦး။ ဘယ်တုန်းက စေတနာ့ဝန်ထမ်း လုပ်ခဲ့တာလဲ။"
+        },
+        {
+          "speaker": "Thandar",
+          "gender": "female",
+          "en": "I helped foreign visitors at a craft fair last November. It was a big challenge at first, but I earned a volunteer certificate and felt really proud.",
+          "mm": "ပြီးခဲ့တဲ့ နိုဝင်ဘာလတုန်းက လက်မှုပစ္စည်းပြပွဲမှာ နိုင်ငံခြားဧည့်သည်တွေကို ကူညီပေးခဲ့ပါတယ်။ အစကတော့ စိန်ခေါ်မှုကြီးပေမယ့် စေတနာ့ဝန်ထမ်းလက်မှတ် ရခဲ့ပြီး အရမ်းဂုဏ်ယူမိပါတယ်။"
+        },
+        {
+          "speaker": "Lin Htet",
+          "gender": "male",
+          "en": "Awesome! Have you finished updating your CV yet?",
+          "mm": "အရမ်းမိုက်တယ်! CV ကိုရော ပြင်ဆင်ပြီးပြီလား။"
+        },
+        {
+          "speaker": "Thandar",
+          "gender": "female",
+          "en": "Yes, I've already added the certificate and printed two copies!",
+          "mm": "ဟုတ်ကဲ့၊ အောင်လက်မှတ်ကို ထည့်ပြီးသွားပြီ၊ ၂ စောင်လည်း ပရင့်ထုတ်ထားပြီးပါပြီ!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနဲ့ တွဲပြီး နားထောင်ပါ",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice 'I've volunteered' (experience) → 'I helped ... last November' (exact past time) and 'already' vs 'yet'.",
+      "contextHintMm": "'I've volunteered' (အတွေ့အကြုံ) ကနေ 'I helped ... last November' (အချိန်အတိအကျ) ကို ပြောင်းသွားတာနဲ့ 'already / yet' အသုံးကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Lin Htet",
+          "gender": "male",
+          "en": "Okay Thandar, let's practice! First question: Have you ever worked with international customers?",
+          "mm": "ကဲ သန္တာ၊ လေ့ကျင့်ကြရအောင်! ပထမမေးခွန်း — နိုင်ငံတကာဖောက်သည်တွေနဲ့ အလုပ်တွဲလုပ်ဖူးပါသလား။"
+        },
+        {
+          "speaker": "Thandar",
+          "gender": "female",
+          "en": "Well, I've never worked in an office before, but I've volunteered at two tourism events in Mandalay.",
+          "mm": "အင်း... ရုံးထဲမှာတော့ တစ်ခါမှ အလုပ်မလုပ်ဖူးသေးဘူး၊ ဒါပေမဲ့ မန္တလေးက ခရီးသွားပွဲ ၂ ခုမှာ စေတနာ့ဝန်ထမ်း လုပ်ဖူးပါတယ်။"
+        },
+        {
+          "speaker": "Ko Aung",
+          "gender": "male",
+          "en": "That's a strong answer! Tell us a specific example. When did you volunteer?",
+          "mm": "အဲဒီအဖြေ အရမ်းကောင်းတယ်! အသေးစိတ်ဥပမာတစ်ခု ထည့်ပြောကြည့်ပါဦး။ ဘယ်တုန်းက စေတနာ့ဝန်ထမ်း လုပ်ခဲ့တာလဲ။"
+        },
+        {
+          "speaker": "Thandar",
+          "gender": "female",
+          "en": "I helped foreign visitors at a craft fair last November. It was a big challenge at first, but I earned a volunteer certificate and felt really proud.",
+          "mm": "ပြီးခဲ့တဲ့ နိုဝင်ဘာလတုန်းက လက်မှုပစ္စည်းပြပွဲမှာ နိုင်ငံခြားဧည့်သည်တွေကို ကူညီပေးခဲ့ပါတယ်။ အစကတော့ စိန်ခေါ်မှုကြီးပေမယ့် စေတနာ့ဝန်ထမ်းလက်မှတ် ရခဲ့ပြီး အရမ်းဂုဏ်ယူမိပါတယ်။"
+        },
+        {
+          "speaker": "Lin Htet",
+          "gender": "male",
+          "en": "Awesome! Have you finished updating your CV yet?",
+          "mm": "အရမ်းမိုက်တယ်! CV ကိုရော ပြင်ဆင်ပြီးပြီလား။"
+        },
+        {
+          "speaker": "Thandar",
+          "gender": "female",
+          "en": "Yes, I've already added the certificate and printed two copies!",
+          "mm": "ဟုတ်ကဲ့၊ အောင်လက်မှတ်ကို ထည့်ပြီးသွားပြီ၊ ၂ စောင်လည်း ပရင့်ထုတ်ထားပြီးပါပြီ!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Shortened 'I've / She's'",
+      "titleMm": "မြန်မာနားအတွက် အသံထွက်လျှို့ဝှက်ချက် — 'I've / She's' အတိုကောက်သံ",
+      "focusSound": "Contractions 'I've' (/aɪv/), 'She's' (/ʃiːz/) & 'been' (/bɪn/)",
+      "tipEn": "Native speakers almost always contract 'I have' to 'I've' (/aɪv/) and pronounce 'been' quickly as /bɪn/ (like 'bin'), not long 'bean'. Listen for the soft /v/ before the verb!",
+      "tipMm": "တကယ့်စကားပြောမှာ 'I have' ကို 'I've' (အိုက်ဗ်) လို့ အတိုကောက်ထွက်ပြီး 'been' ကို အရှည်ကြီး (ဘီးန်) မထွက်ဘဲ တိုတိုလေး (ဘင်) လို့ ထွက်လေ့ရှိပါတယ်။",
+      "examples": [
+        { "text": "I've been", "mmPhonetic": "အိုက်ဗ် ဘင်", "noteMm": "been ကို တိုတိုလေး ထွက်ပါ" },
+        { "text": "I've never", "mmPhonetic": "အိုက်ဗ် နက်-ဗာ", "noteMm": "အိုက် + ဗ် သံ ဖွဖွလေးပါ" },
+        { "text": "She's earned", "mmPhonetic": "ရှီးဇ် အန်းဒ်", "noteMm": "She has → She's" },
+        { "text": "certificate", "mmPhonetic": "ဆာ-တစ်-ဖီ-ကတ်", "noteMm": "ဒုတိယအသံ TIF ကို ဖိထွက်ပါ" }
+      ]
+    },
+    {
+      "id": "a2-u6-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Thandar's Experience",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — သန္တာရဲ့ အတွေ့အကြုံ",
+      "promptEn": "Listen to Thandar again. Where has she volunteered?",
+      "promptMm": "သန္တာပြောတာကို ပြန်နားထောင်ပါ။ သူမ ဘယ်မှာ စေတနာ့ဝန်ထမ်း လုပ်ဖူးသလဲ။",
+      "audioText": "Well, I've never worked in an office before, but I've volunteered at two tourism events in Mandalay.",
+      "options": [
+        { "id": "a", "textEn": "At an office in Yangon", "textMm": "ရန်ကုန်က ရုံးတစ်ခုမှာ" },
+        { "id": "b", "textEn": "At two tourism events in Mandalay", "textMm": "မန္တလေးက ခရီးသွားပွဲ ၂ ခုမှာ" },
+        { "id": "c", "textEn": "At a hotel abroad", "textMm": "နိုင်ငံခြားက ဟိုတယ်တစ်ခုမှာ" },
+        { "id": "d", "textEn": "She has never volunteered", "textMm": "တစ်ခါမှ မလုပ်ဖူးဘူး" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She has volunteered at two tourism events in Mandalay.",
+      "feedbackMm": "မှန်ပါတယ်! မန္တလေးက ခရီးသွားပွဲ ၂ ခုမှာ စေတနာ့ဝန်ထမ်း လုပ်ဖူးပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: CV Update",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — CV ပြင်ဆင်မှု",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "Yes, I've already added the certificate and printed two copies!",
+      "statementEn": "Thandar has already added her certificate to her CV and printed two copies.",
+      "statementMm": "သန္တာက သူ့အောင်လက်မှတ်ကို CV ထဲထည့်ပြီး ၂ စောင် ပရင့်ထုတ်ထားပြီးပါပြီ။",
+      "excerptEn": "I've already added the certificate and printed two copies!",
+      "correctAnswer": true,
+      "feedbackEn": "True! She already updated and printed two copies.",
+      "feedbackMm": "မှန်ပါတယ်! CV ထဲထည့်ပြီး ၂ စောင် ပရင့်ထုတ်ထားပြီးပါပြီ။"
+    },
+    {
+      "id": "a2-u6-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: 'already' vs 'yet'",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — already နှင့် yet",
+      "promptEn": "Listen to Lin Htet's question and fill in the missing words.",
+      "promptMm": "လင်းထက်ရဲ့ မေးခွန်းကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "Have you finished updating your CV yet?",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Have you ",
+        " updating your CV ",
+        "?"
+      ],
+      "correctAnswers": ["finished", "yet"],
+      "wordBank": ["finished", "finish", "yet", "already"],
+      "hintMm": "V3 (finished) + မေးခွန်းအဆုံးမှာ (...ပြီလား = yet)",
+      "feedbackEn": "Great ear! Use 'yet' at the end of Present Perfect questions and negatives.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! Present Perfect မေးခွန်းအဆုံးမှာ 'yet' ကို သုံးပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "I've never worked in an office before.", "mm": "အရင်က ရုံးမှာ တစ်ခါမှ အလုပ်မလုပ်ဖူးသေးဘူး။" },
+        { "en": "I've volunteered at two tourism events.", "mm": "ခရီးသွားပွဲ ၂ ခုမှာ စေတနာ့ဝန်ထမ်း လုပ်ဖူးတယ်။" },
+        { "en": "Have you finished your CV yet?", "mm": "CV ပြင်ဆင်ပြီးပြီလား။" },
+        { "en": "Yes, I've already printed two copies.", "mm": "ဟုတ်ကဲ့၊ ၂ စောင် ပရင့်ထုတ်ထားပြီးပါပြီ။" }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, practice answering 'Have you ever...?' out loud!",
+      "closingNoteMm": "စကားပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ 'Have you ever...?' မေးခွန်းတွေကို အသံထွက်ဖြေကြည့်ကြမယ်!"
+    }
+  ]
+}

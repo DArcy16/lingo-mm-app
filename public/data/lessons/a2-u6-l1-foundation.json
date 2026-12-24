@@ -1,0 +1,196 @@
+{
+  "lessonId": "a2-u6-l1",
+  "unitId": "a2-u6",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Life Experiences & Achievements: Foundation & Core Vocab",
+  "titleMm": "ဘဝအတွေ့အကြုံများနှင့် အောင်မြင်မှုများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u6-l2",
+  "slides": [
+    {
+      "id": "a2-u6-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to A2 Unit 6",
+      "titleMm": "A2 အခန်း ၆ မှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Whether you're chatting with new friends about places you've visited or answering 'Have you ever...?' in a job interview, Present Perfect is the key to sharing life experiences.",
+      "scenarioMm": "သူငယ်ချင်းအသစ်တွေနဲ့ ရောက်ဖူးတဲ့နေရာတွေ ပြောတဲ့အခါဖြစ်ဖြစ်၊ အလုပ်အင်တာဗျူးမှာ 'လုပ်ဖူးလား' ('Have you ever...?') လို့ မေးခံရတဲ့အခါဖြစ်ဖြစ် Present Perfect က မရှိမဖြစ် အရေးကြီးပါတယ်။",
+      "goalEn": "Learn 6 life-experience words and master Present Perfect (have/has + V3) with 'ever' and 'never'.",
+      "goalMm": "ဘဝအတွေ့အကြုံဆိုင်ရာ ဝေါဟာရ ၆ လုံးနဲ့ '...ဖူးတယ် / မ...ဖူးဘူး' လို့ပြောတဲ့ Present Perfect (have/has + V3) သဒ္ဒါပုံစံကို လေ့လာပါမယ်။",
+      "previewWords": [
+        { "word": "experience", "mm": "အတွေ့အကြုံ", "phonetic": "/ɪkˈspɪr.i.əns/" },
+        { "word": "abroad", "mm": "ပြည်ပ / နိုင်ငံခြား", "phonetic": "/əˈbrɔːd/" },
+        { "word": "volunteer", "mm": "စေတနာ့ဝန်ထမ်း", "phonetic": "/ˌvɑː.lənˈtɪr/" },
+        { "word": "certificate", "mm": "သင်တန်းဆင်းလက်မှတ်", "phonetic": "/sərˈtɪf.ɪ.kət/" }
+      ]
+    },
+    {
+      "id": "a2-u6-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Experience & Achievement Vocabulary",
+      "titleMm": "အတွေ့အကြုံနှင့် အောင်မြင်မှု ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "experience",
+          "partOfSpeech": "noun",
+          "phonetic": "/ɪkˈspɪr.i.əns/",
+          "mm": "အတွေ့အကြုံ",
+          "exampleEn": "Teaching children was an unforgettable experience for me.",
+          "exampleMm": "ကလေးတွေကို စာသင်ပေးရတာ ကျွန်တော့်အတွက် မမေ့နိုင်တဲ့ အတွေ့အကြုံတစ်ခုပါ။"
+        },
+        {
+          "id": "v2",
+          "word": "abroad",
+          "partOfSpeech": "adverb",
+          "phonetic": "/əˈbrɔːd/",
+          "mm": "ပြည်ပ / နိုင်ငံခြားသို့",
+          "exampleEn": "Have you ever traveled abroad?",
+          "exampleMm": "နိုင်ငံခြားကို ခရီးသွားဖူးပါသလား။"
+        },
+        {
+          "id": "v3",
+          "word": "volunteer",
+          "partOfSpeech": "verb / noun",
+          "phonetic": "/ˌvɑː.lənˈtɪr/",
+          "mm": "စေတနာ့ဝန်ထမ်းလုပ်သည် / စေတနာ့ဝန်ထမ်း",
+          "exampleEn": "She has volunteered at a community library twice.",
+          "exampleMm": "သူမက ရပ်ကွက်စာကြည့်တိုက်မှာ စေတနာ့ဝန်ထမ်း ၂ ကြိမ် လုပ်ဖူးပါတယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "certificate",
+          "partOfSpeech": "noun",
+          "phonetic": "/sərˈtɪf.ɪ.kət/",
+          "mm": "အောင်လက်မှတ် / သင်တန်းဆင်းလက်မှတ်",
+          "exampleEn": "He has already earned his digital marketing certificate.",
+          "exampleMm": "သူက ဒစ်ဂျစ်တယ်မားကတ်တင်း သင်တန်းဆင်းလက်မှတ် ရပြီးသွားပါပြီ။"
+        },
+        {
+          "id": "v5",
+          "word": "challenge",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈtʃæl.ɪndʒ/",
+          "mm": "စိန်ခေါ်မှု",
+          "exampleEn": "Speaking in front of a crowd was my biggest challenge.",
+          "exampleMm": "လူအများရှေ့မှာ စကားပြောရတာ ကျွန်တော့်ရဲ့ အကြီးဆုံးစိန်ခေါ်မှုပါ။"
+        },
+        {
+          "id": "v6",
+          "word": "proud",
+          "partOfSpeech": "adjective",
+          "phonetic": "/praʊd/",
+          "mm": "ဂုဏ်ယူသော",
+          "exampleEn": "I am proud of what our team has achieved this year.",
+          "exampleMm": "ဒီနှစ်မှာ ကျွန်တော်တို့အဖွဲ့ အောင်မြင်ခဲ့တာတွေအတွက် ဂုဏ်ယူမိပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Present Perfect for Life Experiences",
+      "titleMm": "ဘဝအတွေ့အကြုံအတွက် Present Perfect (...ဖူးတယ်)",
+      "ruleTitleEn": "have / has + V3 (Past Participle) with ever / never",
+      "ruleTitleMm": "have / has + V3 (ကြိယာတတိယပုံစံ) နှင့် ever / never",
+      "explanationEn": "Use 'have / has + V3' to talk about experiences at ANY time in your life without naming an exact past date. Use 'ever' in questions ('Have you ever...?') and 'never' in negatives ('I have never...'). If you give an exact time (yesterday, in 2023), switch to Past Simple!",
+      "explanationMm": "ဘဝတစ်လျှောက်မှာ ဘယ်အချိန်ကမှန်း အတိအကျမပြောဘဲ '...ဖူးတယ်' လို့ ပြောချင်ရင် 'have / has + V3' ကို သုံးပါ။ မေးခွန်းမှာ 'ever' (...ဖူးလား) နဲ့ အငြင်းမှာ 'never' (တစ်ခါမှ မ...ဖူးဘူး) ကို ထည့်သုံးပါ။ အချိန်အတိအကျ (last year, in 2023) ထည့်ပြောရင်တော့ Past Simple (V2) ကို ပြောင်းသုံးပါ။",
+      "formula": "I/You/We/They + have + V3   |   He/She/It + has + V3",
+      "examples": [
+        {
+          "en": "Have you ever been to Inle Lake?",
+          "mm": "အင်းလေးကန်ကို ရောက်ဖူးပါသလား။",
+          "highlight": "Have you ever been"
+        },
+        {
+          "en": "I have never tried Japanese ramen.",
+          "mm": "ကျွန်တော် ဂျပန်ရာမန် တစ်ခါမှ မစားဖူးသေးဘူး။",
+          "highlight": "have never tried"
+        },
+        {
+          "en": "She has worked as a volunteer before.",
+          "mm": "သူမက အရင်က စေတနာ့ဝန်ထမ်း လုပ်ဖူးပါတယ်။",
+          "highlight": "has worked"
+        },
+        {
+          "en": "Yes, I have! I went there in 2024.",
+          "mm": "ဟုတ်ကဲ့၊ ရောက်ဖူးပါတယ်! ၂၀၂၄ တုန်းက သွားခဲ့တာပါ။",
+          "highlight": "went there in 2024"
+        }
+      ]
+    },
+    {
+      "id": "a2-u6-l1-s4",
+      "type": "mcq",
+      "titleEn": "Quick Check: Present Perfect Form",
+      "titleMm": "အမြန်စစ်ဆေးချက် — Present Perfect ပုံစံ",
+      "promptEn": "Choose the correct question to ask if someone has visited Singapore at any time in their life.",
+      "promptMm": "တစ်စုံတစ်ယောက်ကို စင်ကာပူရောက်ဖူးလားလို့ မေးဖို့ မှန်ကန်တဲ့မေးခွန်းကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "Have you ever been to Singapore?", "textMm": "စင်ကာပူကို ရောက်ဖူးပါသလား။" },
+        { "id": "b", "textEn": "Did you ever been to Singapore?", "textMm": "သဒ္ဒါမှား (Did + been မတွဲ)" },
+        { "id": "c", "textEn": "Has you ever been to Singapore?", "textMm": "သဒ္ဒါမှား (You + Has မတွဲ)" },
+        { "id": "d", "textEn": "Have you ever went to Singapore?", "textMm": "သဒ္ဒါမှား (V2 went မဟုတ် V3 been)" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Use 'Have you ever been to + place?' to ask about travel experiences.",
+      "feedbackMm": "မှန်ပါတယ်! နေရာတစ်ခုကို ရောက်ဖူးလားမေးရင် 'Have you ever been to + နေရာ?' ကို သုံးပါတယ်။",
+      "srsSeed": {
+        "term": "Have you ever been to...?",
+        "meaningMm": "...ကို ရောက်ဖူးပါသလား။",
+        "exampleEn": "Have you ever been to Singapore?"
+      }
+    },
+    {
+      "id": "a2-u6-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Experience Sentences",
+      "titleMm": "အတွေ့အကြုံဝါကျကို ဖြည့်ပါ",
+      "promptEn": "Fill in the blanks with the right auxiliary verb and V3 form.",
+      "promptMm": "သင့်တော်တဲ့ အကူကြိယာနဲ့ V3 ပုံစံကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "My sister ",
+        " never ",
+        " abroad, but she wants to visit Thailand next year."
+      ],
+      "correctAnswers": ["has", "traveled"],
+      "wordBank": ["has", "have", "traveled", "traveling"],
+      "hintMm": "My sister (တစ်ယောက်တည်း) → has + V3 (traveled)",
+      "feedbackEn": "Great! 'My sister' takes 'has', followed by 'never' + V3 ('traveled').",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! My sister က တစ်ဦးတည်းမို့ 'has' + 'never' + 'traveled' ဖြစ်ပါတယ်။",
+      "srsSeed": {
+        "term": "has never traveled",
+        "meaningMm": "တစ်ခါမှ ခရီးမသွားဖူးသေး",
+        "exampleEn": "My sister has never traveled abroad."
+      }
+    },
+    {
+      "id": "a2-u6-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a 'Never' Sentence",
+      "titleMm": "'Never' ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to say you have never ridden a hot-air balloon.",
+      "promptMm": "မီးပုံးပျံ တစ်ခါမှ မစီးဖူးဘူးဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "ကျွန်တော် မီးပုံးပျံ တစ်ခါမှ မစီးဖူးဘူး။",
+      "scrambledWords": ["ridden", "balloon.", "a", "have", "hot-air", "never", "I"],
+      "correctOrder": ["I", "have", "never", "ridden", "a", "hot-air", "balloon."],
+      "feedbackEn": "Nice! Notice 'never' sits right between 'have' and the V3 verb ('ridden').",
+      "feedbackMm": "တော်လိုက်တာ! 'never' ကို 'have' နဲ့ V3 ('ridden') ကြားမှာ ထားရပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "Have you ever been to Bagan?", "mm": "ပုဂံကို ရောက်ဖူးပါသလား။" },
+        { "en": "I have never traveled abroad.", "mm": "နိုင်ငံခြားကို တစ်ခါမှ မသွားဖူးသေးဘူး။" },
+        { "en": "She has earned a certificate.", "mm": "သူမက အောင်လက်မှတ်တစ်ခု ရထားပါတယ်။" },
+        { "en": "Exact past time → Past Simple (I went in 2024).", "mm": "အချိန်အတိအကျပါရင် Past Simple (V2) သုံးပါ။" }
+      ],
+      "closingNoteEn": "Next in Lesson 2: Listen to friends preparing for an internship interview using 'Have you ever...?'",
+      "closingNoteMm": "သင်ခန်းစာ ၂ မှာ အလုပ်သင်အင်တာဗျူးအတွက် သူငယ်ချင်းတွေ လေ့ကျင့်နေတဲ့ စကားဝိုင်းကို နားထောင်ကြည့်ကြမယ်!"
+    }
+  ]
+}

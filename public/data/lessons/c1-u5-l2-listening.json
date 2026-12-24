@@ -1,0 +1,210 @@
+{
+  "lessonId": "c1-u5-l2",
+  "unitId": "c1-u5",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Regional Supply-Chain Risk Briefing",
+  "titleMm": "ဒေသတွင်း ထောက်ပံ့ရေးကွင်းဆက် အန္တရာယ်သုံးသပ်ဆွေးနွေးပွဲ",
+  "xpReward": 25,
+  "nextLessonId": "c1-u5-l3",
+  "slides": [
+    {
+      "id": "c1-u5-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to Macro Trade Strategy",
+      "titleMm": "ကုန်သွယ်ရေးမဟာဗျူဟာ ရှင်းလင်းပွဲ နားထောင်ခြင်း",
+      "scenarioEn": "Listen to U Kyaw Zin (Trade Economist), Daw Thandar (Supply Chain Director), and Ko Min Htet (Export Operations Manager) debating supplier diversification and buffer inventory at 1.05x speed.",
+      "scenarioMm": "ပေးသွင်းသူဖြန့်ကြက်ရေးနှင့် အရန်ကုန်လက်ကျန်ထားရှိရေး ဆွေးနွေးနေသည့် ဦးကျော်ဇင်၊ ဒေါ်သန္တာ နှင့် ကိုမင်းထက်တို့၏ အစည်းအဝေးကို 1.05x အမြန်နှုန်းဖြင့် နားထောင်ပါ။",
+      "goalEn": "Extract cost trade-offs, operational metrics, and C1 linking clauses from brisk executive speech.",
+      "goalMm": "သွက်လက်သော အမှုဆောင်စကားပြောမှ ကုန်ကျစရိတ်အပေးအယူ၊ လုပ်ငန်းကိန်းဂဏန်းနှင့် C1 ဆက်စပ်ဝါကျများကို ဖမ်းယူနားလည်ရန်။"
+    },
+    {
+      "id": "c1-u5-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Risk & Remedy",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - အန္တရာယ်နှင့် ဖြေရှင်းချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Focus on the exact upfront cost premium Daw Thandar mentions and how many weeks of buffer stock Ko Min Htet proposes.",
+      "contextHintMm": "ဒေါ်သန္တာပြောသည့် ကနဦးကုန်ကျစရိတ်ရာခိုင်နှုန်းနှင့် ကိုမင်းထက်အဆိုပြုသည့် အရန်ကုန်လက်ကျန်အပတ်အရေအတွက်ကို နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "U Kyaw Zin",
+          "gender": "male",
+          "en": "With regional maritime routes facing renewed bottlenecks, Q3 landed costs are climbing fast. Coupled with currency volatility, single-country sourcing has become far too exposed.",
+          "mm": "ဒေသတွင်း ရေကြောင်းလမ်းကြောင်းတွေမှာ ပိတ်ဆို့နှောင့်နှေးမှုတွေ ပြန်ကြုံနေရတာနဲ့အတူ တတိယသုံးလပတ် သွင်းကုန်ကုန်ကျစရိတ်တွေ မြန်မြန်ဆန်ဆန်တက်နေပါတယ်။ ငွေလဲနှုန်းမတည်ငြိမ်မှုနဲ့ ပေါင်းစပ်လိုက်တော့ နိုင်ငံတစ်နိုင်ငံတည်းကို မှီခိုဝယ်ယူနေတာက အန္တရာယ်အရမ်းများလာပြီ။"
+        },
+        {
+          "speaker": "Daw Thandar",
+          "gender": "female",
+          "en": "That's why we're proposing a China-plus-two ASEAN model. Notwithstanding a four-percent unit-cost premium upfront, diversifying packaging and component suppliers across Thailand and Vietnam shields us from tariff shocks.",
+          "mm": "အဲဒါကြောင့် ကျွန်မတို့က အာဆီယံနိုင်ငံနှစ်ခု ထပ်ပေါင်းဖြန့်ကြက်တဲ့ပုံစံကို အဆိုပြုနေတာပါ။ အစပိုင်းမှာ တစ်ယူနစ်ကုန်ကျစရိတ် ၄ ရာခိုင်နှုန်းလောက် ပိုကုန်ကျနိုင်ပေမဲ့ ထိုင်းနဲ့ဗီယက်နမ်ဘက်မှာ ထုပ်ပိုးပစ္စည်းနဲ့ အစိတ်အပိုင်းပေးသွင်းသူတွေ ဖြန့်ကြက်ထားခြင်းက အကောက်ခွန်ရုတ်တရက်ပြောင်းလဲမှုဒဏ်ကနေ ကာကွယ်ပေးနိုင်တယ်။"
+        },
+        {
+          "speaker": "Ko Min Htet",
+          "gender": "male",
+          "en": "Operationally, our interdependence with regional ports also means we should hold three weeks of buffer stock locally rather than running lean just-in-time inventory.",
+          "mm": "လုပ်ငန်းလည်ပတ်မှုပိုင်းအရ ဒေသတွင်းဆိပ်ကမ်းတွေနဲ့ အပြန်အလှန်မှီခိုနေရတာကြောင့် လိုမှမှာတဲ့စနစ်ထက် ပြည်တွင်းမှာ သုံးပတ်စာ အရန်ကုန်ပစ္စည်းလက်ကျန် ထားရှိသင့်ပါတယ်။"
+        },
+        {
+          "speaker": "U Kyaw Zin",
+          "gender": "male",
+          "en": "Agreed. Think of that four-percent premium not as waste, but as insurance against the next global chokepoint.",
+          "mm": "သဘောတူပါတယ်။ အဲဒီ ၄ ရာခိုင်နှုန်းပိုကုန်ကျမှုကို အလဟဿကုန်ကျစရိတ်လို့မမြင်ဘဲ နောက်တစ်ကြိမ် ကမ္ဘာ့လမ်းကြောင်းပိတ်ဆို့မှုအတွက် အာမခံကြေးတစ်ခုလို့ပဲ မြင်ရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Dense Trade Linkers in Action",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - ကုန်သွယ်ရေးဝါကျဆက်စပ်ပုံများ",
+      "speechRate": 1.05,
+      "contextHintEn": "Notice 'With regional maritime routes facing…', 'Coupled with currency volatility…', and 'Notwithstanding a four-percent…'.",
+      "contextHintMm": "'With regional maritime routes facing…' ၊ 'Coupled with currency volatility…' နှင့် 'Notwithstanding a four-percent…' သုံးသွားပုံကို လေ့လာပါ။",
+      "transcript": [
+        {
+          "speaker": "U Kyaw Zin",
+          "gender": "male",
+          "en": "With regional maritime routes facing renewed bottlenecks, Q3 landed costs are climbing fast. Coupled with currency volatility, single-country sourcing has become far too exposed.",
+          "mm": "ဒေသတွင်း ရေကြောင်းလမ်းကြောင်းတွေမှာ ပိတ်ဆို့နှောင့်နှေးမှုတွေ ပြန်ကြုံနေရတာနဲ့အတူ တတိယသုံးလပတ် သွင်းကုန်ကုန်ကျစရိတ်တွေ မြန်မြန်ဆန်ဆန်တက်နေပါတယ်။ ငွေလဲနှုန်းမတည်ငြိမ်မှုနဲ့ ပေါင်းစပ်လိုက်တော့ နိုင်ငံတစ်နိုင်ငံတည်းကို မှီခိုဝယ်ယူနေတာက အန္တရာယ်အရမ်းများလာပြီ။"
+        },
+        {
+          "speaker": "Daw Thandar",
+          "gender": "female",
+          "en": "That's why we're proposing a China-plus-two ASEAN model. Notwithstanding a four-percent unit-cost premium upfront, diversifying packaging and component suppliers across Thailand and Vietnam shields us from tariff shocks.",
+          "mm": "အဲဒါကြောင့် ကျွန်မတို့က အာဆီယံနိုင်ငံနှစ်ခု ထပ်ပေါင်းဖြန့်ကြက်တဲ့ပုံစံကို အဆိုပြုနေတာပါ။ အစပိုင်းမှာ တစ်ယူနစ်ကုန်ကျစရိတ် ၄ ရာခိုင်နှုန်းလောက် ပိုကုန်ကျနိုင်ပေမဲ့ ထိုင်းနဲ့ဗီယက်နမ်ဘက်မှာ ထုပ်ပိုးပစ္စည်းနဲ့ အစိတ်အပိုင်းပေးသွင်းသူတွေ ဖြန့်ကြက်ထားခြင်းက အကောက်ခွန်ရုတ်တရက်ပြောင်းလဲမှုဒဏ်ကနေ ကာကွယ်ပေးနိုင်တယ်။"
+        },
+        {
+          "speaker": "Ko Min Htet",
+          "gender": "male",
+          "en": "Operationally, our interdependence with regional ports also means we should hold three weeks of buffer stock locally rather than running lean just-in-time inventory.",
+          "mm": "လုပ်ငန်းလည်ပတ်မှုပိုင်းအရ ဒေသတွင်းဆိပ်ကမ်းတွေနဲ့ အပြန်အလှန်မှီခိုနေရတာကြောင့် လိုမှမှာတဲ့စနစ်ထက် ပြည်တွင်းမှာ သုံးပတ်စာ အရန်ကုန်ပစ္စည်းလက်ကျန် ထားရှိသင့်ပါတယ်။"
+        },
+        {
+          "speaker": "U Kyaw Zin",
+          "gender": "male",
+          "en": "Agreed. Think of that four-percent premium not as waste, but as insurance against the next global chokepoint.",
+          "mm": "သဘောတူပါတယ်။ အဲဒီ ၄ ရာခိုင်နှုန်းပိုကုန်ကျမှုကို အလဟဿကုန်ကျစရိတ်လို့မမြင်ဘဲ နောက်တစ်ကြိမ် ကမ္ဘာ့လမ်းကြောင်းပိတ်ဆို့မှုအတွက် အာမခံကြေးတစ်ခုလို့ပဲ မြင်ရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Tricky Geopolitics Pronunciations",
+      "titleMm": "အသံထွက်မှားတတ်သော ပထဝီနိုင်ငံရေးဝေါဟာရများ",
+      "focusSound": "Silent 'g' in 'sovereignty' & Stress in 'volatility' / 'interdependence'",
+      "tipEn": "In 'sovereignty' (/ˈsɒv.rən.ti/), the 'g' is completely silent and the word flows in three crisp syllables (SOV-rən-tee). In 'volatility', stress -TIL- (vo-la-TIL-i-ty). In 'interdependence', stress -PEN- (in-ter-de-PEN-dence).",
+      "tipMm": "'sovereignty' တွင် 'g' အသံလုံးဝမထွက်ဘဲ 'ဆော့ဗ်-ရန်-တီ' ဟု ၃ ဝဏ္ဏတည်း ချောမွေ့စွာထွက်ပါ။ 'volatility' တွင် (-TIL-) နှင့် 'interdependence' တွင် (-PEN-) ကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "sovereignty",
+          "ipa": "/ˈsɒv.rən.ti/",
+          "mmGuide": "ဆော့ဗ်-ရန်-တီ (g အသံတိတ်)"
+        },
+        {
+          "word": "volatility",
+          "ipa": "/ˌvɒl.əˈtɪl.ə.ti/",
+          "mmGuide": "ဗော့-လ-တီလ်-လ-တီ"
+        },
+        {
+          "word": "interdependence",
+          "ipa": "/ˌɪn.tə.dɪˈpen.dəns/",
+          "mmGuide": "အင်-တာ-ဒီ-ပန်း-ဒန့်စ်"
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Diversification Trade-Off",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - ပေးသွင်းသူဖြန့်ကြက်မှု အပေးအယူ",
+      "promptEn": "What trade-off does Daw Thandar accept in order to shield the company from tariff shocks?",
+      "promptMm": "အကောက်ခွန်ရုတ်တရက်ပြောင်းလဲမှုဒဏ်မှ ကာကွယ်ရန် ဒေါ်သန္တာက မည်သည့်အပေးအယူကို လက်ခံထားသနည်း။",
+      "audioText": "Notwithstanding a four-percent unit-cost premium upfront, diversifying packaging and component suppliers across Thailand and Vietnam shields us from tariff shocks.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A 4% higher upfront unit cost in exchange for regional supplier diversification",
+          "textMm": "ဒေသတွင်းပေးသွင်းသူဖြန့်ကြက်မှုအတွက် ကနဦးတစ်ယူနစ်ကုန်ကျစရိတ် ၄% ပိုပေးရခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Stopping all imports from Thailand and Vietnam",
+          "textMm": "ထိုင်းနှင့်ဗီယက်နမ်မှ သွင်းကုန်အားလုံး ရပ်တန့်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Cutting packaging quality by four percent",
+          "textMm": "ထုပ်ပိုးမှုအရည်အသွေးကို ၄% လျှော့ချခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Relying exclusively on a single port",
+          "textMm": "ဆိပ်ကမ်းတစ်ခုတည်းကိုသာ လုံးဝမှီခိုခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! She frames the 4% upfront unit-cost premium as worthwhile protection against tariff shocks.",
+      "feedbackMm": "မှန်ပါတယ်။ အကောက်ခွန်ဒဏ်မှကာကွယ်ရန် ၄% ပိုကုန်ကျမှုကို လက်ခံသင့်ကြောင်း ပြောထားသည်။"
+    },
+    {
+      "id": "c1-u5-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check: Inventory Policy",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - ကုန်လက်ကျန်မူဝါဒ",
+      "promptEn": "Listen to Ko Min Htet and decide if the statement is True or False.",
+      "promptMm": "ကိုမင်းထက်၏ စကားကို နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "Operationally, our interdependence with regional ports also means we should hold three weeks of buffer stock locally rather than running lean just-in-time inventory.",
+      "statementEn": "Ko Min Htet recommends switching to ultra-lean just-in-time inventory with zero local buffer stock.",
+      "statementMm": "ကိုမင်းထက်က ပြည်တွင်းအရန်ကုန်လက်ကျန် လုံးဝမထားဘဲ လိုမှမှာသည့်စနစ်သို့ ပြောင်းလဲရန် အကြံပြုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He recommends the exact opposite: holding three weeks of local buffer stock instead of lean just-in-time inventory.",
+      "feedbackMm": "မှားပါတယ်။ လိုမှမှာသည့်စနစ်အစား ပြည်တွင်းတွင် သုံးပတ်စာ အရန်ကုန်လက်ကျန် ထားရှိရန် အကြံပြုထားသည်။"
+    },
+    {
+      "id": "c1-u5-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Detail: Compounding Risk",
+      "titleMm": "နားထောင်မှုအသေးစိတ် - ပေါင်းစပ်အန္တရာယ်",
+      "promptEn": "Listen to U Kyaw Zin and type the exact noun describing unstable currency swings.",
+      "promptMm": "ဦးကျော်ဇင်၏ စကားကို နားထောင်ပြီး ငွေလဲနှုန်းမတည်ငြိမ်မှုအတွက် သုံးသွားသည့်နာမ်ကို ရိုက်ထည့်ပါ။",
+      "audioText": "Coupled with currency volatility, single-country sourcing has become far too exposed.",
+      "mode": "type",
+      "sentenceParts": [
+        "Coupled with currency ",
+        ", single-country sourcing is overly exposed."
+      ],
+      "correctAnswers": [
+        "volatility"
+      ],
+      "hintMm": "မတည်ငြိမ်ဘဲ အတက်အကျမြန်ဆန်မှု (v... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'Currency volatility' is a daily C1 macro-economics collocation.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "With maritime routes facing bottlenecks...",
+          "mm": "ရေကြောင်းလမ်းကြောင်းများ ပိတ်ဆို့မှုကြုံနေရခြင်းနှင့်အတူ ..."
+        },
+        {
+          "en": "Coupled with currency volatility...",
+          "mm": "ငွေလဲနှုန်းမတည်ငြိမ်မှုနှင့် ပေါင်းစပ်လိုက်သောအခါ ..."
+        },
+        {
+          "en": "Notwithstanding a 4% unit-cost premium...",
+          "mm": "၄% ကုန်ကျစရိတ်ပိုနေသော်ငြားလည်း ..."
+        }
+      ],
+      "closingNoteEn": "Next, practice briefing executives on trade resilience and geopolitical nuance in Lesson 3.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ တွင် ကုန်သွယ်ရေးကြံ့ကြံ့ခံနိုင်စွမ်းနှင့် ပထဝီနိုင်ငံရေးအမြင်များကို ပြောဆိုလေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

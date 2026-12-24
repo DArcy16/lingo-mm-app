@@ -1,0 +1,216 @@
+{
+  "lessonId": "a1-u11-l2",
+  "unitId": "a1-u11",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Health & Feelings: Listening Practice",
+  "titleMm": "ကျန်းမာရေးနှင့် ခံစားချက်များ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u11-l3",
+  "slides": [
+    {
+      "id": "a1-u11-l2-s1",
+      "type": "intro",
+      "titleEn": "Checking In on a Friend",
+      "titleMm": "နေမကောင်းဖြစ်နေတဲ့ သူငယ်ချင်းကို မေးမြန်းခြင်း",
+      "scenarioEn": "Ko Toe is not feeling well today. Nandar notices he looks tired, and Dr. Lin checks on him at the local clinic.",
+      "scenarioMm": "ဒီနေ့ ကိုတိုး နေသိပ်မကောင်းပါဘူး။ နန္ဒာက သူပင်ပန်းနေတာကို သတိထားမိပြီး ဆေးခန်းမှာ ဒေါက်တာလင်းက သူ့ကို စစ်ဆေးပေးနေပါတယ်။ သေချာနားထောင်ကြည့်ရအောင်။",
+      "goalEn": "Understand common health symptoms and simple rest advice.",
+      "goalMm": "အသုံးများတဲ့ ရောဂါလက္ခဏာတွေနဲ့ ရိုးရှင်းတဲ့ ကျန်းမာရေးအကြံပြုချက်တွေကို နားထောင်ပြီး နားလည်နိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "sore throat", "mm": "လည်ချောင်းနာခြင်း", "phonetic": "ဆော(ရ်) သရုတ်" },
+        { "word": "warm water", "mm": "ရေနွေးလေး", "phonetic": "ဝေါမ် ဝါးတား" },
+        { "word": "feel better", "mm": "သက်သာလာသည်", "phonetic": "ဖီးလ် ဘက်တာ" }
+      ]
+    },
+    {
+      "id": "a1-u11-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: What's Wrong?",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "mode": "first_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen for Ko Toe's symptoms and what Dr. Lin advises him to do.",
+      "contextHintMm": "ကိုတိုး ဘာဖြစ်နေလဲနဲ့ ဒေါက်တာလင်း ဘာလုပ်ဖို့မှာလဲ အဓိကနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "Hi Ko Toe, are you okay? You look very tired today.",
+          "mm": "ဟိုင်း ကိုတိုး၊ အဆင်ပြေရဲ့လား? ဒီနေ့ အရမ်းနွမ်းနေသလိုပဲ။"
+        },
+        {
+          "speaker": "Ko Toe",
+          "gender": "male",
+          "en": "Not really. I have a headache and a sore throat.",
+          "mm": "သိပ်မကောင်းဘူး။ ခေါင်းကိုက်ပြီး လည်ချောင်းလည်း နာနေတယ်။"
+        },
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "Oh no! Let's go see Dr. Lin at the clinic right now.",
+          "mm": "ဟယ်! အခုပဲ ဆေးခန်းက ဒေါက်တာလင်းဆီ သွားပြရအောင်။"
+        },
+        {
+          "speaker": "Dr. Lin",
+          "gender": "female",
+          "en": "Hello Ko Toe. You have a small fever, too. It is just a common cold.",
+          "mm": "မင်္ဂလာပါ ကိုတိုး။ အဖျားလည်း နည်းနည်းရှိနေတယ်။ ရိုးရိုးအအေးမိတာပါပဲ။"
+        },
+        {
+          "speaker": "Dr. Lin",
+          "gender": "female",
+          "en": "Please drink warm water, go home early, and get some rest.",
+          "mm": "ရေနွေးလေးသောက်၊ အိမ်စောစောပြန်ပြီး ကောင်းကောင်းအနားယူလိုက်ပါနော်။"
+        },
+        {
+          "speaker": "Ko Toe",
+          "gender": "male",
+          "en": "Thank you, Dr. Lin. I hope I feel better tomorrow.",
+          "mm": "ကျေးဇူးပါ ဒေါက်တာလင်း။ မနက်ဖြန်ကျရင် သက်သာလာမယ်လို့ မျှော်လင့်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u11-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "စာသားကြည့်ပြီး ပြန်နားထောင်ခြင်း",
+      "mode": "guided_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Tap any line to replay. Notice how 'have a headache', 'a sore throat', and 'a small fever' all use 'a'.",
+      "contextHintMm": "ကြိုက်တဲ့စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်ပါ။ 'a headache'၊ 'a sore throat' နဲ့ 'a small fever' အားလုံးရှေ့မှာ 'a' ပါတာကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "Hi Ko Toe, are you okay? You look very tired today.",
+          "mm": "ဟိုင်း ကိုတိုး၊ အဆင်ပြေရဲ့လား? ဒီနေ့ အရမ်းနွမ်းနေသလိုပဲ။"
+        },
+        {
+          "speaker": "Ko Toe",
+          "gender": "male",
+          "en": "Not really. I have a headache and a sore throat.",
+          "mm": "သိပ်မကောင်းဘူး။ ခေါင်းကိုက်ပြီး လည်ချောင်းလည်း နာနေတယ်။"
+        },
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "Oh no! Let's go see Dr. Lin at the clinic right now.",
+          "mm": "ဟယ်! အခုပဲ ဆေးခန်းက ဒေါက်တာလင်းဆီ သွားပြရအောင်။"
+        },
+        {
+          "speaker": "Dr. Lin",
+          "gender": "female",
+          "en": "Hello Ko Toe. You have a small fever, too. It is just a common cold.",
+          "mm": "မင်္ဂလာပါ ကိုတိုး။ အဖျားလည်း နည်းနည်းရှိနေတယ်။ ရိုးရိုးအအေးမိတာပါပဲ။"
+        },
+        {
+          "speaker": "Dr. Lin",
+          "gender": "female",
+          "en": "Please drink warm water, go home early, and get some rest.",
+          "mm": "ရေနွေးလေးသောက်၊ အိမ်စောစောပြန်ပြီး ကောင်းကောင်းအနားယူလိုက်ပါနော်။"
+        },
+        {
+          "speaker": "Ko Toe",
+          "gender": "male",
+          "en": "Thank you, Dr. Lin. I hope I feel better tomorrow.",
+          "mm": "ကျေးဇူးပါ ဒေါက်တာလင်း။ မနက်ဖြန်ကျရင် သက်သာလာမယ်လို့ မျှော်လင့်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u11-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: '-ache' Sounds Like 'ake' (/eɪk/)",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် '-ache' အသံထွက်",
+      "focusSound": "'-ache' (/eɪk/ — hard 'k', NOT 'ch')",
+      "tipEn": "In health words like 'headache', 'toothache', and 'stomachache', the letters 'ch' sound like a hard 'k' (/eɪk/), never like 'ch' in 'chair'!",
+      "tipMm": "'headache'၊ 'toothache'၊ 'stomachache' လို ကိုက်ခဲတဲ့စကားလုံးတွေမှာ 'ch' ကို 'ချ' လို့ မထွက်ရပါဘူး။ 'k' အသံ ('အိတ်ခ်') လို့ပဲ ထွက်ရပါတယ်။",
+      "examples": [
+        {
+          "text": "HEAD-ache",
+          "mmPhonetic": "ဟက်ဒ်-အိတ်ခ်",
+          "noteMm": "'ဟက်ဒ်-အေ့ချ်' မဟုတ်ဘဲ 'ဟက်ဒ်-အိတ်ခ်' လို့ ထွက်ပါ"
+        },
+        {
+          "text": "TOOTH-ache",
+          "mmPhonetic": "တုသ်-အိတ်ခ်",
+          "noteMm": "သွားကိုက်ခြင်း"
+        },
+        {
+          "text": "STOM-ach-ache",
+          "mmPhonetic": "စတမ်းမက်-အိတ်ခ်",
+          "noteMm": "ဗိုက်အောင့်ခြင်း / ဗိုက်နာခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "a1-u11-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What symptoms does Ko Toe tell Nandar he has?",
+      "promptMm": "ကိုတိုးက နန္ဒာကို သူဘာဖြစ်နေတယ်လို့ ပြောသလဲ?",
+      "audioText": "Not really. I have a headache and a sore throat.",
+      "options": [
+        { "id": "a", "textEn": "A headache and a sore throat", "textMm": "ခေါင်းကိုက်တာနဲ့ လည်ချောင်းနာတာ" },
+        { "id": "b", "textEn": "A toothache", "textMm": "သွားကိုက်တာ" },
+        { "id": "c", "textEn": "He is just hungry", "textMm": "ဗိုက်ဆာရုံသက်သက်ပါ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Ko Toe says, 'I have a headache and a sore throat.'",
+      "feedbackMm": "မှန်ပါတယ်! ကိုတိုးက ခေါင်းကိုက်ပြီး လည်ချောင်းနာနေတယ်လို့ ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Dr. Lin and decide if the statement is True or False.",
+      "promptMm": "ဒေါက်တာလင်းပြောတာကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Please drink warm water, go home early, and get some rest.",
+      "statementEn": "Dr. Lin tells Ko Toe to stay at work late.",
+      "statementMm": "ဒေါက်တာလင်းက ကိုတိုးကို ရုံးမှာ ညဉ့်နက်အောင် အလုပ်လုပ်ခိုင်းတယ်။",
+      "excerptEn": "Please drink warm water, go home early, and get some rest.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—Dr. Lin tells him to go home early and get some rest.",
+      "feedbackMm": "မှန်ပါတယ်! ဒေါက်တာလင်းက အိမ်စောစောပြန်ပြီး အနားယူဖို့ (go home early and get some rest) မှာလိုက်တာပါ။"
+    },
+    {
+      "id": "a1-u11-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃)",
+      "mode": "wordbank",
+      "promptEn": "Listen to Dr. Lin and fill in the missing word.",
+      "promptMm": "ဒေါက်တာလင်းပြောတာကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "Please drink warm water, go home early, and get some rest.",
+      "sentenceParts": ["Please drink warm ", " and get some rest."],
+      "correctAnswers": ["water"],
+      "wordBank": ["water", "coffee", "juice"],
+      "hintMm": "နေမကောင်းတဲ့အခါ ဘာကိုနွေးနွေးလေး သောက်ဖို့မှာလဲ?",
+      "feedbackEn": "Spot on! Dr. Lin recommends drinking warm water and resting.",
+      "feedbackMm": "မှန်ပါတယ်! ရေနွေးလေး (warm water) သောက်ပြီး အနားယူဖို့ မှာလိုက်တာပါ။",
+      "srsSeed": {
+        "term": "sore throat",
+        "meaningMm": "လည်ချောင်းနာခြင်း",
+        "exampleEn": "I have a headache and a sore throat."
+      }
+    },
+    {
+      "id": "a1-u11-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "Are you okay? You look tired.", "mm": "အဆင်ပြေရဲ့လား? ပင်ပန်းနေသလိုပဲ။" },
+        { "en": "I have a headache and a sore throat.", "mm": "ခေါင်းကိုက်ပြီး လည်ချောင်းနာနေတယ်။" },
+        { "en": "Drink warm water and get some rest.", "mm": "ရေနွေးလေးသောက်ပြီး အနားယူပါ။" },
+        { "en": "I hope I feel better tomorrow.", "mm": "မနက်ဖြန် သက်သာလာမယ်လို့ မျှော်လင့်တယ်။" }
+      ],
+      "closingNoteEn": "Great listening! Next, practice expressing how you feel aloud.",
+      "closingNoteMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်ခံစားချက်နဲ့ ကျန်းမာရေးအကြောင်း ကိုယ်တိုင်ပြောကြည့်ကြမယ်။"
+    }
+  ]
+}

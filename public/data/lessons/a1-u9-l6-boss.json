@@ -1,0 +1,156 @@
+{
+  "lessonId": "a1-u9-l6",
+  "unitId": "a1-u9",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Hobbies & Free Time: Unit Boss Quiz",
+  "titleMm": "ဝါသနာနှင့် အားလပ်ချိန် — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u10-l1",
+  "slides": [
+    {
+      "id": "a1-u9-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Hobby Vocabulary",
+      "titleMm": "စစ်ဆေးချက် (၁) — ဝါသနာဝေါဟာရ",
+      "promptEn": "Which phrase means 'ဓာတ်ပုံရိုက်သည်' in English?",
+      "promptMm": "မြန်မာလို 'ဓာတ်ပုံရိုက်သည်' ကို အင်္ဂလိပ်လို ဘယ်လိုခေါ်သလဲ?",
+      "options": [
+        { "id": "a", "textEn": "take photos", "textMm": "ဓာတ်ပုံရိုက်သည်" },
+        { "id": "b", "textEn": "bake cakes", "textMm": "ကိတ်မုန့်ဖုတ်သည်" },
+        { "id": "c", "textEn": "play football", "textMm": "ဘောလုံးကန်သည်" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'take photos' means ဓာတ်ပုံရိုက်သည်.",
+      "feedbackMm": "မှန်ပါတယ်! 'take photos' က ဓာတ်ပုံရိုက်သည် လို့ အဓိပ္ပာယ်ရပါတယ်။"
+    },
+    {
+      "id": "a1-u9-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Grammar Check",
+      "titleMm": "စစ်ဆေးချက် (၂) — သဒ္ဒါ",
+      "mode": "wordbank",
+      "promptEn": "Choose the correct verb form after 'loves'.",
+      "promptMm": "'loves' နောက်မှာ မှန်ကန်တဲ့ ကြိယာပုံစံကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["She loves ", " chocolate cakes on Sundays."],
+      "correctAnswers": ["baking"],
+      "wordBank": ["baking", "bake", "baked"],
+      "hintMm": "'loves' နောက်မှာ Verb-ing ပုံစံ လိုက်ရပါတယ်။",
+      "feedbackEn": "Spot on! After 'love / loves', use the '-ing' form: 'loves baking'.",
+      "feedbackMm": "မှန်ပါတယ်! 'loves' နောက်မှာ '-ing' ပုံစံဖြစ်တဲ့ 'baking' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u9-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Q3: Listening Check",
+      "titleMm": "စစ်ဆေးချက် (၃) — နားထောင်မှု",
+      "promptEn": "Listen to the audio. What does the speaker like doing in the evening?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ စကားပြောသူက ညနေပိုင်းမှာ ဘာလုပ်ရတာ ကြိုက်သလဲ?",
+      "audioText": "After work, I like listening to acoustic music and playing the guitar in the evening.",
+      "options": [
+        { "id": "a", "textEn": "Playing football at the park", "textMm": "ပန်းခြံမှာ ဘောလုံးကန်တာ" },
+        { "id": "b", "textEn": "Listening to music and playing the guitar", "textMm": "သီချင်းနားထောင်တာနဲ့ ဂစ်တာတီးတာ" },
+        { "id": "c", "textEn": "Cooking breakfast", "textMm": "မနက်စာချက်တာ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Great listening! They like listening to acoustic music and playing the guitar.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းတယ်! သူတို့က သီချင်းနားထောင်တာနဲ့ ဂစ်တာတီးရတာ ကြိုက်တာပါ။"
+    },
+    {
+      "id": "a1-u9-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: True or False",
+      "titleMm": "စစ်ဆေးချက် (၄) — မှန်/မှား",
+      "promptEn": "Listen carefully and decide if the statement is True or False.",
+      "promptMm": "သေချာနားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "My sister doesn't like watching scary movies. She prefers reading funny books.",
+      "statementEn": "The speaker's sister loves watching scary movies.",
+      "statementMm": "စကားပြောသူရဲ့ ညီမက သရဲကားကြည့်ရတာ အရမ်းကြိုက်တယ်။",
+      "excerptEn": "My sister doesn't like watching scary movies. She prefers reading funny books.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—she doesn't like scary movies; she prefers reading funny books.",
+      "feedbackMm": "မှန်ပါတယ်! သူမက သရဲကားကြည့်ရတာ မကြိုက်ဘဲ ဟာသစာအုပ်တွေ ဖတ်ရတာ ပိုကြိုက်တာပါ။"
+    },
+    {
+      "id": "a1-u9-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Q5: Word Order",
+      "titleMm": "စစ်ဆေးချက် (၅) — ဝါကျစီခြင်း",
+      "promptEn": "Put the words in the correct English SVO order.",
+      "promptMm": "အင်္ဂလိပ် SVO ဝါကျအစီအစဉ်မှန်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ကျွန်တော် အားလပ်ချိန်မှာ ပုံဆွဲရတာ ကြိုက်တယ်။",
+      "scrambledWords": ["in my free time.", "drawing", "I", "like"],
+      "correctOrder": ["I", "like", "drawing", "in my free time."],
+      "feedbackEn": "Perfect! 'I' + 'like' + 'drawing' + 'in my free time.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! 'I' + 'like' + 'drawing' + 'in my free time.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u9-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Q6: Vocabulary Match",
+      "titleMm": "စစ်ဆေးချက် (၆) — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each English word or phrase to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "hobby", "rightText": "ဝါသနာ", "audioText": "hobby" },
+        { "id": "p2", "leftText": "weekend", "rightText": "စနေ၊ တနင်္ဂနွေ ပိတ်ရက်", "audioText": "weekend" },
+        { "id": "p3", "leftText": "relax", "rightText": "အနားယူသည်", "audioText": "relax" },
+        { "id": "p4", "leftText": "photography", "rightText": "ဓာတ်ပုံရိုက်ခြင်း", "audioText": "photography" },
+        { "id": "p5", "leftText": "cook", "rightText": "ချက်ပြုတ်သည်", "audioText": "cook" }
+      ],
+      "feedbackEn": "Awesome! You matched all 5 hobby and free-time words.",
+      "feedbackMm": "တော်လိုက်တာ! ဝါသနာနဲ့ အားလပ်ချိန် ဝေါဟာရ ၅ လုံးစလုံးကို မှန်အောင်တွဲနိုင်ခဲ့တယ်။"
+    },
+    {
+      "id": "a1-u9-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Q7: Asking Questions",
+      "titleMm": "စစ်ဆေးချက် (၇) — မေးခွန်းမေးခြင်း",
+      "promptEn": "Which question correctly asks about someone's free time?",
+      "promptMm": "အားလပ်ချိန်မှာ ဘာလုပ်လဲလို့ မေးတဲ့ အမှန်ကန်ဆုံးမေးခွန်းကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "What do you do in your free time?", "textMm": "အားလပ်ချိန်မှာ ဘာလုပ်ဖြစ်လဲ?" },
+        { "id": "b", "textEn": "Where are you hobby?", "textMm": "မင်းဝါသနာ ဘယ်မှာလဲ?" },
+        { "id": "c", "textEn": "Do you free time like?", "textMm": "သဒ္ဒါမမှန်ပါ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'What do you do in your free time?' is natural everyday English.",
+      "feedbackMm": "မှန်ပါတယ်! 'What do you do in your free time?' က နေ့စဉ်သုံး အသဘာဝအကျဆုံး မေးခွန်းပါ။"
+    },
+    {
+      "id": "a1-u9-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Q8: Subject-Verb Agreement",
+      "titleMm": "စစ်ဆေးချက် (၈) — ကတ္တားနှင့် ကြိယာညီညွတ်မှု",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence about Kyaw Kyaw (he).",
+      "promptMm": "ကျော်ကျော် (he) အကြောင်း ဝါကျမှန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["Kyaw Kyaw ", " playing football every Saturday."],
+      "correctAnswers": ["loves"],
+      "wordBank": ["loves", "love", "loving"],
+      "hintMm": "Kyaw Kyaw က တစ်ဦးတည်း (he) ဖြစ်ပါတယ်။",
+      "feedbackEn": "Correct! Use 'loves' with singular third-person subjects like 'Kyaw Kyaw'.",
+      "feedbackMm": "မှန်ပါတယ်! Kyaw Kyaw (တစ်ဦးတည်း) နဲ့တွဲတဲ့အခါ '-s' ပါတဲ့ 'loves' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u9-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Q9: Mini Writing Challenge",
+      "titleMm": "စစ်ဆေးချက် (၉) — စာတိုရေးသားခြင်း",
+      "promptEn": "Write 1–2 sentences about a hobby you like doing on the weekend. Use 'like' or 'love' and '-ing'.",
+      "promptMm": "ပိတ်ရက်မှာ လုပ်ရတာကြိုက်တဲ့ ဝါသနာတစ်ခုအကြောင်း 'like' သို့မဟုတ် 'love' နဲ့ '-ing' သုံးပြီး ဝါကျ ၁–၂ ကြောင်း ရေးပါ။",
+      "minWords": 8,
+      "placeholderEn": "I like listening to music on the weekend. I also love reading books.",
+      "requiredKeywords": ["like", "ing"],
+      "selfCheckItems": [
+        { "en": "I used 'like / love + Verb-ing'.", "mm": "'like / love + Verb-ing' ကို မှန်ကန်စွာ သုံးထားတယ်။" },
+        { "en": "I wrote a complete English SVO sentence.", "mm": "အင်္ဂလိပ် SVO ဝါကျအပြည့်အစုံ ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "I like listening to music on the weekend. I also love playing football with my friends.",
+      "modelAnswerMm": "ပိတ်ရက်မှာ သီချင်းနားထောင်ရတာ ကြိုက်တယ်။ သူငယ်ချင်းတွေနဲ့ ဘောလုံးကန်ရတာလည်း အရမ်းကြိုက်တယ်။",
+      "feedbackEn": "Congratulations on finishing the Unit 9 Boss Quiz!",
+      "feedbackMm": "အခန်း (၉) Boss Quiz ပြီးဆုံးသွားတဲ့အတွက် ဂုဏ်ယူပါတယ်!"
+    }
+  ]
+}

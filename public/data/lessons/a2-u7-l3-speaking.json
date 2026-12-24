@@ -1,0 +1,153 @@
+{
+  "lessonId": "a2-u7-l3",
+  "unitId": "a2-u7",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Making Plans & Arrangements: Speaking & Shadowing",
+  "titleMm": "အစီအစဉ်ဆွဲခြင်းနှင့် ချိန်းဆိုမှုများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u7-l4",
+  "slides": [
+    {
+      "id": "a2-u7-l3-s1",
+      "type": "intro",
+      "titleEn": "Confirm Plans Smoothly",
+      "titleMm": "အစီအစဉ်များကို ချောချောမွေ့မွေ့ အတည်ပြုပြောဆိုခြင်း",
+      "scenarioEn": "Whether you're inviting a friend for coffee or rescheduling a team call, clear time/place stress and natural contractions ('We're', 'I'll', 'won't') make you sound fluent.",
+      "scenarioMm": "သူငယ်ချင်းကို ကော်ဖီသောက်ဖို့ ချိန်းတာဖြစ်ဖြစ်၊ အလုပ်ဖုန်းခေါ်ဆိုမှု ရွှေ့ဆိုင်းတာဖြစ်ဖြစ် အချိန်နေရာကို ဖိပြောပြီး 'We're / I'll / won't' အတိုကောက်တွေနဲ့ ပြောရင် ပိုသွက်လက်ပါတယ်။",
+      "goalEn": "Practice arrangement stress, shadow two natural sentences, and complete two planning roleplays.",
+      "goalMm": "ချိန်းဆိုဝါကျရဲ့ အသံအဖိအဖော့ကို လေ့ကျင့်ပြီး အသံတု ၂ ခုနဲ့ roleplay ၂ ခုကို လက်တွေ့ပြောကြည့်ပါမယ်။"
+    },
+    {
+      "id": "a2-u7-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံအဖိအဖော့ ပုံစံ",
+      "targetPhrase": "We're meeting at six at the tea shop.",
+      "syllables": [
+        { "text": "We're", "stressed": false },
+        { "text": "MEET-", "stressed": true },
+        { "text": "ing", "stressed": false },
+        { "text": "at", "stressed": false },
+        { "text": "SIX", "stressed": true },
+        { "text": "at", "stressed": false },
+        { "text": "the", "stressed": false },
+        { "text": "TEA", "stressed": true },
+        { "text": "shop.", "stressed": false }
+      ],
+      "mmPhonetic": "ဝီးယား မီး-တင်း အက် ဆစ်ခ်စ် အက် သ တီး ရှော့ပ်",
+      "meaningMm": "ကျွန်တော်တို့ ၆ နာရီ လက်ဖက်ရည်ဆိုင်မှာ ဆုံကြမယ်။",
+      "usageTipMm": "အဓိကအချက် ၃ ခုဖြစ်တဲ့ MEET, SIX, TEA ကို ပိုဖိပြီး ပြောပေးရင် နားထောင်သူက အချိန်နဲ့နေရာကို တန်းမှတ်မိပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Offering to Help",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — ကူညီရန် ကမ်းလှမ်းခြင်း",
+      "promptEn": "Listen to the friendly rhythm of 'I'll' and repeat clearly.",
+      "promptMm": "'I'll' ရဲ့ ဖော်ရွေတဲ့ အသံစည်းချက်ကို နားထောင်ပြီး လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Don't worry, I'll confirm the venue and send you the map link tonight.",
+      "mmPhonetic": "ဒုန့်တ် ဝါ-ရီ၊ အိုင်းလ် ကန်-ဖမ်း သ ဗန်-ညူး အန် ဆင့်ဒ် ယူ သ မက်ပ် လင့်ခ် တူ-နိုက်တ်",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u7-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Postponing Politely",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — ယဉ်ကျေးစွာ ရက်ရွှေ့ဆိုင်းခြင်း",
+      "promptEn": "Practice asking to move a meeting to another time politely.",
+      "promptMm": "ချိန်းထားတာကို တခြားအချိန်ပြောင်းဖို့ ယဉ်ကျေးစွာ မေးတဲ့ဝါကျကို လိုက်ပြောပါ။",
+      "targetText": "Could we postpone our meeting to Thursday? I'm available after three.",
+      "mmPhonetic": "ကုဒ် ဝီ ပို့စ်တ်-ပုန်း အောင်-ဝါ မီး-တင်း တူ သားစ်-ဒေး? အိုင်းမ် အ-ဗေး-လ-ဘယ်လ် အက်ဖ်-တာ သရီး",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u7-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Arranging a Weekend Meetup",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — စနေတနင်္ဂနွေ တွေ့ဆုံရန် ချိန်းဆိုခြင်း",
+      "partnerName": "Ei Mon",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hey! Are you available on Sunday afternoon? We're meeting at the park at 4 PM.",
+      "partnerLineMm": "ဟေး! တနင်္ဂနွေနေ့လယ် အားလား။ ညနေ ၄ နာရီ ပန်းခြံမှာ ဆုံကြမလို့။",
+      "userPromptEn": "Yes, I'm available! I'll bring some cold drinks and snacks for everyone.",
+      "userPromptMm": "အားတယ်! အားလုံးအတွက် အအေးနဲ့ မုန့်တချို့ ငါဝယ်လာပေးမယ်။",
+      "expectedKeywords": ["available", "bring", "snacks"]
+    },
+    {
+      "id": "a2-u7-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Confirming a Work Call",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — အလုပ်ဖုန်းခေါ်ဆိုမှု အတည်ပြုခြင်း",
+      "partnerName": "Ko Min",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Can you still join our client call tomorrow at 10 AM?",
+      "partnerLineMm": "မနက်ဖြန် မနက် ၁၀ နာရီ ဖောက်သည်နဲ့ ဖုန်းခေါ်မယ့်အစည်းအဝေး တက်နိုင်သေးလား။",
+      "userPromptEn": "Yes, I'm going to prepare the slides tonight, and I promise I won't be late.",
+      "userPromptMm": "ဟုတ်ကဲ့၊ ဒီည ဆလိုက်တွေ ပြင်ဆင်ထားပါမယ်၊ နောက်မကျစေရဘူးလို့ ကတိပေးပါတယ်။",
+      "expectedKeywords": ["going to", "promise", "won't"]
+    },
+    {
+      "id": "a2-u7-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Asking About Free Time",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၁ — အားလပ်ချိန် မေးမြန်းခြင်း",
+      "promptEn": "Which is the most natural way to ask if a colleague has free time on Wednesday?",
+      "promptMm": "အလုပ်ဖော်တစ်ယောက်ကို ဗုဒ္ဓဟူးနေ့ အားလားလို့ မေးဖို့ အသဘာဝအကျဆုံး ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "Are you available on Wednesday afternoon?", "textMm": "ဗုဒ္ဓဟူးနေ့နေ့လယ် အားပါသလား။" },
+        { "id": "b", "textEn": "Do you available on Wednesday afternoon?", "textMm": "သဒ္ဒါမှား (available က adjective မို့ Are သုံး)" },
+        { "id": "c", "textEn": "Will you available on Wednesday?", "textMm": "သဒ္ဒါမှား ('be' ပျောက်နေ)" },
+        { "id": "d", "textEn": "Are you postpone Wednesday?", "textMm": "အဓိပ္ပာယ်မှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'available' is an adjective, so always pair it with 'be' ('Are you available?').",
+      "feedbackMm": "မှန်ပါတယ်! 'available' က နာမဝိသေသနမို့ 'Are you available?' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l3-s8",
+      "type": "word_order",
+      "titleEn": "Speaking Check 2: Fixed Arrangement",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၂ — ချိန်းပြီးသားအစီအစဉ်",
+      "promptEn": "Put the words in order to say you are having dinner with your team tomorrow.",
+      "promptMm": "မနက်ဖြန် အဖွဲ့သားတွေနဲ့ ညစာစားဖို့ ချိန်းထားတယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "မနက်ဖြန် ကျွန်တော်တို့ အဖွဲ့သားတွေနဲ့ ညစာစားကြမယ်။",
+      "scrambledWords": ["team", "dinner", "We're", "our", "having", "with", "tomorrow."],
+      "correctOrder": ["We're", "having", "dinner", "with", "our", "team", "tomorrow."],
+      "feedbackEn": "Clean and natural! Present Continuous ('We're having') works smoothly for arranged events.",
+      "feedbackMm": "သဘာဝကျပြီး အရမ်းမှန်ပါတယ်! ချိန်းပြီးသားပွဲတွေအတွက် 'We're having' ကို သုံးပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l3-s9",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 3: Match Situation to Future Form",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၃ — အခြေအနေနှင့် ဝါကျ တွဲပါ",
+      "promptEn": "Match each real-life situation to the best English reply.",
+      "promptMm": "အခြေအနေတစ်ခုချင်းစီကို အသင့်တော်ဆုံး အင်္ဂလိပ်အဖြေနဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "Instant offer to help", "rightText": "I'll carry that bag for you!" },
+        { "id": "p2", "leftText": "Promise to a friend", "rightText": "I won't forget your birthday." },
+        { "id": "p3", "leftText": "Fixed meetup time", "rightText": "We're meeting at 6:30 PM." },
+        { "id": "p4", "leftText": "Personal plan for next month", "rightText": "I'm going to join a gym." }
+      ],
+      "feedbackEn": "4/4! You can now pick the exact right future form for every situation.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! အခြေအနေတိုင်းအတွက် မှန်ကန်တဲ့ အနာဂတ်ပုံစံကို ရွေးတတ်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u7-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "We're MEET-ing at SIX at the TEA shop.", "mm": "အချိန်နဲ့နေရာကို ဖိပြောပါ။" },
+        { "en": "Are you available on Friday afternoon?", "mm": "သောကြာနေ့နေ့လယ် အားလား။" },
+        { "en": "Could we postpone our meeting to Thursday?", "mm": "အစည်းအဝေးကို ကြာသပတေးနေ့ ရွှေ့လို့ရမလား။" },
+        { "en": "I'll confirm the venue tonight.", "mm": "ဒီည တွေ့မယ့်နေရာ အတည်ပြုလိုက်မယ်။" }
+      ],
+      "closingNoteEn": "Great speaking! Next in Lesson 4, read a real group chat organizing a Saturday study meetup.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! သင်ခန်းစာ ၄ မှာ စနေနေ့စာလေ့လာဖို့ ချိန်းနေတဲ့ group chat တစ်ခုကို ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

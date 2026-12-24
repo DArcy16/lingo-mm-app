@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u9-l2",
+  "unitId": "b1-u9",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Weekend Pop-Up Debrief",
+  "titleMm": "စနေ၊ တနင်္ဂနွေ Pop-Up ဆိုင်ခန်း ပြန်လည်သုံးသပ်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u9-l3",
+  "slides": [
+    {
+      "id": "b1-u9-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to a Team Retrospective",
+      "titleMm": "အဖွဲ့လိုက် ပြန်လည်သုံးသပ်ဆွေးနွေးမှုကို နားထောင်ခြင်း",
+      "scenarioEn": "Nandar, Kyaw Zin, and Phyu Sin just finished a weekend pop-up booth at Junction City. Sales were strong, but they ran out of stock early and had long checkout queues.",
+      "scenarioMm": "နန္ဒာ၊ ကျော်ဇင်နဲ့ ဖြူစင်တို့ Junction City မှာ စနေ၊ တနင်္ဂနွေ pop-up ဆိုင်ခန်းဖွင့်ပြီး ပြန်သုံးသပ်နေကြပါတယ်။ အရောင်းကောင်းခဲ့ပေမဲ့ ပစ္စည်းစောကုန်သွားပြီး ငွေရှင်းတန်းရှည်ခဲ့တဲ့အကြောင်း ဆွေးနွေးနေကြပါတယ်။",
+      "goalEn": "Catch natural spoken contractions ('would've', 'should've', 'hadn't') at 1.0x B1 speed.",
+      "goalMm": "ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် ပြောသော 'would've', 'should've', 'hadn't' စတဲ့ အတိုကောက်အသံတွေကို ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "b1-u9-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: What Would They Change?",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ဘာတွေ ပြောင်းလဲလုပ်ချင်ကြသလဲ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for what sold out early, what slowed down checkout, and what they'll do next time.",
+      "contextHintMm": "ဘယ်ပစ္စည်း စောကုန်သွားလဲ၊ ငွေရှင်းတာ ဘာကြောင့် နှေးသွားလဲနဲ့ နောက်တစ်ခါ ဘာလုပ်မလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "Overall, our weekend pop-up was a hit! Still, in hindsight, we should have brought twice as many iced matcha bottles.",
+          "mm": "ခြုံပြောရရင် စနေ၊ တနင်္ဂနွေ pop-up ဆိုင်ခန်း အရမ်းအောင်မြင်ခဲ့တယ်။ ဒါပေမဲ့ ပြန်တွေးကြည့်တော့ iced matcha ပုလင်းတွေကို နှစ်ဆပိုယူလာသင့်ခဲ့တယ်။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "Totally. If we had packed an extra cooler, we would have sold another eighty bottles on Sunday afternoon.",
+          "mm": "ဟုတ်တယ်။ ရေခဲပုံးအပိုတစ်ပုံးသာ ထည့်လာခဲ့ရင် တနင်္ဂနွေနေ့လယ်မှာ နောက်ထပ် ပုလင်း ၈၀ လောက် ထပ်ရောင်းရခဲ့မှာ။"
+        },
+        {
+          "speaker": "Phyu Sin",
+          "gender": "female",
+          "en": "And we shouldn't have used only one QR code stand. The checkout line wouldn't have backed up if customers had been able to scan at both ends of the table.",
+          "mm": "ပြီးတော့ QR code တိုင် တစ်ခုတည်း မသုံးခဲ့သင့်ဘူး။ စားပွဲနှစ်ဖက်စလုံးမှာ ဖောက်သည်တွေ scan ဖတ်လို့ရခဲ့ရင် ငွေရှင်းတန်း အဲဒီလောက် မပိတ်ခဲ့ဘူး။"
+        },
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "True! If we hadn't rushed the setup on Friday night, we would have noticed that right away.",
+          "mm": "မှန်တယ်။ သောကြာနေ့ညက ဆိုင်ခင်းတာ အလျင်စလို မလုပ်ခဲ့ရင် အဲဒါကို ချက်ချင်းသတိထားမိခဲ့မှာ။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "At least we learned great lessons before next month's festival—we'll print three QR stands this time.",
+          "mm": "အနည်းဆုံးတော့ နောက်လပွဲတော်မတိုင်ခင် သင်ခန်းစာကောင်းတွေ ရလိုက်တာပေါ့ — ဒီတစ်ခါ QR တိုင် သုံးခု ထုတ်ထားမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u9-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Track the Past Hypotheticals",
+      "titleMm": "စာသားနှင့်တွဲ၍ နားထောင်ခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Follow how 'should have', 'would have', and 'wouldn't have' blend smoothly in spoken English.",
+      "contextHintMm": "'should have', 'would have', 'wouldn't have' တို့က ပြောစကားမှာ ဘယ်လိုချောမွေ့စွာ ပေါင်းစပ်ထွက်သွားလဲ လိုက်ကြည့်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "Overall, our weekend pop-up was a hit! Still, in hindsight, we should have brought twice as many iced matcha bottles.",
+          "mm": "ခြုံပြောရရင် စနေ၊ တနင်္ဂနွေ pop-up ဆိုင်ခန်း အရမ်းအောင်မြင်ခဲ့တယ်။ ဒါပေမဲ့ ပြန်တွေးကြည့်တော့ iced matcha ပုလင်းတွေကို နှစ်ဆပိုယူလာသင့်ခဲ့တယ်။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "Totally. If we had packed an extra cooler, we would have sold another eighty bottles on Sunday afternoon.",
+          "mm": "ဟုတ်တယ်။ ရေခဲပုံးအပိုတစ်ပုံးသာ ထည့်လာခဲ့ရင် တနင်္ဂနွေနေ့လယ်မှာ နောက်ထပ် ပုလင်း ၈၀ လောက် ထပ်ရောင်းရခဲ့မှာ။"
+        },
+        {
+          "speaker": "Phyu Sin",
+          "gender": "female",
+          "en": "And we shouldn't have used only one QR code stand. The checkout line wouldn't have backed up if customers had been able to scan at both ends of the table.",
+          "mm": "ပြီးတော့ QR code တိုင် တစ်ခုတည်း မသုံးခဲ့သင့်ဘူး။ စားပွဲနှစ်ဖက်စလုံးမှာ ဖောက်သည်တွေ scan ဖတ်လို့ရခဲ့ရင် ငွေရှင်းတန်း အဲဒီလောက် မပိတ်ခဲ့ဘူး။"
+        },
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "True! If we hadn't rushed the setup on Friday night, we would have noticed that right away.",
+          "mm": "မှန်တယ်။ သောကြာနေ့ညက ဆိုင်ခင်းတာ အလျင်စလို မလုပ်ခဲ့ရင် အဲဒါကို ချက်ချင်းသတိထားမိခဲ့မှာ။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "At least we learned great lessons before next month's festival—we'll print three QR stands this time.",
+          "mm": "အနည်းဆုံးတော့ နောက်လပွဲတော်မတိုင်ခင် သင်ခန်းစာကောင်းတွေ ရလိုက်တာပေါ့ — ဒီတစ်ခါ QR တိုင် သုံးခု ထုတ်ထားမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u9-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: 'would've' & 'should've'",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်မှတ်ချက် — 'would've' နှင့် 'should've'",
+      "focusSound": "would have /ˈwʊdəv/ • should have /ˈʃʊdəv/ • wouldn't have /ˈwʊdntəv/",
+      "tipEn": "In conversation, 'would have' and 'should have' almost always sound like 'would-əv' and 'should-əv'—never write 'would of' or 'should of'! Also listen carefully for 'n't' in 'wouldn't have' (/ˈwʊdntəv/) because it flips the entire meaning.",
+      "tipMm": "စကားပြောတဲ့အခါ 'would have' နဲ့ 'should have' ကို 'ဝုဒ်ဒဗ်'၊ 'ရှုဒ်ဒဗ်' လို့ ဆက်ထွက်ကြပါတယ် (စာရေးရင်တော့ 'would of' လို့ ဘယ်တော့မှ မရေးရပါ)။ 'wouldn't have' (/ˈwʊdntəv/) ထဲက 'n't' သံကိုလည်း အဓိပ္ပာယ်ပြောင်းသွားစေတာမို့ သေချာဖမ်းနားထောင်ပါ။",
+      "examples": [
+        {
+          "text": "we would have sold another eighty bottles",
+          "mmPhonetic": "ဝီ ဝုဒ်ဒဗ် ဆိုးလ် အနားသား အိတ်တီ ဘော့တယ်လ်စ်",
+          "noteMm": "'would have' ကို ဝုဒ်ဒဗ် လို့ တစ်ဆက်တည်း ကြားရပါမယ်"
+        },
+        {
+          "text": "The line wouldn't have backed up.",
+          "mmPhonetic": "သ လိုင်း ဝုဒ်ဒန့်တဗ် ဘက်ခ်တ် အပ်",
+          "noteMm": "အငြင်းသံ 'n't' ကို ဂရုစိုက်ဖမ်းပါ"
+        }
+      ]
+    },
+    {
+      "id": "b1-u9-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Checkout Queue",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် — ငွေရှင်းတန်း",
+      "promptEn": "According to Phyu Sin, what would have prevented the long checkout line?",
+      "promptMm": "ဖြူစင်ရဲ့အဆိုအရ ငွေရှင်းတန်းရှည်တာကို ဘာက ကာကွယ်နိုင်ခဲ့မလဲ။",
+      "audioText": "And we shouldn't have used only one QR code stand. The checkout line wouldn't have backed up if customers had been able to scan at both ends of the table.",
+      "options": [
+        { "id": "a", "textEn": "Accepting cash only" },
+        { "id": "b", "textEn": "Having QR code stands at both ends of the table" },
+        { "id": "c", "textEn": "Closing the booth earlier on Sunday" },
+        { "id": "d", "textEn": "Lowering the price of iced matcha" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Having QR stands at both ends would have kept the queue moving.",
+      "feedbackMm": "မှန်ပါတယ်။ စားပွဲနှစ်ဖက်စလုံးမှာ QR code တိုင်ထားနိုင်ခဲ့ရင် ငွေရှင်းတန်း မပိတ်ခဲ့ဘူးလို့ ပြောထားပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Extra Cooler",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ရေခဲပုံးအပို",
+      "promptEn": "Listen to Kyaw Zin and decide if the statement is true or false.",
+      "promptMm": "ကျော်ဇင်ရဲ့ စကားကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "If we had packed an extra cooler, we would have sold another eighty bottles on Sunday afternoon.",
+      "statementEn": "The team actually brought an extra cooler and sold 80 extra bottles on Sunday afternoon.",
+      "statementMm": "အဖွဲ့က တကယ်တမ်း ရေခဲပုံးအပို ယူလာခဲ့ပြီး တနင်္ဂနွေနေ့လယ်မှာ ပုလင်း ၈၀ ပိုရောင်းခဲ့ရသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Third Conditional ('If we had packed...') means they did NOT bring the extra cooler.",
+      "feedbackMm": "မှားပါတယ်။ Third Conditional ('If we had packed...') ဆိုတာ တကယ်တမ်း ရေခဲပုံးအပို မယူလာခဲ့မိဘူးလို့ ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listen & Type the Missing Words",
+      "titleMm": "နားထောင်ပြီး လွတ်နေသော စကားလုံးများ ရိုက်ထည့်ပါ",
+      "promptEn": "Listen carefully and type the two missing words (modal + have).",
+      "promptMm": "သေချာနားထောင်ပြီး လွတ်နေသော စကားလုံးနှစ်လုံး (modal + have) ရိုက်ထည့်ပါ။",
+      "audioText": "If we hadn't rushed the setup on Friday night, we would have noticed that right away.",
+      "mode": "type",
+      "sentenceParts": [
+        "If we hadn't rushed the setup on Friday night, we ",
+        " noticed that right away."
+      ],
+      "correctAnswers": ["would have"],
+      "hintMm": "Third Conditional ရလဒ်ပိုင်းမှာ သုံးတဲ့ စကားလုံးနှစ်လုံး ('would' + 'have') ပါ။",
+      "feedbackEn": "Great listening! Even when 'would have' sounds like 'would-əv', always write 'would have'.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်။ ဝုဒ်ဒဗ် လို့ ကြားရပေမဲ့ 'would have' လို့ မှန်ကန်စွာ ရေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်ခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Third Conditional always refers to something that did NOT happen in the past.",
+          "mm": "Third Conditional ဟာ အတိတ်မှာ တကယ်မဖြစ်ခဲ့တဲ့အရာကို ပြန်တွေးပြောတာ ဖြစ်ပါတယ်။"
+        },
+        {
+          "en": "Catch blended sounds: would've (/ˈwʊdəv/), should've (/ˈʃʊdəv/), wouldn't have (/ˈwʊdntəv/).",
+          "mm": "ပေါင်းစပ်ထွက်သွားတဲ့ would've, should've, wouldn't have သံတွေကို သတိထားဖမ်းပါ။"
+        },
+        {
+          "en": "Notice 'in hindsight' as a natural cue that a past lesson is coming next.",
+          "mm": "'in hindsight' ကို ကြားရင် နောက်က အတိတ်သင်ခန်းစာ လာတော့မယ်ဆိုတာ ကြိုသိနိုင်ပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, you'll practice expressing past lessons smoothly at 1.0x speed.",
+      "closingNoteMm": "ပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ အတိတ်သင်ခန်းစာတွေကို ချောချောမွေ့မွေ့ ပြောဆိုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

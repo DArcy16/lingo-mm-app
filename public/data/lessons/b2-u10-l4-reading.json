@@ -1,0 +1,179 @@
+{
+  "lessonId": "b2-u10-l4",
+  "unitId": "b2-u10",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "The Hidden Cost of 'Agree and Continue'",
+  "titleMm": "'သဘောတူပြီး ဆက်လုပ်မည်' ခလုတ်၏ နောက်ကွယ်မှ တန်ဖိုး",
+  "xpReward": 25,
+  "nextLessonId": "b2-u10-l5",
+  "slides": [
+    {
+      "id": "b2-u10-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Digital Policy Editorial",
+      "titleMm": "ဒစ်ဂျစ်တယ်မူဝါဒ ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read an opinion piece by digital policy analyst Daw Khin Marlar examining how apps collect personal data and why transparent privacy design is becoming a competitive advantage.",
+      "scenarioMm": "အက်ပ်များက ကိုယ်ရေးဒေတာစုဆောင်းပုံနှင့် ပွင့်လင်းမြင်သာသော ကိုယ်ရေးလုံခြုံမှုဒီဇိုင်းက ဘာကြောင့် အားသာချက်ဖြစ်လာသလဲဆိုသည်ကို ဒစ်ဂျစ်တယ်မူဝါဒသုံးသပ်သူ ဒေါ်ခင်မာလာ ရေးသားထားသည့် ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Analyze arguments, infer author intent, and master 6 policy-level vocabulary terms in context.",
+      "goalMm": "ဆောင်းပါး၏ အဓိကအကြောင်းပြချက်များကို ခွဲခြမ်းစိတ်ဖြာပြီး မူဝါဒဆိုင်ရာ ဝေါဟာရ ၆ လုံးကို ဝါကျအတွင်း နားလည်စေရန်။"
+    },
+    {
+      "id": "b2-u10-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "The Hidden Cost of 'Agree and Continue'",
+      "titleMm": "'Agree and Continue' ၏ နောက်ကွယ်မှ တန်ဖိုး",
+      "format": "article",
+      "senderOrAuthor": "Daw Khin Marlar — Digital Policy Analyst",
+      "paragraphs": [
+        "Every day, millions of smartphone users tap 'Agree and Continue' without reading a single line of a privacy policy. Because most terms are written in dense legal jargon, ordinary people rarely realize how extensively their browsing habits, contacts, and location histories are tracked. Critics warn that this routine convenience has quietly normalized commercial surveillance.",
+        "Historically, many free platforms relied on a simple trade-off: they offered useful tools at zero upfront cost and found ways to monetize behavioral data through targeted advertising. While data analytics can improve product recommendations, problems arise when companies collect far more information than a service actually needs—or fail to anonymize records before sharing them with third parties.",
+        "Regulators across more than one jurisdiction are now tightening the rules. Under modern privacy frameworks, companies are prohibited from hiding data-sharing permissions inside lengthy contracts. Instead, platforms must remain transparent about what they collect and provide a one-tap opt-out mechanism that works just as smoothly as signing up.",
+        "Forward-thinking founders no longer view compliance as a bureaucratic burden. When users know that their data is protected by strong encryption and that the company stays accountable after any breach, privacy transforms from a legal obligation into lasting brand loyalty."
+      ],
+      "glossary": [
+        {
+          "word": "surveillance",
+          "mm": "စောင့်ကြည့်ခြေရာခံမှု"
+        },
+        {
+          "word": "monetize",
+          "mm": "ဝင်ငွေရရှိအောင် ပြောင်းလဲအသုံးချသည်"
+        },
+        {
+          "word": "anonymize",
+          "mm": "မည်သူမည်ဝါဖြစ်ကြောင်း ဖျောက်ဖျက်သည်"
+        },
+        {
+          "word": "jurisdiction",
+          "mm": "တရားစီရင်ပိုင်ခွင့်နယ်မြေ / ဥပဒေအာဏာသက်ရောက်ရာဒေသ"
+        },
+        {
+          "word": "transparent",
+          "mm": "ပွင့်လင်းမြင်သာသော"
+        },
+        {
+          "word": "opt-out",
+          "mm": "ပါဝင်မှုမှ ငြင်းပယ်နုတ်ထွက်ခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l4-s3",
+      "type": "mcq",
+      "titleEn": "Main Idea Check",
+      "titleMm": "အဓိကအကြောင်းအရာ စစ်ဆေးခြင်း",
+      "promptEn": "What is the author's central argument in the final paragraph?",
+      "promptMm": "နောက်ဆုံးစာပိုဒ်တွင် စာရေးသူ၏ အဓိကဆိုလိုရင်းမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Privacy laws are too expensive for startups to follow.",
+          "textMm": "ကိုယ်ရေးလုံခြုံမှုဥပဒေများသည် စတားအပ်များအတွက် ကုန်ကျစရိတ်များလွန်းသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Strong privacy practices can build long-term customer loyalty rather than just being a legal chore.",
+          "textMm": "ခိုင်မာသော ကိုယ်ရေးလုံခြုံမှုကျင့်စဉ်သည် ဥပဒေဝန်ထုပ်ဝန်ပိုးသက်သက်မဟုတ်ဘဲ ရေရှည်ဖောက်သည်သစ္စာရှိမှုကို တည်ဆောက်ပေးနိုင်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Users should stop using free smartphone apps completely.",
+          "textMm": "အသုံးပြုသူများသည် အခမဲ့အက်ပ်များကို လုံးဝရပ်တန့်သင့်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Targeted advertising should be banned in every country.",
+          "textMm": "ပစ်မှတ်ထားကြော်ငြာများကို နိုင်ငံတိုင်းတွင် ပိတ်ပင်သင့်သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Daw Khin Marlar concludes that strong encryption and accountability turn privacy into lasting brand loyalty.",
+      "feedbackMm": "မှန်ပါတယ်။ ဒေါ်ခင်မာလာက ခိုင်မာသော ကုဒ်ဝှက်ကာကွယ်မှုနှင့် တာဝန်ခံမှုရှိခြင်းက ရေရှည်ယုံကြည်မှုနှင့် ဖောက်သည်သစ္စာရှိမှုကို ဖန်တီးပေးသည်ဟု နိဂုံးချုပ်ထားသည်။"
+    },
+    {
+      "id": "b2-u10-l4-s4",
+      "type": "true_false",
+      "titleEn": "Detail Verification",
+      "titleMm": "အသေးစိတ်အချက်အလက် စစ်ဆေးခြင်း",
+      "promptEn": "Check the excerpt and decide if the statement below is True or False.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "excerptEn": "Under modern privacy frameworks, companies are prohibited from hiding data-sharing permissions inside lengthy contracts. Instead, platforms must remain transparent about what they collect and provide a one-tap opt-out mechanism.",
+      "statementEn": "Modern privacy rules allow companies to bury data-sharing permissions inside long contracts as long as they offer an opt-out.",
+      "statementMm": "ခေတ်မီကိုယ်ရေးလုံခြုံမှုစည်းမျဉ်းများအရ နုတ်ထွက်ခွင့်ပေးထားသရွေ့ ရှည်လျားသောစာချုပ်များထဲတွင် ဒေတာမျှဝေခွင့်ကို ဝှက်ထားခွင့်ရှိသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The passage explicitly states companies are prohibited from hiding data-sharing permissions inside lengthy contracts.",
+      "feedbackMm": "မှားပါတယ်။ ရှည်လျားသောစာချုပ်များထဲတွင် ဒေတာမျှဝေခွင့်ကို ဝှက်ထားခြင်းအား တားမြစ်ထားကြောင်း အတိအလင်းဖော်ပြထားသည်။"
+    },
+    {
+      "id": "b2-u10-l4-s5",
+      "type": "mcq",
+      "titleEn": "Vocabulary in Context",
+      "titleMm": "ဝါကျအတွင်း ဝေါဟာရနားလည်မှု",
+      "promptEn": "In paragraph 2, what does 'anonymize records' mean?",
+      "promptMm": "စာပိုဒ် ၂ ပါ 'anonymize records' ဆိုသည်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Delete all user accounts permanently",
+          "textMm": "အသုံးပြုသူအကောင့်အားလုံးကို အပြီးဖျက်ပစ်ခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Remove personal identifiers so individuals cannot be traced",
+          "textMm": "မည်သူမည်ဝါဖြစ်ကြောင်း ခွဲခြားသိရှိနိုင်သည့် အချက်အလက်များကို ဖယ်ရှားခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Sell customer records to advertising partners",
+          "textMm": "ဖောက်သည်မှတ်တမ်းများကို ကြော်ငြာမိတ်ဖက်များထံ ရောင်းချခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Translate privacy policies into plain English",
+          "textMm": "ကိုယ်ရေးလုံခြုံမှုမူဝါဒကို ရိုးရှင်းသောအင်္ဂလိပ်စာသို့ ပြန်ဆိုခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Anonymize' means stripping away names, IDs, or personal clues so a dataset cannot be linked back to a specific person.",
+      "feedbackMm": "မှန်ပါတယ်။ 'anonymize' ဆိုသည်မှာ ဒေတာမှတ်တမ်းကို လူတစ်ဦးချင်းစီနှင့် ပြန်လည်ဆက်စပ်မရအောင် ကိုယ်ရေးအမှတ်အသားများ ဖယ်ရှားခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u10-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Summary",
+      "titleMm": "အနှစ်ချုပ်ဝါကျကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type one glossary word from the article to complete the sentence.",
+      "promptMm": "ဆောင်းပါးထဲမှ ဝေါဟာရတစ်လုံးကို ရိုက်ထည့်၍ ဝါကျကို ပြည့်စုံစေပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Many free platforms historically tried to ",
+        " user behavior through targeted ads."
+      ],
+      "correctAnswers": [
+        "monetize"
+      ],
+      "hintMm": "ဝင်ငွေရရှိအောင် ပြောင်းလဲအသုံးချသည် (m... ဖြင့်စသည်)",
+      "feedbackEn": "Well done! 'Monetize' describes turning a resource, service, or dataset into revenue.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'monetize' ဆိုသည်မှာ ဝန်ဆောင်မှု သို့မဟုတ် ဒေတာကို ဝင်ငွေဖြစ်အောင် ပြောင်းလဲအသုံးချခြင်းကို ဆိုလိုသည်။"
+    },
+    {
+      "id": "b2-u10-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "စာဖတ်သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "surveillance / monetize / anonymize",
+          "mm": "စောင့်ကြည့်ခြေရာခံမှု / ဝင်ငွေအဖြစ်အသုံးချသည် / မည်သူဖြစ်ကြောင်းဖျောက်ဖျက်သည်"
+        },
+        {
+          "en": "jurisdiction / transparent / opt-out",
+          "mm": "တရားစီရင်ပိုင်ခွင့်နယ်မြေ / ပွင့်လင်းမြင်သာသော / နုတ်ထွက်ငြင်းပယ်ခွင့်"
+        }
+      ],
+      "closingNoteEn": "Next, practice drafting a clear, trustworthy Data Privacy & Security Notice in Lesson 5.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ တွင် ရှင်းလင်းပြီး ယုံကြည်စိတ်ချရသော ဒေတာကိုယ်ရေးလုံခြုံမှု အသိပေးစာတစ်စောင် ရေးသားနည်းကို လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

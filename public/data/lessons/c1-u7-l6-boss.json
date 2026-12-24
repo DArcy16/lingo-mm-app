@@ -1,0 +1,248 @@
+{
+  "lessonId": "c1-u7-l6",
+  "unitId": "c1-u7",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 7 Boss Quiz: Climate & Energy Transition",
+  "titleMm": "Unit 7 Boss Quiz - ရာသီဥတုနှင့် စွမ်းအင်အသွင်ကူးပြောင်းမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u8-l1",
+  "slides": [
+    {
+      "id": "c1-u7-l6-s1",
+      "type": "mcq",
+      "titleEn": "Challenge 1: Fronted Participle Accuracy",
+      "titleMm": "စိန်ခေါ်မှု ၁ - Participle ဝါကျတိကျမှု",
+      "promptEn": "Choose the sentence that uses a fronted past-participle clause with a properly matched subject.",
+      "promptMm": "ဝါကျအစ past-participle စကားစုကို ကတ္တားနှင့် မှန်ကန်စွာ ချိတ်ဆက်ထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Left unchecked, regional ministries will suffer from diesel import bills.",
+          "textMm": "မထိန်းချုပ်ဘဲ ထားပါက ဝန်ကြီးဌာနများက... (ကတ္တားမကိုက်ညီပါ)"
+        },
+        {
+          "id": "b",
+          "textEn": "Left unchecked, diesel import bills will continue draining public reserves.",
+          "textMm": "မထိန်းချုပ်ဘဲ ထားပါက ဒီဇယ်တင်သွင်းမှုစရိတ်များသည် အများပြည်သူအရန်ငွေကို ဆက်လက်ကုန်ခန်းစေမည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Faced with monsoon outages, solar panels were repaired rapidly.",
+          "textMm": "မုတ်သုံမီးပြတ်တောက်မှုနှင့် ရင်ဆိုင်ရသဖြင့် ဆိုလာပြားများက... (ကတ္တားမကိုက်ညီပါ)"
+        },
+        {
+          "id": "d",
+          "textEn": "Faced with carbon pricing, electricity fell overnight.",
+          "textMm": "ကာဗွန်ဈေးနှုန်းသတ်မှတ်မှုနှင့် ရင်ဆိုင်ရသဖြင့် လျှပ်စစ်က... (ကတ္တားမကိုက်ညီပါ)"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'Diesel import bills' is what would be 'left unchecked', so the modifier attaches cleanly.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ မထိန်းချုပ်ဘဲ ထားမည့်အရာမှာ 'diesel import bills' ဖြစ်သောကြောင့် ဝါကျတည်ဆောက်ပုံ အလွန်မှန်ကန်ပါသည်။"
+    },
+    {
+      "id": "c1-u7-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Challenge 2: Scope & Trade-Off Precision",
+      "titleMm": "စိန်ခေါ်မှု ၂ - အတိုင်းအတာနှင့် အကျိုးအပြစ် တိကျမှု",
+      "promptEn": "Type the two missing words to complete the formal climate-policy sentence.",
+      "promptMm": "တရားဝင် ရာသီဥတုမူဝါဒဝါကျ ပြည့်စုံစေရန် လိုအပ်သော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Carbon pricing remains durable ",
+        " as it does not advance at the ",
+        " of low-income commuters."
+      ],
+      "correctAnswers": [
+        "insofar",
+        "expense"
+      ],
+      "hintMm": "'...အတိုင်းအတာအထိ' (i...) နှင့် '...ကို စတေး၍' (e...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact C1 policy syntax!",
+      "feedbackMm": "C1 မူဝါဒရေးရာ သဒ္ဒါတည်ဆောက်ပုံ အလွန်တိကျပါသည်။"
+    },
+    {
+      "id": "c1-u7-l6-s3",
+      "type": "word_order",
+      "titleEn": "Challenge 3: Build a Viability Statement",
+      "titleMm": "စိန်ခေါ်မှု ၃ - လက်တွေ့ဖြစ်နိုင်ခြေဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Assemble the C1 engineering-policy sentence.",
+      "promptMm": "C1 အင်ဂျင်နီယာမူဝါဒ ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ဘက်ထရီသိုလှောင်မှုက အဆက်မပြတ်မဟုတ်သော ထုတ်လုပ်မှုကို ထိန်းညှိပေးနိုင်သမျှ အတိုင်းအတာအထိသာ ဆိုလာတိုးချဲ့မှုသည် လက်တွေ့အဆင်ပြေသည်။",
+      "scrambledWords": [
+        "is viable",
+        "offsets intermittent output.",
+        "Solar expansion",
+        "insofar as battery storage"
+      ],
+      "correctOrder": [
+        "Solar expansion",
+        "is viable",
+        "insofar as battery storage",
+        "offsets intermittent output."
+      ],
+      "feedbackEn": "Clean, crisp C1 scoping!",
+      "feedbackMm": "သပ်ရပ်ကျစ်လျစ်သော C1 ကန့်သတ်ဖော်ပြချက် ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u7-l6-s4",
+      "type": "true_false",
+      "titleEn": "Challenge 4: Curtailment Concept",
+      "titleMm": "စိန်ခေါ်မှု ၄ - Curtailment အယူအဆ",
+      "promptEn": "Decide whether the energy-grid statement below is True or False.",
+      "promptMm": "အောက်ပါ ဓာတ်အားလိုင်းဆိုင်ရာ ဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "statementEn": "Curtailment occurs when grid operators deliberately reduce or waste surplus renewable power because transmission lines or storage cannot absorb it.",
+      "statementMm": "'Curtailment' ဆိုသည်မှာ ဓာတ်အားလိုင်း သို့မဟုတ် သိုလှောင်မှုစနစ်က မလက်ခံနိုင်သဖြင့် ပိုလျှံနေသော ပြန်လည်ပြည့်ဖြိုးမြဲစွမ်းအင်ကို တမင်လျှော့ချဖြတ်တောက်လိုက်ရခြင်း ဖြစ်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! That is why grid upgrades and battery storage must scale alongside solar farms.",
+      "feedbackMm": "မှန်ပါသည်။ ထို့ကြောင့်ပင် ဆိုလာစက်ရုံများနှင့်အတူ ဓာတ်အားလိုင်းအဆင့်မြှင့်တင်မှုနှင့် ဘက်ထရီသိုလှောင်မှုတို့ကို တစ်ပြိုင်နက် တိုးချဲ့ရခြင်း ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u7-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Challenge 5: Climate-Economics Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၅ - ရာသီဥတုစီးပွားရေး ဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each specialized term with its Myanmar equivalent.",
+      "promptMm": "အထူးပြု ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftEn": "decarbonize",
+          "rightMm": "ကာဗွန်ထုတ်လွှတ်မှု လျှော့ချဖယ်ရှားသည်"
+        },
+        {
+          "id": "b2",
+          "leftEn": "stranded asset",
+          "rightMm": "သက်တမ်းမစေ့မီ တန်ဖိုးဆုံးရှုံးသွားသော ပိုင်ဆိုင်မှု"
+        },
+        {
+          "id": "b3",
+          "leftEn": "mitigation",
+          "rightMm": "ထိခိုက်မှုလျော့ပါးစေရေး ဆောင်ရွက်ချက်"
+        },
+        {
+          "id": "b4",
+          "leftEn": "adaptation",
+          "rightMm": "ရာသီဥတုဒဏ်နှင့် လိုက်လျောညီထွေဖြစ်အောင် တည်ဆောက်ခြင်း"
+        }
+      ],
+      "feedbackEn": "All four climate-policy terms mastered!",
+      "feedbackMm": "ရာသီဥတုမူဝါဒ ဝေါဟာရ ၄ လုံးလုံးကို ကျွမ်းကျင်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u7-l6-s6",
+      "type": "mcq",
+      "titleEn": "Challenge 6: Listening Detail",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှု အသေးစိတ်",
+      "promptEn": "Listen to Ko Sai Lin's proposal and identify what happens if 30% of diesel subsidies are redirected.",
+      "promptMm": "ကိုစိုင်းလင်း၏ အဆိုပြုချက်ကို နားထောင်ပြီး ဒီဇယ်ထောက်ပံ့ကြေး ၃၀% ကို ပြောင်းလဲထည့်ဝင်ပါက မည်သို့ဖြစ်လာမည်ကို ရွေးပါ။",
+      "audioText": "If we redirect just thirty percent of diesel subsidies into village microgrids, rural resilience actually improves.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Rural resilience actually improves through village microgrids.",
+          "textMm": "ကျေးရွာမိုက်ခရိုဂရစ်များမှတစ်ဆင့် ကျေးလက်၏ ကြံ့ကြံ့ခံနိုင်စွမ်း ပိုမိုကောင်းမွန်လာမည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Battery costs double within three years.",
+          "textMm": "ဘက်ထရီကုန်ကျစရိတ်သည် သုံးနှစ်အတွင်း နှစ်ဆတက်သွားမည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "All small workshops lose access to electricity.",
+          "textMm": "အသေးစားအလုပ်ရုံအားလုံး လျှပ်စစ်ပြတ်တောက်သွားမည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Coal baseload plants become mandatory in villages.",
+          "textMm": "ကျေးရွာများတွင် ကျောက်မီးသွေးစက်ရုံများ မဖြစ်မနေ လိုအပ်လာမည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! Redirecting 30% of diesel subsidies into village microgrids boosts rural resilience.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ ဒီဇယ်ထောက်ပံ့ကြေး ၃၀% ကို ကျေးရွာမိုက်ခရိုဂရစ်များထဲ ပြောင်းလဲထည့်ဝင်ခြင်းက ကျေးလက်၏ ကြံ့ကြံ့ခံနိုင်စွမ်းကို မြှင့်တင်ပေးသည်။"
+    },
+    {
+      "id": "c1-u7-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Challenge 7: Complete the Grid Strategy",
+      "titleMm": "စိန်ခေါ်မှု ၇ - ဓာတ်အားလိုင်း မဟာဗျူဟာ ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the two exact words to complete the energy-resilience sentence.",
+      "promptMm": "စွမ်းအင်ကြံ့ကြံ့ခံနိုင်စွမ်း ဝါကျပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Community ",
+        " systems strengthen rural ",
+        " during severe monsoon storms."
+      ],
+      "correctAnswers": [
+        "microgrid",
+        "resilience"
+      ],
+      "hintMm": "'ဒေသန္တရ လျှပ်စစ်ကွန်ရက်ငယ်' (m...) နှင့် 'ကြံ့ကြံ့ခံနိုင်စွမ်း' (r...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Microgrid' and 'resilience' pair naturally in climate-infrastructure writing.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'microgrid' နှင့် 'resilience' သည် ရာသီဥတုအခြေခံအဆောက်အအုံ အရေးအသားများတွင် သဘာဝကျကျ တွဲဖက်အသုံးပြုလေ့ရှိသည်။"
+    },
+    {
+      "id": "c1-u7-l6-s8",
+      "type": "mcq",
+      "titleEn": "Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အသံဖိအား စစ်ဆေးချက်",
+      "promptEn": "Which stress pattern is correct for 'intermittent' and 'resilience'?",
+      "promptMm": "'intermittent' နှင့် 'resilience' တို့အတွက် မှန်ကန်သော အသံဖိအားပုံစံကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "IN-ter-mit-tent  /  RE-sil-ience",
+          "textMm": "ပထမအသံ / ပထမအသံ"
+        },
+        {
+          "id": "b",
+          "textEn": "in-ter-MIT-tent  /  re-SIL-ience",
+          "textMm": "တတိယအသံ / ဒုတိယအသံ"
+        },
+        {
+          "id": "c",
+          "textEn": "in-TER-mit-tent  /  re-sil-IENCE",
+          "textMm": "ဒုတိယအသံ / နောက်ဆုံးအသံ"
+        },
+        {
+          "id": "d",
+          "textEn": "in-ter-mit-TENT  /  re-SIL-ience",
+          "textMm": "နောက်ဆုံးအသံ / ဒုတိယအသံ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! in-ter-MIT-tent (/ˌɪn.təˈmɪt.ənt/) and re-SIL-ience (/rɪˈzɪl.jəns/).",
+      "feedbackMm": "မှန်ကန်ပါသည်။ in-ter-MIT-tent (တတိယအသံဖိ) နှင့် re-SIL-ience (ဒုတိယအသံဖိ) ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u7-l6-s9",
+      "type": "word_order",
+      "titleEn": "Challenge 9: Final Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ - နောက်ဆုံး ပေါင်းစပ်တည်ဆောက်မှု",
+      "promptEn": "Assemble the final C1 climate-policy statement.",
+      "promptMm": "နောက်ဆုံး C1 ရာသီဥတုမူဝါဒ ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "မြင့်တက်နေသော အပူလှိုင်းများနှင့် ရင်ဆိုင်နေရသဖြင့် မြို့တော်များသည် လူမှုရေးမျှတမှုကို မစတေးဘဲ ကာဗွန်လျှော့ချရမည်။",
+      "scrambledWords": [
+        "at the expense of social equity.",
+        "Faced with rising heatwaves,",
+        "must decarbonize",
+        "without acting",
+        "cities"
+      ],
+      "correctOrder": [
+        "Faced with rising heatwaves,",
+        "cities",
+        "must decarbonize",
+        "without acting",
+        "at the expense of social equity."
+      ],
+      "feedbackEn": "Unit 7 Boss Quiz conquered! You can now argue climate policy and energy transitions at full C1 precision.",
+      "feedbackMm": "Unit 7 Boss Quiz ကို အောင်မြင်စွာ ကျော်ဖြတ်နိုင်ခဲ့ပါပြီ။ ရာသီဥတုမူဝါဒနှင့် စွမ်းအင်အသွင်ကူးပြောင်းမှုအကြောင်း C1 အဆင့် တိကျမှုဖြင့် ဆွေးနွေးရေးသားနိုင်ပါပြီ။"
+    }
+  ]
+}

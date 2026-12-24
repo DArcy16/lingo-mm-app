@@ -1,0 +1,149 @@
+{
+  "lessonId": "a2-u11-l5",
+  "unitId": "a2-u11",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Invitations, Requests & Polite Offers: Sentence Writing",
+  "titleMm": "ဖိတ်ခေါ်ခြင်း၊ တောင်းဆိုခြင်းနှင့် ကမ်းလှမ်းခြင်း — အရေးစွမ်းရည် လေ့ကျင့်ခန်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u11-l6",
+  "slides": [
+    {
+      "id": "a2-u11-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Polite Invitations & Requests",
+      "titleMm": "ယဉ်ကျေးသော ဖိတ်ခေါ်စာနှင့် အကူအညီတောင်းစာ ရေးသားခြင်း",
+      "scenarioEn": "In Burmese, polite request endings ('...ပေးလို့ရမလား') come at the very end of the sentence. In English, polite modals ('Could you...', 'Would you like...') come right at the start!",
+      "scenarioMm": "မြန်မာစကားမှာ '...ပေးလို့ရမလား' ဆိုတဲ့ ယဉ်ကျေးတဲ့တောင်းဆိုချက်က ဝါကျအဆုံးမှာ နေပေမဲ့ အင်္ဂလိပ်စာမှာတော့ 'Could you...', 'Would you like...' တွေကို ဝါကျအစဆုံးမှာ တင်ရေးရပါတယ်။",
+      "goalEn": "Build polite questions in English word order and write a short 3-sentence invitation.",
+      "goalMm": "အင်္ဂလိပ်ဝါကျအစီအစဉ်အတိုင်း ယဉ်ကျေးသောမေးခွန်းများ တည်ဆောက်ပြီး စာကြောင်း (၃) ကြောင်းပါ ဖိတ်ခေါ်စာတစ်စောင် ရေးသားမည်။"
+    },
+    {
+      "id": "a2-u11-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English Polite Request Order",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် ယဉ်ကျေးစွာ တောင်းဆိုဝါကျ အစီအစဉ် နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "Put the Polite Modal First",
+      "patternTitleMm": "Could you / Would you like ကို ရှေ့ဆုံးမှာထားပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "မင်း", "role": "subject" },
+        { "label": "Object", "textMm": "စားပွဲတစ်လုံး", "role": "object" },
+        { "label": "Time", "textMm": "ည ၇ နာရီအတွက်", "role": "time" },
+        { "label": "Verb + Polite End", "textMm": "ဘွတ်ကင်လုပ်ပေးလို့ရမလား", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Polite Modal + Subject", "textEn": "Could you", "role": "subject" },
+        { "label": "Verb", "textEn": "book", "role": "verb" },
+        { "label": "Object", "textEn": "a table", "role": "object" },
+        { "label": "Time + Please", "textEn": "for 7 PM, please?", "role": "time" }
+      ],
+      "noteMm": "အင်္ဂလိပ်လို ယဉ်ကျေးစွာတောင်းဆိုရင် 'Could you' ကို ရှေ့ဆုံးထား၊ ပြီးမှ Verb (V1) + Object + Time + 'please?' အစဉ်အတိုင်း ရေးပါ။"
+    },
+    {
+      "id": "a2-u11-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Polite Invitation",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁) — ယဉ်ကျေးစွာ ဖိတ်ခေါ်ခြင်း",
+      "promptEn": "Arrange the tiles to invite a friend to dinner this weekend.",
+      "promptMm": "ဒီစနေတနင်္ဂနွေ ညစာလာစားဖို့ ဖိတ်ခေါ်ဝါကျ တည်ဆောက်ပါ။",
+      "meaningMm": "ဒီစနေတနင်္ဂနွေ ကျွန်တော်တို့နဲ့ ညစာလာစားချင်ပါသလား။",
+      "scrambledWords": ["dinner", "Would", "have", "weekend?", "you", "to", "like", "with", "us", "this"],
+      "correctOrder": ["Would", "you", "like", "to", "have", "dinner", "with", "us", "this", "weekend?"],
+      "feedbackEn": "Clean word order! Notice 'this weekend' stays naturally at the end.",
+      "feedbackMm": "ဝါကျအစီအစဉ် အရမ်းမှန်ပါတယ်။ အချိန်ပြစကားလုံး 'this weekend' ကို ဝါကျအဆုံးမှာ ထားတာ သဘာဝကျပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Polite Offer & Refusal",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂) — ကမ်းလှမ်းခြင်းနှင့် ငြင်းဆိုခြင်း",
+      "promptEn": "Fill in the blanks to complete the polite message.",
+      "promptMm": "ယဉ်ကျေးသော စာသားဖြစ်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I'm ",
+        " I can't come today, but ",
+        " we meet tomorrow morning instead?"
+      ],
+      "correctAnswers": ["afraid", "shall"],
+      "wordBank": ["afraid", "shall", "mind", "would"],
+      "hintMm": "'စိတ်မကောင်းပါဘူး' (afraid) နဲ့ 'အတူတွေ့ကြမလား' (shall we) ကို ရွေးပါ။",
+      "feedbackEn": "Great! Pairing a polite refusal with a new suggestion keeps the conversation friendly.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ငြင်းဆိုချက်နဲ့အတူ နောက်တစ်နေ့ အကြံပြုပေးတာက ဆက်ဆံရေးကို နွေးထွေးစေပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Request",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃) — ကိုယ်တိုင်ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two missing words to make a polite request.",
+      "promptMm": "ယဉ်ကျေးသော အကူအညီတောင်းဝါကျဖြစ်အောင် လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " you ",
+        " me know if you are available on Sunday?"
+      ],
+      "correctAnswers": ["Could", "let"],
+      "hintMm": "ပထမကွက်လပ်မှာ 'Could' နဲ့ ဒုတိယကွက်လပ်မှာ 'let' (အကြောင်းကြားပေးပါ -> let me know) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent! 'Could you let me know if you are available...?' is a must-know phrase for both friends and work.",
+      "feedbackMm": "တော်လိုက်တာ။ 'Could you let me know if you are available...?' က သူငယ်ချင်းတွေကြားမှာရော ရုံးမှာပါ အရမ်းအသုံးဝင်တဲ့ စကားစုပါ။",
+      "srsSeed": {
+        "term": "Could you let me know...?",
+        "meaningMm": "...အကြောင်းကြားပေးလို့ရမလား။",
+        "exampleEn": "Could you let me know if you are available on Sunday?"
+      }
+    },
+    {
+      "id": "a2-u11-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Invite a Friend",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — သူငယ်ချင်းကို ဖိတ်ခေါ်စာရေးပါ",
+      "promptEn": "Write a short 3-sentence message inviting a friend to coffee or dinner. Include: (1) an invitation with 'Would you like to', (2) an offer with 'Shall I' or 'treat', and (3) a polite request with 'Could you'.",
+      "promptMm": "သူငယ်ချင်းကို ကော်ဖီ ဒါမှမဟုတ် ညစာစားဖိတ်တဲ့ စာကြောင်း (၃) ကြောင်းရေးပါ။ (၁) 'Would you like to' နဲ့ ဖိတ်ခေါ်ချက်၊ (၂) 'Shall I' သို့မဟုတ် 'treat' နဲ့ ကမ်းလှမ်းချက်၊ (၃) 'Could you' နဲ့ အကြောင်းပြန်ဖို့ တောင်းဆိုချက် ထည့်ရေးပါ။",
+      "minWords": 15,
+      "placeholderEn": "Hi! Would you like to... Shall I... Could you...",
+      "requiredKeywords": ["Would you like", "Could you"],
+      "selfCheckItems": [
+        {
+          "en": "I used 'Would you like to + V1' to invite my friend.",
+          "mm": "'Would you like to + V1' ကို သုံးပြီး ဖိတ်ခေါ်ထားသည်။"
+        },
+        {
+          "en": "I included a friendly offer ('Shall I...' or 'treat').",
+          "mm": "'Shall I...' သို့မဟုတ် 'treat' ဖြင့် ကမ်းလှမ်းချက်တစ်ခု ထည့်ထားသည်။"
+        },
+        {
+          "en": "I ended with a polite 'Could you...' request.",
+          "mm": "'Could you...' ဖြင့် ယဉ်ကျေးစွာ တောင်းဆိုအဆုံးသတ်ထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Hi Min! Would you like to try the new cafe near Yankin this Saturday? It's my treat, and shall I pick you up at 3 PM? Could you let me know if you are available?",
+      "modelAnswerMm": "ဟိုင်း မင်းရေ၊ ဒီစနေနေ့ ရန်ကင်းနားက ကော်ဖီဆိုင်အသစ်မှာ သွားစမ်းသောက်ကြည့်ချင်လား။ ငါဒကာခံမယ်နော်၊ နေ့လယ် ၃ နာရီမှာ လာကြိုပေးရမလား။ အားမအား အကြောင်းပြန်ပေးလို့ရမလား။",
+      "feedbackEn": "Great work! Compare your message with the model answer and check each item.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ကိုယ်ရေးထားတဲ့စာကို နမူနာအဖြေနဲ့ တိုက်စစ်ပြီး အမှန်ခြစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "a2-u11-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးစွမ်းရည် အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Would you like to + V1 + ...?",
+          "mm": "ယဉ်ကျေးစွာ ဖိတ်ခေါ်ခြင်း"
+        },
+        {
+          "en": "Shall I + V1? / It's my treat!",
+          "mm": "ကူညီရန် ကမ်းလှမ်းခြင်း / ကျွန်တော်ဒကာခံမယ်။"
+        },
+        {
+          "en": "Could you let me know if you are available?",
+          "mm": "အားမအား အကြောင်းကြားပေးလို့ရမလား။"
+        }
+      ],
+      "closingNoteEn": "You're ready for the A2 Unit 11 Boss Quiz! Score 80% or higher to unlock the next unit.",
+      "closingNoteMm": "အခု A2 Unit 11 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

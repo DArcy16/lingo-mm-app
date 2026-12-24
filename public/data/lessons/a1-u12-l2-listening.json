@@ -1,0 +1,216 @@
+{
+  "lessonId": "a1-u12-l2",
+  "unitId": "a1-u12",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Plans & Weekend Trips: Listening Practice",
+  "titleMm": "အစီအစဉ်များနှင့် စနေတနင်္ဂနွေ ခရီးစဉ်များ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u12-l3",
+  "slides": [
+    {
+      "id": "a1-u12-l2-s1",
+      "type": "intro",
+      "titleEn": "Planning a Trip to Pyin Oo Lwin",
+      "titleMm": "ပြင်ဦးလွင်ခရီးစဉ် စီစဉ်ခြင်း",
+      "scenarioEn": "Wai Yan, Phyo, and Ben are excited about their weekend trip from Mandalay to Pyin Oo Lwin. Listen to their travel plans.",
+      "scenarioMm": "ဝေယံ၊ ဖြိုး နဲ့ Ben တို့ မန္တလေးကနေ ပြင်ဦးလွင်ကို ပိတ်ရက်ခရီးထွက်ဖို့ တက်ကြွနေကြပါတယ်။ သူတို့ရဲ့ ခရီးစဉ်အစီအစဉ်တွေကို သေချာနားထောင်ကြည့်ရအောင်။",
+      "goalEn": "Catch travel times, transport, and what each friend is going to bring.",
+      "goalMm": "ခရီးထွက်မယ့်အချိန်၊ သွားမယ့်ယာဉ်နဲ့ တစ်ဦးချင်းစီ ယူသွားမယ့်ပစ္စည်းတွေကို နားထောင်ပြီး ဖမ်းမိနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "garden", "mm": "ဥယျာဉ် / ပန်းခြံ", "phonetic": "ဂါးဒန်" },
+        { "word": "jacket", "mm": "ဂျာကင်အင်္ကျီ", "phonetic": "ဂျက်ကက်" },
+        { "word": "camera", "mm": "ကင်မရာ", "phonetic": "ကင်မရာ" }
+      ]
+    },
+    {
+      "id": "a1-u12-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: The Weekend Plan",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "mode": "first_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen for where they are going, how they will travel, and what Phyo is going to pack.",
+      "contextHintMm": "ဘယ်ကိုသွားကြမလဲ၊ ဘာနဲ့သွားကြမလဲ၊ ဖြိုး ဘာတွေထည့်သွားမလဲ အဓိကနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "Are you both ready for our trip to Pyin Oo Lwin this Saturday?",
+          "mm": "ဒီစနေနေ့ ပြင်ဦးလွင်ခရီးစဉ်အတွက် နှစ်ယောက်လုံး အဆင်သင့်ဖြစ်ပြီလား?"
+        },
+        {
+          "speaker": "Phyo",
+          "gender": "female",
+          "en": "Yes! I am so excited. What time are we going to leave Mandalay?",
+          "mm": "ဖြစ်ပြီ! အရမ်းစိတ်လှုပ်ရှားနေတယ်။ မန္တလေးကနေ ဘယ်အချိန်ထွက်ကြမလဲ?"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "We are going to leave at 7:00 AM by car, so we can enjoy the cool morning air.",
+          "mm": "မနက်ခင်းလေအေးအေးလေး ခံစားရအောင် မနက် ၇ နာရီ ကားနဲ့ထွက်ကြမယ်။"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "male",
+          "en": "Awesome! First, we are going to visit the National Botanical Gardens and drink local coffee.",
+          "mm": "မိုက်တယ်! အရင်ဆုံး ကန်တော်ကြီးအမျိုးသားဥယျာဉ်ကို သွားလည်ပြီး ဒေသထွက်ကော်ဖီ သောက်ကြမယ်။"
+        },
+        {
+          "speaker": "Phyo",
+          "gender": "female",
+          "en": "Great plan! Tonight, I am going to pack my camera and a warm jacket.",
+          "mm": "အစီအစဉ်အရမ်းကောင်းတယ်! ဒီည ငါ့ကင်မရာနဲ့ အနွေးထည်ဂျာကင် ထည့်ထားလိုက်မယ်။"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "Good idea! It is going to be cool in the evening.",
+          "mm": "အကြံကောင်းပဲ! ညနေပိုင်းကျရင် အေးလာမှာ။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u12-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "စာသားကြည့်ပြီး ပြန်နားထောင်ခြင်း",
+      "mode": "guided_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Tap any line to replay. Notice how 'going to' appears in almost every plan sentence!",
+      "contextHintMm": "ကြိုက်တဲ့စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်ပါ။ အစီအစဉ်ပြောတဲ့ဝါကျတိုင်းမှာ 'going to' ပါတာကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "Are you both ready for our trip to Pyin Oo Lwin this Saturday?",
+          "mm": "ဒီစနေနေ့ ပြင်ဦးလွင်ခရီးစဉ်အတွက် နှစ်ယောက်လုံး အဆင်သင့်ဖြစ်ပြီလား?"
+        },
+        {
+          "speaker": "Phyo",
+          "gender": "female",
+          "en": "Yes! I am so excited. What time are we going to leave Mandalay?",
+          "mm": "ဖြစ်ပြီ! အရမ်းစိတ်လှုပ်ရှားနေတယ်။ မန္တလေးကနေ ဘယ်အချိန်ထွက်ကြမလဲ?"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "We are going to leave at 7:00 AM by car, so we can enjoy the cool morning air.",
+          "mm": "မနက်ခင်းလေအေးအေးလေး ခံစားရအောင် မနက် ၇ နာရီ ကားနဲ့ထွက်ကြမယ်။"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "male",
+          "en": "Awesome! First, we are going to visit the National Botanical Gardens and drink local coffee.",
+          "mm": "မိုက်တယ်! အရင်ဆုံး ကန်တော်ကြီးအမျိုးသားဥယျာဉ်ကို သွားလည်ပြီး ဒေသထွက်ကော်ဖီ သောက်ကြမယ်။"
+        },
+        {
+          "speaker": "Phyo",
+          "gender": "female",
+          "en": "Great plan! Tonight, I am going to pack my camera and a warm jacket.",
+          "mm": "အစီအစဉ်အရမ်းကောင်းတယ်! ဒီည ငါ့ကင်မရာနဲ့ အနွေးထည်ဂျာကင် ထည့်ထားလိုက်မယ်။"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "Good idea! It is going to be cool in the evening.",
+          "mm": "အကြံကောင်းပဲ! ညနေပိုင်းကျရင် အေးလာမှာ။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u12-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: 'going to' in Fast Speech",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် 'going to' အသံထွက်",
+      "focusSound": "'going to' → smooth linking ('gonna')",
+      "tipEn": "In clear speaking, say 'going to' smoothly. In fast everyday English movies and chats, native speakers often blend 'going to' into 'gonna' (/ˈɡʌn.ə/)—great to recognize with your ears!",
+      "tipMm": "ရှင်းရှင်းလင်းလင်းပြောတဲ့အခါ 'going to' လို့ ချောချောလေးပြောနိုင်ပါတယ်။ ရုပ်ရှင်တွေနဲ့ နေ့စဉ်မြန်မြန်ပြောတဲ့အခါမှာတော့ 'going to' ကို 'gonna' (ဂန်းန) လို့ အသံတွဲပြောတတ်ကြတာကို နားထောင်တတ်အောင် မှတ်ထားပါ။",
+      "examples": [
+        {
+          "text": "I am going to pack.",
+          "mmPhonetic": "အိုင် အမ် ဂိုးအင်း တူ ပက်ခ်",
+          "noteMm": "ရှင်းလင်းစွာ ပြောဆိုခြင်း (ရေးသားတဲ့အခါ အမြဲ going to လို့ရေးပါ)"
+        },
+        {
+          "text": "We're going to leave.",
+          "mmPhonetic": "ဝီယာ ဂန်းန လိဗ်",
+          "noteMm": "မြန်မြန်ပြောတဲ့အခါ 'gonna' လို့ ကြားရတတ်ပါတယ်"
+        },
+        {
+          "text": "It's going to be cool.",
+          "mmPhonetic": "အစ်(စ်) ဂိုးအင်း တူ ဘီ ကူးလ်",
+          "noteMm": "'cool' ကို အဓိကဖိထွက်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u12-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Where are Wai Yan, Phyo, and Ben going this Saturday?",
+      "promptMm": "ဒီစနေနေ့ ဝေယံ၊ ဖြိုး နဲ့ Ben တို့ ဘယ်ကိုခရီးသွားကြမလဲ?",
+      "audioText": "Are you both ready for our trip to Pyin Oo Lwin this Saturday?",
+      "options": [
+        { "id": "a", "textEn": "Ngwesaung Beach", "textMm": "ငွေဆောင်ကမ်းခြေ" },
+        { "id": "b", "textEn": "Pyin Oo Lwin", "textMm": "ပြင်ဦးလွင်" },
+        { "id": "c", "textEn": "Yangon", "textMm": "ရန်ကုန်" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! They are taking a weekend trip to Pyin Oo Lwin.",
+      "feedbackMm": "မှန်ပါတယ်! သူတို့က ပြင်ဦးလွင် (Pyin Oo Lwin) ကို ခရီးသွားကြမှာပါ။"
+    },
+    {
+      "id": "a1-u12-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Wai Yan and decide if the statement is True or False.",
+      "promptMm": "ဝေယံပြောတာကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "We are going to leave at 7:00 AM by car, so we can enjoy the cool morning air.",
+      "statementEn": "They are going to travel by airplane at 7:00 AM.",
+      "statementMm": "သူတို့ မနက် ၇ နာရီမှာ လေယာဉ်နဲ့ သွားကြမယ်။",
+      "excerptEn": "We are going to leave at 7:00 AM by car, so we can enjoy the cool morning air.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—they are leaving at 7:00 AM by car, not by airplane.",
+      "feedbackMm": "မှန်ပါတယ်! လေယာဉ်နဲ့မဟုတ်ဘဲ ကားနဲ့ (by car) မနက် ၇ နာရီ ထွက်ကြမှာပါ။"
+    },
+    {
+      "id": "a1-u12-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃)",
+      "mode": "wordbank",
+      "promptEn": "Listen to Phyo and fill in what she is going to pack.",
+      "promptMm": "ဖြိုးပြောတာကို နားထောင်ပြီး သူမထည့်သွားမယ့်ပစ္စည်းကို ဖြည့်ပါ။",
+      "audioText": "Tonight, I am going to pack my camera and a warm jacket.",
+      "sentenceParts": ["Phyo is going to pack her ", " and a warm jacket."],
+      "correctAnswers": ["camera"],
+      "wordBank": ["camera", "umbrella", "guitar"],
+      "hintMm": "ဓာတ်ပုံရိုက်ဖို့ ဘာယူသွားမယ်လို့ ပြောလဲ?",
+      "feedbackEn": "Great listening! Phyo is going to pack her camera and a warm jacket.",
+      "feedbackMm": "နားထောင်မှုကောင်းတယ်! ဖြိုးက ကင်မရာ (camera) နဲ့ အနွေးထည်ဂျာကင် ထည့်သွားမှာပါ။",
+      "srsSeed": {
+        "term": "pack my camera",
+        "meaningMm": "ကင်မရာထည့်သိမ်းသည်",
+        "exampleEn": "Tonight, I am going to pack my camera."
+      }
+    },
+    {
+      "id": "a1-u12-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "What time are we going to leave?", "mm": "ဘယ်အချိန် ထွက်ကြမလဲ?" },
+        { "en": "We are going to leave at 7:00 AM by car.", "mm": "မနက် ၇ နာရီ ကားနဲ့ ထွက်ကြမယ်။" },
+        { "en": "I am going to pack my camera.", "mm": "ကျွန်တော့်ကင်မရာကို ထည့်ထားမယ်။" },
+        { "en": "It is going to be cool in the evening.", "mm": "ညနေပိုင်းကျရင် အေးလာမယ်။" }
+      ],
+      "closingNoteEn": "Great listening! Next, practice talking about your own weekend trip plans aloud.",
+      "closingNoteMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်ခရီးစဉ်အစီအစဉ်တွေကို ကိုယ်တိုင်ပြောကြည့်ကြမယ်။"
+    }
+  ]
+}

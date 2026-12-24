@@ -1,0 +1,125 @@
+{
+  "lessonId": "a2-u7-l5",
+  "unitId": "a2-u7",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Making Plans & Arrangements: Sentence Writing",
+  "titleMm": "အစီအစဉ်ဆွဲခြင်းနှင့် ချိန်းဆိုမှုများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u7-l6",
+  "slides": [
+    {
+      "id": "a2-u7-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Clear Meetup Messages",
+      "titleMm": "တွေ့ဆုံချိန်းဆိုမှု မက်ဆေ့ချ်များ ရှင်းလင်းစွာ ရေးသားခြင်း",
+      "scenarioEn": "Your friend texts to confirm Saturday's coffee meetup. You want to confirm the time, mention a plan you already made, and offer to bring snacks.",
+      "scenarioMm": "သူငယ်ချင်းက စနေနေ့ ကော်ဖီဆိုင်ချိန်းထားတာ အတည်ပြုဖို့ မက်ဆေ့ချ်ပို့လာပါတယ်။ အချိန်အတည်ပြုဖို့၊ ကြိုစီစဉ်ထားတာပြောဖို့နဲ့ မုန့်ဝယ်လာပေးမယ်လို့ ပြန်ရေးပေးပါမယ်။",
+      "goalEn": "Compare Burmese '...မယ်' order with English 'will / going to' order, complete 3 builders, and write a meetup reply.",
+      "goalMm": "မြန်မာ '...မယ်' နဲ့ အင်္ဂလိပ် 'will / going to' စီစဉ်ပုံကို နှိုင်းယှဉ်ပြီး ဝါကျ ၃ ကြောင်း တည်ဆောက်ကာ ချိန်းဆိုမှုပြန်စာတစ်စောင် ကိုယ်တိုင်ရေးပါမယ်။"
+    },
+    {
+      "id": "a2-u7-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese '...မယ်' vs English 'will + Verb'",
+      "titleMm": "မြန်မာ '...မယ်' နှင့် အင်္ဂလိပ် 'will + ကြိယာ' ဝါကျစီစဉ်ပုံ",
+      "patternTitleEn": "Put 'will / going to' right after the subject",
+      "patternTitleMm": "အင်္ဂလိပ်မှာ 'will' ဒါမှမဟုတ် 'am/is/are going to' ကို Subject နောက်ကပ်လျက်မှာ ထားပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော်", "role": "subject" },
+        { "label": "Recipient", "textMm": "အားလုံးအတွက်", "role": "other" },
+        { "label": "Object", "textMm": "ကော်ဖီ", "role": "object" },
+        { "label": "Verb + မယ်", "textMm": "ဝယ်လာပေးမယ်", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "I", "role": "subject" },
+        { "label": "will + Verb", "textEn": "will bring", "role": "verb" },
+        { "label": "Object", "textEn": "coffee", "role": "object" },
+        { "label": "Recipient", "textEn": "for everyone.", "role": "other" }
+      ],
+      "noteMm": "မြန်မာလို '...မယ်' က ဝါကျအဆုံးမှာနေပေမယ့် အင်္ဂလိပ်မှာ Subject + will (သို့) be going to + ကြိယာမူရင်းကို အရှေ့မှာတန်းထားပြီးမှ Object နဲ့ Time/Place ကို နောက်ကလိုက်ရပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Confirming a Meetup",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၁ — တွေ့ဆုံမှု အတည်ပြုခြင်း",
+      "promptEn": "Arrange the words to confirm a fixed arrangement for Sunday morning.",
+      "promptMm": "တနင်္ဂနွေမနက် ၉ နာရီ ဘူတာရုံမှာ ဆုံမယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ တနင်္ဂနွေမနက် ၉ နာရီမှာ ဆုံကြမယ်။",
+      "scrambledWords": ["at", "9:00 AM", "meeting", "Sunday.", "We're", "on"],
+      "correctOrder": ["We're", "meeting", "at", "9:00 AM", "on", "Sunday."],
+      "feedbackEn": "Clean order! Notice exact time ('at 9:00 AM') + day ('on Sunday').",
+      "feedbackMm": "ဝါကျစီစဉ်ပုံ အရမ်းမှန်ပါတယ်! အချိန်အတွက် 'at'၊ နေ့အတွက် 'on' သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Plan & Quick Offer",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၂ — အစီအစဉ်နှင့် ကမ်းလှမ်းချက်",
+      "promptEn": "Complete the chat reply using the right future forms.",
+      "promptMm": "သင့်တော်တဲ့ အနာဂတ်ပုံစံတွေနဲ့ ပြန်စာကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I'm ",
+        " leave home early, and I ",
+        " reserve a quiet table for us."
+      ],
+      "correctAnswers": ["going to", "will"],
+      "wordBank": ["going to", "go to", "will", "won't"],
+      "hintMm": "အိမ်ကစောစောထွက်ဖို့ စီစဉ်ထားတယ် (going to) + စားပွဲဘွတ်ကင်လုပ်ပေးမယ် (will)",
+      "feedbackEn": "Spot on! 'I'm going to leave' (plan) + 'I will reserve' (helpful offer).",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'I'm going to leave' (ကြိုစီစဉ်ချက်) နဲ့ 'I will reserve' (ကူညီမယ့်ကမ်းလှမ်းချက်) ပါ။"
+    },
+    {
+      "id": "a2-u7-l5-s5",
+      "type": "mcq",
+      "titleEn": "Guided Builder 3: Spot the Grammar Error",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၃ — သဒ္ဒါမှန်ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence has NO grammar mistake?",
+      "promptMm": "သဒ္ဒါအမှား လုံးဝမပါတဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "I will to send you the cafe location tonight.", "textMm": "will နောက်မှာ to ပါနေလို့ မှား" },
+        { "id": "b", "textEn": "I promise I won't forget your book.", "textMm": "မင်းစာအုပ်ကို မမေ့စေရဘူးလို့ ကတိပေးတယ်။" },
+        { "id": "c", "textEn": "We going to meet at 5 PM tomorrow.", "textMm": "'are' ပျောက်နေလို့ မှား" },
+        { "id": "d", "textEn": "I promise I want be late tomorrow.", "textMm": "won't အစား want ရေးထားလို့ မှား" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'will / won't' takes the bare base verb (no 'to'), and 'be going to' always needs am/is/are.",
+      "feedbackMm": "မှန်ပါတယ်! 'will / won't' နောက်မှာ 'to' မထည့်ရသလို 'be going to' မှာ am/is/are အမြဲပါရပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Reply to a Meetup Invite",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — တွေ့ဆုံဖိတ်ခေါ်မှု ပြန်စာ",
+      "promptEn": "Your friend texts: 'Are you available for coffee at 4 PM on Saturday?' Write a 2–3 sentence reply confirming the meetup, stating one plan with 'going to', and offering to bring or do something with 'I'll'.",
+      "promptMm": "သူငယ်ချင်းက 'စနေနေ့ ညနေ ၄ နာရီ ကော်ဖီသောက်ဖို့ အားလား' လို့ မက်ဆေ့ချ်ပို့လာပါတယ်။ လာနိုင်ကြောင်းအတည်ပြုပြီး 'going to' နဲ့ 'I'll' ပါတဲ့ စာကြောင်း ၂–၃ ကြောင်း ပြန်ရေးပေးပါ။",
+      "minWords": 15,
+      "placeholderEn": "Count me in! I'm going to... and I'll...",
+      "requiredKeywords": ["going to", "I'll"],
+      "selfCheckItems": [
+        { "en": "Confirmed that you are available for Saturday at 4 PM", "mm": "စနေနေ့ ညနေ ၄ နာရီ အားကြောင်း အတည်ပြုထားသလား" },
+        { "en": "Used 'am going to + base verb' for a plan", "mm": "အစီအစဉ်အတွက် 'am going to + ကြိယာမူရင်း' သုံးထားသလား" },
+        { "en": "Used 'I'll + base verb' to offer to bring or do something", "mm": "ကူညီမယ့်ကမ်းလှမ်းချက်အတွက် 'I'll + ကြိယာမူရင်း' သုံးထားသလား" }
+      ],
+      "modelAnswerEn": "Count me in! I'm available at 4 PM on Saturday. I'm going to finish my homework in the morning, and I'll bring my new laptop so we can practice English together.",
+      "modelAnswerMm": "ငါလည်းပါတယ်! စနေနေ့ ညနေ ၄ နာရီ အားပါတယ်။ မနက်ပိုင်းမှာ အိမ်စာတွေအပြီးလုပ်ထားမယ်၊ ပြီးတော့ အင်္ဂလိပ်စာအတူလေ့ကျင့်လို့ရအောင် ငါ့လက်ပ်တော့အသစ် ယူလာခဲ့မယ်နော်။",
+      "feedbackEn": "Friendly and crystal clear! Compare your reply with the model answer above.",
+      "feedbackMm": "ဖော်ရွေပြီး ရှင်းလင်းပါတယ်! ကိုယ်ရေးထားတာကို အပေါ်က နမူနာအဖြေနဲ့ တိုက်ကြည့်လိုက်ပါ။"
+    },
+    {
+      "id": "a2-u7-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "will / won't + base verb (NO 'to')", "mm": "I'll bring coffee (NOT will to bring)" },
+        { "en": "am/is/are + going to + base verb", "mm": "Always include am/is/are!" },
+        { "en": "at + exact time  |  on + day", "mm": "at 4:00 PM on Saturday" }
+      ],
+      "closingNoteEn": "Ready for the A2 Unit 7 Boss Quiz? Score 80%+ to master Making Plans & Arrangements!",
+      "closingNoteMm": "A2 အခန်း ၇ Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက်ရအောင် ဖြေပြီး ဒီအခန်းကို အောင်မြင်စွာ ပြီးဆုံးလိုက်ပါ!"
+    }
+  ]
+}

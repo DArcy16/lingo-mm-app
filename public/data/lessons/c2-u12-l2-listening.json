@@ -1,0 +1,196 @@
+{
+  "lessonId": "c2-u12-l2",
+  "unitId": "c2-u12",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Capstone Synthesis: Oratory, Thought Leadership & Mastery: Listening Practice",
+  "titleMm": "နိဂုံးချုပ်ပေါင်းစပ်မှု — မိန့်ခွန်းပြောကြားခြင်း၊ အတွေးအခေါ်ဦးဆောင်မှုနှင့် အဆင့်မြင့်ကျွမ်းကျင်မှု — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u12-l3",
+  "slides": [
+    {
+      "id": "c2-u12-l2-s1",
+      "type": "intro",
+      "titleEn": "Closing Summit Panel",
+      "titleMm": "ညီလာခံပိတ်ပွဲ ဆွေးနွေးခန်း",
+      "scenarioEn": "Dr. Myat Noe, Prof. Kyaw Htet, and Daw Lin Latt reflect on clarity, authentic voice, and thought leadership across cultures.",
+      "scenarioMm": "ဒေါက်တာမြတ်နိုး၊ ပါမောက္ခကျော်ထက်နှင့် ဒေါ်လင်းလက်တို့က ယဉ်ကျေးမှုအသီးသီးအကြား ရှင်းလင်းမှု၊ စစ်မှန်သောကိုယ်ပိုင်အသံနှင့် အတွေးအခေါ်ဦးဆောင်မှုတို့ကို သုံးသပ်ဆွေးနွေးနေကြပါသည်။",
+      "goalEn": "Catch rhetorical cadence and synthesis markers at rapid 1.1x pace.",
+      "goalMm": "1.1x အမြန်နှုန်းဖြင့် မိန့်ခွန်းစည်းချက်နှင့် ပေါင်းစပ်စကားစုများကို ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c2-u12-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Full Panel (1.1x)",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း (1.1x)",
+      "speechRate": 1.1,
+      "contextHintEn": "Notice how each speaker builds directly on the previous speaker's theme.",
+      "contextHintMm": "ပြောဆိုသူတစ်ဦးချင်းစီက ရှေ့လူ၏အချက်ကို မည်သို့ ဆက်စပ်ချဲ့ထွင်သွားကြောင်း သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Myat Noe",
+          "gender": "female",
+          "en": "Whether we address scientists, jurists, or neighbors, clarity remains the highest form of respect, not least because jargon excludes the very people policies affect.",
+          "mm": "သိပ္ပံပညာရှင်များ၊ ဥပဒေပညာရှင်များ သို့မဟုတ် အိမ်နီးချင်းများကို ပြောဆိုသည်ဖြစ်စေ ရှင်းလင်းပြတ်သားမှုသည် အမြင့်ဆုံးသော လေးစားမှုဖြစ်ပါတယ်၊ အထူးသဖြင့် ခက်ခဲတဲ့နည်းပညာစကားလုံးတွေက မူဝါဒသက်ရောက်သူတွေကို ဖယ်ထုတ်မိတတ်လို့ပါ။"
+        },
+        {
+          "speaker": "Prof. Kyaw Htet",
+          "gender": "male",
+          "en": "Agreed. Rarely, if ever, does eloquence require sounding like someone else; learners command the room best when they preserve their own perspective and nuance.",
+          "mm": "သဘောတူပါတယ်။ နှုတ်မှုအတတ်ဆိုတာ တခြားသူလိုဟန်ဆောင်ပြောဖို့ လိုအပ်လေ့မရှိပါဘူး။ လေ့လာသူတွေဟာ ကိုယ်ပိုင်ရှုထောင့်နဲ့ သိမ်မွေ့တဲ့အမြင်ကို ထိန်းသိမ်းနိုင်တဲ့အခါ အကောင်းဆုံး ဆွဲဆောင်နိုင်ကြပါတယ်။"
+        },
+        {
+          "speaker": "Daw Lin Latt",
+          "gender": "female",
+          "en": "And that synthesis—pairing global precision with authentic local voice—is what turns fluency into genuine thought leadership.",
+          "mm": "အဲဒီလို ကမ္ဘာ့အဆင့်တိကျမှုနဲ့ စစ်မှန်တဲ့ကိုယ်ပိုင်အသံကို ပေါင်းစပ်နိုင်ခြင်းကပဲ ဘာသာစကားကျွမ်းကျင်မှုကို စစ်မှန်တဲ့ အတွေးအခေါ်ဦးဆောင်မှုအဖြစ် ပြောင်းလဲပေးတာ ဖြစ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u12-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Authentic Eloquence",
+      "titleMm": "လမ်းညွှန် နားထောင်ခြင်း — စစ်မှန်သော နှုတ်မှုအတတ်",
+      "speechRate": 1.1,
+      "contextHintEn": "Listen for 'Rarely, if ever,' and the synthesis definition at the end.",
+      "contextHintMm": "'Rarely, if ever,' နှင့် နောက်ဆုံးပိတ် ပေါင်းစပ်မှုအဓိပ္ပာယ်ဖွင့်ဆိုချက်ကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Myat Noe",
+          "gender": "female",
+          "en": "Whether we address scientists, jurists, or neighbors, clarity remains the highest form of respect, not least because jargon excludes the very people policies affect.",
+          "mm": "သိပ္ပံပညာရှင်များ၊ ဥပဒေပညာရှင်များ သို့မဟုတ် အိမ်နီးချင်းများကို ပြောဆိုသည်ဖြစ်စေ ရှင်းလင်းပြတ်သားမှုသည် အမြင့်ဆုံးသော လေးစားမှုဖြစ်ပါတယ်၊ အထူးသဖြင့် ခက်ခဲတဲ့နည်းပညာစကားလုံးတွေက မူဝါဒသက်ရောက်သူတွေကို ဖယ်ထုတ်မိတတ်လို့ပါ။"
+        },
+        {
+          "speaker": "Prof. Kyaw Htet",
+          "gender": "male",
+          "en": "Agreed. Rarely, if ever, does eloquence require sounding like someone else; learners command the room best when they preserve their own perspective and nuance.",
+          "mm": "သဘောတူပါတယ်။ နှုတ်မှုအတတ်ဆိုတာ တခြားသူလိုဟန်ဆောင်ပြောဖို့ လိုအပ်လေ့မရှိပါဘူး။ လေ့လာသူတွေဟာ ကိုယ်ပိုင်ရှုထောင့်နဲ့ သိမ်မွေ့တဲ့အမြင်ကို ထိန်းသိမ်းနိုင်တဲ့အခါ အကောင်းဆုံး ဆွဲဆောင်နိုင်ကြပါတယ်။"
+        },
+        {
+          "speaker": "Daw Lin Latt",
+          "gender": "female",
+          "en": "And that synthesis—pairing global precision with authentic local voice—is what turns fluency into genuine thought leadership.",
+          "mm": "အဲဒီလို ကမ္ဘာ့အဆင့်တိကျမှုနဲ့ စစ်မှန်တဲ့ကိုယ်ပိုင်အသံကို ပေါင်းစပ်နိုင်ခြင်းကပဲ ဘာသာစကားကျွမ်းကျင်မှုကို စစ်မှန်တဲ့ အတွေးအခေါ်ဦးဆောင်မှုအဖြစ် ပြောင်းလဲပေးတာ ဖြစ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u12-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Commanding Rhythm & Pause",
+      "titleMm": "ဩဇာညောင်းသော စည်းချက်နှင့် ခေတ္တရပ်သံ",
+      "focusSound": "Strategic pauses and clear stress in eloquence, synthesis, and perseverance",
+      "tipEn": "Let a short half-second silence follow key contrasts like 'Rarely, if ever,'—silence signals gravitas far better than rushing.",
+      "tipMm": "'Rarely, if ever,' ကဲ့သို့ အလေးထားစကားစုများနောက်တွင် စက္ကန့်ဝက်ခန့် ခေတ္တရပ်တန့်ပေးခြင်းက မြန်မြန်ရွတ်ခြင်းထက် ပိုမိုဩဇာညောင်းစေပါသည်။",
+      "examples": [
+        {
+          "word": "eloquence",
+          "guide": "EL-uh-kwence",
+          "mmNote": "ပထမဝဏ္ဏ 'EL' ကို အလေးထားရွတ်ပါ"
+        },
+        {
+          "word": "synthesis",
+          "guide": "SIN-thuh-sis",
+          "mmNote": "'SIN' ကို အလေးထားပြီး 'th' အသံကို နူးညံ့စွာထွက်ပါ"
+        },
+        {
+          "word": "perseverance",
+          "guide": "per-suh-VEER-ence",
+          "mmNote": "တတိယဝဏ္ဏ 'VEER' ကို ပြတ်သားစွာ ရွတ်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "c2-u12-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Dr. Myat Noe's Point",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — ဒေါက်တာမြတ်နိုး၏ အချက်",
+      "promptEn": "Why does Dr. Myat Noe call clarity the highest form of respect?",
+      "promptMm": "ဒေါက်တာမြတ်နိုးက ရှင်းလင်းပြတ်သားမှုကို အမြင့်ဆုံးသော လေးစားမှုဟု အဘယ်ကြောင့် ခေါ်ဆိုသနည်း။",
+      "audioText": "Whether we address scientists, jurists, or neighbors, clarity remains the highest form of respect, not least because jargon excludes the very people policies affect.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Because jargon excludes the very people policies affect."
+        },
+        {
+          "id": "b",
+          "text": "Because short speeches are always easy to memorize."
+        },
+        {
+          "id": "c",
+          "text": "Because scientists dislike technical precision."
+        },
+        {
+          "id": "d",
+          "text": "Because complex ideas cannot be translated."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact. Clarity includes stakeholders rather than shutting them out with jargon.",
+      "feedbackMm": "မှန်ပါတယ်။ ခက်ခဲသော နည်းပညာစကားလုံးများက သက်ဆိုင်ရာပြည်သူများကို ဖယ်ထုတ်မိတတ်သောကြောင့် ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u12-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Authentic Voice",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — စစ်မှန်သော ကိုယ်ပိုင်အသံ",
+      "promptEn": "Evaluate Prof. Kyaw Htet's remark.",
+      "promptMm": "ပါမောက္ခကျော်ထက်၏ စကားအပေါ် မှန်/မမှန် ဆုံးဖြတ်ပါ။",
+      "audioText": "Agreed. Rarely, if ever, does eloquence require sounding like someone else; learners command the room best when they preserve their own perspective and nuance.",
+      "statementEn": "Prof. Kyaw Htet believes learners achieve eloquence only by imitating a single foreign accent.",
+      "statementMm": "လေ့လာသူများသည် နိုင်ငံခြားလေယူလေသိမ်းတစ်ခုတည်းကို တုပမှသာ နှုတ်မှုအတတ်ကျွမ်းကျင်နိုင်မည်ဟု ပါမောက္ခကျော်ထက်က ယူဆသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. He explicitly says eloquence rarely requires sounding like someone else; preserving your own perspective matters most.",
+      "feedbackMm": "မှားပါတယ်။ တခြားသူလိုဟန်ဆောင်ရန် မလိုဘဲ ကိုယ်ပိုင်ရှုထောင့်ကို ထိန်းသိမ်းနိုင်ခြင်းက အရေးအကြီးဆုံးဖြစ်ကြောင်း ပြောကြားပါသည်။"
+    },
+    {
+      "id": "c2-u12-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Catch the Synthesis",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — ပေါင်းစပ်စကားစု ဖြည့်ပါ",
+      "promptEn": "Type the missing words from Daw Lin Latt's closing remark.",
+      "promptMm": "ဒေါ်လင်းလက်၏ နိဂုံးချုပ်စကားထဲမှ လိုအပ်သော စကားလုံးများကို ဖြည့်ပါ။",
+      "audioText": "And that synthesis—pairing global precision with authentic local voice—is what turns fluency into genuine thought leadership.",
+      "mode": "type",
+      "sentenceParts": [
+        "That ",
+        "—pairing global precision with authentic local voice—turns fluency into thought ",
+        "."
+      ],
+      "correctAnswers": [
+        "synthesis",
+        "leadership"
+      ],
+      "hintMm": "'synthesis' နှင့် 'leadership' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Spot on at 1.1x speed.",
+      "feedbackMm": "1.1x အမြန်နှုန်းတွင် တိကျစွာ ဖမ်းယူနိုင်ခဲ့ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "highest form of respect",
+          "mm": "အမြင့်ဆုံးသော လေးစားမှု"
+        },
+        {
+          "en": "global precision + local voice",
+          "mm": "ကမ္ဘာ့အဆင့်တိကျမှု နှင့် စစ်မှန်သော ကိုယ်ပိုင်အသံ"
+        },
+        {
+          "en": "thought leadership",
+          "mm": "အတွေးအခေါ်ဦးဆောင်မှု"
+        }
+      ],
+      "closingNoteEn": "Next, step up to the podium in two capstone speaking roleplays.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် နိဂုံးချုပ် ဇာတ်ရုပ်သရုပ်ဆောင်မှု ၂ ခုဖြင့် စင်မြင့်ထက် မိန့်ခွန်းပြောဆိုလေ့ကျင့်ရပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "lessonId": "c2-u9-l4",
+  "unitId": "c2-u9",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "Constitutional Design, Jurisprudence & Comparative Law: Reading Comprehension",
+  "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ရေးဆွဲခြင်း၊ ဥပဒေသဘောတရားနှင့် နှိုင်းယှဉ်ဥပဒေပညာ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u9-l5",
+  "slides": [
+    {
+      "id": "c2-u9-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Constitutional Criticism",
+      "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေဆိုင်ရာ သုံးသပ်ချက် ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read Prof. Nwe Ni's comparative essay on why parchment guarantees fail unless institutional incentives and judicial review reinforce them.",
+      "scenarioMm": "စာရွက်ပေါ်က အာမခံချက်များသက်သက်ဖြင့် မလုံလောက်ဘဲ အဖွဲ့အစည်းဆိုင်ရာ ထိန်းကျောင်းမှုများနှင့် တရားစီရင်ရေးဆိုင်ရာ ပြန်လည်စစ်ဆေးခွင့်တို့က မည်သို့ အားဖြည့်ပေးရကြောင်း ပါမောက္ခနွယ်နီ၏ ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Analyze dense legal prose and track how entrenched protections interact with judicial review.",
+      "goalMm": "လေးနက်သော ဥပဒေဆောင်းပါးကို ဖတ်ရှုနားလည်ပြီး အခိုင်အမာထည့်သွင်းထားသော အကာအကွယ်များနှင့် တရားရုံးပြန်လည်စစ်ဆေးခွင့်တို့ ဆက်စပ်ပုံကို လေ့လာရန်။"
+    },
+    {
+      "id": "c2-u9-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Parchment Guarantees and Living Restraint",
+      "titleMm": "စာရွက်ပေါ်က အာမခံချက်များနှင့် လက်တွေ့အာဏာထိန်းကျောင်းမှု",
+      "format": "essay",
+      "senderOrAuthor": "Prof. Nwe Ni, Comparative Constitutional Studies",
+      "paragraphs": [
+        "A codified charter rarely fails for lack of noble phrasing; it fails when the separation of powers lacks credible enforcement. Even deeply entrenched rights lose practical force insofar as citizens have no independent forum to challenge executive directives as ultra vires.",
+        "By virtue of judicial review, appellate benches act as constitutional referees rather than rival sovereigns. Their task is not to substitute policy preferences for elected judgment, but to verify that every restriction honors due process and remains proportionate to a lawful aim.",
+        "Comparative experience cautions against both extremes: absolute deference invites unchecked drift, while sweeping judicial activism erodes public trust. Durable constitutional orders endure precisely because authority stays contested within transparent, predictable rules."
+      ],
+      "glossary": [
+        {
+          "word": "judicial review",
+          "mm": "တရားစီရင်ရေးဆိုင်ရာ ပြန်လည်စစ်ဆေးခွင့်"
+        },
+        {
+          "word": "separation of powers",
+          "mm": "အာဏာခွဲဝေကျင့်သုံးမှု"
+        },
+        {
+          "word": "codified",
+          "mm": "စနစ်တကျ ဥပဒေပြုစုထားသော"
+        },
+        {
+          "word": "ultra vires",
+          "mm": "လုပ်ပိုင်ခွင့်အာဏာကျော်လွန်သော"
+        },
+        {
+          "word": "due process",
+          "mm": "တရားဥပဒေနှင့်အညီ ဆောင်ရွက်မှုလုပ်ထုံးလုပ်နည်း"
+        },
+        {
+          "word": "entrenched",
+          "mm": "ပြင်ဆင်ရန်ခက်ခဲအောင် အခိုင်အမာထည့်သွင်းထားသော"
+        }
+      ]
+    },
+    {
+      "id": "c2-u9-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: Central Thesis",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၁ — အဓိကအာဘော်",
+      "promptEn": "What is Prof. Nwe Ni's main explanation for why codified charters fail?",
+      "promptMm": "စနစ်တကျရေးဆွဲထားသော ဖွဲ့စည်းပုံအခြေခံဥပဒေများ ကျရှုံးရခြင်း၏ အဓိကအကြောင်းရင်းကို ပါမောက္ခနွယ်နီက မည်သို့ ရှင်းပြသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "They lack credible enforcement of the separation of powers and independent review."
+        },
+        {
+          "id": "b",
+          "text": "They contain too little noble phrasing about individual liberty."
+        },
+        {
+          "id": "c",
+          "text": "They prohibit elected legislatures from passing any statutes."
+        },
+        {
+          "id": "d",
+          "text": "They make amendments too difficult to ratify."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Paragraph 1 explicitly separates elegant wording from enforceable institutional restraint.",
+      "feedbackMm": "မှန်ပါတယ်။ စာပိုဒ် ၁ တွင် လှပသောစကားလုံးများထက် လက်တွေ့အကောင်အထည်ဖော်နိုင်သော အာဏာခွဲဝေထိန်းကျောင်းမှု မရှိခြင်းကို အဓိကအကြောင်းရင်းအဖြစ် ဖော်ပြထားပါသည်။"
+    },
+    {
+      "id": "c2-u9-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Extreme Positions",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၂ — အစွန်းရောက်ရပ်တည်ချက်များ",
+      "promptEn": "Evaluate the statement against Paragraph 3.",
+      "promptMm": "စာပိုဒ် ၃ အပေါ် အခြေခံ၍ အောက်ပါဖော်ပြချက် မှန်/မမှန် ဆုံးဖြတ်ပါ။",
+      "excerptEn": "Comparative experience cautions against both extremes: absolute deference invites unchecked drift, while sweeping judicial activism erodes public trust.",
+      "statementEn": "The author advocates sweeping judicial activism as the safest way to preserve public trust.",
+      "statementMm": "အများပြည်သူယုံကြည်မှုကို ထိန်းသိမ်းရန် တရားရုံးများက မူဝါဒရေးရာများတွင် ကျယ်ပြန့်စွာ ဝင်ရောက်စွက်ဖက်သင့်သည်ဟု စာရေးသူက ထောက်ခံထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. She warns that sweeping judicial activism erodes public trust, just as absolute deference invites unchecked drift.",
+      "feedbackMm": "မှားပါတယ်။ ကျယ်ပြန့်စွာ ဝင်ရောက်စွက်ဖက်မှုက အများပြည်သူယုံကြည်မှုကို လျော့ပါးစေသည်ဟု စာရေးသူက သတိပေးထားပါသည်။"
+    },
+    {
+      "id": "c2-u9-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Meaning of 'ultra vires'",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၃ — 'ultra vires' ၏ အဓိပ္ပာယ်",
+      "promptEn": "In Paragraph 1, challenging a directive as 'ultra vires' means arguing that the agency acted:",
+      "promptMm": "စာပိုဒ် ၁ တွင် ညွှန်ကြားချက်တစ်ခုကို 'ultra vires' ဟု စိန်ခေါ်ခြင်းသည် မည်သည့်အဓိပ္ပာယ် သက်ရောက်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "beyond its lawful legal authority"
+        },
+        {
+          "id": "b",
+          "text": "too slowly during an urgent crisis"
+        },
+        {
+          "id": "c",
+          "text": "without sufficient media publicity"
+        },
+        {
+          "id": "d",
+          "text": "in exact harmony with precedent"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact. 'Ultra vires' is classic legal Latin meaning 'beyond the powers'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Ultra vires' သည် လုပ်ပိုင်ခွင့်အာဏာကို ကျော်လွန်ခြင်းဟု အဓိပ္ပာယ်ရသော ဥပဒေအသုံးအနှုန်း ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u9-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Key Constitutional Concept",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၄ — အဓိက သဘောတရား ဖြည့်ပါ",
+      "promptEn": "Complete the summary sentence from Paragraph 2.",
+      "promptMm": "စာပိုဒ် ၂ ၏ အနှစ်ချုပ်ဝါကျကို မှန်ကန်သော စကားလုံးများဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Courts verify that every restriction honors ",
+        " and stays proportionate to a ",
+        " aim."
+      ],
+      "correctAnswers": [
+        "due process",
+        "lawful"
+      ],
+      "hintMm": "စာပိုဒ် ၂ မှ 'due process' နှင့် 'lawful' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Accurate recall of the passage's twin procedural and substantive tests.",
+      "feedbackMm": "စာပိုဒ်ပါ လုပ်ထုံးလုပ်နည်းနှင့် ရည်ရွယ်ချက်စံနှုန်း နှစ်ခုလုံးကို တိကျစွာ ဖြေဆိုနိုင်ခဲ့ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "ultra vires",
+          "mm": "လုပ်ပိုင်ခွင့်အာဏာ ကျော်လွန်သော"
+        },
+        {
+          "en": "due process",
+          "mm": "တရားဥပဒေနှင့်အညီ ဆောင်ရွက်မှုလုပ်ထုံးလုပ်နည်း"
+        },
+        {
+          "en": "entrenched rights",
+          "mm": "ပြင်ဆင်ရန်ခက်ခဲအောင် အခိုင်အမာထည့်သွင်းထားသော အခွင့်အရေးများ"
+        },
+        {
+          "en": "absolute deference vs. activism",
+          "mm": "လုံးဝလွှတ်ထားခြင်း နှင့် အလွန်အကျွံဝင်ရောက်စွက်ဖက်ခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, craft a formal 60+ word constitutional advisory note using the three-move blueprint.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် အဆင့် ၃ ဆင့်ပါဝင်သော ပုံစံဖြင့် စကားလုံး ၆၀ ကျော်ရှိသည့် ဖွဲ့စည်းပုံအခြေခံဥပဒေ အကြံပေးစာတိုကို ရေးသားရပါမည်။"
+    }
+  ]
+}

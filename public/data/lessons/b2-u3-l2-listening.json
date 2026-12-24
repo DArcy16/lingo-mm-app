@@ -1,0 +1,231 @@
+{
+  "lessonId": "b2-u3-l2",
+  "unitId": "b2-u3",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Vendor Contract Renegotiation",
+  "titleMm": "ကုန်ပစ္စည်းပေးသွင်းသူ စာချုပ်ပြန်လည်ညှိနှိုင်းခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u3-l3",
+  "slides": [
+    {
+      "id": "b2-u3-l2-s1",
+      "type": "intro",
+      "titleEn": "Breaking a Pricing Deadlock",
+      "titleMm": "ဈေးနှုန်းညှိနှိုင်းမှု အကျပ်အတည်းကို ဖြေရှင်းခြင်း",
+      "scenarioEn": "Packaging supplier Ms. Lin has proposed a 12% price increase due to freight costs. Procurement lead Ko Aung and operations manager Ma Nwe negotiate a realistic trade-off before renewal.",
+      "scenarioMm": "သယ်ယူပို့ဆောင်ခ မြင့်တက်လာမှုကြောင့် ထုပ်ပိုးပစ္စည်းပေးသွင်းသူ Ms. Lin က ဈေးနှုန်း ၁၂% တိုးမြှင့်ရန် အဆိုပြုထားပါသည်။ ဝယ်ယူရေးတာဝန်ခံ ကိုအောင်နှင့် လုပ်ငန်းလည်ပတ်မှုမန်နေဂျာ မနွယ်တို့ စာချုပ်သက်တမ်းမတိုးမီ မျှတသော အပေးအယူတစ်ခု ညှိနှိုင်းနေကြပုံကို နားထောင်ပါ။",
+      "goalEn": "Follow conditional trade-offs, concessions, and mixed conditionals spoken at natural 1.0x speed.",
+      "goalMm": "သဘာဝအမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုသော စည်းကမ်းချက်အပေးအယူများနှင့် လျှော့ပေးချက်များကို တိကျစွာ ဖမ်းယူနားထောင်နိုင်ရန်။"
+    },
+    {
+      "id": "b2-u3-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Track the Final Compromise",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — နောက်ဆုံးသဘောတူညီချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for the original price hike requested and the exact compromise both sides reach.",
+      "contextHintMm": "မူလတောင်းဆိုသော ဈေးတက်နှုန်းနှင့် နှစ်ဖက်ညှိနှိုင်းရရှိသော အပေးအယူကို အာရုံစိုက်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ms. Lin",
+          "gender": "female",
+          "en": "I appreciate your loyalty, Ko Aung, but with shipping rates up twenty percent, a twelve-percent increase is the lowest we can absorb.",
+          "mm": "ကိုအောင်တို့ရဲ့ ရေရှည်လက်တွဲမှုကို ကျေးဇူးတင်ပါတယ်၊ ဒါပေမဲ့ သယ်ယူပို့ဆောင်ခ ၂၀% တက်သွားလို့ ၁၂% ဈေးတိုးတာက ကျွန်မတို့အတွက် အနည်းဆုံးပါပဲ။"
+        },
+        {
+          "speaker": "Ko Aung",
+          "gender": "male",
+          "en": "We understand freight pressure, yet twelve percent simply isn't feasible for our Q3 budget. If we had locked in a multi-year rate last year, we wouldn't be facing this deadlock now.",
+          "mm": "သယ်ယူပို့ဆောင်ခ ဖိအားကို နားလည်ပါတယ်၊ ဒါပေမဲ့ ၁၂% က ကျွန်တော်တို့ Q3 ဘတ်ဂျက်နဲ့ လက်တွေ့မဖြစ်နိုင်ပါဘူး။ မနှစ်ကတည်းက နှစ်ရှည်ဈေးနှုန်း သတ်မှတ်ခဲ့မယ်ဆိုရင် အခုလို အကျပ်အတည်းနဲ့ ကြုံရမှာမဟုတ်ဘူး။"
+        },
+        {
+          "speaker": "Ma Nwe",
+          "gender": "female",
+          "en": "Let's look at volume stability. Were we to extend our contract from twelve months to eighteen months, could you cap the increase at five percent?",
+          "mm": "မှာယူမှုပမာဏ တည်ငြိမ်ရေးဘက်က ကြည့်ကြရအောင်။ ကျွန်မတို့ စာချုပ်ကို ၁၂ လကနေ ၁၈ လအထိ တိုးမြှင့်ပေးမယ်ဆိုရင် ဈေးတက်နှုန်းကို ၅% မှာ ကန့်သတ်ပေးနိုင်မလား။"
+        },
+        {
+          "speaker": "Ms. Lin",
+          "gender": "female",
+          "en": "Eighteen months of guaranteed volume definitely helps our planning. I could agree to a five-percent cap on condition that your minimum monthly order rises by ten percent.",
+          "mm": "၁၈ လစာ သေချာတဲ့အမှာစာက ကျွန်မတို့စီမံကိန်းအတွက် အများကြီးအထောက်အကူဖြစ်ပါတယ်။ လစဉ်အနည်းဆုံးမှာယူမှု ပမာဏကို ၁၀% တိုးပေးမယ်ဆိုတဲ့ စည်းကမ်းချက်နဲ့ ၅% ကန့်သတ်ချက်ကို လက်ခံနိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Ko Aung",
+          "gender": "male",
+          "en": "That's workable, provided that the contract also stipulates a strict 48-hour delivery window for our Yangon warehouse.",
+          "mm": "အဲဒါ အဆင်ပြေပါတယ်၊ ဒါပေမဲ့ ကျွန်တော်တို့ ရန်ကုန်ဂိုဒေါင်အတွက် ၄၈ နာရီအတွင်း မဖြစ်မနေပို့ဆောင်ပေးရမယ်လို့ စာချုပ်မှာ အတိအလင်း ထည့်သွင်းပေးမယ်ဆိုမှပါ။"
+        },
+        {
+          "speaker": "Ms. Lin",
+          "gender": "female",
+          "en": "Agreed. That gives both of us predictability. I'll send the updated draft for your review by noon.",
+          "mm": "သဘောတူပါတယ်။ ဒါက နှစ်ဖက်စလုံးအတွက် ကြိုတင်မှန်းဆနိုင်စွမ်း ရှိစေပါတယ်။ နေ့လယ်မတိုင်ခင် ပြင်ဆင်ပြီးသား စာချုပ်မူကြမ်း ပို့ပေးပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Notice the Conditional Trade-Offs",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စည်းကမ်းချက် အပေးအယူများကို သတိပြုပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Track how each side pairs a concession with 'Were we to…', 'on condition that', and 'provided that'.",
+      "contextHintMm": "'Were we to…'၊ 'on condition that' နှင့် 'provided that' တို့ဖြင့် နှစ်ဖက်စလုံး အပေးအယူ ဘယ်လိုချိတ်ဆက်သွားလဲ သတိထားပါ။",
+      "transcript": [
+        {
+          "speaker": "Ms. Lin",
+          "gender": "female",
+          "en": "I appreciate your loyalty, Ko Aung, but with shipping rates up twenty percent, a twelve-percent increase is the lowest we can absorb.",
+          "mm": "ကိုအောင်တို့ရဲ့ ရေရှည်လက်တွဲမှုကို ကျေးဇူးတင်ပါတယ်၊ ဒါပေမဲ့ သယ်ယူပို့ဆောင်ခ ၂၀% တက်သွားလို့ ၁၂% ဈေးတိုးတာက ကျွန်မတို့အတွက် အနည်းဆုံးပါပဲ။"
+        },
+        {
+          "speaker": "Ko Aung",
+          "gender": "male",
+          "en": "We understand freight pressure, yet twelve percent simply isn't feasible for our Q3 budget. If we had locked in a multi-year rate last year, we wouldn't be facing this deadlock now.",
+          "mm": "သယ်ယူပို့ဆောင်ခ ဖိအားကို နားလည်ပါတယ်၊ ဒါပေမဲ့ ၁၂% က ကျွန်တော်တို့ Q3 ဘတ်ဂျက်နဲ့ လက်တွေ့မဖြစ်နိုင်ပါဘူး။ မနှစ်ကတည်းက နှစ်ရှည်ဈေးနှုန်း သတ်မှတ်ခဲ့မယ်ဆိုရင် အခုလို အကျပ်အတည်းနဲ့ ကြုံရမှာမဟုတ်ဘူး။"
+        },
+        {
+          "speaker": "Ma Nwe",
+          "gender": "female",
+          "en": "Let's look at volume stability. Were we to extend our contract from twelve months to eighteen months, could you cap the increase at five percent?",
+          "mm": "မှာယူမှုပမာဏ တည်ငြိမ်ရေးဘက်က ကြည့်ကြရအောင်။ ကျွန်မတို့ စာချုပ်ကို ၁၂ လကနေ ၁၈ လအထိ တိုးမြှင့်ပေးမယ်ဆိုရင် ဈေးတက်နှုန်းကို ၅% မှာ ကန့်သတ်ပေးနိုင်မလား။"
+        },
+        {
+          "speaker": "Ms. Lin",
+          "gender": "female",
+          "en": "Eighteen months of guaranteed volume definitely helps our planning. I could agree to a five-percent cap on condition that your minimum monthly order rises by ten percent.",
+          "mm": "၁၈ လစာ သေချာတဲ့အမှာစာက ကျွန်မတို့စီမံကိန်းအတွက် အများကြီးအထောက်အကူဖြစ်ပါတယ်။ လစဉ်အနည်းဆုံးမှာယူမှု ပမာဏကို ၁၀% တိုးပေးမယ်ဆိုတဲ့ စည်းကမ်းချက်နဲ့ ၅% ကန့်သတ်ချက်ကို လက်ခံနိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Ko Aung",
+          "gender": "male",
+          "en": "That's workable, provided that the contract also stipulates a strict 48-hour delivery window for our Yangon warehouse.",
+          "mm": "အဲဒါ အဆင်ပြေပါတယ်၊ ဒါပေမဲ့ ကျွန်တော်တို့ ရန်ကုန်ဂိုဒေါင်အတွက် ၄၈ နာရီအတွင်း မဖြစ်မနေပို့ဆောင်ပေးရမယ်လို့ စာချုပ်မှာ အတိအလင်း ထည့်သွင်းပေးမယ်ဆိုမှပါ။"
+        },
+        {
+          "speaker": "Ms. Lin",
+          "gender": "female",
+          "en": "Agreed. That gives both of us predictability. I'll send the updated draft for your review by noon.",
+          "mm": "သဘောတူပါတယ်။ ဒါက နှစ်ဖက်စလုံးအတွက် ကြိုတင်မှန်းဆနိုင်စွမ်း ရှိစေပါတယ်။ နေ့လယ်မတိုင်ခင် ပြင်ဆင်ပြီးသား စာချုပ်မူကြမ်း ပို့ပေးပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Diplomatic Pitch on Conditional Conjunctions",
+      "titleMm": "အသံထွက်လေ့ကျင့်ချက် — စည်းကမ်းချက်စကားစုများတွင် ယဉ်ကျေးသော အသံအနိမ့်အမြင့်သုံးခြင်း",
+      "focusSound": "Rising-falling intonation on 'provided that' & stress on 'con-CES-sion'",
+      "tipEn": "Pause briefly before 'provided that' or 'on condition that', and keep your tone steady rather than sharp. A gentle rise before the comma signals openness to collaborate even while holding a firm boundary.",
+      "tipMm": "'provided that' သို့မဟုတ် 'on condition that' မပြောခင် စက္ကန့်ပိုင်းလေး ခဏရပ်ပြီး အသံကို မမာဘဲ တည်ငြိမ်စွာ ထွက်ပါ။ ကော်မာမတိုင်ခင် အသံအနည်းငယ်တင်ပေးခြင်းက ခိုင်မာသော်လည်း ပူးပေါင်းလိုသည့် လေသံကို ဖန်တီးပေးပါတယ်။",
+      "examples": [
+        {
+          "en": "That's WORK-able, / pro-VI-ded that…",
+          "mm": "ဒက်စ် ဝပ်-ခ-ဘယ်လ် (ခဏရပ်) ပရို-ဗိုက်-ဒက်ဒ် ဒက်…"
+        },
+        {
+          "en": "con-CES-sion (/kənˈseʃ.ən/)",
+          "mm": "ခန်-ဆက်ရှ်-ရှန် (CES ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "FEA-si-ble (/ˈfiː.zə.bəl/)",
+          "mm": "ဖီး-ဇ-ဘယ်လ် (ပထမအသံ FEA ကို ရှည်ရှည်ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l2-s5",
+      "type": "mcq",
+      "titleEn": "Identify Ms. Lin's Condition",
+      "titleMm": "Ms. Lin ၏ စည်းကမ်းချက်ကို ဖော်ထုတ်ပါ",
+      "promptEn": "What did Ms. Lin require in exchange for capping the price increase at 5%?",
+      "promptMm": "ဈေးတက်နှုန်းကို ၅% တွင် ကန့်သတ်ပေးရန်အတွက် Ms. Lin က အပြန်အလှန် ဘာတောင်းဆိုခဲ့သနည်း။",
+      "audioText": "I could agree to a five-percent cap on condition that your minimum monthly order rises by ten percent.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A 20% upfront deposit on every shipment",
+          "textMm": "ပို့ဆောင်မှုတိုင်းအတွက် ကြိုတင်ငွေ ၂၀% ပေးချေရန်"
+        },
+        {
+          "id": "b",
+          "textEn": "A 10% increase in the minimum monthly order",
+          "textMm": "လစဉ်အနည်းဆုံးမှာယူမှု ပမာဏကို ၁၀% တိုးမြှင့်ရန်"
+        },
+        {
+          "id": "c",
+          "textEn": "A 72-hour delivery window to Yangon",
+          "textMm": "ရန်ကုန်သို့ ၇၂ နာရီအတွင်း ပို့ဆောင်ခွင့်ပြုရန်"
+        },
+        {
+          "id": "d",
+          "textEn": "A shorter 6-month trial agreement",
+          "textMm": "၆ လစာ စမ်းသပ်စာချုပ်တို ချုပ်ဆိုရန်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Ms. Lin agreed to the 5% cap on condition that the minimum monthly order increases by 10%.",
+      "feedbackMm": "မှန်ပါတယ်။ လစဉ်အနည်းဆုံးမှာယူမှု ပမာဏ ၁၀% တိုးပေးမယ်ဆိုတဲ့ စည်းကမ်းချက်နဲ့ ၅% ကန့်သတ်ချက်ကို သဘောတူခဲ့တာပါ။"
+    },
+    {
+      "id": "b2-u3-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Contract Length",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — စာချုပ်သက်တမ်း",
+      "promptEn": "Listen to Ma Nwe's proposal and decide if the statement is true or false.",
+      "promptMm": "မနွယ်၏ အဆိုပြုချက်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "audioText": "Were we to extend our contract from twelve months to eighteen months, could you cap the increase at five percent?",
+      "statementEn": "Ma Nwe proposed shortening the contract to six months to reduce risk.",
+      "statementMm": "အန္တရာယ်လျှော့ချရန် မနွယ်က စာချုပ်သက်တမ်းကို ၆ လသို့ လျှော့ချရန် အဆိုပြုခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Ma Nwe offered to extend the contract from 12 months to 18 months to give the supplier volume stability.",
+      "feedbackMm": "မှားပါတယ်။ မနွယ်က ပေးသွင်းသူဘက်မှာ မှာယူမှုပမာဏ တည်ငြိမ်စေဖို့ ၁၂ လကနေ ၁၈ လအထိ တိုးမြှင့်ပေးဖို့ အဆိုပြုခဲ့တာပါ။"
+    },
+    {
+      "id": "b2-u3-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Exact Legal Verb Recall",
+      "titleMm": "စာချုပ်ဆိုင်ရာ ကြိယာကို ပြန်လည်ဖြည့်စွက်ပါ",
+      "promptEn": "Listen and type the exact verb Ko Aung uses for putting the 48-hour delivery guarantee into the contract.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး ၄၈ နာရီအတွင်း ပို့ဆောင်ပေးရမည့်အချက်ကို စာချုပ်တွင် ထည့်သွင်းသတ်မှတ်ရန် ကိုအောင်သုံးလိုက်သော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "audioText": "That's workable, provided that the contract also stipulates a strict 48-hour delivery window for our Yangon warehouse.",
+      "mode": "type",
+      "sentenceParts": [
+        "That's workable, provided that the contract also ",
+        " a strict 48-hour delivery window."
+      ],
+      "correctAnswers": [
+        "stipulates"
+      ],
+      "hintMm": "Third-person singular (-s) ပုံစံဖြင့် 'stipulate' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact match! 'Stipulates' is the crisp B2/C1 verb for writing binding requirements into a contract.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ စာချုပ်ထဲမှာ စည်းကမ်းချက် အတိအလင်းထည့်သွင်းဖော်ပြတာကို 'stipulates' လို့ သုံးပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "simply isn't feasible for our budget",
+          "mm": "ကျွန်တော်တို့ဘတ်ဂျက်နဲ့ လက်တွေ့မဖြစ်နိုင်ပါဘူး"
+        },
+        {
+          "en": "cap the increase at five percent",
+          "mm": "ဈေးတက်နှုန်းကို ၅% မှာ ကန့်သတ်သည်"
+        },
+        {
+          "en": "stipulates a strict 48-hour window",
+          "mm": "၄၈ နာရီအတွင်း မဖြစ်မနေဆောင်ရွက်ရန် အတိအလင်းသတ်မှတ်သည်"
+        }
+      ],
+      "closingNoteEn": "Next, practice voicing diplomatic concessions and breaking deadlocks out loud.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ယဉ်ကျေးတဲ့ အပေးအယူစကားတွေနဲ့ အကျပ်အတည်းဖြေရှင်းပုံတွေကို ကိုယ်တိုင်ပြောဆိုလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

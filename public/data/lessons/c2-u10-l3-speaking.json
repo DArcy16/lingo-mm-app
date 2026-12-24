@@ -1,0 +1,197 @@
+{
+  "lessonId": "c2-u10-l3",
+  "unitId": "c2-u10",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Bioethics, Public Health Governance & Global Equity: Speaking & Shadowing",
+  "titleMm": "ဇီဝကျင့်ဝတ်၊ ပြည်သူ့ကျန်းမာရေး အုပ်ချုပ်မှုနှင့် ကမ္ဘာလုံးဆိုင်ရာ တန်းတူညီမျှမှု — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u10-l4",
+  "slides": [
+    {
+      "id": "c2-u10-l3-s1",
+      "type": "intro",
+      "titleEn": "Navigating Ethical Disagreement Aloud",
+      "titleMm": "ကျင့်ဝတ်ဆိုင်ရာ သဘောထားကွဲလွဲမှုများကို တည်ငြိမ်စွာ ပြောဆိုခြင်း",
+      "scenarioEn": "In hospital ethics committees and global summits, sounding principled without sounding dismissive hinges on balanced concession and crisp delivery.",
+      "scenarioMm": "ဆေးရုံကျင့်ဝတ်ကော်မတီများနှင့် ကမ္ဘာလုံးဆိုင်ရာ အစည်းအဝေးများတွင် တစ်ဖက်သားကို မပယ်ချဘဲ မူဝါဒခိုင်မာကြောင်း ပြသရန် မျှတသော အသိအမှတ်ပြုစကားနှင့် တည်ငြိမ်သောလေသံ လိုအပ်ပါသည်။",
+      "goalEn": "Deliver balanced bioethics arguments at 1.1x cadence across two roleplay scenarios.",
+      "goalMm": "1.1x အရှိန်ဖြင့် ဇာတ်ရုပ်သရုပ်ဆောင်မှု ၂ ခုတွင် မျှတသော ဇီဝကျင့်ဝတ်အမြင်များကို ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u10-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Model Bioethics Statement",
+      "titleMm": "စံပြ ဇီဝကျင့်ဝတ် ရပ်တည်ချက်ဝါကျ",
+      "targetPhrase": "Even granting the urgency of the outbreak, trials must preserve informed consent lest public trust unravel.",
+      "syllables": "E-ven GRANT-ing the UR-gen-cy of the OUT-break / TRI-als must pre-SERVE in-FORMED con-SENT / LEST PUB-lic TRUST un-RA-vel.",
+      "mmPhonetic": "အီးဗင်း ဂရန့်တင်း သယ် အားဂျင်စီ အော့ဖ် သယ် အောက်ဘရိတ် / ထရိုင်ရယ်စ် မတ်စ် ပရီဆာဗ့် အင်ဖောင်မ် ကွန်ဆင့် / လက်စ် ပတ်ဘလစ် ထရပ်စ် အန်ရေဗယ်။",
+      "meaningMm": "ကူးစက်ရောဂါ အရေးတကြီးဖြစ်နေသည်ကို လက်ခံသော်လည်း အများပြည်သူယုံကြည်မှု ပြိုကွဲမသွားစေရန် စမ်းသပ်မှုများသည် အသိအမှတ်ပြု သဘောတူညီချက်ကို ထိန်းသိမ်းရမည်။",
+      "usageTipMm": "'OUT-break' နှင့် 'con-SENT' ပြီးနောက် အနည်းငယ်ရပ်၍ 'LEST' ကို ရှင်းလင်းပြတ်သားစွာ ရွတ်ပါ။"
+    },
+    {
+      "id": "c2-u10-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Defending Equity",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — သာတူညီမျှမှုကို ကာကွယ်ပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.1x pace with crisp stress on 'equity' and 'stewardship'.",
+      "promptMm": "1.1x အမြန်နှုန်းဖြင့် 'equity' နှင့် 'stewardship' ကို အလေးထားလိုက်ဆိုပါ။",
+      "targetText": "True health equity relies on transparent triage and disciplined stewardship of scarce vaccines.",
+      "mmPhonetic": "ထရူး ဟဲလ်သ် အက်ကွတီ ရီလိုင်းစ် အွန် ထရန်စ်ပဲရင့် ထရီးအာ့ရှ် အင်န် ဒစ်ဆစ်ပလင် စကျူးဝပ်ရှစ် အော့ဖ် စကဲစ် ဗက်ဆင်းစ်။",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u10-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Guarding Against Coercion",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — ဖိအားပေးမှုကို ကာကွယ်ခြင်း",
+      "promptEn": "Keep the inversion rhythm brisk and controlled at 1.1x speed.",
+      "promptMm": "1.1x အမြန်နှုန်းဖြင့် အလေးအနက်တိုးမြှင့်ဝါကျ၏ စည်းချက်ကို ထိန်းပြီး လိုက်ဆိုပါ။",
+      "targetText": "Not only does coercion violate patient autonomy, but it also compromises the integrity of clinical data.",
+      "mmPhonetic": "နော့တ် အုန်းလီး ဒတ်စ် ကိုအာရှင်း ဗိုင်အိုလိတ် ပေးရှင့် အော်တော်နမီ / ဘတ် အစ် အောလ်ဆို ကွမ်းပရိုမိုက်စ် သယ် အင်တက်ဂရတီ အော့ဖ် ကလင်နီကယ် ဒေတာ။",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u10-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Defending Global Equity",
+      "titleMm": "ဇာတ်ရုပ်သရုပ်ဆောင် ၁ — ကမ္ဘာလုံးဆိုင်ရာ တန်းတူညီမျှမှုကို ကာကွယ်ခြင်း",
+      "partnerName": "Dr. Saw Lin",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Shouldn't wealthier nations simply vaccinate all low-risk residents before donating surplus doses abroad?",
+      "partnerLineMm": "ချမ်းသာတဲ့နိုင်ငံတွေက အပိုကာကွယ်ဆေးတွေကို နိုင်ငံခြားမလှူခင် ကိုယ့်နိုင်ငံက အန္တရာယ်နည်းတဲ့သူတွေကိုပါ အရင်ထိုးပေးသင့်တာ မဟုတ်ဘူးလား။",
+      "userPromptEn": "Respond with a balanced concession using 'Even granting that', 'equity', and 'variants'.",
+      "userPromptMm": "'Even granting that'၊ 'equity' နှင့် 'variants' တို့ကို သုံးပြီး မျှတစွာ ပြန်လည်ဖြေကြားပါ။",
+      "expectedKeywords": [
+        "Even granting that",
+        "equity",
+        "variants"
+      ]
+    },
+    {
+      "id": "c2-u10-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Safeguarding Autonomy",
+      "titleMm": "ဇာတ်ရုပ်သရုပ်ဆောင် ၂ — ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်ကို ကာကွယ်ခြင်း",
+      "partnerName": "Daw Khin Mar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "During a severe surge, why slow recruitment down with lengthy informed-consent conversations?",
+      "partnerLineMm": "ရောဂါကူးစက်မှု ပြင်းထန်နေချိန်မှာ ရှည်လျားတဲ့ အသိအမှတ်ပြုသဘောတူညီချက် ဆွေးနွေးမှုတွေနဲ့ လူနာစုဆောင်းတာကို ဘာလို့ နှောင့်နှေးစေတာလဲ။",
+      "userPromptEn": "Explain why plain-language consent protects trust, using 'autonomy' and 'lest'.",
+      "userPromptMm": "'autonomy' နှင့် 'lest' တို့ကို သုံးပြီး ရိုးရှင်းသော သဘောတူညီချက်က ယုံကြည်မှုကို မည်သို့ ကာကွယ်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "autonomy",
+        "lest",
+        "consent"
+      ]
+    },
+    {
+      "id": "c2-u10-l3-s7",
+      "type": "mcq",
+      "titleEn": "Register Check: Ethical Framing",
+      "titleMm": "အပြောအဆို အဆင့်အတန်း စစ်ဆေးချက်",
+      "promptEn": "Which reply best balances speed with ethical responsibility?",
+      "promptMm": "မြန်ဆန်မှုနှင့် ကျင့်ဝတ်တာဝန်ယူမှုကို အကောင်းဆုံးချိန်ညှိပေးသည့် အဖြေကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even granting the urgent timeline, we must retain transparent consent lest distrust stall uptake."
+        },
+        {
+          "id": "b",
+          "text": "Speed is literally the only metric that matters in an emergency."
+        },
+        {
+          "id": "c",
+          "text": "Patients do not need details if doctors already mean well."
+        },
+        {
+          "id": "d",
+          "text": "We should halt every trial indefinitely until zero risk exists."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Measured and principled.",
+      "feedbackMm": "ချိန်ညှိမှုကောင်းမွန်ပြီး ကျင့်ဝတ်စံနှုန်းခိုင်မာသော အဖြေဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Bioethics Terms",
+      "titleMm": "ဇီဝကျင့်ဝတ်ဝေါဟာရများကို တွဲစပ်ပါ",
+      "promptEn": "Pair each English concept with its Burmese equivalent.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရများကို တိကျသော မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "autonomy",
+          "rightMm": "ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်"
+        },
+        {
+          "id": "p2",
+          "leftEn": "beneficence",
+          "rightMm": "အကျိုးပြုလိုမှု"
+        },
+        {
+          "id": "p3",
+          "leftEn": "triage",
+          "rightMm": "ဦးစားပေးခွဲခြားကုသမှုစနစ်"
+        },
+        {
+          "id": "p4",
+          "leftEn": "stewardship",
+          "rightMm": "တာဝန်ယူစီမံထိန်းသိမ်းမှု"
+        }
+      ],
+      "feedbackEn": "All four matched accurately.",
+      "feedbackMm": "၄ ခုလုံး အတိအကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a Precautionary Statement",
+      "titleMm": "ကြိုတင်သတိပေးဝါကျ ပြန်စီပါ",
+      "promptEn": "Arrange the words into a formal precaution.",
+      "promptMm": "တရားဝင် ကြိုတင်သတိပေးဝါကျ ဖြစ်လာအောင် စကားစုများကို စီပါ။",
+      "meaningMm": "ထိခိုက်လွယ်သောအသိုင်းအဝိုင်းများ အကာအကွယ်မဲ့မကျန်ရစ်စေရန် အချက်အလက်များကို ပွင့်လင်းစွာ မျှဝေရမည်။",
+      "scrambledWords": [
+        "be shared openly",
+        "lest vulnerable groups",
+        "remain unprotected.",
+        "Data must"
+      ],
+      "correctOrder": [
+        "Data must",
+        "be shared openly",
+        "lest vulnerable groups",
+        "remain unprotected."
+      ],
+      "feedbackEn": "Clear formal precaution using 'lest'.",
+      "feedbackMm": "'lest' ကို သုံးထားသော ပြတ်သားသည့် ကြိုတင်သတိပေးဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Even granting the urgency...",
+          "mm": "အရေးကြီးနေသည်ကို လက်ခံသော်လည်း..."
+        },
+        {
+          "en": "lest distrust stall uptake",
+          "mm": "ယုံကြည်မှုကင်းမဲ့ခြင်းကြောင့် လက်ခံသုံးစွဲမှု မရပ်တန့်စေရန်"
+        },
+        {
+          "en": "compromise data integrity",
+          "mm": "အချက်အလက်များ၏ ခိုင်လုံမှုကို ထိခိုက်စေသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read Dr. Yee Mon's policy essay on ethics and global health governance.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် ဒေါက်တာရီမွန်၏ ကမ္ဘာလုံးဆိုင်ရာ ကျန်းမာရေးကျင့်ဝတ်နှင့် အုပ်ချုပ်မှုဆောင်းပါးကို ဖတ်ရှုရပါမည်။"
+    }
+  ]
+}

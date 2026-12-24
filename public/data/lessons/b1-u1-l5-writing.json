@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u1-l5",
+  "unitId": "b1-u1",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Work Meetings & Emails: Sentence Writing",
+  "titleMm": "အလုပ်အစည်းအဝေးနှင့် အီးမေးလ်များ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u1-l6",
+  "slides": [
+    {
+      "id": "b1-u1-l5-s1",
+      "type": "intro",
+      "titleEn": "Upgrading Direct Requests to Professional Emails",
+      "titleMm": "တိုက်ရိုက်ဝါကျများကို ပရော်ဖက်ရှင်နယ် အီးမေးလ်အဖြစ် အဆင့်မြှင့်ခြင်း",
+      "scenarioEn": "Direct translations from Burmese ('Send me the report. When is the meeting?') can sound too sharp in English emails. Learn the B1 structure that keeps emails clear, brief, and courteous.",
+      "scenarioMm": "မြန်မာကနေ တိုက်ရိုက်ဘာသာပြန်တဲ့ အီးမေးလ်ဝါကျတွေက အင်္ဂလိပ်လိုမှာ နည်းနည်းမာကျောသလို ဖြစ်တတ်ပါတယ်။ တိုတိုရှင်းရှင်းနဲ့ ယဉ်ကျေးတဲ့ B1 အီးမေးလ်ပုံစံကို လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Build indirect questions and write a complete 4-sentence workplace email.",
+      "goalMm": "Indirect questions များ တည်ဆောက်ပြီး စာကြောင်း (၄) ကြောင်းပါ လုပ်ငန်းခွင်အီးမေးလ်တစ်စောင် ရေးသားမည်။"
+    },
+    {
+      "id": "b1-u1-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Direct vs. B1 Indirect Email Structure",
+      "titleMm": "တိုက်ရိုက်ဝါကျနှင့် B1 ယဉ်ကျေးသော အီးမေးလ်ဝါကျ နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "Polite Opener + Wh-word / If + Subject + Verb",
+      "patternTitleMm": "ယဉ်ကျေးသောအစပျိုး + Wh-word / If + ကတ္တား + ကြိယာ",
+      "burmeseOrderBlocks": [
+        { "label": "Topic", "textMm": "အစည်းအဝေးက", "role": "subject" },
+        { "label": "Question Word", "textMm": "ဘယ်အချိန်", "role": "time" },
+        { "label": "Verb", "textMm": "စမလဲဆိုတာ", "role": "verb" },
+        { "label": "Polite End", "textMm": "အကြောင်းကြားပေးလို့ရမလား", "role": "other" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Polite Opener", "textEn": "Could you let me know", "role": "other" },
+        { "label": "Question Word", "textEn": "what time", "role": "time" },
+        { "label": "Subject", "textEn": "the meeting", "role": "subject" },
+        { "label": "Verb", "textEn": "starts?", "role": "verb" }
+      ],
+      "noteMm": "သတိပြုရန် — 'what time does the meeting start?' လို့ မရေးဘဲ 'what time the meeting starts?' လို့ Subject + Verb အစဉ်အတိုင်း ရေးရပါမယ်။"
+    },
+    {
+      "id": "b1-u1-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Polite Attachment Note",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁) — ဖိုင်ပူးတွဲပေးပို့ခြင်း",
+      "promptEn": "Arrange the words to write a polished email sentence about an attached file.",
+      "promptMm": "ဖိုင်ပူးတွဲပေးပို့ကြောင်း ပရော်ဖက်ရှင်နယ် အီးမေးလ်ဝါကျ စီပါ။",
+      "meaningMm": "ပြင်ဆင်ပြီးသား အစည်းအဝေးအစီအစဉ်ကို ဤအီးမေးလ်တွင် ပူးတွဲပေးပို့ထားပါသည်။",
+      "scrambledWords": ["attached", "find", "the", "agenda", "Please", "revised", "to", "email.", "this"],
+      "correctOrder": ["Please", "find", "the", "revised", "agenda", "attached", "to", "this", "email."],
+      "feedbackEn": "Clean and professional! 'Please find [document] attached to this email' is a standard business template.",
+      "feedbackMm": "အရမ်းသပ်ရပ်ပါတယ်။ 'Please find ... attached to this email' က ရုံးသုံးအီးမေးလ်မှာ အသုံးအများဆုံးပုံစံပါ။"
+    },
+    {
+      "id": "b1-u1-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Follow-Up Opener",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂) — Follow-Up အစပျိုးဝါကျ",
+      "promptEn": "Choose the right words to open a polite follow-up email.",
+      "promptMm": "ယဉ်ကျေးတဲ့ follow-up အီးမေးလ်အစပျိုးဝါကျဖြစ်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I'm writing to ",
+        " up ",
+        " the proposal I sent last Monday."
+      ],
+      "correctAnswers": ["follow", "on"],
+      "wordBank": ["follow", "on", "attach", "for"],
+      "hintMm": "'follow up on + topic' ဆိုတဲ့ တွဲဖက်အသုံးကို ရွေးပါ။",
+      "feedbackEn": "Spot on! Always pair 'follow up' with 'on' before a topic ('follow up on the proposal').",
+      "feedbackMm": "မှန်ပါတယ်။ အကြောင်းအရာတစ်ခုကို နောက်ဆက်တွဲမေးရင် 'follow up on' လို့ 'on' နဲ့ တွဲသုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Indirect Question",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃) — ကိုယ်တိုင်ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two missing words to complete this polite request.",
+      "promptMm": "ယဉ်ကျေးသော တောင်းဆိုဝါကျဖြစ်အောင် လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Would you ",
+        " ",
+        " if Thursday at 3 PM works for you?"
+      ],
+      "correctAnswers": ["mind", "confirming"],
+      "hintMm": "'Would you mind + V-ing' ကို သုံးပြီး 'အတည်ပြုပေးခြင်း' (confirming) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great job! 'Would you mind confirming if...?' is smooth and professional.",
+      "feedbackMm": "တော်လိုက်တာ။ 'Would you mind confirming if...?' က အရမ်းသဘာဝကျပြီး ယဉ်ကျေးပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Professional Reschedule Email",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — အစည်းအဝေးရက်ရွှေ့ရန် အီးမေးလ်",
+      "promptEn": "Write a concise 4-sentence work email to a colleague named Alex. Include: (1) a polite request to reschedule tomorrow's meeting, (2) a brief reason, (3) a mention of an attached agenda, and (4) a polite request to confirm the new time.",
+      "promptMm": "လုပ်ဖော်ကိုင်ဖက် Alex ဆီ စာကြောင်း (၄) ကြောင်းပါ အီးမေးလ်တစ်စောင်ရေးပါ။ (၁) မနက်ဖြန်အစည်းအဝေး ရက်ရွှေ့ဖို့ ယဉ်ကျေးစွာတောင်းဆိုချက်၊ (၂) အကြောင်းပြချက်အတို၊ (၃) agenda ဖိုင်ပူးတွဲထားကြောင်း၊ (၄) အချိန်အသစ်ကို အတည်ပြုပေးဖို့ တောင်းဆိုချက် ထည့်ရေးပါ။",
+      "minWords": 30,
+      "placeholderEn": "Hi Alex, I was wondering if we could reschedule...",
+      "requiredKeywords": ["reschedule", "attached", "confirm"],
+      "selfCheckItems": [
+        {
+          "en": "I used a polite opener ('I was wondering if...' or 'Could we...').",
+          "mm": "ယဉ်ကျေးသော အစပျိုးစကား ('I was wondering if...' သို့ 'Could we...') ကို သုံးထားသည်။"
+        },
+        {
+          "en": "I mentioned the attached agenda clearly.",
+          "mm": "Agenda ဖိုင်ပူးတွဲထားကြောင်း ရှင်းရှင်းလင်းလင်း ဖော်ပြထားသည်။"
+        },
+        {
+          "en": "I asked Alex to confirm the new time using statement word order or 'Would you mind + V-ing'.",
+          "mm": "အချိန်အသစ်ကို အတည်ပြုပေးရန် သဒ္ဒါမှန်ကန်စွာ တောင်းဆိုထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Hi Alex, I was wondering if we could reschedule tomorrow's project sync to Thursday at 2 PM, as I have an unexpected client call in the morning. I have attached the revised agenda so we can cover all key points quickly. Could you let me know if the new time works for you and confirm at your earliest convenience? Best regards, Su",
+      "modelAnswerMm": "ဟိုင်း Alex — မနက်ပိုင်းမှာ မမျှော်လင့်ထားတဲ့ client ဖုန်းခေါ်ဆိုမှု ရှိနေလို့ မနက်ဖြန် ပရောဂျက်အစည်းအဝေးကို ကြာသပတေးနေ့ နေ့လယ် ၂ နာရီ ပြန်ရွှေ့လို့ရမလား သိချင်လို့ပါ။ အဓိကအချက်တွေ မြန်မြန်ဆွေးနွေးနိုင်အောင် ပြင်ဆင်ပြီးသား agenda ကို ပူးတွဲပေးပို့ထားပါတယ်။ အချိန်အသစ် အဆင်ပြေမပြေ အဆင်ပြေဆုံးအချိန်မှာ အတည်ပြုအကြောင်းပြန်ပေးလို့ရမလား။ လေးစားစွာဖြင့် — စု",
+      "feedbackEn": "Strong B1 email writing! Compare your tone and structure with the model answer.",
+      "feedbackMm": "B1 အဆင့် အီးမေးလ်ရေးသားမှု အရမ်းကောင်းပါတယ်။ နမူနာအဖြေနဲ့ တိုက်စစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u1-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I'm writing to follow up on...",
+          "mm": "...နှင့်ပတ်သက်၍ နောက်ဆက်တွဲ အကြောင်းကြားခြင်းဖြစ်ပါသည်။"
+        },
+        {
+          "en": "Please find the revised agenda attached.",
+          "mm": "ပြင်ဆင်ပြီးသား agenda ကို ပူးတွဲပေးပို့ထားပါသည်။"
+        },
+        {
+          "en": "Could you let me know if...? / Would you mind confirming...?",
+          "mm": "...အဆင်ပြေမပြေ အကြောင်းကြားပေး / အတည်ပြုပေးလို့ရမလား။"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 1 Boss Quiz? Score 80%+ to unlock B1 Unit 2!",
+      "closingNoteMm": "B1 Unit 1 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက်ရပြီး Unit 2 ကို ဖွင့်လိုက်ပါ။"
+    }
+  ]
+}

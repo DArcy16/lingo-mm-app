@@ -1,0 +1,223 @@
+{
+  "lessonId": "c2-u3-l1",
+  "unitId": "c2-u3",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Epistemology, Critical Inquiry & Evidence Evaluation: Foundation & Core Vocab",
+  "titleMm": "အသိပညာသီအိုရီ၊ ဝေဖန်ပိုင်းခြားစုံစမ်းမှုနှင့် အထောက်အထားဆန်းစစ်ခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u3-l2",
+  "slides": [
+    {
+      "id": "c2-u3-l1-s1",
+      "type": "intro",
+      "titleEn": "Interrogating Claims, Method & Epistemic Humility",
+      "titleMm": "အဆိုပြုချက်များ၊ နည်းစနစ်နှင့် အသိပညာဆိုင်ရာ နှိမ့်ချမှုကို စိစစ်ခြင်း",
+      "scenarioEn": "At C2 mastery, evaluating an argument means examining how a claim was produced, not merely whether its conclusion sounds plausible. From peer-reviewed policy audits to boardroom risk models, you must distinguish correlation from causation, identify methodological gaps, and calibrate certainty accurately.",
+      "scenarioMm": "C2 အဆင့်တွင် ငြင်းချက်တစ်ခုကို အကဲဖြတ်ခြင်းသည် နိဂုံးချုပ်စကား ယုတ္တိရှိမရှိ ကြည့်ရုံသာမက ထိုအဆိုကို မည်သို့သော နည်းစနစ်ဖြင့် ထုတ်ဖော်ခဲ့သည်ကိုပါ စိစစ်နိုင်ရမည်။ သုတေသနစာတမ်းများမှစ၍ စီးပွားရေးအန္တရာယ်ပုံစံများအထိ အချက်အလက်အထောက်အထားနှင့် သေချာမှုအတိုင်းအတာကို တိကျစွာ ချိန်ညှိတတ်ရမည်။",
+      "goalEn": "Master 6 epistemic evaluation terms plus 'Not least because', 'Had it not been for', and epistemic hedging ('it would be premature to conclude').",
+      "goalMm": "အထောက်အထားဆန်းစစ်မှု ဝေါဟာရ ၆ လုံးနှင့်အတူ 'Not least because'၊ 'Had it not been for' နှင့် အသိပညာဆိုင်ရာ ချိန်ညှိသုံးနှုန်းပုံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်မည်။",
+      "previewWords": [
+        "epistemic",
+        "empirical",
+        "falsifiable",
+        "heuristic",
+        "corroborate",
+        "fallacy"
+      ]
+    },
+    {
+      "id": "c2-u3-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Epistemic & Inquiry Vocabulary",
+      "titleMm": "အဓိက အသိပညာသီအိုရီနှင့် စုံစမ်းစစ်ဆေးမှု ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "epistemic",
+          "ipa": "/ˌepɪˈstiːmɪk/",
+          "mm": "အသိပညာနှင့် အထောက်အထားခိုင်လုံမှုဆိုင်ရာ",
+          "exampleEn": "Responsible researchers practice epistemic humility, clearly separating verified findings from speculative projections.",
+          "exampleMm": "တာဝန်ယူမှုရှိသော သုတေသီများသည် အတည်ပြုပြီးတွေ့ရှိချက်များနှင့် ခန့်မှန်းချက်များကို ရှင်းလင်းစွာ ခွဲခြား၍ အသိပညာဆိုင်ရာ နှိမ့်ချမှုကို ကျင့်သုံးကြသည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "empirical",
+          "ipa": "/ɪmˈpɪrɪkl/",
+          "mm": "လက်တွေ့စမ်းသပ်ချက်နှင့် အချက်အလက်အခြေပြုသော",
+          "exampleEn": "The minister's ambitious forecast still lacks empirical grounding in recent household survey data.",
+          "exampleMm": "ဝန်ကြီး၏ ရည်မှန်းချက်ကြီးမားသော ခန့်မှန်းချက်သည် မကြာသေးမီက အိမ်ထောင်စုစစ်တမ်း အချက်အလက်များအပေါ် လက်တွေ့အခြေခံမှု အားနည်းနေဆဲဖြစ်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "falsifiable",
+          "ipa": "/ˈfɔːlsɪfaɪəbl/",
+          "mm": "လက်တွေ့စမ်းသပ်၍ မှားကြောင်းသက်သေပြနိုင်သော (သိပ္ပံနည်းကျ အဆို)",
+          "exampleEn": "A rigorous policy hypothesis must be falsifiable; otherwise, no amount of counter-evidence can ever test it.",
+          "exampleMm": "ခိုင်မာသော မူဝါဒအဆိုပြုချက်တစ်ခုသည် မှားကြောင်းသက်သေပြနိုင်သည့် သဘောသဘာဝရှိရမည်။ မဟုတ်ပါက မည်သည့်ဆန့်ကျင်ဘက်အထောက်အထားနှင့်မျှ စမ်းသပ်နိုင်မည်မဟုတ်ပါ။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "heuristic",
+          "ipa": "/hjʊəˈrɪstɪk/",
+          "mm": "အတွေ့အကြုံအခြေပြု အမြန်ဆုံးဖြတ်နည်း / လက်တွေ့မှတ်သားနည်း",
+          "exampleEn": "While a simple heuristic speeds up triage decisions, it can distort complex statistical judgments.",
+          "exampleMm": "ရိုးရှင်းသော အတွေ့အကြုံအခြေပြု နည်းလမ်းက အရေးပေါ်ဆုံးဖြတ်ချက်များကို မြန်ဆန်စေသော်လည်း ရှုပ်ထွေးသော စာရင်းအင်းသုံးသပ်မှုများကို လွဲချော်စေနိုင်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "corroborate",
+          "ipa": "/kəˈrɒbəreɪt/",
+          "mm": "အခြားအထောက်အထားဖြင့် ထပ်လောင်းအတည်ပြုပေးသည်",
+          "exampleEn": "Independent satellite imagery corroborated the local field team's report on coastal erosion.",
+          "exampleMm": "လွတ်လပ်သော ဂြိုဟ်တုဓာတ်ပုံများက ကမ်းရိုးတန်းတိုက်စားမှုဆိုင်ရာ ဒေသခံကွင်းဆင်းအဖွဲ့၏ အစီရင်ခံစာကို ထပ်လောင်းအတည်ပြုပေးခဲ့သည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "fallacy",
+          "ipa": "/ˈfæləsi/",
+          "mm": "ယုတ္တိဗေဒအမှား / အခြေအမြစ်မရှိသော ယူဆချက်အမှား",
+          "exampleEn": "Assuming that two events occurring together share a direct cause is a classic logical fallacy.",
+          "exampleMm": "ဖြစ်ရပ်နှစ်ခု တစ်ပြိုင်နက်ဖြစ်ပွားခြင်းကို တိုက်ရိုက်အကြောင်းအကျိုးဆက်စပ်သည်ဟု ယူဆခြင်းသည် ထုံးစံအတိုင်း ယုတ္တိဗေဒအမှားဖြစ်သည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c2-u3-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C2 Epistemic Syntax: Grounding, Counterfactuals & Hedging",
+      "titleMm": "C2 အထောက်အထားဆန်းစစ် သဒ္ဒါ — အကြောင်းရင်း၊ Counterfactual နှင့် Hedging",
+      "ruleTitleEn": "Calibrating Certainty Without Losing Analytical Edge",
+      "ruleTitleMm": "သုံးသပ်ချက်ထက်မြက်မှု မလျော့စေဘဲ သေချာမှုကို တိကျစွာ ချိန်ညှိခြင်း",
+      "explanationEn": "C2 inquiry combines rigor with restraint through three structures: (1) 'Not least because + clause' highlights a decisive supporting reason; (2) 'Had it not been for + N, S + would have + V3' evaluates the crucial role of verification or missing evidence; (3) Epistemic hedging ('It would be premature to conclude that…') distinguishes provisional evidence from definitive proof.",
+      "explanationMm": "C2 အဆင့် ဝေဖန်ပိုင်းခြားစုံစမ်းမှုတွင် တိကျမှုနှင့် ထိန်းချုပ်မှုကို ပုံစံ ၃ မျိုးဖြင့် ပေါင်းစပ်သည် — (၁) 'Not least because + clause' ဖြင့် အဓိကအရေးပါသော အကြောင်းရင်းကို မီးမောင်းထိုးပြခြင်း၊ (၂) 'Had it not been for + N, S + would have + V3' ဖြင့် အထောက်အထားစိစစ်မှု၏ အရေးကြီးပုံကို သုံးသပ်ခြင်း၊ (၃) 'It would be premature to conclude that…' ဖြင့် လက်ရှိအထောက်အထားသည် နောက်ဆုံးအတည်ပြုချက် မဟုတ်သေးကြောင်း ချိန်ညှိဖော်ပြခြင်းတို့ဖြစ်သည်။",
+      "formula": "1) ..., not least because + [clause]\n2) Had it not been for + [N], S + would have + V3\n3) It would be premature to conclude that + [clause]",
+      "examples": [
+        {
+          "en": "The pilot study remains inconclusive, not least because its sample excluded rural townships.",
+          "mm": "စမ်းသပ်လေ့လာမှုသည် အတည်မပြုနိုင်သေးဘဲ အဓိကအားဖြင့် ကျေးလက်မြို့နယ်များကို ချန်လှပ်ထားသောကြောင့်ဖြစ်သည်။"
+        },
+        {
+          "en": "Had it not been for independent replication, the methodological fallacy would have gone undetected.",
+          "mm": "လွတ်လပ်စွာ ပြန်လည်စမ်းသပ်မှုသာ မရှိခဲ့ပါက ထိုနည်းစနစ်ဆိုင်ရာ အမှားကို သတိထားမိခဲ့မည်မဟုတ်ပါ။"
+        },
+        {
+          "en": "Until secondary datasets corroborate the trend, it would be premature to conclude that the policy succeeded.",
+          "mm": "ဒုတိယအချက်အလက်အစုများက ဤလားရာကို ထပ်လောင်းအတည်မပြုနိုင်မီ မူဝါဒအောင်မြင်ပြီဟု ကောက်ချက်ချရန် စောလွန်းပါသေးသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u3-l1-s4",
+      "type": "mcq",
+      "titleEn": "Epistemic Precision Check",
+      "titleMm": "အထောက်အထားဆိုင်ရာ တိကျမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which sentence demonstrates disciplined C2 epistemic hedging when evaluating preliminary data?",
+      "promptMm": "ကနဦးအချက်အလက်များကို သုံးသပ်ရာတွင် စည်းစနစ်ကျသော C2 epistemic hedging ကို ဖော်ပြသည့် ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The early numbers definitively prove the reform worked everywhere forever.",
+          "textMm": "ကနဦးကိန်းဂဏန်းများက ပြုပြင်ပြောင်းလဲမှု နေရာတိုင်းတွင် အမြဲတမ်းအောင်မြင်ကြောင်း သက်သေပြပြီးဖြစ်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Until independent datasets corroborate the pattern, it would be premature to conclude that causation is established.",
+          "textMm": "လွတ်လပ်သော အချက်အလက်များက ဤပုံစံကို ထပ်လောင်းအတည်မပြုနိုင်မီ အကြောင်းအကျိုးဆက်စပ်မှု ခိုင်မာပြီဟု ကောက်ချက်ချရန် စောလွန်းပါသေးသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The study is completely useless and every researcher failed.",
+          "textMm": "ဤလေ့လာမှုသည် လုံးဝအသုံးမဝင်ဘဲ သုတေသီတိုင်း ကျရှုံးခဲ့သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Someone on a blog agreed with the numbers, so the matter is settled.",
+          "textMm": "ဘလော့ဂ်တစ်ခုပေါ်မှ တစ်ယောက်က ကိန်းဂဏန်းများကို သဘောတူသဖြင့် ကိစ္စပြီးပြတ်သွားပြီဖြစ်သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on—'it would be premature to conclude that...' pairs analytical rigor with calibrated certainty.",
+      "feedbackMm": "မှန်ကန်ပါသည် — 'it would be premature to conclude that...' သည် သုံးသပ်ချက်တိကျမှုနှင့် သေချာမှုချိန်ညှိမှုကို ပေါင်းစပ်ပေးသည်။",
+      "srsSeed": {
+        "en": "It would be premature to conclude that…",
+        "mm": "...ဟု ကောက်ချက်ချရန် စောလွန်းပါသေးသည်",
+        "exampleEn": "Until independent datasets corroborate the pattern, it would be premature to conclude that causation is established."
+      }
+    },
+    {
+      "id": "c2-u3-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Lexical Precision in Evidence Review",
+      "titleMm": "အထောက်အထားသုံးသပ်ချက် ဝေါဟာရ ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact C2 terms that complete this methodological critique.",
+      "promptMm": "နည်းစနစ်ဆိုင်ရာ ဝေဖန်ချက် ပြည့်စုံစေရန် C2 ဝေါဟာရအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Because the claim was neither ",
+        " nor supported by ",
+        " records, peer reviewers flagged it as a methodological ",
+        "."
+      ],
+      "correctAnswers": [
+        "falsifiable",
+        "empirical",
+        "fallacy"
+      ],
+      "hintMm": "အရိပ်အမြွက် — မှားကြောင်းသက်သေပြနိုင်သော / လက်တွေ့အချက်အလက်အခြေပြုသော / ယုတ္တိဗေဒအမှား",
+      "feedbackEn": "Exact—'falsifiable', 'empirical', and 'fallacy' diagnose the claim's structural weakness with precision.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤဝေါဟာရ ၃ ခုက အဆိုပြုချက်၏ အခြေခံအားနည်းချက်ကို တိကျစွာ ထောက်ပြပေးသည်။"
+    },
+    {
+      "id": "c2-u3-l1-s6",
+      "type": "word_order",
+      "titleEn": "Inverted Counterfactual Syntax",
+      "titleMm": "Inverted Counterfactual ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the segments to form a polished C2 inverted third conditional.",
+      "promptMm": "C2 အဆင့် inverted third conditional ဝါကျတစ်ကြောင်းဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "တင်းကျပ်သော ထပ်လောင်းအတည်ပြုမှုသာ မရှိခဲ့ပါက အချက်အလက်ကွဲလွဲမှုကို သတိထားမိခဲ့မည်မဟုတ်ပါ။",
+      "scrambledWords": [
+        "rigorous corroboration,",
+        "Had it not been for",
+        "would have gone",
+        "the discrepancy",
+        "unnoticed."
+      ],
+      "correctOrder": [
+        "Had it not been for",
+        "rigorous corroboration,",
+        "the discrepancy",
+        "would have gone",
+        "unnoticed."
+      ],
+      "feedbackEn": "Clean inversion—'Had it not been for...' replaces 'If it had not been for...' for crisp academic authority.",
+      "feedbackMm": "သဒ္ဒါနှင့် အဆင့်အတန်းနှစ်မျိုးလုံး ပြည့်စုံသော inversion ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u3-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "epistemic / empirical / falsifiable",
+          "mm": "အသိပညာဆိုင်ရာ / လက်တွေ့အချက်အလက်အခြေပြု / မှားကြောင်းသက်သေပြနိုင်သော"
+        },
+        {
+          "en": "heuristic / corroborate / fallacy",
+          "mm": "အမြန်ဆုံးဖြတ်နည်း / ထပ်လောင်းအတည်ပြုသည် / ယုတ္တိဗေဒအမှား"
+        },
+        {
+          "en": "Not least because + clause",
+          "mm": "အဓိကအားဖြင့် ...ကြောင့်"
+        },
+        {
+          "en": "Had it not been for + N, S + would have + V3",
+          "mm": "...သာ မရှိခဲ့ပါက ...ဖြစ်ခဲ့လိမ့်မည်"
+        }
+      ],
+      "closingNoteEn": "Next, you will listen to a three-speaker peer-review audit evaluating a flawed regional policy study at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အားနည်းချက်ရှိသော မူဝါဒသုတေသနတစ်ခုကို စိစစ်သည့် ဆွေးနွေးပွဲအား 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

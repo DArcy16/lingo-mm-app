@@ -1,0 +1,154 @@
+{
+  "lessonId": "b1-u1-l6",
+  "unitId": "b1-u1",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Work Meetings & Emails: Unit Boss Quiz",
+  "titleMm": "အလုပ်အစည်းအဝေးနှင့် အီးမေးလ်များ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u2-l1",
+  "slides": [
+    {
+      "id": "b1-u1-l6-q1",
+      "type": "mcq",
+      "titleEn": "Boss Question 1",
+      "titleMm": "Boss မေးခွန်း (၁)",
+      "promptEn": "Choose the grammatically correct indirect question for a workplace email.",
+      "promptMm": "လုပ်ငန်းခွင်အီးမေးလ်အတွက် သဒ္ဒါမှန်ကန်သော indirect question ကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "Could you let me know when does the deadline end?" },
+        { "id": "b", "textEn": "Could you let me know when the deadline is?" },
+        { "id": "c", "textEn": "Could you let me know when is the deadline?" },
+        { "id": "d", "textEn": "Could you let me know what time starts the meeting?" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Keep normal Subject + Verb order ('when the deadline is') inside indirect questions.",
+      "feedbackMm": "မှန်ပါတယ်။ Indirect question ထဲမှာ 'when the deadline is' လို့ S + V အစဉ်အတိုင်း ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l6-q2",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 2",
+      "titleMm": "Boss မေးခွန်း (၂)",
+      "promptEn": "Type the correct verb form after 'Would you mind' (base verb: share).",
+      "promptMm": "'Would you mind' နောက်မှာ 'share' ရဲ့ မှန်ကန်တဲ့ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Would you mind ",
+        " your feedback on the draft before Friday?"
+      ],
+      "correctAnswers": ["sharing"],
+      "hintMm": "'Would you mind' နောက်မှာ V-ing ပုံစံ လိုက်ရပါတယ်။",
+      "feedbackEn": "Spot on! 'Would you mind sharing...' is polite and natural.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Would you mind sharing...' လို့ V-ing သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l6-q3",
+      "type": "word_order",
+      "titleEn": "Boss Question 3",
+      "titleMm": "Boss မေးခွန်း (၃)",
+      "promptEn": "Arrange the words to politely ask to move a meeting.",
+      "promptMm": "အစည်းအဝေးအချိန်ပြောင်းဖို့ ယဉ်ကျေးစွာတောင်းဆိုတဲ့ ဝါကျစီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ ဖုန်းအစည်းအဝေးကို နောက်တစ်ပတ် ရက်ရွှေ့လို့ရမလား သိချင်လို့ပါ။",
+      "scrambledWords": ["next", "reschedule", "I", "could", "if", "we", "was", "call", "wondering", "the", "to", "week."],
+      "correctOrder": ["I", "was", "wondering", "if", "we", "could", "reschedule", "the", "call", "to", "next", "week."],
+      "feedbackEn": "Great job! 'I was wondering if we could reschedule...' is diplomatic B1 English.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ သံတမန်ဆန်တဲ့ B1 တောင်းဆိုဝါကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l6-q4",
+      "type": "true_false",
+      "titleEn": "Boss Question 4",
+      "titleMm": "Boss မေးခွန်း (၄)",
+      "promptEn": "Decide if the following workplace phrasing rule is True or False.",
+      "promptMm": "အောက်ပါ အီးမေးလ်သုံး စည်းမျဉ်း မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "statementEn": "In the sentence 'I am writing regarding the Q3 budget', the word 'regarding' is a more formal way to say 'about'.",
+      "statementMm": "'I am writing regarding the Q3 budget' ဝါကျမှာ 'regarding' ဟာ 'about' ကို ပိုမိုယဉ်ကျေးတရားဝင်စွာ သုံးထားခြင်းဖြစ်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! 'regarding' is a standard formal alternative to 'about' in work emails.",
+      "feedbackMm": "မှန်ပါတယ်။ ရုံးသုံးအီးမေးလ်တွေမှာ 'about' အစား 'regarding' ကို တရားဝင်သုံးလေ့ရှိပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l6-q5",
+      "type": "match_pairs",
+      "titleEn": "Boss Question 5",
+      "titleMm": "Boss မေးခွန်း (၅)",
+      "promptEn": "Match each workplace term to its meaning.",
+      "promptMm": "လုပ်ငန်းခွင်သုံး ဝေါဟာရတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "b1", "leftText": "agenda", "rightText": "List of topics for a meeting" },
+        { "id": "b2", "leftText": "milestone", "rightText": "An important stage in a project" },
+        { "id": "b3", "leftText": "follow up", "rightText": "Check back on an earlier message or task" },
+        { "id": "b4", "leftText": "proceed", "rightText": "Move forward / continue with a plan" }
+      ],
+      "feedbackEn": "Awesome workplace vocabulary recall!",
+      "feedbackMm": "လုပ်ငန်းခွင်သုံး ဝေါဟာရအားလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l6-q6",
+      "type": "mcq",
+      "titleEn": "Boss Question 6 (Audio)",
+      "titleMm": "Boss မေးခွန်း (၆ — အသံနားထောင်ပါ)",
+      "promptEn": "Listen to the voice update from a teammate. What is she asking you to do?",
+      "promptMm": "အဖွဲ့သားရဲ့ အသံဖိုင်ကို နားထောင်ပါ။ သူက ဘာလုပ်ပေးဖို့ တောင်းဆိုနေတာလဲ။",
+      "audioText": "Hi! Just a quick update before the 3 PM call. I've attached the revised budget to my email. Would you mind reviewing page two and letting me know if the numbers look accurate?",
+      "options": [
+        { "id": "a", "textEn": "Cancel the 3 PM call" },
+        { "id": "b", "textEn": "Review page two of the revised budget and check if the numbers are accurate" },
+        { "id": "c", "textEn": "Write a new budget from scratch" },
+        { "id": "d", "textEn": "Email the client before 3 PM" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She asks you to review page two and let her know if the numbers look accurate.",
+      "feedbackMm": "မှန်ပါတယ်။ ပြင်ဆင်ထားတဲ့ ဘတ်ဂျက်စာမျက်နှာ (၂) ကို စစ်ဆေးပြီး ကိန်းဂဏန်းတွေ မှန်မမှန် အကြောင်းပြန်ပေးဖို့ တောင်းဆိုတာပါ။"
+    },
+    {
+      "id": "b1-u1-l6-q7",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 7",
+      "titleMm": "Boss မေးခွန်း (၇)",
+      "promptEn": "Type the missing preposition to complete this common follow-up email opener.",
+      "promptMm": "Follow-up အီးမေးလ်အစပျိုးဝါကျမှာ လိုနေတဲ့ preposition ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "I'm writing to follow up ",
+        " the invoice we sent last week."
+      ],
+      "correctAnswers": ["on"],
+      "hintMm": "'follow up ___ + topic' (စာလုံး ၂ လုံးပါ preposition) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Perfect! 'follow up on' is the exact phrasal verb + preposition pair.",
+      "feedbackMm": "မှန်ပါတယ်။ 'follow up on' ကို တွဲသုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l6-q8",
+      "type": "mcq",
+      "titleEn": "Boss Question 8",
+      "titleMm": "Boss မေးခွန်း (၈)",
+      "promptEn": "Which closing line is the most polite and appropriate for a client email?",
+      "promptMm": "Client ဆီပို့တဲ့ အီးမေးလ်အတွက် ဘယ်အဆုံးသတ်ဝါကျက အယဉ်ကျေးဆုံးနဲ့ အသင့်တော်ဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Reply fast, thanks." },
+        { "id": "b", "textEn": "Please let me know at your earliest convenience." },
+        { "id": "c", "textEn": "Tell me today or we stop." },
+        { "id": "d", "textEn": "I wait your answer now." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'Please let me know at your earliest convenience' is courteous and professional.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Please let me know at your earliest convenience' က အယဉ်ကျေးဆုံး ရုံးသုံးအဆုံးသတ်ဝါကျပါ။"
+    },
+    {
+      "id": "b1-u1-l6-q9",
+      "type": "word_order",
+      "titleEn": "Boss Question 9",
+      "titleMm": "Boss မေးခွန်း (၉)",
+      "promptEn": "Arrange the words to ask politely if the revised timeline works for the team.",
+      "promptMm": "ပြင်ဆင်ထားတဲ့ အချိန်ဇယား အဆင်ပြေမပြေ ယဉ်ကျေးစွာ မေးတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "ပြင်ဆင်ထားတဲ့ အချိန်ဇယား အဆင်ပြေမပြေ အကြောင်းကြားပေးလို့ရမလား။",
+      "scrambledWords": ["revised", "works", "you", "Could", "if", "let", "know", "me", "the", "timeline", "for", "you?"],
+      "correctOrder": ["Could", "you", "let", "me", "know", "if", "the", "revised", "timeline", "works", "for", "you?"],
+      "feedbackEn": "B1 Unit 1 Boss Quiz mastered! You're ready for B1 Unit 2: Opinions & Everyday Debates.",
+      "feedbackMm": "B1 Unit 1 Boss Quiz ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။ B1 Unit 2 အတွက် အဆင်သင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

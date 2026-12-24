@@ -1,0 +1,162 @@
+{
+  "lessonId": "b1-u3-l3",
+  "unitId": "b1-u3",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Career Goals & Job Interviews: Speaking & Shadowing",
+  "titleMm": "အလုပ်အကိုင်ရည်မှန်းချက်များနှင့် အင်တာဗျူးဖြေဆိုခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u3-l4",
+  "slides": [
+    {
+      "id": "b1-u3-l3-s1",
+      "type": "intro",
+      "titleEn": "Sounding Confident in Interviews",
+      "titleMm": "အင်တာဗျူးတွင် ယုံကြည်မှုရှိရှိ ဖြေဆိုခြင်း",
+      "scenarioEn": "Practice natural interview pacing (1.0x), smooth contractions ('I've been'), and clear answers to two of the most common English interview questions.",
+      "scenarioMm": "ပုံမှန်စကားပြောနှုန်း (1.0x) နဲ့ 'I've been' အသံချုံ့ထွက်ပုံအပြင် အမေးအများဆုံး အင်တာဗျူးမေးခွန်း (၂) ခုကို ယုံကြည်မှုရှိရှိ ဖြေဆိုလေ့ကျင့်ပါမယ်။",
+      "goalEn": "Master stress on career timelines, shadow 2 answers, and complete 2 interview roleplays.",
+      "goalMm": "အလုပ်အတွေ့အကြုံ အလေးပေးအသံထွက်၊ shadowing (၂) ခုနှင့် အင်တာဗျူး roleplay (၂) ခု လေ့ကျင့်မည်။"
+    },
+    {
+      "id": "b1-u3-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Interview Rhythm Model",
+      "titleMm": "အင်တာဗျူးအဖြေ စည်းချက်အလေးပေးပုံစံ",
+      "targetPhrase": "I've been WORK-ing in DE-sign for THREE years.",
+      "syllables": [
+        { "text": "I've", "stressed": false },
+        { "text": "been", "stressed": false },
+        { "text": "WORK-", "stressed": true },
+        { "text": "ing", "stressed": false },
+        { "text": "in", "stressed": false },
+        { "text": "de-", "stressed": false },
+        { "text": "SIGN", "stressed": true },
+        { "text": "for", "stressed": false },
+        { "text": "THREE", "stressed": true },
+        { "text": "years.", "stressed": false }
+      ],
+      "mmPhonetic": "အိုက်ဗ် ဘင်န် ဝါ့-ကင်း အင် ဒီ-ဇိုင်းန် ဖော် သရီး ယီးယားစ်။",
+      "meaningMm": "ကျွန်တော် ဒီဇိုင်းနယ်ပယ်မှာ အလုပ်လုပ်နေတာ သုံးနှစ်ရှိပါပြီ။",
+      "usageTipMm": "'I've been' ကို ခပ်မြန်မြန်ပေါ့ပေါ့ထွက်ပြီး WORK-ing, de-SIGN, THREE ကို ရှင်းရှင်းလင်းလင်း ဖိထွက်ပါ။"
+    },
+    {
+      "id": "b1-u3-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Describing Ongoing Responsibility",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — လက်ရှိတာဝန်ကို ရှင်းပြခြင်း",
+      "promptEn": "Shadow smoothly at 1.0x speed, linking 'I've been' (/aɪv bɪn/).",
+      "promptMm": "ပုံမှန်နှုန်း (1.0x) နဲ့ 'I've been' (အိုက်ဗ် ဘင်န်) ကို ချောချောမွေ့မွေ့ လိုက်ပြောပါ။",
+      "targetText": "I've been managing client accounts since I joined the company.",
+      "mmPhonetic": "အိုက်ဗ် ဘင်န် မန်နေဂျင်း ကလိုင်းယန့် အကောင့်စ် ဆင့်စ် အိုင် ဂျွိုင်းန်ဒ် သဲ ခမ်းပနီ။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u3-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Highlighting a Strength",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ကိုယ့်အားသာချက်ကို ဖော်ပြခြင်း",
+      "promptEn": "Keep a calm, steady tone and stress 'BIG-gest strength' and 'CALM'.",
+      "promptMm": "တည်ငြိမ်တဲ့လေသံနဲ့ 'biggest strength' နဲ့ 'calm' ကို အလေးပေး လိုက်ပြောပါ။",
+      "targetText": "My biggest strength is staying calm under tight deadlines.",
+      "mmPhonetic": "မိုင် ဘစ်ဂက်စ်တ် စထရင့်သ် အစ်စ် စတေးယင်း ကာမ် အန်ဒါ တိုက်တ် ဒက်ဒ်လိုင်းန်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u3-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Tell Me About Your Experience",
+      "titleMm": "လက်တွေ့စကားပြော (၁) — လုပ်ငန်းအတွေ့အကြုံ ပြောပြခြင်း",
+      "partnerName": "Daw Aye Aye",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Could you tell me about your recent work experience?",
+      "partnerLineMm": "လတ်တလော လုပ်ငန်းအတွေ့အကြုံလေး ပြောပြပေးလို့ရမလား။",
+      "userPromptEn": "Sure! I've been working in digital marketing for two years, and my main responsibility is managing social media campaigns.",
+      "userPromptMm": "ဟုတ်ကဲ့ပါ။ ကျွန်တော် digital marketing နယ်ပယ်မှာ အလုပ်လုပ်နေတာ နှစ်နှစ်ရှိပါပြီ၊ အဓိကတာဝန်က social media campaign တွေကို စီမံခန့်ခွဲရတာပါ။",
+      "expectedKeywords": ["working", "two years", "responsibility", "campaigns"]
+    },
+    {
+      "id": "b1-u3-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Why This Role?",
+      "titleMm": "လက်တွေ့စကားပြော (၂) — ဒီရာထူးကို ဘာကြောင့်စိတ်ဝင်စားသလဲ",
+      "partnerName": "James",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Why are you interested in joining our operations team?",
+      "partnerLineMm": "ကျွန်တော်တို့ operations အဖွဲ့နဲ့ ဘာကြောင့်ပူးပေါင်းချင်တာလဲ။",
+      "userPromptEn": "I'm looking for a new challenge where I can collaborate with a regional team and grow my leadership skills.",
+      "userPromptMm": "ဒေသတွင်းအဖွဲ့တစ်ခုနဲ့ ပူးပေါင်းလုပ်ကိုင်ပြီး ခေါင်းဆောင်မှုစွမ်းရည်ကို တိုးတက်စေနိုင်မယ့် စိန်ခေါ်မှုအသစ်တစ်ခု ရှာဖွေနေတာပါ။",
+      "expectedKeywords": ["challenge", "collaborate", "leadership"]
+    },
+    {
+      "id": "b1-u3-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Best Answer to 'Why are you leaving?'",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၁)",
+      "promptEn": "An interviewer asks: 'Why are you looking for a new job?' Which answer makes the best professional impression?",
+      "promptMm": "အင်တာဗျူးသူက 'ဘာကြောင့်အလုပ်အသစ်ရှာနေတာလဲ' လို့မေးရင် ဘယ်အဖြေက ပရော်ဖက်ရှင်နယ် အကျဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "My current boss is really annoying." },
+        { "id": "b", "textEn": "I've learned a lot in my current role, and now I'm ready for a bigger challenge." },
+        { "id": "c", "textEn": "I'm bored and don't want to work hard." },
+        { "id": "d", "textEn": "I just want more holidays." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Always frame career moves around learning and future growth.",
+      "feedbackMm": "မှန်ပါတယ်။ အလုပ်ပြောင်းရတဲ့အကြောင်းကို သင်ယူမှုနဲ့ အနာဂတ်တိုးတက်မှုဘက်ကနေ အမြဲတင်ပြသင့်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Interview Questions & Openers",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၂) — မေးခွန်းနှင့် အဖြေအစပျိုး တွဲပါ",
+      "promptEn": "Match each interview question with the strongest opening line.",
+      "promptMm": "အင်တာဗျူးမေးခွန်းတစ်ခုချင်းစီကို အသင့်တော်ဆုံး အဖြေအစပျိုးနဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "How long have you been in this field?", "rightText": "I've been working in IT since 2023." },
+        { "id": "p2", "leftText": "What is your biggest strength?", "rightText": "I stay organized under tight deadlines." },
+        { "id": "p3", "leftText": "Why do you want this position?", "rightText": "I'm excited to collaborate with a regional team." },
+        { "id": "p4", "leftText": "Do you have any questions for us?", "rightText": "Could you tell me what success looks like in the first 90 days?" }
+      ],
+      "feedbackEn": "Great interview instincts! Asking a thoughtful question at the end always stands out.",
+      "feedbackMm": "အင်တာဗျူးအဖြေပုံစံအားလုံး အရမ်းကောင်းပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Asking a Smart Interview Question",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၃)",
+      "promptEn": "Arrange the words to ask a polite indirect question at the end of an interview.",
+      "promptMm": "အင်တာဗျူးအဆုံးမှာ နောက်တစ်ဆင့်ဘာလဲဆိုတာ ယဉ်ကျေးစွာမေးတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "အလုပ်ခန့်အပ်ရေးလုပ်ငန်းစဉ်ရဲ့ နောက်တစ်ဆင့်က ဘာလဲဆိုတာ ပြောပြပေးလို့ရမလား။",
+      "scrambledWords": ["next", "Could", "what", "tell", "me", "the", "you", "steps", "are?"],
+      "correctOrder": ["Could", "you", "tell", "me", "what", "the", "next", "steps", "are?"],
+      "feedbackEn": "Clean indirect question! Notice 'what the next steps are' (S + V order).",
+      "feedbackMm": "မှန်ပါတယ်။ 'Could you tell me what the next steps are?' က အင်တာဗျူးအဆုံးမှာ မေးသင့်တဲ့ အကောင်းဆုံးမေးခွန်းပါ။"
+    },
+    {
+      "id": "b1-u3-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I've been working in [field] for [duration] / since [year].",
+          "mm": "[နယ်ပယ်] မှာ အလုပ်လုပ်နေတာ [ကာလ] ရှိပါပြီ။"
+        },
+        {
+          "en": "My biggest strength is staying calm under tight deadlines.",
+          "mm": "ကျွန်တော့်အကြီးဆုံးအားသာချက်က အချိန်ကျပ်တဲ့အခါ တည်ငြိမ်နေနိုင်တာပါ။"
+        },
+        {
+          "en": "Could you tell me what the next steps are?",
+          "mm": "နောက်တစ်ဆင့်အစီအစဉ်က ဘာလဲဆိုတာ ပြောပြပေးလို့ရမလား။"
+        }
+      ],
+      "closingNoteEn": "Next, read a B1 job application cover note and check the key qualifications.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ အလုပ်လျှောက်လွှာ cover note တစ်စောင်ကို ဖတ်ရှုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

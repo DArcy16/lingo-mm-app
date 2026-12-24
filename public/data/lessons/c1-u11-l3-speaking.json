@@ -1,0 +1,211 @@
+{
+  "lessonId": "c1-u11-l3",
+  "unitId": "c1-u11",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Defending Verification Standards Live",
+  "titleMm": "သတင်းစိစစ်ရေးစံနှုန်းများကို တိုက်ရိုက်ခုခံပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u11-l4",
+  "slides": [
+    {
+      "id": "c1-u11-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking with Journalistic Rigor",
+      "titleMm": "သတင်းစာပညာ တိကျခိုင်မာမှုဖြင့် ပြောဆိုဆွေးနွေးခြင်း",
+      "scenarioEn": "You are leading a media-literacy roundtable with newsroom editors and community educators.",
+      "scenarioMm": "သင်သည် သတင်းခန်းအယ်ဒီတာများနှင့် ရပ်ရွာပညာပေးသူများ ပါဝင်သော မီဒီယာသတိရှိမှု စားပွဲဝိုင်းဆွေးနွေးပွဲကို ဦးဆောင်ပြောဆိုနေပါသည်။",
+      "goalEn": "Hold firm on corroboration under deadline pressure and communicate fact-checking findings without alienating audiences.",
+      "goalMm": "အချိန်ဖိအားအောက်တွင် သက်သေထပ်မံအတည်ပြုမှုအပေါ် ခိုင်မာစွာရပ်တည်ပြီး ပရိသတ်ကို စိတ်မကွက်စေဘဲ သတင်းစိစစ်တွေ့ရှိချက်များကို ရှင်းလင်းစွာ ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u11-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Executive Model: Refuting a Fabricated Claim",
+      "titleMm": "စံပြအသုံးအနှုန်း - လုပ်ကြံဖန်တီးချက်ကို ချေပတင်ပြခြင်း",
+      "targetPhrase": "Contrary to viral claims, no sooner had our desk checked the metadata than we found the audio had been fabricated.",
+      "syllables": "CON-tra-ry to VI-ral claims, no SOO-ner had our desk checked the ME-ta-da-ta than we found the AU-di-o had been FAB-ri-ca-ted.",
+      "mmPhonetic": "ကွန်ထရာရီ တူ ဗိုင်းရယ်လ် ကလိမ်းစ်၊ နိုး ဆူးနား ဟက် အာဝါ ဒက်စ်ခ် ချက်ခ် သီ မက်တာဒေတာ သန်း ဝီ ဖောင်း သီ အော်ဒီယို ဟက် ဘင်း ဖက်ဘ်ရီကိတ်တက်။",
+      "meaningMm": "အွန်လိုင်းပေါ်ပျံ့နှံ့နေသော ပြောဆိုချက်များနှင့် ဆန့်ကျင်ဘက်အားဖြင့် ကျွန်ုပ်တို့အဖွဲ့က မက်တာဒေတာကို စစ်ဆေးပြီးလျှင်ပြီးချင်း အသံဖိုင်သည် လုပ်ကြံဖန်တီးထားခြင်းဖြစ်ကြောင်း တွေ့ရှိခဲ့သည်။",
+      "usageTipMm": "'CON-tra-ry' နှင့် 'FAB-ri-ca-ted' တို့၏ ပထမအသံကို ဖိပြီး 'than we found' ကို ပြတ်သားတည်ငြိမ်စွာ ပြောပါ။"
+    },
+    {
+      "id": "c1-u11-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Journalistic Distance",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၁ - သတင်းစာပညာဆိုင်ရာ အကွာအဝေးထားပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.05x, stressing 'cor-ROB-o-rate' (2nd syllable) and 'cre-di-BIL-i-ty' (3rd syllable).",
+      "promptMm": "'cor-ROB-o-rate' (ဒုတိယအသံ) နှင့် 'cre-di-BIL-i-ty' (တတိယအသံ) တို့ကို ဖိပြီး 1.05x ဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Until independent records corroborate a document purported to be leaked, publishing it jeopardizes our credibility.",
+      "mmPhonetic": "အန်တီးလ် အင်ဒီပန်ဒန့် ရက်ကော့ဒ်စ် ကရော့ဘ်ဘရိတ် အ ဒေါ့ကျူမန့် ပါပေါ့တက် တူ ဘီ လိခ်၊ ပတ်ဘလစ်ရှင်း အစ် ဂျက်ပါဒိုက်ဇစ် အာဝါ ခရက်ဒီဘီလ်လီတီ။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u11-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Explaining Algorithmic Amplification",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၂ - အယ်လ်ဂိုရီသမ် ချဲ့ထွင်ဖြန့်ဝေမှုကို ရှင်းပြခြင်း",
+      "promptEn": "Shadow clearly, keeping 'echo chamber' and 'disinformation' crisp.",
+      "promptMm": "'echo chamber' နှင့် 'disinformation' တို့ကို ကြည်လင်ပြတ်သားစွာ လိုက်ဆိုပါ။",
+      "targetText": "Contrary to popular belief, outrage-driven algorithms amplify disinformation far faster than echo chambers self-correct.",
+      "mmPhonetic": "ကွန်ထရာရီ တူ ပေါ့ပျူလာ ဘီလိဖ်၊ အောက်ထရေ့ဂျ်-ဒရစ်ဗန် အယ်လ်ဂိုရီသမ်စ် အမ်ပလီဖိုင်း ဒစ်စ်အင်ဖာမေးရှင်း ဖား ဖတ်စတာ သန်း အက်ကို ချိန်းဘာစ် ဆယ်လ်ဖ်-ကရက်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u11-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Pushing Back on Rushed Publishing",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ - အလျင်စလိုသတင်းတင်ရန် ဖိအားကို တုံ့ပြန်ခြင်း",
+      "partnerName": "Ko Min Khant",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Every rival page is already posting that leaked audio clip! If we wait to verify it, we'll lose all the traffic.",
+      "partnerLineMm": "ပြိုင်ဘက်ပေ့ချ်တိုင်း အဲဒီပေါက်ကြားလာတဲ့အသံဖိုင်ကို တင်နေကြပြီ။ ကျွန်တော်တို့ စိစစ်နေရင် ကြည့်ရှုသူတွေအကုန် ဆုံးရှုံးသွားမှာပေါ့။",
+      "userPromptEn": "Hold firm: note that the clip is only purported to be authentic, insist on waiting until sources corroborate it, and emphasize protecting long-term credibility.",
+      "userPromptMm": "အသံဖိုင်သည် စစ်မှန်သည်ဟု ဆိုထားရုံသာဖြစ်ကြောင်း ('purported')၊ သက်သေထပ်မံအတည်ပြုချက် ('corroborate') စောင့်ရမည်ဖြစ်ကြောင်းနှင့် ရေရှည်ယုံကြည်စိတ်ချရမှု ('credibility') ကို ကာကွယ်ရန် ခိုင်မာစွာ ပြောဆိုပါ။",
+      "expectedKeywords": [
+        "purported",
+        "corroborate",
+        "credibility",
+        "fabricated",
+        "verify"
+      ]
+    },
+    {
+      "id": "c1-u11-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Explaining Why 'Fake' Tags Fail",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ - 'သတင်းမှား' တံဆိပ်ကပ်ရုံဖြင့် မလုံလောက်ကြောင်း ရှင်းပြခြင်း",
+      "partnerName": "Daw Nilar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "We already marked the rumor as 'False' on our community page, yet people inside family chat groups keep forwarding it. Why?",
+      "partnerLineMm": "ကျွန်မတို့ရပ်ရွာပေ့ချ်မှာ အဲဒီကောလာဟလကို 'သတင်းမှား' လို့ မှတ်သားပြီးသားပါ၊ ဒါပေမဲ့ မိသားစုဂရုတွေထဲမှာ လူတွေက ဆက်ဖြန့်နေကြတုန်းပဲ။ ဘာကြောင့်လဲ။",
+      "userPromptEn": "Use 'Contrary to…' to explain how echo chambers amplify emotional rumors, and recommend showing the manipulation tactic and verifiable provenance.",
+      "userPromptMm": "'Contrary to…' ကိုသုံး၍ echo chamber များက စိတ်ခံစားမှုလှုံ့ဆော်သော ကောလာဟလများကို မည်သို့ချဲ့ထွင်ဖြန့်ဝေ ('amplify') ကြောင်းရှင်းပြပြီး လှည့်ဖြားနည်းဗျူဟာနှင့် သက်သေရင်းမြစ်ကို ပြသရန် အကြံပြုပါ။",
+      "expectedKeywords": [
+        "contrary",
+        "echo chamber",
+        "amplify",
+        "disinformation",
+        "tactic"
+      ]
+    },
+    {
+      "id": "c1-u11-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Responsible Editorial Phrasing",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၁ - တာဝန်သိသော သတင်းစာပညာအသုံးအနှုန်း",
+      "promptEn": "How should an anchor describe an unverified viral screenshot on air without spreading disinformation?",
+      "promptMm": "သတင်းမှားမပျံ့စေဘဲ အတည်မပြုရသေးသော စခရင်ရှော့တစ်ခုအကြောင်း တိုက်ရိုက်ထုတ်လွှင့်မှုတွင် မည်သို့ပြောဆိုသင့်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "This viral screenshot proves the ministry secretly changed its policy overnight.",
+          "textMm": "ဒီစခရင်ရှော့က ဝန်ကြီးဌာန မူဝါဒတိတ်တဆိတ်ပြောင်းလိုက်ကြောင်း သက်သေပြနေတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "A widely shared screenshot is purported to show a policy change, though our desk has not yet corroborated its authenticity.",
+          "textMm": "အများအပြားမျှဝေနေကြသော စခရင်ရှော့တစ်ခုသည် မူဝါဒအပြောင်းအလဲကို ပြသထားသည်ဟု ဆိုထားသော်လည်း ကျွန်ုပ်တို့အဖွဲ့က စစ်မှန်ကြောင်း ထပ်မံအတည်မပြုနိုင်သေးပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Everyone online says it is real, so it is probably true.",
+          "textMm": "အွန်လိုင်းမှာ လူတိုင်းအစစ်လို့ပြောနေလို့ မှန်နိုင်ပါတယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Ignore all screenshots forever because nothing online is ever real.",
+          "textMm": "အွန်လိုင်းမှာ ဘာမှအစစ်မရှိလို့ စခရင်ရှော့အားလုံးကို အမြဲလျစ်လျူရှုပါ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Combining 'is purported to show' with 'has not yet corroborated' models gold-standard C1 journalistic discipline.",
+      "feedbackMm": "အလွန်မှန်ကန်ပါသည်။ 'is purported to show' နှင့် 'has not yet corroborated' ကို တွဲဖက်အသုံးပြုခြင်းသည် စံပြ C1 သတင်းစာပညာ စည်းကမ်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u11-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Verification Phrases",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၂ - သတင်းစိစစ်ရေး စကားစုများ တွဲပါ",
+      "promptEn": "Match each C1 media-literacy phrase with its accurate Myanmar meaning.",
+      "promptMm": "C1 မီဒီယာသတိရှိမှု စကားစုတစ်ခုချင်းစီကို မှန်ကန်သော မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "corroborate a claim",
+          "rightMm": "ပြောဆိုချက်ကို အခြားသက်သေဖြင့် ထပ်မံအတည်ပြုသည်"
+        },
+        {
+          "id": "p2",
+          "leftEn": "fabricated audio",
+          "rightMm": "လုပ်ကြံဖန်တီးထားသော အသံဖိုင်"
+        },
+        {
+          "id": "p3",
+          "leftEn": "newsroom credibility",
+          "rightMm": "သတင်းခန်း၏ ယုံကြည်စိတ်ချရမှု"
+        },
+        {
+          "id": "p4",
+          "leftEn": "echo chamber",
+          "rightMm": "တူညီသောအမြင်များသာ ထပ်တလဲလဲ ပဲ့တင်ထပ်နေသည့် အသိုင်းအဝိုင်း"
+        }
+      ],
+      "feedbackEn": "All four verification phrases matched accurately!",
+      "feedbackMm": "သတင်းစိစစ်ရေးစကားစု ၄ တွဲလုံး မှန်ကန်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u11-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Frame a Crisp Refutation",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၃ - ပြတ်သားသော ချေပချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a polished C1 media-literacy statement.",
+      "promptMm": "စကားစုများကို သပ်ရပ်သော C1 မီဒီယာသတိရှိမှု ဝါကျတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "ပျံ့နှံ့နေသော ကောလာဟလများနှင့် ဆန့်ကျင်ဘက်အားဖြင့် သီးခြားအရင်းအမြစ်နှစ်ခုက ဆေးခန်းအချိန်ဇယား မပြောင်းလဲကြောင်း အတည်ပြုခဲ့သည်။",
+      "scrambledWords": [
+        "confirmed the schedule",
+        "two independent sources",
+        "Contrary to",
+        "viral rumors,",
+        "remains unchanged."
+      ],
+      "correctOrder": [
+        "Contrary to",
+        "viral rumors,",
+        "two independent sources",
+        "confirmed the schedule",
+        "remains unchanged."
+      ],
+      "feedbackEn": "Clear, calm, and authoritative—ideal for live broadcasts and public briefings!",
+      "feedbackMm": "ရှင်းလင်းတည်ငြိမ်ပြီး ခံ့ညားပါသည်—တိုက်ရိုက်ထုတ်လွှင့်မှုများနှင့် အများပြည်သူရှင်းလင်းပွဲများအတွက် အထူးသင့်တော်ပါသည်။"
+    },
+    {
+      "id": "c1-u11-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Complete",
+      "titleMm": "စကားပြောသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Contrary to viral claims…",
+          "mm": "အွန်လိုင်းပေါ်ပျံ့နှံ့နေသော ပြောဆိုချက်များနှင့် ဆန့်ကျင်ဘက်အားဖြင့်..."
+        },
+        {
+          "en": "No sooner had our desk checked… than we found…",
+          "mm": "ကျွန်ုပ်တို့အဖွဲ့ စစ်ဆေးပြီးလျှင်ပြီးချင်း ...တွေ့ရှိခဲ့သည်"
+        },
+        {
+          "en": "purported to be leaked / authentic",
+          "mm": "ပေါက်ကြားလာသည်/စစ်မှန်သည်ဟု ဆိုထားသော်လည်း..."
+        },
+        {
+          "en": "corroborate before publishing to protect credibility",
+          "mm": "ယုံကြည်စိတ်ချရမှုကို ကာကွယ်ရန် မထုတ်ဝေမီ ထပ်မံအတည်ပြုသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read an in-depth media-studies feature on synthetic media, provenance, prebunking, astroturfing, and lateral reading.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဖန်တီးထားသောမီဒီယာ (synthetic media)၊ မူလရင်းမြစ် (provenance)၊ ကြိုတင်ကာကွယ်ရှင်းပြမှု (prebunking) နှင့် ဘေးတိုက်စစ်ဆေးဖတ်ရှုမှု (lateral reading) တို့အကြောင်း ဆောင်းပါးကို ဖတ်ရှုကြပါမည်။"
+    }
+  ]
+}

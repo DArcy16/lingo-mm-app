@@ -1,0 +1,231 @@
+{
+  "lessonId": "c1-u1-l1",
+  "unitId": "c1-u1",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Strategic Leverage & C1 Inversion",
+  "titleMm": "ညှိနှိုင်းရေးအားသာချက်နှင့် C1 အဆင့် ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u1-l2",
+  "slides": [
+    {
+      "id": "c1-u1-l1-s1",
+      "type": "intro",
+      "titleEn": "C1 Unit 1: Leadership & Negotiation",
+      "titleMm": "C1 ယူနစ် ၁ - ခေါင်းဆောင်မှုနှင့် ညှိနှိုင်းဆွေးနွေးခြင်း",
+      "scenarioEn": "Welcome to C1 Advanced. In high-stakes boardrooms and joint-venture talks, tone and syntax carry as much weight as numbers. You will learn to break deadlocks without conceding core leverage.",
+      "scenarioMm": "C1 အဆင့်မြင့်သင်ခန်းစာများမှ ကြိုဆိုပါတယ်။ အရေးကြီးသော ဘုတ်အဖွဲ့အစည်းအဝေးများနှင့် ပူးပေါင်းလုပ်ငန်းညှိနှိုင်းပွဲများတွင် စကားလုံးရွေးချယ်မှုနှင့် ဝါကျအထားအသိုက ကိန်းဂဏန်းများကဲ့သို့ပင် အရေးပါသည်။",
+      "goalEn": "Master 6 high-stakes negotiation terms and deploy 'Were we to…', 'By no means…', and 'Not until…' with C1 fluency.",
+      "goalMm": "အဆင့်မြင့်ညှိနှိုင်းရေး ဝေါဟာရ ၆ လုံးနှင့် 'Were we to…' ၊ 'By no means…' ၊ 'Not until…' သဒ္ဒါပုံစံများကို တိကျစွာအသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "leverage",
+        "concession",
+        "deadlock",
+        "reciprocity",
+        "impasse",
+        "untenable"
+      ]
+    },
+    {
+      "id": "c1-u1-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "High-Stakes Negotiation Lexis",
+      "titleMm": "အဆင့်မြင့် ညှိနှိုင်းဆွေးနွေးရေး ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "leverage",
+          "ipa": "/ˈlev.ər.ɪdʒ/",
+          "mm": "ညှိနှိုင်းရေးအားသာချက် / အသုံးချနိုင်သောအင်အား",
+          "exampleEn": "Having two competing suppliers gave our procurement team decisive leverage.",
+          "exampleMm": "ပြိုင်ဘက်ပေးသွင်းသူ နှစ်ဦးရှိနေခြင်းက ကျွန်ုပ်တို့ဝယ်ယူရေးအဖွဲ့အတွက် အဆုံးအဖြတ်ပေးနိုင်သော ညှိနှိုင်းရေးအားသာချက်ကို ရစေခဲ့သည်။",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "en": "concession",
+          "ipa": "/kənˈseʃ.ən/",
+          "mm": "ညှိနှိုင်းမှုအတွက် အလျှော့ပေးချက်",
+          "exampleEn": "Never grant a major pricing concession without securing something of value in return.",
+          "exampleMm": "တန်ဖိုးရှိသော ပြန်လည်ရယူမှုတစ်ခု မသေချာဘဲ ဈေးနှုန်းအလျှော့ပေးချက်ကြီးတစ်ခုကို ဘယ်တော့မှ မပေးပါနှင့်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "deadlock",
+          "ipa": "/ˈded.lɒk/",
+          "mm": "ရှေ့မတိုးနောက်မဆုတ်နိုင်သော တင်းမာမှု",
+          "exampleEn": "A phased revenue-sharing model finally broke the three-week contract deadlock.",
+          "exampleMm": "အဆင့်လိုက်ဝင်ငွေခွဲဝေမှုပုံစံက သုံးပတ်ကြာ တင်းမာရပ်တန့်နေသော စာချုပ်ညှိနှိုင်းမှုကို အဆုံးသတ်ပေးနိုင်ခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "reciprocity",
+          "ipa": "/ˌres.ɪˈprɒs.ə.ti/",
+          "mm": "အပြန်အလှန် အပေးအယူမျှတမှု",
+          "exampleEn": "Sustainable partnerships rest on reciprocity rather than one-sided favors.",
+          "exampleMm": "ရေရှည်တည်တံ့သော မိတ်ဖက်ဆက်ဆံရေးသည် တစ်ဖက်သတ်မျက်နှာသာပေးမှုထက် အပြန်အလှန် အပေးအယူမျှတမှုအပေါ် အခြေခံသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "impasse",
+          "ipa": "/ˈæm.pɑːs/",
+          "mm": "ညှိနှိုင်းမရဘဲ ရပ်တန့်နေသောအခြေအနေ",
+          "exampleEn": "When talks reached an impasse over exclusivity, both CEOs stepped in directly.",
+          "exampleMm": "သီးသန့်လုပ်ပိုင်ခွင့်ကိစ္စတွင် ဆွေးနွေးပွဲရပ်တန့်သွားချိန်၌ CEO နှစ်ဦးစလုံး တိုက်ရိုက်ဝင်ရောက်ညှိနှိုင်းခဲ့ကြသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "untenable",
+          "ipa": "/ʌnˈten.ə.bəl/",
+          "mm": "ဆက်လက်ထိန်းသိမ်းရန် မဖြစ်နိုင်သော / ခိုင်လုံမှုမရှိတော့သော",
+          "exampleEn": "With freight costs surging, the fixed-fee clause became commercially untenable.",
+          "exampleMm": "ကုန်စည်ပို့ဆောင်ခများ မြင့်တက်လာသဖြင့် ပုံသေဈေးနှုန်းအချက်သည် စီးပွားရေးအရ ဆက်လက်ထိန်းသိမ်းရန် မဖြစ်နိုင်တော့ပေ။",
+          "partOfSpeech": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C1 Diplomatic Hedging & Emphatic Inversion",
+      "titleMm": "C1 အဆင့် သံတမန်ရေးရာချိန်ညှိမှုနှင့် အလေးပေးရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "ruleTitleEn": "'Were we to…', 'By no means…', & 'Not until…'",
+      "ruleTitleMm": "'Were we to…' ၊ 'By no means…' နှင့် 'Not until…' သဒ္ဒါ",
+      "explanationEn": "At C1, 'Were we to + V1' floats a tentative trade-off without committing to it. 'By no means + aux + S + V' firmly rejects a misinterpretation, and 'Not until + [condition] + aux + S + V' delays inversion to the main clause to set a strict precondition.",
+      "explanationMm": "'Were we to + V1' သည် ကတိအတည်မပေးသေးဘဲ ဖြစ်နိုင်ခြေအပေးအယူတစ်ခုကို စမ်းသပ်ကမ်းလှမ်းရာတွင် သုံးသည်။ 'By no means + aux + S + V' ဖြင့် အထင်လွဲမှုကို ပြတ်သားစွာငြင်းဆိုနိုင်ပြီး 'Not until…' တွင် ပင်မဝါကျအပိုင်း၌ ကြိယာအကူကို ကတ္တားရှေ့ပို့ (Inversion) ရသည်။",
+      "formula": "Were + S + to V1, S + would V1 | By no means + aux + S + V | Not until + [clause], + aux + S + V",
+      "examples": [
+        {
+          "en": "Were we to extend the payment window, we would require a volume commitment.",
+          "mm": "ငွေပေးချေချိန်ကိုသာ တိုးပေးခဲ့မယ်ဆိုရင် အရေအတွက်အာမခံချက်တစ်ခု ပြန်လည်တောင်းဆိုရပါမည်။"
+        },
+        {
+          "en": "By no means are we walking away from the table; we simply find this clause untenable.",
+          "mm": "ကျွန်ုပ်တို့ ညှိနှိုင်းပွဲမှ လုံးဝထွက်ခွာနေခြင်းမဟုတ်ပါ—ဒီအချက်က ဆက်လက်လက်ခံရန် မဖြစ်နိုင်ကြောင်းသာ ဖော်ပြခြင်းဖြစ်သည်။"
+        },
+        {
+          "en": "Not until both sides confirm reciprocity can we sign the final agreement.",
+          "mm": "နှစ်ဖက်စလုံး အပြန်အလှန်မျှတမှုကို အတည်မပြုမချင်း အပြီးသတ်စာချုပ်ကို လက်မှတ်မထိုးနိုင်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l1-s4",
+      "type": "mcq",
+      "titleEn": "Precision Check: Register & Meaning",
+      "titleMm": "တိကျမှုစစ်ဆေးခြင်း - ဝေါဟာရအနုစိတ်",
+      "promptEn": "Which word best completes this executive statement: 'Accepting a 25% margin cut with zero volume guarantee is commercially ___.'",
+      "promptMm": "အမှုဆောင်အဆင့်ဝါကျကို အတိကျဆုံးဖြည့်စွက်မည့် စကားလုံးကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "untenable",
+          "textMm": "ဆက်လက်လက်ခံထိန်းသိမ်းရန် မဖြစ်နိုင်သော"
+        },
+        {
+          "id": "b",
+          "textEn": "reciprocal",
+          "textMm": "အပြန်အလှန်မျှတသော"
+        },
+        {
+          "id": "c",
+          "textEn": "pragmatic",
+          "textMm": "လက်တွေ့ကျသော"
+        },
+        {
+          "id": "d",
+          "textEn": "concessive",
+          "textMm": "အလျှော့ပေးသော"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! 'Commercially untenable' is a crisp C1 collocation meaning impossible to defend or sustain financially.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'commercially untenable' ဆိုသည်မှာ စီးပွားရေးအရ ဆက်လက်ရပ်တည်လက်ခံရန် လုံးဝမဖြစ်နိုင်ခြင်းဖြစ်သည်။",
+      "srsSeed": {
+        "en": "untenable",
+        "mm": "ဆက်လက်ထိန်းသိမ်းရန် မဖြစ်နိုင်သော",
+        "exampleEn": "With freight costs surging, the fixed-fee clause became commercially untenable."
+      }
+    },
+    {
+      "id": "c1-u1-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Mastering 'Not until' Inversion",
+      "titleMm": "'Not until' ရှေ့နောက်ပြောင်းသဒ္ဒါ လေ့ကျင့်ခန်း",
+      "promptEn": "Type the missing auxiliary verb to trigger C1 main-clause inversion.",
+      "promptMm": "ပင်မဝါကျတွင် ရှေ့နောက်ပြောင်းသဒ္ဒါမှန်ကန်စေရန် လိုအပ်သော ကြိယာအကူကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Not until the exclusivity cap was revised ",
+        " both parties break the deadlock."
+      ],
+      "correctAnswers": [
+        "did"
+      ],
+      "hintMm": "အတိတ်ကာလ (break = V1 ဖြစ်နေသဖြင့် d...)",
+      "feedbackEn": "Spot on! With 'Not until', inversion happens in the main clause ('did both parties break'), never inside the 'until' clause.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Not until' ဝါကျတွင် ရှေ့နောက်ပြောင်းခြင်းသည် ပင်မဝါကျ ('did both parties break') ၌သာ ဖြစ်ပေါ်သည်။"
+    },
+    {
+      "id": "c1-u1-l1-s6",
+      "type": "word_order",
+      "titleEn": "Float a Tentative Trade-Off",
+      "titleMm": "စမ်းသပ်အပေးအယူဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the words to construct a diplomatic 'Were we to…' offer.",
+      "promptMm": "'Were we to…' သံတမန်ရေးရာကမ်းလှမ်းချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့သာ ကနဦးကြေးကို လျှော့ပေးခဲ့မယ်ဆိုရင် အပြန်အလှန်အနေနဲ့ နှစ်နှစ်စာချုပ် သက်တမ်းတောင်းဆိုရပါမည်။",
+      "scrambledWords": [
+        "we",
+        "fee,",
+        "Were",
+        "upfront",
+        "expect",
+        "the",
+        "to",
+        "lower",
+        "would",
+        "we",
+        "reciprocity."
+      ],
+      "correctOrder": [
+        "Were",
+        "we",
+        "to",
+        "lower",
+        "the",
+        "upfront",
+        "fee,",
+        "we",
+        "would",
+        "expect",
+        "reciprocity."
+      ],
+      "feedbackEn": "Razor-sharp C1 negotiation syntax! You floated a conditional concession without committing prematurely.",
+      "feedbackMm": "C1 အဆင့် ညှိနှိုင်းရေးဝါကျတည်ဆောက်ပုံ အလွန်ထက်မြက်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "leverage / concession / reciprocity",
+          "mm": "ညှိနှိုင်းရေးအားသာချက် / အလျှော့ပေးချက် / အပြန်အလှန်မျှတမှု"
+        },
+        {
+          "en": "deadlock / impasse / untenable",
+          "mm": "တင်းမာရပ်တန့်မှု / ညှိမရသောအခြေအနေ / ဆက်လက်လက်ခံရန်မဖြစ်နိုင်သော"
+        },
+        {
+          "en": "Were we to + V1, we would...",
+          "mm": "... သာ လုပ်ပေးခဲ့မယ်ဆိုရင် ... (စမ်းသပ်ကမ်းလှမ်းချက်)"
+        },
+        {
+          "en": "By no means + aux + S + V | Not until..., + aux + S + V",
+          "mm": "လုံးဝမဟုတ်ပါ | ... မပြီးမချင်း ... မဖြစ်နိုင်ပါ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a high-stakes joint-venture contract negotiation at brisk 1.05x speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် 1.05x အမြန်နှုန်းဖြင့် ပူးပေါင်းလုပ်ငန်းစာချုပ်ညှိနှိုင်းပွဲတစ်ခုကို နားထောင်ပါမည်။"
+    }
+  ]
+}

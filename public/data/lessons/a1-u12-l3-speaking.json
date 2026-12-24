@@ -1,0 +1,161 @@
+{
+  "lessonId": "a1-u12-l3",
+  "unitId": "a1-u12",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Plans & Weekend Trips: Speaking & Shadowing",
+  "titleMm": "အစီအစဉ်များနှင့် စနေတနင်္ဂနွေ ခရီးစဉ်များ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u12-l4",
+  "slides": [
+    {
+      "id": "a1-u12-l3-s1",
+      "type": "intro",
+      "titleEn": "Share Your Weekend Plans",
+      "titleMm": "ပိတ်ရက်အစီအစဉ်တွေ ပြောပြကြမယ်",
+      "scenarioEn": "Practice smooth rhythm with 'going to' so you can chat naturally about weekend plans and upcoming trips.",
+      "scenarioMm": "'going to' ကို စည်းချက်မှန်မှန်နဲ့ သဘာဝကျကျ ပြောတတ်အောင် လေ့ကျင့်ပြီး ပိတ်ရက်ခရီးစဉ်အကြောင်း Roleplay စမ်းပြောကြည့်ရအောင်။",
+      "goalEn": "Ask 'What are you going to do this weekend?' and share your own plans smoothly.",
+      "goalMm": "'What are you going to do this weekend?' လို့ မေးတတ်ပြီး ကိုယ့်အစီအစဉ်ကို သွက်သွက်လက်လက် ပြောတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "book a hotel", "mm": "ဟိုတယ်ကြိုတင်ဘွတ်ကင်လုပ်သည်", "phonetic": "ဘွတ်ခ် အ ဟိုတယ်လ်" },
+        { "word": "by bus", "mm": "ဘတ်စ်ကားဖြင့်", "phonetic": "ဘိုင် ဘတ်(စ်)" },
+        { "word": "tonight", "mm": "ဒီည", "phonetic": "တူနိုက်" }
+      ]
+    },
+    {
+      "id": "a1-u12-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံဖိအား လေ့ကျင့်ခြင်း",
+      "targetPhrase": "We are going to visit Bagan.",
+      "syllables": [
+        { "text": "We", "stressed": false },
+        { "text": "are", "stressed": false },
+        { "text": "GO", "stressed": true },
+        { "text": "ing", "stressed": false },
+        { "text": "to", "stressed": false },
+        { "text": "VI", "stressed": true },
+        { "text": "sit", "stressed": false },
+        { "text": "Ba", "stressed": false },
+        { "text": "GAN", "stressed": true }
+      ],
+      "mmPhonetic": "ဝီ အာ ဂိုး-အင် တူ ဗစ်-ဇစ် ဘဂန်",
+      "meaningMm": "ကျွန်တော်တို့ ပုဂံကို သွားလည်ကြမယ်။",
+      "usageTipMm": "'GO'၊ 'VI' နဲ့ 'GAN' ကို ဖိထွက်ပြီး ကြားထဲက 'are', 'to' ကို ပေါ့ပေါ့လေး ဖြတ်ပြောပါ။"
+    },
+    {
+      "id": "a1-u12-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Asking Weekend Plans",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁)",
+      "promptEn": "Listen to this friendly Friday question and repeat smoothly.",
+      "promptMm": "သောကြာနေ့တွေမှာ မေးလေ့ရှိတဲ့ ဖော်ရွေတဲ့မေးခွန်းလေးကို နားထောင်ပြီး လိုက်ပြောကြည့်ပါ။",
+      "targetText": "What are you going to do this weekend?",
+      "mmPhonetic": "ဝှပ် အာ ယူ ဂိုးအင်း တူ ဒူ သစ်(စ်) ဝိခ်အန့်ဒ်?",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u12-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Booking a Hotel",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂)",
+      "promptEn": "Stress 'book', 'hotel', and 'tomorrow'. Repeat clearly!",
+      "promptMm": "'book'၊ 'hotel' နဲ့ 'tomorrow' ကို ဖိပြီး ကြည်ကြည်လင်လင် လိုက်ပြောပါ။",
+      "targetText": "I am going to book a hotel room tomorrow.",
+      "mmPhonetic": "အိုင် အမ် ဂိုးအင်း တူ ဘွတ်ခ် အ ဟိုတယ်လ် ရွမ်း တူမောရိုး",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u12-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Weekend Plans",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၁)",
+      "partnerName": "Olivia",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "What are your plans for this weekend?",
+      "partnerLineMm": "ဒီပိတ်ရက်အတွက် မင်းအစီအစဉ်တွေက ဘာလဲ?",
+      "userPromptEn": "I am going to take a trip to the beach.",
+      "userPromptMm": "ကျွန်တော် ကမ်းခြေကို ခရီးတိုထွက်မယ်။",
+      "expectedKeywords": ["going", "trip", "beach"]
+    },
+    {
+      "id": "a1-u12-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Travel Details",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၂)",
+      "partnerName": "Noah",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Are you going to travel by bus?",
+      "partnerLineMm": "ဘတ်စ်ကားနဲ့ သွားကြမှာလား?",
+      "userPromptEn": "Yes, we are going to buy bus tickets tomorrow.",
+      "userPromptMm": "ဟုတ်တယ်၊ မနက်ဖြန် ကားလက်မှတ်ဝယ်ကြမယ်။",
+      "expectedKeywords": ["going", "bus", "tickets"]
+    },
+    {
+      "id": "a1-u12-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Natural Reply",
+      "titleMm": "သဘာဝကျတဲ့ အဖြေကို ရွေးပါ",
+      "promptEn": "Your friend asks: 'What are you going to do tomorrow?' Which answer is correct?",
+      "promptMm": "သူငယ်ချင်းက 'What are you going to do tomorrow?' လို့မေးရင် ဘယ်အဖြေက အမှန်ကန်ဆုံးလဲ?",
+      "options": [
+        { "id": "a", "textEn": "I am going to visit my grandparents.", "textMm": "ကျွန်တော် အဘိုးအဘွားတွေဆီ သွားလည်မယ်။" },
+        { "id": "b", "textEn": "I am a doctor.", "textMm": "ကျွန်တော်က ဆရာဝန်ပါ။" },
+        { "id": "c", "textEn": "It is rainy yesterday.", "textMm": "သဒ္ဒါမမှန်ပါ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Natural and accurate! Match a 'going to' question with a 'going to' answer.",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! 'going to' နဲ့မေးတဲ့ အနာဂတ်မေးခွန်းကို 'going to' နဲ့ ပြန်ဖြေတာ အသဘာဝအကျဆုံးပါ။"
+    },
+    {
+      "id": "a1-u12-l3-s8",
+      "type": "word_order",
+      "titleEn": "Ask About Future Plans",
+      "titleMm": "မေးခွန်းဝါကျ စီပါ",
+      "promptEn": "Put the words in order to ask if your friend is going to visit their family.",
+      "promptMm": "မိသားစုဆီ သွားလည်မှာလားလို့ မေးတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မင်း မိသားစုဆီ သွားလည်မှာလား?",
+      "scrambledWords": ["your family?", "going to visit", "Are", "you"],
+      "correctOrder": ["Are", "you", "going to visit", "your family?"],
+      "feedbackEn": "Spot on! Flip 'You are' to 'Are you' to make a question.",
+      "feedbackMm": "မှန်ပါတယ်! မေးခွန်းမေးတဲ့အခါ 'You are' ကို 'Are you' လို့ ပြောင်းပြန်လှန်ရပါတယ်။",
+      "srsSeed": {
+        "term": "Are you going to visit...?",
+        "meaningMm": "မင်း ...ကို သွားလည်မှာလား?",
+        "exampleEn": "Are you going to visit your family?"
+      }
+    },
+    {
+      "id": "a1-u12-l3-s9",
+      "type": "fill_blank",
+      "titleEn": "Complete the Plan",
+      "titleMm": "အစီအစဉ်ဝါကျ ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Fill in the missing word to complete the future plan.",
+      "promptMm": "အနာဂတ်အစီအစဉ်ဝါကျမှန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["She is ", " to pack her bag tonight."],
+      "correctAnswers": ["going"],
+      "wordBank": ["going", "go", "goes"],
+      "hintMm": "'is ... to + Verb' ပုံစံကို သတိရပါ။",
+      "feedbackEn": "Correct! 'She is going to pack her bag tonight.'",
+      "feedbackMm": "မှန်ပါတယ်! 'is going to' ပုံစံအတိုင်း 'going' ကို ဖြည့်ရပါတယ်။"
+    },
+    {
+      "id": "a1-u12-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "What are you going to do this weekend?", "mm": "ဒီပိတ်ရက် ဘာလုပ်ဖို့အစီအစဉ်ရှိလဲ?" },
+        { "en": "We are GO-ing to VI-sit Ba-GAN.", "mm": "ကျွန်တော်တို့ ပုဂံကို သွားလည်ကြမယ်။" },
+        { "en": "I am going to book a hotel room.", "mm": "ဟိုတယ်အခန်း ကြိုတင်ဘွတ်ကင်လုပ်မယ်။" },
+        { "en": "Are you going to travel by bus?", "mm": "ဘတ်စ်ကားနဲ့ သွားကြမှာလား?" }
+      ],
+      "closingNoteEn": "Great speaking! Next, read a fun group chat itinerary for a weekend trip to Ngwesaung Beach.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ငွေဆောင်ကမ်းခြေ ခရီးစဉ် Group Chat လေး ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

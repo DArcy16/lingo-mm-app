@@ -1,0 +1,221 @@
+{
+  "lessonId": "c2-u11-l1",
+  "unitId": "c2-u11",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "AI Governance, Algorithmic Accountability & Technological Futures: Foundation & Core Vocab",
+  "titleMm": "AI အုပ်ချုပ်မှု၊ အယ်လ်ဂိုရီသမ် တာဝန်ခံမှုနှင့် နည်းပညာအနာဂတ် — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u11-l2",
+  "slides": [
+    {
+      "id": "c2-u11-l1-s1",
+      "type": "intro",
+      "titleEn": "Governing Automated Decisions",
+      "titleMm": "အလိုအလျောက် ဆုံးဖြတ်ချက်ချစနစ်များကို စီမံအုပ်ချုပ်ခြင်း",
+      "scenarioEn": "AI systems move faster than statutes. At C2 mastery, you rebut simplistic hype, calibrate oversight proportionally to risk, and pin responsibility squarely on accountable institutions.",
+      "scenarioMm": "AI နည်းပညာများသည် ဥပဒေများထက် ပိုမိုလျင်မြန်စွာ တိုးတက်နေပါသည်။ C2 အဆင့်တွင် ရိုးရှင်းလွန်းသော အလွန်အကျွံယူဆချက်များကို ချေပနိုင်ပြီး အန္တရာယ်အတိုင်းအတာနှင့်အညီ စောင့်ကြည့်ထိန်းကျောင်းမှုကို ချိန်ညှိတင်ပြနိုင်ရပါမည်။",
+      "goalEn": "Master 6 AI governance terms and three structures: To the extent that, Far from + V-ing, and No sooner had... than.",
+      "goalMm": "အဓိက AI အုပ်ချုပ်မှုဝေါဟာရ ၆ လုံးနှင့် To the extent that၊ Far from + V-ing၊ No sooner had... than သဒ္ဒါပုံစံ ၃ ခုကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        {
+          "en": "accountability",
+          "mm": "တာဝန်ခံမှု"
+        },
+        {
+          "en": "opacity",
+          "mm": "ပွင့်လင်းမြင်သာမှုမရှိခြင်း"
+        },
+        {
+          "en": "auditability",
+          "mm": "စစ်ဆေးအကဲဖြတ်နိုင်စွမ်း"
+        },
+        {
+          "en": "mitigation",
+          "mm": "လျှော့ချတားဆီးရေးဆောင်ရွက်ချက်"
+        }
+      ]
+    },
+    {
+      "id": "c2-u11-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core AI Governance Lexicon",
+      "titleMm": "အဓိက AI အုပ်ချုပ်မှု ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "accountability",
+          "ipa": "/əˌkaʊntəˈbɪləti/",
+          "mm": "တာဝန်ခံမှု",
+          "partOfSpeech": "noun",
+          "exampleEn": "Delegating hiring or credit scoring to software never dissolves institutional accountability.",
+          "exampleMm": "အလုပ်ခန့်ထားရေး သို့မဟုတ် ချေးငွေအမှတ်ပေးခြင်းကို ဆော့ဖ်ဝဲထံ လွှဲအပ်ခြင်းကြောင့် အဖွဲ့အစည်း၏ တာဝန်ခံမှု ပျောက်ကွယ်မသွားပါ။"
+        },
+        {
+          "en": "opacity",
+          "ipa": "/əʊˈpæsəti/",
+          "mm": "ပွင့်လင်းမြင်သာမှုမရှိခြင်း / နားလည်ရခက်ခြင်း",
+          "partOfSpeech": "noun",
+          "exampleEn": "Model opacity becomes unacceptable whenever citizens have a right to contest an adverse ruling.",
+          "exampleMm": "နိုင်ငံသားများသည် မိမိတို့အပေါ် သက်ရောက်သော ဆုံးဖြတ်ချက်ကို ကန့်ကွက်ပိုင်ခွင့်ရှိသည့်အခါတိုင်း မော်ဒယ်၏ မပွင့်လင်းမှုကို လက်ခံနိုင်စရာ မရှိပါ။"
+        },
+        {
+          "en": "auditability",
+          "ipa": "/ˌɔːdɪtəˈbɪləti/",
+          "mm": "စစ်ဆေးအကဲဖြတ်နိုင်စွမ်း",
+          "partOfSpeech": "noun",
+          "exampleEn": "Mandatory logging and independent auditability turn vague safety pledges into verifiable standards.",
+          "exampleMm": "မဖြစ်မနေ မှတ်တမ်းတင်ခြင်းနှင့် လွတ်လပ်စွာ စစ်ဆေးအကဲဖြတ်နိုင်စွမ်းတို့က မရေရာသော ဘေးကင်းရေးကတိကဝတ်များကို စစ်ဆေးနိုင်သော စံနှုန်းများအဖြစ် ပြောင်းလဲပေးသည်။"
+        },
+        {
+          "en": "alignment",
+          "ipa": "/əˈlaɪnmənt/",
+          "mm": "လူ့တန်ဖိုးနှင့် လိုက်လျောညီထွေဖြစ်မှု",
+          "partOfSpeech": "noun",
+          "exampleEn": "Technical alignment ensures an automated system optimizes for human intent rather than narrow proxy metrics.",
+          "exampleMm": "နည်းပညာဆိုင်ရာ လိုက်လျောညီထွေမှုက အလိုအလျောက်စနစ်ကို အပေါ်ယံကိန်းဂဏန်းများထက် လူသားရည်ရွယ်ချက်နှင့်အညီ လုပ်ဆောင်စေသည်။"
+        },
+        {
+          "en": "externality",
+          "ipa": "/ˌekstɜːˈnæləti/",
+          "mm": "ဘေးထွက်အကျိုးသက်ရောက်မှု",
+          "partOfSpeech": "noun",
+          "exampleEn": "Synthetic disinformation represents a systemic externality that private vendors rarely price in voluntarily.",
+          "exampleMm": "AI ဖြင့်ဖန်တီးသော သတင်းမှားများသည် ပုဂ္ဂလိကကုမ္ပဏီများက မိမိသဘောဖြင့် ထည့်သွင်းတွက်ချက်လေ့မရှိသော ဘေးထွက်အကျိုးသက်ရောက်မှု ဖြစ်သည်။"
+        },
+        {
+          "en": "mitigation",
+          "ipa": "/ˌmɪtɪˈɡeɪʃn/",
+          "mm": "လျှော့ချတားဆီးရေးဆောင်ရွက်ချက်",
+          "partOfSpeech": "noun",
+          "exampleEn": "Effective risk mitigation pairs pre-release testing with rapid rollback procedures after launch.",
+          "exampleMm": "ထိရောက်သော အန္တရာယ်လျှော့ချရေးသည် မထုတ်ပြန်မီ စမ်းသပ်ခြင်းနှင့် ထုတ်ပြန်ပြီးနောက် အမြန်ပြန်ရုပ်သိမ်းနိုင်သည့် လုပ်ထုံးလုပ်နည်းတို့ကို တွဲဖက်ထားသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u11-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Proportion, Rebuttal & Rapid Sequence",
+      "titleMm": "အချိုးကျချိန်ညှိမှု၊ ချေပချက်နှင့် အလျင်အမြန်အပြောင်းအလဲ",
+      "ruleTitleEn": "C2 Technology Policy Syntax",
+      "ruleTitleMm": "အဆင့်မြင့် နည်းပညာမူဝါဒ ဝါကျဖွဲ့စည်းပုံ",
+      "explanationEn": "Use 'To the extent that + clause' to calibrate regulation proportionally to actual risk. Use 'Far from + V-ing' to overturn an overly optimistic or simplistic claim. Use 'No sooner had + S + V3 + than...' to capture how swiftly risks follow deployment.",
+      "explanationMm": "အန္တရာယ်အတိုင်းအတာနှင့်အညီ စည်းမျဉ်းချိန်ညှိရန် 'To the extent that + ဝါကျ'၊ ရိုးရှင်းလွန်းသောယူဆချက်ကို ချေပရန် 'Far from + V-ing' နှင့် နည်းပညာဖြန့်ချိပြီးသည်နှင့် အန္တရာယ်များ မည်မျှလျင်မြန်စွာ ပေါ်လာကြောင်း ပြရန် 'No sooner had + ကတ္တား + V3 + than...' တို့ကို သုံးပါ။",
+      "formula": "Far from [V-ing], [X]. To the extent that [risk], [oversight]. No sooner had [launch] than [issue].",
+      "examples": [
+        {
+          "en": "Far from eliminating bias, unexamined training data often automates historical discrimination at scale.",
+          "mm": "ဘက်လိုက်မှုကို ဖယ်ရှားပေးမည့်အစား မစစ်ဆေးထားသော လေ့ကျင့်ရေးအချက်အလက်များက သမိုင်းဝင်ခွဲခြားဆက်ဆံမှုကို အကြီးအကျယ် အလိုအလျောက်လုပ်ဆောင်မိတတ်သည်။"
+        },
+        {
+          "en": "To the extent that automated tools shape medical or legal outcomes, independent auditability is mandatory.",
+          "mm": "အလိုအလျောက်စနစ်များက ဆေးဘက်ဆိုင်ရာ သို့မဟုတ် ဥပဒေဆိုင်ရာ ရလဒ်များကို လွှမ်းမိုးသည့်အတိုင်းအတာအထိ လွတ်လပ်စွာ စစ်ဆေးနိုင်စွမ်းသည် မဖြစ်မနေ လိုအပ်သည်။"
+        },
+        {
+          "en": "No sooner had the model launched than regulators uncovered gaps in its mitigation safeguards.",
+          "mm": "မော်ဒယ်ကို ဖြန့်ချိလိုက်သည်နှင့်တစ်ပြိုင်နက် စည်းမျဉ်းထိန်းသိမ်းရေးအဖွဲ့များက ၎င်း၏ အန္တရာယ်လျှော့ချရေး အကာအကွယ်များတွင် ဟာကွက်များ တွေ့ရှိခဲ့သည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u11-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Exact Governance Term",
+      "titleMm": "အသင့်တော်ဆုံး AI အုပ်ချုပ်မှုဝေါဟာရကို ရွေးပါ",
+      "promptEn": "Which term denotes the property that allows independent inspectors to examine and verify how an automated system behaves?",
+      "promptMm": "အလိုအလျောက်စနစ်တစ်ခု မည်သို့အလုပ်လုပ်သည်ကို လွတ်လပ်သော စစ်ဆေးရေးမှူးများက စစ်ဆေးအတည်ပြုနိုင်စွမ်းကို မည်သည့်ဝေါဟာရဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "auditability"
+        },
+        {
+          "id": "b",
+          "text": "opacity"
+        },
+        {
+          "id": "c",
+          "text": "externality"
+        },
+        {
+          "id": "d",
+          "text": "alignment"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Auditability turns internal safety claims into externally verifiable facts.",
+      "feedbackMm": "မှန်ပါတယ်။ Auditability သည် ပြင်ပမှ လွတ်လပ်စွာ စစ်ဆေးအတည်ပြုနိုင်စွမ်းကို ဆိုလိုပါသည်။",
+      "srsSeed": true
+    },
+    {
+      "id": "c2-u11-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Proportionality & Rebuttal Connectors",
+      "titleMm": "အချိုးကျချိန်ညှိမှုနှင့် ချေပစကားစု ဖြည့်ပါ",
+      "promptEn": "Complete the policy statement with the exact connector phrases.",
+      "promptMm": "မူဝါဒဝါကျကို မှန်ကန်သော ချိတ်ဆက်စကားစုများဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " replacing human judgment, automation shifts oversight burden ",
+        " systems affect fundamental rights."
+      ],
+      "correctAnswers": [
+        "Far from",
+        "to the extent that"
+      ],
+      "hintMm": "'Far from' နှင့် 'to the extent that' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Exact. Notice how 'Far from' precedes the gerund 'replacing'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Far from' နောက်တွင် V-ing ပုံစံ 'replacing' ကို တွဲသုံးထားကြောင်း သတိပြုပါ။"
+    },
+    {
+      "id": "c2-u11-l1-s6",
+      "type": "word_order",
+      "titleEn": "Inverted Disruption Clause",
+      "titleMm": "အလျင်အမြန်အပြောင်းအလဲပြ ဝါကျပြန်စီပါ",
+      "promptEn": "Arrange the words into a formal 'No sooner...' sentence.",
+      "promptMm": "'No sooner...' ပုံစံဖြင့် တရားဝင်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "စနစ်ကို အသုံးပြုလိုက်သည်နှင့်တစ်ပြိုင်နက် စစ်ဆေးရေးမှူးများက လျှို့ဝှက်ဘက်လိုက်မှုများကို တွေ့ရှိခဲ့သည်။",
+      "scrambledWords": [
+        "than auditors",
+        "No sooner",
+        "had the tool deployed",
+        "spotted hidden bias."
+      ],
+      "correctOrder": [
+        "No sooner",
+        "had the tool deployed",
+        "than auditors",
+        "spotted hidden bias."
+      ],
+      "feedbackEn": "Crisp inversion: 'had' precedes the subject after 'No sooner', followed by 'than'.",
+      "feedbackMm": "'No sooner' နောက်တွင် 'had' ကို ကတ္တားရှေ့ထားပြီး 'than' ဖြင့် ဆက်ထားသော အလွန်ကောင်းမွန်သည့် ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l1-s7",
+      "type": "recap",
+      "titleEn": "Unit 11 Foundation Cheat Sheet",
+      "titleMm": "အခန်း ၁၁ အခြေခံ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Far from + [V-ing]",
+          "mm": "...မည်သည့်အစား / လုံးဝဆန့်ကျင်ဘက်အနေဖြင့်"
+        },
+        {
+          "en": "To the extent that + [clause]",
+          "mm": "...သည့် အတိုင်းအတာအထိ"
+        },
+        {
+          "en": "No sooner had [S] [V3] than...",
+          "mm": "...သည်နှင့် တစ်ပြိုင်နက်"
+        },
+        {
+          "en": "opacity vs. auditability",
+          "mm": "မပွင့်လင်းမှု နှင့် စစ်ဆေးအကဲဖြတ်နိုင်စွမ်း"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-speaker regulatory hearing on automated scoring at 1.1x pace.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် အလိုအလျောက်အမှတ်ပေးစနစ်များဆိုင်ရာ ကြားနာဆွေးနွေးပွဲကို 1.1x အမြန်နှုန်းဖြင့် နားထောင်ရပါမည်။"
+    }
+  ]
+}

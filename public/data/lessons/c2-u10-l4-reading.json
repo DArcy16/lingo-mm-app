@@ -1,0 +1,180 @@
+{
+  "lessonId": "c2-u10-l4",
+  "unitId": "c2-u10",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "Bioethics, Public Health Governance & Global Equity: Reading Comprehension",
+  "titleMm": "ဇီဝကျင့်ဝတ်၊ ပြည်သူ့ကျန်းမာရေး အုပ်ချုပ်မှုနှင့် ကမ္ဘာလုံးဆိုင်ရာ တန်းတူညီမျှမှု — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u10-l5",
+  "slides": [
+    {
+      "id": "c2-u10-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Global Health Policy Essays",
+      "titleMm": "ကမ္ဘာလုံးဆိုင်ရာ ကျန်းမာရေးမူဝါဒ ဆောင်းပါးဖတ်ရှုခြင်း",
+      "scenarioEn": "Read Dr. Yee Mon's analysis of how public health governance reconciles non-maleficence, surveillance, and allocative justice.",
+      "scenarioMm": "ပြည်သူ့ကျန်းမာရေး အုပ်ချုပ်မှုက အန္တရာယ်မပြုရေးမူ၊ စောင့်ကြည့်ထောက်လှမ်းမှုနှင့် တရားမျှတစွာ ခွဲဝေမှုတို့ကို မည်သို့ ချိန်ညှိကြောင်း ဒေါက်တာရီမွန်၏ သုံးသပ်ချက်ကို ဖတ်ရှုပါ။",
+      "goalEn": "Synthesize ethical principles and decode 6 specialized public-health terms.",
+      "goalMm": "ကျင့်ဝတ်မူဝါဒများကို ပေါင်းစပ်နားလည်ပြီး ကျန်းမာရေးမူဝါဒဆိုင်ရာ ဝေါဟာရ ၆ လုံးကို လေ့လာရန်။"
+    },
+    {
+      "id": "c2-u10-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Beyond Scarcity: Ethics in Global Health Governance",
+      "titleMm": "ရှားပါးမှုကို ကျော်လွန်ခြင်း — ကမ္ဘာလုံးဆိုင်ရာ ကျန်းမာရေးအုပ်ချုပ်မှု ကျင့်ဝတ်",
+      "format": "essay",
+      "senderOrAuthor": "Dr. Yee Mon, Global Health Ethics Fellow",
+      "paragraphs": [
+        "Even granting that emergency disease surveillance demands rapid data sharing, public-health measures fail when authorities treat citizens merely as statistical inputs. Without informed consent where feasible and a firm commitment to non-maleficence, intrusive mandates breed resistance that undermines containment.",
+        "At the international level, debates over a temporary patent waiver illustrate the friction between private incentive and treating life-saving vaccines as a global public good. Allocative justice requires factoring in baseline health capacity rather than letting purchasing power alone dictate survival.",
+        "Durable preparedness therefore rests on mutual stewardship: wealthier systems strengthen regional manufacturing now, lest future crises repeat the same inequitable scramble."
+      ],
+      "glossary": [
+        {
+          "word": "informed consent",
+          "mm": "အခြေအနေအမှန်သိရှိပြီး ပေးအပ်သော သဘောတူညီချက်"
+        },
+        {
+          "word": "allocative justice",
+          "mm": "အရင်းအမြစ်ကို တရားမျှတစွာ ခွဲဝေပေးမှု"
+        },
+        {
+          "word": "patent waiver",
+          "mm": "မူပိုင်ခွင့် ယာယီကင်းလွတ်ခွင့်"
+        },
+        {
+          "word": "non-maleficence",
+          "mm": "အန္တရာယ်မပြုခြင်း / ထိခိုက်နစ်နာမှု မဖြစ်စေရေးမူ"
+        },
+        {
+          "word": "public good",
+          "mm": "အများပြည်သူအကျိုးပြု အရင်းအမြစ်"
+        },
+        {
+          "word": "surveillance",
+          "mm": "ရောဂါဖြစ်ပွားမှု စောင့်ကြည့်ထောက်လှမ်းခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "c2-u10-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: Author's Warning",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၁ — စာရေးသူ၏ သတိပေးချက်",
+      "promptEn": "Why do intrusive public-health mandates backfire according to Paragraph 1?",
+      "promptMm": "စာပိုဒ် ၁ အရ တင်းကျပ်သော ပြည်သူ့ကျန်းမာရေး အမိန့်များသည် အဘယ်ကြောင့် ဆန့်ကျင်ဘက်အကျိုးသက်ရောက်မှု ဖြစ်စေသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "Treating citizens as mere data without consent or non-maleficence breeds resistance."
+        },
+        {
+          "id": "b",
+          "text": "Epidemiologists dislike rapid data sharing during outbreaks."
+        },
+        {
+          "id": "c",
+          "text": "Vaccines lose potency when shared internationally."
+        },
+        {
+          "id": "d",
+          "text": "Regional manufacturing always costs more than emergency imports."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact. Resistance undermines containment whenever consent and non-maleficence are neglected.",
+      "feedbackMm": "မှန်ပါတယ်။ သဘောတူညီချက်နှင့် အန္တရာယ်မပြုရေးမူကို လျစ်လျူရှုပါက အများပြည်သူ၏ ကန့်ကွက်မှုကြောင့် ရောဂါထိန်းချုပ်ရေး ထိခိုက်ပါသည်။"
+    },
+    {
+      "id": "c2-u10-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Allocative Justice",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၂ — တရားမျှတစွာ ခွဲဝေမှု",
+      "promptEn": "Check the statement against Paragraph 2.",
+      "promptMm": "စာပိုဒ် ၂ နှင့် တိုက်ဆိုင်စစ်ဆေးပါ။",
+      "excerptEn": "Allocative justice requires factoring in baseline health capacity rather than letting purchasing power alone dictate survival.",
+      "statementEn": "Allocative justice recommends letting purchasing power alone determine who receives scarce medicines.",
+      "statementMm": "တရားမျှတစွာ ခွဲဝေမှုမူက ရှားပါးဆေးဝါးများကို မည်သူရသင့်သည်ဟူသော ဆုံးဖြတ်ချက်ကို ဝယ်နိုင်အားတစ်ခုတည်းအပေါ် ထားရှိရန် အကြံပြုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Paragraph 2 explicitly opposes letting purchasing power alone dictate survival.",
+      "feedbackMm": "မှားပါတယ်။ ဝယ်နိုင်အားတစ်ခုတည်းဖြင့် ဆုံးဖြတ်ခြင်းကို ဆန့်ကျင်ပြီး အခြေခံကျန်းမာရေးစွမ်းဆောင်ရည်ကို ထည့်သွင်းစဉ်းစားရန် ဖော်ပြထားပါသည်။"
+    },
+    {
+      "id": "c2-u10-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Meaning of 'non-maleficence'",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၃ — 'non-maleficence' ၏ အဓိပ္ပာယ်",
+      "promptEn": "In medical ethics, 'non-maleficence' means the duty to:",
+      "promptMm": "ဆေးပညာကျင့်ဝတ်တွင် 'non-maleficence' ဆိုသည်မှာ မည်သည့်တာဝန်ကို ဆိုလိုသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "avoid causing unnecessary harm"
+        },
+        {
+          "id": "b",
+          "text": "maximize corporate patent revenue"
+        },
+        {
+          "id": "c",
+          "text": "publish every patient's private name"
+        },
+        {
+          "id": "d",
+          "text": "waive all clinical safety checks"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Non-maleficence is the foundational 'do no harm' principle.",
+      "feedbackMm": "မှန်ပါတယ်။ ထိခိုက်နစ်နာမှု မဖြစ်စေရန် ရှောင်ကြဉ်ခြင်းသည် အခြေခံဆေးပညာကျင့်ဝတ် ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u10-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Key Term",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၄ — အဓိကဝေါဟာရ ဖြည့်ပါ",
+      "promptEn": "Complete the sentence from Paragraph 3.",
+      "promptMm": "စာပိုဒ် ၃ မှ ဝါကျကို မှန်ကန်သော စကားလုံးများဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Durable preparedness rests on mutual ",
+        ", ",
+        " future crises repeat the same inequitable scramble."
+      ],
+      "correctAnswers": [
+        "stewardship",
+        "lest"
+      ],
+      "hintMm": "စာပိုဒ် ၃ မှ 'stewardship' နှင့် 'lest' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Accurate recall.",
+      "feedbackMm": "တိကျမှန်ကန်စွာ ဖြေဆိုနိုင်ခဲ့ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "non-maleficence",
+          "mm": "ထိခိုက်နစ်နာမှု မဖြစ်စေရေးမူ"
+        },
+        {
+          "en": "allocative justice",
+          "mm": "တရားမျှတစွာ ခွဲဝေပေးမှု"
+        },
+        {
+          "en": "patent waiver",
+          "mm": "မူပိုင်ခွင့် ယာယီကင်းလွတ်ခွင့်"
+        },
+        {
+          "en": "global public good",
+          "mm": "ကမ္ဘာလုံးဆိုင်ရာ အများပြည်သူအကျိုးပြု အရင်းအမြစ်"
+        }
+      ],
+      "closingNoteEn": "Next, write a 60+ word bioethics policy brief using the three-move blueprint.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် စကားလုံး ၆၀ ကျော်ပါသော ဇီဝကျင့်ဝတ်မူဝါဒ အကျဉ်းချုပ်စာတမ်းကို ရေးသားရပါမည်။"
+    }
+  ]
+}

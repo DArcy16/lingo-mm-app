@@ -1,0 +1,169 @@
+{
+  "lessonId": "c1-u4-l5",
+  "unitId": "c1-u4",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Writing a C1 Behavioral Strategy Note",
+  "titleMm": "C1 အဆင့် အပြုအမူဆိုင်ရာ မဟာဗျူဟာမှတ်စု ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u4-l6",
+  "slides": [
+    {
+      "id": "c1-u4-l5-s1",
+      "type": "intro",
+      "titleEn": "Designing Smarter Decisions in Writing",
+      "titleMm": "ပိုမိုထက်မြက်သော ဆုံးဖြတ်ချက်ဒီဇိုင်းကို စာဖြင့်တင်ပြခြင်း",
+      "scenarioEn": "Your leadership team is puzzled by a counterintuitive business problem—such as low adoption of a savings tool, stalled sign-ups on a cluttered pricing page, or reluctance to end a failing project. Draft a concise C1 Behavioral Strategy Note.",
+      "scenarioMm": "သင့်ခေါင်းဆောင်မှုအဖွဲ့သည် သာမန်အတွေးနှင့်ဆန့်ကျင်ဘက်ဖြစ်နေသော လုပ်ငန်းပြဿနာတစ်ခု (ဥပမာ - ငွေစုအက်ပ်အသုံးနည်းခြင်း၊ ဈေးနှုန်းစာမျက်နှာရှုပ်ထွေးခြင်း သို့မဟုတ် ရှုံးနေသောစီမံကိန်းကို မရပ်နိုင်ခြင်း) ကို ကြုံနေရသည်။ C1 အပြုအမူဆိုင်ရာ မဟာဗျူဟာမှတ်စု ရေးသားတင်ပြပါ။",
+      "goalEn": "Write a 50+ word C1 Strategy Note using 'So + adj + is…' or 'Such is…' inversion and concrete choice-architecture fixes.",
+      "goalMm": "'So + adj + is…' သို့မဟုတ် 'Such is…' ရှေ့နောက်ပြောင်းသဒ္ဒါနှင့် လက်တွေ့ရွေးချယ်မှုဒီဇိုင်းဖြေရှင်းချက်ပါဝင်သော စကားလုံး ၅၀+ ရှိ C1 မဟာဗျူဟာမှတ်စု ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u4-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Step C1 Behavioral Strategy Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့် C1 အပြုအမူဆိုင်ရာ မဟာဗျူဟာပုံစံ",
+      "patternTitleEn": "Counterintuitive Symptom → Bias Diagnosis ('So / Such') → Ethical Choice Redesign",
+      "patternTitleMm": "ဆန့်ကျင်ဘက်လက္ခဏာ → ဘက်လိုက်ချက်သုံးသပ်မှု ('So / Such') → ကျင့်ဝတ်နှင့်ညီသော ဒီဇိုင်းပြုပြင်မှု",
+      "burmeseOrderBlocks": [
+        "၁။ သာမန်အတွေးနှင့်ဆန့်ကျင်ဘက် ဖြစ်နေသော လုပ်ငန်းရလဒ်ကို တင်ပြပါ",
+        "၂။ So pervasive is… / Such is the pull of… သုံး၍ အဓိကတွေးခေါ်မှုဘက်လိုက်ချက်ကို ထောက်ပြပါ",
+        "၃။ Nudge ၊ ပုံသေရွေးချယ်မှု သို့မဟုတ် ကြိုတင်ကတိကဝတ်ဖြင့် ဖြေရှင်းနည်း အကြံပြုပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Symptom: Offering twelve flexible tiers produced a counterintuitive drop in sign-ups.",
+        "2. Diagnosis: So pervasive is cognitive friction—and such is the pull of loss aversion—that undecided users simply postpone action.",
+        "3. Ethical Redesign: Trimming the page to three transparent tiers and adding an opt-out pre-commitment nudge aligns incentives with users' long-term goals."
+      ],
+      "noteMm": "C1 မဟာဗျူဟာမှတ်စုတွင် 'So + adj + is…' နှင့် 'Such is…' တို့ကို တစ်ကြိမ်စီ ချိန်ဆသုံးခြင်းက စာဖတ်သူကို ချက်ချင်းဆွဲဆောင်နိုင်သည်။"
+    },
+    {
+      "id": "c1-u4-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: 'So + Adj' Diagnosis",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၁ - 'So + Adj' သုံးသပ်ချက်",
+      "promptEn": "Order the words to write an emphatic behavioral diagnosis.",
+      "promptMm": "အလေးပေးအပြုအမူသုံးသပ်ချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ပုံသေရွေးချယ်မှုများသည် အလွန်ဆွဲဆောင်အားကောင်းသဖြင့် ဒီဇိုင်နာများအနေဖြင့် ကျင့်ဝတ်စည်းမျဉ်းများကို လေးစားရမည်။",
+      "scrambledWords": [
+        "defaults",
+        "designers",
+        "ethical",
+        "So",
+        "that",
+        "persuasive",
+        "must",
+        "are",
+        "boundaries.",
+        "respect"
+      ],
+      "correctOrder": [
+        "So",
+        "persuasive",
+        "are",
+        "defaults",
+        "that",
+        "designers",
+        "must",
+        "respect",
+        "ethical",
+        "boundaries."
+      ],
+      "feedbackEn": "Crisp and authoritative! Notice plural 'are' agreeing with 'defaults'.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'defaults' အများကိန်းဖြစ်သဖြင့် 'are' သုံးထားသည်ကို သတိပြုပါ။"
+    },
+    {
+      "id": "c1-u4-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Naming the Mechanism",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၂ - ယန္တရားကို တိကျစွာဖော်ပြခြင်း",
+      "promptEn": "Tap the right words to complete this behavioral-design insight.",
+      "promptMm": "အပြုအမူဒီဇိုင်းသုံးသပ်ချက်ဝါကျ ပြည့်စုံစေရန် မှန်ကန်သောစကားလုံးများ နှိပ်ပါ။",
+      "mode": "tap",
+      "sentenceParts": [
+        "Because users rely on quick ",
+        " under time pressure, adding a transparent ",
+        " outperforms lengthy instructions."
+      ],
+      "correctAnswers": [
+        "heuristics",
+        "nudge"
+      ],
+      "wordBank": [
+        "heuristics",
+        "nudge",
+        "allegations",
+        "disparities"
+      ],
+      "hintMm": "ဦးနှောက်ဖြတ်လမ်းနည်းများ (heuristics) နှင့် ညင်သာသောလမ်းညွှန်ချက် (nudge) ကို ရွေးပါ။",
+      "feedbackEn": "Exact C1 precision!",
+      "feedbackMm": "C1 အဆင့် တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: 'Such is' Inversion",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၃ - 'Such is' ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "promptEn": "Type the missing verb to complete the inverted noun-phrase opening.",
+      "promptMm": "နာမ်စုရှေ့နောက်ပြောင်းဝါကျ ပြည့်စုံစေရန် လိုအပ်သောကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Such ",
+        " the strength of human inertia that automatic enrollment routinely doubles savings."
+      ],
+      "correctAnswers": [
+        "is"
+      ],
+      "hintMm": "the strength (singular) → i...",
+      "feedbackEn": "Spot on! 'Such is the strength of… that…' elevates analytical prose effortlessly.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write a C1 Behavioral Strategy Note",
+      "titleMm": "C1 အပြုအမူဆိုင်ရာ မဟာဗျူဟာမှတ်စု ရေးသားပါ",
+      "promptEn": "Draft a 50+ word Behavioral Strategy Note explaining a counterintuitive decision problem (e.g., low savings adoption, cluttered pricing tiers, or sunk-cost persistence). Diagnose the bias using 'So + adj + is…' or 'Such is…', and recommend an ethical nudge or incentive redesign.",
+      "promptMm": "သာမန်အတွေးနှင့်ဆန့်ကျင်ဘက်ဖြစ်နေသော ဆုံးဖြတ်ချက်ပြဿနာတစ်ခု (ဥပမာ - ငွေစုအက်ပ်အသုံးနည်းခြင်း၊ ဈေးနှုန်းအဆင့်များလွန်းခြင်း သို့မဟုတ် ကုန်ကျပြီးစရိတ်ဘက်လိုက်မှု) ကို သုံးသပ်သည့် စကားလုံး ၅၀ အထက်ရှိ C1 မဟာဗျူဟာမှတ်စု ရေးသားပါ။ 'So + adj + is…' သို့မဟုတ် 'Such is…' နှင့် 'counterintuitive' ၊ 'aversion' ၊ 'incentive' တို့ ထည့်သွင်းရေးသားပါ။",
+      "minWords": 50,
+      "placeholderEn": "Recent field tests revealed a counterintuitive drop in enrollment despite higher bonuses...",
+      "requiredKeywords": [
+        "counterintuitive",
+        "aversion",
+        "incentive"
+      ],
+      "selfCheckItems": [
+        "Described a counterintuitive behavioral symptom clearly",
+        "Used 'So + adj + is/are… that…' or 'Such is… that…' inversion",
+        "Proposed an ethical nudge, pre-commitment, or simplified default rather than manipulation",
+        "Wrote at least 50 sharp, analytical C1 words"
+      ],
+      "modelAnswerEn": "Recent field tests revealed a counterintuitive drop in savings enrollment despite a two-percent cash incentive. So pervasive is cognitive friction across twelve complex tiers that busy users rely on avoidance heuristics and postpone deciding. Furthermore, such is the pull of loss aversion that locking away money today feels painful compared with a distant bonus. By trimming choices to three transparent tiers and introducing a pre-commitment payday nudge, we can align ethical choice architecture with users' long-term financial goals.",
+      "modelAnswerMm": "မကြာသေးမီက ကွင်းဆင်းစမ်းသပ်မှုများတွင် ၂ ရာခိုင်နှုန်း ငွေသားလှုံ့ဆော်ဆုကြေးပေးထားသော်လည်း ငွေစုစာရင်းသွင်းမှု ကျဆင်းသွားသည့် သာမန်အတွေးနှင့်ဆန့်ကျင်ဘက်ရလဒ် ပေါ်ထွက်ခဲ့သည်။ ရှုပ်ထွေးသောအဆင့် ၁၂ ခုကြောင့် တွေးခေါ်မှုဝန်ထုပ်ဝန်ပိုး အလွန်လွှမ်းမိုးနေသဖြင့် အလုပ်များသောအသုံးပြုသူများသည် ဆုံးဖြတ်ချက်မချဘဲ ရွှေ့ဆိုင်းလိုက်ကြသည်။ ထို့အပြင် ဆုံးရှုံးမှုရှောင်ကြဉ်စိတ်၏ ဆွဲအားကြီးမားလွန်းသဖြင့် ယနေ့ငွေစုထားလိုက်ရခြင်းက အဝေးကဆုကြေးထက် ပိုမိုနာကျင်သလို ခံစားရသည်။ ရွေးချယ်စရာကို ပွင့်လင်းမြင်သာသော အဆင့် ၃ ခုသို့လျှော့ချပြီး လစာထုတ်ရက် ကြိုတင်ကတိကဝတ်လမ်းညွှန်ချက် (Nudge) ထည့်သွင်းခြင်းဖြင့် ကျင့်ဝတ်နှင့်ညီသော ရွေးချယ်မှုဗိသုကာကို အသုံးပြုသူများ၏ ရေရှည်ဘဏ္ဍာရေးရည်မှန်းချက်နှင့် ချိတ်ဆက်နိုင်မည်ဖြစ်သည်။",
+      "feedbackEn": "Insightful, structured, and unmistakably C1! You blended behavioral theory with practical strategy cleanly.",
+      "feedbackMm": "ထိုးထွင်းသိမြင်မှုကောင်းပြီး ဖွဲ့စည်းပုံသပ်ရပ်သော C1 မဟာဗျူဟာမှတ်စု ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "စာရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "a counterintuitive drop despite higher incentives",
+          "mm": "လှုံ့ဆော်ဆုကြေးပိုမြင့်သော်လည်း ဆန့်ကျင်ဘက်ကျဆင်းသွားမှု"
+        },
+        {
+          "en": "So pervasive is cognitive friction that...",
+          "mm": "တွေးခေါ်မှုဝန်ထုပ်ဝန်ပိုး အလွန်လွှမ်းမိုးနေသဖြင့် ..."
+        },
+        {
+          "en": "Such is the pull of loss aversion that...",
+          "mm": "ဆုံးရှုံးမှုရှောင်ကြဉ်စိတ်၏ ဆွဲအားကြီးမားလွန်းသဖြင့် ..."
+        }
+      ],
+      "closingNoteEn": "Ready for the C1 Unit 4 Boss Challenge? Score 80%+ to master Behavioral Economics & Decision-Making!",
+      "closingNoteMm": "C1 Unit 4 Boss Challenge အတွက် အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက် ရယူလိုက်ပါ!"
+    }
+  ]
+}

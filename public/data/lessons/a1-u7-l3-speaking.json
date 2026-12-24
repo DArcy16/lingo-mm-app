@@ -1,0 +1,205 @@
+{
+  "lessonId": "a1-u7-l3",
+  "unitId": "a1-u7",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Weather & Seasons: Speaking & Shadowing",
+  "titleMm": "ရာသီဥတုနှင့် ဥတုများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u7-l4",
+  "slides": [
+    {
+      "id": "a1-u7-l3-s1",
+      "type": "intro",
+      "titleEn": "Master Friendly Weather Small Talk",
+      "titleMm": "ရာသီဥတုအကြောင်း ဖော်ဖော်ရွေရွေ စကားစပြောခြင်း",
+      "scenarioEn": "Practice natural rhythm when asking about the weather and recommending your favorite season.",
+      "scenarioMm": "ရာသီဥတုမေးတာနဲ့ ကိုယ်အကြိုက်ဆုံးရာသီအကြောင်း ပြောပြတာတွေကို သဘာဝကျကျ အသံထွက်လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Ask 'What is the weather like?' and share seasonal tips across two roleplay turns.",
+      "goalMm": "'What is the weather like?' မေးခွန်းနဲ့ ရာသီဥတုအကြံပြုချက်များကို စကားပြောအတို ၂ ခုဖြင့် ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u7-l3-s2",
+      "type": "speaking_model",
+      "targetPhrase": "What is the weather like today?",
+      "syllables": [
+        {
+          "text": "WHAT",
+          "stressed": true
+        },
+        {
+          "text": "is",
+          "stressed": false
+        },
+        {
+          "text": "the",
+          "stressed": false
+        },
+        {
+          "text": "WEA-ther",
+          "stressed": true
+        },
+        {
+          "text": "like",
+          "stressed": false
+        },
+        {
+          "text": "to-DAY?",
+          "stressed": true
+        }
+      ],
+      "mmPhonetic": "ဝှတ်တ် အစ်စ် သ ဝဲ-သား လိုက်ခ် တူ-ဒေး?",
+      "meaningMm": "ဒီနေ့ ရာသီဥတု ဘယ်လိုနေလဲ။",
+      "usageTipMm": "WHAT, WEA-ther, to-DAY ကို အဓိကအသံဖိပြောပြီး is the နဲ့ like ကို ပေါ့ပေါ့လေး ဖြတ်ပြောပါ။"
+    },
+    {
+      "id": "a1-u7-l3-s3",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 1: Practice describing a rainy day and reminding a friend.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၁) — မိုးရွာတဲ့နေ့အကြောင်း သတိပေးပြောတဲ့စာကြောင်းကို လိုက်ပြောကြည့်ပါ။",
+      "targetText": "It is rainy and windy today, so bring your umbrella.",
+      "mmPhonetic": "အစ်တ် အစ်စ် ရိန်းနီ အန် ဝင်းန်ဒီ တူဒေး၊ ဆိုး ဘရင်း ယော် အမ်ဘရဲလား။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u7-l3-s4",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 2: Practice talking about your favorite season.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ကိုယ်အကြိုက်ဆုံးရာသီအကြောင်း ပြောတဲ့စာကြောင်းကို လိုက်ပြောကြည့်ပါ။",
+      "targetText": "My favorite season is the cool season because it is sunny and fresh.",
+      "mmPhonetic": "မိုင် ဖေးဗရစ်တ် စီဇင်န် အစ်စ် သ ကူးလ် စီဇင်န် ဘီကော့စ် အစ်တ် အစ်စ် ဆန်းနီ အန် ဖရက်ရှ်။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u7-l3-s5",
+      "type": "speaking_roleplay",
+      "partnerName": "Hannah",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hey! I am about to leave home. What is the weather like outside right now?",
+      "partnerLineMm": "ဟေး! အိမ်ကထွက်တော့မလို့။ အခုအပြင်မှာ ရာသီဥတု ဘယ်လိုနေလဲ။",
+      "userPromptEn": "It is cloudy and raining right now, so don't forget your umbrella!",
+      "userPromptMm": "အခု မိုးအုံ့ပြီး မိုးရွာနေတယ်၊ ထီးယူဖို့မမေ့နဲ့နော်လို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "raining",
+        "umbrella"
+      ]
+    },
+    {
+      "id": "a1-u7-l3-s6",
+      "type": "speaking_roleplay",
+      "partnerName": "Mark",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "I want to visit Myanmar next year. What is your favorite season?",
+      "partnerLineMm": "နောက်နှစ် မြန်မာပြည်လာလည်ချင်တယ်။ မင်းအကြိုက်ဆုံးရာသီက ဘယ်ရာသီလဲ။",
+      "userPromptEn": "My favorite season is the cool season. It is sunny and cool in December.",
+      "userPromptMm": "ကျွန်မအကြိုက်ဆုံးက ဆောင်းရာသီပါ၊ ဒီဇင်ဘာမှာ နေသာပြီး အေးမြတယ်လို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "cool",
+        "season",
+        "sunny"
+      ]
+    },
+    {
+      "id": "a1-u7-l3-s7",
+      "type": "mcq",
+      "promptEn": "It is pouring outside. What is the most natural way to say this?",
+      "promptMm": "အခုအပြင်မှာ မိုးရွာနေတာကို အသဘာဝအကျဆုံး ဘယ်လိုပြောမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It is raining outside.",
+          "textMm": "အပြင်မှာ မိုးရွာနေတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Raining outside now.",
+          "textMm": "Raining outside now."
+        },
+        {
+          "id": "c",
+          "textEn": "He is raining outside.",
+          "textMm": "He is raining outside."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Right! Always use 'It is raining' for rain happening right now.",
+      "feedbackMm": "မှန်ပါတယ်။ လက်ရှိမိုးရွာနေတာကို 'It is raining' လို့ ပြောရပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l3-s8",
+      "type": "word_order",
+      "promptEn": "Build the classic question to ask about today's weather.",
+      "promptMm": "ဒီနေ့ရာသီဥတု ဘယ်လိုနေလဲ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "ဒီနေ့ ရာသီဥတု ဘယ်လိုနေလဲ။",
+      "scrambledWords": [
+        "today?",
+        "like",
+        "weather",
+        "the",
+        "is",
+        "What"
+      ],
+      "correctOrder": [
+        "What",
+        "is",
+        "the",
+        "weather",
+        "like",
+        "today?"
+      ],
+      "feedbackEn": "Perfect! 'What is the weather like today?'",
+      "feedbackMm": "တိကျပါတယ်။ 'What is the weather like today?' လို့ သွက်သွက်လက်လက် မေးနိုင်ပါတယ်။",
+      "srsSeed": {
+        "term": "What is the weather like?",
+        "meaningMm": "ရာသီဥတု ဘယ်လိုနေလဲ",
+        "exampleEn": "What is the weather like in Mandalay today?"
+      }
+    },
+    {
+      "id": "a1-u7-l3-s9",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the friendly reminder before going out in the rain.",
+      "promptMm": "မိုးရွာထဲမထွက်ခင် သတိပေးတဲ့စာကြောင်းကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "It is rainy today, so bring your ",
+        "."
+      ],
+      "correctAnswers": [
+        "umbrella"
+      ],
+      "wordBank": [
+        "umbrella",
+        "sunny",
+        "season"
+      ],
+      "hintMm": "မိုးရွာရင် ယူသွားရမယ့်ပစ္စည်း (ထီး) ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! 'Bring your umbrella' is an everyday lifesaver in rainy season.",
+      "feedbackMm": "မှန်ပါတယ်။ မိုးရာသီမှာ ထီး (umbrella) ယူသွားဖို့ သတိပေးတာပါ။"
+    },
+    {
+      "id": "a1-u7-l3-s10",
+      "type": "recap",
+      "titleEn": "Weather Speaking Complete!",
+      "titleMm": "ပြောဆိုမှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "What is the weather like today?",
+          "mm": "ဒီနေ့ ရာသီဥတု ဘယ်လိုနေလဲ။"
+        },
+        {
+          "en": "It is cloudy and raining, so bring an umbrella.",
+          "mm": "မိုးအုံ့ပြီး မိုးရွာနေတယ်၊ ထီးယူသွားနော်။"
+        },
+        {
+          "en": "My favorite season is the cool season.",
+          "mm": "ကျွန်တော့်အကြိုက်ဆုံးရာသီက ဆောင်းရာသီပါ။"
+        }
+      ],
+      "closingNoteEn": "Next: read a short guide to Myanmar's three seasons and explore the tappable glossary!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ မြန်မာနိုင်ငံရဲ့ ဥတုသုံးပါးအကြောင်း ဆောင်းပါးတိုလေးကို ဖတ်ရှုလေ့လာပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "lessonId": "a2-u1-l3",
+  "unitId": "a2-u1",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Past Stories & Memories: Speaking & Shadowing",
+  "titleMm": "အတိတ်က အဖြစ်အပျက်နှင့် အမှတ်တရများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u1-l4",
+  "slides": [
+    {
+      "id": "a2-u1-l3-s1",
+      "type": "intro",
+      "titleEn": "Tell Your Story Aloud",
+      "titleMm": "ကိုယ့်အမှတ်တရကို ပြောပြကြမယ်",
+      "scenarioEn": "Practice asking 'What did you do last weekend?' and sharing short, lively past stories with natural rhythm.",
+      "scenarioMm": "'What did you do last weekend?' လို့ မေးတတ်ပြီး ကိုယ့်ရဲ့ ပိတ်ရက်အမှတ်တရတွေကို သွက်သွက်လက်လက် ပြောပြတတ်အောင် လေ့ကျင့်ကြရအောင်။",
+      "goalEn": "Speak smoothly in Past Simple and avoid common 'Did you + past verb' mistakes.",
+      "goalMm": "Past Simple နဲ့ ချောချောမွေ့မွေ့ ပြောတတ်ပြီး 'Did you' နောက်မှာ မူရင်းကြိယာပြန်သုံးတဲ့အကျင့် ရလာပါမယ်။",
+      "previewWords": [
+        { "word": "met", "mm": "တွေ့ဆုံခဲ့သည် (meet)", "phonetic": "မက်တ်" },
+        { "word": "talked", "mm": "စကားပြောခဲ့သည်", "phonetic": "တော့ခ်တ်" },
+        { "word": "took photos", "mm": "ဓာတ်ပုံရိုက်ခဲ့သည်", "phonetic": "တွတ်ခ် ဖိုတိုး(စ်)" }
+      ]
+    },
+    {
+      "id": "a2-u1-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံဖိအား လေ့ကျင့်ခြင်း",
+      "targetPhrase": "We visited Inle Lake.",
+      "syllables": [
+        { "text": "We", "stressed": false },
+        { "text": "VI", "stressed": true },
+        { "text": "si", "stressed": false },
+        { "text": "ted", "stressed": false },
+        { "text": "IN", "stressed": true },
+        { "text": "le", "stressed": false },
+        { "text": "LAKE", "stressed": true }
+      ],
+      "mmPhonetic": "ဝီ ဗစ်-ဇစ်-တစ်ဒ် အင်း-လေး လိတ်ခ်",
+      "meaningMm": "ကျွန်တော်တို့ အင်းလေးကန်ကို သွားလည်ခဲ့တယ်။",
+      "usageTipMm": "'visited' မှာ 'VI' ကို ဖိပြီး '-si-ted' ကို မြန်မြန်ပေါ့ပေါ့လေး ထွက်ပါ။"
+    },
+    {
+      "id": "a2-u1-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Monday Morning Question",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁)",
+      "promptEn": "Listen to this everyday Monday question and repeat with natural linking.",
+      "promptMm": "တနင်္လာနေ့မနက်တွေမှာ မေးလေ့ရှိတဲ့ မေးခွန်းလေးကို နားထောင်ပြီး အတူတူလိုက်ပြောကြည့်ပါ။",
+      "targetText": "What did you do last weekend?",
+      "mmPhonetic": "ဝှပ် ဒစ်ဒ် ယူ ဒူ လာ့စ် ဝိခ်အန့်ဒ်?",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u1-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Catching Up With Friends",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂)",
+      "promptEn": "Remember: 'talked' is ONE syllable ('တော့ခ်တ်'). Repeat smoothly!",
+      "promptMm": "'talked' ကို တစ်သံတည်း ('တော့ခ်တ်') နဲ့ ချောချောမွေ့မွေ့ လိုက်ပြောပါ။",
+      "targetText": "I met my old friends and we talked for hours.",
+      "mmPhonetic": "အိုင် မက်တ် မိုင် အိုးလ်ဒ် ဖရန့်ဒ်(စ်) အန်ဒ် ဝီ တော့ခ်တ် ဖော် အာဝါ(စ်)",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u1-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Weekend Catch-Up",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၁)",
+      "partnerName": "Chloe",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Did you have a good weekend?",
+      "partnerLineMm": "ပြီးခဲ့တဲ့ပိတ်ရက်က ပျော်စရာကောင်းခဲ့လား?",
+      "userPromptEn": "Yes, I went to a café and met my cousins.",
+      "userPromptMm": "ဟုတ်၊ ကော်ဖီဆိုင်သွားပြီး ဝမ်းကွဲညီအစ်ကိုမောင်နှမတွေနဲ့ တွေ့ခဲ့တယ်။",
+      "expectedKeywords": ["went", "met", "cousins"]
+    },
+    {
+      "id": "a2-u1-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Favorite Trip Moment",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၂)",
+      "partnerName": "Daniel",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "What was your favorite memory from that trip?",
+      "partnerLineMm": "အဲဒီခရီးစဉ်က မင်းအကြိုက်ဆုံးအမှတ်တရက ဘာလဲ?",
+      "userPromptEn": "We watched the sunset and took lots of photos.",
+      "userPromptMm": "ကျွန်မတို့ နေဝင်ချိန်ကြည့်ပြီး ဓာတ်ပုံတွေအများကြီး ရိုက်ခဲ့ကြတယ်။",
+      "expectedKeywords": ["watched", "sunset", "photos"]
+    },
+    {
+      "id": "a2-u1-l3-s7",
+      "type": "mcq",
+      "titleEn": "Common A2 Trap Check",
+      "titleMm": "A2 မှာ မှားတတ်တဲ့ သဒ္ဒါစစ်ဆေးချက်",
+      "promptEn": "Choose the grammatically correct question: 'Did you ___ the movie last night?'",
+      "promptMm": "သဒ္ဒါမှန်ကန်တဲ့ မေးခွန်းဖြစ်အောင် ကွက်လပ်ထဲမှာ ဘယ်စကားလုံးထည့်မလဲ?",
+      "options": [
+        { "id": "a", "textEn": "watch", "textMm": "မူရင်းကြိယာ (watch)" },
+        { "id": "b", "textEn": "watched", "textMm": "အတိတ်ကြိယာ (watched)" },
+        { "id": "c", "textEn": "watching", "textMm": "-ing ပုံစံ (watching)" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'Did' already carries the past tense, so always use the base verb ('watch').",
+      "feedbackMm": "မှန်ပါတယ်! 'Did' က အတိတ်ကိုပြပြီးသားမို့လို့ နောက်ကကြိယာကို မူရင်းပုံစံ ('watch') ပဲ ပြန်သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "Did you watch...?",
+        "meaningMm": "မင်း ...ကြည့်ခဲ့လား?",
+        "exampleEn": "Did you watch the movie last night?"
+      }
+    },
+    {
+      "id": "a2-u1-l3-s8",
+      "type": "word_order",
+      "titleEn": "Ask About a Past Trip",
+      "titleMm": "အတိတ်မေးခွန်းဝါကျ စီပါ",
+      "promptEn": "Arrange the words to ask if your friend enjoyed their trip.",
+      "promptMm": "ပြီးခဲ့တဲ့ပိတ်ရက်ခရီးစဉ် ပျော်ခဲ့လားလို့ မေးတဲ့ဝါကျစီပါ။",
+      "meaningMm": "ပြီးခဲ့တဲ့ပိတ်ရက် ခရီးစဉ်မှာ ပျော်ခဲ့လား?",
+      "scrambledWords": ["last weekend?", "your trip", "enjoy", "Did you"],
+      "correctOrder": ["Did you", "enjoy", "your trip", "last weekend?"],
+      "feedbackEn": "Great! 'Did you' + base verb ('enjoy') + 'your trip' + 'last weekend?'",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! 'Did you' + မူရင်းကြိယာ ('enjoy') + 'your trip' + 'last weekend?' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a2-u1-l3-s9",
+      "type": "fill_blank",
+      "titleEn": "Past Negative Check",
+      "titleMm": "အတိတ်အငြင်းဝါကျ ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb form after 'didn't'.",
+      "promptMm": "'didn't' နောက်မှာ မှန်ကန်တဲ့ ကြိယာပုံစံကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["I didn't ", " my camera this time!"],
+      "correctAnswers": ["forget"],
+      "wordBank": ["forget", "forgot", "forgetting"],
+      "hintMm": "'didn't' ပါရင် မူရင်းကြိယာကို ပြန်သုံးရပါတယ်။",
+      "feedbackEn": "Correct! 'didn't forget' (never 'didn't forgot').",
+      "feedbackMm": "မှန်ပါတယ်! 'didn't' နောက်မှာ မူရင်းကြိယာ 'forget' ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u1-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "What did you do last weekend?", "mm": "ပြီးခဲ့တဲ့ပိတ်ရက်က ဘာလုပ်ခဲ့လဲ?" },
+        { "en": "I met my old friends and we talked for hours.", "mm": "သူငယ်ချင်းဟောင်းတွေနဲ့တွေ့ပြီး နာရီနဲ့ချီ စကားပြောခဲ့ကြတယ်။" },
+        { "en": "Did you enjoy your trip?", "mm": "ခရီးစဉ်မှာ ပျော်ခဲ့လား?" },
+        { "en": "I didn't forget my camera!", "mm": "ဒီတစ်ခေါက် ကင်မရာမမေ့ခဲ့ဘူး!" }
+      ],
+      "closingNoteEn": "Awesome speaking! Next, read a travel diary entry about an unforgettable day in Kalaw.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ကလောမြို့က မမေ့နိုင်တဲ့တစ်နေ့တာ ခရီးသွားဒိုင်ယာရီလေး ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

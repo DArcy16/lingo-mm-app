@@ -1,0 +1,205 @@
+{
+  "lessonId": "a1-u11-l1",
+  "unitId": "a1-u11",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Health & Feelings: Foundation & Core Vocab",
+  "titleMm": "ကျန်းမာရေးနှင့် ခံစားချက်များ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u11-l2",
+  "slides": [
+    {
+      "id": "a1-u11-l1-s1",
+      "type": "intro",
+      "titleEn": "How Are You Feeling?",
+      "titleMm": "ဒီနေ့ ဘယ်လိုခံစားရလဲ?",
+      "scenarioEn": "Whether you feel happy and excited or tired with a headache, knowing how to share your feelings and basic health needs is super helpful every day.",
+      "scenarioMm": "ပျော်ရွှင်နေတဲ့အခါဖြစ်ဖြစ်၊ ပင်ပန်းပြီး ခေါင်းကိုက်နေတဲ့အခါဖြစ်ဖြစ် ကိုယ့်ခံစားချက်နဲ့ ကျန်းမာရေးအခြေအနေကို အင်္ဂလိပ်လို ပြောတတ်ထားရင် နေ့စဉ်ဘဝမှာ အရမ်းအသုံးဝင်ပါတယ်။",
+      "goalEn": "Use feeling adjectives ('am / feel + adj') and symptom phrases ('have / has + a + symptom').",
+      "goalMm": "ခံစားချက်နာမဝိသေသနတွေ ('am / feel + adj') နဲ့ ရောဂါလက္ခဏာတွေ ('have / has + a...') ကို မှန်ကန်စွာ သုံးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "tired", "mm": "ပင်ပန်းသော", "phonetic": "တိုင်းယက်ဒ်" },
+        { "word": "hungry", "mm": "ဗိုက်ဆာသော", "phonetic": "ဟန်ဂရီ" },
+        { "word": "headache", "mm": "ခေါင်းကိုက်ခြင်း", "phonetic": "ဟက်ဒ်-အိတ်ခ်" },
+        { "word": "fever", "mm": "ဖျားခြင်း / အဖျား", "phonetic": "ဖီဗာ" }
+      ]
+    },
+    {
+      "id": "a1-u11-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Feelings & Basic Health",
+      "titleMm": "ခံစားချက်နှင့် အခြေခံကျန်းမာရေး ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "happy",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈhæp.i/",
+          "mm": "ပျော်ရွှင်သော",
+          "exampleEn": "I feel very happy today.",
+          "exampleMm": "ဒီနေ့ ကျွန်တော် အရမ်းပျော်နေတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "tired",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈtaɪəd/",
+          "mm": "ပင်ပန်းသော",
+          "exampleEn": "She is tired after a long day.",
+          "exampleMm": "တစ်နေကုန်အလုပ်များပြီး သူမ ပင်ပန်းနေတယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "hungry",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈhʌŋ.ɡri/",
+          "mm": "ဗိုက်ဆာသော",
+          "exampleEn": "Are you hungry? Let's eat lunch.",
+          "exampleMm": "ဗိုက်ဆာနေပြီလား? နေ့လယ်စာ သွားစားရအောင်။"
+        },
+        {
+          "id": "v4",
+          "word": "thirsty",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈθɜː.sti/",
+          "mm": "ရေဆာသော",
+          "exampleEn": "I am thirsty. May I have some water?",
+          "exampleMm": "ကျွန်တော် ရေဆာနေတယ်။ ရေနည်းနည်းလောက် ရမလား?"
+        },
+        {
+          "id": "v5",
+          "word": "sick",
+          "partOfSpeech": "adjective",
+          "phonetic": "/sɪk/",
+          "mm": "နေမကောင်းသော / ဖျားနာသော",
+          "exampleEn": "My little brother is sick today.",
+          "exampleMm": "ဒီနေ့ ကျွန်တော့်ညီလေး နေမကောင်းဘူး။"
+        },
+        {
+          "id": "v6",
+          "word": "headache",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈhed.eɪk/",
+          "mm": "ခေါင်းကိုက်ခြင်း",
+          "exampleEn": "I have a bad headache.",
+          "exampleMm": "ကျွန်တော် ခေါင်းအရမ်းကိုက်နေတယ်။"
+        },
+        {
+          "id": "v7",
+          "word": "fever",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈfiː.vər/",
+          "mm": "ဖျားခြင်း / အဖျား",
+          "exampleEn": "He has a small fever.",
+          "exampleMm": "သူ နည်းနည်းဖျားနေတယ်။"
+        },
+        {
+          "id": "v8",
+          "word": "rest",
+          "partOfSpeech": "noun / verb",
+          "phonetic": "/rest/",
+          "mm": "အနားယူခြင်း / အနားယူသည်",
+          "exampleEn": "Please get some rest at home.",
+          "exampleMm": "အိမ်မှာ ခဏနားလိုက်ပါဦး။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u11-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "'am / feel + Adjective' vs. 'have / has + a + Symptom'",
+      "titleMm": "'am / feel' နှင့် 'have / has' ခွဲခြားသုံးနည်း",
+      "ruleTitleEn": "Feelings vs. Health Symptoms",
+      "ruleTitleMm": "ခံစားချက်နှင့် ဝေဒနာလက္ခဏာ ဖော်ပြပုံ",
+      "explanationEn": "Use 'am / is / are' or 'feel(s)' with adjectives (tired, happy, hungry, sick). Use 'have / has + a' with symptom nouns (a headache, a fever, a cold).",
+      "explanationMm": "ပင်ပန်းတယ်၊ ပျော်တယ်၊ ဗိုက်ဆာတယ်လို ခံစားချက်တွေအတွက် 'am/is/are' သို့မဟုတ် 'feel(s)' ကို သုံးပါ။ ခေါင်းကိုက်တယ်၊ ဖျားတယ်လို ဝေဒနာတွေအတွက် 'have / has + a' ကို သုံးရပါတယ်။",
+      "formula": "Subject + am/is/are / feel(s) + Adjective  |  Subject + have/has + a + Symptom",
+      "examples": [
+        {
+          "en": "I feel tired today.",
+          "mm": "ဒီနေ့ ကျွန်တော် ပင်ပန်းနေတယ်။",
+          "highlight": "feel tired"
+        },
+        {
+          "en": "I have a headache.",
+          "mm": "ကျွန်တော် ခေါင်းကိုက်နေတယ်။",
+          "highlight": "have a headache"
+        },
+        {
+          "en": "He has a fever.",
+          "mm": "သူ ဖျားနေတယ်။",
+          "highlight": "has a fever"
+        }
+      ]
+    },
+    {
+      "id": "a1-u11-l1-s4",
+      "type": "match_pairs",
+      "titleEn": "Match Feelings & Health Words",
+      "titleMm": "ခံစားချက်နှင့် ကျန်းမာရေးဝေါဟာရများ တွဲပါ",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "tired", "rightText": "ပင်ပန်းသော", "audioText": "tired" },
+        { "id": "p2", "leftText": "thirsty", "rightText": "ရေဆာသော", "audioText": "thirsty" },
+        { "id": "p3", "leftText": "headache", "rightText": "ခေါင်းကိုက်ခြင်း", "audioText": "headache" },
+        { "id": "p4", "leftText": "fever", "rightText": "အဖျား / ဖျားခြင်း", "audioText": "fever" },
+        { "id": "p5", "leftText": "rest", "rightText": "အနားယူခြင်း", "audioText": "rest" }
+      ],
+      "feedbackEn": "Great job! You know the key feelings and health words.",
+      "feedbackMm": "တော်လိုက်တာ! အဓိက ခံစားချက်နဲ့ ကျန်းမာရေးဝေါဟာရ ၅ လုံးလုံး မှန်အောင်တွဲနိုင်ခဲ့တယ်။",
+      "srsSeed": {
+        "term": "headache",
+        "meaningMm": "ခေါင်းကိုက်ခြင်း",
+        "exampleEn": "I have a headache today."
+      }
+    },
+    {
+      "id": "a1-u11-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Choose the Right Verb",
+      "titleMm": "မှန်ကန်တဲ့ ကြိယာကို ရွေးပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence to say you have a headache.",
+      "promptMm": "ခေါင်းကိုက်နေတယ်လို့ ပြောတဲ့ဝါကျမှန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["I ", " a headache today."],
+      "correctAnswers": ["have"],
+      "wordBank": ["have", "am", "feel"],
+      "hintMm": "'a headache' (နာမ်) ရှေ့မှာ 'have' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Correct! In English, we say 'I have a headache' (not 'I am headache').",
+      "feedbackMm": "မှန်ပါတယ်! အင်္ဂလိပ်လို ခေါင်းကိုက်တယ်ဆိုရင် 'I have a headache' လို့ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "I have a headache.",
+        "meaningMm": "ကျွန်တော် ခေါင်းကိုက်နေတယ်။",
+        "exampleEn": "I have a headache today."
+      }
+    },
+    {
+      "id": "a1-u11-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build the Sentence",
+      "titleMm": "ဝါကျစီကြည့်ရအောင်",
+      "promptEn": "Tap the tiles in order to describe how she feels.",
+      "promptMm": "သူမ ဘယ်လိုခံစားနေရလဲ ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "သူမက အလုပ်ပြီးတော့ ပင်ပန်းနေတယ်။",
+      "scrambledWords": ["after work.", "tired", "She", "feels"],
+      "correctOrder": ["She", "feels", "tired", "after work."],
+      "feedbackEn": "Spot on! 'She' + 'feels' + 'tired' + 'after work.'",
+      "feedbackMm": "မှန်ပါတယ်! 'She' + 'feels' + 'tired' + 'after work.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u11-l1-s7",
+      "type": "recap",
+      "titleEn": "Lesson 1 Cheat Sheet",
+      "titleMm": "သင်ခန်းစာ (၁) အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "happy / tired / hungry / thirsty / sick", "mm": "ပျော်သော / ပင်ပန်းသော / ဗိုက်ဆာသော / ရေဆာသော / နေမကောင်းသော" },
+        { "en": "I feel tired. / She is happy.", "mm": "ကျွန်တော် ပင်ပန်းနေတယ်။ / သူမ ပျော်နေတယ်။" },
+        { "en": "I have a headache. / He has a fever.", "mm": "ကျွန်တော် ခေါင်းကိုက်နေတယ်။ / သူ ဖျားနေတယ်။" },
+        { "en": "Get some rest.", "mm": "ခဏနားလိုက်ပါ။" }
+      ],
+      "closingNoteEn": "Next, listen to a caring conversation when a coworker feels unwell!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လုပ်ဖော်ကိုင်ဖက်တစ်ယောက် နေမကောင်းဖြစ်နေတဲ့အခါ ပြောဆိုပုံကို နားထောင်ကြမယ်!"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "lessonId": "a1-u9-l5",
+  "unitId": "a1-u9",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Hobbies & Free Time: Sentence Writing",
+  "titleMm": "ဝါသနာနှင့် အားလပ်ချိန် — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u9-l6",
+  "slides": [
+    {
+      "id": "a1-u9-l5-s1",
+      "type": "intro",
+      "titleEn": "Write About Your Hobbies",
+      "titleMm": "ကိုယ့်ဝါသနာအကြောင်း ရေးသားခြင်း",
+      "scenarioEn": "In Myanmar, 'ကြိုက်တယ်' (like) comes at the very end of the sentence. In English, put 'like' right after the subject!",
+      "scenarioMm": "မြန်မာလိုဆိုရင် 'ကြိုက်တယ်' ဆိုတဲ့ကြိယာက ဝါကျနောက်ဆုံးမှာ လာပါတယ်။ အင်္ဂလိပ်လိုမှာတော့ ကတ္တား (Subject) ပြီးတာနဲ့ 'like' ကို ချက်ချင်းကပ်ရေးရပါတယ်။",
+      "goalEn": "Write accurate SVO sentences using 'like / love + Verb-ing' and a short paragraph about your weekend.",
+      "goalMm": "'like / love + Verb-ing' နဲ့ SVO ဝါကျတွေကို မှန်ကန်စွာရေးပြီး ကိုယ့်ပိတ်ရက်အကြောင်း စာတိုလေး ရေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "evening", "mm": "ညနေပိုင်း", "phonetic": "အီးဗ်နင်" },
+        { "word": "Saturdays", "mm": "စနေနေ့များ", "phonetic": "ဆက်တာဒေး(စ်)" },
+        { "word": "weekends", "mm": "ပိတ်ရက်များ", "phonetic": "ဝိခ်အန့်ဒ်(စ်)" }
+      ]
+    },
+    {
+      "id": "a1-u9-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese SOV → English SVO",
+      "titleMm": "မြန်မာ SOV မှ အင်္ဂလိပ် SVO သို့",
+      "patternTitleEn": "Put 'like' Right After the Subject",
+      "patternTitleMm": "'like' ကို ကတ္တားနောက်မှာ ချက်ချင်းထားပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော်", "role": "subject" },
+        { "label": "Time", "textMm": "အားလပ်ချိန်မှာ", "role": "time" },
+        { "label": "Activity", "textMm": "သီချင်းနားထောင်ရတာ", "role": "object" },
+        { "label": "Verb", "textMm": "ကြိုက်တယ်။", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "I", "role": "subject" },
+        { "label": "Verb", "textEn": "like", "role": "verb" },
+        { "label": "Activity (-ing)", "textEn": "listening to music", "role": "object" },
+        { "label": "Time", "textEn": "in my free time.", "role": "time" }
+      ],
+      "noteMm": "အင်္ဂလိပ်ဝါကျမှာ 'Subject + like + Verb-ing + Time' အစီအစဉ်ကို အမြဲသုံးပါ။ အချိန်ပြစကားစု (in my free time / on weekends) ကို နောက်ဆုံးမှာ ထားတာ အသဘာဝအကျဆုံးပါ။"
+    },
+    {
+      "id": "a1-u9-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁)",
+      "promptEn": "Build the English sentence: Subject + Verb + Activity + Time.",
+      "promptMm": "'ကတ္တား + ကြိယာ + ဝါသနာ + အချိန်' အစီအစဉ်အတိုင်း ဝါကျစီပါ။",
+      "meaningMm": "ကျွန်တော် ညနေပိုင်းမှာ စာအုပ်ဖတ်ရတာ ကြိုက်တယ်။",
+      "scrambledWords": ["in the evening.", "reading books", "like", "I"],
+      "correctOrder": ["I", "like", "reading books", "in the evening."],
+      "feedbackEn": "Clean SVO order! 'I' + 'like' + 'reading books' + 'in the evening.'",
+      "feedbackMm": "အစီအစဉ်အရမ်းမှန်ပါတယ်! 'I' + 'like' + 'reading books' + 'in the evening.' လို့ ရေးရပါတယ်။",
+      "srsSeed": {
+        "term": "I like reading books in the evening.",
+        "meaningMm": "ကျွန်တော် ညနေပိုင်းမှာ စာအုပ်ဖတ်ရတာ ကြိုက်တယ်။",
+        "exampleEn": "I like reading books in the evening."
+      }
+    },
+    {
+      "id": "a1-u9-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂)",
+      "mode": "wordbank",
+      "promptEn": "Choose the right form for 'My brother' (he).",
+      "promptMm": "'My brother' (သူ) နဲ့ ကိုက်ညီတဲ့ ကြိယာပုံစံကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["My brother ", " playing football on Saturdays."],
+      "correctAnswers": ["likes"],
+      "wordBank": ["likes", "like", "liking"],
+      "hintMm": "'My brother' က 'he' (တစ်ဦးတည်း) ဖြစ်လို့ '-s' ထည့်ရပါမယ်။",
+      "feedbackEn": "Correct! With 'he / she / my brother', add '-s': 'likes playing'.",
+      "feedbackMm": "မှန်ပါတယ်! 'My brother' က တစ်ဦးတည်းမို့လို့ '-s' ပါတဲ့ 'likes' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u9-l5-s5",
+      "type": "word_order",
+      "titleEn": "Guided Builder 3",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃)",
+      "promptEn": "Arrange the words to describe a weekend family hobby.",
+      "promptMm": "ပိတ်ရက်မှာ ရုပ်ရှင်ကြည့်ရတာ ကြိုက်တဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ ပိတ်ရက်တွေမှာ ရုပ်ရှင်ကြည့်ရတာ အရမ်းကြိုက်တယ်။",
+      "scrambledWords": ["on weekends.", "watching movies", "We", "love"],
+      "correctOrder": ["We", "love", "watching movies", "on weekends."],
+      "feedbackEn": "Awesome! 'We' + 'love' + 'watching movies' + 'on weekends.'",
+      "feedbackMm": "အရမ်းကောင်းတယ်! 'We' + 'love' + 'watching movies' + 'on weekends.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u9-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Your Weekend Hobbies",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — သင့်ပိတ်ရက်ဝါသနာများ",
+      "promptEn": "Write 2–3 short sentences about your hobbies and what you do on the weekend. Use 'like' and 'weekend'.",
+      "promptMm": "သင့်ဝါသနာတွေနဲ့ ပိတ်ရက်မှာ ဘာလုပ်ဖြစ်လဲဆိုတာ ဝါကျတို ၂–၃ ကြောင်း ရေးကြည့်ပါ။ 'like' နဲ့ 'weekend' ကို ထည့်သုံးပါ။",
+      "minWords": 10,
+      "placeholderEn": "In my free time, I like listening to music. On the weekend, I love...",
+      "requiredKeywords": ["like", "weekend"],
+      "selfCheckItems": [
+        { "en": "I used 'like / love + Verb-ing' correctly.", "mm": "'like / love + Verb-ing' ကို မှန်ကန်စွာ သုံးထားတယ်။" },
+        { "en": "I put the verb ('like / love') right after the subject.", "mm": "'like / love' ကို ကတ္တားနောက်မှာ ချက်ချင်းထားရေးထားတယ်။" },
+        { "en": "I mentioned what I do on the weekend.", "mm": "ပိတ်ရက်မှာ ဘာလုပ်လဲဆိုတာ ထည့်ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "In my free time, I like listening to music and reading books. On the weekend, I love cooking with my family and watching movies.",
+      "modelAnswerMm": "အားလပ်ချိန်မှာ ကျွန်တော် သီချင်းနားထောင်ရတာနဲ့ စာအုပ်ဖတ်ရတာ ကြိုက်တယ်။ ပိတ်ရက်မှာတော့ မိသားစုနဲ့ ဟင်းချက်ရတာနဲ့ ရုပ်ရှင်ကြည့်ရတာ အရမ်းကြိုက်တယ်။",
+      "feedbackEn": "Great writing! Compare your sentences with the model answer to check your '-ing' forms.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! နမူနာအဖြေလေးနဲ့ ယှဉ်ကြည့်ပြီး '-ing' ပုံစံတွေ မှန်/မမှန် ပြန်စစ်ကြည့်ပါဦး။"
+    },
+    {
+      "id": "a1-u9-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "I like + Verb-ing + in the evening.", "mm": "ညနေပိုင်းမှာ ကျွန်တော် ...ရတာ ကြိုက်တယ်။" },
+        { "en": "My brother likes playing football.", "mm": "ကျွန်တော့်အစ်ကိုက ဘောလုံးကန်ရတာ ကြိုက်တယ်။" },
+        { "en": "We love watching movies on weekends.", "mm": "ပိတ်ရက်တွေမှာ ရုပ်ရှင်ကြည့်ရတာ အရမ်းကြိုက်တယ်။" }
+      ],
+      "closingNoteEn": "Ready for the Unit 9 Boss Quiz! Score 80% or higher to unlock Unit 10.",
+      "closingNoteMm": "အခန်း (၉) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်နေပါပြီ! ၈၀% နဲ့အထက်ရအောင် ဖြေပြီး အခန်း (၁၀) ကို ဖွင့်လိုက်ကြရအောင်။"
+    }
+  ]
+}

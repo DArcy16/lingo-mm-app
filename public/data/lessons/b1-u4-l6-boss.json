@@ -1,0 +1,254 @@
+{
+  "lessonId": "b1-u4-l6",
+  "unitId": "b1-u4",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Imaginary Scenarios & Tough Choices: Unit Boss Quiz",
+  "titleMm": "စိတ်ကူးယဉ်အခြေအနေများနှင့် ခက်ခဲသောရွေးချယ်မှုများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u5-l1",
+  "slides": [
+    {
+      "id": "b1-u4-l6-q1",
+      "type": "mcq",
+      "titleEn": "Boss Question 1",
+      "titleMm": "Boss မေးခွန်း (၁)",
+      "promptEn": "Choose the grammatically correct Second Conditional sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော Second Conditional ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "If I would know her number, I would call her."
+        },
+        {
+          "id": "b",
+          "textEn": "If I knew her number, I would call her."
+        },
+        {
+          "id": "c",
+          "textEn": "If I knew her number, I will call her."
+        },
+        {
+          "id": "d",
+          "textEn": "If I know her number, I would call her."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Past Simple ('knew') in the 'If' clause + 'would + V1' ('would call') in the result clause.",
+      "feedbackMm": "မှန်ပါတယ်။ 'If I knew..., I would call...' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l6-q2",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 2",
+      "titleMm": "Boss မေးခွန်း (၂)",
+      "promptEn": "Type the correct past form of 'be' for formal advice in the Second Conditional.",
+      "promptMm": "Second Conditional အကြံပေးဝါကျအတွက် 'be' ၏ မှန်ကန်သောပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "If I ",
+        " you, I wouldn't sign the contract without reading it carefully."
+      ],
+      "correctAnswers": [
+        "were"
+      ],
+      "hintMm": "'If I ___ you' (were) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! Always use 'If I were you' for empathetic advice.",
+      "feedbackMm": "မှန်ပါတယ်။ 'If I were you' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l6-q3",
+      "type": "word_order",
+      "titleEn": "Boss Question 3",
+      "titleMm": "Boss မေးခွန်း (၃)",
+      "promptEn": "Arrange the words to set a condition using 'unless'.",
+      "promptMm": "'unless' ကိုသုံးပြီး ကန့်သတ်ချက်ဝါကျ စီပါ။",
+      "meaningMm": "ကုမ္ပဏီက နေထိုင်စရိတ်မပေးဘူးဆိုရင် ကျွန်တော် ပြောင်းရွှေ့မှာမဟုတ်ဘူး။",
+      "scrambledWords": [
+        "unless",
+        "wouldn't",
+        "the",
+        "I",
+        "company",
+        "relocate",
+        "paid",
+        "housing.",
+        "for"
+      ],
+      "correctOrder": [
+        "I",
+        "wouldn't",
+        "relocate",
+        "unless",
+        "the",
+        "company",
+        "paid",
+        "for",
+        "housing."
+      ],
+      "feedbackEn": "Great job! 'wouldn't + V1 + unless + Past Simple' is crisp B1 grammar.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'unless' နဲ့ Second Conditional တွဲသုံးပုံ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l6-q4",
+      "type": "true_false",
+      "titleEn": "Boss Question 4",
+      "titleMm": "Boss မေးခွန်း (၄)",
+      "promptEn": "Decide if the following statement about Second Conditionals is True or False.",
+      "promptMm": "Second Conditional နဲ့ပတ်သက်တဲ့ အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "statementEn": "The sentence 'If I had more free time, I would learn Japanese' talks about an event that happened in the past.",
+      "statementMm": "'If I had more free time, I would learn Japanese' ဆိုတဲ့ဝါကျက အတိတ်မှာဖြစ်ခဲ့ပြီးသား အဖြစ်အပျက်အကြောင်း ပြောတာဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Even though 'had' is Past Simple in form, the Second Conditional talks about an imaginary situation in the PRESENT or FUTURE.",
+      "feedbackMm": "မှားပါတယ်။ 'had' က Past Simple ပုံစံဖြစ်ပေမဲ့ Second Conditional ဟာ လက်ရှိ သို့မဟုတ် အနာဂတ် စိတ်ကူးယဉ်အခြေအနေအကြောင်း ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u4-l6-q5",
+      "type": "match_pairs",
+      "titleEn": "Boss Question 5",
+      "titleMm": "Boss မေးခွန်း (၅)",
+      "promptEn": "Match each decision-making word with its meaning.",
+      "promptMm": "ဆုံးဖြတ်ချက်ဆိုင်ရာ ဝေါဟာရတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "dilemma",
+          "rightText": "A difficult choice between two options"
+        },
+        {
+          "id": "b2",
+          "leftText": "relocate",
+          "rightText": "Move to a new city or country for work or study"
+        },
+        {
+          "id": "b3",
+          "leftText": "negotiate",
+          "rightText": "Discuss terms to reach a better agreement"
+        },
+        {
+          "id": "b4",
+          "leftText": "stability",
+          "rightText": "Security and predictability over time"
+        }
+      ],
+      "feedbackEn": "Awesome vocabulary recall!",
+      "feedbackMm": "ဝေါဟာရအားလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l6-q6",
+      "type": "mcq",
+      "titleEn": "Boss Question 6 (Audio)",
+      "titleMm": "Boss မေးခွန်း (၆ — အသံနားထောင်ပါ)",
+      "promptEn": "Listen to the speaker's advice. What is he recommending?",
+      "promptMm": "ပြောသူရဲ့ အကြံဉာဏ်ကို နားထောင်ပါ။ သူက ဘာလုပ်ဖို့ အကြံပေးနေတာလဲ။",
+      "audioText": "If I were in your shoes, I wouldn't quit my full-time job right away. I'd build the side business on weekends first, and only resign if it earned enough to cover my rent.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Quit the full-time job tomorrow morning"
+        },
+        {
+          "id": "b",
+          "textEn": "Build the side business on weekends first before resigning"
+        },
+        {
+          "id": "c",
+          "textEn": "Never start a side business"
+        },
+        {
+          "id": "d",
+          "textEn": "Borrow money to pay rent"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He advises building the side business on weekends first to lower financial risk.",
+      "feedbackMm": "မှန်ပါတယ်။ အချိန်ပြည့်အလုပ်ကနေ ချက်ချင်းမထွက်ဘဲ စနေတနင်္ဂနွေတွေမှာ ကိုယ်ပိုင်လုပ်ငန်းအရင်စကြည့်ဖို့ အကြံပေးတာပါ။"
+    },
+    {
+      "id": "b1-u4-l6-q7",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 7",
+      "titleMm": "Boss မေးခွန်း (၇)",
+      "promptEn": "Type the missing verb (base form: win -> Past Simple) to complete this hypothetical.",
+      "promptMm": "'win' ၏ Past Simple ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "If she ",
+        " the scholarship, she could study design in Seoul."
+      ],
+      "correctAnswers": [
+        "won"
+      ],
+      "hintMm": "'win' ရဲ့ Past Simple ပုံစံ (w-o-n) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Perfect! 'If she won the scholarship, she could study...'",
+      "feedbackMm": "မှန်ပါတယ်။ 'won' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l6-q8",
+      "type": "mcq",
+      "titleEn": "Boss Question 8",
+      "titleMm": "Boss မေးခွန်း (၈)",
+      "promptEn": "What does the idiom 'If I were in your shoes' mean?",
+      "promptMm": "'If I were in your shoes' ဆိုတဲ့ အီဒီယမ်က ဘာကိုဆိုလိုသလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "If I borrowed your sneakers"
+        },
+        {
+          "id": "b",
+          "textEn": "If I were in your situation"
+        },
+        {
+          "id": "c",
+          "textEn": "If we walked to work together"
+        },
+        {
+          "id": "d",
+          "textEn": "If I bought the same clothes as you"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'In your shoes' means 'in your situation / position'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'ငါသာ မင်းနေရာ/အခြေအနေမှာဆိုရင်' လို့ ဆိုလိုတာပါ။"
+    },
+    {
+      "id": "b1-u4-l6-q9",
+      "type": "word_order",
+      "titleEn": "Boss Question 9",
+      "titleMm": "Boss မေးခွန်း (၉)",
+      "promptEn": "Arrange the words to describe a hypothetical regret.",
+      "promptMm": "စိတ်ကူးယဉ်နောင်တအကြောင်း ဝါကျစီပါ။",
+      "meaningMm": "ဒီအခွင့်အရေးကို ငြင်းလိုက်ရင် ငါနောက်မှ နောင်တရမိနိုင်တယ်။",
+      "scrambledWords": [
+        "I",
+        "this",
+        "might",
+        "chance,",
+        "turned",
+        "it",
+        "down",
+        "If",
+        "I",
+        "regret",
+        "later."
+      ],
+      "correctOrder": [
+        "If",
+        "I",
+        "turned",
+        "down",
+        "this",
+        "chance,",
+        "I",
+        "might",
+        "regret",
+        "it",
+        "later."
+      ],
+      "feedbackEn": "B1 Unit 4 Boss Quiz mastered! You can now discuss imaginary scenarios and give thoughtful advice with ease.",
+      "feedbackMm": "B1 Unit 4 Boss Quiz ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။ အခု စိတ်ကူးယဉ်အခြေအနေတွေနဲ့ အကြံဉာဏ်ပေးစကားတွေကို ကျွမ်းကျင်စွာ ပြောနိုင်ပါပြီ။"
+    }
+  ]
+}

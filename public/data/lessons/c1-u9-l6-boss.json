@@ -1,0 +1,248 @@
+{
+  "lessonId": "c1-u9-l6",
+  "unitId": "c1-u9",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 9 Boss Quiz: Law, Governance & Institutions",
+  "titleMm": "Unit 9 Boss Quiz - ဥပဒေ၊ အုပ်ချုပ်ရေးနှင့် အဖွဲ့အစည်းများ",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u10-l1",
+  "slides": [
+    {
+      "id": "c1-u9-l6-s1",
+      "type": "mcq",
+      "titleEn": "Challenge 1: Mandative Subjunctive Mastery",
+      "titleMm": "စိန်ခေါ်မှု ၁ - Mandative Subjunctive ကျွမ်းကျင်မှု",
+      "promptEn": "Choose the grammatically accurate C1 legal sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော C1 ဥပဒေဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The charter mandates that the ombudsman remains independent.",
+          "textMm": "remains တွင် s ထည့်ထားသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "The charter mandates that the ombudsman remain independent.",
+          "textMm": "ပြည်သူ့တိုင်ကြားစာစိစစ်ရေးမှူးသည် လွတ်လပ်စွာ ရပ်တည်ရမည်ဟု ပဋိညာဉ်က ပြဋ္ဌာန်းထားသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The charter mandates that the ombudsman to remain independent.",
+          "textMm": "that နောက်တွင် 'to remain' မသုံးရ"
+        },
+        {
+          "id": "d",
+          "textEn": "The charter mandates that the ombudsman remaining independent.",
+          "textMm": "remaining ပုံစံ မမှန်ပါ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'Mandates that + singular subject + bare infinitive' ('remain') is the exact C1 legal standard.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'Mandates that + အနည်းကိန်းကတ္တား + မူရင်းကြိယာ' ('remain') သည် တိကျသော C1 ဥပဒေစံနှုန်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u9-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Challenge 2: Statutory Citation & Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၂ - ဥပဒေကိုးကားမှုနှင့် ပြောင်းပြန်ဝါကျ",
+      "promptEn": "Type the two missing words to complete the formal governance clause.",
+      "promptMm": "တရားဝင် အုပ်ချုပ်ရေးဝါကျ ပြည့်စုံစေရန် လိုအပ်သော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " to Section Four, not only ",
+        " judicial review check overreach, but it also protects due process."
+      ],
+      "correctAnswers": [
+        "Pursuant",
+        "does"
+      ],
+      "hintMm": "'...နှင့်အညီ' (P... စာလုံးကြီးဖြင့်) နှင့် 'judicial review' အတွက် အကူကြိယာ (d...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact C1 institutional syntax!",
+      "feedbackMm": "C1 အဖွဲ့အစည်းဆိုင်ရာ သဒ္ဒါတည်ဆောက်ပုံ အလွန်တိကျပါသည်။"
+    },
+    {
+      "id": "c1-u9-l6-s3",
+      "type": "word_order",
+      "titleEn": "Challenge 3: Build an Inverted Institutional Clause",
+      "titleMm": "စိန်ခေါ်မှု ၃ - ပြောင်းပြန်ဝါကျ အဖွဲ့အစည်းထုတ်ပြန်ချက် တည်ဆောက်ပါ",
+      "promptEn": "Assemble the C1 governance sentence.",
+      "promptMm": "C1 အုပ်ချုပ်ရေးဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ပွင့်လင်းသောတင်ဒါစနစ်သည် အဂတိလိုက်စားမှုကို တားဆီးပေးရုံသာမက အဖွဲ့အစည်း၏ တရားဝင်ယုံကြည်မှုကိုပါ ခိုင်မာစေသည်။",
+      "scrambledWords": [
+        "does open bidding",
+        "Not only",
+        "deter corruption,",
+        "strengthens legitimacy.",
+        "but it also"
+      ],
+      "correctOrder": [
+        "Not only",
+        "does open bidding",
+        "deter corruption,",
+        "but it also",
+        "strengthens legitimacy."
+      ],
+      "feedbackEn": "Clean, authoritative inversion!",
+      "feedbackMm": "သပ်ရပ်ခံ့ညားသော ပြောင်းပြန်ဝါကျ ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u9-l6-s4",
+      "type": "true_false",
+      "titleEn": "Challenge 4: Judicial Review Concept",
+      "titleMm": "စိန်ခေါ်မှု ၄ - Judicial Review အယူအဆ",
+      "promptEn": "Decide whether the constitutional-law statement below is True or False.",
+      "promptMm": "အောက်ပါ ဖွဲ့စည်းပုံဥပဒေဆိုင်ရာ ဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "statementEn": "Judicial review empowers independent courts to invalidate agency decisions that exceed legal jurisdiction or violate due process.",
+      "statementMm": "'Judicial review' သည် လွတ်လပ်သောတရားရုံးများအား ဥပဒေစီရင်ပိုင်ခွင့်ကျော်လွန်သော သို့မဟုတ် လုပ်ထုံးလုပ်နည်းချိုးဖောက်သော ဌာနဆုံးဖြတ်ချက်များကို ပယ်ဖျက်ပိုင်ခွင့် ပေးထားသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Judicial review is a cornerstone of constitutional checks and balances.",
+      "feedbackMm": "မှန်ပါသည်။ တရားစီရင်ရေးပြန်လည်သုံးသပ်ပိုင်ခွင့်သည် ဖွဲ့စည်းပုံအပြန်အလှန်ထိန်းကျောင်းမှု၏ အဓိကကျောရိုးဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u9-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Challenge 5: Governance & Legal Lexicon",
+      "titleMm": "စိန်ခေါ်မှု ၅ - အုပ်ချုပ်ရေးနှင့် ဥပဒေ ဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each specialized legal term with its Myanmar equivalent.",
+      "promptMm": "အထူးပြု ဥပဒေဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftEn": "jurisdiction",
+          "rightMm": "တရားစီရင်ပိုင်ခွင့် / စီမံခန့်ခွဲပိုင်ခွင့်နယ်ပယ်"
+        },
+        {
+          "id": "b2",
+          "leftEn": "arbitration",
+          "rightMm": "ကြားဝင်ဖျန်ဖြေဆုံးဖြတ်ခြင်း"
+        },
+        {
+          "id": "b3",
+          "leftEn": "ombudsman",
+          "rightMm": "ပြည်သူ့တိုင်ကြားစာစိစစ်ရေးမှူး"
+        },
+        {
+          "id": "b4",
+          "leftEn": "redress",
+          "rightMm": "နစ်နာမှုအတွက် တရားဝင်ကုစားဖြေရှင်းပေးမှု"
+        }
+      ],
+      "feedbackEn": "All four institutional-law terms mastered!",
+      "feedbackMm": "ဥပဒေနှင့် အုပ်ချုပ်ရေး ဝေါဟာရ ၄ လုံးလုံးကို ကျွမ်းကျင်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u9-l6-s6",
+      "type": "mcq",
+      "titleEn": "Challenge 6: Listening Resolution Detail",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှု ဖြေရှင်းချက်အသေးစိတ်",
+      "promptEn": "Listen to Ko Phyo Wai's commitment and identify what the municipal office will do next.",
+      "promptMm": "ကိုဖြိုးဝေ၏ ကတိကဝတ်ကို နားထောင်ပြီး မြို့တော်ရုံးက ဆက်လက်လုပ်ဆောင်မည့်အချက်ကို ရွေးပါ။",
+      "audioText": "Understood. We will release the full subcontractor registry within forty-eight hours so the panel can complete its audit.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Release the full subcontractor registry within 48 hours for the panel's audit",
+          "textMm": "အဖွဲ့၏ စစ်ဆေးမှုပြီးမြောက်ရန် တစ်ဆင့်ခံကန်ထရိုက်တာစာရင်းအပြည့်အစုံကို ၄၈ နာရီအတွင်း ထုတ်ပြန်ပေးမည်"
+        },
+        {
+          "id": "b",
+          "textEn": "Cancel the emergency drainage project permanently",
+          "textMm": "အရေးပေါ်ရေနုတ်မြောင်းစီမံကိန်းကို အမြဲတမ်း ဖျက်သိမ်းမည်"
+        },
+        {
+          "id": "c",
+          "textEn": "Challenge the panel's jurisdiction in international arbitration",
+          "textMm": "အဖွဲ့၏ စီရင်ပိုင်ခွင့်ကို နိုင်ငံတကာကြားဝင်ဖျန်ဖြေမှုတွင် ကန့်ကွက်မည်"
+        },
+        {
+          "id": "d",
+          "textEn": "Delay disclosure until after monsoon season ends",
+          "textMm": "မုတ်သုံရာသီပြီးမှသာ ထုတ်ပြန်ပေးမည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! He agrees to release the full subcontractor registry within 48 hours.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ တစ်ဆင့်ခံကန်ထရိုက်တာစာရင်းအပြည့်အစုံကို ၄၈ နာရီအတွင်း ထုတ်ပြန်ပေးရန် သဘောတူခဲ့သည်။"
+    },
+    {
+      "id": "c1-u9-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Challenge 7: Complete the Constitutional Safeguard",
+      "titleMm": "စိန်ခေါ်မှု ၇ - ဖွဲ့စည်းပုံအကာအကွယ်ဝါကျ ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the two exact words to complete the governance principle.",
+      "promptMm": "အုပ်ချုပ်ရေးမူဝါဒဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Independent courts enforce ",
+        " process so that ",
+        " power never turns into unchecked authority."
+      ],
+      "correctAnswers": [
+        "due",
+        "discretionary"
+      ],
+      "hintMm": "'တရားဝင်လုပ်ထုံးလုပ်နည်း' (d... process) နှင့် 'ကိုယ်ပိုင်ချင့်ချိန်ဆုံးဖြတ်ခွင့်ဆိုင်ရာ' (d...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Due process' and 'discretionary power' are core C1 legal-governance collocations.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'due process' နှင့် 'discretionary power' သည် C1 ဥပဒေအုပ်ချုပ်ရေးတွင် အဓိကကျသော တွဲဖက်အသုံးအနှုန်းများ ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u9-l6-s8",
+      "type": "mcq",
+      "titleEn": "Challenge 8: Pronunciation Precision Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အသံထွက်တိကျမှု စစ်ဆေးချက်",
+      "promptEn": "Which pronunciation note is accurate for 'statute' and 'legitimacy'?",
+      "promptMm": "'statute' နှင့် 'legitimacy' တို့အတွက် မှန်ကန်သော အသံထွက်မှတ်ချက်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "'Statute' ends with a silent 't' like 'statue'; 'legitimacy' stresses the 1st syllable.",
+          "textMm": "'Statute' တွင် အဆုံး t အသံမထွက်ဘဲ 'legitimacy' တွင် ပထမအသံဖိသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "'Statute' ends with a clear /t/ (/ˈstætʃ.uːt/); 'legitimacy' stresses the 2nd syllable (le-GIT-i-ma-cy).",
+          "textMm": "'Statute' အဆုံးတွင် /t/ သံ ရှင်းရှင်းထွက်ပြီး 'legitimacy' တွင် ဒုတိယအသံကို ဖိပြောသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "'Statute' stresses the 2nd syllable; 'legitimacy' stresses the final syllable.",
+          "textMm": "'Statute' တွင် ဒုတိယအသံဖိပြီး 'legitimacy' တွင် နောက်ဆုံးအသံဖိသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Both words stress the 3rd syllable.",
+          "textMm": "စကားလုံးနှစ်လုံးလုံး တတိယအသံကို ဖိပြောသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Keep the crisp final /t/ in 'statute' and stress the 2nd syllable in 'le-GIT-i-ma-cy'.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'statute' အဆုံးတွင် /t/ သံကို ရှင်းရှင်းထွက်ပြီး 'le-GIT-i-ma-cy' တွင် ဒုတိယအသံကို ဖိပြောရပါသည်။"
+    },
+    {
+      "id": "c1-u9-l6-s9",
+      "type": "word_order",
+      "titleEn": "Challenge 9: Final Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ - နောက်ဆုံး ပေါင်းစပ်တည်ဆောက်မှု",
+      "promptEn": "Assemble the final C1 statutory statement.",
+      "promptMm": "နောက်ဆုံး C1 ပြဋ္ဌာန်းဥပဒေ ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ပြဋ္ဌာန်းဥပဒေနှင့်အညီ ဌာနတိုင်းသည် ၇ ရက်အတွင်း တင်ဒါရွေးချယ်မှုများကို ထုတ်ပြန်ရမည်ဟု သတ်မှတ်ထားသည်။",
+      "scrambledWords": [
+        "The statute stipulates",
+        "publish tender awards",
+        "within seven days.",
+        "that every agency"
+      ],
+      "correctOrder": [
+        "The statute stipulates",
+        "that every agency",
+        "publish tender awards",
+        "within seven days."
+      ],
+      "feedbackEn": "Unit 9 Boss Quiz conquered! You now command C1 constitutional-law and institutional-governance English.",
+      "feedbackMm": "Unit 9 Boss Quiz ကို အောင်မြင်စွာ ကျော်ဖြတ်နိုင်ခဲ့ပါပြီ။ ဖွဲ့စည်းပုံဥပဒေနှင့် အဖွဲ့အစည်းအုပ်ချုပ်ရေး အင်္ဂလိပ်စာကို C1 အဆင့် ကျွမ်းကျင်မှုဖြင့် အသုံးပြုနိုင်ပါပြီ။"
+    }
+  ]
+}

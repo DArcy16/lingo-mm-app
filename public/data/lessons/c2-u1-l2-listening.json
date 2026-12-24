@@ -1,0 +1,226 @@
+{
+  "lessonId": "c2-u1-l2",
+  "unitId": "c2-u1",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Nuance, Tone & Rhetoric: Listening Practice",
+  "titleMm": "အနုစိတ်အဓိပ္ပာယ်၊ လေသံနှင့် စကားအလှ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u1-l3",
+  "slides": [
+    {
+      "id": "c2-u1-l2-s1",
+      "type": "intro",
+      "titleEn": "Decoding Diplomatic Subtext at Native Speed",
+      "titleMm": "သဘာဝမြန်နှုန်းဖြင့် သံတမန်ရေးရာ အတွင်းသဘောကို ဖော်ထုတ်နားထောင်ခြင်း",
+      "scenarioEn": "You are listening to a three-speaker roundtable featuring speechwriter Daw Thinzar, diplomatic advisor U Min Khant, and discourse linguist Dr. Su Myat analyzing a pivotal trade briefing.",
+      "scenarioMm": "မိန့်ခွန်းရေးသားသူ ဒေါ်သဉ္ဇာ၊ သံတမန်အကြံပေး ဦးမင်းခန့်နှင့် ဘာသာစကားသုတေသီ ဒေါက်တာစုမြတ်တို့ ၃ ဦး ဆွေးနွေးသော ကုန်သွယ်ရေးရှင်းလင်းပွဲ သုံးသပ်ချက်ကို နားထောင်ရပါမည်။",
+      "goalEn": "Distinguish effective diplomatic understatement from evasive euphemism at 1.1x speed.",
+      "goalMm": "1.1x မြန်နှုန်းတွင် ထိရောက်သော သံတမန်လျှော့ပြောမှုနှင့် ရှောင်လွှဲသော ယဉ်ကျေးစကားကြား ကွာခြားချက်ကို ခွဲခြားနားလည်နိုင်မည်။"
+    },
+    {
+      "id": "c2-u1-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Pure Subtext & Cadence",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အတွင်းသဘောနှင့် လေယူလေသိမ်း",
+      "speechRate": 1.1,
+      "contextHintEn": "Focus on why the envoy's phrase 'not without friction' succeeded while the deputy's memo fell flat.",
+      "contextHintMm": "အထူးသံတမန်၏ 'not without friction' စကားက အဘယ်ကြောင့် ထိရောက်ပြီး ဒုတိယတာဝန်ခံ၏ မှတ်တမ်းစာက အဘယ်ကြောင့် မပြတ်သားဖြစ်ခဲ့သည်ကို အာရုံစိုက်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Thinzar",
+          "gender": "female",
+          "en": "Welcome to our regional discourse briefing. Did you catch the trade envoy's press conference this morning? Polished though the delivery was, the subtext could hardly have been sharper.",
+          "mm": "ဒေသတွင်း စကားပြောသုံးသပ်ချက် အစီအစဉ်မှ ကြိုဆိုပါတယ်။ ဒီမနက် ကုန်သွယ်ရေးအထူးသံတမန်ရဲ့ သတင်းစာရှင်းလင်းပွဲကို ကြည့်လိုက်မိလား။ အပြောအဆို ချောမွေ့သော်ငြားလည်း အတွင်းသဘောက အတော်လေး ထက်မြက်ပြတ်သားနေပါတယ်။"
+        },
+        {
+          "speaker": "U Min Khant",
+          "gender": "male",
+          "en": "I did. When he remarked that 'the current timetable is not without friction,' that was classic diplomatic litotes. He was signaling a formal renegotiation without triggering market panic.",
+          "mm": "ကြည့်ဖြစ်ပါတယ်။ သူက 'လက်ရှိအချိန်ဇယားဟာ ပွတ်တိုက်မှုမရှိတာတော့ မဟုတ်ပါဘူး' လို့ ပြောလိုက်တာဟာ ထုံးစံအတိုင်း သံတမန်ဆန်တဲ့ litotes ပါပဲ။ ဈေးကွက်ထိတ်လန့်မှု မဖြစ်စေဘဲ တရားဝင် ပြန်လည်ညှိနှိုင်းတော့မယ်ဆိုတာကို အချက်ပြလိုက်တာပါ။"
+        },
+        {
+          "speaker": "Dr. Su Myat",
+          "gender": "female",
+          "en": "Exactly—and notice the contrast with the deputy's memo yesterday. That text hid behind corporate euphemisms like 'strategic recalibration,' which sounded evasive and equivocal.",
+          "mm": "ဟုတ်ပါတယ် — မနေ့က ဒုတိယတာဝန်ခံရဲ့ မှတ်တမ်းစာနဲ့ နှိုင်းယှဉ်ကြည့်ပါ။ အဲဒီစာက 'မဟာဗျူဟာမြောက် ပြန်လည်ချိန်ညှိခြင်း' ဆိုတဲ့ ကော်ပိုရိတ်ယဉ်ကျေးစကားတွေနောက်မှာ ပုန်းနေပြီး မပြတ်မသား ရှောင်လွှဲသလို ဖြစ်နေခဲ့တယ်။"
+        },
+        {
+          "speaker": "U Min Khant",
+          "gender": "male",
+          "en": "Whereas the envoy's cadence did the heavy lifting. By pausing just before 'not without friction,' he let every seasoned correspondent infer the real deadline.",
+          "mm": "အထူးသံတမန်ကတော့ စကားစည်းချက်နဲ့ အဓိကအလုပ်လုပ်သွားတာပါ။ 'not without friction' မပြောခင် ခဏရပ်လိုက်ခြင်းအားဖြင့် အတွေ့အကြုံရင့် သတင်းထောက်တိုင်း တကယ့်နောက်ဆုံးရက်ကို နားလည်သွားစေခဲ့တယ်။"
+        },
+        {
+          "speaker": "Daw Thinzar",
+          "gender": "female",
+          "en": "A trenchant reminder: in high-stakes communication, persuasion relies not merely on what you declare, but on how precisely you calibrate your restraint.",
+          "mm": "ထိမိတဲ့ သတိပေးချက်တစ်ခုပါပဲ — အရေးကြီးတဲ့ ဆက်သွယ်ပြောဆိုမှုတွေမှာ ဆွဲဆောင်နိုင်စွမ်းဟာ ဘာကိုကြေညာသလဲဆိုတာအပေါ်သာမက မိမိရဲ့ ထိန်းချုပ်ပြောဆိုမှုကို ဘယ်လောက်တိကျစွာ ချိန်ညှိနိုင်သလဲဆိုတာအပေါ် မူတည်နေပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u1-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Transcript & Rhetorical Breakdown",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စာသားနှင့် စကားအလှ ခွဲခြမ်းစိတ်ဖြာမှု",
+      "speechRate": 1.1,
+      "contextHintEn": "Track how prosodic pauses, concessive fronting, and antithesis shape speaker authority.",
+      "contextHintMm": "စကားရပ်တန့်ချိန် (pause)၊ concessive fronting နှင့် antithesis တို့က ပြောသူ၏ ဩဇာအာဏာကို မည်သို့ဖန်တီးသည်ကို လိုက်လံကြည့်ရှုပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Thinzar",
+          "gender": "female",
+          "en": "Welcome to our regional discourse briefing. Did you catch the trade envoy's press conference this morning? Polished though the delivery was, the subtext could hardly have been sharper.",
+          "mm": "ဒေသတွင်း စကားပြောသုံးသပ်ချက် အစီအစဉ်မှ ကြိုဆိုပါတယ်။ ဒီမနက် ကုန်သွယ်ရေးအထူးသံတမန်ရဲ့ သတင်းစာရှင်းလင်းပွဲကို ကြည့်လိုက်မိလား။ အပြောအဆို ချောမွေ့သော်ငြားလည်း အတွင်းသဘောက အတော်လေး ထက်မြက်ပြတ်သားနေပါတယ်။"
+        },
+        {
+          "speaker": "U Min Khant",
+          "gender": "male",
+          "en": "I did. When he remarked that 'the current timetable is not without friction,' that was classic diplomatic litotes. He was signaling a formal renegotiation without triggering market panic.",
+          "mm": "ကြည့်ဖြစ်ပါတယ်။ သူက 'လက်ရှိအချိန်ဇယားဟာ ပွတ်တိုက်မှုမရှိတာတော့ မဟုတ်ပါဘူး' လို့ ပြောလိုက်တာဟာ ထုံးစံအတိုင်း သံတမန်ဆန်တဲ့ litotes ပါပဲ။ ဈေးကွက်ထိတ်လန့်မှု မဖြစ်စေဘဲ တရားဝင် ပြန်လည်ညှိနှိုင်းတော့မယ်ဆိုတာကို အချက်ပြလိုက်တာပါ။"
+        },
+        {
+          "speaker": "Dr. Su Myat",
+          "gender": "female",
+          "en": "Exactly—and notice the contrast with the deputy's memo yesterday. That text hid behind corporate euphemisms like 'strategic recalibration,' which sounded evasive and equivocal.",
+          "mm": "ဟုတ်ပါတယ် — မနေ့က ဒုတိယတာဝန်ခံရဲ့ မှတ်တမ်းစာနဲ့ နှိုင်းယှဉ်ကြည့်ပါ။ အဲဒီစာက 'မဟာဗျူဟာမြောက် ပြန်လည်ချိန်ညှိခြင်း' ဆိုတဲ့ ကော်ပိုရိတ်ယဉ်ကျေးစကားတွေနောက်မှာ ပုန်းနေပြီး မပြတ်မသား ရှောင်လွှဲသလို ဖြစ်နေခဲ့တယ်။"
+        },
+        {
+          "speaker": "U Min Khant",
+          "gender": "male",
+          "en": "Whereas the envoy's cadence did the heavy lifting. By pausing just before 'not without friction,' he let every seasoned correspondent infer the real deadline.",
+          "mm": "အထူးသံတမန်ကတော့ စကားစည်းချက်နဲ့ အဓိကအလုပ်လုပ်သွားတာပါ။ 'not without friction' မပြောခင် ခဏရပ်လိုက်ခြင်းအားဖြင့် အတွေ့အကြုံရင့် သတင်းထောက်တိုင်း တကယ့်နောက်ဆုံးရက်ကို နားလည်သွားစေခဲ့တယ်။"
+        },
+        {
+          "speaker": "Daw Thinzar",
+          "gender": "female",
+          "en": "A trenchant reminder: in high-stakes communication, persuasion relies not merely on what you declare, but on how precisely you calibrate your restraint.",
+          "mm": "ထိမိတဲ့ သတိပေးချက်တစ်ခုပါပဲ — အရေးကြီးတဲ့ ဆက်သွယ်ပြောဆိုမှုတွေမှာ ဆွဲဆောင်နိုင်စွမ်းဟာ ဘာကိုကြေညာသလဲဆိုတာအပေါ်သာမက မိမိရဲ့ ထိန်းချုပ်ပြောဆိုမှုကို ဘယ်လောက်တိကျစွာ ချိန်ညှိနိုင်သလဲဆိုတာအပေါ် မူတည်နေပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u1-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Pronunciation & Intonation Tip: Diplomatic Stress",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်နှင့် လေယူလေသိမ်း လမ်းညွှန်",
+      "focusSound": "/juː/ in 'euphemism' + falling-rising tone on understatement",
+      "tipEn": "In C2 rhetoric, tone carries half the meaning. Pronounce 'euphemism' starting with /juː/ ('YOO-fuh-miz-um'), place crisp second-syllable stress on 'e-QUIV-o-cal', and use a slight pre-phrase pause plus falling-rising pitch on litotes ('not without FRIC-tion') to signal subtle warning.",
+      "tipMm": "C2 အဆင့်တွင် လေယူလေသိမ်းက အဓိပ္ပာယ်တစ်ဝက်ကို သယ်ဆောင်သည်။ 'euphemism' ကို အူ-ဖမစ်ဇမ် မဟုတ်ဘဲ ယူး-ဖမစ်ဇမ် (/juː/) ဟုထွက်ပါ။ 'e-QUIV-o-cal' တွင် ဒုတိယအသံကို ဖိထွက်ပြီး 'not without FRIC-tion' ကဲ့သို့ litotes မပြောမီ ခဏရပ်ကာ အသံအနိမ့်အမြင့်ဖြင့် သတိပေးသဘော ပေါ်လွင်စေပါ။",
+      "examples": [
+        {
+          "word": "euphemism",
+          "ipa": "/ˈjuːfəmɪzəm/",
+          "mmGuide": "ယူး-ဖ-မစ်-ဇမ် (ရှေ့ဆုံး 'ယူး' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "equivocal",
+          "ipa": "/ɪˈkwɪvəkl/",
+          "mmGuide": "အီ-ကွစ်-ဗ-ကယ်လ် ('ကွစ်' အသံကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "trenchant",
+          "ipa": "/ˈtrentʃənt/",
+          "mmGuide": "ထရန့်ချ်-အန့် ('ထရန့်ချ်' ကို ပြတ်သားစွာ ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c2-u1-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Decoding Pragmatic Intent",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၁ — လက်တွေ့ရည်ရွယ်ချက် ဖော်ထုတ်ခြင်း",
+      "promptEn": "According to U Min Khant, why did the envoy use the phrase 'not without friction'?",
+      "promptMm": "ဦးမင်းခန့်၏ ပြောကြားချက်အရ အထူးသံတမန်သည် 'not without friction' ဟု အဘယ်ကြောင့် သုံးနှုန်းခဲ့သနည်း။",
+      "audioText": "When he remarked that the current timetable is not without friction, that was classic diplomatic litotes. He was signaling a formal renegotiation without triggering market panic.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "To deny that any disagreement existed between the delegations",
+          "textMm": "ကိုယ်စားလှယ်အဖွဲ့များကြား သဘောထားကွဲလွဲမှု မရှိကြောင်း ငြင်းဆိုရန်"
+        },
+        {
+          "id": "b",
+          "textEn": "To signal a formal renegotiation while preventing market panic",
+          "textMm": "ဈေးကွက်ထိတ်လန့်မှု မဖြစ်စေဘဲ တရားဝင် ပြန်လည်ညှိနှိုင်းမည်ကို အချက်ပြရန်"
+        },
+        {
+          "id": "c",
+          "textEn": "To praise the deputy's memo for its transparent wording",
+          "textMm": "ဒုတိယတာဝန်ခံ၏ မှတ်တမ်းစာ ပွင့်လင်းမြင်သာမှုကို ချီးကျူးရန်"
+        },
+        {
+          "id": "d",
+          "textEn": "To accuse journalists of misquoting the original agreement",
+          "textMm": "သတင်းထောက်များက မူလသဘောတူညီချက်ကို မှားယွင်းကိုးကားကြောင်း စွပ်စွဲရန်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exactly—the litotes signaled an upcoming renegotiation to informed listeners without causing a sudden market sell-off.",
+      "feedbackMm": "မှန်ကန်ပါသည် — သတင်းအချက်အလက် နားလည်သူများထံ ပြန်လည်ညှိနှိုင်းမည့်အကြောင်း အချက်ပြရင်း ဈေးကွက်ထိတ်လန့်မှုကို ရှောင်ရှားခဲ့ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u1-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Evaluating the Deputy's Memo",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၂ — ဒုတိယတာဝန်ခံ၏ မှတ်တမ်းစာကို သုံးသပ်ခြင်း",
+      "promptEn": "Decide whether the statement accurately reflects Dr. Su Myat's critique.",
+      "promptMm": "အောက်ပါဝါကျသည် ဒေါက်တာစုမြတ်၏ ဝေဖန်ချက်နှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "audioText": "That text hid behind corporate euphemisms like strategic recalibration, which sounded evasive and equivocal.",
+      "statementEn": "Dr. Su Myat commended the phrase 'strategic recalibration' for eliminating ambiguity.",
+      "statementMm": "ဒေါက်တာစုမြတ်က 'strategic recalibration' ဟူသော အသုံးအနှုန်းသည် မရှင်းလင်းမှုကို ဖယ်ရှားပေးသည်ဟု ချီးကျူးခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. She criticized 'strategic recalibration' as a corporate euphemism that sounded evasive and equivocal.",
+      "feedbackMm": "မှားပါသည်။ သူမက ထိုစကားရပ်သည် ရှောင်လွှဲပြီး မပြတ်မသားဖြစ်စေသော ကော်ပိုရိတ်ယဉ်ကျေးစကားဖြစ်ကြောင်း ဝေဖန်ခဲ့သည်။"
+    },
+    {
+      "id": "c2-u1-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capturing the Closing Antithesis",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၃ — နိဂုံးချုပ် Antithesis ကို ဖြည့်သွင်းခြင်း",
+      "promptEn": "Listen closely and type the exact words Daw Thinzar uses in her closing reflection.",
+      "promptMm": "ဒေါ်သဉ္ဇာ၏ နိဂုံးချုပ်စကားကို သေချာနားထောင်ပြီး ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "audioText": "In high-stakes communication, persuasion relies not merely on what you declare, but on how precisely you calibrate your restraint.",
+      "mode": "type",
+      "sentenceParts": [
+        "Persuasion relies ",
+        " ",
+        " on what you declare, but on how precisely you calibrate your ",
+        "."
+      ],
+      "correctAnswers": [
+        "not",
+        "merely",
+        "restraint"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...သာမက (စကားလုံး ၂ လုံး) / ထိန်းချုပ်ပြောဆိုမှု",
+      "feedbackEn": "Accurate—'not merely' sets up the antithesis, and 'restraint' anchors the rhetorical insight.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — 'not merely' က နှိုင်းယှဉ်အားကို တည်ဆောက်ပြီး 'restraint' က အနှစ်သာရကို ပိတ်သိမ်းပေးသည်။"
+    },
+    {
+      "id": "c2-u1-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "not without friction",
+          "mm": "ပွတ်တိုက်မှုမရှိတာမဟုတ် (သံတမန် litotes)"
+        },
+        {
+          "en": "strategic recalibration (euphemism)",
+          "mm": "မဟာဗျူဟာပြန်ညှိခြင်း (ရှောင်လွှဲသော ယဉ်ကျေးစကား)"
+        },
+        {
+          "en": "calibrate your restraint",
+          "mm": "မိမိ၏ ထိန်းချုပ်ပြောဆိုမှုကို တိကျစွာချိန်ညှိခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, you will practice delivering this exact C2 cadence and diplomatic restraint aloud.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဤ C2 စကားစည်းချက်နှင့် သံတမန်ဆန်သော ထိန်းချုပ်ပြောဆိုမှုကို ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "lessonId": "c1-u2-l2",
+  "unitId": "c1-u2",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Policy Brief Peer-Review Seminar",
+  "titleMm": "မူဝါဒအစီရင်ခံစာ သုတေသနစိစစ်ဆွေးနွေးပွဲ",
+  "xpReward": 25,
+  "nextLessonId": "c1-u2-l3",
+  "slides": [
+    {
+      "id": "c1-u2-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to Academic Peer Scrutiny",
+      "titleMm": "ပညာရပ်ဆိုင်ရာ စိစစ်သုံးသပ်ဆွေးနွေးခန်း နားထောင်ခြင်း",
+      "scenarioEn": "Listen to Dr. Hnin Wai (Senior Policy Fellow), U Ye Lin (Development Economist), and Ma Khin Thuzar (Research Analyst) tightening a policy brief before publication.",
+      "scenarioMm": "မူဝါဒအစီရင်ခံစာမထုတ်ဝေမီ အနုစိတ်စိစစ်ဆွေးနွေးနေသည့် ဒေါက်တာနှင်းဝေ၊ ဦးရဲလင်း နှင့် မခင်သူဇာတို့၏ ဆွေးနွေးခန်းကို နားထောင်ပါ။",
+      "goalEn": "Identify methodological limitations, multi-factor hedging, and policy recommendations at 1.05x speed.",
+      "goalMm": "1.05x အမြန်နှုန်းတွင် သုတေသနကန့်သတ်ချက်များ၊ ဘက်စုံချိန်ဆဖော်ပြမှုနှင့် မူဝါဒအကြံပြုချက်များကို ဖမ်းယူနားလည်ရန်။"
+    },
+    {
+      "id": "c1-u2-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Spot the Caveat & Revision",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - ကန့်သတ်ချက်နှင့် ပြင်ဆင်ချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Listen for why Ma Khin Thuzar urges caution and what two extra factors U Ye Lin adds.",
+      "contextHintMm": "မခင်သူဇာ ဘာကြောင့်သတိထားရန်ပြောသလဲနှင့် ဦးရဲလင်း ထပ်ဖြည့်သည့်အချက်နှစ်ချက်ကို နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Hnin Wai",
+          "gender": "female",
+          "en": "Before we submit this broadband policy brief, let's put the draft under rigorous scrutiny. Ma Khin Thuzar, how strong is our empirical base across the six townships?",
+          "mm": "ဒီအင်တာနက်မူဝါဒအစီရင်ခံစာကို မတင်ခင် မူကြမ်းကို သေချာအနုစိတ်စိစစ်ကြရအောင်။ မခင်သူဇာ၊ မြို့နယ်ခြောက်ခုက ကျွန်မတို့ရဲ့ လက်တွေ့သုတေသနအခြေခံက ဘယ်လောက်ခိုင်မာလဲ။"
+        },
+        {
+          "speaker": "Ma Khin Thuzar",
+          "gender": "female",
+          "en": "The household survey data clearly corroborate a forty-percent access disparity. However, the extent to which that gap slows small-business growth warrants further scrutiny, because our sample was collected over only one quarter.",
+          "mm": "အိမ်ထောင်စုစစ်တမ်းဒေတာတွေက ၄၀ ရာခိုင်နှုန်း ဝင်ရောက်သုံးစွဲမှုကွာဟချက်ရှိကြောင်း ရှင်းရှင်းလင်းလင်း ထောက်ခံအတည်ပြုနေပါတယ်။ ဒါပေမဲ့ နမူနာကို သုံးလပတ်တစ်ခုတည်းပဲ ကောက်ယူထားလို့ အဲဒီကွာဟချက်က လုပ်ငန်းငယ်ကြီးထွားမှုကို ဘယ်လောက်အထိနှေးစေသလဲဆိုတာ ထပ်မံစိစစ်ဖို့လိုပါသေးတယ်။"
+        },
+        {
+          "speaker": "U Ye Lin",
+          "gender": "male",
+          "en": "Good catch. In section three, we should hedge our conclusion: this disparity cannot be attributed solely to tower coverage—device affordability and digital literacy play an equal role.",
+          "mm": "ထောက်ပြတာ ကောင်းပါတယ်။ အပိုင်း ၃ မှာ ကျွန်တော်တို့နိဂုံးချုပ်ကို ချိန်ဆရေးသင့်တယ်—ဒီကွာဟချက်က တာဝါတိုင်လွှမ်းခြုံမှုတစ်ခုတည်းကြောင့် မဟုတ်ဘဲ စက်ပစ္စည်းဈေးနှုန်းနဲ့ ဒစ်ဂျစ်တယ်တတ်မြောက်မှုကလည်း အညီအမျှအရေးပါတယ်လို့ ဖော်ပြရမယ်။"
+        },
+        {
+          "speaker": "Dr. Hnin Wai",
+          "gender": "female",
+          "en": "Agreed. Let's also outline the exact methodology by which local cooperatives can mitigate access costs, and state our single-quarter caveat upfront.",
+          "mm": "သဘောတူပါတယ်။ ဒေသတွင်းသမဝါယမအဖွဲ့တွေက ဝင်ရောက်သုံးစွဲခကုန်ကျစရိတ်ကို ဘယ်နည်းစနစ်နဲ့ လျော့ပါးသက်သာစေနိုင်မလဲဆိုတာပါ ထည့်ရေးပြီး သုံးလပတ်တစ်ခုတည်းကန့်သတ်ချက်ကို အစကတည်းက ပွင့်ပွင့်လင်းလင်းဖော်ပြလိုက်ကြရအောင်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Hedging & Prepositional Relatives",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - ချိန်ဆဖော်ပြမှုနှင့် Prepositional Relatives",
+      "speechRate": 1.05,
+      "contextHintEn": "Track 'the extent to which', 'cannot be attributed solely to', and 'the exact methodology by which'.",
+      "contextHintMm": "'the extent to which' ၊ 'cannot be attributed solely to' နှင့် 'the exact methodology by which' သုံးသွားပုံကို လေ့လာပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Hnin Wai",
+          "gender": "female",
+          "en": "Before we submit this broadband policy brief, let's put the draft under rigorous scrutiny. Ma Khin Thuzar, how strong is our empirical base across the six townships?",
+          "mm": "ဒီအင်တာနက်မူဝါဒအစီရင်ခံစာကို မတင်ခင် မူကြမ်းကို သေချာအနုစိတ်စိစစ်ကြရအောင်။ မခင်သူဇာ၊ မြို့နယ်ခြောက်ခုက ကျွန်မတို့ရဲ့ လက်တွေ့သုတေသနအခြေခံက ဘယ်လောက်ခိုင်မာလဲ။"
+        },
+        {
+          "speaker": "Ma Khin Thuzar",
+          "gender": "female",
+          "en": "The household survey data clearly corroborate a forty-percent access disparity. However, the extent to which that gap slows small-business growth warrants further scrutiny, because our sample was collected over only one quarter.",
+          "mm": "အိမ်ထောင်စုစစ်တမ်းဒေတာတွေက ၄၀ ရာခိုင်နှုန်း ဝင်ရောက်သုံးစွဲမှုကွာဟချက်ရှိကြောင်း ရှင်းရှင်းလင်းလင်း ထောက်ခံအတည်ပြုနေပါတယ်။ ဒါပေမဲ့ နမူနာကို သုံးလပတ်တစ်ခုတည်းပဲ ကောက်ယူထားလို့ အဲဒီကွာဟချက်က လုပ်ငန်းငယ်ကြီးထွားမှုကို ဘယ်လောက်အထိနှေးစေသလဲဆိုတာ ထပ်မံစိစစ်ဖို့လိုပါသေးတယ်။"
+        },
+        {
+          "speaker": "U Ye Lin",
+          "gender": "male",
+          "en": "Good catch. In section three, we should hedge our conclusion: this disparity cannot be attributed solely to tower coverage—device affordability and digital literacy play an equal role.",
+          "mm": "ထောက်ပြတာ ကောင်းပါတယ်။ အပိုင်း ၃ မှာ ကျွန်တော်တို့နိဂုံးချုပ်ကို ချိန်ဆရေးသင့်တယ်—ဒီကွာဟချက်က တာဝါတိုင်လွှမ်းခြုံမှုတစ်ခုတည်းကြောင့် မဟုတ်ဘဲ စက်ပစ္စည်းဈေးနှုန်းနဲ့ ဒစ်ဂျစ်တယ်တတ်မြောက်မှုကလည်း အညီအမျှအရေးပါတယ်လို့ ဖော်ပြရမယ်။"
+        },
+        {
+          "speaker": "Dr. Hnin Wai",
+          "gender": "female",
+          "en": "Agreed. Let's also outline the exact methodology by which local cooperatives can mitigate access costs, and state our single-quarter caveat upfront.",
+          "mm": "သဘောတူပါတယ်။ ဒေသတွင်းသမဝါယမအဖွဲ့တွေက ဝင်ရောက်သုံးစွဲခကုန်ကျစရိတ်ကို ဘယ်နည်းစနစ်နဲ့ လျော့ပါးသက်သာစေနိုင်မလဲဆိုတာပါ ထည့်ရေးပြီး သုံးလပတ်တစ်ခုတည်းကန့်သတ်ချက်ကို အစကတည်းက ပွင့်ပွင့်လင်းလင်းဖော်ပြလိုက်ကြရအောင်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Academic Stress Patterns (-ical, -ate, -ology)",
+      "titleMm": "ပညာရပ်ဆိုင်ရာ ဝေါဟာရဖိသံစည်းမျဉ်းများ (-ical, -ate, -ology)",
+      "focusSound": "Stress in 'empirical', 'corroborate', & 'methodology'",
+      "tipEn": "Words ending in '-ology' ALWAYS place primary stress on the syllable right before '-logy' (me-tho-DOL-o-gy). Similarly, '-ical' words stress the syllable right before '-ical' (em-PIR-i-cal). In 'corroborate', stress the second syllable (cor-ROB-o-rate).",
+      "tipMm": "'-ology' ဖြင့်ဆုံးသော စကားလုံးတိုင်း '-logy' ရှေ့ဝဏ္ဏကို ဖိထွက်ရသည် (me-tho-DOL-o-gy)။ '-ical' ဆုံးစကားလုံးများလည်း '-ical' ရှေ့ဝဏ္ဏကို ဖိထွက်ရသည် (em-PIR-i-cal)။ 'corroborate' တွင် ဒုတိယဝဏ္ဏ (-ROB-) ကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "empirical",
+          "ipa": "/ɪmˈpɪr.ɪ.kəl/",
+          "mmGuide": "အင်မ်-ပီ-ရီ-ကယ်လ်"
+        },
+        {
+          "word": "corroborate",
+          "ipa": "/kəˈrɒb.ə.reɪt/",
+          "mmGuide": "က-ရော့ဘ်-ဘ-ရိတ်"
+        },
+        {
+          "word": "methodology",
+          "ipa": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+          "mmGuide": "မက်-သ-ဒေါ့-လ-ဂျီ"
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Methodological Caveat",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - သုတေသနကန့်သတ်ချက်",
+      "promptEn": "Why does Ma Khin Thuzar say the impact on small-business growth warrants further scrutiny?",
+      "promptMm": "လုပ်ငန်းငယ်ကြီးထွားမှုအပေါ် သက်ရောက်မှုကို ထပ်မံစိစစ်ရန်လိုသည်ဟု မခင်သူဇာ ဘာကြောင့်ပြောသနည်း။",
+      "audioText": "However, the extent to which that gap slows small-business growth warrants further scrutiny, because our sample was collected over only one quarter.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because no household surveys were conducted in rural areas",
+          "textMm": "ကျေးလက်ဒေသများတွင် အိမ်ထောင်စုစစ်တမ်း မကောက်ယူခဲ့သောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because the data sample only spans a single quarter",
+          "textMm": "နမူနာဒေတာသည် သုံးလပတ်တစ်ခုတည်းသာ ဖြစ်နေသောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because the forty-percent access disparity was an error",
+          "textMm": "၄၀% ကွာဟချက်က တွက်ချက်မှုအမှားဖြစ်နေသောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because small businesses refused to answer the survey",
+          "textMm": "လုပ်ငန်းငယ်များက စစ်တမ်းဖြေဆိုရန် ငြင်းပယ်သောကြောင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! A single-quarter sample is too short to prove long-term business growth effects without caveats.",
+      "feedbackMm": "မှန်ပါတယ်။ သုံးလပတ်တစ်ခုတည်းကောက်ယူထားသော နမူနာဖြစ်သဖြင့် ရေရှည်သက်ရောက်မှုအတွက် ထပ်မံစိစစ်ရန်လိုကြောင်း ထောက်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u2-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check: Multi-Factor Causation",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - အကြောင်းရင်းစုံ သုံးသပ်မှု",
+      "promptEn": "Listen to U Ye Lin and decide if the statement is True or False.",
+      "promptMm": "ဦးရဲလင်း၏ စကားကို နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "In section three, we should hedge our conclusion: this disparity cannot be attributed solely to tower coverage—device affordability and digital literacy play an equal role.",
+      "statementEn": "U Ye Lin believes tower coverage is the single primary cause of the rural-urban digital disparity.",
+      "statementMm": "ဦးရဲလင်းက တာဝါတိုင်လွှမ်းခြုံမှုသည် မြို့ပြနှင့်ကျေးလက် ဒစ်ဂျစ်တယ်ကွာဟချက်၏ တစ်ခုတည်းသောအဓိကအကြောင်းရင်းဖြစ်သည်ဟု ယူဆသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He explicitly hedges that it cannot be attributed solely to tower coverage, citing device affordability and digital literacy as equally important.",
+      "feedbackMm": "မှားပါတယ်။ တာဝါတိုင်လွှမ်းခြုံမှုတစ်ခုတည်းကြောင့်မဟုတ်ဘဲ စက်ပစ္စည်းဈေးနှုန်းနှင့် ဒစ်ဂျစ်တယ်တတ်မြောက်မှုတို့လည်း အညီအမျှအရေးပါကြောင်း ပြောထားသည်။"
+    },
+    {
+      "id": "c1-u2-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Detail: Policy Action Verb",
+      "titleMm": "နားထောင်မှုအသေးစိတ် - မူဝါဒလုပ်ဆောင်ချက်ကြိယာ",
+      "promptEn": "Listen to Dr. Hnin Wai and type the exact verb she uses for reducing access costs.",
+      "promptMm": "ဒေါ်နှင်းဝေ၏ စကားကို နားထောင်ပြီး ကုန်ကျစရိတ်လျော့ပါးသက်သာစေရန် သုံးသွားသည့်ကြိယာကို ရိုက်ထည့်ပါ။",
+      "audioText": "Let's also outline the exact methodology by which local cooperatives can mitigate access costs, and state our single-quarter caveat upfront.",
+      "mode": "type",
+      "sentenceParts": [
+        "Local cooperatives can ",
+        " access costs through shared infrastructure."
+      ],
+      "correctAnswers": [
+        "mitigate"
+      ],
+      "hintMm": "လျော့ပါးသက်သာစေသည် (m... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'Mitigate access costs / risks / impacts' is a core C1 policy collocation.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "put the draft under rigorous scrutiny",
+          "mm": "မူကြမ်းကို တင်းကျပ်စွာ အနုစိတ်စိစစ်သည်"
+        },
+        {
+          "en": "warrants further scrutiny / state our caveat upfront",
+          "mm": "ထပ်မံစိစစ်သုံးသပ်ရန် လိုအပ်သည် / ကန့်သတ်ချက်ကို အစကတည်းက ဖော်ပြသည်"
+        },
+        {
+          "en": "cannot be attributed solely to...",
+          "mm": "... တစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်ပါ"
+        }
+      ],
+      "closingNoteEn": "Next, practice defending research findings and hedging policy recommendations out loud in Lesson 3.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ တွင် သုတေသနတွေ့ရှိချက်များကို ခုခံရှင်းပြခြင်းနှင့် မူဝါဒအကြံပြုချက်များကို ချိန်ဆပြောဆိုခြင်းတို့ လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

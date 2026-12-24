@@ -1,0 +1,226 @@
+{
+  "lessonId": "c2-u4-l2",
+  "unitId": "c2-u4",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Philosophical Argumentation & Ethical Dilemmas: Listening Practice",
+  "titleMm": "ဒဿနိကဗေဒဆိုင်ရာ ဆင်ခြင်တုံတရားနှင့် ကျင့်ဝတ်ဆိုင်ရာ အကျပ်အတည်းများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u4-l3",
+  "slides": [
+    {
+      "id": "c2-u4-l2-s1",
+      "type": "intro",
+      "titleEn": "Debating Algorithmic Triage & Moral Trade-Offs",
+      "titleMm": "အယ်လ်ဂိုရီသမ် ဦးစားပေးစနစ်နှင့် ကျင့်ဝတ်အပေးအယူ ဆွေးနွေးပွဲ နားထောင်ခြင်း",
+      "scenarioEn": "Listen to bioethicist Prof. Daw Aye Aye, clinical auditor Dr. Min Thu, and legal scholar Daw Kay Thi debate whether a faster hospital triage algorithm is ethically defensible.",
+      "scenarioMm": "ဇီဝကျင့်ဝတ်ပါမောက္ခ ဒေါ်အေးအေး၊ ဆေးဘက်ဆိုင်ရာစစ်ဆေးသူ ဒေါက်တာမင်းသူနှင့် ဥပဒေပညာရှင် ဒေါ်ကေသီတို့က ပိုမိုမြန်ဆန်သော ဆေးရုံဦးစားပေးစနစ်သည် ကျင့်ဝတ်အရ မှန်ကန်မှုရှိမရှိ ဆွေးနွေးသည်ကို နားထောင်ပါ။",
+      "goalEn": "Follow utilitarian vs. deontological arguments and normative framing at 1.1x native speed.",
+      "goalMm": "1.1x မြန်နှုန်းတွင် utilitarian နှင့် deontological ငြင်းချက်များနှင့် စံနှုန်းဆိုင်ရာ တင်ပြချက်များကို တိကျစွာ နားလည်နိုင်မည်။"
+    },
+    {
+      "id": "c2-u4-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Identifying the Core Moral Tension",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကကျင့်ဝတ်ပဋိပက္ခ ဖော်ထုတ်ခြင်း",
+      "speechRate": 1.1,
+      "contextHintEn": "Listen for why historical billing records created an ethical problem despite faster wait times.",
+      "contextHintMm": "စောင့်ဆိုင်းချိန်မြန်ဆန်လာသော်လည်း ယခင်ငွေပေးချေမှုမှတ်တမ်းများကြောင့် မည်သည့်ကျင့်ဝတ်ပြဿနာ ဖြစ်ပေါ်လာသည်ကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Prof. Daw Aye Aye",
+          "gender": "female",
+          "en": "Welcome to our Ethics & AI Governance panel. Our hospital network is testing an automated triage algorithm that reduces emergency wait times by twenty-two percent. Dr. Min Thu, why are ethicists still uneasy?",
+          "mm": "ကျင့်ဝတ်နှင့် AI အုပ်ချုပ်မှု ဆွေးနွေးပွဲမှ ကြိုဆိုပါတယ်။ ကျွန်မတို့ ဆေးရုံကွန်ရက်ဟာ အရေးပေါ်စောင့်ဆိုင်းချိန်ကို ၂၂ ရာခိုင်နှုန်း လျှော့ချပေးတဲ့ အလိုအလျောက် ဦးစားပေးစနစ်တစ်ခုကို စမ်းသပ်နေပါတယ်။ ဒေါက်တာမင်းသူ၊ ကျင့်ဝတ်ပညာရှင်တွေ ဘာကြောင့် စိုးရိမ်နေကြသေးတာလဲ။"
+        },
+        {
+          "speaker": "Dr. Min Thu",
+          "gender": "male",
+          "en": "The utilitarian appeal is obvious—faster care saves lives. Be that as it may, our audit found the model relies on historical billing records, which systematically under-prioritize lower-income rural patients.",
+          "mm": "အကျိုးရလဒ်အမြင်အရ ဆွဲဆောင်မှုရှိတာ ထင်ရှားပါတယ် — ကုသမှုမြန်ဆန်တာက အသက်တွေကို ကယ်နိုင်ပါတယ်။ သို့သော်လည်း ကျွန်တော်တို့စစ်ဆေးချက်အရ ဒီစနစ်ဟာ ယခင်ငွေပေးချေမှုမှတ်တမ်းတွေအပေါ် မူတည်နေတာကြောင့် ဝင်ငွေနည်း ကျေးလက်လူနာတွေကို စနစ်တကျ ဦးစားပေးလျော့နည်းစေတာ တွေ့ရပါတယ်။"
+        },
+        {
+          "speaker": "Daw Kay Thi",
+          "gender": "female",
+          "en": "From a deontological perspective, that crosses a hard line. Should the hospital deploy an opaque tool knowing it reproduces inequity, efficiency cannot excuse institutional complicity.",
+          "mm": "တာဝန်ဝတ္တရားအခြေပြု ကျင့်ဝတ်အမြင်အရ ဒါဟာ လုံးဝမကျော်သင့်တဲ့ စည်းကို ကျော်လိုက်တာပါပဲ။ မမျှတမှုကို ပြန်လည်ဖြစ်ပေါ်စေမှန်း သိလျက်နဲ့ ပွင့်လင်းမြင်သာမှုမရှိတဲ့ စနစ်ကို ဆေးရုံက အသုံးပြုမယ်ဆိုရင် စွမ်းဆောင်ရည်မြင့်မားမှုက အဖွဲ့အစည်းဆိုင်ရာ ကြံရာပါဖြစ်မှုကို ခွင့်လွှတ်ပေးနိုင်မှာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "speaker": "Dr. Min Thu",
+          "gender": "male",
+          "en": "And notice the normative choice hidden inside the code: deciding whether to maximize average speed or protect equitable access is a moral decision, not a purely mathematical one.",
+          "mm": "ကုဒ်ထဲမှာ ဖုံးကွယ်နေတဲ့ စံနှုန်းဆိုင်ရာ ရွေးချယ်မှုကိုလည်း သတိပြုပါ — ပျမ်းမျှမြန်နှုန်းကို အမြင့်ဆုံးထားမလား၊ တရားမျှတစွာ လက်လှမ်းမီမှုကို ကာကွယ်မလားဆိုတာဟာ သင်္ချာသက်သက်မဟုတ်ဘဲ ကျင့်ဝတ်ဆိုင်ရာ ဆုံးဖြတ်ချက်ဖြစ်ပါတယ်။"
+        },
+        {
+          "speaker": "Prof. Daw Aye Aye",
+          "gender": "female",
+          "en": "Well put. Whether the algorithm runs faster or slower, patient autonomy and equitable duty of care must remain non-negotiable.",
+          "mm": "အလွန်ထိမိပါတယ်။ အယ်လ်ဂိုရီသမ်က မြန်သည်ဖြစ်စေ၊ နှေးသည်ဖြစ်စေ လူနာ၏ ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်နှင့် တရားမျှတသော စောင့်ရှောက်မှုတာဝန်သည် အပေးအယူမလုပ်နိုင်သော စံနှုန်းအဖြစ် တည်ရှိနေရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u4-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Transcript & Dialectical Moves",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စာသားနှင့် ဆွေးနွေးငြင်းခုံမှု အဆင့်များ",
+      "speechRate": 1.1,
+      "contextHintEn": "Track 'Be that as it may', 'Should the hospital deploy', and 'Whether the algorithm runs faster or slower'.",
+      "contextHintMm": "'Be that as it may'၊ 'Should the hospital deploy' နှင့် 'Whether...' တည်ဆောက်ပုံများကို လိုက်လံကြည့်ရှုပါ။",
+      "transcript": [
+        {
+          "speaker": "Prof. Daw Aye Aye",
+          "gender": "female",
+          "en": "Welcome to our Ethics & AI Governance panel. Our hospital network is testing an automated triage algorithm that reduces emergency wait times by twenty-two percent. Dr. Min Thu, why are ethicists still uneasy?",
+          "mm": "ကျင့်ဝတ်နှင့် AI အုပ်ချုပ်မှု ဆွေးနွေးပွဲမှ ကြိုဆိုပါတယ်။ ကျွန်မတို့ ဆေးရုံကွန်ရက်ဟာ အရေးပေါ်စောင့်ဆိုင်းချိန်ကို ၂၂ ရာခိုင်နှုန်း လျှော့ချပေးတဲ့ အလိုအလျောက် ဦးစားပေးစနစ်တစ်ခုကို စမ်းသပ်နေပါတယ်။ ဒေါက်တာမင်းသူ၊ ကျင့်ဝတ်ပညာရှင်တွေ ဘာကြောင့် စိုးရိမ်နေကြသေးတာလဲ။"
+        },
+        {
+          "speaker": "Dr. Min Thu",
+          "gender": "male",
+          "en": "The utilitarian appeal is obvious—faster care saves lives. Be that as it may, our audit found the model relies on historical billing records, which systematically under-prioritize lower-income rural patients.",
+          "mm": "အကျိုးရလဒ်အမြင်အရ ဆွဲဆောင်မှုရှိတာ ထင်ရှားပါတယ် — ကုသမှုမြန်ဆန်တာက အသက်တွေကို ကယ်နိုင်ပါတယ်။ သို့သော်လည်း ကျွန်တော်တို့စစ်ဆေးချက်အရ ဒီစနစ်ဟာ ယခင်ငွေပေးချေမှုမှတ်တမ်းတွေအပေါ် မူတည်နေတာကြောင့် ဝင်ငွေနည်း ကျေးလက်လူနာတွေကို စနစ်တကျ ဦးစားပေးလျော့နည်းစေတာ တွေ့ရပါတယ်။"
+        },
+        {
+          "speaker": "Daw Kay Thi",
+          "gender": "female",
+          "en": "From a deontological perspective, that crosses a hard line. Should the hospital deploy an opaque tool knowing it reproduces inequity, efficiency cannot excuse institutional complicity.",
+          "mm": "တာဝန်ဝတ္တရားအခြေပြု ကျင့်ဝတ်အမြင်အရ ဒါဟာ လုံးဝမကျော်သင့်တဲ့ စည်းကို ကျော်လိုက်တာပါပဲ။ မမျှတမှုကို ပြန်လည်ဖြစ်ပေါ်စေမှန်း သိလျက်နဲ့ ပွင့်လင်းမြင်သာမှုမရှိတဲ့ စနစ်ကို ဆေးရုံက အသုံးပြုမယ်ဆိုရင် စွမ်းဆောင်ရည်မြင့်မားမှုက အဖွဲ့အစည်းဆိုင်ရာ ကြံရာပါဖြစ်မှုကို ခွင့်လွှတ်ပေးနိုင်မှာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "speaker": "Dr. Min Thu",
+          "gender": "male",
+          "en": "And notice the normative choice hidden inside the code: deciding whether to maximize average speed or protect equitable access is a moral decision, not a purely mathematical one.",
+          "mm": "ကုဒ်ထဲမှာ ဖုံးကွယ်နေတဲ့ စံနှုန်းဆိုင်ရာ ရွေးချယ်မှုကိုလည်း သတိပြုပါ — ပျမ်းမျှမြန်နှုန်းကို အမြင့်ဆုံးထားမလား၊ တရားမျှတစွာ လက်လှမ်းမီမှုကို ကာကွယ်မလားဆိုတာဟာ သင်္ချာသက်သက်မဟုတ်ဘဲ ကျင့်ဝတ်ဆိုင်ရာ ဆုံးဖြတ်ချက်ဖြစ်ပါတယ်။"
+        },
+        {
+          "speaker": "Prof. Daw Aye Aye",
+          "gender": "female",
+          "en": "Well put. Whether the algorithm runs faster or slower, patient autonomy and equitable duty of care must remain non-negotiable.",
+          "mm": "အလွန်ထိမိပါတယ်။ အယ်လ်ဂိုရီသမ်က မြန်သည်ဖြစ်စေ၊ နှေးသည်ဖြစ်စေ လူနာ၏ ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်နှင့် တရားမျှတသော စောင့်ရှောက်မှုတာဝန်သည် အပေးအယူမလုပ်နိုင်သော စံနှုန်းအဖြစ် တည်ရှိနေရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u4-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Pronunciation Tip: Stress in Greek/Latin Ethics Terms",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်လမ်းညွှန် — ကျင့်ဝတ်ဝေါဟာရ အသံဖိထွက်မှု",
+      "focusSound": "Stress in 'de-on-to-LOG-i-cal', 'au-TON-o-my', and 'com-PLIC-i-ty'",
+      "tipEn": "In multi-syllable philosophical words ending in '-ical', '-omy', or '-ity', primary stress always falls on the syllable immediately before the suffix: 'de-on-to-LOG-i-cal', 'au-TON-o-my', and 'com-PLIC-i-ty'.",
+      "tipMm": "'-ical'၊ '-omy' နှင့် '-ity' ဖြင့်ဆုံးသော ရှည်လျားသည့် ဒဿနိကဝေါဟာရများတွင် နောက်ဆက်မတိုင်မီ ကပ်လျက်အသံကို အမြဲဖိထွက်ရသည် — 'de-on-to-LOG-i-cal'၊ 'au-TON-o-my' နှင့် 'com-PLIC-i-ty'။",
+      "examples": [
+        {
+          "word": "deontological",
+          "ipa": "/ˌdiːɒntəˈlɒdʒɪkl/",
+          "mmGuide": "ဒီ-အွန်-တ-လော့ဂျ်-ဂျီ-ကယ်လ် ('လော့ဂျ်' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "autonomy",
+          "ipa": "/ɔːˈtɒnəmi/",
+          "mmGuide": "အော-တော့-န-မီ ('တော့' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "complicity",
+          "ipa": "/kəmˈplɪsəti/",
+          "mmGuide": "ကမ်-ပလစ်-ဆ-တီ ('ပလစ်' ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c2-u4-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Hidden Bias in the Triage Model",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၁ — စနစ်အတွင်း ဖုံးကွယ်နေသော မမျှတမှု",
+      "promptEn": "Why did Dr. Min Thu's audit flag the triage algorithm despite its 22% reduction in wait times?",
+      "promptMm": "စောင့်ဆိုင်းချိန် ၂၂ ရာခိုင်နှုန်း လျော့ကျသွားသော်လည်း ဒေါက်တာမင်းသူ၏ စစ်ဆေးချက်က အဘယ်ကြောင့် သတိပေးခဲ့သနည်း။",
+      "audioText": "Be that as it may, our audit found the model relies on historical billing records, which systematically under-prioritize lower-income rural patients.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because reliance on historical billing records systematically under-prioritized lower-income rural patients",
+          "textMm": "ယခင်ငွေပေးချေမှုမှတ်တမ်းများအပေါ် မူတည်နေသဖြင့် ဝင်ငွေနည်းကျေးလက်လူနာများကို စနစ်တကျ ဦးစားပေးလျော့နည်းစေသောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because the software increased emergency wait times by twenty-two percent",
+          "textMm": "ဆော့ဖ်ဝဲလ်ကြောင့် အရေးပေါ်စောင့်ဆိုင်းချိန် ၂၂ ရာခိုင်နှုန်း တိုးလာသောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because doctors refused to read any patient records",
+          "textMm": "ဆရာဝန်များက လူနာမှတ်တမ်းဖတ်ရန် ငြင်းဆန်သောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because rural hospitals already had zero wait times",
+          "textMm": "ကျေးလက်ဆေးရုံများတွင် စောင့်ဆိုင်းချိန် လုံးဝမရှိတော့သောကြောင့်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact—using billing history as a proxy for medical need embedded systemic inequity.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ငွေပေးချေမှုမှတ်တမ်းကို ဆေးကုသရန်လိုအပ်ချက်အဖြစ် သုံးမိသဖြင့် စနစ်တကျ မမျှတမှု ဖြစ်ပေါ်စေခဲ့သည်။"
+    },
+    {
+      "id": "c2-u4-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Normative vs. Mathematical Choices",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၂ — စံနှုန်းဆိုင်ရာနှင့် သင်္ချာဆိုင်ရာ ရွေးချယ်မှု",
+      "promptEn": "Decide whether the statement reflects Dr. Min Thu's argument.",
+      "promptMm": "အောက်ပါဝါကျသည် ဒေါက်တာမင်းသူ၏ ငြင်းချက်နှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "audioText": "Deciding whether to maximize average speed or protect equitable access is a moral decision, not a purely mathematical one.",
+      "statementEn": "Dr. Min Thu contends that choosing between average speed and equitable access is a purely mathematical optimization problem.",
+      "statementMm": "ဒေါက်တာမင်းသူက ပျမ်းမျှမြန်နှုန်းနှင့် တရားမျှတစွာ လက်လှမ်းမီမှုကြား ရွေးချယ်ခြင်းသည် သင်္ချာသက်သက် ပြဿနာဖြစ်သည်ဟု ဆိုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. He explicitly argues it is a moral (normative) decision, not a purely mathematical one.",
+      "feedbackMm": "မှားပါသည်။ ၎င်းသည် သင်္ချာသက်သက်မဟုတ်ဘဲ ကျင့်ဝတ်ဆိုင်ရာ ဆုံးဖြတ်ချက်ဖြစ်ကြောင်း အတိအလင်း ပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c2-u4-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capturing the Non-Negotiable Principle",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၃ — အပေးအယူမလုပ်နိုင်သော စံနှုန်း ဖြည့်သွင်းခြင်း",
+      "promptEn": "Listen to Prof. Daw Aye Aye's closing statement and type the exact missing words.",
+      "promptMm": "ပါမောက္ခဒေါ်အေးအေး၏ နိဂုံးချုပ်စကားကို နားထောင်ပြီး ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "audioText": "Whether the algorithm runs faster or slower, patient autonomy and equitable duty of care must remain non-negotiable.",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " the algorithm runs faster or slower, patient ",
+        " and ",
+        " duty of care must remain non-negotiable."
+      ],
+      "correctAnswers": [
+        "Whether",
+        "autonomy",
+        "equitable"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...သည်ဖြစ်စေ (Whether) / ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့် / တရားမျှတသော",
+      "feedbackEn": "Accurate—'Whether', 'autonomy', and 'equitable' anchor the closing ethical principle.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤစကားလုံး ၃ လုံးက နိဂုံးချုပ်ကျင့်ဝတ်မူဝါဒကို ခိုင်မာစွာ ပိတ်သိမ်းပေးသည်။"
+    },
+    {
+      "id": "c2-u4-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "utilitarian appeal vs. deontological hard line",
+          "mm": "အကျိုးရလဒ်ဆွဲဆောင်မှု နှင့် တာဝန်ဝတ္တရားစည်းမျဉ်း"
+        },
+        {
+          "en": "normative choice hidden inside code",
+          "mm": "ကုဒ်အတွင်း ဖုံးကွယ်နေသော စံနှုန်းဆိုင်ရာရွေးချယ်မှု"
+        },
+        {
+          "en": "non-negotiable duty of care",
+          "mm": "အပေးအယူမလုပ်နိုင်သော စောင့်ရှောက်မှုတာဝန်"
+        }
+      ],
+      "closingNoteEn": "Next, you will practice articulating philosophical concessions and ethical safeguards aloud at 1.1x native pace.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဒဿနိကဆိုင်ရာ အသိအမှတ်ပြုချက်နှင့် ကျင့်ဝတ်အကာအကွယ်များကို 1.1x မြန်နှုန်းဖြင့် ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

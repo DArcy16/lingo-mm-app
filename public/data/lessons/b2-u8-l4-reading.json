@@ -1,0 +1,183 @@
+{
+  "lessonId": "b2-u8-l4",
+  "unitId": "b2-u8",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "High-Context vs. Low-Context: Why Polite Silence Means Different Things",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — High-Context နှင့် Low-Context ယဉ်ကျေးမှု — ယဉ်ကျေးစွာတိတ်ဆိတ်နေခြင်း၏ မတူညီသောအဓိပ္ပာယ်များ",
+  "xpReward": 25,
+  "nextLessonId": "b2-u8-l5",
+  "slides": [
+    {
+      "id": "b2-u8-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Cross-Cultural Communication Essay",
+      "titleMm": "နိုင်ငံတကာယဉ်ကျေးမှု ဆက်သွယ်ရေးဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Why does the exact same English sentence sound polite in Yangon or Tokyo yet vague in Amsterdam or New York? Read this B2 feature to understand high-context and low-context norms.",
+      "scenarioMm": "အင်္ဂလိပ်ဝါကျတစ်ကြောင်းတည်းကပဲ ရန်ကုန်နဲ့ တိုကျိုမှာ ယဉ်ကျေးတယ်လို့ ခံစားရပြီး အမ်စတာဒမ်နဲ့ နယူးယောက်မှာကျတော့ မရှင်းလင်းဘူးလို့ ဘာကြောင့်ထင်ရတာလဲ။ High-Context နဲ့ Low-Context ယဉ်ကျေးမှုတွေအကြောင်း ဖတ်ရှုလေ့လာပါ။",
+      "goalEn": "Contrast high-context and low-context communication, spot inversion in prose, and master 6 culture terms.",
+      "goalMm": "High-Context နှင့် Low-Context ဆက်သွယ်ရေးပုံစံများကို နှိုင်းယှဉ်နားလည်ပြီး ယဉ်ကျေးမှုဝေါဟာရ (၆) လုံးကို ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "b2-u8-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "High-Context vs. Low-Context: Why Polite Silence Means Different Things",
+      "titleMm": "High-Context နှင့် Low-Context ယဉ်ကျေးမှု — ယဉ်ကျေးစွာတိတ်ဆိတ်နေခြင်း၏ မတူညီသောအဓိပ္ပာယ်များ",
+      "format": "article",
+      "senderOrAuthor": "Global Teams & Culture Quarterly",
+      "paragraphs": [
+        "When international teams collaborate in English, sharing a common vocabulary rarely guarantees shared interpretation. Anthropologists often map communication styles along a spectrum from low-context cultures—such as the Netherlands, Germany, and the United States—to high-context cultures across much of East and Southeast Asia, including Myanmar and Japan.",
+        "In low-context workplaces, meaning is stated explicitly in words. Colleagues value blunt clarity, ask direct questions immediately, and assume that if nobody objects aloud, everyone agrees. In high-context environments, by contrast, much of the message is implicit: tone, hierarchy, pauses, and shared background help people communicate disagreement gently so everyone can save face.",
+        "Only after working across both styles do many professionals notice how easily good intentions get misconstrued. A high-context colleague's polite silence or 'Let's think about it' may signal real hesitation, whereas a low-context manager's unvarnished critique is usually aimed at improving the work rather than criticizing the person.",
+        "The strongest global teams do not force everyone to adopt a single national norm. Instead, they stay adaptable by making team rules explicit—inviting quieter voices to share input, writing down clear action items after calls, and treating cultural curiosity as a daily habit."
+      ],
+      "glossary": [
+        {
+          "word": "low-context",
+          "mm": "စကားလုံးဖြင့် အတိအလင်း တိုက်ရိုက်ဖော်ပြပြောဆိုသော ယဉ်ကျေးမှုပုံစံ"
+        },
+        {
+          "word": "high-context",
+          "mm": "လေသံ၊ အမူအရာနှင့် အခြေအနေကိုကြည့်၍ သွယ်ဝိုက်နားလည်ရသော ယဉ်ကျေးမှုပုံစံ"
+        },
+        {
+          "word": "blunt",
+          "mm": "အကွေ့အဝိုက်မရှိဘဲ ပြတ်ပြတ်သားသား တိုက်ရိုက်ပြောသော"
+        },
+        {
+          "word": "implicit",
+          "mm": "တိုက်ရိုက်ဖွင့်မပြောဘဲ သွယ်ဝိုက်ညွှန်းဆိုထားသော"
+        },
+        {
+          "word": "save face",
+          "mm": "လူရှေ့တွင် မျက်နှာမပျက်အောင် သိက္ခာထိန်းပေးသည်"
+        },
+        {
+          "word": "norm",
+          "mm": "လူ့အဖွဲ့အစည်း သို့မဟုတ် အဖွဲ့တစ်ခု၏ စံသတ်မှတ်ထားသော ဓလေ့"
+        }
+      ]
+    },
+    {
+      "id": "b2-u8-l4-s3",
+      "type": "mcq",
+      "titleEn": "High-Context vs. Low-Context",
+      "titleMm": "High-Context နှင့် Low-Context ခွဲခြားစစ်ဆေးခြင်း",
+      "promptEn": "According to paragraph 2, how do high-context environments typically communicate disagreement?",
+      "promptMm": "ဒုတိယစာပိုဒ်အရ High-Context ပတ်ဝန်းကျင်များတွင် သဘောထားကွဲလွဲမှုကို မည်သို့ဖော်ပြလေ့ရှိသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "By stating blunt objections immediately in front of the whole room",
+          "textMm": "အခန်းတစ်ခုလုံးရှေ့တွင် ပြတ်ပြတ်သားသား ချက်ချင်းကန့်ကွက်ခြင်းဖြင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Through implicit cues like tone, pauses, and gentle phrasing so everyone can save face",
+          "textMm": "လူတိုင်းမျက်နှာမပျက်စေရန် လေသံ၊ ခဏရပ်တန့်မှုနှင့် ညင်သာသောစကားလုံးများဖြင့် သွယ်ဝိုက်ဖော်ပြခြင်းဖြင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "By refusing to collaborate with international teams",
+          "textMm": "နိုင်ငံတကာအဖွဲ့များနှင့် ပူးပေါင်းဆောင်ရွက်ရန် ငြင်းပယ်ခြင်းဖြင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "By never giving written recaps after meetings",
+          "textMm": "အစည်းအဝေးအပြီး စာတိုအနှစ်ချုပ် ဘယ်တော့မှမပေးခြင်းဖြင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! High-context cultures rely on implicit cues to preserve harmony and help everyone save face.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ High-Context ယဉ်ကျေးမှုတွေမှာ လူတိုင်းသိက္ခာမကျစေဖို့ လေသံနဲ့ ညင်သာတဲ့စကားလုံးတွေကနေ သွယ်ဝိုက်ဖော်ပြကြပါတယ်။"
+    },
+    {
+      "id": "b2-u8-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Best Global Team Practice",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — အကောင်းဆုံး နိုင်ငံတကာအဖွဲ့အလေ့အကျင့်",
+      "promptEn": "Read the excerpt and decide whether the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "excerptEn": "The strongest global teams do not force everyone to adopt a single national norm. Instead, they stay adaptable by making team rules explicit—inviting quieter voices to share input, writing down clear action items after calls, and treating cultural curiosity as a daily habit.",
+      "statementEn": "The author recommends forcing every global team member to adopt a single national communication style.",
+      "statementMm": "နိုင်ငံတကာအဖွဲ့ဝင်တိုင်းကို နိုင်ငံတစ်ခုတည်း၏ ဆက်သွယ်ရေးပုံစံအတိုင်း အတင်းအကျပ်လိုက်နာခိုင်းသင့်ကြောင်း စာရေးသူက အကြံပြုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The author explicitly advises against forcing one national norm and recommends shared, explicit team habits.",
+      "feedbackMm": "မှားပါတယ်။ နိုင်ငံတစ်ခုတည်းရဲ့ဓလေ့ကို အတင်းလိုက်နာခိုင်းမယ့်အစား အားလုံးနားလည်လွယ်တဲ့ ဘုံအဖွဲ့စည်းကမ်းတွေ ထားရှိဖို့ စာရေးသူက အကြံပြုထားတာပါ။"
+    },
+    {
+      "id": "b2-u8-l4-s5",
+      "type": "mcq",
+      "titleEn": "Spot the Inversion in Prose",
+      "titleMm": "စာသားအတွင်းမှ Inversion ဖွဲ့စည်းပုံကို စစ်ဆေးပါ",
+      "promptEn": "In paragraph 3, why does the author write 'Only after working across both styles do many professionals notice…'?",
+      "promptMm": "တတိယစာပိုဒ်တွင် စာရေးသူက ဘာကြောင့် 'Only after working across both styles do many professionals notice…' ဟု 'do' ကို ရှေ့ထုတ်ရေးထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It is a direct yes/no question for the reader.",
+          "textMm": "စာဖတ်သူကို တိုက်ရိုက်မေးခွန်းထုတ်ထားခြင်းဖြစ်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Fronting 'Only after…' triggers emphatic inversion (do + subject + verb) to stress how eye-opening firsthand experience is.",
+          "textMm": "'Only after…' ကို ဝါကျအစတွင်ထားသဖြင့် ကိုယ်တွေ့အတွေ့အကြုံ၏ အရေးပါမှုကို အလေးပေးရန် Inversion သုံးထားခြင်းဖြစ်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "It is a typo in the original article.",
+          "textMm": "မူရင်းဆောင်းပါးမှ စာလုံးပေါင်းအမှားဖြစ်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Because 'professionals' is singular.",
+          "textMm": "'professionals' မှာ တစ်ခုကိန်းဖြစ်သောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Sharp grammar eye! Restrictive time phrases like 'Only after…' at the start of a sentence require inversion in the main clause.",
+      "feedbackMm": "သဒ္ဒါအကဲခတ်ကောင်းပါတယ်! 'Only after…' ကို ဝါကျအစမှာထားရင် အဓိကဝါကျပိုင်းမှာ Inversion (do + subject + V1) သုံးရပါတယ်။"
+    },
+    {
+      "id": "b2-u8-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Vocabulary in Context",
+      "titleMm": "စာသားအတွင်းမှ ဝေါဟာရ ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing adjective from paragraph 2 meaning 'communicated indirectly without being stated aloud'.",
+      "promptMm": "ဒုတိယစာပိုဒ်ထဲမှ 'တိုက်ရိုက်ဖွင့်မပြောဘဲ သွယ်ဝိုက်ညွှန်းဆိုထားသော' ဟု အဓိပ္ပာယ်ရသော နာမဝိသေသနကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "In high-context environments, much of the message is ",
+        " rather than stated bluntly."
+      ],
+      "correctAnswers": [
+        "implicit"
+      ],
+      "hintMm": "i- ဖြင့်စသော နာမဝိသေသန (implicit — explicit ၏ ဆန့်ကျင်ဘက်) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Implicit' vs. 'explicit' is one of the most useful word pairs at B2 and C1.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'implicit' (သွယ်ဝိုက်သော) နဲ့ 'explicit' (အတိအလင်းဖော်ပြသော) အတွဲဟာ B2/C1 မှာ အလွန်အသုံးဝင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u8-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "high-context (implicit) vs. low-context (explicit)",
+          "mm": "သွယ်ဝိုက်နားလည်သော ယဉ်ကျေးမှု နှင့် တိုက်ရိုက်ဖော်ပြသော ယဉ်ကျေးမှု"
+        },
+        {
+          "en": "save face / unvarnished critique",
+          "mm": "သိက္ခာထိန်းပေးသည် / အကွေ့အဝိုက်မရှိ တိုက်ရိုက်ဝေဖန်ချက်"
+        },
+        {
+          "en": "Only after… do many professionals notice…",
+          "mm": "…ပြီးမှသာ ပညာရှင်များစွာ သတိထားမိကြသည်…"
+        }
+      ],
+      "closingNoteEn": "Next, write a warm, practical cross-cultural onboarding note for an international teammate or visitor.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ နိုင်ငံတကာလုပ်ဖော်ကိုင်ဖက် သို့မဟုတ် ဧည့်သည်အတွက် နွေးထွေးပြီးလက်တွေ့ကျတဲ့ ယဉ်ကျေးမှုလမ်းညွှန်စာတိုတစ်စောင် ရေးသားကြပါမယ်။"
+    }
+  ]
+}

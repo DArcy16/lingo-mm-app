@@ -1,0 +1,167 @@
+{
+  "lessonId": "b1-u11-l3",
+  "unitId": "b1-u11",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Requesting Repairs & Services Smoothly",
+  "titleMm": "ပြုပြင်ရေးနှင့် ဝန်ဆောင်မှုများ ချောမွေ့စွာ တောင်းဆိုပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u11-l4",
+  "slides": [
+    {
+      "id": "b1-u11-l3-s1",
+      "type": "intro",
+      "titleEn": "Speak Clearly at Repair Shops & Offices",
+      "titleMm": "ပြုပြင်ရေးဆိုင်များနှင့် ရုံးခန်းများတွင် တိကျစွာ ပြောဆိုခြင်း",
+      "scenarioEn": "Whether you're dropping off a phone for a battery swap or calling a technician to fix the office printer, using 'have/get + object + V3' makes you sound clear and natural immediately.",
+      "scenarioMm": "ဖုန်းဘက်ထရီလဲဖို့ ဆိုင်သွားတာပဲဖြစ်ဖြစ်၊ ရုံးပရင်တာပြင်ဖို့ ပညာရှင်ခေါ်တာပဲဖြစ်ဖြစ် 'have/get + object + V3' ကို သုံးပြောရင် ချက်ချင်းရှင်းလင်းပြီး သဘာဝကျပါတယ်။",
+      "goalEn": "Stress the object and V3 action while keeping 'have/get' light at 1.0x speed.",
+      "goalMm": "Object နဲ့ V3 ကြိယာကို အသံဖိပြီး 'have/get' ကို ပေါ့ပေါ့ပါးပါး ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u11-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Stress Pattern: Object + V3",
+      "titleMm": "အသံဖိအားပုံစံ — Object နှင့် V3 တွဲဖိပြောခြင်း",
+      "targetPhrase": "I need to get my laptop battery replaced before my trip.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "NEED", "stressed": true },
+        { "text": "to", "stressed": false },
+        { "text": "get", "stressed": false },
+        { "text": "my", "stressed": false },
+        { "text": "LAP-", "stressed": true },
+        { "text": "top", "stressed": false },
+        { "text": "BAT-", "stressed": true },
+        { "text": "tery", "stressed": false },
+        { "text": "re-", "stressed": false },
+        { "text": "PLACED", "stressed": true },
+        { "text": "be-", "stressed": false },
+        { "text": "fore", "stressed": false },
+        { "text": "my", "stressed": false },
+        { "text": "TRIP.", "stressed": true }
+      ],
+      "mmPhonetic": "အိုင် နိဒ် တ ဂက် မိုင် လက်ပ်တော့ ဘက်ထရီ ရီပလေ့စ်တ် ဘီဖော မိုင် ထရစ်ပ်",
+      "meaningMm": "ခရီးမထွက်ခင် ကျွန်တော့် လက်ပ်တော့ ဘက်ထရီကို လဲလှယ်ခိုင်းဖို့ လိုတယ်။",
+      "usageTipMm": "'to get my' ကို မြန်မြန်ပေါ့ပေါ့ရွတ်ပြီး 'LAPtop BATtery rePLACED' ကို ရှင်းအောင် အသံဖိပြောပါ။"
+    },
+    {
+      "id": "b1-u11-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Past Completed Service",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၁ — ပြီးစီးသွားသော ဝန်ဆောင်မှု",
+      "promptEn": "Keep 'had my' smooth and hit the final /d/ on 'renewed'.",
+      "promptMm": "'had my' ကို ချောချောမွေ့မွေ့ ရွတ်ပြီး 'renewed' ရဲ့ နောက်ဆုံး /d/ သံကို ရှင်းအောင် လိုက်ဆိုပါ။",
+      "targetText": "I had my passport renewed at the office last week.",
+      "mmPhonetic": "အိုင် ဟက် မိုင် ပတ်စ်ပို့ ရီနယူးဒ် အက် သ အော့ဖစ်စ် လတ်စ် ဝိခ်",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u11-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Polite Service Question",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၂ — ယဉ်ကျေးစွာ ဝန်ဆောင်မှုမေးမြန်းခြင်း",
+      "promptEn": "Blend 'get these' smoothly and rise slightly at the end of the yes/no question.",
+      "promptMm": "Yes/No မေးခွန်းဖြစ်တာမို့ အဆုံးမှာ အသံနည်းနည်းမြှင့်ပြီး လိုက်ဆိုပါ။",
+      "targetText": "Can I get these documents translated by Friday afternoon?",
+      "mmPhonetic": "ကန် အိုင် ဂက် သီးစ် ဒေါ့ကျူမန့်စ် ထရန်စလိတ်တစ် ဘိုင် ဖရိုင်းဒေး အက်ဖ်တာနွန်း",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u11-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: At a Phone Repair Shop",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — ဖုန်းပြင်ဆိုင်တွင် ပြောဆိုခြင်း",
+      "partnerName": "Su Hlaing",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Welcome to QuickFix Mobile! How can we help you today?",
+      "partnerLineMm": "QuickFix Mobile မှ ကြိုဆိုပါတယ်။ ဒီနေ့ ဘာကူညီပေးရမလဲရှင့်။",
+      "userPromptEn": "Say you dropped your phone and want to get the cracked screen replaced, and ask for an estimate.",
+      "userPromptMm": "ဖုန်းပြုတ်ကျသွားလို့ ကွဲနေတဲ့မှန်ကို လဲခိုင်းချင်ကြောင်း ('get the cracked screen replaced') ပြောပြီး ခန့်မှန်းကုန်ကျစရိတ် ('estimate') မေးပါ။",
+      "expectedKeywords": ["get", "screen", "replaced", "estimate"]
+    },
+    {
+      "id": "b1-u11-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Office Printer Maintenance",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — ရုံးပရင်တာ ပြုပြင်ရေး",
+      "partnerName": "Ko Nay",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "The second-floor printer is streaking every page again. Should we try cleaning it ourselves?",
+      "partnerLineMm": "ဒုတိယထပ်က ပရင်တာ စာရွက်တိုင်းမှာ အစင်းတွေ ထပ်ထွက်နေပြီ။ ငါတို့ကိုယ်တိုင် သန့်ရှင်းရေးလုပ်ကြည့်ရမလား။",
+      "userPromptEn": "Say it's still under warranty, so we should have a technician inspect it or get it serviced tomorrow.",
+      "userPromptMm": "အာမခံကာလအတွင်း ရှိသေးတာမို့ ('warranty') မနက်ဖြန် ပညာရှင်ခေါ်ပြီး စစ်ဆေးပြုပြင်ခိုင်းသင့်တယ် ('get it serviced') လို့ ပြန်ပြောပါ။",
+      "expectedKeywords": ["warranty", "get it", "serviced", "tomorrow"]
+    },
+    {
+      "id": "b1-u11-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Natural Spoken Sentence",
+      "titleMm": "သဘာဝအကျဆုံး ပြောစကားဝါကျကို ရွေးပါ",
+      "promptEn": "You want to tell a friend that a dentist checked your teeth yesterday. Which sentence is right?",
+      "promptMm": "မနေ့က သွားဆရာဝန်နဲ့ သွားစစ်ဆေးခဲ့တယ်လို့ သူငယ်ချင်းကို ပြောချင်တယ်။ ဘယ်ဝါကျက မှန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "I checked my teeth yesterday." },
+        { "id": "b", "textEn": "I had my teeth checked yesterday." },
+        { "id": "c", "textEn": "I had checked my teeth yesterday." },
+        { "id": "d", "textEn": "I got check my teeth yesterday." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'I had my teeth checked' clearly shows a dentist examined them for you.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'I had my teeth checked' ဆိုတာ သွားဆရာဝန်ကို စစ်ဆေးခိုင်းခဲ့တာ ဖြစ်ကြောင်း ရှင်းရှင်းလင်းလင်း ပြပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Each Problem to the Right Service",
+      "titleMm": "ပြဿနာနှင့် ကိုက်ညီသော ဝန်ဆောင်မှုကို တွဲပါ",
+      "promptEn": "Match each everyday problem on the left with the natural causative solution on the right.",
+      "promptMm": "ဘယ်ဘက်က ပြဿနာတစ်ခုချင်းစီကို ညာဘက်က အသင့်တော်ဆုံး Causative ဖြေရှင်းချက်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "My glasses prescription feels blurry.", "rightText": "I need to get my eyes tested." },
+        { "id": "p2", "leftText": "These trousers are two inches too long.", "rightText": "I'll have them tailored this weekend." },
+        { "id": "p3", "leftText": "The office Wi-Fi drops in the meeting room.", "rightText": "Let's get a signal booster installed." },
+        { "id": "p4", "leftText": "My winter coat has a coffee stain.", "rightText": "I should have it dry-cleaned." }
+      ],
+      "feedbackEn": "All four problems matched to natural real-world services!",
+      "feedbackMm": "ပြဿနာ လေးခုစလုံးကို ကိုက်ညီတဲ့ ဝန်ဆောင်မှုတွေနဲ့ မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l3-s9",
+      "type": "word_order",
+      "titleEn": "Spoken Request Builder",
+      "titleMm": "ပြောစကား တောင်းဆိုချက် ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Put the words in order to ask about getting a suit cleaned.",
+      "promptMm": "ဝတ်စုံလျှော်ခိုင်းဖို့ မေးမြန်းတဲ့ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော့် ဝတ်စုံကို မနက်ဖြန်အမီ အခြောက်လျှော်ခိုင်းလို့ ရမလား။",
+      "scrambledWords": ["suit", "get", "my", "Can", "by", "dry-cleaned", "I", "tomorrow?"],
+      "correctOrder": ["Can", "I", "get", "my", "suit", "dry-cleaned", "by", "tomorrow?"],
+      "feedbackEn": "Smooth and polite! 'Can I get' + object ('my suit') + V3 ('dry-cleaned').",
+      "feedbackMm": "ယဉ်ကျေးပြီး မှန်ကန်ပါတယ်။ 'Can I get' + object ('my suit') + V3 ('dry-cleaned') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u11-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Use 'Can I get + object + V3 by [time]?' at repair shops, tailors, and print shops.",
+          "mm": "ဆိုင်တွေမှာ 'Can I get + object + V3 by [time]?' နဲ့ ယဉ်ကျေးစွာ မေးမြန်းနိုင်ပါတယ်။"
+        },
+        {
+          "en": "Stress the object and V3 ('get my EYES TESTed', 'have it REPAIRED').",
+          "mm": "Object နဲ့ V3 ကို အသံဖိပြောပြီး 'get/have' ကို ပေါ့ပေါ့ရွတ်ပါ။"
+        },
+        {
+          "en": "Always keep the object between have/get and V3.",
+          "mm": "Object ကို have/get နဲ့ V3 ကြားမှာ အမြဲထားပြောပါ။"
+        }
+      ],
+      "closingNoteEn": "Next, read an office relocation checklist email from an Admin Manager in Yangon in Lesson 4.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၄ မှာ ရန်ကုန်က ရုံးခန်းအသစ်ပြောင်းရွှေ့ရေး စစ်ဆေးစာရင်း အီးမေးလ်ကို ဖတ်ရှုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

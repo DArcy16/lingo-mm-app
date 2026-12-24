@@ -1,0 +1,266 @@
+{
+  "lessonId": "b2-u11-l6",
+  "unitId": "b2-u11",
+  "level": "B2",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 11 Boss Challenge: Arts, Media Criticism & Expression",
+  "titleMm": "Unit 11 စိန်ခေါ်မှုစာမေးပွဲ - အနုပညာ၊ မီဒီယာဝေဖန်သုံးသပ်မှုနှင့် ဖန်တီးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b2-u12-l1",
+  "slides": [
+    {
+      "id": "b2-u11-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Fronted Concession Grammar",
+      "titleMm": "စိန်ခေါ်မှု ၁ - ရှေ့ထုတ်ချိန်ညှိသဒ္ဒါ",
+      "promptEn": "Which sentence uses a fronted concessive clause accurately?",
+      "promptMm": "ရှေ့ထုတ်ချိန်ညှိသဒ္ဒါကို မှန်ကန်စွာသုံးထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Though evocative the soundtrack is, it repeats too often.",
+          "textMm": "Though evocative the soundtrack is, it repeats too often."
+        },
+        {
+          "id": "b",
+          "textEn": "Evocative though the soundtrack is, it repeats too often.",
+          "textMm": "Evocative though the soundtrack is, it repeats too often."
+        },
+        {
+          "id": "c",
+          "textEn": "Evocative much as the soundtrack is, it repeats too often.",
+          "textMm": "Evocative much as the soundtrack is, it repeats too often."
+        },
+        {
+          "id": "d",
+          "textEn": "Evocative although is the soundtrack, it repeats too often.",
+          "textMm": "Evocative although is the soundtrack, it repeats too often."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! The exact B2 pattern is 'Adjective + though/as + Subject + Verb' ('Evocative though the soundtrack is').",
+      "feedbackMm": "မှန်ပါတယ်။ မှန်ကန်သောပုံစံမှာ 'Adjective + though/as + Subject + Verb' ဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u11-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Rejecting an Assumption",
+      "titleMm": "စိန်ခေါ်မှု ၂ - အထင်အမြင်ကို ချေပခြင်း",
+      "promptEn": "Type the missing verb form after 'Far from'.",
+      "promptMm": "'Far from' နောက်တွင် လိုက်ရမည့် မှန်ကန်သော ကြိယာပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Far from ",
+        " traditional crafts, digital media helped bring them to new audiences."
+      ],
+      "correctAnswers": [
+        "erasing"
+      ],
+      "hintMm": "erase + ing (ဖျောက်ဖျက်ပစ်ခြင်း)",
+      "feedbackEn": "Spot on! 'Far from' is followed by a gerund (V-ing): 'Far from erasing…'",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'Far from' နောက်တွင် V-ing (erasing) လိုက်ရသည်။"
+    },
+    {
+      "id": "b2-u11-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Balanced Review Sentence",
+      "titleMm": "စိန်ခေါ်မှု ၃ - မျှတသော ဝေဖန်ချက်ဝါကျ",
+      "promptEn": "Arrange the words to build a smooth 'Much as…' review sentence.",
+      "promptMm": "'Much as…' ဝေဖန်သုံးသပ်ချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ရိုက်ကူးမှုအနုပညာကို အလွန်သဘောကျသော်လည်း ဇာတ်လမ်းအရှိန်အဟုန်က မညီမညာဖြစ်နေသည်။",
+      "scrambledWords": [
+        "felt",
+        "Much",
+        "cinematography,",
+        "I",
+        "uneven.",
+        "as",
+        "admired",
+        "the",
+        "pacing",
+        "the"
+      ],
+      "correctOrder": [
+        "Much",
+        "as",
+        "I",
+        "admired",
+        "the",
+        "cinematography,",
+        "the",
+        "pacing",
+        "felt",
+        "uneven."
+      ],
+      "feedbackEn": "Flawless structure and natural editorial rhythm!",
+      "feedbackMm": "ဝါကျတည်ဆောက်ပုံ အလွန်တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b2-u11-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Vocabulary Nuance",
+      "titleMm": "စိန်ခေါ်မှု ၄ - ဝေါဟာရအနုစိတ်နားလည်မှု",
+      "promptEn": "Decide if the following vocabulary explanation is True or False.",
+      "promptMm": "အောက်ပါဝေါဟာရရှင်းလင်းချက် မှန်/မှား ရွေးပါ။",
+      "statementEn": "Calling an artist's work 'derivative' is a strong compliment meaning it is completely original and groundbreaking.",
+      "statementMm": "အနုပညာရှင်တစ်ဦး၏ လက်ရာကို 'derivative' ဟုခေါ်ခြင်းသည် လုံးဝမူရင်းဖြစ်ပြီး ဆန်းသစ်သည်ဟု ချီးကျူးခြင်းဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'Derivative' is a criticism meaning unoriginal or overly copied from previous works.",
+      "feedbackMm": "မှားပါတယ်။ 'derivative' ဆိုသည်မှာ မူရင်းမဟုတ်ဘဲ အခြားလက်ရာကို အလွန်အကျွံမှီငြမ်းကူးယူထားသည်ဟု ဝေဖန်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u11-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Cultural Criticism Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၅ - ယဉ်ကျေးမှုဝေဖန်ရေးဝေါဟာရများ",
+      "promptEn": "Match each B2 arts & media term with its Myanmar meaning.",
+      "promptMm": "အနုပညာနှင့် မီဒီယာဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "juxtaposition",
+          "rightMm": "မတူညီသောအရာနှစ်ခုကို ယှဉ်တွဲဖော်ပြခြင်း"
+        },
+        {
+          "id": "m2",
+          "leftEn": "evocative",
+          "rightMm": "ခံစားချက်နှင့် အမှတ်တရများကို နိုးထစေသော"
+        },
+        {
+          "id": "m3",
+          "leftEn": "authenticity",
+          "rightMm": "စစ်မှန်မှု / မူရင်းတန်ဖိုးရှိမှု"
+        },
+        {
+          "id": "m4",
+          "leftEn": "reinterpret",
+          "rightMm": "ရှုထောင့်အသစ်ဖြင့် ပြန်လည်ပုံဖော်သည်"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်စွာ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u11-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Listening Critique",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှုဝေဖန်ချက်",
+      "promptEn": "Listen to the curator's remark. What makes the gallery installation effective?",
+      "promptMm": "ပြခန်းတာဝန်ခံ၏ မှတ်ချက်ကို နားထောင်ပါ။ ပြကွက်ကို ဘာက ထိရောက်စေသနည်း။",
+      "audioText": "Simple though the room looks at first glance, the juxtaposition of antique lacquerware with quiet ambient sound gives the exhibition extraordinary emotional resonance.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Bright flashing lights and loud pop music",
+          "textMm": "တောက်ပသောမီးရောင်များနှင့် ဆူညံသောပေါ့ပ်တေးဂီတ"
+        },
+        {
+          "id": "b",
+          "textEn": "Pairing antique lacquerware with quiet ambient sound",
+          "textMm": "ရှေးဟောင်းယွန်းထည်နှင့် ငြိမ်သက်သောပတ်ဝန်းကျင်အသံကို ယှဉ်တွဲဖော်ပြထားခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Packing as many paintings as possible onto every wall",
+          "textMm": "နံရံတိုင်းတွင် ပန်းချီကားများစွာ အပြည့်ချိတ်ဆွဲထားခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Copying an exhibition from another museum",
+          "textMm": "အခြားပြတိုက်မှ ပြပွဲကို ကူးယူထားခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! The curator highlights the juxtaposition of antique lacquerware with quiet ambient sound.",
+      "feedbackMm": "မှန်ပါတယ်။ ရှေးဟောင်းယွန်းထည်နှင့် ငြိမ်သက်သောအသံကို ယှဉ်တွဲဖော်ပြထားမှုက ရင်ထဲစွဲထင်ကျန်ရစ်စေကြောင်း ပြောထားသည်။"
+    },
+    {
+      "id": "b2-u11-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Key Storytelling Term",
+      "titleMm": "စိန်ခေါ်မှု ၇ - ဇာတ်လမ်းဖန်တီးမှုဝေါဟာရ",
+      "promptEn": "Type the noun that refers to the speed and rhythm at which a story unfolds.",
+      "promptMm": "ဇာတ်လမ်းတစ်ပုဒ်၏ အရှိန်အဟုန်နှင့် စည်းချက်ကို ဆိုလိုသည့် နာမ်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Tightening the editing improved the film's ",
+        " dramatically."
+      ],
+      "correctAnswers": [
+        "pacing"
+      ],
+      "hintMm": "ဇာတ်လမ်းအရှိန်အဟုန် (p... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'Pacing' is the standard term for narrative speed and rhythm in films, books, and games.",
+      "feedbackMm": "မှန်ပါတယ်။ 'pacing' သည် ရုပ်ရှင်၊ ဝတ္ထုနှင့် ဂိမ်းများ၏ အရှိန်အဟုန်စည်းချက်ကို ဆိုလိုသည်။"
+    },
+    {
+      "id": "b2-u11-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Tactful Creative Feedback",
+      "titleMm": "စိန်ခေါ်မှု ၈ - သိမ်မွေ့သော အကြံပြုချက်",
+      "promptEn": "Which comment gives the most balanced, B2-level feedback on a colleague's short documentary?",
+      "promptMm": "လုပ်ဖော်ကိုင်ဖက်၏ မှတ်တမ်းရုပ်ရှင်တိုအတွက် အမျှတဆုံးနှင့် B2 အဆင့်အကိုက်ညီဆုံး အကြံပြုချက်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Much as I loved the evocative interviews, trimming the intro would give the story sharper pacing.",
+          "textMm": "ခံစားချက်နိုးထစေတဲ့ အင်တာဗျူးတွေကို အရမ်းသဘောကျပေမဲ့ အဖွင့်ပိုင်းကို နည်းနည်းဖြတ်လိုက်ရင် ဇာတ်လမ်းအရှိန်အဟုန် ပိုထက်မြက်သွားမယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "The beginning was way too long and I almost fell asleep.",
+          "textMm": "အစပိုင်းက ရှည်လွန်းလို့ အိပ်ပျော်တော့မလိုပဲ။"
+        },
+        {
+          "id": "c",
+          "textEn": "It was nice, good job!",
+          "textMm": "ကောင်းပါတယ်၊ တော်တယ်!"
+        },
+        {
+          "id": "d",
+          "textEn": "Nobody watches documentaries like this anymore.",
+          "textMm": "ဒီလိုမှတ်တမ်းရုပ်ရှင်မျိုး ဘယ်သူမှ မကြည့်တော့ဘူး။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Well chosen! It pairs genuine, specific praise with an actionable suggestion in one smooth sentence.",
+      "feedbackMm": "ရွေးချယ်မှု အလွန်ကောင်းပါတယ်။ တိကျသောချီးကျူးမှုနှင့် လက်တွေ့ပြင်ဆင်နိုင်မည့်အကြံပြုချက်ကို ဝါကျတစ်ကြောင်းတည်းတွင် မျှတစွာတွဲဖော်ပြထားသည်။"
+    },
+    {
+      "id": "b2-u11-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Defending Originality",
+      "titleMm": "စိန်ခေါ်မှု ၉ - မူရင်းဖန်တီးမှုကို ထောက်ခံခြင်း",
+      "promptEn": "Order the words to complete this strong critical verdict.",
+      "promptMm": "ခိုင်မာသော ဝေဖန်ရေးနိဂုံးချုပ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကူးယူထားခြင်းမဟုတ်ဘဲ ဝတ္ထုသည် ရိုးရာပုံပြင်များကို ခေတ်သစ်ပရိသတ်အတွက် အသစ်တစ်ဖန်ပုံဖော်ထားသည်။",
+      "scrambledWords": [
+        "reinterprets",
+        "derivative,",
+        "folktales",
+        "Far",
+        "being",
+        "novel",
+        "from",
+        "the",
+        "classic",
+        "freshly."
+      ],
+      "correctOrder": [
+        "Far",
+        "from",
+        "being",
+        "derivative,",
+        "the",
+        "novel",
+        "reinterprets",
+        "classic",
+        "folktales",
+        "freshly."
+      ],
+      "feedbackEn": "Brilliant finish! You've mastered B2 critical expression and concessive nuance.",
+      "feedbackMm": "အလွန်ကောင်းမွန်သော အဆုံးသတ်ပါ။ B2 အဆင့် အနုပညာဝေဖန်သုံးသပ်မှုနှင့် ချိန်ညှိသဒ္ဒါကို ကျွမ်းကျင်သွားပါပြီ။"
+    }
+  ]
+}

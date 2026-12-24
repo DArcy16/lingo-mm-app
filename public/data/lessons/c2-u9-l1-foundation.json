@@ -1,0 +1,223 @@
+{
+  "lessonId": "c2-u9-l1",
+  "unitId": "c2-u9",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Constitutional Design, Jurisprudence & Comparative Law: Foundation & Core Vocab",
+  "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ရေးဆွဲခြင်း၊ ဥပဒေသဘောတရားနှင့် နှိုင်းယှဉ်ဥပဒေပညာ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u9-l2",
+  "slides": [
+    {
+      "id": "c2-u9-l1-s1",
+      "type": "intro",
+      "titleEn": "Framing Legal Authority with Precision",
+      "titleMm": "ဥပဒေအာဏာနှင့် အကန့်အသတ်များကို တိကျစွာ တင်ပြခြင်း",
+      "scenarioEn": "When advising a constitutional review panel, loose wording creates loopholes. At C2 mastery, you state where authority comes from, exactly how far it reaches, and which higher limits still bind it.",
+      "scenarioMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ပြန်လည်သုံးသပ်ရေးအဖွဲ့ကို အကြံပေးရာတွင် ဝိုးတဝါးအသုံးအနှုန်းများက ဥပဒေဟာကွက်များ ဖြစ်စေနိုင်ပါသည်။ C2 အဆင့်တွင် အာဏာ၏ အရင်းအမြစ်၊ သက်ရောက်မှုအတိုင်းအတာနှင့် အထက်ဥပဒေအကန့်အသတ်များကို တိကျစွာ ရေးသားပြောဆိုတတ်ရပါမည်။",
+      "goalEn": "Master 6 core jurisprudence terms and three scoping structures: By virtue of, Insofar as, and Subject to.",
+      "goalMm": "အဓိက ဥပဒေသဘောတရား ဝေါဟာရ ၆ လုံးနှင့် By virtue of၊ Insofar as၊ Subject to သဒ္ဒါပုံစံ ၃ ခုကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        {
+          "en": "jurisprudence",
+          "mm": "ဥပဒေသဘောတရား"
+        },
+        {
+          "en": "precedent",
+          "mm": "စီရင်ထုံး"
+        },
+        {
+          "en": "sovereignty",
+          "mm": "အချုပ်အခြာအာဏာ"
+        },
+        {
+          "en": "proportionality",
+          "mm": "အချိုးကျမျှတမှုမူ"
+        }
+      ]
+    },
+    {
+      "id": "c2-u9-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Jurisprudence Lexicon",
+      "titleMm": "အဓိက ဥပဒေသဘောတရား ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "jurisprudence",
+          "ipa": "/ˌdʒʊərɪsˈpruːdəns/",
+          "mm": "ဥပဒေသဘောတရား / ဥပဒေပညာရပ်",
+          "partOfSpeech": "noun",
+          "exampleEn": "Modern constitutional jurisprudence treats fundamental rights as enforceable constraints rather than mere aspirations.",
+          "exampleMm": "ခေတ်သစ်ဖွဲ့စည်းပုံအခြေခံဥပဒေ သဘောတရားက အခြေခံအခွင့်အရေးများကို ဆန္ဒသက်သက်မဟုတ်ဘဲ အကောင်အထည်ဖော်နိုင်သည့် ကန့်သတ်ချက်များအဖြစ် သတ်မှတ်သည်။"
+        },
+        {
+          "en": "precedent",
+          "ipa": "/ˈpresɪdənt/",
+          "mm": "စီရင်ထုံး / ယခင်စံနမူနာဆုံးဖြတ်ချက်",
+          "partOfSpeech": "noun",
+          "exampleEn": "Appellate courts hesitate to overturn long-standing precedent unless changed conditions render it unworkable.",
+          "exampleMm": "အယူခံတရားရုံးများသည် ပြောင်းလဲလာသောအခြေအနေများကြောင့် လက်တွေ့မကျတော့မှသာ ရေရှည်စီရင်ထုံးကို ပယ်ဖျက်လေ့ရှိသည်။"
+        },
+        {
+          "en": "sovereignty",
+          "ipa": "/ˈsɒvrənti/",
+          "mm": "အချုပ်အခြာအာဏာ",
+          "partOfSpeech": "noun",
+          "exampleEn": "Federal constitutions divide sovereignty so that neither central nor regional authorities monopolize power.",
+          "exampleMm": "ဖက်ဒရယ်ဖွဲ့စည်းပုံအခြေခံဥပဒေများသည် ဗဟို သို့မဟုတ် ဒေသဆိုင်ရာအာဏာပိုင်များက အာဏာကို တစ်ဦးတည်းချုပ်ကိုင်မှုမရှိစေရန် အချုပ်အခြာအာဏာကို ခွဲဝေထားသည်။"
+        },
+        {
+          "en": "proportionality",
+          "ipa": "/prəˌpɔːʃəˈnæləti/",
+          "mm": "အချိုးကျမျှတမှုမူ",
+          "partOfSpeech": "noun",
+          "exampleEn": "Under the proportionality test, restrictions on speech must be the least intrusive means available.",
+          "exampleMm": "အချိုးကျမျှတမှု စံနှုန်းအရ လွတ်လပ်စွာပြောဆိုခွင့်ကို ကန့်သတ်ရာတွင် ထိခိုက်မှုအနည်းဆုံးဖြစ်သော နည်းလမ်းကိုသာ သုံးရမည်။"
+        },
+        {
+          "en": "statutory",
+          "ipa": "/ˈstætʃətəri/",
+          "mm": "ဥပဒေပြဋ္ဌာန်းချက်နှင့်အညီဖြစ်သော",
+          "partOfSpeech": "adjective",
+          "exampleEn": "The regulator exceeded its statutory mandate when it imposed retroactive penalties.",
+          "exampleMm": "စည်းမျဉ်းထိန်းသိမ်းရေးအဖွဲ့သည် နောက်ကြောင်းပြန်ဒဏ်ကြေးများ ချမှတ်လိုက်သောအခါ ၎င်း၏ ဥပဒေပါလုပ်ပိုင်ခွင့်ကို ကျော်လွန်သွားခဲ့သည်။"
+        },
+        {
+          "en": "adjudicate",
+          "ipa": "/əˈdʒuːdɪkeɪt/",
+          "mm": "တရားစီရင်ဆုံးဖြတ်သည်",
+          "partOfSpeech": "verb",
+          "exampleEn": "Independent tribunals exist to adjudicate disputes between citizens and the executive fairly.",
+          "exampleMm": "နိုင်ငံသားများနှင့် အုပ်ချုပ်ရေးမဏ္ဍိုင်အကြား အငြင်းပွားမှုများကို မျှတစွာ တရားစီရင်ဆုံးဖြတ်ရန် လွတ်လပ်သော ခုံရုံးများ ထားရှိသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u9-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Scoping Authority: By virtue of, Insofar as & Subject to",
+      "titleMm": "အာဏာနှင့် အကန့်အသတ် သတ်မှတ်သည့် သဒ္ဒါပုံစံ ၃ ခု",
+      "ruleTitleEn": "Three-Part Constitutional Precision",
+      "ruleTitleMm": "အာဏာအရင်းအမြစ်၊ အတိုင်းအတာနှင့် ကန့်သတ်ချက်",
+      "explanationEn": "Use 'By virtue of + noun phrase' to identify the legal source granting authority. Use 'Insofar as + clause' to restrict a principle strictly to the extent it applies. Use 'Subject to + noun phrase' to subordinate a rule or power to a higher condition, oversight, or exception.",
+      "explanationMm": "အာဏာ၏တရားဝင်အရင်းအမြစ်ကို ပြရန် 'By virtue of + နာမ်ပုဒ်စု'၊ ဥပဒေသဘောတရားတစ်ခု သက်ရောက်သည့်အတိုင်းအတာကို အတိအကျကန့်သတ်ရန် 'Insofar as + ဝါကျ' နှင့် အထက်စည်းကမ်း/စစ်ဆေးခွင့်အောက်တွင် ထားရှိကြောင်းပြရန် 'Subject to + နာမ်ပုဒ်စု' တို့ကို အသုံးပြုပါ။",
+      "formula": "By virtue of [source], [power] holds insofar as [condition], subject to [limit].",
+      "examples": [
+        {
+          "en": "By virtue of Article 14, the court may review decrees insofar as they curtail fundamental rights.",
+          "mm": "ပုဒ်မ ၁၄ အရ အမိန့်ဒီကရီများသည် အခြေခံအခွင့်အရေးများကို ထိခိုက်သည့်အတိုင်းအတာအထိ တရားရုံးက ပြန်လည်စစ်ဆေးနိုင်သည်။"
+        },
+        {
+          "en": "Emergency measures remain valid only insofar as they stay subject to parliamentary renewal.",
+          "mm": "အရေးပေါ်အစီအမံများသည် လွှတ်တော်၏ သက်တမ်းတိုးခွင့်ပြုချက်အောက်တွင် ရှိနေသမျှကာလပတ်လုံးသာ တရားဝင်သည်။"
+        },
+        {
+          "en": "By virtue of its statutory charter, the commission adjudicates claims subject to appellate review.",
+          "mm": "ဥပဒေပါပြဋ္ဌာန်းချက်အရ ကော်မရှင်သည် အယူခံပြန်လည်စစ်ဆေးမှုကို ခံယူရမည်ဟူသော ကန့်သတ်ချက်ဖြင့် တိုင်ကြားချက်များကို ဆုံးဖြတ်ပေးသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u9-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Exact Legal Term",
+      "titleMm": "အသင့်တော်ဆုံး ဥပဒေဝေါဟာရကို ရွေးပါ",
+      "promptEn": "Which term denotes the test requiring that any state restriction on rights be necessary and no more intrusive than needed?",
+      "promptMm": "နိုင်ငံတော်က အခွင့်အရေးများကို ကန့်သတ်ရာတွင် လိုအပ်သမျှသာဖြစ်ပြီး အပိုအလိုမရှိ ထိခိုက်မှုအနည်းဆုံးဖြစ်ရမည်ဟု စစ်ဆေးသည့်မူကို မည်သည့်ဝေါဟာရဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "proportionality"
+        },
+        {
+          "id": "b",
+          "text": "sovereignty"
+        },
+        {
+          "id": "c",
+          "text": "precedent"
+        },
+        {
+          "id": "d",
+          "text": "statutory"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Proportionality ensures state action matches the legitimate aim without excessive intrusion.",
+      "feedbackMm": "မှန်ပါတယ်။ Proportionality သည် အစိုးရ၏ ကန့်သတ်ချက်နှင့် ရည်ရွယ်ချက်အကြား အချိုးကျမျှတမှုရှိမရှိ စစ်ဆေးသည့်မူဖြစ်ပါသည်။",
+      "srsSeed": true
+    },
+    {
+      "id": "c2-u9-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Precision Scoping Connectors",
+      "titleMm": "တိကျသော ဥပဒေချိတ်ဆက်စကားလုံးများ ဖြည့်ပါ",
+      "promptEn": "Complete the constitutional clause using the exact connector phrases.",
+      "promptMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေဝါကျကို မှန်ကန်သော ချိတ်ဆက်စကားလုံးများဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " its statutory mandate, the tribunal may issue remedies ",
+        " procedural fairness is preserved."
+      ],
+      "correctAnswers": [
+        "By virtue of",
+        "insofar as"
+      ],
+      "hintMm": "အာဏာအရင်းအမြစ်ပြ 'By virtue of' နှင့် ဝါကျအပြည့်အစုံရှေ့တွင် သုံးသော 'insofar as' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Well done. 'By virtue of' anchors the legal source, and 'insofar as' bounds the clause that follows.",
+      "feedbackMm": "ကောင်းမွန်ပါတယ်။ 'By virtue of' က ဥပဒေအရင်းအမြစ်ကို ပြသပြီး 'insofar as' က နောက်ဆက်တွဲဝါကျ၏ အတိုင်းအတာကို တိကျစွာ ကန့်သတ်ပေးပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l1-s6",
+      "type": "word_order",
+      "titleEn": "Assemble a Constitutional Clause",
+      "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေဝါကျကို ပြန်စီပါ",
+      "promptEn": "Arrange the segments to form a precise legal sentence.",
+      "promptMm": "တိကျသော ဥပဒေဝါကျတစ်ကြောင်း ဖြစ်လာစေရန် စကားစုများကို အစီအစဉ်တကျ စီပါ။",
+      "meaningMm": "ထိုအမိန့်သည် ဖွဲ့စည်းပုံအခြေခံဥပဒေဆိုင်ရာ ပြန်လည်စစ်ဆေးမှုကို ခံယူရမည်ဟူသော ကန့်သတ်ချက်ဖြင့် တရားဝင်သည်။",
+      "scrambledWords": [
+        "judicial review.",
+        "remains",
+        "The decree",
+        "subject to",
+        "valid"
+      ],
+      "correctOrder": [
+        "The decree",
+        "remains",
+        "valid",
+        "subject to",
+        "judicial review."
+      ],
+      "feedbackEn": "Spot on. Placing 'subject to judicial review' at the end makes the conditional limit unmistakable.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'subject to judicial review' ကို ဝါကျအဆုံးတွင် ထားခြင်းဖြင့် အကန့်အသတ်ကို ပြတ်သားစွာ ပေါ်လွင်စေပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l1-s7",
+      "type": "recap",
+      "titleEn": "Unit 9 Foundation Cheat Sheet",
+      "titleMm": "အခန်း ၉ အခြေခံ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "By virtue of + [noun phrase]",
+          "mm": "တရားဝင်အာဏာ အရင်းအမြစ်ကို ဖော်ပြရန်"
+        },
+        {
+          "en": "Insofar as + [clause]",
+          "mm": "သက်ရောက်မှု အတိုင်းအတာကို တိကျစွာ ကန့်သတ်ရန်"
+        },
+        {
+          "en": "Subject to + [noun phrase]",
+          "mm": "အထက်စည်းကမ်း/စစ်ဆေးခွင့်အောက်တွင် ထားရှိရန်"
+        },
+        {
+          "en": "proportionality",
+          "mm": "အခွင့်အရေးကန့်သတ်မှု အချိုးကျမျှတမှုမူ"
+        }
+      ],
+      "closingNoteEn": "Next, you will listen to a three-speaker constitutional colloquium examining judicial oversight at natural rapid pace (1.1x).",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် တရားစီရင်ရေးဆိုင်ရာ ပြန်လည်စစ်ဆေးခွင့်ကို ဆွေးနွေးသော ပညာရှင် ၃ ဦး၏ စကားဝိုင်းကို 1.1x အမြန်နှုန်းဖြင့် နားထောင်ရပါမည်။"
+    }
+  ]
+}

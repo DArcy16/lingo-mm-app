@@ -1,0 +1,221 @@
+{
+  "lessonId": "c2-u4-l1",
+  "unitId": "c2-u4",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Philosophical Argumentation & Ethical Dilemmas: Foundation & Core Vocab",
+  "titleMm": "ဒဿနိကဗေဒဆိုင်ရာ ဆင်ခြင်တုံတရားနှင့် ကျင့်ဝတ်ဆိုင်ရာ အကျပ်အတည်းများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u4-l2",
+  "slides": [
+    {
+      "id": "c2-u4-l1-s1",
+      "type": "intro",
+      "titleEn": "Weighing Competing Moral Principles at C2 Mastery",
+      "titleMm": "C2 အဆင့်ဖြင့် ဆန့်ကျင်ဘက် ကျင့်ဝတ်စံနှုန်းများကို ချိန်ဆသုံးသပ်ခြင်း",
+      "scenarioEn": "The hardest real-world dilemmas rarely pit clear right against clear wrong; they pit two legitimate goods—such as collective efficiency versus individual autonomy—against each other. At C2, you must articulate ethical trade-offs with philosophical rigor and fairness.",
+      "scenarioMm": "လက်တွေ့ဘဝ၏ အခက်ခဲဆုံး ကျင့်ဝတ်အကျပ်အတည်းများသည် အမှန်နှင့်အမှား ရှင်းရှင်းလင်းလင်းကွဲနေခြင်းမျိုးမဟုတ်ဘဲ စုပေါင်းအကျိုးစီးပွားနှင့် တစ်ဦးချင်းလွတ်လပ်ခွင့်ကဲ့သို့ တရားမျှတသော တန်ဖိုးနှစ်ခု ထိပ်တိုက်တွေ့ဆုံခြင်းမျိုးဖြစ်သည်။ C2 အဆင့်တွင် ဤအပေးအယူများကို ဒဿနိကတိကျမှုဖြင့် တင်ပြနိုင်ရမည်။",
+      "goalEn": "Master 6 ethical argumentation terms plus 'Be that as it may', 'Should + S + V1', and concessive 'Whether… or…' syntax.",
+      "goalMm": "ကျင့်ဝတ်ဆင်ခြင်မှု ဝေါဟာရ ၆ လုံးနှင့်အတူ 'Be that as it may'၊ 'Should + S + V1' နှင့် 'Whether… or…' ဝါကျတည်ဆောက်ပုံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်မည်။",
+      "previewWords": [
+        "utilitarian",
+        "deontological",
+        "autonomy",
+        "complicity",
+        "normative",
+        "equitable"
+      ]
+    },
+    {
+      "id": "c2-u4-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Ethical & Philosophical Vocabulary",
+      "titleMm": "အဓိက ကျင့်ဝတ်နှင့် ဒဿနိကဗေဒ ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "utilitarian",
+          "ipa": "/ˌjuːtɪlɪˈteəriən/",
+          "mm": "အများစုအတွက် အမြင့်ဆုံးအကျိုးရလဒ်ကို ဦးစားပေးသော (အကျိုးရလဒ်အခြေပြု ကျင့်ဝတ်)",
+          "exampleEn": "A strictly utilitarian calculus might justify sacrificing minority privacy to optimize public transit.",
+          "exampleMm": "အများစုအကျိုးရလဒ်ကိုသာ ကြည့်သော တွက်ချက်မှုတစ်ခုသည် အများသုံးသယ်ယူပို့ဆောင်ရေး ကောင်းမွန်ရန် လူနည်းစု၏ ကိုယ်ရေးလုံခြုံမှုကို စွန့်လွှတ်ခြင်းကိုပင် မှန်ကန်သည်ဟု ဆိုနိုင်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "deontological",
+          "ipa": "/ˌdiːɒntəˈlɒdʒɪkl/",
+          "mm": "အကျိုးရလဒ်ထက် တာဝန်ဝတ္တရားနှင့် မူဝါဒစည်းမျဉ်းကို အခြေခံသော (ကျင့်ဝတ်သဘောတရား)",
+          "exampleEn": "From a deontological standpoint, deceiving patients remains unethical even when it accelerates clinical enrollment.",
+          "exampleMm": "တာဝန်ဝတ္တရားအခြေပြု ကျင့်ဝတ်အမြင်အရ လူနာများကို လှည့်ဖြားခြင်းသည် ဆေးဘက်ဆိုင်ရာစမ်းသပ်မှု မြန်ဆန်စေသည့်တိုင် ကျင့်ဝတ်နှင့်မညီပါ။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "autonomy",
+          "ipa": "/ɔːˈtɒnəmi/",
+          "mm": "ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့် / ကိုယ်ပိုင်အုပ်ချုပ်လွတ်လပ်ခွင့်",
+          "exampleEn": "Informed consent safeguards human autonomy whenever algorithmic tools guide medical triage.",
+          "exampleMm": "အယ်လ်ဂိုရီသမ်စနစ်များက ဆေးကုသမှုဦးစားပေးသတ်မှတ်ရာတွင် ကူညီသည့်အခါတိုင်း သိရှိနားလည်သဘောတူညီချက်က လူသား၏ ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်ကို ကာကွယ်ပေးသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "complicity",
+          "ipa": "/kəmˈplɪsəti/",
+          "mm": "မတရားမှု သို့မဟုတ် အမှားတစ်ခုတွင် ကြံရာပါပတ်သက်မှု",
+          "exampleEn": "Ignoring documented labor abuses inside a supplier's factory invites accusations of passive complicity.",
+          "exampleMm": "ပစ္စည်းပေးသွင်းသူ၏ စက်ရုံအတွင်းရှိ အထောက်အထားခိုင်လုံသော အလုပ်သမားအခွင့်အရေးချိုးဖောက်မှုများကို လျစ်လျူရှုခြင်းသည် သွယ်ဝိုက်ကြံရာပါဖြစ်မှုအဖြစ် စွပ်စွဲခံရစေနိုင်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "normative",
+          "ipa": "/ˈnɔːmətɪv/",
+          "mm": "မည်သို့ဖြစ်သင့်သည်ဟူသော စံနှုန်းသတ်မှတ်ချက်ဆိုင်ရာ",
+          "exampleEn": "Data tells us what happens, but choosing which fairness metric to enforce is inherently a normative judgment.",
+          "exampleMm": "အချက်အလက်များက မည်သို့ဖြစ်နေသည်ကိုသာ ပြောပြနိုင်ပြီး မည်သည့်တရားမျှတမှုစံနှုန်းကို ကျင့်သုံးမည်ဟု ရွေးချယ်ခြင်းမှာ စံနှုန်းသတ်မှတ်ချက်ဆိုင်ရာ ဆုံးဖြတ်ချက်ဖြစ်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "equitable",
+          "ipa": "/ˈekwɪtəbl/",
+          "mm": "တရားမျှတ၍ အခြေအနေနှင့်လျော်ညီသော",
+          "exampleEn": "An equitable transition ensures that vulnerable communities do not shoulder the heaviest costs of reform.",
+          "exampleMm": "တရားမျှတသော အသွင်ကူးပြောင်းမှုတစ်ခုသည် ထိခိုက်လွယ်သော လူ့အဖွဲ့အစည်းများက ပြုပြင်ပြောင်းလဲမှု၏ အကြီးမားဆုံးဝန်ထုပ်ဝန်ပိုးကို မထမ်းဆောင်ရစေရန် အာမခံပေးသည်။",
+          "partOfSpeech": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "c2-u4-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C2 Dialectical Syntax: Concession, Subjunctive & Conditional Inversion",
+      "titleMm": "C2 ဆွေးနွေးငြင်းခုံ သဒ္ဒါ — Concession၊ Subjunctive နှင့် Conditional Inversion",
+      "ruleTitleEn": "Weighing Counter-Arguments with Philosophical Authority",
+      "ruleTitleMm": "ဆန့်ကျင်ဘက်အမြင်များကို ဒဿနိကဆန်စွာ ချိန်ဆတင်ပြခြင်း",
+      "explanationEn": "C2 ethical argumentation structures competing moral claims through three signature forms: (1) 'Be that as it may, …' acknowledges a valid counter-argument before asserting an overriding principle; (2) 'Should + S + V1, …' projects ethical contingencies formally; (3) 'Whether [X] or [Y], …' establishes universal normative duties that hold regardless of circumstance.",
+      "explanationMm": "C2 ကျင့်ဝတ်ဆွေးနွေးမှုတွင် ဆန့်ကျင်ဘက်တန်ဖိုးများကို ပုံစံ ၃ မျိုးဖြင့် ချိန်ဆဖော်ပြသည် — (၁) 'Be that as it may, …' ဖြင့် တစ်ဖက်၏ ယုတ္တိရှိသောအချက်ကို အသိအမှတ်ပြုပြီးမှ ပိုမိုအရေးကြီးသော မူဝါဒသို့ ကူးပြောင်းခြင်း၊ (၂) 'Should + S + V1, …' ဖြင့် ဖြစ်လာနိုင်သော ကျင့်ဝတ်ဆိုင်ရာ အခြေအနေကို တရားဝင်တင်ပြခြင်း၊ (၃) 'Whether [X] or [Y], …' ဖြင့် မည်သည့်အခြေအနေတွင်မဆို တည်မြဲရမည့် တာဝန်ဝတ္တရားကို ဖော်ပြခြင်းတို့ဖြစ်သည်။",
+      "formula": "1) Be that as it may, [overriding ethical principle]\n2) Should + S + V1, [moral consequence / safeguard]\n3) Whether + [clause A] + or + [clause B], [universal duty]",
+      "examples": [
+        {
+          "en": "Utilitarian gains in speed are undeniable; be that as it may, human autonomy cannot be bargained away.",
+          "mm": "မြန်ဆန်မှုပိုင်းတွင် အကျိုးရလဒ်ရှိသည်မှာ မငြင်းနိုင်ပါ — သို့သော်လည်း လူသား၏ ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်ကို အပေးအယူလုပ်၍မရပါ။"
+        },
+        {
+          "en": "Should an automated system systematically disadvantage rural applicants, passive deployment becomes institutional complicity.",
+          "mm": "အလိုအလျောက်စနစ်တစ်ခုက ကျေးလက်လျှောက်ထားသူများကို စနစ်တကျ နစ်နာစေမည်ဆိုပါက ဆက်လက်အသုံးပြုနေခြင်းသည် အဖွဲ့အစည်းဆိုင်ရာ ကြံရာပါဖြစ်မှု ဖြစ်လာမည်။"
+        },
+        {
+          "en": "Whether efficiency rises or falls, normative accountability must remain anchored in equitable human oversight.",
+          "mm": "စွမ်းဆောင်ရည် တက်သည်ဖြစ်စေ၊ ကျသည်ဖြစ်စေ စံနှုန်းဆိုင်ရာ တာဝန်ခံမှုသည် တရားမျှတသော လူသားကြီးကြပ်မှုအပေါ် အခြေခံနေရမည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u4-l1-s4",
+      "type": "mcq",
+      "titleEn": "Ethical Argumentation Check",
+      "titleMm": "ကျင့်ဝတ်ဆင်ခြင်မှု စစ်ဆေးခြင်း",
+      "promptEn": "Which sentence uses 'Be that as it may' most accurately to pivot from a valid utilitarian point to a deontological principle?",
+      "promptMm": "အကျိုးရလဒ်အမြင်တစ်ခုကို အသိအမှတ်ပြုပြီးမှ တာဝန်ဝတ္တရားအခြေပြု မူဝါဒသို့ ကူးပြောင်းရန် 'Be that as it may' ကို အမှန်ကန်ဆုံးသုံးထားသည့် ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Mass surveillance may deter petty crime; be that as it may, eroding citizen autonomy violates a core deontological duty.",
+          "textMm": "ကျယ်ပြန့်စွာ စောင့်ကြည့်ခြင်းက အသေးစားရာဇဝတ်မှုကို ဟန့်တားနိုင်သော်လည်း နိုင်ငံသားများ၏ ကိုယ်ပိုင်လွတ်လပ်ခွင့်ကို တိုက်စားခြင်းသည် အခြေခံတာဝန်ဝတ္တရားကို ချိုးဖောက်ခြင်းဖြစ်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Be that as it may because surveillance is completely harmless and always helpful.",
+          "textMm": "စောင့်ကြည့်ခြင်းသည် လုံးဝအန္တရာယ်ကင်းပြီး အမြဲအသုံးဝင်သောကြောင့် ထိုသို့ဖြစ်ပါစေ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Surveillance is bad; be that as it may, it is also terrible in every possible way.",
+          "textMm": "စောင့်ကြည့်ခြင်းက ဆိုးရွားသည် — သို့သော်လည်း နည်းလမ်းတိုင်းတွင် ဆိုးရွားနေသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Should be that as it may, the policy ended yesterday.",
+          "textMm": "ထိုသို့ဖြစ်ပါစေ မူဝါဒက မနေ့က ပြီးဆုံးသွားပြီ။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—'Be that as it may' concedes a real benefit before invoking an overriding moral principle.",
+      "feedbackMm": "မှန်ကန်ပါသည် — 'Be that as it may' သည် တစ်ဖက်၏ အကျိုးကျေးဇူးကို အသိအမှတ်ပြုပြီးမှ ပိုမိုအရေးကြီးသော ကျင့်ဝတ်မူဝါဒကို တင်ပြရာတွင် သုံးသည်။",
+      "srsSeed": {
+        "en": "Be that as it may, …",
+        "mm": "ထိုသို့ဖြစ်သည့်တိုင်အောင် / သို့သော်လည်း (တစ်ဖက်အချက်ကို အသိအမှတ်ပြု၍ ကူးပြောင်းခြင်း)",
+        "exampleEn": "Mass surveillance may deter petty crime; be that as it may, eroding citizen autonomy violates a core deontological duty."
+      }
+    },
+    {
+      "id": "c2-u4-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Philosophical Lexical Control",
+      "titleMm": "ဒဿနိကဝေါဟာရ တိကျစွာ ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact C2 terms that complete this ethical analysis.",
+      "promptMm": "ကျင့်ဝတ်သုံးသပ်ချက် ပြည့်စုံစေရန် C2 ဝေါဟာရအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Choosing between ",
+        " efficiency and ",
+        " rights is not merely technical; it is a ",
+        " choice."
+      ],
+      "correctAnswers": [
+        "utilitarian",
+        "deontological",
+        "normative"
+      ],
+      "hintMm": "အရိပ်အမြွက် — အကျိုးရလဒ်အခြေပြု / တာဝန်ဝတ္တရားအခြေပြု / စံနှုန်းသတ်မှတ်ချက်ဆိုင်ရာ",
+      "feedbackEn": "Exact—'utilitarian', 'deontological', and 'normative' frame the core philosophical distinction cleanly.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤဝေါဟာရ ၃ ခုက အဓိက ဒဿနိကကွဲပြားမှုကို ရှင်းလင်းစွာ ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u4-l1-s6",
+      "type": "word_order",
+      "titleEn": "Formal Conditional Inversion ('Should + S + V1')",
+      "titleMm": "'Should + S + V1' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to form a crisp C2 ethical warning.",
+      "promptMm": "C2 အဆင့် ကျင့်ဝတ်သတိပေးချက် ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ကုမ္ပဏီတစ်ခုသည် ပစ္စည်းပေးသွင်းသူ၏ ချိုးဖောက်မှုများကို လျစ်လျူရှုမည်ဆိုပါက ၎င်း၏တိတ်ဆိတ်မှုသည် တရားမျှတသော အုပ်ချုပ်မှုနှင့် ဆန့်ကျင်သော ကြံရာပါဖြစ်မှု ဖြစ်လာမည်။",
+      "scrambledWords": [
+        "ignore supplier abuses,",
+        "Should a firm",
+        "its silence",
+        "becomes complicity."
+      ],
+      "correctOrder": [
+        "Should a firm",
+        "ignore supplier abuses,",
+        "its silence",
+        "becomes complicity."
+      ],
+      "feedbackEn": "Clean conditional inversion—'Should a firm ignore...' elevates formal ethical discourse.",
+      "feedbackMm": "'Should a firm ignore...' ဟူသော ဝါကျပုံစံက ကျင့်ဝတ်ဆိုင်ရာ တရားဝင်အရေးအသားကို ပိုမိုလေးနက်စေသည်။"
+    },
+    {
+      "id": "c2-u4-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "utilitarian vs. deontological",
+          "mm": "အများစုအကျိုးရလဒ်အခြေပြု နှင့် တာဝန်ဝတ္တရားအခြေပြု"
+        },
+        {
+          "en": "autonomy / complicity / normative / equitable",
+          "mm": "ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့် / ကြံရာပါဖြစ်မှု / စံနှုန်းဆိုင်ရာ / တရားမျှတသော"
+        },
+        {
+          "en": "Be that as it may, …",
+          "mm": "ထိုသို့ဖြစ်သည့်တိုင်အောင်…"
+        },
+        {
+          "en": "Should + S + V1, …",
+          "mm": "...ဖြစ်မည်ဆိုပါက (formal inversion)"
+        }
+      ],
+      "closingNoteEn": "Next, you will listen to a three-speaker ethics symposium debating algorithmic healthcare triage at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဆေးဘက်ဆိုင်ရာ AI ဦးစားပေးသတ်မှတ်မှုနှင့်ပတ်သက်၍ ကျင့်ဝတ်ပညာရှင် ၃ ဦး ဆွေးနွေးပွဲကို 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

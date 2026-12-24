@@ -1,0 +1,200 @@
+{
+  "lessonId": "a1-u2-l3",
+  "unitId": "a1-u2",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Family & Friends: Speaking & Shadowing",
+  "titleMm": "မိသားစုနှင့် သူငယ်ချင်းများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u2-l4",
+  "slides": [
+    {
+      "id": "a1-u2-l3-s1",
+      "type": "intro",
+      "titleEn": "Introduce Your Circle Naturally",
+      "titleMm": "မိသားစုနှင့် သူငယ်ချင်းများကို သဘာဝကျကျ မိတ်ဆက်ပြောဆိုခြင်း",
+      "scenarioEn": "Practice clear stress, smooth rhythm, and friendly roleplay replies about the people close to you.",
+      "scenarioMm": "ကိုယ်နဲ့ရင်းနှီးတဲ့ မိသားစုဝင်တွေနဲ့ သူငယ်ချင်းတွေအကြောင်း အသံအနိမ့်အမြင့်မှန်မှန်နဲ့ ယုံကြည်မှုရှိရှိ ပြောတတ်အောင် လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Stress key descriptive words and answer everyday questions about family and friends.",
+      "goalMm": "အဓိကစကားလုံးများကို အသံဖိပြောပြီး မိသားစုအကြောင်း အမေးအဖြေများကို ချောမွေ့စွာ ဖြေဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u2-l3-s2",
+      "type": "speaking_model",
+      "targetPhrase": "This is my best friend!",
+      "syllables": [
+        {
+          "text": "THIS",
+          "stressed": true
+        },
+        {
+          "text": "is",
+          "stressed": false
+        },
+        {
+          "text": "my",
+          "stressed": false
+        },
+        {
+          "text": "BEST",
+          "stressed": true
+        },
+        {
+          "text": "FRIEND",
+          "stressed": true
+        }
+      ],
+      "mmPhonetic": "သစ်စ် အစ်စ် မိုင် ဘက်စ်တ် ဖရန့်ဒ်",
+      "meaningMm": "ဒါက ကျွန်တော့်အချစ်ဆုံးသူငယ်ချင်းပါ!",
+      "usageTipMm": "THIS, BEST, FRIEND ကို ခပ်ရှင်းရှင်း အသံဖိပြောပြီး is နဲ့ my ကို ခပ်မြန်မြန် ပေါ့ပေါ့လေး ချိတ်ပြောပါ။"
+    },
+    {
+      "id": "a1-u2-l3-s3",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 1: Listen closely, then record yourself introducing your family size.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၁) — အသံနားထောင်ပြီး မိမိအသံဖြင့် လိုက်ပြောကြည့်ပါ။",
+      "targetText": "I have one older brother and one younger sister.",
+      "mmPhonetic": "အိုင် ဟက်ဖ် ဝမ်း အိုးလ်ဒါး ဘရားသား အန် ဝမ်း ယန်းဂါး စစ်စတာ။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u2-l3-s4",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 2: Practice describing your best friend warmly.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၂) — သူငယ်ချင်းအကြောင်း ဖော်ဖော်ရွေရွေ ပြောကြည့်ပါ။",
+      "targetText": "My best friend is very kind, and we study together.",
+      "mmPhonetic": "မိုင် ဘက်စ်တ် ဖရန့်ဒ် အစ်စ် ဗယ်ရီ ကိုင်းဒ်၊ အန် ဝီ စတာဒီ တူဂဲသား။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u2-l3-s5",
+      "type": "speaking_roleplay",
+      "partnerName": "Sarah",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Tell me about your family! Do you have any brothers or sisters?",
+      "partnerLineMm": "မင်းမိသားစုအကြောင်း ပြောပြပါဦး! မင်းမှာ မောင်နှမတွေ ရှိလား။",
+      "userPromptEn": "Yes, I have one older brother. My parents live in Mandalay.",
+      "userPromptMm": "ဟုတ်ကဲ့၊ ကျွန်တော့်မှာ အစ်ကိုတစ်ယောက်ရှိပြီး မိဘတွေက မန္တလေးမှာ နေပါတယ်လို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "have",
+        "brother",
+        "parents"
+      ]
+    },
+    {
+      "id": "a1-u2-l3-s6",
+      "type": "speaking_roleplay",
+      "partnerName": "David",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Who is your best friend, and what are they like?",
+      "partnerLineMm": "မင်းရဲ့ အချစ်ဆုံးသူငယ်ချင်းက ဘယ်သူလဲ၊ သူက ဘယ်လိုလူမျိုးလဲ။",
+      "userPromptEn": "My best friend is Su Su. She is very kind and funny.",
+      "userPromptMm": "ကျွန်မရဲ့ အချစ်ဆုံးသူငယ်ချင်းက စုစုပါ၊ သူက အရမ်းကြင်နာတတ်ပြီး ရယ်စရာကောင်းတယ်လို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "best friend",
+        "kind",
+        "funny"
+      ]
+    },
+    {
+      "id": "a1-u2-l3-s7",
+      "type": "mcq",
+      "promptEn": "Someone asks: 'Do you have any brothers or sisters?' Which reply sounds natural?",
+      "promptMm": "'Do you have any brothers or sisters?' လို့ မေးရင် ဘယ်အဖြေက အသဘာဝအကျဆုံးလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Yes, I have one younger sister.",
+          "textMm": "ဟုတ်ကဲ့၊ ညီမလေးတစ်ယောက် ရှိပါတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Yes, I am one younger sister.",
+          "textMm": "Yes, I am one younger sister."
+        },
+        {
+          "id": "c",
+          "textEn": "Yes, my have sister one.",
+          "textMm": "Yes, my have sister one."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Well done! Always use 'I have...' (not 'I am...') to say you have siblings.",
+      "feedbackMm": "မှန်ပါတယ်။ မောင်နှမရှိကြောင်းပြောတဲ့အခါ 'I am' မဟုတ်ဘဲ 'I have...' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l3-s8",
+      "type": "word_order",
+      "promptEn": "Build this warm introduction to present your best friend.",
+      "promptMm": "အချစ်ဆုံးသူငယ်ချင်းကို မိတ်ဆက်ပေးတဲ့ဝါကျကို မှန်အောင်စီပါ။",
+      "meaningMm": "ဒါက ကျွန်တော့်ရဲ့ အချစ်ဆုံးသူငယ်ချင်းပါ။",
+      "scrambledWords": [
+        "friend.",
+        "best",
+        "my",
+        "is",
+        "This"
+      ],
+      "correctOrder": [
+        "This",
+        "is",
+        "my",
+        "best",
+        "friend."
+      ],
+      "feedbackEn": "Natural and clear! 'This is my best friend.' is the go-to phrase for introducing someone.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ သူငယ်ချင်းကို တစ်ခြားသူနဲ့ မိတ်ဆက်ပေးတဲ့အခါ 'This is my best friend.' လို့ ပြောနိုင်ပါတယ်။",
+      "srsSeed": {
+        "term": "This is my best friend.",
+        "meaningMm": "ဒါက ကျွန်တော့်ရဲ့ အချစ်ဆုံးသူငယ်ချင်းပါ။",
+        "exampleEn": "Hi Alex, this is my best friend, May."
+      }
+    },
+    {
+      "id": "a1-u2-l3-s9",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the friendly question about someone's family.",
+      "promptMm": "တစ်ဖက်လူရဲ့ မိသားစုအကြောင်း မေးတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Do you ",
+        " any brothers or sisters?"
+      ],
+      "correctAnswers": [
+        "have"
+      ],
+      "wordBank": [
+        "have",
+        "has",
+        "is"
+      ],
+      "hintMm": "'Do you' နောက်မှာ အမြဲတမ်း မူရင်းကြိယာ 'have' ကိုပဲ သုံးရပါတယ်။",
+      "feedbackEn": "Great! After 'Do you...', always use the base verb 'have'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Do you' နောက်မှာ 'has' မသုံးဘဲ 'have' ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Confidently!",
+      "titleMm": "ပြောဆိုမှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "This is my best friend!",
+          "mm": "ဒါက ကျွန်တော့်အချစ်ဆုံးသူငယ်ချင်းပါ!"
+        },
+        {
+          "en": "I have one older brother and one younger sister.",
+          "mm": "ကျွန်တော့်မှာ အစ်ကိုတစ်ယောက်နဲ့ ညီမလေးတစ်ယောက် ရှိတယ်။"
+        },
+        {
+          "en": "She is very kind and funny.",
+          "mm": "သူက အရမ်းကြင်နာတတ်ပြီး ရယ်စရာကောင်းတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next: read a real message from Hnin in Mandalay and explore tappable glossary words.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ မန္တလေးက နှင်းရဲ့ မက်ဆေ့ချ်လေးကို ဖတ်ရှုလေ့လာပါမယ်။"
+    }
+  ]
+}

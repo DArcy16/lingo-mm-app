@@ -1,0 +1,209 @@
+{
+  "lessonId": "c1-u7-l3",
+  "unitId": "c1-u7",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Negotiating Energy Transition Trade-Offs",
+  "titleMm": "စွမ်းအင်အသွင်ကူးပြောင်းမှု အကျိုးအပြစ်များကို ညှိနှိုင်းပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u7-l4",
+  "slides": [
+    {
+      "id": "c1-u7-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking with Policy Balance & Authority",
+      "titleMm": "မူဝါဒရေးရာ မျှတမှုနှင့် ခိုင်မာမှုဖြင့် ပြောဆိုတင်ပြခြင်း",
+      "scenarioEn": "You are representing the Energy Transition Taskforce at a stakeholder forum with factory owners and township planners.",
+      "scenarioMm": "သင်သည် စက်ရုံပိုင်ရှင်များနှင့် မြို့နယ်စီမံကိန်းရေးဆွဲသူများ ပါဝင်သော ဆွေးနွေးပွဲတွင် စွမ်းအင်အသွင်ကူးပြောင်းရေး အထူးအဖွဲ့ကိုယ်စား ပြောဆိုနေပါသည်။",
+      "goalEn": "Articulate climate urgency clearly while reassuring businesses on affordability, storage, and phased reform.",
+      "goalMm": "ရာသီဥတုအရေးကြီးမှုကို ရှင်းလင်းစွာ တင်ပြရင်း စီးပွားရေးလုပ်ငန်းများအတွက် ဈေးနှုန်းသက်သာမှု၊ စွမ်းအင်သိုလှောင်မှုနှင့် အဆင့်လိုက်ပြုပြင်ရေးတို့ကို စိတ်ချယုံကြည်အောင် ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u7-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Executive Model: Framing Climate Trade-Offs",
+      "titleMm": "စံပြအသုံးအနှုန်း - ရာသီဥတု အကျိုးအပြစ်များကို တင်ပြခြင်း",
+      "targetPhrase": "Faced with rising climate volatility, we cannot expand industrial output at the expense of grid resilience.",
+      "syllables": "Faced with RI-sing CLI-mate vo-la-TIL-i-ty, we CAN-not ex-PAND in-DUS-tri-al OUT-put at the ex-PENSE of grid re-SIL-ience.",
+      "mmPhonetic": "ဖေ့စ် ဝစ် ရိုက်ဇင်း ကလိုင်းမိတ် ဗိုလာတီလီတီ၊ ဝီ ကန်းနော့ အိတ်စပန်း အင်ဒက်စထရီရယ်လ် အောက်ပွတ် အက် သီ အိတ်စပန့်စ် အော့ဖ် ဂရစ် ရီဇီလ်ယန့်စ်။",
+      "meaningMm": "မြင့်တက်နေသော ရာသီဥတုမတည်ငြိမ်မှုနှင့် ရင်ဆိုင်နေရသဖြင့် ဓာတ်အားလိုင်း၏ ကြံ့ကြံ့ခံနိုင်စွမ်းကို စတေး၍ စက်မှုထုတ်လုပ်မှုကို တိုးချဲ့၍မရပါ။",
+      "usageTipMm": "'Faced with rising climate volatility,' နောက်တွင် အနည်းငယ် ရပ်တန့်ပြီး 'at the expense of' ကို ခိုင်မာသော လေသံဖြင့် ဖိပြောပါ။"
+    },
+    {
+      "id": "c1-u7-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Scoping Solar Viability",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၁ - ဆိုလာလက်တွေ့ဖြစ်နိုင်ခြေကို ကန့်သတ်ဖော်ပြခြင်း",
+      "promptEn": "Shadow at 1.05x, stressing 'VI-a-ble' and 'in-ter-MIT-tent' clearly.",
+      "promptMm": "'VI-a-ble' နှင့် 'in-ter-MIT-tent' တို့ကို အသံဖိပြီး 1.05x အမြန်နှုန်းဖြင့် လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "Utility-scale solar is commercially viable insofar as battery storage offsets intermittent afternoon drops.",
+      "mmPhonetic": "ယူတီလီတီ-စကေး ဆိုလာ အစ် ကော်မာရှယ်လီ ဗိုင်းအဘယ်လ် အင်ဆိုဖား အက်စ် ဘက်ထရီ စတိုးရေ့ဂျ် အော့ဖ်ဆက် အင်တာမစ်တန့် အာဖ်တာနွန်း ဒရော့ပ်စ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u7-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Highlighting Inaction Costs",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၂ - မဆောင်ရွက်ပါက ဖြစ်လာမည့် ကုန်ကျစရိတ်ကို ထောက်ပြခြင်း",
+      "promptEn": "Shadow this crisp policy warning, pausing briefly after 'Left unchecked,'.",
+      "promptMm": "'Left unchecked,' နောက်တွင် ခေတ္တရပ်၍ ဤမူဝါဒသတိပေးချက်ကို ရှင်းလင်းစွာ လိုက်ဆိုပါ။",
+      "targetText": "Left unchecked, outdated fuel subsidies will drain public reserves without delivering long-term climate mitigation.",
+      "mmPhonetic": "လက်ဖ် အန်ချက်ခ်၊ အောက်ဒိတ်တက် ဖျူရယ်လ် ဆပ်ဘ်စီဒီစ် ဝီလ် ဒရိန်း ပတ်ဘလစ် ရီဇာ့ဗ်စ် ဝစ်သောက် ဒီလီဗာရင်း လောင်းတမ်း ကလိုင်းမိတ် မီတီဂေးရှင်း။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u7-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Addressing Small Manufacturers' Fears",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ - အသေးစားစက်မှုလုပ်ငန်းရှင်များ၏ စိုးရိမ်မှုကို တုံ့ပြန်ခြင်း",
+      "partnerName": "U Zaw Win",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "If the ministry cuts diesel subsidies overnight, our small workshops won't survive the sudden spike in operating costs.",
+      "partnerLineMm": "ဝန်ကြီးဌာနက ဒီဇယ်ထောက်ပံ့ကြေးကို ချက်ချင်းဖြတ်တောက်လိုက်ရင် ကျွန်တော်တို့ အသေးစားအလုပ်ရုံတွေက ရုတ်တရက်တက်လာမယ့် ကုန်ကျစရိတ်ကို ခံနိုင်မှာမဟုတ်ဘူး။",
+      "userPromptEn": "Reassure him that reform will not proceed at the expense of small businesses, and propose phased subsidy redirection into viable solar microgrids.",
+      "userPromptMm": "အသေးစားလုပ်ငန်းများကို စတေး၍ ('at the expense of') မလုပ်ဆောင်ကြောင်း အာမခံပြီး၊ လက်တွေ့အဆင်ပြေသော ('viable') ဆိုလာမိုက်ခရိုဂရစ်များထဲသို့ ထောက်ပံ့ကြေး ('subsidy') ကို အဆင့်လိုက် ပြောင်းလဲထည့်ဝင်ရန် အကြံပြုပါ။",
+      "expectedKeywords": [
+        "expense",
+        "subsidy",
+        "phased",
+        "viable",
+        "microgrid"
+      ]
+    },
+    {
+      "id": "c1-u7-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Answering a Question on Solar Reliability",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ - ဆိုလာစိတ်ချရမှု မေးခွန်းကို ဖြေကြားခြင်း",
+      "partnerName": "Daw Su Myat",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "During heavy monsoon clouds, solar output drops sharply. How can intermittent renewables ever guarantee industrial reliability?",
+      "partnerLineMm": "မုတ်သုံမိုးအုံ့တဲ့အချိန်တွေမှာ ဆိုလာဓာတ်အားထုတ်လုပ်မှုက သိသိသာသာ ကျဆင်းသွားတယ်။ အဆက်မပြတ်မဟုတ်တဲ့ ပြန်လည်ပြည့်ဖြိုးမြဲစွမ်းအင်က စက်မှုလုပ်ငန်းတွေအတွက် ဘယ်လိုစိတ်ချရမှု ပေးနိုင်မှာလဲ။",
+      "userPromptEn": "Explain that renewables are viable insofar as they are paired with battery storage and regional grid resilience upgrades.",
+      "userPromptMm": "ဘက်ထရီသိုလှောင်မှုနှင့် ဓာတ်အားလိုင်း ကြံ့ကြံ့ခံနိုင်စွမ်း ('resilience') မြှင့်တင်မှုများနှင့် တွဲဖက်နိုင်သမျှ အတိုင်းအတာအထိ ('insofar as') အဆက်မပြတ်မဟုတ်သော ('intermittent') စွမ်းအင်များသည် လက်တွေ့အဆင်ပြေကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "insofar",
+        "battery",
+        "intermittent",
+        "viable",
+        "resilience"
+      ]
+    },
+    {
+      "id": "c1-u7-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Diplomatic Stakeholder Response",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၁ - သံတမန်ဆန်သော ညှိနှိုင်းတုံ့ပြန်မှု",
+      "promptEn": "Which reply best balances climate ambition with business realism during a tense policy forum?",
+      "promptMm": "တင်းမာနေသော မူဝါဒဆွေးနွေးပွဲတစ်ခုတွင် ရာသီဥတုရည်မှန်းချက်နှင့် စီးပွားရေးလက်တွေ့အခြေအနေကို အကောင်းဆုံးချိန်ညှိပေးသည့် တုံ့ပြန်ချက်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Factories will just have to shut down if they cannot afford green power.",
+          "textMm": "အစိမ်းရောင်လျှပ်စစ် မတတ်နိုင်ရင် စက်ရုံတွေ ပိတ်လိုက်ရုံပေါ့။"
+        },
+        {
+          "id": "b",
+          "textEn": "Decarbonization is essential, yet it remains viable only insofar as phased financing protects small-business stability.",
+          "textMm": "ကာဗွန်လျှော့ချရေးသည် မရှိမဖြစ်လိုအပ်သော်လည်း အဆင့်လိုက်ဘဏ္ဍာရေးပံ့ပိုးမှုက အသေးစားလုပ်ငန်းတည်ငြိမ်မှုကို ကာကွယ်ပေးနိုင်သည့် အတိုင်းအတာအထိသာ လက်တွေ့အောင်မြင်နိုင်ပါသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Let's ignore emissions completely until battery prices drop to zero.",
+          "textMm": "ဘက်ထရီဈေး သုညမဖြစ်မချင်း ကာဗွန်ထုတ်လွှတ်မှုကို လုံးဝလျစ်လျူရှုထားကြရအောင်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Subsidies are never useful for any sector.",
+          "textMm": "ထောက်ပံ့ကြေးဆိုတာ ဘယ်ကဏ္ဍအတွက်မှ အသုံးမဝင်ပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Using 'insofar as' signals both commitment to decarbonization and practical awareness of economic constraints.",
+      "feedbackMm": "အလွန်မှန်ကန်ပါသည်။ 'insofar as' ကို အသုံးပြုခြင်းဖြင့် ကာဗွန်လျှော့ချရေးကတိကဝတ်နှင့် စီးပွားရေးလက်တွေ့ကန့်သတ်ချက် နှစ်ခုစလုံးကို နားလည်ကြောင်း ပြသနိုင်သည်။"
+    },
+    {
+      "id": "c1-u7-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Policy Collocations",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၂ - မူဝါဒရေးရာ တွဲဖက်အသုံးအနှုန်းများ တွဲပါ",
+      "promptEn": "Match each C1 energy-policy phrase with its accurate Myanmar meaning.",
+      "promptMm": "C1 စွမ်းအင်မူဝါဒ စကားစုတစ်ခုချင်းစီကို မှန်ကန်သော မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "phased subsidy reform",
+          "rightMm": "အဆင့်လိုက် ထောက်ပံ့ကြေး ပြုပြင်ပြောင်းလဲမှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "grid resilience",
+          "rightMm": "ဓာတ်အားလိုင်း၏ ကြံ့ကြံ့ခံနိုင်စွမ်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "intermittent output",
+          "rightMm": "အဆက်မပြတ်မဟုတ်သော ဓာတ်အားထုတ်လုပ်မှု"
+        },
+        {
+          "id": "p4",
+          "leftEn": "commercially viable",
+          "rightMm": "စီးပွားရေးအရ လက်တွေ့အကောင်အထည်ဖော်နိုင်သော"
+        }
+      ],
+      "feedbackEn": "All four policy collocations matched accurately!",
+      "feedbackMm": "မူဝါဒတွဲဖက်စကားစု ၄ တွဲလုံး မှန်ကန်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u7-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Frame a Balanced Trade-Off",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၃ - မျှတသော အကျိုးအပြစ်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a polished C1 forum statement.",
+      "promptMm": "စကားစုများကို သပ်ရပ်သော C1 ဆွေးနွေးပွဲပြောစကားတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကျေးလက်လျှပ်စစ်ဈေးနှုန်း သက်သာမှုကို စတေး၍ စက်မှုကာဗွန်လျှော့ချရေးကို မဆောင်ရွက်သင့်ပါ။",
+      "scrambledWords": [
+        "at the expense of",
+        "We must not",
+        "rural energy affordability.",
+        "pursue decarbonization"
+      ],
+      "correctOrder": [
+        "We must not",
+        "pursue decarbonization",
+        "at the expense of",
+        "rural energy affordability."
+      ],
+      "feedbackEn": "Authoritative and concise—ideal for live policy panels!",
+      "feedbackMm": "ခံ့ညားပြီး ကျစ်လျစ်ပါသည်—တိုက်ရိုက်မူဝါဒဆွေးနွေးပွဲများအတွက် အထူးသင့်တော်ပါသည်။"
+    },
+    {
+      "id": "c1-u7-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Complete",
+      "titleMm": "စကားပြောသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Faced with rising climate volatility…",
+          "mm": "မြင့်တက်နေသော ရာသီဥတုမတည်ငြိမ်မှုနှင့် ရင်ဆိုင်နေရသဖြင့်..."
+        },
+        {
+          "en": "…cannot expand output at the expense of resilience.",
+          "mm": "...ကြံ့ကြံ့ခံနိုင်စွမ်းကို စတေး၍ ထုတ်လုပ်မှု မတိုးချဲ့နိုင်ပါ။"
+        },
+        {
+          "en": "…viable insofar as storage offsets intermittent drops.",
+          "mm": "...သိုလှောင်မှုက အတက်အကျကို ထိန်းညှိပေးနိုင်သမျှသာ လက်တွေ့အဆင်ပြေသည်။"
+        },
+        {
+          "en": "Left unchecked, outdated subsidies drain reserves.",
+          "mm": "မထိန်းချုပ်ဘဲ ထားပါက ခေတ်နောက်ကျ ထောက်ပံ့ကြေးများက အရန်ငွေကို ကုန်ခန်းစေမည်။"
+        }
+      ],
+      "closingNoteEn": "Next, read an in-depth energy-policy feature exploring baseload power, curtailment, carbon pricing, and stranded assets.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အခြေခံဓာတ်အား (baseload)၊ ဓာတ်အားလျှော့ချဖြတ်တောက်မှု (curtailment)၊ ကာဗွန်ဈေးနှုန်းသတ်မှတ်မှုနှင့် ဆုံးရှုံးပိုင်ဆိုင်မှု (stranded assets) များအကြောင်း ဆောင်းပါးတစ်ပုဒ်ကို ဖတ်ရှုကြပါမည်။"
+    }
+  ]
+}

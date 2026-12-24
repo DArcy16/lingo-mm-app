@@ -1,0 +1,256 @@
+{
+  "lessonId": "c2-u2-l6",
+  "unitId": "c2-u2",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Cross-Cultural Synthesis: Unit Boss Quiz",
+  "titleMm": "ယဉ်ကျေးမှုစုံ ပေါင်းစပ်နားလည်မှု — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u3-l1",
+  "slides": [
+    {
+      "id": "c2-u2-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Core Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — အဓိကဝေါဟာရ",
+      "promptEn": "Which term refers to judging another culture's communication style as a moral flaw using only one's own cultural standard?",
+      "promptMm": "မိမိ၏ ယဉ်ကျေးမှုစံနှုန်းတစ်ခုတည်းဖြင့် အခြားယဉ်ကျေးမှု၏ ဆက်သွယ်ရေးဟန်ကို ကိုယ်ကျင့်တရားအားနည်းချက်အဖြစ် ဝေဖန်ခြင်းကို မည်သည့်ဝေါဟာရဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "syncretism",
+          "textMm": "ယဉ်ကျေးမှုပေါင်းစပ်ဖွဲ့စည်းမှု"
+        },
+        {
+          "id": "b",
+          "textEn": "ethnocentrism",
+          "textMm": "မိမိယဉ်ကျေးမှုဗဟိုပြုအမြင်"
+        },
+        {
+          "id": "c",
+          "textEn": "calibration",
+          "textMm": "ဟန်ချက်ချိန်ညှိခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "code-switching",
+          "textMm": "အခြေအနေအလိုက် ဟန်ပြောင်းလဲခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "'Ethnocentrism' describes evaluating other communication codes strictly through one's own cultural lens.",
+      "feedbackMm": "'Ethnocentrism' သည် မိမိယဉ်ကျေးမှုစံနှုန်းဖြင့်သာ အခြားယဉ်ကျေးမှုကို တိုင်းတာအကဲဖြတ်ခြင်းကို ဆိုလိုသည်။"
+    },
+    {
+      "id": "c2-u2-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: 'Far from + V-ing' Reframing",
+      "titleMm": "စိန်ခေါ်မှု ၂ — 'Far from + V-ing' ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the missing words to complete this C2 reframing sentence.",
+      "promptMm": "C2 အမြင်ပြောင်းဝါကျ ပြည့်စုံစေရန် ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Far ",
+        " signaling duplicity, a ",
+        " pause often protects an ",
+        "'s dignity."
+      ],
+      "correctAnswers": [
+        "from",
+        "high-context",
+        "interlocutor"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...မှ ဝေးကွာစွာ (from) / အရိပ်အမြွက်အခြေပြု / စကားပြောဖက်",
+      "feedbackEn": "Exact—'Far from signaling duplicity, a high-context pause often protects an interlocutor's dignity.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — သဒ္ဒါနှင့် C2 ဝေါဟာရ ၃ မျိုးလုံး ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u2-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: 'Only when' Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၃ — 'Only when' Inversion တည်ဆောက်ခြင်း",
+      "promptEn": "Order the chunks to form a grammatically exact C2 inversion.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော C2 inversion ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "အဖွဲ့အစည်းများသည် ယဉ်ကျေးမှုချိန်ညှိမှုကို မဟာဗျူဟာစည်းကမ်းအဖြစ် သတ်မှတ်မှသာ နိုင်ငံတကာမဟာမိတ်များ အောင်မြင်နိုင်မည်။",
+      "scrambledWords": [
+        "do cross-border alliances",
+        "Only when organizations",
+        "as a strategic discipline",
+        "treat calibration",
+        "reach their full potential."
+      ],
+      "correctOrder": [
+        "Only when organizations",
+        "treat calibration",
+        "as a strategic discipline",
+        "do cross-border alliances",
+        "reach their full potential."
+      ],
+      "feedbackEn": "Exact inversion in the main clause ('do cross-border alliances reach').",
+      "feedbackMm": "အဓိကဝါကျတွင် ကြိယာအကူရှေ့ထုတ်မှု ('do cross-border alliances reach') တိကျမှန်ကန်ပါသည်။"
+    },
+    {
+      "id": "c2-u2-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Global English & Pragmatics",
+      "titleMm": "စိန်ခေါ်မှု ၄ — နိုင်ငံတကာအင်္ဂလိပ်စာနှင့် Pragmatics",
+      "promptEn": "Evaluate this statement based on the unit's core principles.",
+      "promptMm": "ဤအခန်း၏ အဓိကသဘောတရားများအရ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "statementEn": "Once two international teams achieve near-native English grammar and vocabulary, pragmatic misunderstandings automatically disappear.",
+      "statementMm": "နိုင်ငံတကာအဖွဲ့နှစ်ဖွဲ့သည် အင်္ဂလိပ်သဒ္ဒါနှင့် ဝေါဟာရကို အဆင့်မြင့်ကျွမ်းကျင်သွားသည်နှင့် ဘာသာစကားအသုံးချမှု လွဲချော်ချက်များ အလိုအလျောက် ပျောက်ကွယ်သွားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Shared English vocabulary often hides opposite politeness strategies and high- vs. low-context pragmatics.",
+      "feedbackMm": "မှားပါသည်။ အင်္ဂလိပ်ဝေါဟာရတူညီနေသော်လည်း ယဉ်ကျေးမှုနည်းဗျူဟာနှင့် pragmatics မတူညီမှုကြောင့် အထင်လွဲမှုများ ဆက်လက်ဖြစ်ပွားနိုင်သည်။"
+    },
+    {
+      "id": "c2-u2-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Intercultural Glossary Check",
+      "titleMm": "စိန်ခေါ်မှု ၅ — ယဉ်ကျေးမှုစုံ ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each C2 term to its accurate Myanmar meaning.",
+      "promptMm": "C2 ဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာအနက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "syncretism",
+          "rightMm": "မတူညီသော ယဉ်ကျေးမှုနှင့် အတွေးအခေါ်များ ပေါင်းစပ်ဖွဲ့စည်းမှု"
+        },
+        {
+          "id": "m2",
+          "leftEn": "idiomatic",
+          "rightMm": "ဘာသာစကား၏ သဘာဝအသုံးအနှုန်းနှင့် ကိုက်ညီသော"
+        },
+        {
+          "id": "m3",
+          "leftEn": "face-saving",
+          "rightMm": "ဂုဏ်သိက္ခာနှင့် မျက်နှာမပျက်စေရန် ထိန်းသိမ်းပြောဆိုခြင်း"
+        },
+        {
+          "id": "m4",
+          "leftEn": "code-switching",
+          "rightMm": "အခြေအနေအလိုက် ဆက်သွယ်ရေးဟန်ကို ပြောင်းလဲအသုံးပြုခြင်း"
+        }
+      ],
+      "feedbackEn": "All four C2 terms accurately matched.",
+      "feedbackMm": "C2 ဝေါဟာရ ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u2-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Audio Pragmatic Diagnosis",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသံဖိုင်မှ ယဉ်ကျေးမှုအချက်ပြ ဖော်ထုတ်ခြင်း",
+      "promptEn": "Listen to the regional director's remark and identify the best mediation response.",
+      "promptMm": "ဒေသဆိုင်ရာဒါရိုက်တာ၏ ပြောကြားချက်ကို နားထောင်ပြီး အသင့်တော်ဆုံး ညှိနှိုင်းတုံ့ပြန်ချက်ကို ရွေးချယ်ပါ။",
+      "audioText": "Our partner said the revised launch date might require some additional reflection. Does that mean we are still on schedule for Friday?",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Yes—in high-context dialogue, 'additional reflection' always means immediate approval.",
+          "textMm": "ဟုတ်ပါတယ် — high-context စကားဝိုင်းမှာ 'additional reflection' က ချက်ချင်းသဘောတူတယ်လို့ အမြဲဆိုလိုပါတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Not necessarily; in a high-context register, that phrasing often signals serious reservations that warrant a private debrief.",
+          "textMm": "မသေချာပါဘူး — high-context လေသံမှာ အဲဒီစကားရပ်က လေးနက်တဲ့ စိုးရိမ်မှုကို အချက်ပြတတ်တာကြောင့် သီးသန့်ဆွေးနွေးသင့်ပါတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Tell them bluntly that their hesitation proves they are uncommitted.",
+          "textMm": "သူတို့ တွန့်ဆုတ်နေတာက တာဝန်မယူချင်လို့ပဲဆိုပြီး တိုက်ရိုက်ပြောလိုက်ပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Ignore the remark and announce Friday's launch publicly right away.",
+          "textMm": "အဲဒီစကားကို လျစ်လျူရှုပြီး သောကြာနေ့ စတင်မယ်လို့ ချက်ချင်းကြေညာလိုက်ပါ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on—recognizing 'additional reflection' as a high-context hesitation prevents a costly launch misstep.",
+      "feedbackMm": "မှန်ကန်ပါသည် — 'additional reflection' သည် high-context တွန့်ဆုတ်မှုအချက်ပြဖြစ်ကြောင်း သိရှိခြင်းက ကြီးမားသော လွဲချော်မှုကို ကာကွယ်ပေးသည်။"
+    },
+    {
+      "id": "c2-u2-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Neutral Contrast & Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၇ — ဘက်မလိုက်နှိုင်းယှဉ်မှုနှင့် ပေါင်းစပ်ခြင်း",
+      "promptEn": "Type the exact words to complete the synthesis statement.",
+      "promptMm": "ပေါင်းစပ်သုံးသပ်ချက်ဝါကျ ပြည့်စုံစေရန် စကားလုံးအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " low-context teams foreground explicit candor, high-context teams rely on ",
+        " to preserve trust; both thrive through pragmatic ",
+        "."
+      ],
+      "correctAnswers": [
+        "Whereas",
+        "pragmatics",
+        "calibration"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...ချိန်တွင် (Whereas) / ဘာသာစကားအသုံးချပညာ / ချိန်ညှိခြင်း",
+      "feedbackEn": "Clean C2 control of contrastive syntax and core terminology.",
+      "feedbackMm": "နှိုင်းယှဉ်သဒ္ဒါနှင့် အဓိက C2 ဝေါဟာရများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u2-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အသံဖိထွက်မှု စစ်ဆေးခြင်း",
+      "promptEn": "Which stress pattern is accurate for these C2 cross-cultural terms?",
+      "promptMm": "ဤ C2 ယဉ်ကျေးမှုစုံ ဝေါဟာရများအတွက် မှန်ကန်သော အသံဖိထွက်ပုံစံမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "'in-ter-LOC-u-tor' (3rd syllable), 'id-i-o-MAT-ic' (4th syllable), and 'SYN-cre-tism' with /ŋk/ ('SING-krə-tiz-əm').",
+          "textMm": "'in-ter-LOC-u-tor' ('LOC' ဖိထွက်)၊ 'id-i-o-MAT-ic' ('MAT' ဖိထွက်) နှင့် 'SYN-cre-tism' (/ŋk/ နှာသံတွဲဖြင့် 'SYN' ဖိထွက်)။"
+        },
+        {
+          "id": "b",
+          "textEn": "'IN-ter-lo-cu-tor' (1st syllable) and 'ID-i-o-ma-tic' (1st syllable).",
+          "textMm": "စကားလုံးနှစ်ခုလုံးတွင် ပထမအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "'syn-CRE-tism' (2nd syllable) with a silent 'c'.",
+          "textMm": "'syn-CRE-tism' တွင် ဒုတိယအသံကို ဖိထွက်ပြီး 'c' အသံကို ဖျောက်ထားသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "'in-ter-lo-cu-TOR' (final syllable) and 'id-i-o-ma-TIC' (final syllable).",
+          "textMm": "စကားလုံးနှစ်ခုလုံးတွင် နောက်ဆုံးအသံကို ဖိထွက်သည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—mastering stress in 'in-ter-LOC-u-tor', 'id-i-o-MAT-ic', and 'SYN-cre-tism' elevates spoken C2 authority.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ဤအသံဖိထွက်ပုံစံများကို ကျွမ်းကျင်ခြင်းက C2 ပြောဆိုမှုအဆင့်အတန်းကို မြှင့်တင်ပေးသည်။"
+    },
+    {
+      "id": "c2-u2-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Capstone Cross-Cultural Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ — အထွတ်အထိပ် ယဉ်ကျေးမှုစုံ ပေါင်းစပ်ဝါကျ",
+      "promptEn": "Order the segments to produce a final C2 synthesis statement.",
+      "promptMm": "နောက်ဆုံး C2 ယဉ်ကျေးမှုစုံ ပေါင်းစပ်ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ယဉ်ကျေးမှုအမွေအနှစ်ကို စွန့်လွှတ်ရန် တောင်းဆိုသည်မဟုတ်ဘဲ စစ်မှန်သော ပေါင်းစပ်ဖွဲ့စည်းမှုသည် နှစ်ဖက်စလုံး၏ ဆက်သွယ်ရေးအမြင်ကို ကြွယ်ဝစေသည်။",
+      "scrambledWords": [
+        "abandoning heritage,",
+        "Far from",
+        "enriches",
+        "demanding",
+        "genuine syncretism",
+        "both sides' communicative range."
+      ],
+      "correctOrder": [
+        "Far from",
+        "demanding",
+        "abandoning heritage,",
+        "genuine syncretism",
+        "enriches",
+        "both sides' communicative range."
+      ],
+      "feedbackEn": "Outstanding—you have completed CEFR C2 Unit 2: Cross-Cultural Synthesis!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါသည် — CEFR C2 Unit 2 (Cross-Cultural Synthesis) ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

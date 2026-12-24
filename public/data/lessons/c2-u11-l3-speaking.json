@@ -1,0 +1,197 @@
+{
+  "lessonId": "c2-u11-l3",
+  "unitId": "c2-u11",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "AI Governance, Algorithmic Accountability & Technological Futures: Speaking & Shadowing",
+  "titleMm": "AI အုပ်ချုပ်မှု၊ အယ်လ်ဂိုရီသမ် တာဝန်ခံမှုနှင့် နည်းပညာအနာဂတ် — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u11-l4",
+  "slides": [
+    {
+      "id": "c2-u11-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking on AI Risk & Accountability",
+      "titleMm": "AI အန္တရာယ်နှင့် တာဝန်ခံမှုအကြောင်း ပြောဆိုခြင်း",
+      "scenarioEn": "Boardrooms and ministries need speakers who avoid both blind tech optimism and blanket panic.",
+      "scenarioMm": "ဘုတ်အဖွဲ့များနှင့် ဝန်ကြီးဌာနများသည် နည်းပညာအပေါ် မျက်စိမှိတ်ယုံကြည်ခြင်းနှင့် အကုန်ပိတ်ပင်လိုစိတ် နှစ်မျိုးလုံးကို ရှောင်ရှားနိုင်သော ပြောဆိုသူများကို လိုအပ်ပါသည်။",
+      "goalEn": "Deliver risk-tiered governance positions at 1.1x speed with precise stress.",
+      "goalMm": "1.1x အမြန်နှုန်းဖြင့် အန္တရာယ်အဆင့်အလိုက် ချိန်ညှိထားသော အုပ်ချုပ်မှုအမြင်များကို ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u11-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Model Governance Statement",
+      "titleMm": "စံပြ AI အုပ်ချုပ်မှု ရပ်တည်ချက်ဝါကျ",
+      "targetPhrase": "To the extent that an algorithm shapes public outcomes, auditability and mitigation remain mandatory.",
+      "syllables": "To the ex-TENT that / an AL-go-rithm shapes PUB-lic OUT-comes / au-di-ta-BIL-i-ty and mi-ti-GA-tion / re-MAIN MAN-da-to-ry.",
+      "mmPhonetic": "တူ သယ် အစ်ဂ်ဇင့် သက် / အန် အယ်လ်ဂိုရီသမ် ရှိပ်စ် ပတ်ဘလစ် အောက်ကမ်းစ် / အော်ဒီတာဘီလတီ အင်န် မီတီဂေးရှင်း / ရီမိန်း မန်ဒေထိုရီ။",
+      "meaningMm": "အယ်လ်ဂိုရီသမ်တစ်ခုက အများပြည်သူဆိုင်ရာ ရလဒ်များကို လွှမ်းမိုးသည့်အတိုင်းအတာအထိ စစ်ဆေးအကဲဖြတ်နိုင်စွမ်းနှင့် အန္တရာယ်လျှော့ချရေးသည် မဖြစ်မနေ လိုအပ်သည်။",
+      "usageTipMm": "'OUT-comes' နောက်တွင် ခေတ္တရပ်ပြီး 'au-di-ta-BIL-i-ty' နှင့် 'mi-ti-GA-tion' တို့ကို ပြတ်သားစွာ ရွတ်ဆိုပါ။"
+    },
+    {
+      "id": "c2-u11-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Rebutting Hype",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — အလွန်အကျွံယူဆချက်ကို ချေပခြင်း",
+      "promptEn": "Shadow at 1.1x speed with clean contrast between 'removing' and 'automating'.",
+      "promptMm": "1.1x အမြန်နှုန်းဖြင့် 'removing' နှင့် 'automating' ကို နှိုင်းယှဉ်အလေးထားလိုက်ဆိုပါ။",
+      "targetText": "Far from removing human bias, opaque models frequently automate it while obscuring accountability.",
+      "mmPhonetic": "ဖား ဖရွမ် ရီမူးဗင်း ဟျူးမန်း ဘိုင်ယပ်စ် / အိုပိတ် မော်ဒယ်လ်စ် ဖရီကွန့်လီ အော်တိုမိတ် အစ် ဝိုင်လ် အော့ဘ်စကျူးရင်း အကောင့်တာဘီလတီ။",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u11-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Rapid Disruption",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — အလျင်အမြန်အပြောင်းအလဲ",
+      "promptEn": "Maintain crisp inversion rhythm at 1.1x speed.",
+      "promptMm": "1.1x အမြန်နှုန်းဖြင့် 'No sooner had' ဝါကျစည်းချက်ကို ထိန်းပြီး လိုက်ဆိုပါ။",
+      "targetText": "No sooner had the system scaled than researchers flagged systemic externalities across online markets.",
+      "mmPhonetic": "နိုး ဆူးနား ဟက် သယ် စစ်စတမ် စကေးလ် သန် ရီဆာချာစ် ဖလက် စစ်စတမ်မစ် အစ်ဂ်စတာနဲလတီစ် အခရော့စ် အွန်လိုင်း မားကက်စ်။",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u11-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Challenging Black-Box Procurement",
+      "titleMm": "ဇာတ်ရုပ်သရုပ်ဆောင် ၁ — နားလည်ရခက်သော စနစ်ဝယ်ယူမှုကို မေးခွန်းထုတ်ခြင်း",
+      "partnerName": "U Htet Paing",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Our vendor guarantees 95 percent accuracy, so why insist on independent auditing before rollout?",
+      "partnerLineMm": "ရောင်းချတဲ့ကုမ္ပဏီက ၉၅ ရာခိုင်နှုန်း တိကျမှုကို အာမခံထားတာပဲ၊ မဖြန့်ချိခင် လွတ်လပ်တဲ့စစ်ဆေးမှုကို ဘာလို့ အတင်းတောင်းဆိုနေတာလဲ။",
+      "userPromptEn": "Respond firmly using 'opacity', 'auditability', and 'accountability'.",
+      "userPromptMm": "'opacity'၊ 'auditability' နှင့် 'accountability' တို့ကို သုံးပြီး တည်ငြိမ်ပြတ်သားစွာ ပြန်လည်ဖြေကြားပါ။",
+      "expectedKeywords": [
+        "opacity",
+        "auditability",
+        "accountability"
+      ]
+    },
+    {
+      "id": "c2-u11-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Defending Proportionate Rules",
+      "titleMm": "ဇာတ်ရုပ်သရုပ်ဆောင် ၂ — အချိုးကျစည်းမျဉ်းကို ကာကွယ်ပြောဆိုခြင်း",
+      "partnerName": "Daw Thandar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Wouldn't a blanket ban on automated decision tools be safer than complex tiered rules?",
+      "partnerLineMm": "ရှုပ်ထွေးတဲ့ အဆင့်လိုက်စည်းမျဉ်းတွေထက် အလိုအလျောက်ဆုံးဖြတ်ချက်ချကိရိယာအားလုံးကို လုံးဝပိတ်ပင်လိုက်တာက ပိုမလုံခြုံဘူးလား။",
+      "userPromptEn": "Argue for risk-tiered governance using 'To the extent that' and 'mitigation'.",
+      "userPromptMm": "'To the extent that' နှင့် 'mitigation' တို့ကို သုံးပြီး အန္တရာယ်အဆင့်အလိုက် ထိန်းကျောင်းမှုက ပိုမိုသင့်တော်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "To the extent that",
+        "mitigation",
+        "risk"
+      ]
+    },
+    {
+      "id": "c2-u11-l3-s7",
+      "type": "mcq",
+      "titleEn": "Register Check: Policy Tone",
+      "titleMm": "အပြောအဆို အဆင့်အတန်း စစ်ဆေးချက်",
+      "promptEn": "Which reply best models calm, evidence-driven AI governance?",
+      "promptMm": "တည်ငြိမ်ပြီး အထောက်အထားအခြေပြု AI အုပ်ချုပ်မှု အမြင်ကို အကောင်းဆုံးဖော်ပြသည့် အဖြေကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "text": "To the extent that models affect eligibility, independent audits and human override are prudent safeguards."
+        },
+        {
+          "id": "b",
+          "text": "We should ban every algorithm forever because software always fails."
+        },
+        {
+          "id": "c",
+          "text": "Vendor marketing slides are more than enough safety proof."
+        },
+        {
+          "id": "d",
+          "text": "Citizens should simply trust the black box without asking why."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Balanced, precise, and defensible.",
+      "feedbackMm": "မျှတ၊ တိကျပြီး ခုခံကာကွယ်နိုင်စွမ်းရှိသော အဖြေဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match AI Governance Terms",
+      "titleMm": "AI အုပ်ချုပ်မှုဝေါဟာရများကို တွဲစပ်ပါ",
+      "promptEn": "Pair each English term with its Burmese equivalent.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "accountability",
+          "rightMm": "တာဝန်ခံမှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "opacity",
+          "rightMm": "ပွင့်လင်းမြင်သာမှုမရှိခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "alignment",
+          "rightMm": "လူ့တန်ဖိုးနှင့် လိုက်လျောညီထွေဖြစ်မှု"
+        },
+        {
+          "id": "p4",
+          "leftEn": "mitigation",
+          "rightMm": "လျှော့ချတားဆီးရေးဆောင်ရွက်ချက်"
+        }
+      ],
+      "feedbackEn": "Clean sweep.",
+      "feedbackMm": "၄ ခုလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l3-s9",
+      "type": "word_order",
+      "titleEn": "Assemble a Proportionate Rule",
+      "titleMm": "အချိုးကျစည်းမျဉ်းဝါကျ ပြန်စီပါ",
+      "promptEn": "Arrange the segments into a clear governance rule.",
+      "promptMm": "ရှင်းလင်းသော အုပ်ချုပ်မှုစည်းမျဉ်းဝါကျ ဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကိရိယာတစ်ခုက ချေးငွေအရည်အချင်းကို ဆုံးဖြတ်သည့်အတိုင်းအတာအထိ ပွင့်လင်းစွာ ရှင်းပြချက်များ လိုအပ်သည်။",
+      "scrambledWords": [
+        "it decides credit,",
+        "To the extent that",
+        "are required.",
+        "clear explanations"
+      ],
+      "correctOrder": [
+        "To the extent that",
+        "it decides credit,",
+        "clear explanations",
+        "are required."
+      ],
+      "feedbackEn": "Tight proportionate phrasing.",
+      "feedbackMm": "တိကျကောင်းမွန်သော အချိုးကျအသုံးအနှုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "human override",
+          "mm": "လူသားက ပြန်လည်ပြင်ဆင်နိုင်ခွင့်"
+        },
+        {
+          "en": "obscuring accountability",
+          "mm": "တာဝန်ခံမှုကို ဖုံးကွယ်မှုန်ဝါးစေခြင်း"
+        },
+        {
+          "en": "risk-tiered governance",
+          "mm": "အန္တရာယ်အဆင့်အလိုက် ခွဲခြားထိန်းကျောင်းမှု"
+        }
+      ],
+      "closingNoteEn": "Next, read Dr. Zin Mar's essay on regulating high-stakes automation.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် ဒေါက်တာဇင်မာ၏ အလိုအလျောက်စနစ်များ ထိန်းကျောင်းရေးဆောင်းပါးကို ဖတ်ရှုရပါမည်။"
+    }
+  ]
+}

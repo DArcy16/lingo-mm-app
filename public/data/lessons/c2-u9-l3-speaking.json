@@ -1,0 +1,199 @@
+{
+  "lessonId": "c2-u9-l3",
+  "unitId": "c2-u9",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Constitutional Design, Jurisprudence & Comparative Law: Speaking & Shadowing",
+  "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ရေးဆွဲခြင်း၊ ဥပဒေသဘောတရားနှင့် နှိုင်းယှဉ်ဥပဒေပညာ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u9-l4",
+  "slides": [
+    {
+      "id": "c2-u9-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking Before a Bench or Panel",
+      "titleMm": "တရားရုံးနှင့် ပြန်လည်သုံးသပ်ရေးအဖွဲ့ရှေ့တွင် ပြောဆိုခြင်း",
+      "scenarioEn": "When addressing appellate judges or legal committees, measured cadence and explicit scoping signal authority far better than volume.",
+      "scenarioMm": "အယူခံတရားသူကြီးများ သို့မဟုတ် ဥပဒေကော်မတီရှေ့တွင် ပြောဆိုရာတွင် အသံကျယ်ခြင်းထက် တည်ငြိမ်သောလေယူလေသိမ်းနှင့် တိကျသော ဥပဒေဘောင်သတ်မှတ်ချက်များက ပိုမိုဩဇာညောင်းစေပါသည်။",
+      "goalEn": "Deliver balanced legal submissions at 1.1x cadence with clear stress on scoping phrases.",
+      "goalMm": "ကန့်သတ်စကားစုများပေါ်တွင် အလေးထား၍ 1.1x အရှိန်ဖြင့် ချိန်ညှိထားသော ဥပဒေဆိုင်ရာ တင်ပြချက်များကို ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u9-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Model Submission Sentence",
+      "titleMm": "စံပြ ဥပဒေတင်ပြချက် ဝါကျ",
+      "targetPhrase": "By virtue of established precedent, emergency authority remains valid only insofar as it stays subject to proportionality review.",
+      "syllables": "By VIR-tue of es-TAB-lished PRE-ce-dent / e-MER-gen-cy au-THOR-i-ty / re-MAINS VAL-id / ON-ly in-so-FAR as / it stays SUB-ject to / pro-por-tio-NAL-i-ty re-VIEW.",
+      "mmPhonetic": "ဘိုင် ဗားကျူး အော့ဖ် အစ်စတက်ဘလစ်ရှ် ပရက်ဆီဒင့် / အီမာဂျင်စီ အော်သောရတီ / ရီမိန်းစ် ဗဲလစ် / အုန်းလီး အင်န်ဆိုဖား အက်စ် / အစ် စတေးစ် ဆပ်ဘဂျက် တူ / ပရိုပေါ်ရှင်နဲလတီ ရီဗျူး။",
+      "meaningMm": "တည်ထောင်ပြီး စီရင်ထုံးအရ အရေးပေါ်အာဏာသည် အချိုးကျမျှတမှု ပြန်လည်စစ်ဆေးခြင်းအောက်တွင် ရှိနေသမျှကာလပတ်လုံးသာ တရားဝင်သည်။",
+      "usageTipMm": "'PRE-ce-dent' နှင့် 'in-so-FAR' တို့ပြီးနောက် ခေတ္တရပ်ပြီး 'SUB-ject to pro-por-tio-NAL-i-ty re-VIEW' ကို တည်ငြိမ်ပြတ်သားစွာ ပိတ်ပါ။"
+    },
+    {
+      "id": "c2-u9-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Narrowing Judicial Scope",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — တရားစီရင်ရေးအတိုင်းအတာကို ကန့်သတ်ခြင်း",
+      "promptEn": "Shadow the sentence at 1.1x speed, emphasizing the contrast between 'adjudicate' and 'legislate'.",
+      "promptMm": "1.1x အမြန်နှုန်းဖြင့် လိုက်ဆိုပြီး 'adjudicate' နှင့် 'legislate' တို့၏ ခြားနားချက်ကို အလေးထားရွတ်ပါ။",
+      "targetText": "Our courts exist to adjudicate statutory boundaries, not to legislate in the guise of interpretation.",
+      "mmPhonetic": "အာဝါ ကော့စ် အစ်ဂ်ဇစ်စ် တူ အဂျူးဒီကိတ် စတက်ချူတိုရီ ဘောင်းဒရီစ် / နော့တ် တူ လက်ဂျစ်စလိတ် အင်န် သယ် ဂိုက်စ် အော့ဖ် အင်တာပရီတေးရှင်း။",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u9-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Subordinating Executive Action",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — အုပ်ချုပ်ရေးလုပ်ဆောင်ချက်ကို ဥပဒေအောက်ထားရှိခြင်း",
+      "promptEn": "Match the crisp pauses around 'subject to' at 1.1x pace.",
+      "promptMm": "1.1x အမြန်နှုန်းဖြင့် 'subject to' ဝန်းကျင်ရှိ ခေတ္တရပ်သံများကို တိကျစွာ လိုက်ဆိုပါ။",
+      "targetText": "No sovereign claim places executive agencies beyond scrutiny, because delegated power is always subject to constitutional limits.",
+      "mmPhonetic": "နိုး ဆော့ဗရင် ကလိမ်း ပလေ့စ်စ် အစ်ဂ်ဇက်ကျူတစ် အေဂျင်စီစ် ဘီယွန်း စကရူတီနီ / ဘီကော့စ် ဒယ်လီဂိတ်တက် ပါဝါ အစ်စ် အောလ်ဝေ့စ် ဆပ်ဘဂျက် တူ ကွန်စတီကျူးရှင်နယ် လစ်မစ်စ်။",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u9-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Addressing Statutory Overreach",
+      "titleMm": "ဇာတ်ရုပ်သရုပ်ဆောင် ၁ — ဥပဒေလုပ်ပိုင်ခွင့် ကျော်လွန်မှုကို တုံ့ပြန်ခြင်း",
+      "partnerName": "Daw Ei Mon",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "If the ministry insists the rule was urgent, why should the court interfere at all?",
+      "partnerLineMm": "ဝန်ကြီးဌာနက ဒီစည်းမျဉ်းဟာ အရေးတကြီးလိုအပ်လို့ ထုတ်ပြန်ရတာလို့ အခိုင်အမာပြောရင် တရားရုံးက ဘာလို့ ဝင်စွက်ဖက်သင့်တာလဲ။",
+      "userPromptEn": "Respond firmly using 'subject to', 'statutory', and 'proportionality'.",
+      "userPromptMm": "'subject to'၊ 'statutory' နှင့် 'proportionality' တို့ကို သုံးပြီး တည်ငြိမ်ပြတ်သားစွာ ပြန်လည်ဖြေကြားပါ။",
+      "expectedKeywords": [
+        "subject to",
+        "statutory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "c2-u9-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Invoking Comparative Precedent",
+      "titleMm": "ဇာတ်ရုပ်သရုပ်ဆောင် ၂ — နှိုင်းယှဉ်စီရင်ထုံးကို ကိုးကားခြင်း",
+      "partnerName": "U Kyaw Zin",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Why cite foreign constitutional precedent when domestic courts have their own traditions?",
+      "partnerLineMm": "ပြည်တွင်းတရားရုံးတွေမှာ ကိုယ်ပိုင်အစဉ်အလာရှိနေရဲ့သားနဲ့ နိုင်ငံခြား ဖွဲ့စည်းပုံအခြေခံဥပဒေ စီရင်ထုံးတွေကို ဘာလို့ ကိုးကားနေတာလဲ။",
+      "userPromptEn": "Explain that comparative jurisprudence is persuasive rather than binding, using 'insofar as' and 'precedent'.",
+      "userPromptMm": "'insofar as' နှင့် 'precedent' တို့ကို သုံးပြီး နှိုင်းယှဉ်ဥပဒေစီရင်ထုံးများသည် အတင်းအကျပ်လိုက်နာရမည့်အရာမဟုတ်ဘဲ အကြံပြုလမ်းညွှန်သဘောသာ ဖြစ်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "insofar as",
+        "precedent",
+        "persuasive"
+      ]
+    },
+    {
+      "id": "c2-u9-l3-s7",
+      "type": "mcq",
+      "titleEn": "Register Check: Judicial Diplomacy",
+      "titleMm": "အပြောအဆို အဆင့်အတန်း စစ်ဆေးချက်",
+      "promptEn": "Which phrasing sounds most authoritative and respectful when challenging a lower court's ruling?",
+      "promptMm": "အောက်ခြေတရားရုံး၏ ဆုံးဖြတ်ချက်ကို ထောက်ပြကန့်ကွက်ရာတွင် မည်သည့်အသုံးအနှုန်းက အလေးစားဆုံးနှင့် အဩဇာညောင်းဆုံး ဖြစ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "With respect, the panel's reading departs from settled precedent insofar as it omits the proportionality step."
+        },
+        {
+          "id": "b",
+          "text": "The lower court clearly got the whole rule completely wrong and ignored basic logic."
+        },
+        {
+          "id": "c",
+          "text": "We think maybe the earlier judges forgot how statutes actually work."
+        },
+        {
+          "id": "d",
+          "text": "That verdict makes no sense and should be thrown out immediately."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact. 'With respect' paired with 'insofar as' delivers surgical criticism without breaching courtroom decorum.",
+      "feedbackMm": "အလွန်မှန်ပါတယ်။ 'With respect' နှင့် 'insofar as' ကို တွဲသုံးခြင်းဖြင့် တရားရုံးယဉ်ကျေးမှုကို မထိခိုက်စေဘဲ အတိအကျ ထောက်ပြနိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u9-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Legal Concepts to Burmese Equivalents",
+      "titleMm": "ဥပဒေသဘောတရားများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ",
+      "promptEn": "Pair each English legal term with its precise Myanmar equivalent.",
+      "promptMm": "အင်္ဂလိပ်ဥပဒေဝေါဟာရတစ်ခုချင်းစီကို တိကျသော မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "jurisprudence",
+          "rightMm": "ဥပဒေသဘောတရား"
+        },
+        {
+          "id": "p2",
+          "leftEn": "precedent",
+          "rightMm": "စီရင်ထုံး"
+        },
+        {
+          "id": "p3",
+          "leftEn": "sovereignty",
+          "rightMm": "အချုပ်အခြာအာဏာ"
+        },
+        {
+          "id": "p4",
+          "leftEn": "adjudicate",
+          "rightMm": "တရားစီရင်ဆုံးဖြတ်သည်"
+        }
+      ],
+      "feedbackEn": "All four core jurisprudence terms matched cleanly.",
+      "feedbackMm": "အဓိက ဥပဒေသဘောတရား ၄ ခုလုံးကို အတိအကျ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build an Oral Argument Turn",
+      "titleMm": "နှုတ်ပြော ဥပဒေတင်ပြချက်ကို ပြန်စီပါ",
+      "promptEn": "Arrange the words into a measured appellate opening.",
+      "promptMm": "တည်ငြိမ်သော အယူခံအဖွင့်ဝါကျ ဖြစ်လာစေရန် စကားစုများကို စီပါ။",
+      "meaningMm": "တရားရုံးအနေဖြင့် အောက်ခြေခုံရုံး၏ ဥပဒေအဓိပ္ပာယ်ဖွင့်ဆိုချက်သည် ၎င်း၏ လုပ်ပိုင်ခွင့်ဘောင်အတွင်း ရှိမရှိ စစ်ဆေးသင့်ပါသည်။",
+      "scrambledWords": [
+        "the panel's reading",
+        "statutory bounds.",
+        "stayed within",
+        "should examine whether",
+        "The Court"
+      ],
+      "correctOrder": [
+        "The Court",
+        "should examine whether",
+        "the panel's reading",
+        "stayed within",
+        "statutory bounds."
+      ],
+      "feedbackEn": "Crisp appellate phrasing.",
+      "feedbackMm": "ပြတ်သားကောင်းမွန်သော အယူခံတင်ပြချက် ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "With respect, ...",
+          "mm": "လေးစားစွာ တင်ပြအပ်ပါသည် (ယဉ်ကျေးသော ကန့်ကွက်အဖွင့်)"
+        },
+        {
+          "en": "persuasive rather than binding",
+          "mm": "အတင်းအကျပ်မဟုတ်ဘဲ အကြံပြုဆွဲဆောင်သဘောသာ"
+        },
+        {
+          "en": "adjudicate vs. legislate",
+          "mm": "တရားစီရင်ခြင်း နှင့် ဥပဒေပြုခြင်း ခြားနားချက်"
+        }
+      ],
+      "closingNoteEn": "Next, read an analytical essay on constitutional architecture and tap any underlined term for its Burmese definition.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် ဖွဲ့စည်းပုံအခြေခံဥပဒေဆိုင်ရာ ဆောင်းပါးတစ်ပုဒ်ကို ဖတ်ရှုပြီး မျဉ်းသားထားသော ဝေါဟာရများကို နှိပ်၍ အဓိပ္ပာယ်ကြည့်ရှုနိုင်ပါသည်။"
+    }
+  ]
+}

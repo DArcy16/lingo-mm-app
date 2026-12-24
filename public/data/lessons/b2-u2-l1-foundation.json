@@ -1,0 +1,223 @@
+{
+  "lessonId": "b2-u2-l1",
+  "unitId": "b2-u2",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Evaluating Sources & Distancing Language",
+  "titleMm": "သတင်းရင်းမြစ်စိစစ်ခြင်းနှင့် အတည်မပြုရသေးသောအချက်များ ဖော်ပြပုံ",
+  "xpReward": 20,
+  "nextLessonId": "b2-u2-l2",
+  "slides": [
+    {
+      "id": "b2-u2-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to Digital Media & Fact-Checking",
+      "titleMm": "ဒစ်ဂျစ်တယ်မီဒီယာနှင့် အချက်အလက်စိစစ်ခြင်း သင်ခန်းစာမှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "A dramatic post goes viral in your feed, and colleagues ask whether it is true. At B2 level, you need precise vocabulary to evaluate sources and distancing grammar to report unverified claims safely.",
+      "scenarioMm": "သင့်ဖုန်းထဲမှာ လူပြောများနေတဲ့ ပို့စ်တစ်ခု ပျံ့နှံ့လာပြီး လုပ်ဖော်ကိုင်ဖက်တွေက အမှန်ဟုတ်မဟုတ် မေးလာပါတယ်။ B2 အဆင့်မှာ သတင်းရင်းမြစ်ကို စိစစ်နိုင်တဲ့ တိကျတဲ့ဝေါဟာရတွေနဲ့ အတည်မပြုရသေးတဲ့အချက်တွေကို သတိထားဖော်ပြတဲ့ သဒ္ဒါပုံစံတွေကို ကျွမ်းကျင်ဖို့ လိုအပ်ပါတယ်။",
+      "goalEn": "Master 6 core media-literacy terms and passive reporting structures (It is claimed that… / is reported to have…) to separate verified facts from rumors.",
+      "goalMm": "အဓိက မီဒီယာဝေါဟာရ (၆) လုံးနှင့် အတည်မပြုရသေးသော သတင်းများကို ခွဲခြားဖော်ပြသည့် Passive Reporting သဒ္ဒါပုံစံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "corroborate",
+        "misinformation",
+        "bias",
+        "viral",
+        "fabricate",
+        "scrutinize"
+      ]
+    },
+    {
+      "id": "b2-u2-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Fact-Checking Terms",
+      "titleMm": "အချက်အလက်စိစစ်ရာတွင် မရှိမဖြစ် ဝေါဟာရ (၆) လုံး",
+      "cards": [
+        {
+          "id": "b2-u2-v1",
+          "word": "corroborate",
+          "partOfSpeech": "verb",
+          "phonetic": "/kəˈrɒb.ə.reɪt/",
+          "mm": "အခြားအထောက်အထားဖြင့် ထပ်မံအတည်ပြုသည်",
+          "exampleEn": "Two independent witnesses corroborated the journalist's report.",
+          "exampleMm": "သီးခြားမျက်မြင်သက်သေ နှစ်ဦးက သတင်းထောက်၏ အစီရင်ခံစာကို ထပ်မံအတည်ပြုပေးခဲ့သည်။"
+        },
+        {
+          "id": "b2-u2-v2",
+          "word": "misinformation",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˌmɪs.ɪn.fəˈmeɪ.ʃən/",
+          "mm": "မှားယွင်းသော သတင်းအချက်အလက်",
+          "exampleEn": "During emergencies, misinformation often spreads faster than official updates.",
+          "exampleMm": "အရေးပေါ်အခြေအနေများတွင် မှားယွင်းသောသတင်းများသည် တရားဝင်ထုတ်ပြန်ချက်များထက် ပိုမြန်စွာ ပျံ့နှံ့တတ်သည်။"
+        },
+        {
+          "id": "b2-u2-v3",
+          "word": "bias",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbaɪ.əs/",
+          "mm": "ဘက်လိုက်မှု၊ ကြိုတင်အစွဲအလမ်း",
+          "exampleEn": "Check whether the article shows clear political or commercial bias.",
+          "exampleMm": "ဆောင်းပါးတွင် နိုင်ငံရေး သို့မဟုတ် စီးပွားရေးဆိုင်ရာ ဘက်လိုက်မှု ရှိမရှိ စစ်ဆေးပါ။"
+        },
+        {
+          "id": "b2-u2-v4",
+          "word": "viral",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈvaɪə.rəl/",
+          "mm": "အွန်လိုင်းတွင် အလျင်အမြန် ပျံ့နှံ့သွားသော",
+          "exampleEn": "Just because a video goes viral does not mean its caption is accurate.",
+          "exampleMm": "ဗီဒီယိုတစ်ခု အလျင်အမြန် ပျံ့နှံ့သွားရုံမျှဖြင့် ၎င်း၏စာသားမှာ မှန်ကန်သည်ဟု မဆိုလိုပါ။"
+        },
+        {
+          "id": "b2-u2-v5",
+          "word": "fabricate",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈfæb.rɪ.keɪt/",
+          "mm": "လုပ်ကြံဖန်တီးသည်",
+          "exampleEn": "The anonymous account fabricated a screenshot to look like a bank notice.",
+          "exampleMm": "အမည်မသိအကောင့်တစ်ခုသည် ဘဏ်ထုတ်ပြန်ချက်ပုံစံတူ ဖန်သားပြင်ဓာတ်ပုံကို လုပ်ကြံဖန်တီးခဲ့သည်။"
+        },
+        {
+          "id": "b2-u2-v6",
+          "word": "scrutinize",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈskruː.tɪ.naɪz/",
+          "mm": "အသေးစိတ် စေ့စေ့စပ်စပ် စစ်ဆေးသည်",
+          "exampleEn": "Editors scrutinize every statistic before publishing an investigative piece.",
+          "exampleMm": "အယ်ဒီတာများသည် စုံစမ်းဖော်ထုတ်ရေးဆောင်းပါး မထုတ်ဝေမီ ကိန်းဂဏန်းတိုင်းကို အသေးစိတ် စစ်ဆေးကြသည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Distancing & Passive Reporting Structures",
+      "titleMm": "အတည်မပြုရသေးသော သတင်းများကို သတိထားဖော်ပြခြင်း (Distancing Grammar)",
+      "ruleTitleEn": "Separating Claims from Confirmed Facts",
+      "ruleTitleMm": "အတည်ပြုပြီးသားအချက်နှင့် ပြောဆိုချက်သက်သက်ကို ခွဲခြားဖော်ပြခြင်း",
+      "explanationEn": "In B2 journalism, analysis, and workplace updates, you avoid stating unverified rumors as facts. Use impersonal 'It is + V3 + that…', personal 'Subject + is/are + V3 + to + V1 / to have + V3', or distancing adverbs like 'allegedly' and 'reportedly'.",
+      "explanationMm": "B2 အဆင့် သတင်းရေးသားမှုနှင့် လုပ်ငန်းခွင်သုံးသပ်ချက်များတွင် အတည်မပြုရသေးသော ကောလာဟလများကို အမှန်တရားသဖွယ် တိုက်ရိုက်မရေးရပါ။ 'It is claimed that…'၊ 'Subject + is reported to have + V3' သို့မဟုတ် 'allegedly / reportedly' တို့ဖြင့် မိမိဘက်က အတည်မပြုသေးကြောင်း ခွာ၍ဖော်ပြနိုင်ပါသည်။",
+      "formula": "It is alleged / claimed / believed that + clause  |  Subject + is/are reported / said + to V1 (present) / to have V3 (past)",
+      "examples": [
+        {
+          "en": "It is claimed that the outage affected over 50,000 users.",
+          "mm": "မီးပြတ်တောက်မှုကြောင့် အသုံးပြုသူ ၅၀,၀၀၀ ကျော် ထိခိုက်ခဲ့သည်ဟု ပြောဆိုကြသည်။"
+        },
+        {
+          "en": "The viral clip is reported to have been filmed three years ago.",
+          "mm": "ပျံ့နှံ့နေသော ဗီဒီယိုသည် လွန်ခဲ့သော သုံးနှစ်က ရိုက်ကူးခဲ့ခြင်းဖြစ်ကြောင်း သတင်းထွက်ပေါ်နေသည်။"
+        },
+        {
+          "en": "The account allegedly used AI tools to fabricate the audio.",
+          "mm": "အဆိုပါအကောင့်သည် အသံဖိုင်ကို လုပ်ကြံဖန်တီးရန် AI ကိရိယာများ အသုံးပြုခဲ့သည်ဟု စွပ်စွဲခံရသည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Right Fact-Checking Verb",
+      "titleMm": "မှန်ကန်သော အချက်အလက်စိစစ်ရေး ကြိယာကို ရွေးပါ",
+      "promptEn": "Which verb means 'to confirm or give support to a statement using independent evidence'?",
+      "promptMm": "'သီးခြားအထောက်အထားဖြင့် ပြောဆိုချက်တစ်ခုကို ထပ်မံအတည်ပြုပေးသည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "fabricate",
+          "textMm": "လုပ်ကြံဖန်တီးသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "corroborate",
+          "textMm": "ထပ်မံအတည်ပြုသည်"
+        },
+        {
+          "id": "c",
+          "textEn": "sensationalize",
+          "textMm": "ချဲ့ကားဖော်ပြသည်"
+        },
+        {
+          "id": "d",
+          "textEn": "speculate",
+          "textMm": "ခန့်မှန်းပြောဆိုသည်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'Corroborate' means to back up a claim with additional independent evidence.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'corroborate' ဆိုတာ အခြားသီးခြားအထောက်အထားတစ်ခုနဲ့ ထပ်မံအတည်ပြုပေးတာကို ဆိုလိုပါတယ်။",
+      "srsSeed": {
+        "word": "corroborate",
+        "mm": "အခြားအထောက်အထားဖြင့် ထပ်မံအတည်ပြုသည်",
+        "exampleEn": "Two independent witnesses corroborated the journalist's report."
+      }
+    },
+    {
+      "id": "b2-u2-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Passive Reporting Structure",
+      "titleMm": "Passive Reporting ဝါကျကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type the two missing words to report a past unverified event safely.",
+      "promptMm": "အတိတ်ကဖြစ်ခဲ့သည်ဟု သတင်းထွက်နေသော အချက်ကို ဖော်ပြရန် လိုအပ်သော စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "The leaked document is reported ",
+        " ",
+        " altered before it was posted online."
+      ],
+      "correctAnswers": [
+        "to",
+        "have been"
+      ],
+      "hintMm": "အတိတ်က ပြုလုပ်ခံခဲ့ရကြောင်း Passive perfect infinitive (to + have been + V3) ကို သုံးပါ။",
+      "feedbackEn": "Great job! 'is reported to have been altered' distances the writer from an unverified past passive action.",
+      "feedbackMm": "တော်ပါတယ်! 'is reported to have been altered' ဆိုတာ အတိတ်က ပြင်ဆင်ခံခဲ့ရတယ်လို့ သတင်းထွက်နေကြောင်း သတိထားဖော်ပြတဲ့ B2 ပုံစံပါ။"
+    },
+    {
+      "id": "b2-u2-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an Impersonal Distancing Sentence",
+      "titleMm": "အတည်မပြုရသေးသော သတင်းဖော်ပြပုံ ဝါကျတည်ဆောက်ပါ",
+      "promptEn": "Arrange the chunks into a clear B2 journalistic sentence.",
+      "promptMm": "စကားစုများကို မှန်ကန်သော B2 သတင်းရေးသားပုံ ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "အဆိုပါ အမည်မသိအကောင့်သည် ဓာတ်ပုံကို လုပ်ကြံဖန်တီးခဲ့သည်ဟု ကျယ်ကျယ်ပြန့်ပြန့် ယုံကြည်ကြသည်။",
+      "scrambledWords": [
+        "fabricated",
+        "It is widely",
+        "believed that",
+        "the photo.",
+        "the anonymous account"
+      ],
+      "correctOrder": [
+        "It is widely",
+        "believed that",
+        "the anonymous account",
+        "fabricated",
+        "the photo."
+      ],
+      "feedbackEn": "Clean structure! 'It is widely believed that…' signals public perception without presenting it as proven fact.",
+      "feedbackMm": "ဝါကျဖွဲ့စည်းပုံ သပ်ရပ်ပါတယ်။ 'It is widely believed that…' ကိုသုံးခြင်းဖြင့် အများက ယုံကြည်ကြသော်လည်း အတည်မပြုရသေးကြောင်း ပြသနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "corroborate / scrutinize",
+          "mm": "အထောက်အထားဖြင့် ထပ်မံအတည်ပြုသည် / အသေးစိတ်စစ်ဆေးသည်"
+        },
+        {
+          "en": "It is claimed / alleged that…",
+          "mm": "…ဟု ပြောဆို/စွပ်စွဲကြသည် (အတည်မပြုရသေး)"
+        },
+        {
+          "en": "Subject + is reported to have + V3",
+          "mm": "…ဖြစ်ခဲ့သည်ဟု သတင်းထွက်ပေါ်နေသည် (အတိတ်ဖြစ်ရပ်)"
+        }
+      ],
+      "closingNoteEn": "Next up: listen to a live newsroom fact-checking team verify a viral video before publication.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ သတင်းခန်း အချက်အလက်စိစစ်ရေးအဖွဲ့က ပျံ့နှံ့နေတဲ့ ဗီဒီယိုတစ်ခုကို ဘယ်လိုစစ်ဆေးလဲ နားထောင်ကြပါမယ်။"
+    }
+  ]
+}

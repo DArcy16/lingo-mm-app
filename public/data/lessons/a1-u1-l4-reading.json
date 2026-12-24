@@ -1,0 +1,183 @@
+{
+  "lessonId": "a1-u1-l4",
+  "unitId": "a1-u1",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Greetings & Introductions: Reading Comprehension",
+  "titleMm": "နှုတ်ဆက်ခြင်းနှင့် မိတ်ဆက်ခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u1-l5",
+  "slides": [
+    {
+      "id": "a1-u1-l4-s1",
+      "type": "intro",
+      "titleEn": "A Friendly Group Chat",
+      "titleMm": "သူငယ်ချင်းအသစ်များ Group Chat",
+      "scenarioEn": "Read a short welcome chat from your new English study group.",
+      "scenarioMm": "အင်္ဂလိပ်စာ လေ့လာရေးအဖွဲ့အသစ်က ကြိုဆိုတဲ့ chat မက်ဆေ့ချ်လေးကို ဖတ်ကြည့်ပါ။",
+      "goalEn": "Tap highlighted words for Burmese definitions and check key facts.",
+      "goalMm": "အရောင်ခြယ်ထားသော စကားလုံးများကို နှိပ်ကြည့်ပြီး အချက်အလက်များကို နားလည်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u1-l4-s2",
+      "type": "reading_passage",
+      "format": "chat",
+      "titleEn": "Study Group Welcome Chat",
+      "senderOrAuthor": "A1 Study Group",
+      "imageUrl": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1200&q=80",
+      "paragraphs": [
+        {
+          "en": "Good afternoon everyone! Welcome to our English study group. My name is Nandar and I am a teacher from Mandalay.",
+          "mm": "အားလုံးပဲ မင်္ဂလာနေ့လယ်ခင်းပါ။ ကျွန်မတို့ရဲ့ အင်္ဂလိပ်စာလေ့လာရေးအဖွဲ့ကနေ ကြိုဆိုပါတယ်။ ကျွန်မနာမည်က နန္ဒာပါ၊ မန္တလေးက ဆရာမတစ်ဦးပါ။"
+        },
+        {
+          "en": "Hello Teacher Nandar! I am Min Khant. I am a student from Bago. Nice to meet everyone!",
+          "mm": "မင်္ဂလာပါ ဆရာမနန္ဒာ။ ကျွန်တော်က မင်းခန့်ပါ။ ပဲခူးက ကျောင်းသားတစ်ယောက်ပါ။ အားလုံးနဲ့ တွေ့ရတာ ဝမ်းသာပါတယ်။"
+        },
+        {
+          "en": "Hi Min Khant! Please feel free to ask any question. See you tomorrow at 7 p.m.!",
+          "mm": "ဟိုင်း မင်းခန့်။ မေးခွန်းရှိရင် လွတ်လွတ်လပ်လပ် မေးနိုင်ပါတယ်။ မနက်ဖြန် ည ၇ နာရီမှာ တွေ့မယ်နော်။"
+        }
+      ],
+      "glossary": [
+        {
+          "word": "Welcome",
+          "partOfSpeech": "interjection",
+          "mm": "ကြိုဆိုပါတယ်",
+          "phonetic": "/ˈwel.kəm/"
+        },
+        {
+          "word": "teacher",
+          "partOfSpeech": "noun",
+          "mm": "ဆရာ / ဆရာမ",
+          "phonetic": "/ˈtiː.tʃər/"
+        },
+        {
+          "word": "student",
+          "partOfSpeech": "noun",
+          "mm": "ကျောင်းသား / ကျောင်းသူ",
+          "phonetic": "/ˈstjuː.dənt/"
+        },
+        {
+          "word": "tomorrow",
+          "partOfSpeech": "adverb",
+          "mm": "မနက်ဖြန်",
+          "phonetic": "/təˈmɒr.əʊ/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l4-s3",
+      "type": "true_false",
+      "promptEn": "Check the chat carefully: True or False?",
+      "promptMm": "Chat စာသားကို ပြန်စစ်ပြီး မှန်/မှား ရွေးပါ။",
+      "statementEn": "Nandar is a student from Bago.",
+      "statementMm": "နန္ဒာက ပဲခူးက ကျောင်းသူတစ်ယောက်ပါ။",
+      "excerptEn": "My name is Nandar and I am a teacher from Mandalay.",
+      "correctAnswer": false,
+      "feedbackEn": "False! Nandar is a teacher from Mandalay. Min Khant is the student from Bago.",
+      "feedbackMm": "မှားပါတယ်။ နန္ဒာက မန္တလေးက ဆရာမပါ။ မင်းခန့်ကမှ ပဲခူးက ကျောင်းသားပါ။"
+    },
+    {
+      "id": "a1-u1-l4-s4",
+      "type": "mcq",
+      "promptEn": "When will the group meet next?",
+      "promptMm": "အဖွဲ့သားတွေ နောက်တစ်ခေါက် ဘယ်အချိန်တွေ့ကြမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Tomorrow at 7 p.m.",
+          "textMm": "မနက်ဖြန် ည ၇ နာရီ"
+        },
+        {
+          "id": "b",
+          "textEn": "Today at 7 a.m.",
+          "textMm": "ဒီနေ့ မနက် ၇ နာရီ"
+        },
+        {
+          "id": "c",
+          "textEn": "Next Sunday",
+          "textMm": "နောက်တနင်္ဂနွေ"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Teacher Nandar writes: 'See you tomorrow at 7 p.m.!'",
+      "feedbackMm": "ဆရာမနန္ဒာက 'See you tomorrow at 7 p.m.!' လို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a1-u1-l4-s5",
+      "type": "match_pairs",
+      "promptEn": "Match the key vocabulary from the chat.",
+      "promptMm": "Chat ထဲမှ အဓိကဝေါဟာရများကို တွဲပါ။",
+      "feedbackEn": "Well done! You can tap any word in reading slides to save it for daily review.",
+      "feedbackMm": "တော်ပါတယ်။ ဖတ်ရှုခြင်းစာမျက်နှာထဲက စကားလုံးတိုင်းကို နှိပ်ပြီး SRS ထဲ သိမ်းထားနိုင်ပါတယ်။",
+      "pairs": [
+        {
+          "id": "r1",
+          "leftText": "Welcome",
+          "rightText": "ကြိုဆိုပါတယ်",
+          "audioText": "Welcome"
+        },
+        {
+          "id": "r2",
+          "leftText": "teacher",
+          "rightText": "ဆရာ / ဆရာမ",
+          "audioText": "teacher"
+        },
+        {
+          "id": "r3",
+          "leftText": "student",
+          "rightText": "ကျောင်းသား / ကျောင်းသူ",
+          "audioText": "student"
+        },
+        {
+          "id": "r4",
+          "leftText": "tomorrow",
+          "rightText": "မနက်ဖြန်",
+          "audioText": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l4-s6",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete Min Khant's introduction.",
+      "promptMm": "မင်းခန့်ရဲ့ မိတ်ဆက်စကားကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "I am a ",
+        " from Bago."
+      ],
+      "correctAnswers": [
+        "student"
+      ],
+      "wordBank": [
+        "student",
+        "tomorrow",
+        "welcome"
+      ],
+      "feedbackEn": "Remember to put 'a' before singular jobs/roles: a student, a teacher.",
+      "feedbackMm": "အလုပ်အကိုင်/ရာထူး တစ်ဦးတည်းပြောရင် ရှေ့မှာ 'a' ထည့်ရပါတယ် — a student, a teacher။"
+    },
+    {
+      "id": "a1-u1-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Cheat Sheet",
+      "titleMm": "ဖတ်ရှုခြင်း မှတ်စုအကျဉ်း",
+      "cheatSheet": [
+        {
+          "en": "Use 'a' before a single role: 'I am a student / a teacher'.",
+          "mm": "ရာထူး/အလုပ်အကိုင် တစ်ခုရှေ့မှာ 'a' ထည့်သုံးပါ။"
+        },
+        {
+          "en": "'Welcome to [place/group]' is a warm greeting for newcomers.",
+          "mm": "အသစ်ရောက်လာသူကို ကြိုဆိုရန် 'Welcome to ...' ကို သုံးပါ။"
+        },
+        {
+          "en": "'See you tomorrow at [time]' sets a clear meeting time.",
+          "mm": "ချိန်းဆိုချိန်ပြောရန် 'See you tomorrow at ...' ကို သုံးပါ။"
+        }
+      ]
+    }
+  ]
+}

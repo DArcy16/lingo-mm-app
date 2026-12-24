@@ -1,0 +1,154 @@
+{
+  "lessonId": "b1-u12-l6",
+  "unitId": "b1-u12",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 12 Boss Quiz: B1 Capstone & Milestones",
+  "titleMm": "Unit 12 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက် (B1 ပြီးမြောက်မှု)",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b2-u1-l1",
+  "slides": [
+    {
+      "id": "b1-u12-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Future Time Clause",
+      "titleMm": "မေးခွန်း ၁ — အနာဂတ် အချိန်ပြဝါကျ",
+      "promptEn": "Choose the grammatically correct completion: 'As soon as the parcel ___, I'll message you.'",
+      "promptMm": "မှန်ကန်သော စကားလုံးရွေးပါ — 'As soon as the parcel ___, I'll message you.'",
+      "options": [
+        { "id": "a", "textEn": "will arrive" },
+        { "id": "b", "textEn": "arrives" },
+        { "id": "c", "textEn": "will be arriving" },
+        { "id": "d", "textEn": "will have arrived" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Use Present Simple ('arrives') after 'as soon as', never 'will'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'as soon as' နောက်မှာ 'will' မသုံးဘဲ Present Simple ('arrives') ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Future Perfect Deadline",
+      "titleMm": "မေးခွန်း ၂ — Future Perfect သတ်မှတ်ရက်",
+      "promptEn": "Type two words ('will have') to show the task will be finished before Sunday.",
+      "promptMm": "တနင်္ဂနွေနေ့မတိုင်ခင် ပြီးစီးထားမယ့်အကြောင်း ပြဖို့ စကားလုံးနှစ်လုံး ('will have') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "By Sunday night, we ",
+        " packed every box for the move."
+      ],
+      "correctAnswers": ["will have"],
+      "hintMm": "'By + အနာဂတ်အချိန်' နဲ့ တွဲသုံးတဲ့ Future Perfect အကူကြိယာ နှစ်လုံးပါ။",
+      "feedbackEn": "Spot on! 'By Sunday night' pairs naturally with 'will have packed'.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'By Sunday night' နဲ့ 'will have packed' ကို မှန်ကန်စွာ တွဲသုံးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Future Continuous Order",
+      "titleMm": "မေးခွန်း ၃ — Future Continuous ဝါကျစီခြင်း",
+      "promptEn": "Arrange the words to describe an action in progress this time tomorrow.",
+      "promptMm": "မနက်ဖြန် ဒီအချိန်မှာ လုပ်နေဆဲဖြစ်မယ့်အရာကို ဖော်ပြနိုင်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "မနက်ဖြန် ဒီအချိန်မှာ ကျွန်မ ဘန်ကောက်ကို လေယာဉ်စီးသွားနေလိမ့်မယ်။",
+      "scrambledWords": ["flying", "tomorrow,", "This", "to", "be", "I'll", "time", "Bangkok."],
+      "correctOrder": ["This", "time", "tomorrow,", "I'll", "be", "flying", "to", "Bangkok."],
+      "feedbackEn": "Clean and natural! 'This time tomorrow,' + 'I'll be flying to Bangkok.'",
+      "feedbackMm": "သဘာဝကျပြီး မှန်ကန်ပါတယ်။ 'This time tomorrow,' နဲ့ Future Continuous ကို တွဲစီထားပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: 'By the time + will' Trap",
+      "titleMm": "မေးခွန်း ၄ — 'By the time' အမှားစစ်ဆေးခြင်း",
+      "promptEn": "Is this sentence grammatically correct in standard English?",
+      "promptMm": "အောက်ပါဝါကျက စံအင်္ဂလိပ်သဒ္ဒါအရ မှန်ကန်ပါသလား။",
+      "statementEn": "'By the time the guests will arrive, we will have decorated the hall.'",
+      "statementMm": "'By the time the guests will arrive, we will have decorated the hall.'",
+      "correctAnswer": false,
+      "feedbackEn": "False! Remove 'will' from the time clause: 'By the time the guests arrive, we will have decorated the hall.'",
+      "feedbackMm": "မှားပါတယ်။ 'by the time' ထဲက 'will' ကို ဖြုတ်ပြီး 'By the time the guests arrive...' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Unit 12 Vocabulary",
+      "titleMm": "မေးခွန်း ၅ — ဝေါဟာရနှင့် အဓိပ္ပာယ် တွဲခြင်း",
+      "promptEn": "Match each planning term to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "m1", "leftText": "milestone", "rightText": "အရေးကြီးသော မှတ်တိုင် / အဆင့်" },
+        { "id": "m2", "leftText": "finalize", "rightText": "အပြီးသတ်အတည်ပြုသည်" },
+        { "id": "m3", "leftText": "deliverable", "rightText": "ပြီးစီးပေးအပ်ရမည့် ရလဒ် / လုပ်ငန်း" },
+        { "id": "m4", "leftText": "rollout", "rightText": "တရားဝင် စတင်ဖြန့်ချိခြင်း" }
+      ],
+      "feedbackEn": "All four vocabulary terms matched accurately!",
+      "feedbackMm": "ဝေါဟာရ လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Audio Timeline Check",
+      "titleMm": "မေးခွန်း ၆ — အသံနားထောင်မှု အချိန်ဇယားစစ်ဆေးချက်",
+      "promptEn": "Listen to the project update and pick the true statement.",
+      "promptMm": "စီမံကိန်းအကြောင်းကြားချက်ကို နားထောင်ပြီး မှန်ကန်သော အချက်ကို ရွေးပါ။",
+      "audioText": "By 3 p.m. tomorrow, we'll have sent out all client invoices, and at 4 p.m. we'll be wrapping up the weekly review.",
+      "options": [
+        { "id": "a", "textEn": "Invoices will be sent out AFTER the 4 p.m. weekly review." },
+        { "id": "b", "textEn": "All client invoices will already be sent before 3 p.m. tomorrow." },
+        { "id": "c", "textEn": "The weekly review starts at 3 p.m. sharp." },
+        { "id": "d", "textEn": "They have canceled tomorrow's weekly review." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'By 3 p.m. tomorrow, we'll have sent out all client invoices' means they'll be finished before 3 p.m.",
+      "feedbackMm": "မှန်ပါတယ်။ မနက်ဖြန် နေ့လယ် ၃ နာရီမတိုင်ခင် ငွေတောင်းခံလွှာအားလုံး ပို့ပြီးသား ဖြစ်နေမှာပါ။"
+    },
+    {
+      "id": "b1-u12-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Future Continuous Auxiliary",
+      "titleMm": "မေးခွန်း ၇ — Future Continuous အကူကြိယာ",
+      "promptEn": "Type two words ('will be') to show an action in progress at 8 p.m. tonight.",
+      "promptMm": "ဒီည ၈ နာရီမှာ လုပ်နေဆဲဖြစ်မယ့်အရာအတွက် စကားလုံးနှစ်လုံး ('will be') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Don't call me at 8 p.m. tonight—I ",
+        " driving back from the airport."
+      ],
+      "correctAnswers": ["will be"],
+      "hintMm": "အနာဂတ်အချိန်အတိအကျမှာ လုပ်နေဆဲ ('will' + 'be' + V-ing) ပါ။",
+      "feedbackEn": "Exact! 'will be driving' shows an action in progress at 8 p.m.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'will be driving' က ည ၈ နာရီမှာ ကားမောင်းနေဆဲဖြစ်မယ့်အကြောင်း ပြပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Progress vs. Completion",
+      "titleMm": "မေးခွန်း ၈ — လုပ်နေဆဲနှင့် ပြီးစီးပြီးသား ခွဲခြားခြင်း",
+      "promptEn": "Choose the right verb form: 'By the end of December, Daw Su ___ at this company for ten years.'",
+      "promptMm": "မှန်ကန်သော ကြိယာပုံစံရွေးပါ — 'By the end of December, Daw Su ___ at this company for ten years.'",
+      "options": [
+        { "id": "a", "textEn": "will be working" },
+        { "id": "b", "textEn": "will have worked" },
+        { "id": "c", "textEn": "is working" },
+        { "id": "d", "textEn": "works" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Right! 'By the end of December' + 'for ten years' marks a completed milestone—use Future Perfect ('will have worked').",
+      "feedbackMm": "မှန်ပါတယ်။ 'By the end of December' နဲ့ 'for ten years' ဟာ ၁၀ နှစ်ပြည့်မှတ်တိုင် ဖြစ်တာမို့ Future Perfect ('will have worked') ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: B1 Graduation Challenge",
+      "titleMm": "မေးခွန်း ၉ — B1 အပြီးသတ် နောက်ဆုံးစိန်ခေါ်မှု",
+      "promptEn": "Assemble this milestone sentence celebrating your B1 completion!",
+      "promptMm": "B1 ပြီးမြောက်ခြင်းကို ဂုဏ်ပြုတဲ့ နောက်ဆုံးမှတ်တိုင်ဝါကျကို စီပါ။",
+      "meaningMm": "ဒီသင်ခန်းစာ ပြီးဆုံးသွားတဲ့အချိန်မှာ ကျွန်တော် CEFR B1 တစ်ခုလုံးကို အောင်မြင်စွာ ပြီးမြောက်ထားပြီးသား ဖြစ်နေလိမ့်မယ်။",
+      "scrambledWords": ["have", "By", "I", "lesson", "the", "completed", "ends,", "time", "will", "this", "CEFR", "B1!"],
+      "correctOrder": ["By", "the", "time", "this", "lesson", "ends,", "I", "will", "have", "completed", "CEFR", "B1!"],
+      "feedbackEn": "Congratulations! You've mastered all 12 units of CEFR B1—welcome to CEFR B2!",
+      "feedbackMm": "ဂုဏ်ယူပါတယ်။ CEFR B1 ရဲ့ Unit ၁၂ ခုလုံးကို အောင်မြင်စွာ ပြီးမြောက်သွားပါပြီ — CEFR B2 က ကြိုဆိုပါတယ်။"
+    }
+  ]
+}

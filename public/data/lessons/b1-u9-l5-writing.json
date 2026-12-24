@@ -1,0 +1,142 @@
+{
+  "lessonId": "b1-u9-l5",
+  "unitId": "b1-u9",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Writing a Past Reflection & Takeaway",
+  "titleMm": "အတိတ်အတွေ့အကြုံ သုံးသပ်ချက်နှင့် သင်ခန်းစာ ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u9-l6",
+  "slides": [
+    {
+      "id": "b1-u9-l5-s1",
+      "type": "intro",
+      "titleEn": "Balancing Both Halves of Third Conditional",
+      "titleMm": "Third Conditional ဝါကျနှစ်ပိုင်းကို ဟန်ချက်ညီအောင် ရေးသားခြင်း",
+      "scenarioEn": "When writing reflections or project retrospectives in English, the most common mistake is putting 'would have' in both clauses. Master the clean split: 'had + V3' in the if-clause, 'would/could have + V3' in the result.",
+      "scenarioMm": "အင်္ဂလိပ်လို ပြန်လည်သုံးသပ်ချက် ရေးတဲ့အခါ အဖြစ်အများဆုံးအမှားက ဝါကျနှစ်ပိုင်းစလုံးမှာ 'would have' ထည့်မိတာပါ။ if-clause မှာ 'had + V3' နဲ့ ရလဒ်ပိုင်းမှာ 'would/could have + V3' ကို ခွဲရေးတတ်အောင် လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Write a concise reflective paragraph using Third Conditional and should have / shouldn't have.",
+      "goalMm": "Third Conditional နဲ့ should have / shouldn't have တို့ကို သုံးပြီး သပ်ရပ်တဲ့ ပြန်လည်သုံးသပ်ချက် စာပိုဒ်တို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u9-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English Past Hypotheticals",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် အတိတ်စိတ်ကူးသုံးသပ်ချက် နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "If + had + V3, ... would have + V3",
+      "patternTitleMm": "If + had + V3, ... would have + V3 ဖွဲ့စည်းပုံ",
+      "burmeseOrderBlocks": [
+        "[ကျွန်တော် မေးခွန်းတွေ ကြိုပြင်ထားခဲ့ရင်]",
+        "[အင်တာဗျူးမှာ]",
+        "[ပိုပြီးယုံကြည်မှု ရှိခဲ့မှာပဲ။]"
+      ],
+      "englishOrderBlocks": [
+        "[If I had prepared questions in advance,]",
+        "[I would have felt]",
+        "[more confident in the interview.]"
+      ],
+      "noteMm": "သတိပြုရန် — 'If I would have prepared...' လို့ ဘယ်တော့မှ မရေးပါနဲ့။ 'If'-clause ထဲမှာ အမြဲတမ်း 'had + V3' (Past Perfect) ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Third Conditional Split",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၁ — Third Conditional ဖွဲ့စည်းခြင်း",
+      "promptEn": "Put the words in order to form an accurate Third Conditional sentence.",
+      "promptMm": "မှန်ကန်တဲ့ Third Conditional ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "သူမ စောစောလျှောက်ထားခဲ့ရင် ပညာသင်ဆု ရနိုင်ခဲ့မှာပါ။",
+      "scrambledWords": ["won", "earlier,", "she", "If", "have", "applied", "she", "the", "could", "had", "scholarship."],
+      "correctOrder": ["If", "she", "had", "applied", "earlier,", "she", "could", "have", "won", "the", "scholarship."],
+      "feedbackEn": "Spot on! 'If she had applied earlier,' + 'she could have won the scholarship.'",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'If + had + V3' နဲ့ 'could have + V3' အစီအစဉ် မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Choose the Exact Auxiliary",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၂ — အကူကြိယာ ရွေးချယ်ခြင်း",
+      "promptEn": "Tap the right verb phrases to complete this reflection.",
+      "promptMm": "သုံးသပ်ချက်ဝါကျကို ပြည့်စုံအောင် မှန်ကန်သော ကြိယာစကားစုများ ရွေးထည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "If we ",
+        " the supplier last Monday, the boxes ",
+        " before the holiday."
+      ],
+      "correctAnswers": ["had called", "would have arrived"],
+      "wordBank": ["had called", "would have called", "would have arrived", "arrived", "should have arrived"],
+      "hintMm": "if-clause ထဲမှာ 'had + V3' ('had called') ဖြစ်ပြီး ရလဒ်ပိုင်းမှာ 'would have + V3' ('would have arrived') ဖြစ်ပါတယ်။",
+      "feedbackEn": "Clean split! Never put 'would have' in the if-clause.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ if-clause မှာ 'had called' နဲ့ ရလဒ်ပိုင်းမှာ 'would have arrived' ကို မှန်ကန်စွာ ခွဲသုံးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Positive & Negative Lessons",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၃ — လုပ်သင့်ခဲ့တာနှင့် မလုပ်ခဲ့သင့်တာ",
+      "promptEn": "Type two words per blank ('should have' / 'shouldn't have').",
+      "promptMm": "ကွက်လပ်တစ်ခုစီမှာ စကားလုံးနှစ်လုံးစီ ('should have' / 'shouldn't have') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "I ",
+        " stayed up gaming until 2 a.m.; I ",
+        " gone to bed early before my exam."
+      ],
+      "correctAnswers": ["shouldn't have", "should have"],
+      "hintMm": "မနက် ၂ နာရီထိ ဂိမ်းဆော့တာ 'မလုပ်ခဲ့သင့်ဘူး' (shouldn't have)၊ စောစောအိပ်ရာဝင် 'သင့်ခဲ့တယ်' (should have) ပါ။",
+      "feedbackEn": "Exact! Contrasting 'shouldn't have' with 'should have' makes your reflection crisp and natural.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'shouldn't have' နဲ့ 'should have' ကို တွဲသုံးထားတာ အရမ်းရှင်းလင်းပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: A Past Lesson Learned",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — အတိတ်မှ ရရှိခဲ့သော သင်ခန်းစာ",
+      "promptEn": "Write a short paragraph (30+ words) reflecting on a past exam, trip, or work task that didn't go as planned. Include at least one Third Conditional sentence (If + had + V3, would/could have + V3) and one 'should have' or 'shouldn't have' takeaway.",
+      "promptMm": "စီစဉ်ထားသလို မဖြစ်ခဲ့တဲ့ စာမေးပွဲ၊ ခရီးစဉ် ဒါမှမဟုတ် အလုပ်တစ်ခုအကြောင်း အနည်းဆုံး စကားလုံး ၃၀ ဖြင့် ပြန်လည်သုံးသပ်ချက် စာပိုဒ်တို ရေးပါ။ Third Conditional ဝါကျ အနည်းဆုံး ၁ ကြောင်းနဲ့ 'should have / shouldn't have' ၁ ကြောင်း ပါဝင်ပါစေ။",
+      "minWords": 30,
+      "placeholderEn": "Last year, I ran out of time during my final presentation...",
+      "requiredKeywords": ["had", "have"],
+      "selfCheckItems": [
+        {
+          "en": "I used 'If + had + V3' in the condition clause (NO 'would have' after 'if').",
+          "mm": "if-clause ထဲမှာ 'had + V3' ကိုသာ သုံးထားသည် ('would have' မထည့်ထား)။"
+        },
+        {
+          "en": "I used 'would/could/might have + V3' in the result clause.",
+          "mm": "ရလဒ်ပိုင်းမှာ 'would/could/might have + V3' ကို မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "I included at least one 'should have' or 'shouldn't have' + V3 lesson learned.",
+          "mm": "'should have' သို့မဟုတ် 'shouldn't have' + V3 ဖြင့် သင်ခန်းစာ အနည်းဆုံး ၁ ခု ထည့်ရေးထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Last year, I ran out of time during an important client presentation. In hindsight, I shouldn't have put twenty-five slides into a ten-minute slot. If I had rehearsed with a timer the night before, I would have cut half the slides and left enough time for questions. I also should have saved an offline PDF backup just in case.",
+      "modelAnswerMm": "မနှစ်က အရေးကြီးတဲ့ ဖောက်သည်တင်ဆက်မှုတစ်ခုမှာ ကျွန်တော် အချိန်မလောက် ဖြစ်သွားခဲ့တယ်။ ပြန်တွေးကြည့်တော့ ၁၀ မိနစ်အချိန်ထဲမှာ slide ၂၅ ခု မထည့်ခဲ့သင့်ဘူး။ မတိုင်ခင်ညက အချိန်မှတ်ပြီး ကြိုလေ့ကျင့်ထားခဲ့ရင် slide တစ်ဝက်လောက် ဖြုတ်ပြီး မေးခွန်းမေးဖို့ အချိန်အလုံအလောက် ချန်နိုင်ခဲ့မှာပါ။ အရေးပေါ်အတွက် အော့ဖ်လိုင်း PDF အရန်ဖိုင်လည်း သိမ်းထားသင့်ခဲ့တယ်။",
+      "feedbackEn": "Thoughtful reflection! Compare your verbs against the model answer to make sure every V3 (past participle) is accurate.",
+      "feedbackMm": "ကောင်းမွန်တဲ့ သုံးသပ်ချက်ပါ။ နမူနာအဖြေနဲ့ တိုက်စစ်ပြီး V3 ကြိယာပုံစံတွေ အားလုံး မှန်မမှန် စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u9-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Keep 'had + V3' in the if-clause and 'would / could / might have + V3' in the result clause.",
+          "mm": "if-clause မှာ 'had + V3'၊ ရလဒ်ပိုင်းမှာ 'would / could / might have + V3' ခွဲရေးပါ။"
+        },
+        {
+          "en": "Never write 'would of' or 'should of'—always write 'would have' and 'should have'.",
+          "mm": "'would of / should of' လို့ ဘယ်တော့မှ မရေးပါနဲ့ — 'would have / should have' လို့ အပြည့်အစုံ ရေးပါ။"
+        },
+        {
+          "en": "Use 'In hindsight,' or 'Looking back,' to open a natural reflective sentence.",
+          "mm": "'In hindsight,' သို့မဟုတ် 'Looking back,' နဲ့ အစချီရေးရင် ပိုသဘာဝကျပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 9 Boss Quiz? Score 80%+ to lock in Third Conditional mastery!",
+      "closingNoteMm": "B1 Unit 9 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နဲ့အထက် ရအောင် ဖြေဆိုပြီး Third Conditional ကို ကျွမ်းကျင်ပိုင်နိုင်အောင် လုပ်လိုက်ပါ။"
+    }
+  ]
+}

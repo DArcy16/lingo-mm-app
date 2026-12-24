@@ -1,0 +1,216 @@
+{
+  "lessonId": "a1-u10-l2",
+  "unitId": "a1-u10",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Jobs & Workplaces: Listening Practice",
+  "titleMm": "အလုပ်အကိုင်နှင့် လုပ်ငန်းခွင် — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u10-l3",
+  "slides": [
+    {
+      "id": "a1-u10-l2-s1",
+      "type": "intro",
+      "titleEn": "Meeting New Friends",
+      "titleMm": "မိတ်ဆွေသစ်များနှင့် တွေ့ဆုံခြင်း",
+      "scenarioEn": "Thura, May Thu, and David meet at a community dinner. Listen to how they ask and answer about their jobs and workplaces.",
+      "scenarioMm": "သူရ၊ မေသူ နဲ့ David တို့ ညစာစားပွဲတစ်ခုမှာ ဆုံကြပြီး ဘာအလုပ်လုပ်လဲ၊ ဘယ်မှာလုပ်လဲ မေးမြန်းပြောဆိုနေကြပါတယ်။ သေချာနားထောင်ကြည့်ရအောင်။",
+      "goalEn": "Understand each speaker's job title and workplace in a natural conversation.",
+      "goalMm": "စကားဝိုင်းထဲက တစ်ဦးချင်းစီရဲ့ အလုပ်အကိုင်နဲ့ အလုပ်လုပ်တဲ့နေရာကို နားထောင်ပြီး ခွဲခြားနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "clinic", "mm": "ဆေးခန်း", "phonetic": "ကလင်းနစ်" },
+        { "word": "software engineer", "mm": "ဆော့ဖ်ဝဲအင်ဂျင်နီယာ", "phonetic": "ဆော့ဖ်ဝဲ အင်ဂျင်နီးယား" },
+        { "word": "company", "mm": "ကုမ္ပဏီ", "phonetic": "ကုမ္ပဏီ / ကမ်ပနီ" }
+      ]
+    },
+    {
+      "id": "a1-u10-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Who Does What?",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "mode": "first_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Focus on matching each name (Thura, May Thu, David) to their job.",
+      "contextHintMm": "သူရ၊ မေသူ နဲ့ David တို့ တစ်ယောက်ချင်းစီ ဘာအလုပ်လုပ်လဲဆိုတာ အဓိကနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "David",
+          "gender": "male",
+          "en": "Hi! Nice to meet you both. What do you do, May Thu?",
+          "mm": "ဟိုင်း! နှစ်ယောက်လုံးနဲ့ တွေ့ရတာ ဝမ်းသာပါတယ်။ မေသူက ဘာအလုပ်လုပ်လဲ?"
+        },
+        {
+          "speaker": "May Thu",
+          "gender": "female",
+          "en": "I am a nurse. I work at a clinic in Yangon.",
+          "mm": "ကျွန်မက သူနာပြုပါ။ ရန်ကုန်က ဆေးခန်းတစ်ခုမှာ အလုပ်လုပ်ပါတယ်။"
+        },
+        {
+          "speaker": "David",
+          "gender": "male",
+          "en": "That is wonderful! And what about you, Thura?",
+          "mm": "အရမ်းကောင်းတာပဲ! သူရကရော ဘာအလုပ်လုပ်လဲ?"
+        },
+        {
+          "speaker": "Thura",
+          "gender": "male",
+          "en": "I am a software engineer. I work in a tech company downtown.",
+          "mm": "ကျွန်တော်က ဆော့ဖ်ဝဲအင်ဂျင်နီယာပါ။ မြို့လယ်က နည်းပညာကုမ္ပဏီတစ်ခုမှာ အလုပ်လုပ်တယ်။"
+        },
+        {
+          "speaker": "May Thu",
+          "gender": "female",
+          "en": "How about you, David? Where do you work?",
+          "mm": "David ကရော? ဘယ်မှာအလုပ်လုပ်လဲ?"
+        },
+        {
+          "speaker": "David",
+          "gender": "male",
+          "en": "I am an English teacher at a school in Mandalay. I love teaching!",
+          "mm": "ကျွန်တော်က မန္တလေးက ကျောင်းတစ်ကျောင်းမှာ အင်္ဂလိပ်စာဆရာပါ။ စာသင်ရတာ အရမ်းကြိုက်တယ်!"
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "စာသားကြည့်ပြီး ပြန်နားထောင်ခြင်း",
+      "mode": "guided_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Tap any line to replay. Notice 'a nurse', 'a software engineer', and 'an English teacher'.",
+      "contextHintMm": "ကြိုက်တဲ့စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်နိုင်ပါတယ်။ 'a nurse'၊ 'a software engineer' နဲ့ 'an English teacher' တို့ကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "David",
+          "gender": "male",
+          "en": "Hi! Nice to meet you both. What do you do, May Thu?",
+          "mm": "ဟိုင်း! နှစ်ယောက်လုံးနဲ့ တွေ့ရတာ ဝမ်းသာပါတယ်။ မေသူက ဘာအလုပ်လုပ်လဲ?"
+        },
+        {
+          "speaker": "May Thu",
+          "gender": "female",
+          "en": "I am a nurse. I work at a clinic in Yangon.",
+          "mm": "ကျွန်မက သူနာပြုပါ။ ရန်ကုန်က ဆေးခန်းတစ်ခုမှာ အလုပ်လုပ်ပါတယ်။"
+        },
+        {
+          "speaker": "David",
+          "gender": "male",
+          "en": "That is wonderful! And what about you, Thura?",
+          "mm": "အရမ်းကောင်းတာပဲ! သူရကရော ဘာအလုပ်လုပ်လဲ?"
+        },
+        {
+          "speaker": "Thura",
+          "gender": "male",
+          "en": "I am a software engineer. I work in a tech company downtown.",
+          "mm": "ကျွန်တော်က ဆော့ဖ်ဝဲအင်ဂျင်နီယာပါ။ မြို့လယ်က နည်းပညာကုမ္ပဏီတစ်ခုမှာ အလုပ်လုပ်တယ်။"
+        },
+        {
+          "speaker": "May Thu",
+          "gender": "female",
+          "en": "How about you, David? Where do you work?",
+          "mm": "David ကရော? ဘယ်မှာအလုပ်လုပ်လဲ?"
+        },
+        {
+          "speaker": "David",
+          "gender": "male",
+          "en": "I am an English teacher at a school in Mandalay. I love teaching!",
+          "mm": "ကျွန်တော်က မန္တလေးက ကျောင်းတစ်ကျောင်းမှာ အင်္ဂလိပ်စာဆရာပါ။ စာသင်ရတာ အရမ်းကြိုက်တယ်!"
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Job Endings '-er' & '-or'",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် '-er' နှင့် '-or' အဆုံးသတ်အသံ",
+      "focusSound": "Relaxed '-er / -or' (/ər/ or /ə/)",
+      "tipEn": "Many English jobs end in '-er' or '-or' (teacher, doctor, designer). Keep the final syllable short, soft, and relaxed—always stress the earlier syllable!",
+      "tipMm": "အင်္ဂလိပ်အလုပ်အကိုင်အများစုက '-er' သို့မဟုတ် '-or' (teacher, doctor, designer) နဲ့ ဆုံးပါတယ်။ နောက်ဆုံးအသံကို အရှည်ကြီးဆွဲမထွက်ဘဲ ရှေ့အသံကိုဖိပြီး နောက်ဆုံးအသံကို ပေါ့ပေါ့လေး ဖြေလျှော့ထွက်ပါ။",
+      "examples": [
+        {
+          "text": "TEA-cher",
+          "mmPhonetic": "တီး-ချာ(ရ်)",
+          "noteMm": "'တီး' ကို ဖိပြီး '-ချာ' ကို တိုတိုလေးထွက်ပါ"
+        },
+        {
+          "text": "DOC-tor",
+          "mmPhonetic": "ဒေါ့ခ်-တာ(ရ်)",
+          "noteMm": "'ဒေါ့ခ်' ကို ဖိပြီး '-တာ' ကို ပေါ့ပေါ့လေးထွက်ပါ"
+        },
+        {
+          "text": "de-SIGN-er",
+          "mmPhonetic": "ဒီ-ဇိုင်း-နာ(ရ်)",
+          "noteMm": "အလယ်က 'ဇိုင်း' ကို ဖိထွက်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Where does May Thu work?",
+      "promptMm": "မေသူက ဘယ်မှာအလုပ်လုပ်သလဲ?",
+      "audioText": "I am a nurse. I work at a clinic in Yangon.",
+      "options": [
+        { "id": "a", "textEn": "At a school in Mandalay", "textMm": "မန္တလေးက ကျောင်းမှာ" },
+        { "id": "b", "textEn": "At a clinic in Yangon", "textMm": "ရန်ကုန်က ဆေးခန်းမှာ" },
+        { "id": "c", "textEn": "In a coffee shop", "textMm": "ကော်ဖီဆိုင်မှာ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! May Thu is a nurse and works at a clinic in Yangon.",
+      "feedbackMm": "မှန်ပါတယ်! မေသူက သူနာပြုဖြစ်ပြီး ရန်ကုန်က ဆေးခန်းတစ်ခုမှာ အလုပ်လုပ်ပါတယ်။"
+    },
+    {
+      "id": "a1-u10-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Thura and decide if the statement is True or False.",
+      "promptMm": "သူရပြောတာကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "I am a software engineer. I work in a tech company downtown.",
+      "statementEn": "Thura is a doctor at a hospital.",
+      "statementMm": "သူရက ဆေးရုံက ဆရာဝန်တစ်ယောက် ဖြစ်တယ်။",
+      "excerptEn": "I am a software engineer. I work in a tech company downtown.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—Thura is a software engineer at a tech company.",
+      "feedbackMm": "မှန်ပါတယ်! သူရက ဆရာဝန်မဟုတ်ဘဲ နည်းပညာကုမ္ပဏီက ဆော့ဖ်ဝဲအင်ဂျင်နီယာ (software engineer) ပါ။"
+    },
+    {
+      "id": "a1-u10-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃)",
+      "mode": "wordbank",
+      "promptEn": "Listen to David and fill in his job title.",
+      "promptMm": "David ပြောတာကို နားထောင်ပြီး သူ့အလုပ်အကိုင်ကို ဖြည့်ပါ။",
+      "audioText": "I am an English teacher at a school in Mandalay. I love teaching!",
+      "sentenceParts": ["David is an English ", " at a school in Mandalay."],
+      "correctAnswers": ["teacher"],
+      "wordBank": ["teacher", "doctor", "nurse"],
+      "hintMm": "David က ကျောင်းမှာ စာသင်တဲ့... ဖြစ်ပါတယ်။",
+      "feedbackEn": "Great catch! David says, 'I am an English teacher at a school in Mandalay.'",
+      "feedbackMm": "နားထောင်မှုကောင်းတယ်! David က မန္တလေးက ကျောင်းတစ်ကျောင်းမှာ အင်္ဂလိပ်စာဆရာ (teacher) ပါ။",
+      "srsSeed": {
+        "term": "clinic",
+        "meaningMm": "ဆေးခန်း",
+        "exampleEn": "I work at a clinic in Yangon."
+      }
+    },
+    {
+      "id": "a1-u10-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "What do you do?", "mm": "ဘာအလုပ်လုပ်သလဲ?" },
+        { "en": "Where do you work?", "mm": "ဘယ်မှာအလုပ်လုပ်သလဲ?" },
+        { "en": "I work at a clinic / in a tech company.", "mm": "ဆေးခန်းမှာ / နည်းပညာကုမ္ပဏီမှာ အလုပ်လုပ်တယ်။" },
+        { "en": "How about you?", "mm": "မင်းကရော?" }
+      ],
+      "closingNoteEn": "Great listening! Next, practice talking about your own job or studies aloud.",
+      "closingNoteMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်အလုပ်အကိုင်အကြောင်း ကိုယ်တိုင်ပြောကြည့်ကြမယ်။"
+    }
+  ]
+}

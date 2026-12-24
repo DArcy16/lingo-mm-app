@@ -1,0 +1,246 @@
+{
+  "lessonId": "c1-u11-l6",
+  "unitId": "c1-u11",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 11 Boss Quiz: Media Literacy & Disinformation",
+  "titleMm": "Unit 11 Boss Quiz - မီဒီယာသတိရှိမှုနှင့် သတင်းမှားစိစစ်ခြင်း",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u12-l1",
+  "slides": [
+    {
+      "id": "c1-u11-l6-s1",
+      "type": "mcq",
+      "titleEn": "Challenge 1: 'No Sooner … Than' Mastery",
+      "titleMm": "စိန်ခေါ်မှု ၁ - 'No Sooner … Than' ကျွမ်းကျင်မှု",
+      "promptEn": "Choose the grammatically accurate C1 sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော C1 ဝါကျကို ရွေးချယ်ပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "No sooner had the deepfake clip appeared when bot networks amplified it.",
+          "textMm": "No sooner နှင့် when ကို မှားတွဲထားသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "No sooner had the deepfake clip appeared than bot networks amplified it.",
+          "textMm": "deepfake ဗီဒီယိုဖိုင် ထွက်ပေါ်လာပြီးလျှင်ပြီးချင်း ဘော့တ်ကွန်ရက်များက ချဲ့ထွင်ဖြန့်ဝေခဲ့ကြသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "No sooner the deepfake clip had appeared than bot networks amplified it.",
+          "textMm": "had နှင့် the deepfake clip နေရာမပြောင်းထားပါ"
+        },
+        {
+          "id": "d",
+          "textEn": "No sooner did the deepfake clip appeared than bot networks amplified it.",
+          "textMm": "did နောက်တွင် appeared (V2) မသုံးရ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'No sooner had + S + V3 + than + V2' is the exact C1 structure.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'No sooner had + S + V3 + than + V2' သည် တိကျသော C1 ပုံစံဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u11-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Challenge 2: Refutation & Evidential Distance",
+      "titleMm": "စိန်ခေါ်မှု ၂ - ချေပချက်နှင့် သက်သေအခြေခံအသုံး",
+      "promptEn": "Type the two missing words to complete the editorial note.",
+      "promptMm": "အယ်ဒီတာမှတ်စု ပြည့်စုံစေရန် လိုအပ်သော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " to online rumors, no independent outlet has ",
+        " the leaked audio clip."
+      ],
+      "correctAnswers": [
+        "Contrary",
+        "corroborated"
+      ],
+      "hintMm": "'...နှင့် ဆန့်ကျင်ဘက်အားဖြင့်' (C... စာလုံးကြီးဖြင့်) နှင့် 'ထပ်မံအတည်ပြုခဲ့သည်' (c... past participle) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact C1 journalistic syntax!",
+      "feedbackMm": "C1 သတင်းစာပညာ သဒ္ဒါတည်ဆောက်ပုံ အလွန်တိကျပါသည်။"
+    },
+    {
+      "id": "c1-u11-l6-s3",
+      "type": "word_order",
+      "titleEn": "Challenge 3: Build an Evidential Caution",
+      "titleMm": "စိန်ခေါ်မှု ၃ - သက်သေအခြေခံ သတိပေးချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Assemble the C1 verification sentence.",
+      "promptMm": "C1 သတင်းစိစစ်ရေး ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "တရားဝင်ကြေညာချက်ဖြစ်သည်ဟု ဆိုထားသော စခရင်ရှော့သည် ဒစ်ဂျစ်တယ်နည်းဖြင့် လုပ်ကြံဖန်တီးထားခြင်း ဖြစ်နေသည်။",
+      "scrambledWords": [
+        "to be an official notice",
+        "The screenshot purported",
+        "been fabricated.",
+        "turned out to have"
+      ],
+      "correctOrder": [
+        "The screenshot purported",
+        "to be an official notice",
+        "turned out to have",
+        "been fabricated."
+      ],
+      "feedbackEn": "Clean evidential syntax! 'Purported to be… turned out to have been fabricated.'",
+      "feedbackMm": "သက်သေအခြေခံ သဒ္ဒါတည်ဆောက်ပုံ အလွန်သပ်ရပ်ပါသည်။"
+    },
+    {
+      "id": "c1-u11-l6-s4",
+      "type": "true_false",
+      "titleEn": "Challenge 4: Astroturfing vs. Prebunking",
+      "titleMm": "စိန်ခေါ်မှု ၄ - Astroturfing နှင့် Prebunking",
+      "promptEn": "Decide whether the media-literacy statement below is True or False.",
+      "promptMm": "အောက်ပါ မီဒီယာသတိရှိမှုဆိုင်ရာ ဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "statementEn": "Astroturfing uses coordinated accounts to create the false appearance of spontaneous grassroots support or outrage.",
+      "statementMm": "'Astroturfing' ဆိုသည်မှာ စုပေါင်းထိန်းချုပ်ထားသော အကောင့်များကိုသုံး၍ သဘာဝအတိုင်းဖြစ်ပေါ်သော လူထုထောက်ခံမှု သို့မဟုတ် ကန့်ကွက်မှုအယောင်ဆောင် ဖန်တီးခြင်းဖြစ်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Recognizing astroturfing helps audiences distinguish genuine public consensus from manufactured campaigns.",
+      "feedbackMm": "မှန်ပါသည်။ Astroturfing ကို ခွဲခြားသိမြင်ခြင်းဖြင့် စစ်မှန်သော လူထုသဘောထားနှင့် ဖန်တီးထားသော လှုပ်ရှားမှုကို ခွဲခြားနိုင်သည်။"
+    },
+    {
+      "id": "c1-u11-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Challenge 5: Information-Ecosystem Lexicon",
+      "titleMm": "စိန်ခေါ်မှု ၅ - သတင်းအချက်အလက်ဂေဟစနစ် ဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each specialized digital-literacy term with its Myanmar equivalent.",
+      "promptMm": "အထူးပြု ဒစ်ဂျစ်တယ်သတိရှိမှု ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftEn": "provenance",
+          "rightMm": "မူလအရင်းအမြစ်နှင့် ပြုပြင်မှုမှတ်တမ်း"
+        },
+        {
+          "id": "b2",
+          "leftEn": "prebunking",
+          "rightMm": "လှည့်ဖြားနည်းဗျူဟာများကို ကြိုတင်ရှင်းပြကာကွယ်ခြင်း"
+        },
+        {
+          "id": "b3",
+          "leftEn": "lateral reading",
+          "rightMm": "အခြားသီးခြားအရင်းအမြစ်များတွင် ဘေးတိုက်ဖွင့်စစ်ဆေးခြင်း"
+        },
+        {
+          "id": "b4",
+          "leftEn": "synthetic media",
+          "rightMm": "AI သို့မဟုတ် ဒစ်ဂျစ်တယ်နည်းပညာဖြင့် ဖန်တီးပြုပြင်ထားသောမီဒီယာ"
+        }
+      ],
+      "feedbackEn": "All four digital-literacy terms mastered!",
+      "feedbackMm": "ဒစ်ဂျစ်တယ်သတိရှိမှု ဝေါဟာရ ၄ လုံးလုံးကို ကျွမ်းကျင်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u11-l6-s6",
+      "type": "mcq",
+      "titleEn": "Challenge 6: Listening Forensic Detail",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှု နည်းပညာသက်သေအသေးစိတ်",
+      "promptEn": "Listen to Ko Aung Myo's report and identify what his spectral audio check uncovered.",
+      "promptMm": "ကိုအောင်မျိုး၏ တင်ပြချက်ကို နားထောင်ပြီး အသံလှိုင်းစစ်ဆေးမှုတွင် မည်သည့်အချက်ကို တွေ့ရှိခဲ့ကြောင်း ရွေးပါ။",
+      "audioText": "No sooner had our verification desk run a spectral audio check than we spotted unnatural breathing gaps typical of synthetic voice cloning.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Unnatural breathing gaps typical of synthetic voice cloning",
+          "textMm": "AI အသံတုပဖန်တီးမှုများတွင် တွေ့ရတတ်သော သဘာဝမကျသည့် အသက်ရှူကွာဟချက်များ"
+        },
+        {
+          "id": "b",
+          "textEn": "Proof that the briefing happened in a hospital courtyard",
+          "textMm": "ရှင်းလင်းပွဲသည် ဆေးရုံဝင်းအတွင်း ဖြစ်ပွားခဲ့ကြောင်း သက်သေ"
+        },
+        {
+          "id": "c",
+          "textEn": "A matching recording from two wire services",
+          "textMm": "သတင်းဌာနကြီးနှစ်ခုထံမှ တူညီသော အသံသွင်းချက်"
+        },
+        {
+          "id": "d",
+          "textEn": "Confirmation that the clip spread organically",
+          "textMm": "အသံဖိုင်သည် သဘာဝအတိုင်း ပျံ့နှံ့ခဲ့ကြောင်း အတည်ပြုချက်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! The spectral check immediately revealed unnatural breathing gaps typical of voice cloning.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ အသံလှိုင်းစစ်ဆေးမှုတွင် AI အသံတုပဖန်တီးမှု၏ လက္ခဏာဖြစ်သော သဘာဝမကျသည့် အသက်ရှူကွာဟချက်များကို ချက်ချင်းတွေ့ရှိခဲ့သည်။"
+    },
+    {
+      "id": "c1-u11-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Challenge 7: Complete the Resilience Principle",
+      "titleMm": "စိန်ခေါ်မှု ၇ - ကြံ့ကြံ့ခံနိုင်စွမ်းမူဝါဒ ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the two exact words to complete the media-literacy guideline.",
+      "promptMm": "မီဒီယာသတိရှိမှု လမ်းညွှန်ချက်ဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Engagement algorithms often ",
+        " emotional outrage faster than newsrooms can protect ",
+        "."
+      ],
+      "correctAnswers": [
+        "amplify",
+        "credibility"
+      ],
+      "hintMm": "'ချဲ့ထွင်ဖြန့်ဝေသည်' (a...) နှင့် 'ယုံကြည်စိတ်ချရမှု' (c...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Amplify outrage' and 'protect credibility' are essential C1 media collocations.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'amplify outrage' နှင့် 'protect credibility' သည် C1 မီဒီယာအသုံးအနှုန်းများတွင် အဓိကပါဝင်သည်။"
+    },
+    {
+      "id": "c1-u11-l6-s8",
+      "type": "mcq",
+      "titleEn": "Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အသံဖိအား စစ်ဆေးချက်",
+      "promptEn": "Which stress pattern is accurate for 'corroborate' and 'credibility'?",
+      "promptMm": "'corroborate' နှင့် 'credibility' တို့အတွက် မှန်ကန်သော အသံဖိအားပုံစံကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "COR-ro-bo-rate  /  CRE-di-bi-li-ty",
+          "textMm": "ပထမအသံ / ပထမအသံ"
+        },
+        {
+          "id": "b",
+          "textEn": "cor-ROB-o-rate  /  cre-di-BIL-i-ty",
+          "textMm": "ဒုတိယအသံ / တတိယအသံ"
+        },
+        {
+          "id": "c",
+          "textEn": "cor-ro-BO-rate  /  cre-DI-bi-li-ty",
+          "textMm": "တတိယအသံ / ဒုတိယအသံ"
+        },
+        {
+          "id": "d",
+          "textEn": "cor-ro-bo-RATE  /  cre-di-bi-li-TY",
+          "textMm": "နောက်ဆုံးအသံ / နောက်ဆုံးအသံ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! cor-ROB-o-rate (/kəˈrɒb.ə.reɪt/) and cre-di-BIL-i-ty (/ˌkred.əˈbɪl.ə.ti/).",
+      "feedbackMm": "မှန်ကန်ပါသည်။ cor-ROB-o-rate (ဒုတိယအသံဖိ) နှင့် cre-di-BIL-i-ty (တတိယအသံဖိ) ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u11-l6-s9",
+      "type": "word_order",
+      "titleEn": "Challenge 9: Final Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ - နောက်ဆုံး ပေါင်းစပ်တည်ဆောက်မှု",
+      "promptEn": "Assemble the final C1 verification statement.",
+      "promptMm": "နောက်ဆုံး C1 သတင်းစိစစ်ရေး ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "လုပ်ကြံဖန်တီးထားသော အသံဖိုင် ထွက်ပေါ်လာပြီးလျှင်ပြီးချင်း စုပေါင်းအကောင့်များက အလုံပိတ်အဖွဲ့များထဲသို့ ချဲ့ထွင်ဖြန့်ဝေခဲ့ကြသည်။",
+      "scrambledWords": [
+        "No sooner had",
+        "than coordinated accounts",
+        "the fabricated audio surfaced",
+        "amplified it across groups."
+      ],
+      "correctOrder": [
+        "No sooner had",
+        "the fabricated audio surfaced",
+        "than coordinated accounts",
+        "amplified it across groups."
+      ],
+      "feedbackEn": "Unit 11 Boss Quiz conquered! You now command C1 media-literacy and digital-verification English.",
+      "feedbackMm": "Unit 11 Boss Quiz ကို အောင်မြင်စွာ ကျော်ဖြတ်နိုင်ခဲ့ပါပြီ။ မီဒီယာသတိရှိမှုနှင့် ဒစ်ဂျစ်တယ်သတင်းစိစစ်ရေး အင်္ဂလိပ်စာကို C1 အဆင့် ကျွမ်းကျင်မှုဖြင့် အသုံးပြုနိုင်ပါပြီ။"
+    }
+  ]
+}

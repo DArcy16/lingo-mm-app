@@ -1,0 +1,137 @@
+{
+  "lessonId": "a1-u8-l4",
+  "unitId": "a1-u8",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Home & Rooms: Reading Comprehension",
+  "titleMm": "အိမ်နှင့် အခန်းများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u8-l5",
+  "slides": [
+    {
+      "id": "a1-u8-l4-s1",
+      "type": "intro",
+      "titleEn": "May's New Apartment",
+      "titleMm": "မေ့ရဲ့ တိုက်ခန်းအသစ်",
+      "scenarioEn": "May just moved into a cozy apartment in Sanchaung, Yangon. Read her message to her friend Nyi Nyi and tap any highlighted word for its meaning.",
+      "scenarioMm": "မေက ရန်ကုန်၊ စမ်းချောင်းက တိုက်ခန်းလေးတစ်ခုကို ပြောင်းလာတာ မကြာသေးပါဘူး။ သူ့သူငယ်ချင်း ညီညီ့ဆီ ပို့ထားတဲ့ စာလေးကို ဖတ်ပြီး အရောင်တင်ထားတဲ့ စကားလုံးတွေကို နှိပ်ကြည့်ပါ။",
+      "goalEn": "Read a short message about a home and find key details accurately.",
+      "goalMm": "အိမ်အကြောင်းရေးထားတဲ့ စာတိုလေးကို ဖတ်ပြီး အဓိကအချက်အလက်တွေကို မှန်ကန်စွာ ရှာဖွေနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "floor", "mm": "အထပ်", "phonetic": "ဖလော(ရ်)" },
+        { "word": "cozy", "mm": "သက်သောင့်သက်သာရှိပြီး နွေးထွေးသော", "phonetic": "ကိုဇီ" },
+        { "word": "fridge", "mm": "ရေခဲသေတ္တာ", "phonetic": "ဖရစ်ဂျ်" }
+      ]
+    },
+    {
+      "id": "a1-u8-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Chat Message from May",
+      "titleMm": "မေ့ဆီမှ စာတို",
+      "format": "chat",
+      "senderOrAuthor": "May (Sanchaung, Yangon)",
+      "paragraphs": [
+        {
+          "en": "Hi Nyi Nyi! Come visit my new apartment in Sanchaung this Saturday. It is on the third floor, so it is very quiet and bright.",
+          "mm": "ဟိုင်း ညီညီ! ဒီစနေနေ့ စမ်းချောင်းက ငါ့တိုက်ခန်းအသစ်ကို အလည်လာခဲ့နော်။ တတိယထပ်မှာဆိုတော့ အရမ်းတိတ်ဆိတ်ပြီး အလင်းရောင်လည်း ကောင်းတယ်။"
+        },
+        {
+          "en": "There is a cozy living room with a grey sofa and a wooden table. Next to the living room, there is a small balcony with three green plants.",
+          "mm": "မီးခိုးရောင်ဆိုဖာနဲ့ သစ်သားစားပွဲပါတဲ့ နွေးထွေးသက်သောင့်သက်သာရှိတဲ့ ဧည့်ခန်းတစ်ခုရှိတယ်။ ဧည့်ခန်းဘေးမှာ အစိမ်းရောင်အပင်သုံးပင်နဲ့ ဝရန်တာသေးသေးလေး ရှိတယ်။"
+        },
+        {
+          "en": "My bedroom is next to the bathroom. In the kitchen, there is a new fridge and a small stove. I will make iced coffee for you!",
+          "mm": "ငါ့အိပ်ခန်းက ရေချိုးခန်းဘေးမှာ။ မီးဖိုချောင်ထဲမှာ ရေခဲသေတ္တာအသစ်တစ်လုံးနဲ့ မီးဖိုသေးသေးလေး ရှိတယ်။ မင်းအတွက် ကော်ဖီအေး ဖျော်တိုက်မယ်နော်!"
+        }
+      ],
+      "glossary": [
+        { "word": "apartment", "partOfSpeech": "noun", "mm": "တိုက်ခန်း", "phonetic": "/əˈpɑːt.mənt/" },
+        { "word": "floor", "partOfSpeech": "noun", "mm": "အထပ် / ကြမ်းပြင်", "phonetic": "/flɔːr/" },
+        { "word": "bright", "partOfSpeech": "adjective", "mm": "အလင်းရောင်ကောင်းသော", "phonetic": "/braɪt/" },
+        { "word": "cozy", "partOfSpeech": "adjective", "mm": "နွေးထွေးသက်သောင့်သက်သာရှိသော", "phonetic": "/ˈkəʊ.zi/" },
+        { "word": "balcony", "partOfSpeech": "noun", "mm": "ဝရန်တာ", "phonetic": "/ˈbæl.kə.ni/" },
+        { "word": "fridge", "partOfSpeech": "noun", "mm": "ရေခဲသေတ္တာ", "phonetic": "/frɪdʒ/" }
+      ]
+    },
+    {
+      "id": "a1-u8-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Which floor is May's apartment on?",
+      "promptMm": "မေ့ရဲ့ တိုက်ခန်းက ဘယ်နှထပ်မှာ ရှိသလဲ?",
+      "options": [
+        { "id": "a", "textEn": "The first floor", "textMm": "ပထမထပ်" },
+        { "id": "b", "textEn": "The second floor", "textMm": "ဒုတိယထပ်" },
+        { "id": "c", "textEn": "The third floor", "textMm": "တတိယထပ်" }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! May wrote: 'It is on the third floor, so it is very quiet and bright.'",
+      "feedbackMm": "မှန်ပါတယ်! မေက 'It is on the third floor' (တတိယထပ်မှာ) လို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Based on May's message, is this statement True or False?",
+      "promptMm": "မေ့စာတိုအရ အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "statementEn": "There are three green plants on the balcony.",
+      "statementMm": "ဝရန်တာမှာ အစိမ်းရောင်အပင်သုံးပင် ရှိတယ်။",
+      "excerptEn": "Next to the living room, there is a small balcony with three green plants.",
+      "correctAnswer": true,
+      "feedbackEn": "True! May has three green plants on her small balcony.",
+      "feedbackMm": "မှန်ပါတယ်! ဝရန်တာသေးသေးလေးမှာ အစိမ်းရောင်အပင်သုံးပင် (three green plants) ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l4-s5",
+      "type": "match_pairs",
+      "titleEn": "Glossary Match",
+      "titleMm": "ဝေါဟာရ တွဲစပ်ပါ",
+      "promptEn": "Match the words from May's message to their Myanmar meanings.",
+      "promptMm": "မေ့စာတိုထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "floor", "rightText": "အထပ်", "audioText": "floor" },
+        { "id": "p2", "leftText": "cozy", "rightText": "နွေးထွေးသက်သောင့်သက်သာရှိသော", "audioText": "cozy" },
+        { "id": "p3", "leftText": "fridge", "rightText": "ရေခဲသေတ္တာ", "audioText": "fridge" },
+        { "id": "p4", "leftText": "bright", "rightText": "အလင်းရောင်ကောင်းသော", "audioText": "bright" }
+      ],
+      "feedbackEn": "Great job! These words are super useful when looking for an apartment.",
+      "feedbackMm": "အရမ်းကောင်းတယ်! ဒီစကားလုံးတွေက တိုက်ခန်းရှာတဲ့အခါ အရမ်းအသုံးဝင်ပါတယ်။",
+      "srsSeed": {
+        "term": "fridge",
+        "meaningMm": "ရေခဲသေတ္တာ",
+        "exampleEn": "There is a new fridge in the kitchen."
+      }
+    },
+    {
+      "id": "a1-u8-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Summary",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank using a detail from May's message.",
+      "promptMm": "မေ့စာတိုထဲက အချက်အလက်အတိုင်း ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["May's bedroom is next to the ", "."],
+      "correctAnswers": ["bathroom"],
+      "wordBank": ["bathroom", "balcony", "kitchen"],
+      "hintMm": "မေ့အိပ်ခန်းက ဘယ်အခန်းဘေးမှာ ရှိတာလဲ?",
+      "feedbackEn": "Exact match! May wrote: 'My bedroom is next to the bathroom.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! မေ့အိပ်ခန်းက ရေချိုးခန်းဘေးမှာ (next to the bathroom) ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "on the third floor", "mm": "တတိယထပ်မှာ" },
+        { "en": "quiet and bright", "mm": "တိတ်ဆိတ်ပြီး အလင်းရောင်ကောင်းသော" },
+        { "en": "cozy living room", "mm": "နွေးထွေးသက်သောင့်သက်သာရှိတဲ့ ဧည့်ခန်း" },
+        { "en": "next to the bathroom", "mm": "ရေချိုးခန်းဘေးမှာ" }
+      ],
+      "closingNoteEn": "Well read! Next, learn to write clean English sentences about your own home.",
+      "closingNoteMm": "ဖတ်ရှုနားလည်မှု ကောင်းမွန်ပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်အိမ်အကြောင်း ဝါကျရေးကြည့်ကြမယ်။"
+    }
+  ]
+}

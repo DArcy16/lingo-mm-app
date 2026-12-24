@@ -1,0 +1,160 @@
+{
+  "lessonId": "c2-u12-l5",
+  "unitId": "c2-u12",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Capstone Synthesis: Oratory, Thought Leadership & Mastery: Sentence Writing",
+  "titleMm": "နိဂုံးချုပ်ပေါင်းစပ်မှု — မိန့်ခွန်းပြောကြားခြင်း၊ အတွေးအခေါ်ဦးဆောင်မှုနှင့် အဆင့်မြင့်ကျွမ်းကျင်မှု — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u12-l6",
+  "slides": [
+    {
+      "id": "c2-u12-l5-s1",
+      "type": "intro",
+      "titleEn": "Drafting Your Capstone Keynote",
+      "titleMm": "နိဂုံးချုပ် မိန့်ခွန်းစာတို ရေးသားခြင်း",
+      "scenarioEn": "Bring every C2 skill together—synthesis, restraint, inversion, and authentic conviction—into one concise keynote close.",
+      "scenarioMm": "ပေါင်းစပ်သုံးသပ်မှု၊ ထိန်းချုပ်တည်ငြိမ်မှု၊ ပြောင်းပြန်ဝါကျဖွဲ့စည်းပုံနှင့် စစ်မှန်သောယုံကြည်ချက်တို့ကို နိဂုံးချုပ်မိန့်ခွန်းတစ်ပုဒ်တည်းတွင် ပေါင်းစပ်ရေးသားပါ။",
+      "goalEn": "Write a 60+ word keynote statement using Whether… or…, Rarely, if ever, and not least because.",
+      "goalMm": "Whether… or…၊ Rarely, if ever နှင့် not least because တို့ကို သုံး၍ စကားလုံး ၆၀ ကျော်ပါသော မိန့်ခွန်းစာတို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u12-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Move Capstone Keynote Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ နိဂုံးချုပ်မိန့်ခွန်း ရေးနည်းပုံစံ",
+      "patternTitleEn": "Synthesize Tension → Deliver Measured Truth → Close With Purpose",
+      "patternTitleMm": "နယ်ပယ်များကိုပေါင်းစပ် → တည်ငြိမ်သောအမှန်တရားပြ → ရည်မှန်းချက်ဖြင့်ပိတ်သိမ်း",
+      "burmeseOrderBlocks": [
+        "မတူကွဲပြားသော နယ်ပယ်များကို ပေါင်းစပ်ပါ",
+        "တည်ငြိမ်သော ပြောင်းပြန်ဝါကျဖြင့် အနှစ်သာရပြပါ",
+        "အရေးအကြီးဆုံးအကြောင်းရင်းဖြင့် ပိတ်သိမ်းပါ"
+      ],
+      "englishOrderBlocks": [
+        "Whether [A], [B], or [C], it falls to...",
+        "Rarely, if ever, does [myth]...",
+        "...not least because [enduring value]."
+      ],
+      "noteMm": "ဤ ၃ ဆင့်ပုံစံသည် မိန့်ခွန်းတစ်ခုလုံးကို အစမှအဆုံး ဩဇာညောင်းပြီး မှတ်မိလွယ်စေပါသည်။"
+    },
+    {
+      "id": "c2-u12-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Synthesizing Scope",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — နယ်ပယ်ပေါင်းစပ်ခြင်း",
+      "promptEn": "Assemble the framing sentence.",
+      "promptMm": "နယ်ပယ်ပေါင်းစပ်ဝါကျကို ပြန်စီပါ။",
+      "meaningMm": "ဥပဒေ သို့မဟုတ် သိပ္ပံအကြောင်း ဆွေးနွေးသည်ဖြစ်စေ ရှင်းလင်းပြတ်သားမှုသည် အမြဲအရေးကြီးသည်။",
+      "scrambledWords": [
+        "we debate law",
+        "clarity always matters.",
+        "Whether",
+        "or science,"
+      ],
+      "correctOrder": [
+        "Whether",
+        "we debate law",
+        "or science,",
+        "clarity always matters."
+      ],
+      "feedbackEn": "Clean framing line.",
+      "feedbackMm": "ပြတ်သားသော အဖွင့်ဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Word-Bank Gravitas",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — စကားလုံးရွေးဖြည့်ခြင်း",
+      "promptEn": "Choose the two exact capstone terms.",
+      "promptMm": "အသင့်တော်ဆုံး နိဂုံးချုပ်ဝေါဟာရ နှစ်ခုကို ရွေးဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "Lasting ",
+        " relies on disciplined ",
+        " rather than empty slogans."
+      ],
+      "correctAnswers": [
+        "eloquence",
+        "synthesis"
+      ],
+      "wordBank": [
+        "eloquence",
+        "synthesis",
+        "opacity",
+        "triage"
+      ],
+      "hintMm": "နှုတ်မှုအတတ်နှင့် ပေါင်းစပ်သုံးသပ်မှုကို ရွေးပါ။",
+      "feedbackEn": "Strong closing diction.",
+      "feedbackMm": "အလွန်လေးနက်သော အသုံးအနှုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Inversion",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — ပြောင်းပြန်ဝါကျ ရိုက်ထည့်ခြင်း",
+      "promptEn": "Type the missing emphatic words.",
+      "promptMm": "လိုအပ်နေသော အလေးအနက်စကားလုံးများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " does inflated prose persuade a skeptical room, ",
+        " it hides weak reasoning."
+      ],
+      "correctAnswers": [
+        "Rarely, if ever,",
+        "not least because"
+      ],
+      "hintMm": "'Rarely, if ever,' နှင့် 'not least because' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Master-level syntax.",
+      "feedbackMm": "အဆင့်မြင့်ကျွမ်းကျင်သော ဝါကျဖွဲ့စည်းပုံ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free-Write: Capstone Keynote Statement",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — C2 နိဂုံးချုပ် မိန့်ခွန်းစာတို",
+      "promptEn": "Write a 60+ word closing keynote statement reflecting on why clarity, nuance, and perseverance matter in global leadership.",
+      "promptMm": "ကမ္ဘာလုံးဆိုင်ရာ ဦးဆောင်မှုတွင် ရှင်းလင်းပြတ်သားမှု၊ သိမ်မွေ့သောအမြင်နှင့် ဇွဲလုံ့လတို့ အဘယ်ကြောင့် အရေးကြီးကြောင်း စကားလုံး ၆၀ ကျော်ပါသော နိဂုံးချုပ်မိန့်ခွန်းစာတို ရေးသားပါ။",
+      "minWords": 60,
+      "placeholderEn": "Whether we evaluate treaties, health systems, or emerging algorithms, ...",
+      "requiredKeywords": [
+        "Whether",
+        "Rarely, if ever,",
+        "not least because",
+        "perseverance"
+      ],
+      "selfCheckItems": [
+        "Opened by synthesizing multiple domains with 'Whether… or…'",
+        "Used 'Rarely, if ever,' inversion with poise",
+        "Elevated the core reason with 'not least because'",
+        "Included 'nuance', 'synthesis', or 'perseverance' in at least 60 words"
+      ],
+      "modelAnswerEn": "Whether we evaluate treaties, health systems, or emerging algorithms, it falls to principled communicators to pair global precision with authentic human nuance. Rarely, if ever, does lasting credibility emerge from inflated rhetoric or slogans alone; it grows through synthesis, intellectual honesty, and disciplined restraint. Carry that perseverance beyond this final lesson, not least because clear, empathetic English remains one of the strongest bridges across disciplines and cultures.",
+      "modelAnswerMm": "စာချုပ်များ၊ ကျန်းမာရေးစနစ်များ သို့မဟုတ် ပေါ်ထွန်းလာသော အယ်လ်ဂိုရီသမ်များကို အကဲဖြတ်သည်ဖြစ်စေ ကမ္ဘာ့အဆင့်တိကျမှုနှင့် စစ်မှန်သော လူသားသိမ်မွေ့မှုတို့ကို တွဲဖက်ပေးရန်မှာ မူဝါဒခိုင်မာသော ပြောဆိုဆက်သွယ်သူများ၏ တာဝန်ဖြစ်သည်။ ရေရှည်တည်တံ့သော ယုံကြည်စိတ်ချရမှုသည် ဖောင်းကားသော အပြောအဆိုများ သို့မဟုတ် ဆောင်ပုဒ်များသက်သက်မှ ပေါ်ပေါက်လာလေ့ မရှိသလောက် နည်းပါးပါသည်။ ပေါင်းစပ်သုံးသပ်မှု၊ အသိဉာဏ်ပညာဆိုင်ရာ ရိုးသားမှုနှင့် စည်းကမ်းရှိသော ထိန်းချုပ်မှုတို့မှသာ ကြီးထွားလာပါသည်။ ဤနောက်ဆုံးသင်ခန်းစာ၏ အလွန်သို့လည်း ထိုဇွဲလုံ့လကို ဆက်လက်သယ်ဆောင်သွားပါ၊ အထူးသဖြင့် ရှင်းလင်းပြီး စာနာမှုရှိသော အင်္ဂလိပ်စာသည် ပညာရပ်နှင့် ယဉ်ကျေးမှုနယ်ပယ်များအကြား အခိုင်မာဆုံး တံတားတစ်စင်း ဖြစ်နေသောကြောင့်ဖြစ်သည်။",
+      "feedbackEn": "Compare your keynote with the model close—you are writing at full C2 mastery.",
+      "feedbackMm": "သင်၏ နိဂုံးချုပ်မိန့်ခွန်းကို စံပြအဖြေနှင့် တိုက်ဆိုင်စစ်ဆေးပါ — သင်သည် C2 အဆင့် အပြည့်အဝဖြင့် ရေးသားနိုင်နေပါပြီ။"
+    },
+    {
+      "id": "c2-u12-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Whether [A] or [B], it falls to...",
+          "mm": "နယ်ပယ်များကို ပေါင်းစပ်၍ တာဝန်ကို ဖော်ပြပါ"
+        },
+        {
+          "en": "Move 2: Rarely, if ever, does...",
+          "mm": "တည်ငြိမ်လေးနက်သော ပြောင်းပြန်ဝါကျသုံးပါ"
+        },
+        {
+          "en": "Move 3: ...not least because...",
+          "mm": "အရေးအကြီးဆုံး အကြောင်းရင်းဖြင့် ပိတ်သိမ်းပါ"
+        }
+      ],
+      "closingNoteEn": "One final challenge remains: pass the C2 Unit 12 Capstone Boss Quiz at 80%+ to finish all 72 units of Lingo MM!",
+      "closingNoteMm": "နောက်ဆုံးစိန်ခေါ်မှုတစ်ခုသာ ကျန်ပါတော့သည်။ Lingo MM ၏ အခန်း ၇၂ ခန်းလုံးကို ပြီးမြောက်ရန် C2 Unit 12 အခန်းဆုံး စစ်ဆေးမှုကို ၈၀%+ ဖြင့် အောင်မြင်လိုက်ပါ။"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "lessonId": "a2-u1-l5",
+  "unitId": "a2-u1",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Past Stories & Memories: Sentence Writing",
+  "titleMm": "အတိတ်က အဖြစ်အပျက်နှင့် အမှတ်တရများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u1-l6",
+  "slides": [
+    {
+      "id": "a2-u1-l5-s1",
+      "type": "intro",
+      "titleEn": "Write a Short Past Story",
+      "titleMm": "အတိတ်အမှတ်တရ စာတိုရေးသားခြင်း",
+      "scenarioEn": "In Myanmar, 'ခဲ့တယ်' at the end marks the past. In English, change the verb right after the subject and place the past time word at the start or end.",
+      "scenarioMm": "မြန်မာလိုမှာ 'ခဲ့တယ်' ကို နောက်ဆုံးထားပြီး အတိတ်ကိုပြပါတယ်။ အင်္ဂလိပ်လိုမှာတော့ ကတ္တားနောက်က ကြိယာကို အတိတ်ပုံစံပြောင်းပြီး အတိတ်အချိန်ပြစကားလုံးကို အစ သို့မဟုတ် အဆုံးမှာ ထားရေးရပါတယ်။",
+      "goalEn": "Write accurate Past Simple sentences and a short paragraph about a favorite memory.",
+      "goalMm": "Past Simple ဝါကျတွေကို မှန်ကန်စွာရေးပြီး ကိုယ့်ရဲ့အမှတ်တရတစ်ခုအကြောင်း စာပိုဒ်တိုလေး ရေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "night market", "mm": "ညဈေး", "phonetic": "နိုက်တ် မားကက်" },
+        { "word": "during", "mm": "...အတွင်းမှာ", "phonetic": "ဂျူးရင်း" },
+        { "word": "because", "mm": "ဘာကြောင့်လဲဆိုတော့", "phonetic": "ဘီကော့(စ်)" }
+      ]
+    },
+    {
+      "id": "a2-u1-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese SOV → English SVO (Past Simple)",
+      "titleMm": "မြန်မာ SOV မှ အင်္ဂလိပ် SVO သို့ (Past Simple)",
+      "patternTitleEn": "Subject + Past Verb + Object + Past Time",
+      "patternTitleMm": "ကတ္တား + အတိတ်ကြိယာ + ကံ + အတိတ်အချိန်",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော်", "role": "subject" },
+        { "label": "Time", "textMm": "မနေ့က", "role": "time" },
+        { "label": "Object", "textMm": "သူငယ်ချင်းဟောင်းတစ်ယောက်နဲ့", "role": "object" },
+        { "label": "Past Verb", "textMm": "တွေ့ခဲ့တယ်။", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "I", "role": "subject" },
+        { "label": "Past Verb", "textEn": "met", "role": "verb" },
+        { "label": "Object", "textEn": "an old friend", "role": "object" },
+        { "label": "Time", "textEn": "yesterday.", "role": "time" }
+      ],
+      "noteMm": "အတိတ်အကြောင်းရေးရင် ကတ္တားနောက်က ကြိယာကို အတိတ်ပုံစံ ('met', 'went', 'visited') ပြောင်းပြီး 'yesterday / last weekend' ကို ဝါကျအဆုံး (သို့) အစမှာ ထားရေးပါ။"
+    },
+    {
+      "id": "a2-u1-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁)",
+      "promptEn": "Put the words in English order to describe last night's outing.",
+      "promptMm": "မနေ့က ညဈေးသွားခဲ့တယ်လို့ ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မနေ့က ကျွန်တော်တို့ ညဈေးကို သွားခဲ့ကြတယ်။",
+      "scrambledWords": ["yesterday.", "to the night market", "We", "went"],
+      "correctOrder": ["We", "went", "to the night market", "yesterday."],
+      "feedbackEn": "Clean SVO order! 'We' + 'went' + 'to the night market' + 'yesterday.'",
+      "feedbackMm": "အစီအစဉ်အရမ်းမှန်ပါတယ်! 'We' + 'went' + 'to the night market' + 'yesterday.' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a2-u1-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂)",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb form after 'didn't'.",
+      "promptMm": "'didn't' နောက်မှာ မှန်ကန်တဲ့ ကြိယာပုံစံကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["She didn't ", " anything because the shops were closed."],
+      "correctAnswers": ["buy"],
+      "wordBank": ["buy", "bought", "buying"],
+      "hintMm": "'didn't' ပါရင် မူရင်းကြိယာကိုပဲ ပြန်သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! Always use the base verb ('buy') after 'didn't'.",
+      "feedbackMm": "မှန်ပါတယ်! 'didn't' နောက်မှာ မူရင်းကြိယာ 'buy' ကိုပဲ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "didn't buy",
+        "meaningMm": "မဝယ်ခဲ့ဘူး",
+        "exampleEn": "She didn't buy anything because the shops were closed."
+      }
+    },
+    {
+      "id": "a2-u1-l5-s5",
+      "type": "word_order",
+      "titleEn": "Guided Builder 3",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃)",
+      "promptEn": "Arrange the tiles to talk about taking photos on a family trip.",
+      "promptMm": "မိသားစုခရီးစဉ်အတွင်း ဓာတ်ပုံအများကြီး ရိုက်ခဲ့တယ်လို့ ပြောတဲ့ဝါကျစီပါ။",
+      "meaningMm": "မိသားစုခရီးစဉ်အတွင်းမှာ ကျွန်တော် ဓာတ်ပုံတွေအများကြီး ရိုက်ခဲ့တယ်။",
+      "scrambledWords": ["during our family trip.", "many photos", "I", "took"],
+      "correctOrder": ["I", "took", "many photos", "during our family trip."],
+      "feedbackEn": "Great sentence! 'I' + 'took' + 'many photos' + 'during our family trip.'",
+      "feedbackMm": "ဝါကျအရမ်းလှပါတယ်! 'I' + 'took' + 'many photos' + 'during our family trip.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a2-u1-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: A Happy Memory",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — ပျော်စရာအမှတ်တရတစ်ခု",
+      "promptEn": "Write 3–4 sentences about what you did last weekend or a happy trip memory. Include 'last' and 'went'.",
+      "promptMm": "ပြီးခဲ့တဲ့ပိတ်ရက်က ဘာလုပ်ခဲ့လဲ (သို့) ပျော်စရာခရီးသွားအမှတ်တရတစ်ခုအကြောင်း 'last' နဲ့ 'went' ထည့်သုံးပြီး ဝါကျ ၃–၄ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 15,
+      "placeholderEn": "Last weekend, I went to a café with my best friend. We ate noodles and talked for two hours...",
+      "requiredKeywords": ["went", "last"],
+      "selfCheckItems": [
+        { "en": "I used at least two Past Simple verbs (e.g., went, ate, visited, watched).", "mm": "အတိတ်ကြိယာ အနည်းဆုံး ၂ လုံး (went, ate, visited, watched စသည်) ထည့်သုံးထားတယ်။" },
+        { "en": "I included a past time expression (e.g., last weekend, yesterday, last year).", "mm": "အတိတ်အချိန်ပြစကားစု (last weekend, yesterday စသည်) ထည့်ရေးထားတယ်။" },
+        { "en": "I connected my ideas naturally (e.g., with 'and' or 'because').", "mm": "'and' သို့မဟုတ် 'because' နဲ့ ဝါကျတွေကို သဘာဝကျကျ ချိတ်ဆက်ထားတယ်။" }
+      ],
+      "modelAnswerEn": "Last weekend, I went to Kandawgyi Park with my cousins. We walked around the lake, ate delicious snacks, and took many photos. It was a very happy memory because we laughed all afternoon.",
+      "modelAnswerMm": "ပြီးခဲ့တဲ့ပိတ်ရက်က ဝမ်းကွဲမောင်နှမတွေနဲ့ ကန်တော်ကြီးပန်းခြံကို သွားခဲ့တယ်။ ကန်ပတ်လမ်းမှာ လမ်းလျှောက်၊ အရသာရှိတဲ့ မုန့်တွေစားပြီး ဓာတ်ပုံတွေအများကြီး ရိုက်ခဲ့ကြတယ်။ တစ်နေ့ခင်းလုံး ရယ်မောနေခဲ့ရလို့ အရမ်းပျော်စရာကောင်းတဲ့ အမှတ်တရတစ်ခု ဖြစ်ခဲ့တယ်။",
+      "feedbackEn": "Awesome storytelling! Compare your paragraph with the model answer to check your past verbs.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! နမူနာအဖြေလေးနဲ့ ယှဉ်ကြည့်ပြီး အတိတ်ကြိယာတွေ မှန်/မမှန် ပြန်စစ်ကြည့်ပါဦး။"
+    },
+    {
+      "id": "a2-u1-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "I met an old friend yesterday.", "mm": "မနေ့က သူငယ်ချင်းဟောင်းတစ်ယောက်နဲ့ တွေ့ခဲ့တယ်။" },
+        { "en": "We went to the night market.", "mm": "ကျွန်တော်တို့ ညဈေးကို သွားခဲ့ကြတယ်။" },
+        { "en": "She didn't buy anything.", "mm": "သူမ ဘာမှမဝယ်ခဲ့ဘူး။" },
+        { "en": "I took many photos during our trip.", "mm": "ခရီးစဉ်အတွင်း ဓာတ်ပုံအများကြီး ရိုက်ခဲ့တယ်။" }
+      ],
+      "closingNoteEn": "Ready for your first A2 Boss Quiz! Score 80% or higher to unlock A2 Unit 2.",
+      "closingNoteMm": "A2 ရဲ့ ပထမဆုံး Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်နေပါပြီ! ၈၀% နဲ့အထက်ရအောင် ဖြေပြီး A2 Unit 2 ကို ဖွင့်လိုက်ကြရအောင်။"
+    }
+  ]
+}

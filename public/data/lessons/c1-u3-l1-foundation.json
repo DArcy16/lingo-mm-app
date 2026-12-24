@@ -1,0 +1,227 @@
+{
+  "lessonId": "c1-u3-l1",
+  "unitId": "c1-u3",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Accountability, Credibility & Crisis Inversion",
+  "titleMm": "တာဝန်ခံမှု၊ ယုံကြည်စိတ်ချရမှုနှင့် အကျပ်အတည်းသဒ္ဒါ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u3-l2",
+  "slides": [
+    {
+      "id": "c1-u3-l1-s1",
+      "type": "intro",
+      "titleEn": "C1 Unit 3: Crisis Communication & Reputation",
+      "titleMm": "C1 ယူနစ် ၃ - အကျပ်အတည်းကာလ ဆက်သွယ်ပြောဆိုမှုနှင့် ဂုဏ်သိက္ခာထိန်းသိမ်းခြင်း",
+      "scenarioEn": "When a major service outage, product defect, or viral rumor strikes, every word a leader publishes is scrutinized. Master C1 crisis vocabulary and emphatic inversion to speak with clarity and calm authority.",
+      "scenarioMm": "ဝန်ဆောင်မှုပြတ်တောက်မှုကြီး၊ ထုတ်ကုန်ချို့ယွင်းမှု သို့မဟုတ် ကောလာဟလပျံ့နှံ့မှုဖြစ်ပွားချိန်တွင် ခေါင်းဆောင်တစ်ဦးပြောသော စကားလုံးတိုင်းကို လူထုကအနုစိတ်စောင့်ကြည့်ကြသည်။ C1 အကျပ်အတည်းဝေါဟာရနှင့် အလေးပေးသဒ္ဒါများကို ကျွမ်းကျင်စွာသုံးတတ်စေမည်။",
+      "goalEn": "Master 6 crisis-management terms and deploy 'At no point did…' and 'Only by + V-ing + can…' with C1 precision.",
+      "goalMm": "အကျပ်အတည်းစီမံခန့်ခွဲမှု ဝေါဟာရ ၆ လုံးနှင့် 'At no point did…' ၊ 'Only by + V-ing + can…' သဒ္ဒါပုံစံများကို တိကျစွာအသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "repercussion",
+        "rectify",
+        "backlash",
+        "allegation",
+        "credibility",
+        "unequivocal"
+      ]
+    },
+    {
+      "id": "c1-u3-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Crisis & Reputation Lexis",
+      "titleMm": "အကျပ်အတည်းနှင့် ဂုဏ်သိက္ခာဆိုင်ရာ ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "repercussion",
+          "ipa": "/ˌriː.pəˈkʌʃ.ən/",
+          "mm": "နောက်ဆက်တွဲဆိုးကျိုး / ဂယက်ရိုက်ခတ်မှု",
+          "exampleEn": "Delaying the recall carried severe legal and reputational repercussions.",
+          "exampleMm": "ထုတ်ကုန်ပြန်လည်သိမ်းဆည်းမှုကို နှောင့်နှေးခြင်းက ပြင်းထန်သော ဥပဒေနှင့် ဂုဏ်သိက္ခာဆိုင်ရာ နောက်ဆက်တွဲဆိုးကျိုးများ ဖြစ်စေခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "rectify",
+          "ipa": "/ˈrek.tɪ.faɪ/",
+          "mm": "အမှားကို ချက်ချင်းပြန်လည်ပြုပြင်တည့်မတ်သည်",
+          "exampleEn": "Our engineering team is working around the clock to rectify the billing fault.",
+          "exampleMm": "ကျွန်ုပ်တို့၏ အင်ဂျင်နီယာအဖွဲ့သည် ငွေတောင်းခံမှုချို့ယွင်းချက်ကို ပြန်လည်ပြုပြင်တည့်မတ်ရန် နေ့ညမပြတ်လုပ်ဆောင်နေပါသည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "backlash",
+          "ipa": "/ˈbæk.læʃ/",
+          "mm": "ပြင်းထန်သော လူထုကန့်ကွက်တုံ့ပြန်မှု",
+          "exampleEn": "The vague press release triggered an immediate backlash across social media.",
+          "exampleMm": "မရေရာသော သတင်းထုတ်ပြန်ချက်က လူမှုကွန်ရက်တစ်ခွင်တွင် ချက်ချင်းပြင်းထန်သော ကန့်ကွက်တုံ့ပြန်မှုကို ဖြစ်စေခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "allegation",
+          "ipa": "/ˌæl.əˈɡeɪ.ʃən/",
+          "mm": "စွပ်စွဲချက် (သက်သေမပြရသေးသော)",
+          "exampleEn": "We take every allegation of misconduct seriously and have launched an independent audit.",
+          "exampleMm": "စည်းကမ်းဖောက်ဖျက်မှုစွပ်စွဲချက်တိုင်းကို အလေးအနက်ထားပြီး သီးခြားစစ်ဆေးမှု စတင်ထားပါသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "credibility",
+          "ipa": "/ˌkred.əˈbɪl.ə.ti/",
+          "mm": "ယုံကြည်စိတ်ချရမှု / ဂုဏ်သိက္ခာ",
+          "exampleEn": "Rebuilding institutional credibility requires verifiable action rather than slogans.",
+          "exampleMm": "အဖွဲ့အစည်း၏ ယုံကြည်စိတ်ချရမှုကို ပြန်လည်တည်ဆောက်ရန် ဆောင်ပုဒ်များထက် သက်သေပြနိုင်သောလုပ်ဆောင်ချက် လိုအပ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "unequivocal",
+          "ipa": "/ˌʌn.ɪˈkwɪv.ə.kəl/",
+          "mm": "ပြတ်သားရှင်းလင်းပြီး ဒွိဟမရှိသော",
+          "exampleEn": "Customers expect an unequivocal apology, not a carefully hedged excuse.",
+          "exampleMm": "ဖောက်သည်များသည် ရှောင်လွှဲထားသောဆင်ခြေထက် ပြတ်သားရှင်းလင်းပြီး ဒွိဟမရှိသော တောင်းပန်မှုကို မျှော်လင့်ကြသည်။",
+          "partOfSpeech": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Emphatic Crisis Inversion & Cleft Focus",
+      "titleMm": "အကျပ်အတည်းကာလ အလေးပေးရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "ruleTitleEn": "'At no point did…' & 'Only by + V-ing + can/will…'",
+      "ruleTitleMm": "'At no point did…' နှင့် 'Only by + V-ing + can/will…' သဒ္ဒါ",
+      "explanationEn": "In crisis statements, 'At no point + aux + S + V' delivers a firm, verifiable denial without sounding defensive. 'Only by + V-ing + aux + S + V' highlights the single decisive remedy—remembering to invert the main clause immediately after the 'Only by…' phrase.",
+      "explanationMm": "အကျပ်အတည်းထုတ်ပြန်ချက်များတွင် 'At no point + aux + S + V' (မည်သည့်အချိန်တွင်မျှ ... မပြုလုပ်ခဲ့ပါ) ဖြင့် ခိုင်မာစွာငြင်းဆိုနိုင်သည်။ 'Only by + V-ing + aux + S + V' (... လုပ်ဆောင်မှသာလျှင် ... နိုင်မည်) တွင် ပင်မဝါကျ၌ ကြိယာအကူကို ကတ္တားရှေ့ပို့ (Inversion) ရသည်။",
+      "formula": "At no point + did/were + S + V | Only by + V-ing + can/will + S + V",
+      "examples": [
+        {
+          "en": "At no point were customer funds exposed to unauthorized access.",
+          "mm": "မည်သည့်အချိန်တွင်မျှ ဖောက်သည်ငွေကြေးများသည် ခွင့်ပြုချက်မဲ့ဝင်ရောက်မှုနှင့် မကြုံတွေ့ခဲ့ပါ။"
+        },
+        {
+          "en": "Only by publishing a transparent audit can we restore public credibility.",
+          "mm": "ပွင့်လင်းမြင်သာသော စာရင်းစစ်အစီရင်ခံစာ ထုတ်ပြန်မှသာလျှင် လူထုယုံကြည်စိတ်ချရမှုကို ပြန်လည်တည်ဆောက်နိုင်ပါမည်။"
+        },
+        {
+          "en": "What matters most at this juncture is rectifying every affected account immediately.",
+          "mm": "ဤအချိန်ကာလတွင် အရေးကြီးဆုံးမှာ ထိခိုက်ခံရသော အကောင့်တိုင်းကို ချက်ချင်းပြန်လည်ပြုပြင်တည့်မတ်ပေးရန် ဖြစ်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l1-s4",
+      "type": "mcq",
+      "titleEn": "Precision Check: Crisis Vocabulary",
+      "titleMm": "တိကျမှုစစ်ဆေးခြင်း - အကျပ်အတည်းဝေါဟာရ",
+      "promptEn": "Which adjective describes an apology that leaves zero doubt or ambiguity about taking responsibility?",
+      "promptMm": "တာဝန်ယူမှုအပေါ် ဒွိဟသံသယလုံးဝမကျန်အောင် ပြတ်သားရှင်းလင်းသော တောင်းပန်မှုကို မည်သည့်စကားလုံးဖြင့် ဖော်ပြသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "unequivocal",
+          "textMm": "ပြတ်သားရှင်းလင်းပြီး ဒွိဟမရှိသော"
+        },
+        {
+          "id": "b",
+          "textEn": "untenable",
+          "textMm": "ဆက်လက်လက်ခံရန် မဖြစ်နိုင်သော"
+        },
+        {
+          "id": "c",
+          "textEn": "derivative",
+          "textMm": "မှီငြမ်းကူးယူထားသော"
+        },
+        {
+          "id": "d",
+          "textEn": "empirical",
+          "textMm": "လက်တွေ့သုတေသနအခြေခံသော"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! An 'unequivocal apology' accepts responsibility plainly without deflecting blame.",
+      "feedbackMm": "မှန်ပါတယ်။ 'unequivocal apology' ဆိုသည်မှာ ဆင်ခြေမပေးဘဲ တာဝန်ကို ပြတ်သားရှင်းလင်းစွာ ဝန်ခံတောင်းပန်ခြင်းဖြစ်သည်။",
+      "srsSeed": {
+        "en": "unequivocal",
+        "mm": "ပြတ်သားရှင်းလင်းပြီး ဒွိဟမရှိသော",
+        "exampleEn": "Customers expect an unequivocal apology, not a carefully hedged excuse."
+      }
+    },
+    {
+      "id": "c1-u3-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Mastering 'At no point' Inversion",
+      "titleMm": "'At no point' ရှေ့နောက်ပြောင်းသဒ္ဒါ လေ့ကျင့်ခန်း",
+      "promptEn": "Type the missing auxiliary verb to form an emphatic past denial.",
+      "promptMm": "အတိတ်ကာလ ခိုင်မာသောငြင်းဆိုချက်ဝါကျဖြစ်အောင် လိုအပ်သော ကြိယာအကူကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "At no point ",
+        " the leadership team attempt to conceal the outage."
+      ],
+      "correctAnswers": [
+        "did"
+      ],
+      "hintMm": "အတိတ်ကာလ (attempt = V1 ဖြစ်နေသဖြင့် d...)",
+      "feedbackEn": "Exact! 'At no point did + Subject + base verb' delivers crisp, formal clarity.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an 'Only by' Commitment",
+      "titleMm": "'Only by' ကတိကဝတ်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the words to construct an inverted C1 remediation commitment.",
+      "promptMm": "'Only by' ရှေ့နောက်ပြောင်း ကတိကဝတ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ချို့ယွင်းချက်ကို ချက်ချင်းပြန်လည်ပြုပြင်မှသာလျှင် ကျွန်ုပ်တို့သည် ယုံကြည်စိတ်ချရမှုကို ပြန်လည်တည်ဆောက်နိုင်ပါမည်။",
+      "scrambledWords": [
+        "we",
+        "rectifying",
+        "by",
+        "can",
+        "Only",
+        "credibility.",
+        "fault",
+        "the",
+        "rebuild"
+      ],
+      "correctOrder": [
+        "Only",
+        "by",
+        "rectifying",
+        "the",
+        "fault",
+        "can",
+        "we",
+        "rebuild",
+        "credibility."
+      ],
+      "feedbackEn": "Authoritative and concise! Notice 'can we rebuild' inverting right after 'Only by rectifying the fault'.",
+      "feedbackMm": "ခိုင်မာကျစ်လျစ်သော C1 ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "repercussion / backlash / allegation",
+          "mm": "နောက်ဆက်တွဲဆိုးကျိုး / ပြင်းထန်သောကန့်ကွက်မှု / စွပ်စွဲချက်"
+        },
+        {
+          "en": "rectify / credibility / unequivocal",
+          "mm": "ပြန်လည်ပြုပြင်တည့်မတ် / ယုံကြည်စိတ်ချရမှု / ပြတ်သားဒွိဟမရှိသော"
+        },
+        {
+          "en": "At no point did/were + S + V",
+          "mm": "မည်သည့်အချိန်တွင်မျှ ... မပြုလုပ်ခဲ့ပါ"
+        },
+        {
+          "en": "Only by + V-ing + can/will + S + V",
+          "mm": "... လုပ်ဆောင်မှသာလျှင် ... နိုင်ပါမည်"
+        }
+      ],
+      "closingNoteEn": "Next, step into an executive crisis war room responding to a live outage and viral backlash at 1.05x speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဝန်ဆောင်မှုပြတ်တောက်မှုနှင့် လူထုကန့်ကွက်မှုကို ကိုင်တွယ်နေသည့် အမှုဆောင်အရေးပေါ်အစည်းအဝေးကို 1.05x အမြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

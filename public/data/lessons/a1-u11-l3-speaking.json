@@ -1,0 +1,157 @@
+{
+  "lessonId": "a1-u11-l3",
+  "unitId": "a1-u11",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Health & Feelings: Speaking & Shadowing",
+  "titleMm": "ကျန်းမာရေးနှင့် ခံစားချက်များ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u11-l4",
+  "slides": [
+    {
+      "id": "a1-u11-l3-s1",
+      "type": "intro",
+      "titleEn": "Say How You Feel",
+      "titleMm": "ခံစားချက်ကို ပြောပြကြမယ်",
+      "scenarioEn": "Practice natural tone when checking on a friend or explaining that you feel tired or unwell.",
+      "scenarioMm": "သူငယ်ချင်းကို နေကောင်းရဲ့လား မေးတဲ့အခါနဲ့ ကိုယ်ပင်ပန်းနေကြောင်း၊ နေမကောင်းကြောင်း ပြောတဲ့အခါ သဘာဝကျတဲ့လေသံနဲ့ ပြောတတ်အောင် လေ့ကျင့်ကြရအောင်။",
+      "goalEn": "Pronounce 'headache' clearly and respond naturally in two health/feeling roleplays.",
+      "goalMm": "'headache' ကို အသံထွက်မှန်အောင် ပြောတတ်ပြီး Roleplay နှစ်ခုမှာ သဘာဝကျကျ ပြန်ဖြေနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "headache", "mm": "ခေါင်းကိုက်ခြင်း", "phonetic": "ဟက်ဒ်-အိတ်ခ်" },
+        { "word": "better", "mm": "ပိုသက်သာသော", "phonetic": "ဘက်တာ" },
+        { "word": "need rest", "mm": "အနားယူဖို့ လိုအပ်သည်", "phonetic": "နိဒ် ရက်စ်" }
+      ]
+    },
+    {
+      "id": "a1-u11-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံဖိအား လေ့ကျင့်ခြင်း",
+      "targetPhrase": "I have a headache.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "have", "stressed": false },
+        { "text": "a", "stressed": false },
+        { "text": "HEAD", "stressed": true },
+        { "text": "ache", "stressed": false }
+      ],
+      "mmPhonetic": "အိုင် ဟက်ဗ် အ ဟက်ဒ်-အိတ်ခ်",
+      "meaningMm": "ကျွန်တော် ခေါင်းကိုက်နေတယ်။",
+      "usageTipMm": "'HEAD' ကို ဖိထွက်ပြီး '-ache' ကို 'အိတ်ခ်' လို့ 'k' အသံနဲ့ အဆုံးသတ်ပါ။"
+    },
+    {
+      "id": "a1-u11-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Caring Check-In",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁)",
+      "promptEn": "Listen to the warm, caring tone and repeat at the same pace.",
+      "promptMm": "ဂရုတစိုက်မေးတဲ့ လေသံလေးကို နားထောင်ပြီး အတူတူ လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Are you okay? You look tired.",
+      "mmPhonetic": "အာ ယူ အိုကေ? ယူ လွတ်ခ် တိုင်းယက်ဒ်",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u11-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Feeling Better",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂)",
+      "promptEn": "Stress 'much' and 'better'. Repeat clearly!",
+      "promptMm": "'much' နဲ့ 'better' ကို ဖိပြီး ကြည်ကြည်လင်လင် လိုက်ပြောပါ။",
+      "targetText": "I feel much better today, thank you.",
+      "mmPhonetic": "အိုင် ဖီးလ် မတ်ချ် ဘက်တာ တူဒေး၊ သန့်ခ် ယူ",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u11-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Daily Check-In",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၁)",
+      "partnerName": "Hannah",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "How are you feeling today?",
+      "partnerLineMm": "ဒီနေ့ ဘယ်လိုနေလဲ / ဘယ်လိုခံစားရလဲ?",
+      "userPromptEn": "I am a little tired, but I feel happy.",
+      "userPromptMm": "နည်းနည်းတော့ ပင်ပန်းပေမဲ့ ပျော်ပါတယ်။",
+      "expectedKeywords": ["tired", "happy"]
+    },
+    {
+      "id": "a1-u11-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Not Feeling Well",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၂)",
+      "partnerName": "Mark",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "What is wrong? Are you sick?",
+      "partnerLineMm": "ဘာဖြစ်လို့လဲ? နေမကောင်းဘူးလား?",
+      "userPromptEn": "I have a headache. I need some rest.",
+      "userPromptMm": "ခေါင်းကိုက်နေတယ်။ ခဏနားဖို့ လိုနေတယ်။",
+      "expectedKeywords": ["headache", "rest"]
+    },
+    {
+      "id": "a1-u11-l3-s7",
+      "type": "mcq",
+      "titleEn": "Kind Reply Check",
+      "titleMm": "ဖော်ရွေကြင်နာတဲ့ အဖြေကို ရွေးပါ",
+      "promptEn": "Your coworker says: 'I have a fever today.' What is the kindest reply?",
+      "promptMm": "လုပ်ဖော်ကိုင်ဖက်က 'I have a fever today.' (ဒီနေ့ ဖျားနေတယ်) လို့ပြောရင် ဘယ်လိုပြန်ပြောတာ အသင့်တော်ဆုံးလဲ?",
+      "options": [
+        { "id": "a", "textEn": "I'm sorry to hear that. Please get some rest!", "textMm": "စိတ်မကောင်းပါဘူး။ ကောင်းကောင်းအနားယူလိုက်ပါနော်!" },
+        { "id": "b", "textEn": "Congratulations! That is great.", "textMm": "ဂုဏ်ယူပါတယ်! အရမ်းကောင်းတယ်။" },
+        { "id": "c", "textEn": "I am a teacher.", "textMm": "ကျွန်တော်က ဆရာပါ။" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Warm and natural! 'I'm sorry to hear that. Please get some rest!' is a great everyday phrase.",
+      "feedbackMm": "အရမ်းနွေးထွေးပြီး သဘာဝကျပါတယ်! တစ်ယောက်ယောက် နေမကောင်းရင် 'I'm sorry to hear that. Please get some rest!' လို့ ပြောနိုင်ပါတယ်။",
+      "srsSeed": {
+        "term": "Please get some rest!",
+        "meaningMm": "ကောင်းကောင်းအနားယူလိုက်ပါ!",
+        "exampleEn": "I'm sorry to hear that. Please get some rest!"
+      }
+    },
+    {
+      "id": "a1-u11-l3-s8",
+      "type": "word_order",
+      "titleEn": "Ask How Someone Feels",
+      "titleMm": "မေးခွန်းဝါကျ စီပါ",
+      "promptEn": "Arrange the words to ask how your friend is feeling today.",
+      "promptMm": "သူငယ်ချင်းကို ဒီနေ့ဘယ်လိုနေလဲ မေးတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ဒီနေ့ မင်း ဘယ်လိုခံစားရလဲ?",
+      "scrambledWords": ["today?", "feeling", "are you", "How"],
+      "correctOrder": ["How", "are you", "feeling", "today?"],
+      "feedbackEn": "Spot on! 'How are you feeling today?' is a warm way to check in.",
+      "feedbackMm": "မှန်ပါတယ်! 'How are you feeling today?' ဆိုတာ ဂရုတစိုက် မေးမြန်းတဲ့ ဝါကျကောင်းလေးပါ။"
+    },
+    {
+      "id": "a1-u11-l3-s9",
+      "type": "fill_blank",
+      "titleEn": "Complete the Sentence",
+      "titleMm": "ဝါကျဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb for 'He'.",
+      "promptMm": "'He' နဲ့ ကိုက်ညီတဲ့ ကြိယာကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["He ", " a small fever today."],
+      "correctAnswers": ["has"],
+      "wordBank": ["has", "have", "is"],
+      "hintMm": "'He' + ရောဂါလက္ခဏာ ('a small fever') ဆိုရင် 'has' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Correct! Use 'has' with 'he / she' before a symptom: 'He has a small fever.'",
+      "feedbackMm": "မှန်ပါတယ်! 'He / She' နဲ့ ရောဂါလက္ခဏာတွဲရင် 'has' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "How are you feeling today?", "mm": "ဒီနေ့ ဘယ်လိုခံစားရလဲ?" },
+        { "en": "I have a HEAD-ache.", "mm": "ကျွန်တော် ခေါင်းကိုက်နေတယ်။" },
+        { "en": "I feel much better today, thank you.", "mm": "ဒီနေ့ အများကြီးသက်သာလာပါပြီ၊ ကျေးဇူးပါ။" },
+        { "en": "I'm sorry to hear that. Get some rest!", "mm": "စိတ်မကောင်းပါဘူး။ ကောင်းကောင်းအနားယူပါ!" }
+      ],
+      "closingNoteEn": "Awesome speaking! Next, read a caring chat message from a friend.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ သူငယ်ချင်းတစ်ယောက် ပို့ထားတဲ့ ဂရုစိုက်မှုစာတိုလေး ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "lessonId": "c2-u4-l5",
+  "unitId": "c2-u4",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Philosophical Argumentation & Ethical Dilemmas: Sentence Writing",
+  "titleMm": "ဒဿနိကဗေဒဆိုင်ရာ ဆင်ခြင်တုံတရားနှင့် ကျင့်ဝတ်ဆိုင်ရာ အကျပ်အတည်းများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u4-l6",
+  "slides": [
+    {
+      "id": "c2-u4-l5-s1",
+      "type": "intro",
+      "titleEn": "Drafting a C2 Ethical Position Statement",
+      "titleMm": "C2 အဆင့် ကျင့်ဝတ်ရပ်တည်ချက် ကြေညာစာတမ်း ရေးသားခြင်း",
+      "scenarioEn": "A city council is debating whether to deploy automated facial-recognition cameras to speed up transit boarding and deter theft. Draft a 60+ word C2 ethics memo balancing utilitarian benefits against deontological safeguards.",
+      "scenarioMm": "မြို့တော်ကောင်စီတစ်ခုသည် အများသုံးသယ်ယူပို့ဆောင်ရေး မြန်ဆန်စေရန်နှင့် ခိုးမှုဟန့်တားရန် အလိုအလျောက် မျက်နှာမှတ်မိကင်မရာများ တပ်ဆင်သင့်မသင့် ဆွေးနွေးနေသည်။ အကျိုးရလဒ်နှင့် တာဝန်ဝတ္တရားကို ချိန်ညှိသည့် စကားလုံး ၆၀ ကျော်ပါ C2 ကျင့်ဝတ်မှတ်တမ်း ရေးသားပါ။",
+      "goalEn": "Write a 60+ word C2 ethical position combining 'Be that as it may', 'Should + S + V1', and 'Whether… or…'.",
+      "goalMm": "'Be that as it may'၊ 'Should + S + V1' နှင့် 'Whether… or…' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါ C2 ကျင့်ဝတ်ရပ်တည်ချက် ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "c2-u4-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C2 Ethical Deliberation Blueprint",
+      "titleMm": "C2 ကျင့်ဝတ်ချိန်ဆရေးသားမှု ၃ ဆင့်ပုံစံ",
+      "patternTitleEn": "Concede & Pivot (Be that as it may…) → Warn Contingency (Should + S + V1…) → Anchor Duty (Whether… or…)",
+      "patternTitleMm": "အသိအမှတ်ပြုကူးပြောင်း (Be that as it may…) → ကျင့်ဝတ်သတိပေး (Should + S + V1…) → စံနှုန်းပိတ်သိမ်း (Whether… or…)",
+      "burmeseOrderBlocks": [
+        "၁။ အကျိုးရလဒ်အမြင်အရ အားသာချက်ရှိသော်လည်း ကိုယ်ပိုင်လွတ်လပ်ခွင့်ကို ထိခိုက်နိုင်ကြောင်း တင်ပြခြင်း (Be that as it may)",
+        "၂။ အကယ်၍ စနစ်က ဘက်လိုက်မှုဖြစ်စေမည်ဆိုပါက အဖွဲ့အစည်းဆိုင်ရာ ကြံရာပါဖြစ်မှု ဖြစ်လာမည်ဟု သတိပေးခြင်း (Should + S + V1)",
+        "၃။ မြန်ဆန်မှုတိုးသည်ဖြစ်စေ မတိုးသည်ဖြစ်စေ အချိုးညီမှုနှင့် တာဝန်ခံမှု အမြဲတည်ရှိရမည်ဟု ပိတ်သိမ်းခြင်း (Whether… or…)"
+      ],
+      "englishOrderBlocks": [
+        "1. The utilitarian gains in [X] are clear; be that as it may, [paternalism/autonomy risk].",
+        "2. Should the council deploy [system] without [safeguard], it risks [complicity/moral hazard].",
+        "3. Whether [efficiency rises or falls], [equitable accountability / proportionality] must prevail."
+      ],
+      "noteMm": "ကျင့်ဝတ်ရပ်တည်ချက်ရေးသားရာတွင် တစ်ဖက်၏ လက်တွေ့အကျိုးကျေးဇူးကို ဦးစွာအသိအမှတ်ပြုခြင်းက သင်၏ ကျင့်ဝတ်ဆိုင်ရာ ကန့်ကွက်ချက်ကို ပိုမိုယုံကြည်စိတ်ချရပြီး လေးနက်စေသည်။"
+    },
+    {
+      "id": "c2-u4-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Conceding Before Pivoting",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — အသိအမှတ်ပြုပြီးမှ ကူးပြောင်းခြင်း",
+      "promptEn": "Assemble Move 1 using 'Be that as it may'.",
+      "promptMm": "'Be that as it may' ကိုသုံး၍ ပထမအဆင့် ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "ပိုမိုမြန်ဆန်စွာ စီးနင်းနိုင်မှု၏ အကျိုးရလဒ်မှာ ထင်ရှားသော်လည်း နိုင်ငံသားများ၏ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်ကို စွန့်လွှတ်၍မရပါ။",
+      "scrambledWords": [
+        "are clear;",
+        "The utilitarian gains",
+        "citizen autonomy",
+        "be that as it may,",
+        "cannot be sacrificed."
+      ],
+      "correctOrder": [
+        "The utilitarian gains",
+        "are clear;",
+        "be that as it may,",
+        "citizen autonomy",
+        "cannot be sacrificed."
+      ],
+      "feedbackEn": "Balanced, authoritative C2 opening.",
+      "feedbackMm": "ဟန်ချက်ညီပြီး ဩဇာရှိသော C2 စတင်ပုံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u4-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Conditional Ethical Safeguard",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — ကျင့်ဝတ်အကာအကွယ် သတိပေးချက်",
+      "promptEn": "Select the exact words to construct the 'Should + S + V1' warning.",
+      "promptMm": "'Should + S + V1' သတိပေးဝါကျဖြစ်အောင် စကားလုံးများ ရွေးချယ်ဖြည့်သွင်းပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "",
+        " the council outsource oversight to opaque vendors, it risks ",
+        " hazard and passive ",
+        "."
+      ],
+      "correctAnswers": [
+        "Should",
+        "moral",
+        "complicity"
+      ],
+      "wordBank": [
+        "Should",
+        "moral",
+        "complicity",
+        "Would",
+        "random"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Should (formal inversion) / ကျင့်ဝတ်အန္တရာယ် (moral hazard) / ကြံရာပါဖြစ်မှု",
+      "feedbackEn": "Exact—clean conditional inversion and sharp ethical vocabulary.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — သဒ္ဒါနှင့် ကျင့်ဝတ်ဝေါဟာရများ ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u4-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Anchoring Proportionality",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — အချိုးညီမှုဖြင့် ပိတ်သိမ်းခြင်း",
+      "promptEn": "Type the missing words to complete the universal duty statement.",
+      "promptMm": "အမြဲတည်မြဲရမည့် တာဝန်ဝတ္တရားဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " boarding speeds rise or fall, ",
+        " and transparent ",
+        " must govern public deployment."
+      ],
+      "correctAnswers": [
+        "Whether",
+        "proportionality",
+        "accountability"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...သည်ဖြစ်စေ (Whether) / အချိုးညီမှု / တာဝန်ယူတာဝန်ခံမှု",
+      "feedbackEn": "Authoritative ethical close.",
+      "feedbackMm": "လေးနက်ခိုင်မာသော ကျင့်ဝတ်ပိတ်သိမ်းဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u4-l5-s6",
+      "type": "short_answer",
+      "titleEn": "C2 Free-Write: Ethical Position Memo (60+ Words)",
+      "titleMm": "C2 ကိုယ်တိုင်ရေးသားခြင်း — ကျင့်ဝတ်ရပ်တည်ချက် မှတ်တမ်း (စကားလုံး ၆၀ နှင့်အထက်)",
+      "promptEn": "Write a 60+ word ethics memo advising a city council on deploying facial-recognition cameras in public transit. Include (1) 'Be that as it may', (2) 'Should + S + V1' conditional inversion, and (3) a 'Whether… or…' normative safeguard.",
+      "promptMm": "အများသုံးသယ်ယူပို့ဆောင်ရေးတွင် မျက်နှာမှတ်မိကင်မရာများ တပ်ဆင်ခြင်းနှင့်ပတ်သက်၍ မြို့တော်ကောင်စီကို အကြံပေးသည့် စကားလုံး ၆၀ နှင့်အထက် ကျင့်ဝတ်မှတ်တမ်း ရေးသားပါ။ (၁) 'Be that as it may'၊ (၂) 'Should + S + V1' နှင့် (၃) 'Whether… or…' စံနှုန်းအကာအကွယ်တို့ ပါဝင်ရမည်။",
+      "minWords": 60,
+      "placeholderEn": "The utilitarian case for faster transit boarding and theft deterrence is understandable; be that as it may...",
+      "requiredKeywords": [
+        "be that as it may",
+        "should",
+        "whether",
+        "autonomy",
+        "accountability"
+      ],
+      "selfCheckItems": [
+        "Conceded the utilitarian benefit before pivoting with 'Be that as it may'",
+        "Used 'Should + S + V1' to warn against moral hazard or passive complicity",
+        "Applied proportionality, equitable auditing, or deontological duty of care",
+        "Closed with a universal 'Whether… or…' normative safeguard",
+        "Reached at least 60 words in polished, fair-minded C2 prose"
+      ],
+      "modelAnswerEn": "The utilitarian argument for faster boarding and theft deterrence is easy to appreciate; be that as it may, ubiquitous facial recognition risks sliding into quiet paternalism that erodes citizen autonomy. Should the council outsource biometric surveillance to opaque vendors without independent auditing, it invites institutional moral hazard and passive complicity in algorithmic bias. From a deontological standpoint, public duty of care demands proportionality and transparent opt-out recourse. Whether boarding speeds rise modestly or dramatically, equitable governance and visible human accountability must remain non-negotiable.",
+      "modelAnswerMm": "ပိုမိုမြန်ဆန်စွာ စီးနင်းနိုင်မှုနှင့် ခိုးမှုဟန့်တားရေးဆိုင်ရာ အကျိုးရလဒ်အမြင်ကို နားလည်နိုင်ပါသည် — သို့သော်လည်း နေရာအနှံ့ မျက်နှာမှတ်မိစောင့်ကြည့်ခြင်းသည် နိုင်ငံသားများ၏ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်ကို တိုက်စားသော ဝင်ရောက်စွက်ဖက်မှု (paternalism) အဖြစ်သို့ ကျရောက်သွားနိုင်သည်။ ကောင်စီသည် လွတ်လပ်သောစစ်ဆေးမှုမပါဘဲ ဇီဝမက်ထရစ်စောင့်ကြည့်မှုကို ပွင့်လင်းမြင်သာမှုမရှိသော ကုမ္ပဏီများထံ လွှဲအပ်မည်ဆိုပါက အဖွဲ့အစည်းဆိုင်ရာ ကျင့်ဝတ်အန္တရာယ်နှင့် အယ်လ်ဂိုရီသမ်ဘက်လိုက်မှုတွင် သွယ်ဝိုက်ကြံရာပါဖြစ်မှုကို ဖိတ်ခေါ်ရာရောက်မည်။ တာဝန်ဝတ္တရားအခြေပြု ကျင့်ဝတ်အမြင်အရ ပြည်သူ့စောင့်ရှောက်မှုတာဝန်သည် အချိုးညီမှုနှင့် ပွင့်လင်းသော ရွေးချယ်ငြင်းပယ်ခွင့်ကို တောင်းဆိုသည်။ စီးနင်းမှုမြန်နှုန်း အနည်းငယ်တိုးသည်ဖြစ်စေ၊ အကြီးအကျယ်တိုးသည်ဖြစ်စေ တရားမျှတသောအုပ်ချုပ်မှုနှင့် မြင်သာသော လူသားတာဝန်ခံမှုတို့သည် အပေးအယူမလုပ်နိုင်သော စံနှုန်းများအဖြစ် တည်ရှိနေရမည်။",
+      "feedbackEn": "Superb C2 philosophical writing—fair, rigorous, and structurally cohesive.",
+      "feedbackMm": "အလွန်ကောင်းမွန်သော C2 ဒဿနိကအရေးအသားဖြစ်သည် — မျှတပြီး တိကျခိုင်မာပါသည်။"
+    },
+    {
+      "id": "c2-u4-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: ...; be that as it may, ...",
+          "mm": "အကျိုးရလဒ်ကို အသိအမှတ်ပြုပြီး ကျင့်ဝတ်မူဝါဒသို့ ကူးပြောင်းခြင်း"
+        },
+        {
+          "en": "Move 2: Should + S + V1, ...",
+          "mm": "ဖြစ်လာနိုင်သော ကျင့်ဝတ်အန္တရာယ်ကို သတိပေးခြင်း"
+        },
+        {
+          "en": "Move 3: Whether X or Y, ... must remain non-negotiable.",
+          "mm": "အမြဲတည်မြဲရမည့် တာဝန်ဝတ္တရားဖြင့် ပိတ်သိမ်းခြင်း"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C2 Unit 4 Boss Quiz (80% pass threshold)!",
+      "closingNoteMm": "C2 Unit 4 အခန်းဆုံး စစ်ဆေးမှု (အောင်မှတ် ၈၀%) အတွက် အသင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

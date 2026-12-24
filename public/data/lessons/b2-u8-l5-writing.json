@@ -1,0 +1,158 @@
+{
+  "lessonId": "b2-u8-l5",
+  "unitId": "b2-u8",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Writing a Cross-Cultural Onboarding Note",
+  "titleMm": "နိုင်ငံတကာလုပ်ဖော်ကိုင်ဖက်များအတွက် ယဉ်ကျေးမှုလမ်းညွှန်စာတို ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u8-l6",
+  "slides": [
+    {
+      "id": "b2-u8-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Culturally Intelligent Team Guides",
+      "titleMm": "ယဉ်ကျေးမှုနားလည်မှုရှိသော အဖွဲ့လမ်းညွှန်စာတို ရေးသားခြင်း",
+      "scenarioEn": "A new colleague from Europe is joining your Yangon-based remote team next week. Your goal is to write a welcoming, non-stereotyping B2 onboarding note explaining local meeting etiquette and shared team norms.",
+      "scenarioMm": "နောက်အပတ်တွင် ဥရောပမှ လုပ်ဖော်ကိုင်ဖက်အသစ်တစ်ဦး သင့်ရန်ကုန်အခြေစိုက်အဖွဲ့နှင့် ပူးပေါင်းလုပ်ကိုင်မည်ဖြစ်သည်။ ဒေသခံအစည်းအဝေးကျင့်ဝတ်နှင့် အဖွဲ့၏ဘုံစည်းကမ်းများကို နွေးထွေးစွာရှင်းပြသည့် B2 လမ်းညွှန်စာတိုတစ်စောင် ရေးသားကြပါမယ်။",
+      "goalEn": "Follow the 3-step guide pattern (Warm Welcome → Unspoken Etiquette & Adaptation → Shared Explicit Norm) in 40+ words.",
+      "goalMm": "အဆင့် (၃) ဆင့်ပါ လမ်းညွှန်စာတိုပုံစံဖြင့် စကားလုံး ၄၀ အထက် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u8-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Step B2 Cross-Cultural Onboarding Pattern",
+      "titleMm": "အဆင့် (၃) ဆင့်ပါ B2 ယဉ်ကျေးမှုလမ်းညွှန်စာတို ရေးသားပုံ",
+      "patternTitleEn": "B1 Rigid Stereotype vs. B2 Nuanced Cultural Guidance",
+      "patternTitleMm": "B1 တရားသေသတ်မှတ်ရေးပုံနှင့် B2 သိမ်မွေ့နားလည်စွာ လမ်းညွှန်ရေးပုံ နှိုင်းယှဉ်ချက်",
+      "burmeseOrderBlocks": [
+        "B1 (တရားသေ): People here are shy and never say no.",
+        "B2 အဆင့် ၁ (နွေးထွေးကြိုဆို): Welcome to the team—we're excited to collaborate across cultures…",
+        "B2 အဆင့် ၂ (ကျင့်ဝတ်နှင့် အသားကျမှု): Rarely do junior staff interrupt…, and it can take time to get used to…",
+        "B2 အဆင့် ၃ (ဘုံစည်းကမ်း): To ensure no nuance is misconstrued, we confirm decisions in writing…"
+      ],
+      "englishOrderBlocks": [
+        "1. Welcome warmly: Welcome aboard! We're thrilled to work with you across our Yangon and European offices.",
+        "2. Explain etiquette without stereotyping: One helpful nuance to note is that rarely do junior staff interrupt senior leads during live calls, so quiet pauses shouldn't be misconstrued as automatic agreement.",
+        "3. Share explicit team habits: As we get used to blending direct and indirect styles, we invite every voice openly and share brief written recaps after calls."
+      ],
+      "noteMm": "ယဉ်ကျေးမှုအကြောင်းရေးရာတွင် 'always / never' ဟု တရားသေမရေးဘဲ 'One helpful nuance to note is…', 'shouldn't be misconstrued as…', 'get used to + V-ing' တို့ကို သုံးခြင်းက ရင့်ကျက်နွေးထွေးသော အမြင်ကို ပေးပါသည်။"
+    },
+    {
+      "id": "b2-u8-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Sharing an Unspoken Norm",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၁) — မပြောဘဲသိရမည့် ဓလေ့ကို ရှင်းပြခြင်း",
+      "promptEn": "Order the chunks to explain a meeting norm using 'Rarely do…'.",
+      "promptMm": "'Rarely do…' ကိုသုံး၍ အစည်းအဝေးဓလေ့ကို ရှင်းပြသည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "တိုက်ရိုက်ဖုန်းခေါ်ဆိုမှုအတွင်း ဂျူနီယာအဖွဲ့ဝင်များသည် အကြီးတန်းခေါင်းဆောင်များကို ဖြတ်ပြောခဲပါသည်။",
+      "scrambledWords": [
+        "senior leads",
+        "junior members interrupt",
+        "during live calls.",
+        "Rarely do"
+      ],
+      "correctOrder": [
+        "Rarely do",
+        "junior members interrupt",
+        "senior leads",
+        "during live calls."
+      ],
+      "feedbackEn": "Clean and informative! 'Rarely do…' highlights the norm smoothly without sounding judgmental.",
+      "feedbackMm": "ရှင်းလင်းပြီး သပ်ရပ်ပါတယ်။ 'Rarely do…' ကိုသုံးပြီး ဓလေ့ကို မျှတစွာ ရှင်းပြနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u8-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Preventing Misunderstandings",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၂) — နားလည်မှုလွဲမှားမှု ကာကွယ်ခြင်း",
+      "promptEn": "Select the two best B2 cultural words from the word bank.",
+      "promptMm": "သင့်လျော်သော B2 ယဉ်ကျေးမှုဝေါဟာရ (၂) လုံးကို ရွေးချယ်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Polite silence should not be ",
+        " as full approval, and written recaps ensure no subtle ",
+        " gets lost."
+      ],
+      "correctAnswers": [
+        "misconstrued",
+        "nuance"
+      ],
+      "wordBank": [
+        "misconstrued",
+        "nuance",
+        "blunt",
+        "adaptable"
+      ],
+      "hintMm": "လွဲမှားကောက်ယူခံရသည် (misconstrued) + သိမ်မွေ့သောအနုစိတ် (nuance)။",
+      "feedbackEn": "Spot on! Both words elevate the onboarding guide to clear B2/C1 prose.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ စကားလုံးနှစ်လုံးစလုံးက လမ်းညွှန်စာတိုကို ပိုမိုသပ်ရပ်စေပါတယ်။"
+    },
+    {
+      "id": "b2-u8-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Adaptation Gerund",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၃) — 'Get Used To + V-ing'",
+      "promptEn": "Type the correct '-ing' form of 'blend' after 'getting used to'.",
+      "promptMm": "'getting used to' နောက်တွင် 'blend' ၏ မှန်ကန်သော '-ing' ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Our team is still getting used to ",
+        " direct European feedback with high-context Asian etiquette."
+      ],
+      "correctAnswers": [
+        "blending"
+      ],
+      "hintMm": "blend + -ing (blending) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Getting used to blending…' expresses ongoing mutual adaptation warmly.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'getting used to blending…' က နှစ်ဖက်စလုံး လိုက်လျောညီထွေပေါင်းစပ်နေကြောင်း နွေးထွေးစွာဖော်ပြပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u8-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your Cross-Cultural Onboarding Note (40+ Words)",
+      "titleMm": "ယဉ်ကျေးမှုလမ်းညွှန်စာတို ရေးသားပါ (စကားလုံး ၄၀ အထက်)",
+      "promptEn": "A new teammate from Amsterdam is joining your Yangon-based team next Monday. Write a warm 40+ word onboarding note explaining one key point of local meeting etiquette (such as hierarchy or polite silence), reassuring them that both sides are getting used to working across styles, and noting your shared habit of written call recaps so nothing is misconstrued.",
+      "promptMm": "နောက်တနင်္လာနေ့တွင် အမ်စတာဒမ်မှ လုပ်ဖော်ကိုင်ဖက်အသစ်တစ်ဦး သင့်ရန်ကုန်အခြေစိုက်အဖွဲ့သို့ ရောက်ရှိလာမည်ဖြစ်သည်။ ဒေသခံအစည်းအဝေးကျင့်ဝတ် (ဥပမာ- hierarchy သို့မဟုတ် ယဉ်ကျေးစွာတိတ်ဆိတ်ခြင်း) တစ်ချက်ကို ရှင်းပြပြီး နှစ်ဖက်စလုံး လိုက်လျောညီထွေအသားကျအောင် လုပ်နေကြကြောင်းနှင့် ဘာမှလွဲမှားမကောက်ယူမိစေရန် စာတိုအနှစ်ချုပ်ပို့သည့်အလေ့အကျင့်ကို စကားလုံး ၄၀ အထက် နွေးထွေးစွာ ရေးသားပါ။",
+      "minWords": 40,
+      "placeholderEn": "Welcome to our Yangon team! We are thrilled to collaborate with you...",
+      "requiredKeywords": [
+        "etiquette",
+        "used to",
+        "misconstrued"
+      ],
+      "selfCheckItems": [
+        "Opened with a warm, welcoming tone free of rigid stereotypes",
+        "Explained one local etiquette nuance clearly (e.g., hierarchy, polite silence, saving face)",
+        "Used 'get/be used to + V-ing' accurately to describe mutual adaptation",
+        "Shared a concrete team norm (like written recaps) so nothing is misconstrued"
+      ],
+      "modelAnswerEn": "Welcome to our Yangon team—we are thrilled to collaborate with you! One helpful point of local meeting etiquette is that rarely do junior members interrupt senior leads during live calls, so polite silence should not be misconstrued as automatic agreement. As our team gets used to blending Dutch directness with high-context nuance, we invite quieter voices directly and follow every call with a brief written recap so everyone stays clearly aligned.",
+      "modelAnswerMm": "ကျွန်တော်တို့ ရန်ကုန်အဖွဲ့မှ နွေးထွေးစွာ ကြိုဆိုပါတယ်—သင်နှင့်အတူ လက်တွဲလုပ်ကိုင်ရမှာ အလွန်ဝမ်းမြောက်မိပါတယ်။ ဒေသခံအစည်းအဝေးကျင့်ဝတ်နှင့်ပတ်သက်၍ အသုံးဝင်မည့်အချက်တစ်ခုမှာ တိုက်ရိုက်အစည်းအဝေးများအတွင်း ဂျူနီယာအဖွဲ့ဝင်များသည် အကြီးတန်းခေါင်းဆောင်များကို ဖြတ်ပြောခဲသဖြင့် ယဉ်ကျေးစွာတိတ်ဆိတ်နေခြင်းကို အလိုအလျောက်သဘောတူသည်ဟု လွဲမှားမကောက်ယူသင့်ပါ။ ကျွန်တော်တို့အဖွဲ့သည် ဒတ်ချ်တိုက်ရိုက်ပြောဆိုပုံနှင့် High-Context သိမ်မွေ့မှုကို ပေါင်းစပ်အသားကျအောင် လုပ်ဆောင်နေသည်နှင့်အမျှ တိတ်နေသူများ၏အမြင်ကို တိုက်ရိုက်ဖိတ်ခေါ်မေးမြန်းပြီး အစည်းအဝေးတိုင်းအပြီးတွင် အားလုံးရှင်းလင်းစေရန် စာတိုအနှစ်ချုပ် ပို့ပေးလေ့ရှိပါသည်။",
+      "feedbackEn": "Warm and culturally sharp! Compare your note with the model answer to check your 'used to + V-ing' form and welcoming tone.",
+      "feedbackMm": "နွေးထွေးပြီး ယဉ်ကျေးမှုနားလည်မှုအပြည့်ရှိပါတယ်! မိမိရေးထားသောစာကို စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u8-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Warm Welcome → Etiquette Nuance → Shared Norm",
+          "mm": "နွေးထွေးကြိုဆို → ကျင့်ဝတ်အနုစိတ် → ဘုံအဖွဲ့စည်းကမ်း"
+        },
+        {
+          "en": "should not be misconstrued as…",
+          "mm": "…ဟု လွဲမှားမကောက်ယူသင့်ပါ"
+        },
+        {
+          "en": "gets used to blending…",
+          "mm": "…ပေါင်းစပ်ခြင်းနှင့် အသားကျလာသည်"
+        }
+      ],
+      "closingNoteEn": "You're ready for the B2 Unit 8 Boss Quiz! Score 80% or higher to complete Culture, Global Travel & Cross-Cultural Etiquette.",
+      "closingNoteMm": "B2 Unit 8 အပြီးသတ် Boss Quiz ဖြေဆိုဖို့ အသင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရရှိအောင် ကြိုးစားလိုက်ပါ။"
+    }
+  ]
+}

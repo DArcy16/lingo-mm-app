@@ -1,0 +1,246 @@
+{
+  "lessonId": "b1-u11-l6",
+  "unitId": "b1-u11",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 11 Boss Quiz: Getting Things Done",
+  "titleMm": "Unit 11 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက်",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u12-l1",
+  "slides": [
+    {
+      "id": "b1-u11-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Causative Word Order",
+      "titleMm": "မေးခွန်း ၁ — Causative ဝါကျအစီအစဉ်",
+      "promptEn": "Which sentence means a professional photographer took her portrait?",
+      "promptMm": "ပရော်ဖက်ရှင်နယ် ဓာတ်ပုံဆရာကို သူမရဲ့ပုံ ရိုက်ခိုင်းခဲ့တယ်လို့ အဓိပ္ပာယ်ရတဲ့ဝါကျက ဘယ်ဟာလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "She had taken her portrait yesterday."
+        },
+        {
+          "id": "b",
+          "textEn": "She had her portrait taken yesterday."
+        },
+        {
+          "id": "c",
+          "textEn": "She got take her portrait yesterday."
+        },
+        {
+          "id": "d",
+          "textEn": "She took her portrait yesterday."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'had + object (her portrait) + V3 (taken)' shows someone else took it for her.",
+      "feedbackMm": "မှန်ပါတယ်။ 'had + her portrait + taken' ဆိုတာ ဓာတ်ပုံဆရာကို ရိုက်ခိုင်းခဲ့တာ ဖြစ်ကြောင်း ရှင်းရှင်းလင်းလင်း ပြပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Correct Past Participle",
+      "titleMm": "မေးခွန်း ၂ — မှန်ကန်သော V3 ကြိယာ",
+      "promptEn": "Type the correct V3 form of 'replace' to complete the causative sentence.",
+      "promptMm": "Causative ဝါကျပြည့်စုံအောင် 'replace' ရဲ့ V3 ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "My phone battery drains in two hours, so I need to get it ",
+        " today."
+      ],
+      "correctAnswers": [
+        "replaced"
+      ],
+      "hintMm": "'get + object + V3' ပုံစံအတွက် 'replace' ၏ V3 ပုံစံပါ။",
+      "feedbackEn": "Spot on! 'get it replaced' is crisp, natural everyday English.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'get it replaced' က နေ့စဉ်ပြောစကားမှာ အသုံးအများဆုံးပုံစံပါ။"
+    },
+    {
+      "id": "b1-u11-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Ongoing Service",
+      "titleMm": "မေးခွန်း ၃ — လက်ရှိလုပ်ခိုင်းနေသော ဝန်ဆောင်မှု",
+      "promptEn": "Arrange the words into a Present Continuous causative sentence.",
+      "promptMm": "Present Continuous Causative ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ ဒီအပတ်ထဲမှာ ရုံးဆိုင်းဘုတ်အသစ် တပ်ဆင်ခိုင်းနေပါတယ်။",
+      "scrambledWords": [
+        "installed",
+        "are",
+        "our",
+        "having",
+        "We",
+        "this",
+        "signage",
+        "new",
+        "week."
+      ],
+      "correctOrder": [
+        "We",
+        "are",
+        "having",
+        "our",
+        "new",
+        "signage",
+        "installed",
+        "this",
+        "week."
+      ],
+      "feedbackEn": "Clean structure! 'are having' + object ('our new signage') + V3 ('installed').",
+      "feedbackMm": "ဖွဲ့စည်းပုံ မှန်ကန်သပ်ရပ်ပါတယ်။ 'are having + object + V3' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u11-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Active vs. Causative Trap",
+      "titleMm": "မေးခွန်း ၄ — Active နှင့် Causative ခွဲခြားခြင်း",
+      "promptEn": "Does 'I had repaired my watch at the mall' correctly mean you paid a watchmaker to fix it?",
+      "promptMm": "'I had repaired my watch at the mall' ဆိုတာ နာရီပြင်ဆရာကို ပြင်ခိုင်းခဲ့တယ်လို့ မှန်ကန်စွာ ဆိုလိုပါသလား။",
+      "statementEn": "'I had repaired my watch at the mall' is the correct causative form.",
+      "statementMm": "'I had repaired my watch at the mall' သည် မှန်ကန်သော Causative ပုံစံဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Put the object between 'had' and 'repaired': 'I had my watch repaired at the mall.'",
+      "feedbackMm": "မှားပါတယ်။ Object ကို အလယ်ထားပြီး 'I had my watch repaired at the mall.' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Unit 11 Vocabulary",
+      "titleMm": "မေးခွန်း ၅ — ဝေါဟာရနှင့် အဓိပ္ပာယ် တွဲခြင်း",
+      "promptEn": "Match each Unit 11 word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "estimate",
+          "rightText": "ခန့်မှန်းကုန်ကျစရိတ်"
+        },
+        {
+          "id": "m2",
+          "leftText": "warranty",
+          "rightText": "အာမခံချက်"
+        },
+        {
+          "id": "m3",
+          "leftText": "contractor",
+          "rightText": "ကန်ထရိုက်တာ / လုပ်ငန်းတာဝန်ခံကုမ္ပဏီ"
+        },
+        {
+          "id": "m4",
+          "leftText": "handover",
+          "rightText": "လွှဲပြောင်းပေးအပ်ခြင်း"
+        }
+      ],
+      "feedbackEn": "All four vocabulary terms matched accurately!",
+      "feedbackMm": "ဝေါဟာရ လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Audio Service Check",
+      "titleMm": "မေးခွန်း ၆ — အသံနားထောင်မှု စစ်ဆေးချက်",
+      "promptEn": "Listen to the speaker and pick the accurate summary.",
+      "promptMm": "ပြောသူရဲ့ စကားကို နားထောင်ပြီး မှန်ကန်သော အနှစ်ချုပ်ကို ရွေးပါ။",
+      "audioText": "Before moving in, we already had the air conditioners serviced, but we still need to get the front lock changed.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Both the air conditioners and the front lock are finished."
+        },
+        {
+          "id": "b",
+          "textEn": "The air conditioners are serviced, and the front lock still needs to be changed."
+        },
+        {
+          "id": "c",
+          "textEn": "They serviced the air conditioners themselves without a technician."
+        },
+        {
+          "id": "d",
+          "textEn": "The front lock was changed before the air conditioners were serviced."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'already had... serviced' = completed; 'still need to get... changed' = pending.",
+      "feedbackMm": "မှန်ပါတယ်။ အဲကွန်းဆေးခိုင်းပြီးသွားပြီဖြစ်ပြီး အရှေ့တံခါးသော့လဲခိုင်းဖို့ ကျန်နေသေးတာပါ။"
+    },
+    {
+      "id": "b1-u11-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Business Causative",
+      "titleMm": "မေးခွန်း ၇ — လုပ်ငန်းခွင် Causative",
+      "promptEn": "Type the correct V3 form of 'approve' to complete the sentence.",
+      "promptMm": "'approve' ရဲ့ မှန်ကန်သော V3 ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "We must get the Q3 budget ",
+        " by the director before Monday."
+      ],
+      "correctAnswers": [
+        "approved"
+      ],
+      "hintMm": "'get + object + V3' ပုံစံမို့ 'approve' ၏ V3 ပုံစံပါ။",
+      "feedbackEn": "Exact! 'get the Q3 budget approved' is sharp workplace English.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'get the Q3 budget approved' ကို မှန်ကန်စွာ ဖြည့်စွက်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Irregular V3 Check",
+      "titleMm": "မေးခွန်း ၈ — Irregular V3 စစ်ဆေးခြင်း",
+      "promptEn": "Choose the correct completion: 'She went to the salon to get her hair ___.'",
+      "promptMm": "မှန်ကန်သော စကားလုံးရွေးပါ — 'She went to the salon to get her hair ___.'",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "cutting"
+        },
+        {
+          "id": "b",
+          "textEn": "cutted"
+        },
+        {
+          "id": "c",
+          "textEn": "cut"
+        },
+        {
+          "id": "d",
+          "textEn": "to cut"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Right! 'cut' is irregular (cut – cut – cut), so the V3 is simply 'cut'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'cut' ရဲ့ V3 ကလည်း 'cut' ပါပဲ ('cutted' မရှိပါ)။"
+    },
+    {
+      "id": "b1-u11-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Final Challenge",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးစိန်ခေါ်မှု",
+      "promptEn": "Assemble this polished B1 causative sentence.",
+      "promptMm": "သပ်ရပ်တဲ့ B1 အဆင့် Causative ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော် ပြီးခဲ့တဲ့အပတ်က နိုင်ငံကူးလက်မှတ်ကို သက်တမ်းတိုးခိုင်းခဲ့တယ်။",
+      "scrambledWords": [
+        "renewed",
+        "my",
+        "had",
+        "week.",
+        "I",
+        "last",
+        "passport"
+      ],
+      "correctOrder": [
+        "I",
+        "had",
+        "my",
+        "passport",
+        "renewed",
+        "last",
+        "week."
+      ],
+      "feedbackEn": "Nailed it! Subject + had + object ('my passport') + V3 ('renewed') + time.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ Unit 11 အပြီးသတ် စမ်းသပ်ချက်ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။"
+    }
+  ]
+}

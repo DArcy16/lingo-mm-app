@@ -1,0 +1,156 @@
+{
+  "lessonId": "a1-u12-l6",
+  "unitId": "a1-u12",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Plans & Weekend Trips: Unit Boss Quiz",
+  "titleMm": "အစီအစဉ်များနှင့် စနေတနင်္ဂနွေ ခရီးစဉ်များ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u1-l1",
+  "slides": [
+    {
+      "id": "a1-u12-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Travel Vocabulary",
+      "titleMm": "စစ်ဆေးချက် (၁) — ခရီးသွားဝေါဟာရ",
+      "promptEn": "What do you do when you put your clothes and camera into your bag before a trip?",
+      "promptMm": "ခရီးမသွားခင် အဝတ်အစားနဲ့ ကင်မရာကို အိတ်ထဲထည့်တာကို အင်္ဂလိပ်လို ဘယ်လိုခေါ်သလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Pack", "textMm": "အထုပ်အပိုးထည့်သည်" },
+        { "id": "b", "textEn": "Return", "textMm": "ပြန်လာသည်" },
+        { "id": "c", "textEn": "Bake", "textMm": "မုန့်ဖုတ်သည်" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'pack' means putting your things into a bag for a trip.",
+      "feedbackMm": "မှန်ပါတယ်! ခရီးသွားဖို့ အထုပ်အပိုးထည့်တာကို 'pack' လို့ ခေါ်ပါတယ်။"
+    },
+    {
+      "id": "a1-u12-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Grammar Check ('be going to')",
+      "titleMm": "စစ်ဆေးချက် (၂) — သဒ္ဒါ ('be going to')",
+      "mode": "wordbank",
+      "promptEn": "Complete the future plan for 'She'.",
+      "promptMm": "'She' အတွက် အနာဂတ်အစီအစဉ်ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": ["She ", " going to buy bus tickets tomorrow."],
+      "correctAnswers": ["is"],
+      "wordBank": ["is", "are", "am"],
+      "hintMm": "'She' နဲ့ 'is' ကို တွဲသုံးပါတယ်။",
+      "feedbackEn": "Spot on! 'She is going to buy bus tickets tomorrow.'",
+      "feedbackMm": "မှန်ပါတယ်! 'She is going to...' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u12-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Q3: Listening Check",
+      "titleMm": "စစ်ဆေးချက် (၃) — နားထောင်မှု",
+      "promptEn": "Listen to the audio. What are they going to do in the evening?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ ညနေပိုင်းမှာ သူတို့ ဘာလုပ်ကြမလဲ?",
+      "audioText": "We are going to check in at our beach hotel at noon. In the evening, we are going to watch the sunset and eat fresh seafood.",
+      "options": [
+        { "id": "a", "textEn": "Watch the sunset and eat fresh seafood", "textMm": "နေဝင်ချိန်ကြည့်ပြီး လတ်ဆတ်တဲ့ ပင်လယ်စာစားမယ်" },
+        { "id": "b", "textEn": "Return to Yangon", "textMm": "ရန်ကုန်ကို ပြန်မယ်" },
+        { "id": "c", "textEn": "Go to the office", "textMm": "ရုံးသွားမယ်" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! They are going to watch the sunset and eat fresh seafood.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းတယ်! နေဝင်ချိန်ကြည့်ပြီး ပင်လယ်စာစားကြမှာပါ။"
+    },
+    {
+      "id": "a1-u12-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: True or False",
+      "titleMm": "စစ်ဆေးချက် (၄) — မှန်/မှား",
+      "promptEn": "Listen carefully and decide if the statement is True or False.",
+      "promptMm": "သေချာနားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Our express bus is going to leave Yangon at 6:00 AM on Saturday, and we are going to return on Sunday afternoon.",
+      "statementEn": "They are going to return to Yangon on Saturday morning.",
+      "statementMm": "သူတို့ စနေနေ့မနက်မှာ ရန်ကုန်ကို ပြန်လာကြမယ်။",
+      "excerptEn": "Our express bus is going to leave Yangon at 6:00 AM on Saturday, and we are going to return on Sunday afternoon.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—they leave on Saturday morning and return on Sunday afternoon.",
+      "feedbackMm": "မှန်ပါတယ်! စနေနေ့မနက်မှာ ထွက်ပြီး တနင်္ဂနွေနေ့လယ် (Sunday afternoon) မှ ရန်ကုန်ပြန်မှာပါ။"
+    },
+    {
+      "id": "a1-u12-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Q5: Word Order",
+      "titleMm": "စစ်ဆေးချက် (၅) — ဝါကျစီခြင်း",
+      "promptEn": "Put the words in the correct English order.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ အစီအစဉ်မှန်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "နောက်တစ်ပတ် ကျွန်တော်တို့ ပုဂံကို သွားလည်ကြမယ်။",
+      "scrambledWords": ["next week.", "Bagan", "are going to visit", "We"],
+      "correctOrder": ["We", "are going to visit", "Bagan", "next week."],
+      "feedbackEn": "Perfect! 'We' + 'are going to visit' + 'Bagan' + 'next week.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! 'We' + 'are going to visit' + 'Bagan' + 'next week.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u12-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Q6: Vocabulary Match",
+      "titleMm": "စစ်ဆေးချက် (၆) — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each English travel word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ခရီးသွားဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "itinerary", "rightText": "ခရီးစဉ်ဇယား", "audioText": "itinerary" },
+        { "id": "p2", "leftText": "ticket", "rightText": "လက်မှတ်", "audioText": "ticket" },
+        { "id": "p3", "leftText": "sunset", "rightText": "နေဝင်ချိန်", "audioText": "sunset" },
+        { "id": "p4", "leftText": "hotel", "rightText": "ဟိုတယ်", "audioText": "hotel" },
+        { "id": "p5", "leftText": "check in", "rightText": "ဟိုတယ်အခန်းဝင်သည်", "audioText": "check in" }
+      ],
+      "feedbackEn": "Awesome! You matched all 5 travel words accurately.",
+      "feedbackMm": "တော်လိုက်တာ! ခရီးသွားဝေါဟာရ ၅ လုံးစလုံးကို မှန်အောင်တွဲနိုင်ခဲ့တယ်။"
+    },
+    {
+      "id": "a1-u12-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Q7: Base Verb After 'going to'",
+      "titleMm": "စစ်ဆေးချက် (၇) — 'going to' နောက်က ကြိယာ",
+      "promptEn": "Which sentence is grammatically correct?",
+      "promptMm": "အောက်ပါဝါကျတွေထဲက သဒ္ဒါအမှန်ကန်ဆုံး ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "I am going to book a hotel tomorrow.", "textMm": "မနက်ဖြန် ကျွန်တော် ဟိုတယ်ဘွတ်ကင်လုပ်မယ်။" },
+        { "id": "b", "textEn": "I am going to booking a hotel tomorrow.", "textMm": "သဒ္ဒါမမှန်ပါ" },
+        { "id": "c", "textEn": "I going to book a hotel tomorrow.", "textMm": "သဒ္ဒါမမှန်ပါ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Always include 'am/is/are' and use the base verb ('book') after 'going to'.",
+      "feedbackMm": "မှန်ပါတယ်! 'am/is/are' ပါရမယ်၊ 'going to' နောက်မှာ မူရင်းကြိယာ ('book') ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u12-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Q8: Asking About Plans",
+      "titleMm": "စစ်ဆေးချက် (၈) — အစီအစဉ်မေးမြန်းခြင်း",
+      "mode": "wordbank",
+      "promptEn": "Complete the question asking about weekend plans.",
+      "promptMm": "ပိတ်ရက်အစီအစဉ်မေးတဲ့ မေးခွန်းကို ဖြည့်ပါ။",
+      "sentenceParts": ["What ", " you going to do this weekend?"],
+      "correctAnswers": ["are"],
+      "wordBank": ["are", "is", "do"],
+      "hintMm": "'you going to...' နဲ့တွဲရမယ့်စကားလုံးက ဘာလဲ?",
+      "feedbackEn": "Spot on! 'What are you going to do this weekend?'",
+      "feedbackMm": "မှန်ပါတယ်! 'What are you going to do this weekend?' လို့ မေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u12-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Q9: A1 Graduation Writing",
+      "titleMm": "စစ်ဆေးချက် (၉) — A1 အပြီးသတ် စာတိုရေးသားခြင်း",
+      "promptEn": "Write 1–2 sentences about a trip or plan you are going to do soon. Use 'going to'.",
+      "promptMm": "မကြာခင် သင်လုပ်မယ့် အစီအစဉ် သို့မဟုတ် ခရီးစဉ်တစ်ခုအကြောင်း 'going to' သုံးပြီး ဝါကျ ၁–၂ ကြောင်း ရေးပါ။",
+      "minWords": 8,
+      "placeholderEn": "Next weekend, I am going to visit my friends and eat dinner together.",
+      "requiredKeywords": ["going", "to"],
+      "selfCheckItems": [
+        { "en": "I used 'am / is / are going to + base verb'.", "mm": "'am / is / are going to + မူရင်းကြိယာ' ကို မှန်ကန်စွာ သုံးထားတယ်။" },
+        { "en": "My sentences follow clear English word order.", "mm": "အင်္ဂလိပ်ဝါကျအစီအစဉ် မှန်ကန်စွာ ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "Next month, I am going to visit Bagan with my family. We are going to take photos and watch the sunset.",
+      "modelAnswerMm": "နောက်လကျရင် မိသားစုနဲ့ ပုဂံကို သွားလည်မယ်။ ဓာတ်ပုံတွေရိုက်ပြီး နေဝင်ချိန်ကြည့်ကြမယ်။",
+      "feedbackEn": "Congratulations! You have completed all 12 units of CEFR A1 and unlocked CEFR A2!",
+      "feedbackMm": "ဂုဏ်ယူပါတယ်! CEFR A1 အခန်း (၁၂) ခန်းလုံးကို အောင်မြင်စွာ ပြီးဆုံးပြီး CEFR A2 အဆင့်ကို ဖွင့်လိုက်နိုင်ပါပြီ!"
+    }
+  ]
+}

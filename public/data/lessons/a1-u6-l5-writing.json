@@ -1,0 +1,194 @@
+{
+  "lessonId": "a1-u6-l5",
+  "unitId": "a1-u6",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Places & Directions: Sentence Writing",
+  "titleMm": "နေရာများနှင့် လမ်းညွှန်ခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u6-l6",
+  "slides": [
+    {
+      "id": "a1-u6-l5-s1",
+      "type": "intro",
+      "titleEn": "Write Clear Directions",
+      "titleMm": "ရှင်းလင်းသော လမ်းညွှန်ဝါကျများ ရေးသားခြင်း",
+      "scenarioEn": "In Burmese, 'where' comes near the end of the question. In English, put 'Where is' right at the start!",
+      "scenarioMm": "မြန်မာလိုမှာ 'ဘယ်မှာလဲ' က ဝါကျအဆုံးမှာနေပေမဲ့ အင်္ဂလိပ်လိုမှာ 'Where is' ကို ဝါကျအစမှာ အရင်ထားရေးရပါတယ်။",
+      "goalEn": "Build clean location questions and write 2–3 sentences guiding a friend to a café or shop.",
+      "goalMm": "လမ်းမေးဝါကျတွေ တည်ဆောက်ပြီး သူငယ်ချင်းတစ်ယောက်ကို ဆိုင်လမ်းညွှန်ပေးတဲ့ စာတိုလေး ရေးနိုင်မည်။"
+    },
+    {
+      "id": "a1-u6-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese Place-First → English 'Where is'-First",
+      "titleMm": "မြန်မာနေရာရှေ့ထားပုံစံမှ အင်္ဂလိပ် 'Where is' ရှေ့ထားပုံစံသို့",
+      "patternTitleEn": "Where + is + the [Place]?",
+      "patternTitleMm": "Where + is + the [နေရာ]?",
+      "burmeseOrderBlocks": [
+        {
+          "label": "Subject",
+          "textMm": "ဘတ်စ်ကားမှတ်တိုင်က",
+          "role": "subject"
+        },
+        {
+          "label": "Question",
+          "textMm": "ဘယ်မှာ",
+          "role": "other"
+        },
+        {
+          "label": "Verb",
+          "textMm": "ရှိလဲ",
+          "role": "verb"
+        }
+      ],
+      "englishOrderBlocks": [
+        {
+          "label": "Question",
+          "textEn": "Where",
+          "role": "other"
+        },
+        {
+          "label": "Verb",
+          "textEn": "is",
+          "role": "verb"
+        },
+        {
+          "label": "Subject",
+          "textEn": "the bus stop?",
+          "role": "subject"
+        }
+      ],
+      "noteMm": "နေရာမေးတဲ့အခါ 'Where is' ကို ရှေ့ဆုံးမှာထားပြီး လမ်းညွှန်ပြန်ရေးတဲ့အခါ 'Go straight', 'Turn left' လို့ ကြိယာနဲ့ တိုက်ရိုက်စရေးပါ။"
+    },
+    {
+      "id": "a1-u6-l5-s3",
+      "type": "word_order",
+      "promptEn": "Guided Builder 1: Arrange the tiles to ask where the pharmacy is.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၁) — ဆေးဆိုင်နေရာမေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "တစ်ဆိတ်လောက် ဆေးဆိုင်က ဘယ်မှာလဲ။",
+      "scrambledWords": [
+        "pharmacy?",
+        "the",
+        "is",
+        "where",
+        "me,",
+        "Excuse"
+      ],
+      "correctOrder": [
+        "Excuse",
+        "me,",
+        "where",
+        "is",
+        "the",
+        "pharmacy?"
+      ],
+      "feedbackEn": "Clean and polite! 'Excuse me, where is the pharmacy?'",
+      "feedbackMm": "ယဉ်ကျေးပြီး အစီအစဉ်လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l5-s4",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Guided Builder 2: Complete these walking directions.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၂) — လမ်းညွှန်ဝါကျကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "sentenceParts": [
+        "",
+        " straight, then ",
+        " right at the corner."
+      ],
+      "correctAnswers": [
+        "Go",
+        "turn"
+      ],
+      "wordBank": [
+        "Go",
+        "turn",
+        "next",
+        "across"
+      ],
+      "hintMm": "တည့်တည့်သွားပါ (Go straight) နဲ့ ညာကွေ့ပါ (turn right) ကို ရွေးပါ။",
+      "feedbackEn": "Awesome! 'Go straight, then turn right at the corner.'",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'Go straight' နဲ့ 'turn right' ကို မှန်ကန်စွာ တွဲသုံးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l5-s5",
+      "type": "mcq",
+      "promptEn": "Which sentence describes a café's location clearly?",
+      "promptMm": "ကော်ဖီဆိုင်တည်နေရာကို မှန်ကန်ရှင်းလင်းစွာ ဖော်ပြထားတဲ့ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The café is next to the bank.",
+          "textMm": "The café is next to the bank."
+        },
+        {
+          "id": "b",
+          "textEn": "The café next to bank is.",
+          "textMm": "The café next to bank is."
+        },
+        {
+          "id": "c",
+          "textEn": "Next to the café bank.",
+          "textMm": "Next to the café bank."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Subject (The café) + Verb (is) + Location (next to the bank).",
+      "feedbackMm": "မှန်ပါတယ်။ The café + is + next to the bank အစီအစဉ်အတိုင်း ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l5-s6",
+      "type": "short_answer",
+      "promptEn": "Write 2–3 short sentences giving walking directions from a bus stop to a café or shop.",
+      "promptMm": "ဘတ်စ်ကားမှတ်တိုင်ကနေ ကော်ဖီဆိုင် ဒါမှမဟုတ် ဆိုင်တစ်ဆိုင်ဆီ လမ်းညွှန်ပေးတဲ့ ဝါကျ ၂–၃ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 12,
+      "placeholderEn": "Example: Go straight from the bus stop and turn left at the corner. The café is next to the bank.",
+      "requiredKeywords": [
+        "go straight",
+        "turn",
+        "next to"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Started directions with action verbs (Go straight / Turn left)",
+          "mm": "Go straight / Turn left စတဲ့ ကြိယာတွေနဲ့ လမ်းညွှန်ရေးထားတယ်"
+        },
+        {
+          "en": "Included a turn or landmark (corner, bank, park)",
+          "mm": "လမ်းထောင့် ဒါမှမဟုတ် ထင်ရှားတဲ့နေရာတစ်ခု ထည့်ရေးထားတယ်"
+        },
+        {
+          "en": "Used 'next to' or 'across from' to pinpoint the final spot",
+          "mm": "နောက်ဆုံးတည်နေရာအတွက် 'next to' သို့မဟုတ် 'across from' သုံးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "From the bus stop, go straight for two minutes and turn right at the corner. The café is on your left, right next to the bank.",
+      "modelAnswerMm": "ဘတ်စ်ကားမှတ်တိုင်ကနေ နှစ်မိနစ်လောက် တည့်တည့်သွားပြီး လမ်းထောင့်မှာ ညာဘက်ကွေ့ပါ။ ကော်ဖီဆိုင်က ဘယ်ဘက်ခြမ်း၊ ဘဏ်ဘေးကပ်လျက်မှာ ရှိပါတယ်။",
+      "feedbackEn": "Great directions! Clear, friendly, and easy to follow on foot.",
+      "feedbackMm": "လမ်းညွှန်ရေးသားမှု ရှင်းလင်းပြီး တစ်ဖက်လူ အလွယ်တကူ လိုက်လာနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l5-s7",
+      "type": "recap",
+      "titleEn": "Direction Writing Complete!",
+      "titleMm": "ဝါကျရေးသားခြင်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Excuse me, where is the [place]?",
+          "mm": "တစ်ဆိတ်လောက် [နေရာ] က ဘယ်မှာလဲ။"
+        },
+        {
+          "en": "Go straight and turn left/right at the corner.",
+          "mm": "တည့်တည့်သွားပြီး လမ်းထောင့်မှာ ဘယ်/ညာကွေ့ပါ။"
+        },
+        {
+          "en": "It is next to the bank / across from the park.",
+          "mm": "ဘဏ်ဘေးမှာ / ပန်းခြံနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိတယ်။"
+        }
+      ],
+      "closingNoteEn": "Ready for the Unit 6 Boss Quiz? Score 80%+ to unlock Unit 7: Weather & Seasons!",
+      "closingNoteMm": "အခန်း (၆) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပါပြီ! ၈၀% အထက်ရရင် အခန်း (၇) ပွင့်သွားပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "lessonId": "b1-u9-l6",
+  "unitId": "b1-u9",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 9 Boss Quiz: Third Conditional & Regrets",
+  "titleMm": "Unit 9 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက်",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u10-l1",
+  "slides": [
+    {
+      "id": "b1-u9-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Third Conditional Accuracy",
+      "titleMm": "မေးခွန်း ၁ — Third Conditional မှန်ကန်မှု",
+      "promptEn": "Complete the sentence: 'If they ___ the contract carefully, they wouldn't have missed that clause.'",
+      "promptMm": "ဝါကျကို ဖြည့်စွက်ပါ — 'If they ___ the contract carefully, they wouldn't have missed that clause.'",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "would have read"
+        },
+        {
+          "id": "b",
+          "textEn": "had read"
+        },
+        {
+          "id": "c",
+          "textEn": "have read"
+        },
+        {
+          "id": "d",
+          "textEn": "were reading"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! The if-clause of a Third Conditional always uses Past Perfect ('had + V3').",
+      "feedbackMm": "မှန်ပါတယ်။ Third Conditional ရဲ့ if-clause မှာ အမြဲတမ်း Past Perfect ('had + V3') ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Expressing Past Regret",
+      "titleMm": "မေးခွန်း ၂ — အတိတ်နောင်တ ဖော်ပြခြင်း",
+      "promptEn": "Type two words ('shouldn't have' or 'should have') to complete the regret.",
+      "promptMm": "နောင်တရကြောင်း ပြည့်စုံအောင် စကားလုံးနှစ်လုံး ('shouldn't have' သို့မဟုတ် 'should have') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "We ",
+        " bought the non-refundable tickets without confirming our leave dates."
+      ],
+      "correctAnswers": [
+        "shouldn't have"
+      ],
+      "hintMm": "ခွင့်ရက်မသေချာဘဲ ငွေပြန်မအမ်းတဲ့လက်မှတ် ဝယ်မိတာ 'မဝယ်ခဲ့သင့်ဘူး' ပါ။",
+      "feedbackEn": "Spot on! 'shouldn't have bought' clearly expresses regret over a past action.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'shouldn't have bought' က မဝယ်ခဲ့သင့်ဘူးလို့ နောင်တရကြောင်း ပြပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Build a Third Conditional",
+      "titleMm": "မေးခွန်း ၃ — Third Conditional ဝါကျစီခြင်း",
+      "promptEn": "Arrange the words into a natural Third Conditional sentence.",
+      "promptMm": "သဘာဝကျတဲ့ Third Conditional ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော် မီးဖိုကို စစ်ထားခဲ့ရင် ညစာ တူးသွားမှာမဟုတ်ဘူး။",
+      "scrambledWords": [
+        "burned",
+        "If",
+        "wouldn't",
+        "checked",
+        "the",
+        "I",
+        "have",
+        "dinner.",
+        "had",
+        "I",
+        "oven,"
+      ],
+      "correctOrder": [
+        "If",
+        "I",
+        "had",
+        "checked",
+        "the",
+        "oven,",
+        "I",
+        "wouldn't",
+        "have",
+        "burned",
+        "dinner."
+      ],
+      "feedbackEn": "Clean structure! 'If I had checked the oven,' + 'I wouldn't have burned dinner.'",
+      "feedbackMm": "ဖွဲ့စည်းပုံ မှန်ကန်သပ်ရပ်ပါတယ်။ If + had + V3 နဲ့ wouldn't have + V3 တွဲထားပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: 'would have' in If-Clause Trap",
+      "titleMm": "မေးခွန်း ၄ — If-Clause အမှားစစ်ဆေးခြင်း",
+      "promptEn": "Is this sentence grammatically correct in standard English?",
+      "promptMm": "အောက်ပါဝါကျက စံအင်္ဂလိပ်သဒ္ဒါအရ မှန်ကန်ပါသလား။",
+      "statementEn": "'If you would have told me earlier, I would have picked you up from the airport.'",
+      "statementMm": "'If you would have told me earlier, I would have picked you up from the airport.'",
+      "correctAnswer": false,
+      "feedbackEn": "False! Never put 'would have' in the if-clause—it should be 'If you had told me earlier, I would have picked you up.'",
+      "feedbackMm": "မှားပါတယ်။ if-clause ထဲမှာ 'would have' မထည့်ရပါ — 'If you had told me earlier...' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Reflection Vocabulary",
+      "titleMm": "မေးခွန်း ၅ — ဝေါဟာရနှင့် အဓိပ္ပာယ် တွဲခြင်း",
+      "promptEn": "Match each Unit 9 word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "hindsight",
+          "rightText": "ဖြစ်ပြီးမှ ပြန်တွေးမြင်နိုင်ခြင်း"
+        },
+        {
+          "id": "m2",
+          "leftText": "prevent",
+          "rightText": "ကာကွယ်တားဆီးသည်"
+        },
+        {
+          "id": "m3",
+          "leftText": "inventory",
+          "rightText": "ကုန်ပစ္စည်းလက်ကျန်"
+        },
+        {
+          "id": "m4",
+          "leftText": "turnaround",
+          "rightText": "အခြေအနေ ပြန်လည်ကောင်းမွန်ပြောင်းလဲလာမှု"
+        }
+      ],
+      "feedbackEn": "All four vocabulary terms matched accurately!",
+      "feedbackMm": "ဝေါဟာရ လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Audio Meaning Check",
+      "titleMm": "မေးခွန်း ၆ — အသံနားထောင်မှု စစ်ဆေးချက်",
+      "promptEn": "Listen carefully and choose what ACTUALLY happened in real life.",
+      "promptMm": "သေချာနားထောင်ပြီး လက်တွေ့မှာ တကယ်ဖြစ်ခဲ့တဲ့အချက်ကို ရွေးပါ။",
+      "audioText": "If we had booked the riverside hotel a week earlier, we wouldn't have paid double for the festival weekend.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "They booked a week early and got a discount."
+        },
+        {
+          "id": "b",
+          "textEn": "They booked late and ended up paying double."
+        },
+        {
+          "id": "c",
+          "textEn": "They canceled their festival trip completely."
+        },
+        {
+          "id": "d",
+          "textEn": "The hotel was free during the festival."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Third Conditional describes the opposite of reality—so they did NOT book early and DID pay double.",
+      "feedbackMm": "မှန်ပါတယ်။ Third Conditional ဟာ လက်တွေ့နဲ့ ဆန့်ကျင်ဘက်ကို ပြောတာမို့ တကယ်တမ်း နောက်ကျမှဘွတ်ကင်လုပ်ပြီး နှစ်ဆပေးခဲ့ရတာပါ။"
+    },
+    {
+      "id": "b1-u9-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Result Clause Precision",
+      "titleMm": "မေးခွန်း ၇ — ရလဒ်ပိုင်း တိကျစွာဖြည့်စွက်ခြင်း",
+      "promptEn": "Type two words (modal + have) to complete this Third Conditional result.",
+      "promptMm": "Third Conditional ရလဒ်ပိုင်းကို ပြည့်စုံအောင် စကားလုံးနှစ်လုံး (modal + have) ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "If he had practiced the speech twice, he ",
+        " felt much calmer on stage."
+      ],
+      "correctAnswers": [
+        "would have"
+      ],
+      "hintMm": "Third Conditional ရလဒ်ပိုင်းအတွက် 'would' + 'have' ကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'would have felt' completes the Third Conditional accurately.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'would have felt' နဲ့ ဝါကျကို မှန်ကန်စွာ ဖြည့်စွက်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Choosing 'should have' vs. 'must have'",
+      "titleMm": "မေးခွန်း ၈ — 'should have' နှင့် 'must have' ခွဲခြားခြင်း",
+      "promptEn": "You forgot to charge your power bank before a 6-hour power cut and regret it. Which sentence expresses your regret?",
+      "promptMm": "၆ နာရီ မီးမပျက်ခင် power bank အားမသွင်းထားမိလို့ နောင်တရနေတယ်။ ဘယ်ဝါကျက နောင်တကို ဖော်ပြသလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I must have charged my power bank last night."
+        },
+        {
+          "id": "b",
+          "textEn": "I should have charged my power bank last night."
+        },
+        {
+          "id": "c",
+          "textEn": "I can't have charged my power bank last night."
+        },
+        {
+          "id": "d",
+          "textEn": "I shouldn't have charged my power bank last night."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Right! 'should have + V3' expresses a regret about something you didn't do; 'must have' is a deduction.",
+      "feedbackMm": "မှန်ပါတယ်။ မလုပ်မိခဲ့လို့ နောင်တရတာအတွက် 'should have + V3' ကို သုံးပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Final Challenge",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးစိန်ခေါ်မှု",
+      "promptEn": "Assemble this reflective B1 sentence about a silver lining.",
+      "promptMm": "အခက်အခဲကနေ ရခဲ့တဲ့ အကျိုးကျေးဇူးကို ဖော်ပြတဲ့ B1 ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ပထမစီမံကိန်းသာ မကျရှုံးခဲ့ရင် ကျွန်တော် ဒီသင်ခန်းစာကို သင်ယူမိမှာ မဟုတ်ဘူး။",
+      "scrambledWords": [
+        "never",
+        "If",
+        "learned",
+        "the",
+        "hadn't",
+        "have",
+        "first",
+        "I",
+        "failed,",
+        "project",
+        "would",
+        "this",
+        "lesson."
+      ],
+      "correctOrder": [
+        "If",
+        "the",
+        "first",
+        "project",
+        "hadn't",
+        "failed,",
+        "I",
+        "would",
+        "never",
+        "have",
+        "learned",
+        "this",
+        "lesson."
+      ],
+      "feedbackEn": "Excellent! 'If the first project hadn't failed, I would never have learned this lesson.' is natural, idiomatic B1 English.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ Unit 9 အပြီးသတ် စမ်းသပ်ချက်ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။"
+    }
+  ]
+}

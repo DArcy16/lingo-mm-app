@@ -1,0 +1,156 @@
+{
+  "lessonId": "a1-u10-l6",
+  "unitId": "a1-u10",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Jobs & Workplaces: Unit Boss Quiz",
+  "titleMm": "အလုပ်အကိုင်နှင့် လုပ်ငန်းခွင် — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u11-l1",
+  "slides": [
+    {
+      "id": "a1-u10-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Job & Workplace Match",
+      "titleMm": "စစ်ဆေးချက် (၁) — အလုပ်နှင့် လုပ်ငန်းခွင်",
+      "promptEn": "Where does a doctor usually work?",
+      "promptMm": "ဆရာဝန်တစ်ယောက်က များသောအားဖြင့် ဘယ်မှာအလုပ်လုပ်သလဲ?",
+      "options": [
+        { "id": "a", "textEn": "At a hospital or clinic", "textMm": "ဆေးရုံ သို့မဟုတ် ဆေးခန်းမှာ" },
+        { "id": "b", "textEn": "In a coffee shop", "textMm": "ကော်ဖီဆိုင်မှာ" },
+        { "id": "c", "textEn": "At a primary school", "textMm": "မူလတန်းကျောင်းမှာ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! A doctor usually works at a hospital or clinic.",
+      "feedbackMm": "မှန်ပါတယ်! ဆရာဝန်တွေက ဆေးရုံ သို့မဟုတ် ဆေးခန်းမှာ အလုပ်လုပ်ကြပါတယ်။"
+    },
+    {
+      "id": "a1-u10-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Grammar Check ('a' vs 'an')",
+      "titleMm": "စစ်ဆေးချက် (၂) — သဒ္ဒါ ('a' နှင့် 'an')",
+      "mode": "wordbank",
+      "promptEn": "Choose 'a' or 'an' to complete the sentence.",
+      "promptMm": "ဝါကျမှန်ကန်အောင် 'a' သို့မဟုတ် 'an' ကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["David is ", " English teacher."],
+      "correctAnswers": ["an"],
+      "wordBank": ["an", "a", "is"],
+      "hintMm": "'English' က သရသံ 'E' နဲ့ စပါတယ်။",
+      "feedbackEn": "Spot on! 'English' starts with a vowel sound, so we say 'an English teacher'.",
+      "feedbackMm": "မှန်ပါတယ်! 'English' က သရသံနဲ့စလို့ 'an English teacher' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u10-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Q3: Listening Check",
+      "titleMm": "စစ်ဆေးချက် (၃) — နားထောင်မှု",
+      "promptEn": "Listen to the audio. What is Zin Mar's job?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ ဇင်မာက ဘာအလုပ်လုပ်သလဲ?",
+      "audioText": "Hi, I am Zin Mar. I am a graphic designer and I work in a tech company on the fourth floor.",
+      "options": [
+        { "id": "a", "textEn": "She is a graphic designer.", "textMm": "သူမက ဂရပ်ဖစ်ဒီဇိုင်နာပါ။" },
+        { "id": "b", "textEn": "She is a nurse.", "textMm": "သူမက သူနာပြုပါ။" },
+        { "id": "c", "textEn": "She is a project manager.", "textMm": "သူမက ပရောဂျက်မန်နေဂျာပါ။" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! Zin Mar says she is a graphic designer.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းတယ်! ဇင်မာက ဂရပ်ဖစ်ဒီဇိုင်နာပါ။"
+    },
+    {
+      "id": "a1-u10-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: True or False",
+      "titleMm": "စစ်ဆေးချက် (၄) — မှန်/မှား",
+      "promptEn": "Listen carefully and decide if the statement is True or False.",
+      "promptMm": "သေချာနားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "My brother is a software engineer. He works in an office downtown, not at a hospital.",
+      "statementEn": "The speaker's brother works at a hospital.",
+      "statementMm": "စကားပြောသူရဲ့ အစ်ကိုက ဆေးရုံမှာ အလုပ်လုပ်တယ်။",
+      "excerptEn": "My brother is a software engineer. He works in an office downtown, not at a hospital.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—he is a software engineer who works in an office downtown.",
+      "feedbackMm": "မှန်ပါတယ်! သူက ဆေးရုံမှာမဟုတ်ဘဲ မြို့လယ်က ရုံးတစ်ရုံးမှာ အလုပ်လုပ်တဲ့ ဆော့ဖ်ဝဲအင်ဂျင်နီယာပါ။"
+    },
+    {
+      "id": "a1-u10-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Q5: Word Order",
+      "titleMm": "စစ်ဆေးချက် (၅) — ဝါကျစီခြင်း",
+      "promptEn": "Put the words in the correct English order.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ အစီအစဉ်မှန်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ကျွန်တော့်အမေက ကျောင်းတစ်ကျောင်းမှာ အလုပ်လုပ်တယ်။",
+      "scrambledWords": ["at a school.", "works", "My mother"],
+      "correctOrder": ["My mother", "works", "at a school."],
+      "feedbackEn": "Perfect! Subject ('My mother') + Verb ('works') + Workplace ('at a school.').",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! 'My mother' + 'works' + 'at a school.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u10-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Q6: Vocabulary Match",
+      "titleMm": "စစ်ဆေးချက် (၆) — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each English job or workplace word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "colleague", "rightText": "လုပ်ဖော်ကိုင်ဖက်", "audioText": "colleague" },
+        { "id": "p2", "leftText": "manager", "rightText": "မန်နေဂျာ", "audioText": "manager" },
+        { "id": "p3", "leftText": "clinic", "rightText": "ဆေးခန်း", "audioText": "clinic" },
+        { "id": "p4", "leftText": "nurse", "rightText": "သူနာပြု", "audioText": "nurse" },
+        { "id": "p5", "leftText": "office", "rightText": "ရုံး", "audioText": "office" }
+      ],
+      "feedbackEn": "Awesome! You matched all 5 workplace words accurately.",
+      "feedbackMm": "တော်လိုက်တာ! လုပ်ငန်းခွင်ဝေါဟာရ ၅ လုံးစလုံးကို မှန်အောင်တွဲနိုင်ခဲ့တယ်။"
+    },
+    {
+      "id": "a1-u10-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Q7: Natural Conversation",
+      "titleMm": "စစ်ဆေးချက် (၇) — စကားပြော",
+      "promptEn": "Choose the best reply when someone asks: 'What do you do?'",
+      "promptMm": "တစ်ယောက်ယောက်က 'What do you do?' လို့မေးရင် အသင့်တော်ဆုံးအဖြေကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "I am a teacher. I work at a school.", "textMm": "ကျွန်တော်က ဆရာပါ။ ကျောင်းမှာ အလုပ်လုပ်တယ်။" },
+        { "id": "b", "textEn": "It is sunny today.", "textMm": "ဒီနေ့ နေသာတယ်။" },
+        { "id": "c", "textEn": "There are two bedrooms.", "textMm": "အိပ်ခန်းနှစ်ခန်း ရှိတယ်။" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'What do you do?' asks about your job.",
+      "feedbackMm": "မှန်ပါတယ်! 'What do you do?' ဆိုတာ အလုပ်အကိုင်ကို မေးတာမို့လို့ 'I am a teacher...' လို့ ဖြေရပါတယ်။"
+    },
+    {
+      "id": "a1-u10-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Q8: Subject-Verb Agreement",
+      "titleMm": "စစ်ဆေးချက် (၈) — ကတ္တားနှင့် ကြိယာညီညွတ်မှု",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence with 'work' or 'works'.",
+      "promptMm": "'work' သို့မဟုတ် 'works' ကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["She ", " in a big office in Yangon."],
+      "correctAnswers": ["works"],
+      "wordBank": ["works", "work", "working"],
+      "hintMm": "'She' နဲ့တွဲရင် '-s' ထည့်ရပါမယ်။",
+      "feedbackEn": "Spot on! 'She works in a big office in Yangon.'",
+      "feedbackMm": "မှန်ပါတယ်! 'She' နဲ့တွဲတဲ့အခါ 'works' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u10-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Q9: Mini Writing Challenge",
+      "titleMm": "စစ်ဆေးချက် (၉) — စာတိုရေးသားခြင်း",
+      "promptEn": "Write 1–2 sentences about a job and workplace (yours or someone you know). Use 'a/an' and 'work' or 'works'.",
+      "promptMm": "သင့်အလုပ် (သို့) သင်သိတဲ့တစ်ယောက်ယောက်ရဲ့ အလုပ်နဲ့ လုပ်ငန်းခွင်အကြောင်း 'a/an' နဲ့ 'work/works' သုံးပြီး ဝါကျ ၁–၂ ကြောင်း ရေးပါ။",
+      "minWords": 8,
+      "placeholderEn": "My friend is an engineer. He works in a company in Yangon.",
+      "requiredKeywords": ["work"],
+      "selfCheckItems": [
+        { "en": "I used 'a' or 'an' before the job title.", "mm": "အလုပ်အကိုင်ရှေ့မှာ 'a' သို့မဟုတ် 'an' ထည့်ရေးထားတယ်။" },
+        { "en": "I used 'work' or 'works' accurately with a workplace.", "mm": "'work' သို့မဟုတ် 'works' ကို လုပ်ငန်းခွင်နေရာနဲ့ မှန်ကန်စွာ တွဲသုံးထားတယ်။" }
+      ],
+      "modelAnswerEn": "My friend is an engineer. He works in a tech company in Yangon.",
+      "modelAnswerMm": "ကျွန်တော့်သူငယ်ချင်းက အင်ဂျင်နီယာတစ်ယောက်ပါ။ သူက ရန်ကုန်က နည်းပညာကုမ္ပဏီတစ်ခုမှာ အလုပ်လုပ်တယ်။",
+      "feedbackEn": "Congratulations on finishing the Unit 10 Boss Quiz!",
+      "feedbackMm": "အခန်း (၁၀) Boss Quiz ပြီးဆုံးသွားတဲ့အတွက် ဂုဏ်ယူပါတယ်!"
+    }
+  ]
+}

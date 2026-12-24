@@ -1,0 +1,231 @@
+{
+  "lessonId": "a1-u4-l6",
+  "unitId": "a1-u4",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Food & Tea Shop English: Unit Boss Quiz",
+  "titleMm": "အစားအစာနှင့် လက်ဖက်ရည်ဆိုင် အင်္ဂလိပ်စာ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u5-l1",
+  "slides": [
+    {
+      "id": "a1-u4-l6-s1",
+      "type": "mcq",
+      "promptEn": "Which phrase is the most polite way to order tea?",
+      "promptMm": "လက်ဖက်ရည်မှာတဲ့အခါ အယဉ်ကျေးဆုံးစကားစုကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I would like a cup of milk tea, please.",
+          "textMm": "I would like a cup of milk tea, please."
+        },
+        {
+          "id": "b",
+          "textEn": "Give me milk tea fast.",
+          "textMm": "Give me milk tea fast."
+        },
+        {
+          "id": "c",
+          "textEn": "Milk tea cup I want.",
+          "textMm": "Milk tea cup I want."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'I would like..., please' is warm and polite.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'I would like..., please.' က အယဉ်ကျေးဆုံးပါ။"
+    },
+    {
+      "id": "a1-u4-l6-s2",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Choose the right container word for noodle soup.",
+      "promptMm": "ခေါက်ဆွဲပြုတ်အတွက် မှန်ကန်သော အခွက်/ပန်းကန် စကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "Can I have a ",
+        " of noodle soup, please?"
+      ],
+      "correctAnswers": [
+        "bowl"
+      ],
+      "wordBank": [
+        "bowl",
+        "cup",
+        "glass"
+      ],
+      "hintMm": "ဟင်းရည်ခေါက်ဆွဲကို ပန်းကန်လုံး (bowl) နဲ့ ထည့်ပါတယ်။",
+      "feedbackEn": "Spot on! We say 'a bowl of noodle soup' and 'a cup of tea'.",
+      "feedbackMm": "မှန်ပါတယ်။ ခေါက်ဆွဲပြုတ်ကို 'a bowl of noodle soup' လို့ ပြောရပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l6-s3",
+      "type": "mcq",
+      "promptEn": "Listen to the audio. What does Ben order to drink?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး ဘန် ဘာအအေးမှာလဲ ရွေးပါ။",
+      "audioText": "Can I have chicken fried rice and an iced coffee, please?",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Hot milk tea",
+          "textMm": "လက်ဖက်ရည်ပူ"
+        },
+        {
+          "id": "b",
+          "textEn": "An iced coffee",
+          "textMm": "ကော်ဖီအေး"
+        },
+        {
+          "id": "c",
+          "textEn": "Fresh lime juice",
+          "textMm": "သံပုရာရည်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Great listening! Ben orders chicken fried rice and an iced coffee.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ ဘန်က ကြက်သားထမင်းကြော်နဲ့ ကော်ဖီအေး (iced coffee) မှာပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l6-s4",
+      "type": "word_order",
+      "promptEn": "Put the words in the right order to ask for less sugar.",
+      "promptMm": "အချိုလျှော့ လက်ဖက်ရည်မှာတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "လက်ဖက်ရည် အချိုလျှော့တစ်ခွက် ပေးပါ။",
+      "scrambledWords": [
+        "please.",
+        "sugar,",
+        "less",
+        "with",
+        "tea",
+        "milk",
+        "One"
+      ],
+      "correctOrder": [
+        "One",
+        "milk",
+        "tea",
+        "with",
+        "less",
+        "sugar,",
+        "please."
+      ],
+      "feedbackEn": "Clean and natural café English!",
+      "feedbackMm": "လုံးဝမှန်ကန်ပြီး သဘာဝကျပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l6-s5",
+      "type": "match_pairs",
+      "promptEn": "Match each café term with its Myanmar meaning.",
+      "promptMm": "ဆိုင်သုံးအင်္ဂလိပ်စကားလုံးများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "fried rice",
+          "rightText": "ထမင်းကြော်",
+          "audioText": "fried rice"
+        },
+        {
+          "id": "b2",
+          "leftText": "crispy",
+          "rightText": "ကြွပ်ရွသော",
+          "audioText": "crispy"
+        },
+        {
+          "id": "b3",
+          "leftText": "takeaway",
+          "rightText": "ပါဆယ်",
+          "audioText": "takeaway"
+        },
+        {
+          "id": "b4",
+          "leftText": "the bill",
+          "rightText": "ငွေရှင်းဘေလ်",
+          "audioText": "the bill"
+        }
+      ],
+      "feedbackEn": "All four pairs matched accurately!",
+      "feedbackMm": "လေးတွဲလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l6-s6",
+      "type": "true_false",
+      "promptEn": "Read the menu note and decide: True or False?",
+      "promptMm": "မီနူးမှတ်ချက်ကို ဖတ်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "excerptEn": "All meals are available for dine-in or takeaway. Free hot green tea is served at every table!",
+      "statementEn": "You can only eat inside the café; takeaway is not available.",
+      "statementMm": "ဆိုင်ထဲမှာပဲ ထိုင်စားလို့ရပြီး ပါဆယ်ဝယ်လို့မရပါဘူး။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Both dine-in and takeaway are available for all meals.",
+      "feedbackMm": "မှားပါတယ်။ ဆိုင်ထိုင်စားလို့ရသလို ပါဆယ် (takeaway) လည်း ဝယ်သွားလို့ရပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l6-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete this polite request at the end of your meal.",
+      "promptMm": "စားသောက်ပြီးချိန် ငွေရှင်းဘေလ်တောင်းတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Excuse me, can we have ",
+        " bill, please?"
+      ],
+      "correctAnswers": [
+        "the"
+      ],
+      "wordBank": [
+        "the",
+        "a",
+        "some"
+      ],
+      "hintMm": "ငွေရှင်းဘေလ်တောင်းရင် 'the bill' လို့ သုံးပါတယ်။",
+      "feedbackEn": "Correct! 'Can we have the bill, please?'",
+      "feedbackMm": "မှန်ပါတယ်။ 'the bill' လို့ အတိအကျ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l6-s8",
+      "type": "word_order",
+      "promptEn": "Arrange the words to ask if a dish is spicy.",
+      "promptMm": "ထမင်းကြော် စပ်လားလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "ထမင်းကြော်က စပ်လား။",
+      "scrambledWords": [
+        "spicy?",
+        "rice",
+        "fried",
+        "the",
+        "Is"
+      ],
+      "correctOrder": [
+        "Is",
+        "the",
+        "fried",
+        "rice",
+        "spicy?"
+      ],
+      "feedbackEn": "Exact question order! 'Is the fried rice spicy?'",
+      "feedbackMm": "မေးခွန်းဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l6-s9",
+      "type": "short_answer",
+      "promptEn": "Final Boss Challenge: Write a polite 2-sentence order for a drink and a meal, then ask for takeaway or the bill.",
+      "promptMm": "နောက်ဆုံးစိန်ခေါ်မှု — အအေးတစ်ခွက်နဲ့ အစားအစာတစ်ပွဲကို ယဉ်ကျေးစွာမှာပြီး ပါဆယ် သို့မဟုတ် ဘေလ်တောင်းတဲ့ ဝါကျ ၂ ကြောင်း ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Example: I would like a cup of milk tea with less sugar, please. Can I also have noodle soup for takeaway?",
+      "requiredKeywords": [
+        "please"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'I would like...' or 'Can I have...?'",
+          "mm": "'I would like...' သို့မဟုတ် 'Can I have...?' ကို သုံးထားတယ်"
+        },
+        {
+          "en": "Ordered both a drink and a food item politely",
+          "mm": "အအေးနဲ့ အစားအစာ နှစ်မျိုးလုံး ယဉ်ကျေးစွာ မှာထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "I would like a cup of hot milk tea with less sugar, please. Can I also have one bowl of noodle soup for takeaway?",
+      "modelAnswerMm": "လက်ဖက်ရည်ပူပူ အချိုလျှော့တစ်ခွက် မှာချင်ပါတယ်။ ခေါက်ဆွဲပြုတ်တစ်ပွဲပါ ပါဆယ်ရနိုင်မလားခင်ဗျာ။",
+      "feedbackEn": "Unit 4 Boss Quiz complete! You're ready for Unit 5: Numbers, Prices & Shopping.",
+      "feedbackMm": "အခန်း (၄) Boss Quiz ပြီးဆုံးပါပြီ! အခန်း (၅) ကို ဆက်လေ့လာဖို့ အဆင်သင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

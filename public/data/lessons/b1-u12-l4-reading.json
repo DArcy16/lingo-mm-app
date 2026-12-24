@@ -1,0 +1,160 @@
+{
+  "lessonId": "b1-u12-l4",
+  "unitId": "b1-u12",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Briefing: Q4 App Rollout Roadmap",
+  "titleMm": "အီးမေးလ်ဖတ်ရှုခြင်း — Q4 အက်ပ်ဖြန့်ချိရေး လမ်းပြမြေပုံ",
+  "xpReward": 25,
+  "nextLessonId": "b1-u12-l5",
+  "slides": [
+    {
+      "id": "b1-u12-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Project Roadmaps & Deadlines",
+      "titleMm": "စီမံကိန်းလမ်းပြမြေပုံနှင့် သတ်မှတ်ရက်များ ဖတ်ရှုခြင်း",
+      "scenarioEn": "Project leads combine Future Continuous and Future Perfect in roadmap briefings to show both ongoing phases and hard deliverables. Read Ma Yin Mon's launch email.",
+      "scenarioMm": "စီမံကိန်းခေါင်းဆောင်တွေဟာ အီးမေးလ်လမ်းပြမြေပုံတွေမှာ လုပ်ဆောင်နေမယ့်အဆင့်တွေနဲ့ ပြီးစီးရမယ့်ရလဒ်တွေကို Future Continuous နဲ့ Future Perfect တွဲသုံးပြီး ရေးသားလေ့ရှိပါတယ်။ မယဉ်မွန်ရဲ့ အီးမေးလ်ကို ဖတ်ကြည့်ပါ။",
+      "goalEn": "Read a roadmap email carefully to map every deliverable to its exact phase and deadline.",
+      "goalMm": "လမ်းပြမြေပုံအီးမေးလ်ထဲက အဆင့်တစ်ခုချင်းစီနဲ့ သတ်မှတ်ရက်တွေကို တိတိကျကျ ဖတ်ရှုနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "b1-u12-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Subject: Q4 Rollout Roadmap & Key Benchmarks",
+      "titleMm": "ခေါင်းစဉ် — Q4 ဖြန့်ချိရေး လမ်းပြမြေပုံနှင့် အဓိကမှတ်တိုင်များ",
+      "format": "email",
+      "senderOrAuthor": "Ma Yin Mon — Project Lead, Yangon",
+      "paragraphs": [
+        "Hi Team, here is our updated Q4 roadmap as we enter the final rollout phase. All next week, the QA and support teams will be running live beta tests with 200 early users across Yangon and Mandalay.",
+        "By November 20, design and engineering will have delivered every core deliverable, including offline lessons and voice feedback. Once that benchmark is met, marketing will be preparing our social launch campaign throughout the final week of November.",
+        "By the time our public rollout begins on December 1, we will have trained all support agents and published our bilingual help center. As soon as the store links go live, we'll hold a quick 15-minute celebration call!"
+      ],
+      "glossary": [
+        {
+          "word": "roadmap",
+          "partOfSpeech": "noun",
+          "mm": "စီမံကိန်းလမ်းပြမြေပုံ",
+          "phonetic": "/ˈrəʊd.mæp/"
+        },
+        {
+          "word": "phase",
+          "partOfSpeech": "noun",
+          "mm": "အဆင့် / ကာလအပိုင်းအခြား",
+          "phonetic": "/feɪz/"
+        },
+        {
+          "word": "beta",
+          "partOfSpeech": "noun",
+          "mm": "အများပြည်သူမဖြန့်ချိမီ စမ်းသပ်ဗားရှင်း",
+          "phonetic": "/ˈbiː.tə/"
+        },
+        {
+          "word": "deliverable",
+          "partOfSpeech": "noun",
+          "mm": "ပြီးစီးပေးအပ်ရမည့် ရလဒ် / လုပ်ငန်း",
+          "phonetic": "/dɪˈlɪv.ər.ə.bəl/"
+        },
+        {
+          "word": "benchmark",
+          "partOfSpeech": "noun",
+          "mm": "စံနှုန်းမှတ်တိုင်",
+          "phonetic": "/ˈbentʃ.mɑːk/"
+        },
+        {
+          "word": "rollout",
+          "partOfSpeech": "noun",
+          "mm": "တရားဝင် စတင်ဖြန့်ချိခြင်း",
+          "phonetic": "/ˈrəʊl.aʊt/"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check: Next Week's Activity",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — နောက်အပတ် လုပ်ဆောင်ချက်",
+      "promptEn": "What will the QA and support teams be doing all next week?",
+      "promptMm": "နောက်အပတ်တစ်ပတ်လုံး QA နဲ့ support အဖွဲ့တွေ ဘာလုပ်နေကြမှာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Publishing the bilingual help center" },
+        { "id": "b", "textEn": "Running live beta tests with 200 early users" },
+        { "id": "c", "textEn": "Preparing the social launch campaign" },
+        { "id": "d", "textEn": "Holding a 15-minute celebration call" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'All next week, the QA and support teams will be running live beta tests with 200 early users.'",
+      "feedbackMm": "မှန်ပါတယ်။ နောက်အပတ်တစ်ပတ်လုံး အသုံးပြုသူ ၂၀၀ နဲ့ beta စမ်းသပ်မှုတွေ လုပ်နေကြမှာပါ။"
+    },
+    {
+      "id": "b1-u12-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: December 1 Readiness",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ဒီဇင်ဘာ ၁ ရက် အဆင်သင့်ဖြစ်မှု",
+      "promptEn": "Check the excerpt and decide if the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "excerptEn": "By the time our public rollout begins on December 1, we will have trained all support agents and published our bilingual help center.",
+      "statementEn": "Support agent training will only start AFTER December 1.",
+      "statementMm": "Support ဝန်ထမ်းများ လေ့ကျင့်ပေးခြင်းကို ဒီဇင်ဘာ ၁ ရက်နောက်ပိုင်းမှသာ စတင်မည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'will have trained' means all support agents will ALREADY be trained BEFORE December 1.",
+      "feedbackMm": "မှားပါတယ်။ 'will have trained' ဆိုတာ ဒီဇင်ဘာ ၁ ရက်မတိုင်ခင်ကတည်းက လေ့ကျင့်ပြီးသား ဖြစ်နေမယ်လို့ ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check: November 20 Deadline",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — နိုဝင်ဘာ ၂၀ သတ်မှတ်ရက်",
+      "promptEn": "What will design and engineering have delivered by November 20?",
+      "promptMm": "နိုဝင်ဘာ ၂၀ အမီ ဒီဇိုင်းနဲ့ အင်ဂျင်နီယာအဖွဲ့က ဘာတွေ ပေးအပ်ပြီးသားဖြစ်နေမလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Every core deliverable, including offline lessons and voice feedback" },
+        { "id": "b", "textEn": "The December social launch campaign" },
+        { "id": "c", "textEn": "The store links and celebration call" },
+        { "id": "d", "textEn": "Only the bilingual help center" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! By November 20, they will have delivered every core deliverable, including offline lessons and voice feedback.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ အော့ဖ်လိုင်းသင်ခန်းစာနဲ့ အသံတုံ့ပြန်ချက်အပါအဝင် အဓိကလုပ်ငန်းအားလုံး ပေးအပ်ပြီးသား ဖြစ်နေမှာပါ။"
+    },
+    {
+      "id": "b1-u12-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Recall the Future Time Clause",
+      "titleMm": "အချိန်ပြဝါကျ ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Type the Present Simple verb used after 'By the time our public rollout' in the final paragraph.",
+      "promptMm": "နောက်ဆုံးစာပိုဒ်ထဲက 'By the time our public rollout' နောက်မှာ သုံးထားတဲ့ Present Simple ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "By the time our public rollout ",
+        " on December 1, we will have trained all support agents."
+      ],
+      "correctAnswers": ["begins"],
+      "hintMm": "စတင်သည် ('begin') ၏ Present Simple တတိယပုဂ္ဂိုလ်ပုံစံ ('-s' ပါ) ပါ။",
+      "feedbackEn": "Exact! 'By the time our public rollout begins' uses Present Simple (no 'will').",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'by the time' နောက်မှာ Present Simple ('begins') ကို သုံးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "'All next week' / 'throughout November' → Future Continuous ('will be running / preparing').",
+          "mm": "ကာလတစ်ခုလုံး လုပ်နေမယ့်အလုပ်အတွက် Future Continuous ('will be + V-ing') ကို သတိထားဖတ်ပါ။"
+        },
+        {
+          "en": "'By [date]' / 'By the time...' → Future Perfect ('will have delivered / trained').",
+          "mm": "'By + ရက်စွဲ' နဲ့ 'By the time...' ဟာ ပြီးစီးထားမယ့် Future Perfect မှတ်တိုင်တွေကို ပြပါတယ်။"
+        },
+        {
+          "en": "Key vocabulary: roadmap, phase, beta, deliverable, benchmark, rollout.",
+          "mm": "အဓိကဝေါဟာရများ — roadmap, phase, beta, deliverable, benchmark, rollout"
+        }
+      ],
+      "closingNoteEn": "Next, write your own clear future milestone plan in Lesson 5!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ မှာ သင့်ရဲ့ အနာဂတ်မှတ်တိုင်အစီအစဉ်ကို ကိုယ်တိုင်ရေးသား လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

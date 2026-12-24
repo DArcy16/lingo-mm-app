@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u8-l1",
+  "unitId": "b1-u8",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Modals of Deduction: Present & Past",
+  "titleMm": "ကျိုးကြောင်းဆီလျော်စွာ ခန့်မှန်းသုံးသပ်သော Modals များ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u8-l2",
+  "slides": [
+    {
+      "id": "b1-u8-l1-s1",
+      "type": "intro",
+      "titleEn": "Solving Problems & Logical Deductions",
+      "titleMm": "ပြဿနာဖြေရှင်းခြင်းနှင့် ကျိုးကြောင်းဆီလျော်စွာ ခန့်မှန်းသုံးသပ်ခြင်း",
+      "scenarioEn": "When a file is missing, a delivery is late, or an app crashes, you need to weigh the clues and express how certain you are—without guessing blindly.",
+      "scenarioMm": "ဖိုင်တစ်ခု ပျောက်နေတဲ့အခါ၊ ပစ္စည်းပို့တာ နောက်ကျတဲ့အခါ ဒါမှမဟုတ် အက်ပ်ပျက်သွားတဲ့အခါ အထောက်အထားတွေကို ကြည့်ပြီး ဘယ်လောက်သေချာလဲဆိုတာ တိတိကျကျ ပြောတတ်ဖို့ လိုပါတယ်။",
+      "goalEn": "Use must, might/could, and can't (present and past) to express logical certainty and possibility.",
+      "goalMm": "must, might/could နဲ့ can't တို့ကို ပစ္စုပ္ပန်နဲ့ အတိတ်ကာလ နှစ်မျိုးလုံးမှာ သုံးပြီး ခန့်မှန်းသုံးသပ်ပြောဆိုတတ်စေရန်။",
+      "previewWords": [
+        "cause",
+        "glitch",
+        "misplaced",
+        "overlook",
+        "confirm",
+        "unlikely"
+      ]
+    },
+    {
+      "id": "b1-u8-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Key Problem-Solving Vocabulary",
+      "titleMm": "ပြဿနာဖြေရှင်းရာတွင် သုံးသော အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "cause",
+          "partOfSpeech": "noun",
+          "phonetic": "/kɔːz/",
+          "mm": "အကြောင်းရင်း",
+          "exampleEn": "A loose cable might be the cause of the screen flicker.",
+          "exampleMm": "ကြိုးချောင်နေတာက မျက်နှာပြင် မှိတ်တုတ်မှိတ်တုတ်ဖြစ်ရတဲ့ အကြောင်းရင်း ဖြစ်နိုင်ပါတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "glitch",
+          "partOfSpeech": "noun",
+          "phonetic": "/ɡlɪtʃ/",
+          "mm": "စနစ်ချို့ယွင်းချက်ငယ်",
+          "exampleEn": "There must be a minor glitch in the payment page.",
+          "exampleMm": "ငွေပေးချေမှု စာမျက်နှာမှာ စနစ်ချို့ယွင်းချက်ငယ်တစ်ခု ရှိနေရမယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "misplaced",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˌmɪsˈpleɪst/",
+          "mm": "နေရာမှားထားမိသော / ပျောက်နေသော",
+          "exampleEn": "He might have misplaced the receipt on the bus.",
+          "exampleMm": "သူ ဘတ်စ်ကားပေါ်မှာ ပြေစာကို နေရာမှားထားမိ (ပျောက်မိ) တာ ဖြစ်နိုင်တယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "overlook",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌəʊ.vəˈlʊk/",
+          "mm": "သတိမထားမိဘဲ ကျော်သွားသည်",
+          "exampleEn": "We must have overlooked one detail in the form.",
+          "exampleMm": "ဖောင်ထဲက အချက်တစ်ချက်ကို ကျွန်တော်တို့ သတိမထားမိဘဲ ကျော်သွားမိတာ ဖြစ်ရမယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "confirm",
+          "partOfSpeech": "verb",
+          "phonetic": "/kənˈfɜːm/",
+          "mm": "အတည်ပြုသည်",
+          "exampleEn": "Let's call the warehouse to confirm the dispatch time.",
+          "exampleMm": "ပစ္စည်းထွက်ခွာချိန်ကို အတည်ပြုဖို့ ဂိုဒေါင်ကို ဖုန်းဆက်ကြည့်ရအောင်။"
+        },
+        {
+          "id": "v6",
+          "word": "unlikely",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ʌnˈlaɪk.li/",
+          "mm": "ဖြစ်နိုင်ခြေနည်းသော",
+          "exampleEn": "It is unlikely that both servers failed at the exact same second.",
+          "exampleMm": "ဆာဗာနှစ်ခုလုံး တစ်စက္ကန့်တည်းမှာ ပျက်သွားဖို့ဆိုတာ ဖြစ်နိုင်ခြေနည်းပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u8-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Expressing Certainty & Possibility",
+      "titleMm": "သေချာမှုနှင့် ဖြစ်နိုင်ခြေကို ဖော်ပြခြင်း",
+      "ruleTitleEn": "must / might / can't (Present & Past)",
+      "ruleTitleMm": "must / might / can't (ပစ္စုပ္ပန်နှင့် အတိတ်ကာလ)",
+      "explanationEn": "Use 'must' when evidence makes you ~95% sure something is true, 'might/could' when it is possible (~50%), and 'can't' when you are ~95% sure it is IMPOSSIBLE (never use 'mustn't' for deduction!). For past events, add 'have + V3' (past participle).",
+      "explanationMm": "အထောက်အထားအရ ၉၅% လောက် သေချာရင် 'must'၊ ဖြစ်နိုင်ခြေရှိရင် (၅၀% ခန့်) 'might/could'၊ လုံးဝမဖြစ်နိုင်ဘူးလို့ သေချာရင် 'can't' ကို သုံးပါ (ခန့်မှန်းချက်မှာ 'mustn't' ကို မသုံးရပါ)။ အတိတ်က ဖြစ်ခဲ့တာကို ခန့်မှန်းရင် 'have + V3' ထည့်သုံးရပါတယ်။",
+      "formula": "Present: must / might / can't + V1 (be)   |   Past: must / might / can't + have + V3",
+      "examples": [
+        {
+          "en": "The lights are off—everyone must be out for lunch.",
+          "mm": "မီးတွေပိတ်ထားတယ် — အားလုံး နေ့လယ်စာစားထွက်သွားကြတာ ဖြစ်ရမယ်။",
+          "highlight": "must be"
+        },
+        {
+          "en": "That can't be Ko Min's car; his car is silver, not black.",
+          "mm": "အဲဒါ ကိုမင်းရဲ့ ကား မဖြစ်နိုင်ဘူး၊ သူ့ကားက ငွေရောင်ပါ၊ အမည်းမဟုတ်ဘူး။",
+          "highlight": "can't be"
+        },
+        {
+          "en": "She didn't reply yet—she might have missed our message.",
+          "mm": "သူမ အကြောင်းမပြန်သေးဘူး — ကျွန်တော်တို့ မက်ဆေ့ချ်ကို မမြင်လိုက်တာ ဖြစ်နိုင်တယ်။",
+          "highlight": "might have missed"
+        },
+        {
+          "en": "They must have left early because their desks are completely clear.",
+          "mm": "သူတို့စားပွဲတွေ ရှင်းလင်းနေတာကြောင့် စောစောပြန်သွားကြတာ ဖြစ်ရမယ်။",
+          "highlight": "must have left"
+        }
+      ]
+    },
+    {
+      "id": "b1-u8-l1-s4",
+      "type": "mcq",
+      "titleEn": "Negative Deduction Check",
+      "titleMm": "မဖြစ်နိုင်ကြောင်း ခန့်မှန်းချက် စစ်ဆေးခြင်း",
+      "promptEn": "Choose the correct modal: 'The receipt shows 50,000 kyats, so that ___ be the right total—we only ordered two coffees!'",
+      "promptMm": "မှန်ကန်သော Modal ကို ရွေးပါ — 'The receipt shows 50,000 kyats, so that ___ be the right total—we only ordered two coffees!'",
+      "options": [
+        { "id": "a", "textEn": "mustn't" },
+        { "id": "b", "textEn": "can't" },
+        { "id": "c", "textEn": "must" },
+        { "id": "d", "textEn": "shouldn't" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! To say something is logically impossible, always use 'can't', never 'mustn't'.",
+      "feedbackMm": "မှန်ပါတယ်။ ကျိုးကြောင်းအရ လုံးဝမဖြစ်နိုင်ဘူးလို့ ပြောတဲ့အခါ 'mustn't' မသုံးဘဲ 'can't' ကိုပဲ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "can't be / can't have + V3",
+        "meaningMm": "...မဖြစ်နိုင်ဘူး (ကျိုးကြောင်းအရ မဖြစ်နိုင်ကြောင်း သေချာခြင်း)",
+        "exampleEn": "That can't be the right total—we only ordered two coffees!"
+      }
+    },
+    {
+      "id": "b1-u8-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Type the Past Deduction",
+      "titleMm": "အတိတ်ကာလ ခန့်မှန်းချက်ကို ရိုက်ထည့်ပါ",
+      "promptEn": "Complete the past deduction with two words (modal + have) to show strong certainty.",
+      "promptMm": "အလွန်သေချာတဲ့ အတိတ်ခန့်မှန်းချက်ဖြစ်အောင် စကားလုံးနှစ်လုံး (modal + have) ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "My umbrella is missing—I ",
+        " left it at the café."
+      ],
+      "correctAnswers": ["must have"],
+      "hintMm": "သေချာသလောက် ခန့်မှန်းတာမို့ 'must' + 'have' ကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'must have left' shows you are almost certain that's what happened in the past.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'must have left' က ကော်ဖီဆိုင်မှာ မေ့ကျန်ခဲ့တာ သေချာသလောက်ပဲလို့ ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u8-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Possibility Deduction",
+      "titleMm": "ဖြစ်နိုင်ခြေ ခန့်မှန်းဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to express a possible past reason.",
+      "promptMm": "အတိတ်က ဖြစ်နိုင်ခြေရှိတဲ့ အကြောင်းရင်းကို ဖော်ပြနိုင်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "သူ ငါတို့ရဲ့ ဖုန်းခေါ်ဆိုမှုကို မကြားလိုက်တာ ဖြစ်နိုင်တယ်။",
+      "scrambledWords": ["missed", "might", "phone", "He", "our", "have", "call."],
+      "correctOrder": ["He", "might", "have", "missed", "our", "phone", "call."],
+      "feedbackEn": "Clean and natural! Subject + might + have + V3 ('missed').",
+      "feedbackMm": "သဘာဝကျပြီး မှန်ကန်ပါတယ်။ Subject + might + have + V3 ('missed') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u8-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "must be / must have + V3 → ~95% sure it is true",
+          "mm": "must be / must have + V3 → ဖြစ်ရမယ် (၉၅% ခန့် သေချာ)"
+        },
+        {
+          "en": "might / could be / have + V3 → ~50% possible",
+          "mm": "might / could be / have + V3 → ဖြစ်နိုင်တယ် (၅၀% ခန့် ဖြစ်နိုင်ခြေ)"
+        },
+        {
+          "en": "can't be / can't have + V3 → ~95% sure it is impossible (NEVER 'mustn't')",
+          "mm": "can't be / can't have + V3 → လုံးဝမဖြစ်နိုင်ဘူး ('mustn't' မသုံးရ)"
+        }
+      ],
+      "closingNoteEn": "Next, listen to an operations team and IT support investigating a bounced invoice and tracking error at 1.0x speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ အဖွဲ့သားတွေနဲ့ IT ဌာနက ငွေတောင်းခံလွှာအီးမေးလ် ပြန်ကန်လာတဲ့ ပြဿနာကို ဖြေရှင်းနေတာကို နားထောင်လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

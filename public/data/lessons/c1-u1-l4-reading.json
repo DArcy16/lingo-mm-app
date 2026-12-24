@@ -1,0 +1,179 @@
+{
+  "lessonId": "c1-u1-l4",
+  "unitId": "c1-u1",
+  "level": "C1",
+  "skill": "reading",
+  "titleEn": "The Architecture of Yes: Asymmetric Reciprocity",
+  "titleMm": "သဘောတူညီမှု၏ ဗိသုကာ - မတူညီသောတန်ဖိုးချင်း အပြန်အလှန်လဲလှယ်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u1-l5",
+  "slides": [
+    {
+      "id": "c1-u1-l4-s1",
+      "type": "intro",
+      "titleEn": "C1 Analytical Business Reading",
+      "titleMm": "C1 အဆင့် စီးပွားရေးသုံးသပ်ချက် စာဖတ်ခြင်း",
+      "scenarioEn": "Read an essay by negotiation scholar Prof. Zaw Lin on why skilled executives break deadlocks not by splitting the difference, but by trading asymmetric items of unequal cost and high value.",
+      "scenarioMm": "ကျွမ်းကျင်သော အမှုဆောင်များသည် တင်းမာမှုကို တစ်ဝက်စီခွဲယူခြင်းဖြင့်မဟုတ်ဘဲ မိမိအတွက်ကုန်ကျစရိတ်နည်းပြီး တစ်ဖက်အတွက်တန်ဖိုးကြီးသောအချက်များ အပြန်အလှန်လဲလှယ်ခြင်းဖြင့် ဘယ်လိုဖြေရှင်းသလဲဆိုသည်ကို ပါမောက္ခဇော်လင်း၏ ဆောင်းပါးတွင် ဖတ်ရှုပါ။",
+      "goalEn": "Analyze dense executive prose and master 6 C1 negotiation terms in context.",
+      "goalMm": "အဆင့်မြင့်စီးပွားရေးဆောင်းပါးကို ခွဲခြမ်းစိတ်ဖြာပြီး C1 ညှိနှိုင်းရေးဝေါဟာရ ၆ လုံးကို ဝါကျအတွင်း ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "c1-u1-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "The Architecture of Yes: Breaking Impasse Through Asymmetric Reciprocity",
+      "titleMm": "သဘောတူညီမှု၏ ဗိသုကာ - တင်းမာမှုကို အပြန်အလှန်လဲလှယ်မှုဖြင့် ဖြေရှင်းခြင်း",
+      "format": "article",
+      "senderOrAuthor": "Prof. Zaw Lin — Executive Negotiation Fellow",
+      "paragraphs": [
+        "Novice negotiators frequently assume that resolving an impasse means meeting halfway on a single variable such as price. Yet splitting the difference often leaves both parties resentful and erodes commercial margins. Seasoned leaders instead look for asymmetric trades—concessions that cost one party relatively little while delivering disproportionate value to the other.",
+        "Consider a regional software vendor negotiating with an enterprise bank. Cutting the annual license fee by twenty percent may be commercially untenable for the vendor. However, were the vendor to stipulate complimentary staff onboarding or priority technical support—resources it already possesses—the bank might gladly accept the original price in good faith.",
+        "Crucially, tactical generosity must never look like desperation. By no means should a negotiator offer unprompted concessions just to keep the room pleasant; doing so signals weak leverage and invites further demands. Every concession works best when explicitly paired with reciprocity—'If we extend the warranty, can you confirm a multi-year commitment?'",
+        "When talks genuinely stall, structured mediation or independent arbitration can preserve a viable relationship without forcing either side to lose face. Not until both parties view the final contract as mutually advantageous does an agreement survive real-world execution."
+      ],
+      "glossary": [
+        {
+          "word": "asymmetric",
+          "mm": "တစ်ဖက်နှင့်တစ်ဖက် အချိုးအစားမတူညီသော"
+        },
+        {
+          "word": "stipulate",
+          "mm": "စာချုပ်စည်းကမ်းအဖြစ် အတိအကျသတ်မှတ်ထည့်သွင်းသည်"
+        },
+        {
+          "word": "good faith",
+          "mm": "ရိုးသားဖြောင့်မတ်သော ယုံကြည်စိတ်စေတနာ"
+        },
+        {
+          "word": "tactical",
+          "mm": "နည်းဗျူဟာမြောက်သော"
+        },
+        {
+          "word": "arbitration",
+          "mm": "ကြားနေတတိယအဖွဲ့အစည်းဖြင့် အငြင်းပွားမှုဖြေရှင်းခြင်း"
+        },
+        {
+          "word": "viable",
+          "mm": "လက်တွေ့အကောင်အထည်ဖော်နိုင်ပြီး ရေရှည်တည်တံ့နိုင်သော"
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l4-s3",
+      "type": "mcq",
+      "titleEn": "Analytical Comprehension",
+      "titleMm": "ခွဲခြမ်းစိတ်ဖြာနားလည်မှု စစ်ဆေးခြင်း",
+      "promptEn": "Why does Prof. Zaw Lin prefer 'asymmetric trades' over simply splitting the difference on price?",
+      "promptMm": "ပါမောက္ခဇော်လင်းက ဈေးနှုန်းတစ်ဝက်စီလျှော့ယူခြင်းထက် 'asymmetric trades' ကို ဘာကြောင့် ပိုမိုဦးစားပေးထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because asymmetric trades let one party offer low-cost, high-value items while protecting core margins.",
+          "textMm": "မိမိအတွက်ကုန်ကျစရိတ်နည်းပြီး တစ်ဖက်အတွက်တန်ဖိုးကြီးသောအရာကို ပေးနိုင်ကာ အဓိကအမြတ်အစွန်းကို ကာကွယ်နိုင်သောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Because splitting the difference is illegal in banking contracts.",
+          "textMm": "ဘဏ်လုပ်ငန်းစာချုပ်များတွင် တစ်ဝက်စီခွဲယူခြင်းသည် ဥပဒေနှင့်မညီသောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Because asymmetric trades eliminate the need for written contracts.",
+          "textMm": "စာချုပ်ချုပ်ဆိုရန် မလိုအပ်တော့သောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Because software vendors never offer technical support.",
+          "textMm": "ဆော့ဖ်ဝဲကုမ္ပဏီများက နည်းပညာအကူအညီမပေးသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Asymmetric trades create value using low-cost resources (like onboarding) instead of destroying profit margins.",
+      "feedbackMm": "မှန်ပါတယ်။ အမြတ်အစွန်းကို မထိခိုက်စေဘဲ မိမိတွင်ရှိပြီးသား ကုန်ကျစရိတ်နည်းသည့် ဝန်ဆောင်မှုများဖြင့် တစ်ဖက်အတွက် တန်ဖိုးကြီးအောင် ဖန်တီးပေးနိုင်သောကြောင့်ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u1-l4-s4",
+      "type": "true_false",
+      "titleEn": "Evaluating Tactical Advice",
+      "titleMm": "နည်းဗျူဟာအကြံပြုချက် စစ်ဆေးခြင်း",
+      "promptEn": "Check the excerpt and decide if the statement is True or False.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "excerptEn": "By no means should a negotiator offer unprompted concessions just to keep the room pleasant; doing so signals weak leverage and invites further demands.",
+      "statementEn": "The author recommends giving unprompted concessions early to create a friendly atmosphere.",
+      "statementMm": "စာရေးသူက ရင်းနှီးသောဝန်းကျင်ဖြစ်စေရန် တစ်ဖက်ကမတောင်းဆိုမီ ကြိုတင်အလျှော့ပေးချက်များ ပေးသင့်ကြောင်း အကြံပြုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He warns against unprompted concessions because they signal weak leverage and invite further demands.",
+      "feedbackMm": "မှားပါတယ်။ မတောင်းဆိုဘဲ အလျှော့ပေးခြင်းက အားသာချက်နည်းနေကြောင်း ပြသရာရောက်ပြီး ထပ်မံတောင်းဆိုမှုများကို ဖိတ်ခေါ်သလိုဖြစ်စေကြောင်း သတိပေးထားသည်။"
+    },
+    {
+      "id": "c1-u1-l4-s5",
+      "type": "mcq",
+      "titleEn": "C1 Vocabulary in Context",
+      "titleMm": "ဝါကျအတွင်း C1 ဝေါဟာရနားလည်မှု",
+      "promptEn": "In paragraph 2, what does 'stipulate complimentary staff onboarding' mean?",
+      "promptMm": "စာပိုဒ် ၂ ပါ 'stipulate complimentary staff onboarding' ဆိုသည်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Cancel staff training to cut expenses",
+          "textMm": "ကုန်ကျစရိတ်လျှော့ချရန် ဝန်ထမ်းသင်တန်းကို ဖျက်သိမ်းခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Formally specify free staff onboarding as a contractual term",
+          "textMm": "အခမဲ့ဝန်ထမ်းသင်တန်းပေးမည့်အချက်ကို စာချုပ်စည်းကမ်းအဖြစ် အတိအကျသတ်မှတ်ထည့်သွင်းခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Charge an extra consulting fee for every new user",
+          "textMm": "အသုံးပြုသူအသစ်တိုင်းအတွက် အတိုင်ပင်ခံကြေးထပ်ကောက်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Delay onboarding until the second year",
+          "textMm": "သင်တန်းပေးခြင်းကို ဒုတိယနှစ်အထိ ရွှေ့ဆိုင်းခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Stipulate' means to specify a condition formally in an agreement or contract.",
+      "feedbackMm": "မှန်ပါတယ်။ 'stipulate' ဆိုသည်မှာ စာချုပ်သဘောတူညီချက်တွင် စည်းကမ်းချက်အဖြစ် အတိအကျသတ်မှတ်ထည့်သွင်းခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u1-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Analytical Summary",
+      "titleMm": "သုံးသပ်ချက်အနှစ်ချုပ်ကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type one glossary adjective meaning 'capable of working successfully long-term'.",
+      "promptMm": "'လက်တွေ့အလုပ်ဖြစ်ပြီး ရေရှည်တည်တံ့နိုင်သော' ဟု အဓိပ္ပာယ်ရသော နာမဝိသေသနကို ဆောင်းပါးထဲမှ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Independent arbitration can preserve a ",
+        " partnership without causing either side to lose face."
+      ],
+      "correctAnswers": [
+        "viable"
+      ],
+      "hintMm": "v... ဖြင့်စသည် (စာလုံး ၆ လုံး)",
+      "feedbackEn": "Exact! 'A viable partnership' means one that can realistically survive and succeed.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "စာဖတ်သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "asymmetric / stipulate / good faith",
+          "mm": "အချိုးမတူညီသော / စာချုပ်တွင်အတိအကျသတ်မှတ်သည် / ရိုးသားသောယုံကြည်စိတ်"
+        },
+        {
+          "en": "tactical / arbitration / viable",
+          "mm": "နည်းဗျူဟာမြောက်သော / ကြားနေဖြေရှင်းမှု / ရေရှည်တည်တံ့နိုင်သော"
+        }
+      ],
+      "closingNoteEn": "Next, draft a crisp C1 Counterproposal Memo in Lesson 5 to break a commercial deadlock.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ တွင် စီးပွားရေးတင်းမာမှုတစ်ခုကို ဖြေရှင်းမည့် C1 အဆင့် ပြန်လည်ကမ်းလှမ်းချက်စာတစ်စောင် ရေးသားပါမည်။"
+    }
+  ]
+}

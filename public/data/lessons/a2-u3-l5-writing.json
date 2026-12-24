@@ -1,0 +1,127 @@
+{
+  "lessonId": "a2-u3-l5",
+  "unitId": "a2-u3",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Shopping & Services: Sentence Writing",
+  "titleMm": "ဈေးဝယ်ခြင်းနှင့် ဝန်ဆောင်မှုများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u3-l6",
+  "slides": [
+    {
+      "id": "a2-u3-l5-s1",
+      "type": "intro",
+      "titleEn": "Write a Polite Shop Message",
+      "titleMm": "ဈေးဆိုင်သို့ ယဉ်ကျေးသောစာတို ရေးသားခြင်း",
+      "scenarioEn": "In Myanmar, 'လွန်းတယ်' (too) comes after the adjective ('သေးလွန်းတယ်'). In English, put 'too' BEFORE the adjective ('too small') and 'for me' at the end!",
+      "scenarioMm": "မြန်မာလိုမှာ 'သေးလွန်းတယ်' လို့ 'လွန်းတယ်' က နောက်ကလိုက်ပါတယ်။ အင်္ဂလိပ်လိုမှာတော့ 'too' ကို နာမဝိသေသနရှေ့မှာထားပြီး ('too small') 'for me' ကို နောက်ဆုံးမှာ ထားရေးရပါတယ်။",
+      "goalEn": "Write clear 'too / enough' sentences and a short polite message to customer service.",
+      "goalMm": "'too / enough' ဝါကျတွေကို မှန်ကန်စွာရေးပြီး Customer Service ကို ပစ္စည်းပြန်လဲဖို့ ယဉ်ကျေးတဲ့စာတိုလေး ရေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "too small", "mm": "သေးလွန်းသော", "phonetic": "တူး စမောလ်" },
+        { "word": "not bright enough", "mm": "လုံလောက်အောင်မလင်းသော", "phonetic": "နော့တ် ဘရိုက် အီးနပ်ဖ်" },
+        { "word": "I would like to...", "mm": "ကျွန်တော် ...ချင်ပါတယ်", "phonetic": "အိုင် ဝွတ်ဒ် လိုက်ခ် တူ" }
+      ]
+    },
+    {
+      "id": "a2-u3-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English 'too + Adjective'",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် 'too + Adjective' အစီအစဉ်",
+      "patternTitleEn": "Item + is/are + too + Adjective + for me",
+      "patternTitleMm": "ပစ္စည်း + is/are + too + နာမဝိသေသန + for me",
+      "burmeseOrderBlocks": [
+        { "label": "Item", "textMm": "ဒီဖိနပ်က", "role": "subject" },
+        { "label": "Person", "textMm": "ကျွန်တော့်အတွက်", "role": "other" },
+        { "label": "Adj + too", "textMm": "သေးလွန်းတယ်။", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Item", "textEn": "These shoes", "role": "subject" },
+        { "label": "Verb", "textEn": "are", "role": "verb" },
+        { "label": "too + Adj", "textEn": "too small", "role": "other" },
+        { "label": "Person", "textEn": "for me.", "role": "object" }
+      ],
+      "noteMm": "အင်္ဂလိပ်လိုမှာ 'too' ကို နာမဝိသေသနရှေ့မှာ အမြဲထားပြီး 'for me' ကို နောက်ဆုံးမှာ ထားရေးပါ။ ဖိနပ် (shoes) က နှစ်ဖက်မို့လို့ 'These shoes are...' လို့ အများသုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁)",
+      "promptEn": "Put the words in order to say the jacket costs too much.",
+      "promptMm": "ဒီဂျာကင်က ကျွန်တော့်အတွက် ဈေးကြီးလွန်းတယ်လို့ ပြောတဲ့ဝါကျစီပါ။",
+      "meaningMm": "ဒီဂျာကင်က ကျွန်တော့်အတွက် ဈေးကြီးလွန်းတယ်။",
+      "scrambledWords": ["for me.", "too expensive", "is", "This jacket"],
+      "correctOrder": ["This jacket", "is", "too expensive", "for me."],
+      "feedbackEn": "Clean order! 'This jacket' + 'is' + 'too expensive' + 'for me.'",
+      "feedbackMm": "အစီအစဉ်အရမ်းမှန်ပါတယ်! 'This jacket is too expensive for me.' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂)",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank after the adjective 'bright'.",
+      "promptMm": "'bright' နောက်မှာ မှန်ကန်တဲ့စကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["The room is not bright ", " for reading."],
+      "correctAnswers": ["enough"],
+      "wordBank": ["enough", "too", "so"],
+      "hintMm": "နာမဝိသေသန ('bright') ရဲ့ အနောက်မှာ 'enough' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! 'not bright enough' means it needs more light.",
+      "feedbackMm": "မှန်ပါတယ်! 'not bright enough' (လုံလောက်အောင် မလင်းဘူး) လို့ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "not big enough",
+        "meaningMm": "လုံလောက်အောင် မကြီးသော",
+        "exampleEn": "The bag is not big enough for my laptop."
+      }
+    },
+    {
+      "id": "a2-u3-l5-s5",
+      "type": "word_order",
+      "titleEn": "Guided Builder 3",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃)",
+      "promptEn": "Arrange the tiles to politely ask for a refund.",
+      "promptMm": "ဒီပြေစာနဲ့ ငွေပြန်အမ်းလို့ရမလားလို့ ယဉ်ကျေးစွာမေးတဲ့ ဝါကျစီပါ။",
+      "meaningMm": "ဒီပြေစာနဲ့ ငွေပြန်အမ်းလို့ ရနိုင်မလား?",
+      "scrambledWords": ["with this receipt?", "a refund", "get", "Could I"],
+      "correctOrder": ["Could I", "get", "a refund", "with this receipt?"],
+      "feedbackEn": "Polite and clear! 'Could I get a refund with this receipt?'",
+      "feedbackMm": "ယဉ်ကျေးပြီး အရမ်းမှန်ပါတယ်! 'Could I get a refund with this receipt?' လို့ ပြောနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Message Customer Service",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — Customer Service သို့ စာတို",
+      "promptEn": "Write a polite 3–4 sentence message to an online shop asking to exchange a shirt or bag. Mention the problem ('too small' or 'not big enough'), your receipt, and the size you want. Include 'exchange' and 'size'.",
+      "promptMm": "အွန်လိုင်းဆိုင်တစ်ခုကို အင်္ကျီ သို့မဟုတ် အိတ်ပြန်လဲဖို့ ယဉ်ကျေးတဲ့စာတို ၃–၄ ကြောင်း ရေးကြည့်ပါ။ ပြဿနာ ('too small' သို့မဟုတ် 'not big enough')၊ ပြေစာနဲ့ လိုချင်တဲ့ဆိုက်ကို 'exchange' နဲ့ 'size' ထည့်သုံးပြီး ရေးပါ။",
+      "minWords": 15,
+      "placeholderEn": "Hello! I ordered a blue shirt yesterday, but it is too small for me. I still have the receipt...",
+      "requiredKeywords": ["exchange", "size"],
+      "selfCheckItems": [
+        { "en": "I explained the fit problem using 'too + adj' or 'not + adj + enough'.", "mm": "'too + adj' သို့မဟုတ် 'not + adj + enough' နဲ့ အဆင်မပြေတဲ့အကြောင်း ရှင်းပြထားတယ်။" },
+        { "en": "I used a polite request ('Could I exchange...?' or 'I would like to exchange...').", "mm": "ယဉ်ကျေးတဲ့တောင်းဆိုမှု ('Could I exchange...?' စသည်) သုံးထားတယ်။" },
+        { "en": "I mentioned keeping the original receipt or tags.", "mm": "ပြေစာ သို့မဟုတ် တံဆိပ်ကတ်ပြား ရှိကြောင်း ထည့်ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "Hello! I bought a cotton shirt from your store yesterday, but the small size is too tight for me. I still have the original receipt and price tags. Could I exchange it for a medium size, please? Thank you!",
+      "modelAnswerMm": "မင်္ဂလာပါ! မနေ့က ဆိုင်ကဝယ်ခဲ့တဲ့ ချည်သားရှပ်အင်္ကျီ S ဆိုက်က ကျွန်တော့်အတွက် ကျပ်လွန်းနေပါတယ်။ မူရင်းပြေစာနဲ့ တံဆိပ်ကတ်ပြားလည်း ရှိပါသေးတယ်။ M ဆိုက်တစ်ထည်နဲ့ ပြန်လဲလို့ရနိုင်မလားခင်ဗျ? ကျေးဇူးတင်ပါတယ်!",
+      "feedbackEn": "Polite, clear, and practical! Compare your message with the model answer.",
+      "feedbackMm": "အရမ်းယဉ်ကျေးပြီး လက်တွေ့အသုံးဝင်ပါတယ်! နမူနာအဖြေလေးနဲ့ ယှဉ်ကြည့်ပြီး ပြန်စစ်ကြည့်ပါဦး။"
+    },
+    {
+      "id": "a2-u3-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "This jacket is too expensive for me.", "mm": "ဒီဂျာကင်က ကျွန်တော့်အတွက် ဈေးကြီးလွန်းတယ်။" },
+        { "en": "The room is not bright enough.", "mm": "အခန်းက လုံလောက်အောင် မလင်းဘူး။" },
+        { "en": "Could I exchange it for a medium size?", "mm": "M ဆိုက်နဲ့ ပြန်လဲလို့ရမလား?" },
+        { "en": "Could I get a refund with this receipt?", "mm": "ဒီပြေစာနဲ့ ငွေပြန်အမ်းလို့ရမလား?" }
+      ],
+      "closingNoteEn": "Ready for the A2 Unit 3 Boss Quiz! Score 80% or higher to pass.",
+      "closingNoteMm": "A2 Unit 3 Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်နေပါပြီ! ၈၀% နဲ့အထက်ရအောင် ဖြေလိုက်ကြရအောင်။"
+    }
+  ]
+}

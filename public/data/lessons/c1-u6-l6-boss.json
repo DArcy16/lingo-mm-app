@@ -1,0 +1,250 @@
+{
+  "lessonId": "c1-u6-l6",
+  "unitId": "c1-u6",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 6 Boss Quiz: Bioethics & Frontier Tech",
+  "titleMm": "Unit 6 Boss Quiz - ဇီဝကျင့်ဝတ်နှင့် ခေတ်ရှေ့ပြေး နည်းပညာ",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u7-l1",
+  "slides": [
+    {
+      "id": "c1-u6-l6-s1",
+      "type": "mcq",
+      "titleEn": "Challenge 1: Concise Concession ('Albeit')",
+      "titleMm": "စိန်ခေါ်မှု ၁ - တိုတောင်းသော လိုက်လျောမှု ('Albeit')",
+      "promptEn": "Choose the grammatically accurate C1 sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော C1 ဝါကျကို ရွေးချယ်ပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The somatic therapy proved effective, albeit it was extremely costly.",
+          "textMm": "somatic ကုထုံးသည် ထိရောက်သော်လည်း (clause အပြည့်သုံးထားသည်)။"
+        },
+        {
+          "id": "b",
+          "textEn": "The somatic therapy proved effective, albeit prohibitively expensive.",
+          "textMm": "somatic ကုထုံးသည် အလွန်ဈေးကြီးသော်ငြားလည်း ထိရောက်မှုရှိကြောင်း သက်သေပြနိုင်ခဲ့သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Albeit the high cost, the therapy proved effective.",
+          "textMm": "ဈေးကြီးသော်လည်း (albeit ကို ဝါကျအစတွင် မသုံးရ)။"
+        },
+        {
+          "id": "d",
+          "textEn": "The therapy proved effective, albeit did not scale.",
+          "textMm": "ကုထုံးသည် ထိရောက်သော်လည်း (finite verb လိုက်ထားသည်)။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Albeit + adjective/adverb phrase' ('albeit prohibitively expensive') is the exact C1 structure.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'Albeit + နာမဝိသေသနစကားစု' ('albeit prohibitively expensive') သည် တိကျသော C1 ပုံစံဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u6-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Challenge 2: Subjunctive 'Lest'",
+      "titleMm": "စိန်ခေါ်မှု ၂ - Subjunctive 'Lest' အသုံးအနှုန်း",
+      "promptEn": "Type the two missing words (use the bare infinitive verb form after 'lest').",
+      "promptMm": "လိုအပ်သော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ ('lest' နောက်တွင် ကြိယာမူရင်းပုံစံကို သုံးပါ)။",
+      "mode": "type",
+      "sentenceParts": [
+        "The ethics board paused the rollout ",
+        " an opaque algorithm ",
+        " clinical bias."
+      ],
+      "correctAnswers": [
+        "lest",
+        "introduce"
+      ],
+      "hintMm": "'မဖြစ်စေရန်အလို့ငှာ' (l...) နှင့် 'ဖြစ်ပေါ်စေသည်/မိတ်ဆက်သည်' (introduce - s မပါ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Lest an opaque algorithm introduce' uses the formal subjunctive bare infinitive.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'Lest an opaque algorithm introduce' တွင် ကြိယာမူရင်းပုံစံကို တိကျစွာ အသုံးပြုထားသည်။"
+    },
+    {
+      "id": "c1-u6-l6-s3",
+      "type": "word_order",
+      "titleEn": "Challenge 3: Precondition Architecture",
+      "titleMm": "စိန်ခေါ်မှု ၃ - ကြိုတင်သတ်မှတ်ချက် ဝါကျတည်ဆောက်ပုံ",
+      "promptEn": "Assemble the formal bioethics requirement.",
+      "promptMm": "တရားဝင် ဇီဝကျင့်ဝတ် သတ်မှတ်ချက်ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ဆေးခန်းများတွင် အသုံးချခွင့်သည် လွတ်လပ်သော ကြီးကြပ်စစ်ဆေးမှုနှင့် သဘောတူခွင့်ပြုချက်အပေါ်တွင် တင်းကျပ်စွာ မူတည်နေသည်။",
+      "scrambledWords": [
+        "remains strictly contingent",
+        "upon independent oversight",
+        "Clinical deployment",
+        "and informed consent."
+      ],
+      "correctOrder": [
+        "Clinical deployment",
+        "remains strictly contingent",
+        "upon independent oversight",
+        "and informed consent."
+      ],
+      "feedbackEn": "Clean, authoritative C1 policy syntax!",
+      "feedbackMm": "သပ်ရပ်ခံ့ညားသော C1 မူဝါဒရေးရာ ဝါကျတည်ဆောက်ပုံ ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u6-l6-s4",
+      "type": "true_false",
+      "titleEn": "Challenge 4: Germline vs. Somatic Ethics",
+      "titleMm": "စိန်ခေါ်မှု ၄ - Germline နှင့် Somatic ကျင့်ဝတ်",
+      "promptEn": "Decide whether the bioethics statement below is True or False.",
+      "promptMm": "အောက်ပါ ဇီဝကျင့်ဝတ်ဆိုင်ရာ ဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "statementEn": "Unlike somatic gene therapy, germline editing introduces heritable changes that can pass to future generations.",
+      "statementMm": "somatic မျိုးဗီဇကုထုံးနှင့်မတူဘဲ germline မျိုးဗီဇပြုပြင်မှုသည် နောင်မျိုးဆက်များသို့ ဆက်ခံကူးစက်နိုင်သော ပြောင်းလဲမှုများကို ဖြစ်ပေါ်စေသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! That heritable permanence is precisely why bioethicists advocate a strict moratorium on clinical germline edits.",
+      "feedbackMm": "မှန်ပါသည်။ မျိုးဆက်သစ်များသို့ အမြဲတမ်း ကူးစက်နိုင်ခြင်းကြောင့်ပင် ဇီဝကျင့်ဝတ်ပညာရှင်များက germline ပြုပြင်မှုကို ယာယီရပ်ဆိုင်းထားရန် တောင်းဆိုကြခြင်း ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u6-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Challenge 5: Precision Vocabulary Match",
+      "titleMm": "စိန်ခေါ်မှု ၅ - တိကျသော ဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each frontier-science term with its Myanmar equivalent.",
+      "promptMm": "ခေတ်ရှေ့ပြေးသိပ္ပံ ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftEn": "efficacy",
+          "rightMm": "ထိရောက်မှုစွမ်းအား"
+        },
+        {
+          "id": "b2",
+          "leftEn": "moratorium",
+          "rightMm": "တရားဝင် ယာယီရပ်ဆိုင်းထားခြင်း"
+        },
+        {
+          "id": "b3",
+          "leftEn": "autonomous",
+          "rightMm": "ကိုယ်ပိုင်ဆုံးဖြတ်ချက်ဖြင့် လုပ်ဆောင်နိုင်သော"
+        },
+        {
+          "id": "b4",
+          "leftEn": "accountability",
+          "rightMm": "တာဝန်ယူမှု၊ တာဝန်ခံမှု"
+        }
+      ],
+      "feedbackEn": "All four terms mastered!",
+      "feedbackMm": "ဝေါဟာရ ၄ လုံးလုံးကို ကျွမ်းကျင်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u6-l6-s6",
+      "type": "mcq",
+      "titleEn": "Challenge 6: Listening Nuance",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှု သိမ်မွေ့ချက်",
+      "promptEn": "Listen to the bioethics chair's warning and identify the core risk she highlights.",
+      "promptMm": "ဇီဝကျင့်ဝတ်ဥက္ကဋ္ဌ၏ သတိပေးချက်ကို နားထောင်ပြီး သူမထောက်ပြသော အဓိကအန္တရာယ်ကို ရွေးပါ။",
+      "audioText": "If we bypass transparent consent now, we risk setting a precedent that erodes public trust across the entire health system.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Diagnostic wait times will increase by forty percent.",
+          "textMm": "ရောဂါရှာဖွေစောင့်ဆိုင်းချိန် ၄၀ ရာခိုင်နှုန်း တိုးလာမည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Skipping transparent consent sets a precedent that damages system-wide public trust.",
+          "textMm": "ပွင့်လင်းမြင်သာသော သဘောတူခွင့်ပြုချက်ကို ကျော်လွှားခြင်းက စနစ်တစ်ခုလုံးအပေါ် ပြည်သူ့ယုံကြည်မှုကို ပျက်ပြားစေမည့် စံနမူနာ ဖြစ်စေသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Researchers will lose their funding immediately.",
+          "textMm": "သုတေသီများ ရန်ပုံငွေ ချက်ချင်း ဆုံးရှုံးမည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Senior clinicians will refuse to read consent forms.",
+          "textMm": "အကြီးတန်းဆရာဝန်များက သဘောတူခွင့်ပြုချက်ပုံစံများကို ဖတ်ရန် ငြင်းဆိုကြမည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! She links bypassing consent directly to setting a trust-eroding precedent.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ သဘောတူခွင့်ပြုချက်ကို ကျော်လွှားခြင်းသည် ပြည်သူ့ယုံကြည်မှုကို ပျက်ပြားစေမည့် ရှေ့ပြေးစံနမူနာ ဖြစ်သွားနိုင်ကြောင်း ထောက်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u6-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Challenge 7: Complete the Policy Clause",
+      "titleMm": "စိန်ခေါ်မှု ၇ - မူဝါဒဝါကျပိုင်း ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the two exact words to complete the precautionary guideline.",
+      "promptMm": "ကြိုတင်ကာကွယ်မှု လမ်းညွှန်ချက်ဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Adopting a ",
+        " framework ensures innovation advances without causing ",
+        " harm."
+      ],
+      "correctAnswers": [
+        "precautionary",
+        "irreversible"
+      ],
+      "hintMm": "'ကြိုတင်ကာကွယ်သော' (p...) နှင့် 'နောက်ပြန်လှည့်၍မရသော' (i...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Precise C1 collocations: 'precautionary framework' and 'irreversible harm'.",
+      "feedbackMm": "အလွန်တိကျသော C1 တွဲဖက်အသုံးအနှုန်းများ ('precautionary framework' နှင့် 'irreversible harm') ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u6-l6-s8",
+      "type": "mcq",
+      "titleEn": "Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အသံဖိအား စစ်ဆေးချက်",
+      "promptEn": "Which stress pattern is correct for the noun 'precedent' and the adjective 'autonomous'?",
+      "promptMm": "နာမ် 'precedent' နှင့် နာမဝိသေသန 'autonomous' တို့အတွက် မှန်ကန်သော အသံဖိအားပုံစံကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "pre-CE-dent  /  AU-to-no-mous",
+          "textMm": "ဒုတိယအသံ / ပထမအသံ"
+        },
+        {
+          "id": "b",
+          "textEn": "PRE-ce-dent  /  au-TON-o-mous",
+          "textMm": "ပထမအသံ / ဒုတိယအသံ"
+        },
+        {
+          "id": "c",
+          "textEn": "pre-ce-DENT  /  au-to-no-MOUS",
+          "textMm": "နောက်ဆုံးအသံ / နောက်ဆုံးအသံ"
+        },
+        {
+          "id": "d",
+          "textEn": "PRE-ce-dent  /  au-to-NO-mous",
+          "textMm": "ပထမအသံ / တတိယအသံ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! PRE-ce-dent (/ˈpres.ɪ.dənt/) and au-TON-o-mous (/ɔːˈtɒn.ə.məs/).",
+      "feedbackMm": "မှန်ကန်ပါသည်။ PRE-ce-dent (ပထမအသံဖိ) နှင့် au-TON-o-mous (ဒုတိယအသံဖိ) ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u6-l6-s9",
+      "type": "word_order",
+      "titleEn": "Challenge 9: Final Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ - နောက်ဆုံး ပေါင်းစပ်တည်ဆောက်မှု",
+      "promptEn": "Assemble the final C1 bioethics warning sentence.",
+      "promptMm": "နောက်ဆုံး C1 ဇီဝကျင့်ဝတ် သတိပေးချက်ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ပြည်သူ့ယုံကြည်မှု မပျက်ပြားစေရန်အလို့ငှာ ဆေးရုံများသည် အယ်လ်ဂိုရီသမ် ပွင့်လင်းမြင်သာမှုကို မဖြစ်မနေ ကျင့်သုံးရမည်။",
+      "scrambledWords": [
+        "lest",
+        "must enforce",
+        "public trust",
+        "Hospitals",
+        "algorithmic transparency,",
+        "erode."
+      ],
+      "correctOrder": [
+        "Hospitals",
+        "must enforce",
+        "algorithmic transparency,",
+        "lest",
+        "public trust",
+        "erode."
+      ],
+      "feedbackEn": "Unit 6 Boss Quiz conquered! You now command C1 bioethics and frontier-technology English with precision.",
+      "feedbackMm": "Unit 6 Boss Quiz ကို အောင်မြင်စွာ ကျော်ဖြတ်နိုင်ခဲ့ပါပြီ။ C1 အဆင့် ဇီဝကျင့်ဝတ်နှင့် ခေတ်ရှေ့ပြေးနည်းပညာ အင်္ဂလိပ်စာကို တိကျစွာ အသုံးပြုနိုင်ပါပြီ။"
+    }
+  ]
+}

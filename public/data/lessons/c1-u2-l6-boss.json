@@ -1,0 +1,258 @@
+{
+  "lessonId": "c1-u2-l6",
+  "unitId": "c1-u2",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "C1 Unit 2 Boss Challenge: Academic & Policy Writing",
+  "titleMm": "C1 Unit 2 စိန်ခေါ်မှုစာမေးပွဲ - ပညာရပ်ဆိုင်ရာနှင့် မူဝါဒအရေးအသား",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u3-l1",
+  "slides": [
+    {
+      "id": "c1-u2-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Formal Prepositional Relatives",
+      "titleMm": "စိန်ခေါ်မှု ၁ - တရားဝင် Prepositional Relatives",
+      "promptEn": "Which sentence uses a formal prepositional relative clause accurately?",
+      "promptMm": "တရားဝင် Prepositional Relative Clause ကို မှန်ကန်စွာသုံးထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The extent in which subsidies reduce poverty remains debated.",
+          "textMm": "The extent in which subsidies reduce poverty remains debated."
+        },
+        {
+          "id": "b",
+          "textEn": "The extent to which subsidies reduce poverty remains debated.",
+          "textMm": "The extent to which subsidies reduce poverty remains debated."
+        },
+        {
+          "id": "c",
+          "textEn": "The extent by which subsidies reduce poverty remains debated.",
+          "textMm": "The extent by which subsidies reduce poverty remains debated."
+        },
+        {
+          "id": "d",
+          "textEn": "The extent to that subsidies reduce poverty remains debated.",
+          "textMm": "The extent to that subsidies reduce poverty remains debated."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'The extent to which' is the exact collocation (never 'to that' or 'in which').",
+      "feedbackMm": "မှန်ပါတယ်။ 'the extent to which' သည် တိကျသောပုံသေတွဲဖက်မှုဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u2-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Academic Verb Precision",
+      "titleMm": "စိန်ခေါ်မှု ၂ - ပညာရပ်ဆိုင်ရာ ကြိယာတိကျမှု",
+      "promptEn": "Type the verb meaning 'to support or confirm an earlier finding with new evidence'.",
+      "promptMm": "'မူလတွေ့ရှိချက်ကို အထောက်အထားအသစ်ဖြင့် ထပ်မံအတည်ပြုထောက်ခံသည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Independent clinic logs ",
+        " the survey's empirical findings."
+      ],
+      "correctAnswers": [
+        "corroborate"
+      ],
+      "hintMm": "c... ဖြင့်စသည်",
+      "feedbackEn": "Spot on! 'Corroborate' is the gold-standard academic verb for independent confirmation.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Cautious Academic Hedging",
+      "titleMm": "စိန်ခေါ်မှု ၃ - ချိန်ဆဖော်ပြမှုဝါကျ",
+      "promptEn": "Arrange the words to build an objective, hedged C1 conclusion.",
+      "promptMm": "ချိန်ဆဖော်ပြထားသော C1 နိဂုံးချုပ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဤတွေ့ရှိချက်သည် ကာလရှည်စိစစ်သုံးသပ်မှု ထပ်မံလိုအပ်ပါသည်။",
+      "scrambledWords": [
+        "longitudinal",
+        "finding",
+        "further",
+        "warrants",
+        "This",
+        "scrutiny."
+      ],
+      "correctOrder": [
+        "This",
+        "finding",
+        "warrants",
+        "further",
+        "longitudinal",
+        "scrutiny."
+      ],
+      "feedbackEn": "Concise, objective, and journal-ready!",
+      "feedbackMm": "ကျစ်လျစ်ပြီး သုတေသနဂျာနယ်အဆင့် မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Research Literacy",
+      "titleMm": "စိန်ခေါ်မှု ၄ - သုတေသနနားလည်မှု",
+      "promptEn": "Decide if the following methodological statement is True or False.",
+      "promptMm": "အောက်ပါ သုတေသနနည်းစနစ်ဆိုင်ရာ ဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "statementEn": "Showing a strong statistical correlation between two variables automatically proves that one directly caused the other.",
+      "statementMm": "ကိန်းရှင်နှစ်ခုအကြား စာရင်းအင်းဆက်စပ်မှု (Correlation) ခိုင်မာကြောင်း ပြနိုင်ရုံဖြင့် တစ်ခုကအခြားတစ်ခုကို တိုက်ရိုက်ဖြစ်စေကြောင်း အလိုအလျောက်သက်သေပြနိုင်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Correlation does not equal causation—hidden parallel variables must always be scrutinized.",
+      "feedbackMm": "မှားပါတယ်။ ဆက်စပ်မှုတစ်ခုတည်းက တိုက်ရိုက်အကြောင်းအကျိုးကို သက်သေမပြနိုင်ပါ။"
+    },
+    {
+      "id": "c1-u2-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Policy & Research Lexis",
+      "titleMm": "စိန်ခေါ်မှု ၅ - မူဝါဒနှင့် သုတေသနဝေါဟာရများ",
+      "promptEn": "Match each C1 academic term with its Myanmar meaning.",
+      "promptMm": "C1 ပညာရပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "disparity",
+          "rightMm": "မညီမျှမှု / ကွာဟချက်"
+        },
+        {
+          "id": "m2",
+          "leftEn": "caveat",
+          "rightMm": "သတိပြုရမည့် ကန့်သတ်ချက်/ချွင်းချက်"
+        },
+        {
+          "id": "m3",
+          "leftEn": "extrapolate",
+          "rightMm": "ဒေတာအနည်းငယ်မှ ပိုကျယ်ပြန့်သောအခြေအနေသို့ ခန့်မှန်းချဲ့ထွင်သည်"
+        },
+        {
+          "id": "m4",
+          "leftEn": "salient",
+          "rightMm": "အထင်ရှားဆုံးနှင့် အရေးပါဆုံးဖြစ်သော"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်စွာ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Seminar Listening Check",
+      "titleMm": "စိန်ခေါ်မှု ၆ - ဆွေးနွေးပွဲနားထောင်မှုစစ်ဆေးခြင်း",
+      "promptEn": "Listen to the researcher's caveat. Why shouldn't officials scale the pilot nationwide immediately?",
+      "promptMm": "သုတေသီ၏ ကန့်သတ်ချက်ကို နားထောင်ပါ။ ရှေ့ပြေးစီမံကိန်းကို နိုင်ငံအနှံ့ချက်ချင်းမချဲ့ထွင်သင့်သည့် အကြောင်းရင်းမှာ အဘယ်နည်း။",
+      "audioText": "Although our pilot data appear to corroborate higher clinic attendance, extrapolating nationwide from two urban districts ignores salient rural transport barriers.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because clinic attendance dropped during the pilot",
+          "textMm": "ရှေ့ပြေးစီမံကိန်းအတွင်း ဆေးခန်းလာရောက်မှု ကျဆင်းသွားသောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because data from two urban districts overlook major rural transport barriers",
+          "textMm": "မြို့ပြခရိုင်နှစ်ခုမှဒေတာက ကျေးလက်သယ်ယူပို့ဆောင်ရေးအခက်အခဲများကို ထည့်သွင်းမတွက်ချက်ထားသောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because urban districts refused to share empirical records",
+          "textMm": "မြို့ပြခရိုင်များက ဒေတာမျှဝေရန် ငြင်းပယ်သောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because rural transport barriers have already been eliminated",
+          "textMm": "ကျေးလက်သယ်ယူပို့ဆောင်ရေးအခက်အခဲများ ပြေလည်သွားပြီးဖြစ်သောကြောင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Extrapolating from two urban districts overlooks salient rural transport barriers.",
+      "feedbackMm": "မှန်ပါတယ်။ မြို့ပြခရိုင်နှစ်ခုမှဒေတာကို နိုင်ငံအနှံ့ချဲ့ထွင်လျှင် ကျေးလက်သယ်ယူပို့ဆောင်ရေးအခက်အခဲများကို လျစ်လျူရှုမိမည်ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u2-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Core Policy Noun",
+      "titleMm": "စိန်ခေါ်မှု ၇ - အဓိကသုတေသနဝေါဟာရ",
+      "promptEn": "Type the noun meaning 'the systematic set of methods used in a research study'.",
+      "promptMm": "'သုတေသနတစ်ခုတွင် အသုံးပြုသော စနစ်တကျနည်းစနစ်' ဟု အဓိပ္ပာယ်ရသော နာမ်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Every peer-reviewed brief must disclose its sampling ",
+        " transparently."
+      ],
+      "correctAnswers": [
+        "methodology"
+      ],
+      "hintMm": "သုတေသနနည်းစနစ် (m... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Sampling methodology' is a staple academic collocation.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Nominalization Upgrade",
+      "titleMm": "စိန်ခေါ်မှု ၈ - နာမ်ပြောင်းအဆင့်မြှင့်တင်ခြင်း",
+      "promptEn": "Which sentence best upgrades 'Because they distributed grants unevenly, regional gaps got bigger' into C1 policy register?",
+      "promptMm": "အောက်ပါဝါကျကို C1 မူဝါဒအရေးအသားအဖြစ် အကောင်းဆုံး Nominalization ပြောင်းထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The uneven allocation of grants has widened regional disparities.",
+          "textMm": "The uneven allocation of grants has widened regional disparities."
+        },
+        {
+          "id": "b",
+          "textEn": "Giving out grants in a super unfair way made the gaps way bigger.",
+          "textMm": "Giving out grants in a super unfair way made the gaps way bigger."
+        },
+        {
+          "id": "c",
+          "textEn": "Because grants were distributed unevenly, so regional gaps got bigger.",
+          "textMm": "Because grants were distributed unevenly, so regional gaps got bigger."
+        },
+        {
+          "id": "d",
+          "textEn": "I personally think uneven grants are really bad for regions.",
+          "textMm": "I personally think uneven grants are really bad for regions."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Textbook C1 nominalization—concise, objective, and authoritative!",
+      "feedbackMm": "C1 Nominalization စံချိန်စံညွှန်းအပြည့်အဝ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Final Policy Mechanism",
+      "titleMm": "စိန်ခေါ်မှု ၉ - မူဝါဒယန္တရား နောက်ဆုံးဝါကျ",
+      "promptEn": "Order the words to complete this polished C1 policy recommendation.",
+      "promptMm": "C1 မူဝါဒအကြံပြုချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဤအစီရင်ခံစာက ဒေသတွင်းအဖွဲ့များ ကုန်ကျစရိတ်လျော့ပါးစေနိုင်မည့် ယန္တရားတစ်ခုကို တင်ပြထားသည်။",
+      "scrambledWords": [
+        "which",
+        "brief",
+        "a",
+        "mitigate",
+        "by",
+        "outlines",
+        "groups",
+        "This",
+        "mechanism",
+        "costs."
+      ],
+      "correctOrder": [
+        "This",
+        "brief",
+        "outlines",
+        "a",
+        "mechanism",
+        "by",
+        "which",
+        "groups",
+        "mitigate",
+        "costs."
+      ],
+      "feedbackEn": "Outstanding! You've mastered C1 Academic & Policy Writing!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါတယ်! C1 ပညာရပ်နှင့် မူဝါဒအရေးအသားကို ကျွမ်းကျင်သွားပါပြီ!"
+    }
+  ]
+}

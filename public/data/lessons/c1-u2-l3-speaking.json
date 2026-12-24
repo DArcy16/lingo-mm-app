@@ -1,0 +1,211 @@
+{
+  "lessonId": "c1-u2-l3",
+  "unitId": "c1-u2",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Defending Evidence & Hedging Claims",
+  "titleMm": "သုတေသနအထောက်အထား ရှင်းလင်းခြင်းနှင့် ချိန်ဆပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u2-l4",
+  "slides": [
+    {
+      "id": "c1-u2-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking in Seminars & Policy Briefings",
+      "titleMm": "ပညာရပ်ဆွေးနွေးပွဲနှင့် မူဝါဒရှင်းလင်းပွဲများတွင် ပြောဆိုခြင်း",
+      "scenarioEn": "When reviewers or officials challenge your data, C1 speakers never get defensive or overclaim—they acknowledge caveats transparently and frame evidence with precision.",
+      "scenarioMm": "စိစစ်သူများ သို့မဟုတ် တာဝန်ရှိသူများက သင့်ဒေတာကို မေးခွန်းထုတ်လာချိန်တွင် C1 အဆင့်ပြောဆိုသူများသည် ကန့်သတ်ချက်များကို ပွင့်လင်းစွာလက်ခံပြီး အထောက်အထားကို တိကျချိန်ဆစွာ ရှင်းပြနိုင်ကြသည်။",
+      "goalEn": "Deliver hedged claims, defend methodology under scrutiny, and use formal prepositional relatives fluently.",
+      "goalMm": "ချိန်ဆဖော်ပြချက်များ၊ သုတေသနနည်းစနစ်ခုခံရှင်းပြချက်နှင့် Prepositional Relatives များကို သွက်လက်စွာပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u2-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C1 Academic Hedging Model Phrase",
+      "titleMm": "C1 ပညာရပ်ချိန်ဆဖော်ပြမှု စံပြစကားစု",
+      "targetPhrase": "While the empirical findings appear to corroborate our hypothesis, the disparity cannot be attributed solely to infrastructure gaps.",
+      "syllables": "WHILE the em-PIR-i-cal FIN-dings ap-PEAR to cor-ROB-o-rate our hy-PO-the-sis, the dis-PA-ri-ty can-NOT be at-TRI-bu-ted SOLE-ly to IN-fra-struc-ture gaps.",
+      "mmPhonetic": "ဝိုင်းလ် သယ် အင်မ်ပီရီကယ် ဖိုင်းဒင်းစ် အပီးယား တူ ကရော့ဘရိတ် အာဝါ ဟိုင်ပေါ့သဆစ်စ်၊ သယ် ဒစ်စပယ်ရတီ ကန်နော့တ် ဘီ အထရစ်ဗြူးတက်ဒ် ဆိုးလ်လီ တူ အင်ဖရာစထရက်ချာ ဂက်ပ်စ်။",
+      "meaningMm": "လက်တွေ့သုတေသနတွေ့ရှိချက်များက ကျွန်ုပ်တို့၏အဆိုကို ထောက်ခံအတည်ပြုပုံပေါ်သော်လည်း ဤကွာဟချက်သည် အခြေခံအဆောက်အအုံကွာဟမှုတစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်ပါ။",
+      "usageTipMm": "'appear to corroborate' နှင့် 'solely' တို့ကို ညင်သာစွာဖိထွက်ခြင်းက သင့်သုတေသနကို ပိုမိုယုံကြည်စိတ်ချရစေသည်။"
+    },
+    {
+      "id": "c1-u2-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Welcoming Peer Scrutiny",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၁ - သုတေသနစိစစ်မှုကို ကြိုဆိုရှင်းပြခြင်း",
+      "promptEn": "Shadow this poised academic response at 1.05x speed.",
+      "promptMm": "တည်ငြိမ်သော ပညာရပ်ဆိုင်ရာတုံ့ပြန်ချက်ကို 1.05x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "We welcome rigorous scrutiny of our methodology, and we have outlined the exact criteria by which townships were selected.",
+      "mmPhonetic": "ဝီ ဝဲလ်ကမ်း ရစ်ဂါရက်စ် စခရူတနီ အော့ဖ် အာဝါ မက်သဒေါ့လဂျီ၊ အန် ဝီ ဟက်ဗ် အောက်တ်လိုင်းဒ် သယ် အစ်ဇက်တ် ခရိုက်တီးရီးယား ဘိုင် ဝှစ်ချ် တောင်းရှစ်ပ်စ် ဝဲ ဆီလက်တက်ဒ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u2-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Qualifying a Policy Impact",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၂ - မူဝါဒသက်ရောက်မှုကို ချိန်ဆဖော်ပြခြင်း",
+      "promptEn": "Shadow this nuanced policy briefing line.",
+      "promptMm": "အနုစိတ်ချိန်ဆထားသော မူဝါဒရှင်းလင်းချက်ကို လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "The extent to which targeted subsidies mitigate rural disparities depends heavily on transparent local implementation.",
+      "mmPhonetic": "သယ် အိတ်စ်တန့်တ် တူ ဝှစ်ချ် တားဂက်တက်ဒ် ဆပ်ဘ်ဆီဒီစ် မစ်တီဂိတ် ရူရယ် ဒစ်စပယ်ရတီစ် ဒီပန့်ဒ်စ် ဟဲဗီလီ အွန် ထရန်စပယ်ရန့်တ် လိုကယ် အင်ပလီမန်တေးရှင်း။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u2-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Defending Methodology to a Reviewer",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၁ - ဂျာနယ်စိစစ်သူထံ နည်းစနစ်ရှင်းပြခြင်း",
+      "partnerName": "Prof. Kyaw Win",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Your sample only covers three months of survey data. How can your conclusions withstand peer scrutiny?",
+      "partnerLineMm": "ခင်ဗျားတို့နမူနာက သုံးလစာစစ်တမ်းဒေတာပဲ ပါတယ်။ ခင်ဗျားတို့ရဲ့ နိဂုံးချုပ်တွေက ပညာရှင်တွေရဲ့ အနုစိတ်စိစစ်မှုကို ဘယ်လိုခံနိုင်ရည်ရှိမလဲ။",
+      "userPromptEn": "Acknowledge the limitation transparently, defend your empirical methodology, and welcome further scrutiny.",
+      "userPromptMm": "ကန့်သတ်ချက်ကို ပွင့်လင်းစွာလက်ခံပြီး 'empirical' ၊ 'methodology' နှင့် 'scrutiny' တို့ကိုသုံး၍ ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "empirical",
+        "methodology",
+        "scrutiny"
+      ]
+    },
+    {
+      "id": "c1-u2-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Advising a Ministry Official",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၂ - ဝန်ကြီးဌာနအကြံပေးထံ မူဝါဒချိန်ဆတင်ပြခြင်း",
+      "partnerName": "Daw Myintzu",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "If we subsidize rural internet fees next year, will that completely eliminate the regional income gap?",
+      "partnerLineMm": "နောက်နှစ် ကျေးလက်အင်တာနက်ခတွေကို ထောက်ပံ့ပေးလိုက်ရင် ဒေသတွင်းဝင်ငွေကွာဟချက် လုံးဝပျောက်သွားမလား။",
+      "userPromptEn": "Avoid overclaiming: explain that subsidies can mitigate the disparity, yet it cannot be attributed solely to internet costs.",
+      "userPromptMm": "အလွန်အကျွံအာမမခံဘဲ 'mitigate' ၊ 'disparity' နှင့် 'attributed solely to' တို့ကိုသုံး၍ ချိန်ဆဖြေကြားပါ။",
+      "expectedKeywords": [
+        "mitigate",
+        "disparity",
+        "solely"
+      ]
+    },
+    {
+      "id": "c1-u2-l3-s7",
+      "type": "mcq",
+      "titleEn": "Spotting Overclaiming vs. C1 Hedging",
+      "titleMm": "အလွန်အကျွံပြောဆိုမှုနှင့် C1 ချိန်ဆဖော်ပြမှု ခွဲခြားခြင်း",
+      "promptEn": "Which spoken conclusion sounds most credible in an academic policy seminar?",
+      "promptMm": "ပညာရပ်မူဝါဒဆွေးနွေးပွဲတစ်ခုတွင် အယုံကြည်ရဆုံးနှင့် အခိုင်မာဆုံး နိဂုံးချုပ်စကားကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Our survey proves 100% that low broadband speed is the only reason rural incomes lag.",
+          "textMm": "အင်တာနက်နှေးတာတစ်ခုတည်းကြောင့် ကျေးလက်ဝင်ငွေနောက်ကျနေကြောင်း ၁၀၀% သက်သေပြနေပါတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "While the empirical data appear to corroborate a strong link, the disparity cannot be attributed solely to connectivity.",
+          "textMm": "လက်တွေ့ဒေတာများက ခိုင်မာသောဆက်စပ်မှုကို ထောက်ခံအတည်ပြုပုံပေါ်သော်လည်း ကွာဟချက်သည် ချိတ်ဆက်မှုတစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်ပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Maybe broadband helps or maybe it doesn't, nobody really knows.",
+          "textMm": "အင်တာနက်က အကူအညီဖြစ်ချင်ဖြစ်မယ် မဖြစ်ချင်မဖြစ်ဘူး၊ ဘယ်သူမှမသိဘူး။"
+        },
+        {
+          "id": "d",
+          "textEn": "Everyone knows rural areas just need faster Wi-Fi.",
+          "textMm": "ကျေးလက်ဒေသတွေက Wi-Fi မြန်ဖို့ပဲလိုတာ လူတိုင်းသိပါတယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact C1 academic balance—neither overclaiming ('proves 100%') nor sounding vague ('maybe').",
+      "feedbackMm": "C1 ပညာရပ်ဆိုင်ရာ မျှတတိကျမှု အပြည့်အဝရှိပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Spoken Academic Moves",
+      "titleMm": "ပညာရပ်စကားပြောနည်းဗျူဟာများကို တွဲစပ်ပါ",
+      "promptEn": "Match each C1 seminar phrase to its communicative function.",
+      "promptMm": "ဆွေးနွေးပွဲစကားစုတစ်ခုချင်းစီကို ၎င်း၏ရည်ရွယ်ချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "appear to corroborate...",
+          "rightMm": "အထောက်အထားကို ချိန်ဆ၍ ထောက်ခံအတည်ပြုပြောခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "cannot be attributed solely to...",
+          "rightMm": "အကြောင်းရင်းတစ်ခုတည်းကြောင့်ဟု အလွန်အကျွံမသတ်မှတ်ခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "warrants further scrutiny",
+          "rightMm": "ထပ်မံအနုစိတ်စိစစ်သုံးသပ်ရန် လိုအပ်ကြောင်း ညွှန်ပြခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "the mechanism by which...",
+          "rightMm": "မူဝါဒအလုပ်လုပ်ပုံ ယန္တရားကို တိကျစွာမိတ်ဆက်ခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a Prepositional Relative Statement",
+      "titleMm": "Prepositional Relative ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the words to describe a policy mechanism formally.",
+      "promptMm": "မူဝါဒယန္တရားကို တရားဝင်ဖော်ပြသည့် ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ထောက်ပံ့ကြေးများက ကွာဟချက်ကို လျော့ပါးစေသည့် ယန္တရားကို ထပ်မံစိစစ်သုံးသပ်ရန် လိုအပ်သည်။",
+      "scrambledWords": [
+        "which",
+        "mitigate",
+        "mechanism",
+        "disparities",
+        "The",
+        "warrants",
+        "by",
+        "subsidies",
+        "scrutiny."
+      ],
+      "correctOrder": [
+        "The",
+        "mechanism",
+        "by",
+        "which",
+        "subsidies",
+        "mitigate",
+        "disparities",
+        "warrants",
+        "scrutiny."
+      ],
+      "feedbackEn": "Compact, formal, and publication-ready!",
+      "feedbackMm": "ကျစ်လျစ်ခံ့ညားပြီး သုတေသနစာတမ်းအဆင့် ရှိပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "While empirical findings appear to corroborate...",
+          "mm": "လက်တွေ့တွေ့ရှိချက်များက ထောက်ခံအတည်ပြုပုံပေါ်သော်လည်း ..."
+        },
+        {
+          "en": "the extent to which / the criteria by which",
+          "mm": "မည်မျှအတိုင်းအတာအထိ / မည်သည့်စံနှုန်းများဖြင့်"
+        },
+        {
+          "en": "cannot be attributed solely to...",
+          "mm": "... တစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်ပါ"
+        }
+      ],
+      "closingNoteEn": "Next, read a C1 policy-research essay on distinguishing correlation from causation.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဆက်စပ်မှု (Correlation) နှင့် အကြောင်းအကျိုး (Causation) ကို ခွဲခြားသုံးသပ်သည့် C1 မူဝါဒဆောင်းပါး ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

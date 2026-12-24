@@ -1,0 +1,168 @@
+{
+  "lessonId": "b1-u9-l3",
+  "unitId": "b1-u9",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Sharing Lessons Learned Smoothly",
+  "titleMm": "အတိတ်သင်ခန်းစာများကို ချောမွေ့စွာ မျှဝေပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u9-l4",
+  "slides": [
+    {
+      "id": "b1-u9-l3-s1",
+      "type": "intro",
+      "titleEn": "Talking About Mistakes Constructively",
+      "titleMm": "အမှားများမှ သင်ခန်းစာယူ၍ အပြုသဘော ပြောဆိုခြင်း",
+      "scenarioEn": "Being able to say 'I should have...' or 'If we had..., we would have...' with natural rhythm makes you sound mature, reflective, and fluent in both everyday chats and work debriefs.",
+      "scenarioMm": "'I should have...' နဲ့ 'If we had..., we would have...' တို့ကို စည်းချက်မှန်မှန် ပြောတတ်ရင် နေ့စဉ်စကားဝိုင်းတွေရော လုပ်ငန်းခွင် သုံးသပ်ပွဲတွေမှာပါ ရင့်ကျက်သွက်လက်စွာ ပြောဆိုနိုင်ပါလိမ့်မယ်။",
+      "goalEn": "Deliver Third Conditional and should have sentences smoothly with reduced 'have' at 1.0x speed.",
+      "goalMm": "Third Conditional နဲ့ should have ဝါကျတွေကို 'have' အသံချုံ့ပြီး ပုံမှန်အမြန်နှုန်း (1.0x) နဲ့ ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u9-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Stress Pattern: Third Conditional Rhythm",
+      "titleMm": "အသံဖိအားပုံစံ — Third Conditional စည်းချက်",
+      "targetPhrase": "If we had printed extra flyers, we would have reached more visitors.",
+      "syllables": [
+        { "text": "If", "stressed": false },
+        { "text": "we", "stressed": false },
+        { "text": "had", "stressed": false },
+        { "text": "PRINT-", "stressed": true },
+        { "text": "ed", "stressed": false },
+        { "text": "EX-", "stressed": true },
+        { "text": "tra", "stressed": false },
+        { "text": "FLY-", "stressed": true },
+        { "text": "ers,", "stressed": false },
+        { "text": "we", "stressed": false },
+        { "text": "would", "stressed": false },
+        { "text": "have", "stressed": false },
+        { "text": "REACHED", "stressed": true },
+        { "text": "MORE", "stressed": true },
+        { "text": "VIS-", "stressed": true },
+        { "text": "itors.", "stressed": false }
+      ],
+      "mmPhonetic": "အစ်ဖ် ဝီ ဟက် ပရင့်တစ် အက်စ်ထရာ ဖလိုင်းယားစ် — ဝီ ဝုဒ်ဒဗ် ရိချ်တ် မော ဗစ်ဇစ်တားစ်",
+      "meaningMm": "လက်ကမ်းစာစောင် အပိုတွေ ပုံနှိပ်ထားခဲ့ရင် လာလည်သူတွေ ပိုများများဆီ ရောက်ရှိခဲ့မှာပါ။",
+      "usageTipMm": "'had' နဲ့ 'would have' ကို ပေါ့ပေါ့မြန်မြန်ရွတ်ပြီး 'PRINTed', 'EXtra', 'FLYers', 'REACHED', 'MORE', 'VISitors' တွေကို အသံဖိပြောပါ။"
+    },
+    {
+      "id": "b1-u9-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Constructive Regret",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၁ — အပြုသဘော နောင်တဖော်ပြခြင်း",
+      "promptEn": "Keep 'should have' light (/ˈʃʊdəv/) and stress 'checked' and 'earlier'.",
+      "promptMm": "'should have' ကို ရှုဒ်ဒဗ် လို့ ပေါ့ပေါ့ရွတ်ပြီး 'checked' နဲ့ 'earlier' ကို အသံဖိလိုက်ဆိုပါ။",
+      "targetText": "In hindsight, I should have checked the bus schedule earlier.",
+      "mmPhonetic": "အင် ဟိုင်းဆိုက် — အိုင် ရှုဒ်ဒဗ် ချက်ခ်တ် သ ဘတ်စ် စကက်ဂျူး အားလီးယား",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u9-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Negative Third Conditional",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၂ — အငြင်း Third Conditional",
+      "promptEn": "Stress 'hadn't' and 'wouldn't' slightly so the negative contrast is crystal clear.",
+      "promptMm": "အငြင်းအဓိပ္ပာယ် ပေါ်လွင်အောင် 'hadn't' နဲ့ 'wouldn't' ကို အသံနည်းနည်းဖိပြီး လိုက်ဆိုပါ။",
+      "targetText": "If we hadn't rushed the slides, we wouldn't have missed that typo.",
+      "mmPhonetic": "အစ်ဖ် ဝီ ဟက်ဒန့် ရပ်ရှ်တ် သ စလိုက်စ် — ဝီ ဝုဒ်ဒန့်တဗ် မစ်စ်တ် သက် တိုင်ပို",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u9-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Missed Highway Bus",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — အဝေးပြေးကား လွတ်သွားခြင်း",
+      "partnerName": "Ei Mon",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Oh no, you missed the 8 p.m. express bus to Mandalay! What happened?",
+      "partnerLineMm": "ဟာ — ည ၈ နာရီ မန္တလေး အဝေးပြေးကား လွတ်သွားပြီလား။ ဘာဖြစ်လို့လဲ။",
+      "userPromptEn": "Explain that you got stuck in heavy rain—say you should have left earlier, and if you had left at 6:30, you would have made it.",
+      "userPromptMm": "မိုးသည်းပြီး လမ်းပိတ်သွားလို့ စောစောထွက်သင့်ခဲ့ကြောင်း ('should have') နဲ့ ၆:၃၀ ထွက်ခဲ့ရင် မီခဲ့မှာ ('If I had..., I would have...') လို့ ပြန်ပြောပါ။",
+      "expectedKeywords": ["should have", "had", "would have", "earlier"]
+    },
+    {
+      "id": "b1-u9-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Debriefing a Client Pitch",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — Client တင်ဆက်မှု ပြန်သုံးသပ်ခြင်း",
+      "partnerName": "Zin Min",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Our client liked the concept, though they had a lot of questions about pricing. What should we do differently next time?",
+      "partnerLineMm": "ဖောက်သည်က အိုင်ဒီယာကို သဘောကျပေမဲ့ ဈေးနှုန်းအကြောင်း မေးခွန်းအများကြီး မေးသွားတယ်။ နောက်တစ်ခါ ဘာပြောင်းလုပ်သင့်လဲ။",
+      "userPromptEn": "Say we shouldn't have skipped the pricing table, and if we had included clear packages, we could have closed the deal faster.",
+      "userPromptMm": "ဈေးနှုန်းဇယားကို မကျော်ခဲ့သင့်ဘူး ('shouldn't have')၊ package တွေ ရှင်းရှင်းလင်းလင်း ထည့်ထားခဲ့ရင် ပိုမြန်မြန် သဘောတူညီမှု ရနိုင်ခဲ့မှာ ('If we had..., we could have...') လို့ ပြန်ပြောပါ။",
+      "expectedKeywords": ["shouldn't have", "had", "could have", "pricing"]
+    },
+    {
+      "id": "b1-u9-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Natural Spoken Reflection",
+      "titleMm": "သဘာဝအကျဆုံး ပြောစကားအဖြေကို ရွေးပါ",
+      "promptEn": "Your friend forgot to bring an umbrella and got soaked. Which sympathetic comment is grammatically accurate?",
+      "promptMm": "သူငယ်ချင်းက ထီးမေ့ကျန်ခဲ့လို့ မိုးရေစိုရွှဲသွားတယ်။ ဘယ်ပြောစကားက သဒ္ဒါမှန်ကန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "If you would have checked the sky, you wouldn't get wet." },
+        { "id": "b", "textEn": "If you had checked the forecast, you wouldn't have gotten soaked!" },
+        { "id": "c", "textEn": "You should checked the forecast before leaving!" },
+        { "id": "d", "textEn": "If you checked the forecast, you wouldn't have got wet!" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'If you had checked..., you wouldn't have gotten soaked!' follows the exact Third Conditional pattern.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'If + had + V3, wouldn't have + V3' ပုံစံနဲ့ မှန်ကန်စွာ ဖွဲ့စည်းထားပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Each Past Condition to Its Result",
+      "titleMm": "အတိတ်အခြေအနေနှင့် ရလဒ်ကို တွဲပါ",
+      "promptEn": "Match each 'if'-clause on the left with the Third Conditional result on the right.",
+      "promptMm": "ဘယ်ဘက်က 'if'-clause တစ်ခုချင်းစီကို ညာဘက်က ရလဒ်ဝါကျနဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "If we had backed up the photos,", "rightText": "we wouldn't have lost our trip memories." },
+        { "id": "p2", "leftText": "If he had asked for help sooner,", "rightText": "he could have finished before Friday." },
+        { "id": "p3", "leftText": "If I hadn't stayed up so late,", "rightText": "I wouldn't have felt exhausted at work." },
+        { "id": "p4", "leftText": "If they had booked in advance,", "rightText": "they would have saved 30% on flights." }
+      ],
+      "feedbackEn": "All four pairs matched cleanly!",
+      "feedbackMm": "လေးတွဲစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l3-s9",
+      "type": "word_order",
+      "titleEn": "Spoken Regret Builder",
+      "titleMm": "ပြောစကား သင်ခန်းစာဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the words to express a clear past lesson.",
+      "promptMm": "ရှင်းလင်းတဲ့ အတိတ်သင်ခန်းစာဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ အစည်းအဝေးမတိုင်ခင် အသံစနစ်ကို ကြိုစမ်းထားသင့်ခဲ့တယ်။",
+      "scrambledWords": ["tested", "have", "We", "the", "before", "should", "audio", "the", "meeting."],
+      "correctOrder": ["We", "should", "have", "tested", "the", "audio", "before", "the", "meeting."],
+      "feedbackEn": "Smooth and natural! Subject + should have + V3 ('tested').",
+      "feedbackMm": "ချောမွေ့မှန်ကန်ပါတယ်။ Subject + should have + V3 ('tested') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u9-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Keep 'had' and 'would have / should have' light; stress the main verbs and key nouns.",
+          "mm": "'had' နဲ့ 'would have / should have' ကို ပေါ့ပေါ့ရွတ်ပြီး အဓိကကြိယာနဲ့ နာမ်တွေကို အသံဖိပြောပါ။"
+        },
+        {
+          "en": "Use 'could have' for missed possibilities and 'would have' for certain imagined results.",
+          "mm": "ဖြစ်နိုင်ခြေလွဲသွားတာအတွက် 'could have'၊ သေချာဖြစ်ခဲ့မယ့်ရလဒ်အတွက် 'would have' ကို သုံးပါ။"
+        },
+        {
+          "en": "Pair regrets with a forward-looking fix ('Next time, we'll...') to sound constructive.",
+          "mm": "နောင်တပြောပြီးနောက် 'နောက်တစ်ခါတော့...' လို့ ဆက်ပြောရင် အပြုသဘောဆောင်ပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, read a founder's candid blog post on lessons learned from launching an online store in Lesson 4.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၄ မှာ အွန်လိုင်းစတိုးတစ်ခု စတင်ရာက ရခဲ့တဲ့ သင်ခန်းစာ ၃ ခုအကြောင်း ဘလော့ဂ်ဆောင်းပါး ဖတ်ရှုပါမယ်။"
+    }
+  ]
+}

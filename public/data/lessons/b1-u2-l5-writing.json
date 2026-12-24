@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u2-l5",
+  "unitId": "b1-u2",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Opinions & Everyday Debates: Sentence Writing",
+  "titleMm": "အမြင်များနှင့် နေ့စဉ်ဆွေးနွေးမှုများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u2-l6",
+  "slides": [
+    {
+      "id": "b1-u2-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Balanced Opinion Paragraphs",
+      "titleMm": "မျှတသော အမြင်စာပိုဒ်များ ရေးသားခြင်း",
+      "scenarioEn": "One of the most common mistakes Myanmar learners make at B1 is writing 'Although ..., but ...'. Let's fix that habit for good and build crisp, persuasive B1 opinion paragraphs.",
+      "scenarioMm": "မြန်မာလေ့လာသူတွေ B1 အဆင့်မှာ အဖြစ်အများဆုံးအမှားက 'Although ..., but ...' လို့ နှစ်ခုတွဲရေးမိတာပါ။ အဲဒီအမှားကို ပြင်ပြီး ကျစ်လျစ်ခိုင်မာတဲ့ B1 အမြင်စာပိုဒ်တွေ ရေးလေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Avoid double contrast markers and write a 4-sentence balanced opinion paragraph.",
+      "goalMm": "Although နှင့် but တွဲမှားခြင်းကို ရှောင်ရှားပြီး စာကြောင်း (၄) ကြောင်းပါ မျှတသော အမြင်စာပိုဒ် ရေးသားမည်။"
+    },
+    {
+      "id": "b1-u2-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Fixing 'Although ..., but ...'",
+      "titleMm": "'Although ..., but ...' အမှားကို ပြင်ဆင်ခြင်း",
+      "patternTitleEn": "Use ONLY ONE Contrast Linker per Sentence",
+      "patternTitleMm": "ဝါကျတစ်ကြောင်းတွင် ဆန့်ကျင်ဘက်ဆက်စကားလုံး တစ်ခုသာသုံးပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Clause 1", "textMm": "ကားကျပ်", "role": "subject" },
+        { "label": "Contrast 1", "textMm": "ပေမဲ့လည်း", "role": "other" },
+        { "label": "Clause 2", "textMm": "မြို့ထဲမှာနေရတာ", "role": "object" },
+        { "label": "Result", "textMm": "အရမ်းအဆင်ပြေတယ်", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Contrast Linker", "textEn": "Although", "role": "other" },
+        { "label": "Clause 1", "textEn": "the traffic is heavy,", "role": "subject" },
+        { "label": "Clause 2 (NO 'but'!)", "textEn": "living downtown", "role": "object" },
+        { "label": "Result", "textEn": "is very convenient.", "role": "verb" }
+      ],
+      "noteMm": "အင်္ဂလိပ်လိုမှာ 'Although' သုံးပြီးရင် ဒုတိယဝါကျရှေ့မှာ 'but' လုံးဝမထည့်ပါနဲ့—ကော်မာ (,) ပဲ ထည့်ပါ။ ('Although the traffic is heavy, living downtown is convenient.')"
+    },
+    {
+      "id": "b1-u2-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Using 'Despite + V-ing'",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁) — 'Despite + V-ing'",
+      "promptEn": "Arrange the words to build a clean B1 contrast sentence.",
+      "promptMm": "'Despite + V-ing' ကိုသုံးပြီး B1 ဆန့်ကျင်ဘက်ဝါကျ စီပါ။",
+      "meaningMm": "အတွေ့အကြုံနည်းပေမဲ့ သူမက အဖွဲ့ကို ယုံကြည်မှုရှိရှိ ဦးဆောင်ခဲ့တယ်။",
+      "scrambledWords": ["little", "she", "Despite", "led", "having", "experience,", "the", "team", "confidently."],
+      "correctOrder": ["Despite", "having", "little", "experience,", "she", "led", "the", "team", "confidently."],
+      "feedbackEn": "Clean structure! 'Despite + V-ing' elevates your B1 writing immediately.",
+      "feedbackMm": "အရမ်းသပ်ရပ်ပါတယ်။ 'Despite + V-ing' သုံးနိုင်တာက B1 အရေးအသားကို အဆင့်မြှင့်ပေးပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Balancing Two Sides",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂) — နှစ်ဖက်အမြင် ချိန်ဆခြင်း",
+      "promptEn": "Choose the right transition words to connect the two opposing ideas.",
+      "promptMm": "ဆန့်ကျင်ဘက်အတွေးနှစ်ခုကို ဆက်ဖို့ မှန်ကန်တဲ့စကားလုံးတွေ ရွေးပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "One major ",
+        " of city life is better healthcare. On the other ",
+        ", rent is much higher."
+      ],
+      "correctAnswers": ["advantage", "hand"],
+      "wordBank": ["advantage", "hand", "drawback", "point"],
+      "hintMm": "ပထမကွက်လပ်မှာ 'အားသာချက်' (advantage) နဲ့ ဒုတိယကွက်လပ်မှာ 'On the other hand' ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! 'One major advantage... On the other hand...' is a classic B1 paragraph frame.",
+      "feedbackMm": "မှန်ပါတယ်။ 'One major advantage... On the other hand...' က အမြင်စာပိုဒ်ရေးရာမှာ အရမ်းကောင်းတဲ့ ဘောင်တစ်ခုပါ။"
+    },
+    {
+      "id": "b1-u2-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Contrast Linker",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃) — ကိုယ်တိုင်ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two missing words ('Although' / 'Despite' / 'perspective' / 'compromise') to complete the sentence.",
+      "promptMm": "လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပြီး ဝါကျကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "From my ",
+        ", hybrid work is the best ",
+        " for most teams."
+      ],
+      "correctAnswers": ["perspective", "compromise"],
+      "hintMm": "'ကျွန်တော့်ရှုထောင့်ကနေ' (perspective) နဲ့ 'အလယ်အလတ်ညှိနှိုင်းချက်' (compromise) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent! Both 'perspective' and 'compromise' make your opinion sound thoughtful and mature.",
+      "feedbackMm": "တော်လိုက်တာ။ 'perspective' နဲ့ 'compromise' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Balanced Opinion Paragraph",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — မျှတသော အမြင်စာပိုဒ်",
+      "promptEn": "Write a 4-sentence opinion paragraph on 'Remote Work vs. Office Work' OR 'Online vs. In-Person Classes'. Include: (1) one advantage, (2) a contrast using 'Although' or 'Despite' (with NO 'but'!), (3) 'On the other hand', and (4) your final view ('In my view' / 'From my perspective').",
+      "promptMm": "'Remote Work vs. Office Work' သို့မဟုတ် 'Online vs. In-Person Classes' အပေါ် စာကြောင်း (၄) ကြောင်းပါ အမြင်စာပိုဒ်ရေးပါ။ (၁) အားသာချက်တစ်ခု၊ (၂) 'Although' သို့ 'Despite' ('but' မပါဘဲ)၊ (၃) 'On the other hand'၊ (၄) ကိုယ့်ရဲ့နောက်ဆုံးအမြင် ထည့်ရေးပါ။",
+      "minWords": 30,
+      "placeholderEn": "Although..., ... On the other hand, ... From my perspective, ...",
+      "requiredKeywords": ["On the other hand"],
+      "selfCheckItems": [
+        {
+          "en": "I used 'Although + S + V' (without 'but') OR 'Despite + Noun/V-ing'.",
+          "mm": "'Although + S + V' ('but' မပါဘဲ) သို့မဟုတ် 'Despite + Noun/V-ing' ကို မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "I presented the opposite side using 'On the other hand'.",
+          "mm": "'On the other hand' ဖြင့် ဆန့်ကျင်ဘက်အမြင်ကို ဖော်ပြထားသည်။"
+        },
+        {
+          "en": "I concluded clearly with my own view or a compromise.",
+          "mm": "ကိုယ့်ရဲ့အမြင် သို့မဟုတ် ညှိနှိုင်းချက်ဖြင့် ရှင်းလင်းစွာ နိဂုံးချုပ်ထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Although online classes save commuting time and money, they require strong self-discipline. One major advantage is that learners can review recorded lessons whenever they want. On the other hand, in-person classrooms make it easier to ask spontaneous questions and build friendships. From my perspective, combining online study with weekly live speaking sessions is the best compromise.",
+      "modelAnswerMm": "အွန်လိုင်းသင်တန်းတွေက သွားလာချိန်နဲ့ ငွေကြေးသက်သာစေပေမဲ့ ကိုယ်တိုင်စည်းကမ်းတင်းကျပ်ဖို့ လိုအပ်ပါတယ်။ အဓိကအားသာချက်တစ်ခုက သင်ခန်းစာဗီဒီယိုတွေကို ကြိုက်တဲ့အချိန် ပြန်ကြည့်နိုင်တာပါ။ တစ်ဖက်မှာတော့ အပြင်သင်တန်းခန်းတွေက ချက်ချင်းမေးခွန်းမေးဖို့နဲ့ မိတ်ဆွေဖွဲ့ဖို့ ပိုလွယ်ကူစေပါတယ်။ ကျွန်တော့်ရှုထောင့်အရ အွန်လိုင်းလေ့လာမှုနဲ့ အပတ်စဉ် live စကားပြောလေ့ကျင့်ခန်းတွေကို ပေါင်းစပ်တာက အကောင်းဆုံးညှိနှိုင်းချက်ပါ။",
+      "feedbackEn": "Strong B1 paragraph! Check that you didn't accidentally add 'but' after 'Although'.",
+      "feedbackMm": "B1 အမြင်စာပိုဒ် အရမ်းကောင်းပါတယ်။ 'Although' နောက်မှာ 'but' မပါမိအောင် ပြန်စစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u2-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Although + Clause, Clause (NEVER 'Although..., but...')",
+          "mm": "Although ဝါကျထဲတွင် 'but' လုံးဝမထည့်ရ"
+        },
+        {
+          "en": "Despite + Noun / V-ing, Clause",
+          "mm": "Despite နောက်တွင် နာမ် သို့မဟုတ် V-ing သုံးပါ"
+        },
+        {
+          "en": "One major advantage... On the other hand... From my perspective...",
+          "mm": "မျှတသော B1 အမြင်စာပိုဒ် ဖွဲ့စည်းပုံ"
+        }
+      ],
+      "closingNoteEn": "Time for the B1 Unit 2 Boss Quiz! Pass with 80%+ to advance.",
+      "closingNoteMm": "B1 Unit 2 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက်ရအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "lessonId": "c1-u1-l3",
+  "unitId": "c1-u1",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Commanding the Negotiation Table",
+  "titleMm": "ညှိနှိုင်းဆွေးနွေးပွဲစားပွဲကို ကျွမ်းကျင်စွာ ဦးဆောင်ပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u1-l4",
+  "slides": [
+    {
+      "id": "c1-u1-l3-s1",
+      "type": "intro",
+      "titleEn": "Executive Register Under Pressure",
+      "titleMm": "ဖိအားအောက်တွင် အမှုဆောင်အဆင့်လေသံဖြင့် ပြောဆိုခြင်း",
+      "scenarioEn": "When negotiations stall, C1 speakers keep their voice measured, reject untenable terms firmly, and attach reciprocity to every concession.",
+      "scenarioMm": "ညှိနှိုင်းမှုများ ရပ်တန့်နေချိန်တွင် C1 အဆင့်ပြောဆိုသူများသည် တည်ငြိမ်သောလေသံဖြင့် လက်မခံနိုင်သောအချက်များကို ပြတ်သားစွာငြင်းဆိုပြီး အလျှော့ပေးမှုတိုင်းကို အပြန်အလှန်အပေးအယူနှင့် ချိတ်ဆက်ပြောဆိုကြသည်။",
+      "goalEn": "Deliver conditional offers, executive pushbacks, and deadlock-breaking proposals smoothly at 1.05x.",
+      "goalMm": "စမ်းသပ်အပေးအယူများ၊ အမှုဆောင်အဆင့်ကန့်ကွက်ချက်များနှင့် တင်းမာမှုဖြေရှင်းချက်များကို 1.05x ဖြင့် ချောမွေ့စွာပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u1-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C1 Reciprocity Model Phrase",
+      "titleMm": "C1 အပြန်အလှန်အပေးအယူ စံပြစကားစု",
+      "targetPhrase": "Be that as it may, were we to waive the exclusivity clause, we would expect reciprocity on payment terms.",
+      "syllables": "Be THAT as it MAY, WERE we to WAIVE the ex-clu-SI-vi-ty clause, we would ex-PECT re-ci-PRO-ci-ty on PAY-ment terms.",
+      "mmPhonetic": "ဘီ သက်တ် အက်စ် အစ်တ် မေး၊ ဝဲ ဝီ တူ ဝေ့ဗ် သယ် အိတ်စ်ကလူဆစ်ဗတီ ကလော့စ်၊ ဝီ ဝုဒ် အိတ်စ်ပက်တ် ရက်ဆီပရော့ဆတီ အွန် ပေးမန့်တ် တမ်းစ်။",
+      "meaningMm": "အဲဒီလိုဖြစ်ပေမဲ့လည်း ကျွန်ုပ်တို့ဘက်က သီးသန့်လုပ်ပိုင်ခွင့်အချက်ကိုသာ ဖယ်ရှားပေးခဲ့မယ်ဆိုရင် ငွေပေးချေမှုစည်းကမ်းပိုင်းမှာ အပြန်အလှန်အပေးအယူ မျှော်လင့်ပါမည်။",
+      "usageTipMm": "'Be that as it may' အပြီးတွင် စက္ကန့်ဝက်ခန့် ခေတ္တရပ်ပြီးမှ 'were we to…' ကို တည်ငြိမ်စွာဆက်ပြောပါက ညှိနှိုင်းမှုအရှိန်ကို ထိန်းချုပ်နိုင်သည်။"
+    },
+    {
+      "id": "c1-u1-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Rejecting an Untenable Demand",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၁ - လက်မခံနိုင်သောတောင်းဆိုချက်ကို ငြင်းဆိုခြင်း",
+      "promptEn": "Shadow this measured C1 boundary at 1.05x speed.",
+      "promptMm": "တည်ငြိမ်ပြတ်သားသော C1 ကန့်သတ်ချက်ကို 1.05x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "By no means are we reluctant to partner, yet a unilateral price hike remains commercially untenable.",
+      "mmPhonetic": "ဘိုင် နိုး မီးန်စ် အာ ဝီ ရီလက်တန့်တ် တူ ပါ့တ်နာ၊ ယက်တ် အ ယူနီလက်ထရယ် ပရိုက်စ် ဟိုက်ခ် ရီမိန်းစ် ကမာရှယ်လီ အန်တဲန်နဘယ်လ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u1-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Setting a Firm Precondition",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၂ - ခိုင်မာသော ကြိုတင်သတ်မှတ်ချက်ထားခြင်း",
+      "promptEn": "Shadow this 'Not until…' precondition smoothly.",
+      "promptMm": "'Not until…' ကြိုတင်သတ်မှတ်ချက်ဝါကျကို ချောမွေ့စွာ လိုက်ဆိုပါ။",
+      "targetText": "Not until both legal teams verify the service-level guarantees can we finalize the concession.",
+      "mmPhonetic": "နော့တ် အန်တေးလ် ဘို့သ် လီဂယ် တီးမ်စ် ဗယ်ရီဖိုင်း သယ် ဆားဗစ်-လယ်ဗယ် ဂယ်ရန်တီးစ် ကန် ဝီ ဖိုင်နယ်လိုက်ဇ် သယ် ကန်ဆက်ရှင်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u1-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Pushing Back on a Fee Hike",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၁ - ဈေးနှုန်းတိုးမြှင့်မှုကို ပြန်လည်ညှိနှိုင်းခြင်း",
+      "partnerName": "U Myint Oo",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Given inflation, we're raising our annual platform fee by twenty percent next quarter—non-negotiable.",
+      "partnerLineMm": "ငွေကြေးဖောင်းပွမှုကြောင့် နောက်သုံးလပတ်မှာ နှစ်စဉ်ပလက်ဖောင်းကြေးကို ၂၀ ရာခိုင်နှုန်း တိုးကောက်ပါမယ်—ညှိနှိုင်းလို့မရပါဘူး။",
+      "userPromptEn": "Stay calm and firm: state that a 20% hike is untenable, and float a conditional concession requiring reciprocity.",
+      "userPromptMm": "တည်ငြိမ်ခိုင်မာစွာဖြင့် ၂၀% တိုးမြှင့်မှုသည် လက်ခံရန်မဖြစ်နိုင်ကြောင်း ('untenable') ပြောပြီး အပြန်အလှန်အပေးအယူ ('reciprocity', 'concession') ဖြင့် ပြန်လည်ညှိနှိုင်းပါ။",
+      "expectedKeywords": [
+        "untenable",
+        "concession",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "c1-u1-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Breaking an Internal Boardroom Deadlock",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၂ - ဘုတ်အဖွဲ့အတွင်း တင်းမာမှုဖြေရှင်းခြင်း",
+      "partnerName": "Ma Ei Mon",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Engineering and Sales have been locked in a budget deadlock for two weeks. How do you propose we get both leads back to the table?",
+      "partnerLineMm": "အင်ဂျင်နီယာအဖွဲ့နဲ့ အရောင်းအဖွဲ့က ဘတ်ဂျက်ကိစ္စမှာ နှစ်ပတ်လောက် တင်းမာနေကြတယ်။ ခေါင်းဆောင်နှစ်ယောက်စလုံး စားပွဲဝိုင်းပြန်ရောက်အောင် ဘယ်လိုအဆိုပြုမလဲ။",
+      "userPromptEn": "Propose breaking the deadlock using 'were we to' to float a shared milestone budget that gives both teams leverage.",
+      "userPromptMm": "'deadlock' ၊ 'were we to' နှင့် 'leverage' တို့ကိုသုံးပြီး နှစ်ဖက်စလုံးအတွက် မျှတသော အဆင့်လိုက်ဘတ်ဂျက်နည်းလမ်းကို အဆိုပြုပါ။",
+      "expectedKeywords": [
+        "deadlock",
+        "were we to",
+        "leverage"
+      ]
+    },
+    {
+      "id": "c1-u1-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choosing the Sharpest C1 Pivot",
+      "titleMm": "အထက်မြက်ဆုံး C1 အကွေ့အပြောင်းကို ရွေးပါ",
+      "promptEn": "The other side claims you are refusing to cooperate because you rejected one clause. Which response defends your position with C1 polish?",
+      "promptMm": "အချက်တစ်ချက်ကို ငြင်းလိုက်သောကြောင့် ပူးပေါင်းဆောင်ရွက်လိုစိတ်မရှိဟု တစ်ဖက်ကစွပ်စွဲလာသည်။ C1 အဆင့်အကိုက်ညီဆုံး တုံ့ပြန်ချက်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "That's completely unfair—you're the ones being stubborn!",
+          "textMm": "အဲဒါ လုံးဝမတရားဘူး—ခင်ဗျားတို့ကသာ ခေါင်းမာနေတာ!"
+        },
+        {
+          "id": "b",
+          "textEn": "By no means are we resisting collaboration; we simply need reciprocity before accepting an open-ended liability.",
+          "textMm": "ပူးပေါင်းဆောင်ရွက်မှုကို ငြင်းဆန်နေတာ လုံးဝမဟုတ်ပါဘူး—အကန့်အသတ်မဲ့တာဝန်ယူမှုကို လက်မခံခင် အပြန်အလှန်မျှတမှု လိုအပ်နေရုံပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Okay fine, we'll sign it now so you don't get upset.",
+          "textMm": "ကောင်းပြီ၊ စိတ်မဆိုးအောင် အခုပဲလက်မှတ်ထိုးပေးမယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Let's forget the clause and talk about something easier.",
+          "textMm": "အဲဒီအချက်ကို မေ့လိုက်ပြီး ပိုလွယ်တာတစ်ခု ပြောကြရအောင်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact C1 poise! 'By no means are we…' disarms the accusation calmly and redirects focus to substantive reciprocity.",
+      "feedbackMm": "C1 အဆင့် တည်ငြိမ်မှုအပြည့်ရှိပါတယ်။ စွပ်စွဲချက်ကို ညင်သာပြတ်သားစွာ ချေပပြီး အဓိကအပေးအယူဘက် ပြန်လည်ဦးတည်ပေးနိုင်သည်။"
+    },
+    {
+      "id": "c1-u1-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match C1 Negotiation Moves",
+      "titleMm": "C1 ညှိနှိုင်းရေးဗျူဟာများကို တွဲစပ်ပါ",
+      "promptEn": "Match each C1 opening frame with its tactical role at the negotiation table.",
+      "promptMm": "C1 ဝါကျအဖွင့်တစ်ခုချင်းစီကို ညှိနှိုင်းပွဲအတွင်း ၎င်း၏ဗျူဟာမြောက်အခန်းကဏ္ဍနှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "Were we to waive this fee...",
+          "rightMm": "ကတိအတည်မပေးသေးဘဲ စမ်းသပ်အပေးအယူ ကမ်းလှမ်းခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "Be that as it may...",
+          "rightMm": "တစ်ဖက်အချက်ကို အသိအမှတ်ပြုပြီး မိမိဘက်ကအချက်သို့ ကွေ့ပြောင်းခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "By no means are we...",
+          "rightMm": "အထင်လွဲမှု သို့မဟုတ် စွပ်စွဲချက်ကို ပြတ်သားစွာ ငြင်းဆိုခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "Not until both sides verify...",
+          "rightMm": "မဖြစ်မနေပြည့်စုံရမည့် ကြိုတင်သတ်မှတ်ချက်ကို အခိုင်အမာထားခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched! Mastering these four pivots gives you full command of advanced negotiations.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build an Emphatic C1 Rejection",
+      "titleMm": "ပြတ်သားသော C1 ငြင်းဆိုချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to construct a 'By no means' inverted sentence.",
+      "promptMm": "'By no means' ရှေ့နောက်ပြောင်းဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့သည် အပြန်အလှန်အပေးအယူမရှိဘဲ မိမိတို့၏အားသာချက်ကို လုံးဝစွန့်လွှတ်မည်မဟုတ်ပါ။",
+      "scrambledWords": [
+        "means",
+        "surrender",
+        "By",
+        "leverage",
+        "we",
+        "no",
+        "without",
+        "will",
+        "our",
+        "reciprocity."
+      ],
+      "correctOrder": [
+        "By",
+        "no",
+        "means",
+        "will",
+        "we",
+        "surrender",
+        "our",
+        "leverage",
+        "without",
+        "reciprocity."
+      ],
+      "feedbackEn": "Clean, decisive, and unmistakably C1!",
+      "feedbackMm": "ရှင်းလင်းပြတ်သားပြီး C1 အဆင့်အပြည့်အဝ ရှိပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Be that as it may, were we to..., we would expect...",
+          "mm": "အဲဒီလိုဖြစ်ပေမဲ့လည်း ... သာ လုပ်ပေးခဲ့ရင် ... မျှော်လင့်ပါမည်"
+        },
+        {
+          "en": "By no means are we..., yet... remains untenable.",
+          "mm": "... လုံးဝမဟုတ်ပါဘူး၊ သို့သော် ... က ဆက်လက်လက်ခံရန် မဖြစ်နိုင်ပါ"
+        },
+        {
+          "en": "Not until... can we finalize the concession.",
+          "mm": "... မပြီးမချင်း အလျှော့ပေးချက်ကို အတည်မပြုနိုင်ပါ"
+        }
+      ],
+      "closingNoteEn": "Next, read an analytical business essay on breaking deadlocks through asymmetric reciprocity.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် မညီမျှသောတန်ဖိုးချင်း အပြန်အလှန်လဲလှယ်၍ တင်းမာမှုဖြေရှင်းနည်းဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

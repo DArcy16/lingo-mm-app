@@ -1,0 +1,252 @@
+{
+  "lessonId": "c2-u5-l6",
+  "unitId": "c2-u5",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "High-Stakes Diplomacy, Arbitration & Treaty Craft: Unit Boss Quiz",
+  "titleMm": "အဆင့်မြင့် သံတမန်ရေးရာ၊ ခုံသမာဓိစီရင်ခြင်းနှင့် စာချုပ်ရေးဆွဲမှုအတတ်ပညာ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u6-l1",
+  "slides": [
+    {
+      "id": "c2-u5-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Core Diplomatic Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — အဓိကသံတမန်ဝေါဟာရ",
+      "promptEn": "Which verb means giving formal legislative or state approval so that a signed treaty becomes legally binding?",
+      "promptMm": "လက်မှတ်ရေးထိုးထားသော စာချုပ်တစ်ခု ဥပဒေအရ အသက်ဝင်စေရန် နိုင်ငံတော် သို့မဟုတ် လွှတ်တော်က တရားဝင်အတည်ပြုပေးခြင်းကို မည်သည့်ကြိယာဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "ratify",
+          "textMm": "တရားဝင်အတည်ပြုသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "hedge",
+          "textMm": "ရှောင်လွှဲကာကွယ်ပြောဆိုသည်"
+        },
+        {
+          "id": "c",
+          "textEn": "equivocate",
+          "textMm": "အဓိပ္ပာယ်နှစ်ခွပြောသည်"
+        },
+        {
+          "id": "d",
+          "textEn": "waive",
+          "textMm": "စွန့်လွှတ်ပယ်ဖျက်သည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "'Ratify' is the formal act by which a signatory state makes a negotiated treaty legally binding.",
+      "feedbackMm": "'Ratify' သည် စာချုပ်တစ်ခု တရားဝင်အသက်ဝင်စေရန် အတည်ပြုခြင်းကို ဆိုလိုသည်။"
+    },
+    {
+      "id": "c2-u5-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Legal Reserve & Precondition",
+      "titleMm": "စိန်ခေါ်မှု ၂ — ကာကွယ်စကားရပ်နှင့် ကြိုတင်စည်းကမ်းချက်",
+      "promptEn": "Type the exact words to complete this treaty clause.",
+      "promptMm": "စာချုပ်ပုဒ်မ ပြည့်စုံစေရန် စကားလုံးအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Without ",
+        " to maritime ",
+        ", customs relief remains ",
+        " to mutual verification."
+      ],
+      "correctAnswers": [
+        "prejudice",
+        "sovereignty",
+        "subject"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Without prejudice to / အချုပ်အခြာအာဏာ / subject to",
+      "feedbackEn": "Exact—clean treaty syntax combining reserve and precondition clauses.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — စာချုပ်သဒ္ဒါနှင့် ဝေါဟာရ ၃ မျိုးလုံး ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u5-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Formal Counterfactual Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၃ — 'Were + S + to + V1' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Order the chunks to build a formal treaty enforcement clause.",
+      "promptMm": "တရားဝင်စာချုပ် အရေးယူဆောင်ရွက်မှုပုဒ်မဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "မည်သည့်လက်မှတ်ထိုးနိုင်ငံကမဆို တစ်ဖက်သတ်အခွန်ကောက်ခံမည်ဆိုပါက ခုံသမာဓိအဖွဲ့က စည်းနှောင်မှုရှိသော ဆုံးဖြတ်ချက်ချမှတ်မည်ဖြစ်သည်။",
+      "scrambledWords": [
+        "impose unilateral levies,",
+        "Were either signatory to",
+        "a binding award.",
+        "the panel would issue"
+      ],
+      "correctOrder": [
+        "Were either signatory to",
+        "impose unilateral levies,",
+        "the panel would issue",
+        "a binding award."
+      ],
+      "feedbackEn": "Crisp formal inversion—textbook arbitral drafting.",
+      "feedbackMm": "စံပြခုံသမာဓိစာချုပ်အရေးအသား ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u5-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Constructive Ambiguity in Practice",
+      "titleMm": "စိန်ခေါ်မှု ၄ — Constructive Ambiguity ၏ လက်တွေ့အသုံးချမှု",
+      "promptEn": "Decide whether this statement accurately reflects sound treaty craft.",
+      "promptMm": "အောက်ပါအဆိုသည် ခိုင်မာသော စာချုပ်ရေးဆွဲမှုအတတ်ပညာနှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "statementEn": "Constructive ambiguity is most effective when applied to tariff tables and enforcement triggers rather than symbolic preamble language.",
+      "statementMm": "Constructive ambiguity ကို သင်္ကေတဆိုင်ရာ နိဒါန်းစကားရပ်များထက် အကောက်ခွန်ဇယားများနှင့် အရေးယူမှုစည်းကမ်းချက်များတွင် အသုံးချခြင်းက အထိရောက်ဆုံးဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. The reverse is true: constructive ambiguity belongs in symbolic framing, whereas operational rules must stay crystal-clear.",
+      "feedbackMm": "မှားပါသည်။ ပြောင်းပြန်ဖြစ်ပြီး သင်္ကေတဆိုင်ရာ နိဒါန်းတွင်သာ သင့်တော်ကာ လက်တွေ့အကောင်အထည်ဖော်မှုပိုင်းတွင် ရှင်းလင်းပြတ်သားရမည်။"
+    },
+    {
+      "id": "c2-u5-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Treaty & Arbitration Glossary",
+      "titleMm": "စိန်ခေါ်မှု ၅ — စာချုပ်နှင့် ခုံသမာဓိ ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each diplomatic term to its accurate Myanmar meaning.",
+      "promptMm": "သံတမန်ဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာအနက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "jurisdiction",
+          "rightMm": "တရားရုံး သို့မဟုတ် ခုံသမာဓိအဖွဲ့၏ စီရင်ပိုင်ခွင့်အာဏာ"
+        },
+        {
+          "id": "m2",
+          "leftEn": "impasse",
+          "rightMm": "ရှေ့ဆက်ညှိနှိုင်း၍မရဘဲ ရပ်တန့်နေသော အကျပ်အတည်း"
+        },
+        {
+          "id": "m3",
+          "leftEn": "reciprocity",
+          "rightMm": "အပြန်အလှန် တူညီသောအခွင့်အရေးနှင့် တာဝန်ပေးအပ်မှု"
+        },
+        {
+          "id": "m4",
+          "leftEn": "communique",
+          "rightMm": "ထိပ်သီးဆွေးနွေးပွဲအပြီး တရားဝင်ပူးတွဲကြေညာချက်"
+        }
+      ],
+      "feedbackEn": "All four terms accurately mapped.",
+      "feedbackMm": "ဝေါဟာရ ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u5-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Audio Diplomatic Inference",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသံဖိုင်မှ သံတမန်အချက်ပြ ဖော်ထုတ်ခြင်း",
+      "promptEn": "Listen to the envoy's statement and identify what legal safeguard is being invoked.",
+      "promptMm": "သံတမန်၏ ပြောကြားချက်ကို နားထောင်ပြီး မည်သည့်ဥပဒေအကာအကွယ်ကို အသုံးပြုနေကြောင်း ရွေးချယ်ပါ။",
+      "audioText": "We will sign the interim river protocol today strictly without prejudice to our historical boundary submissions, and subject to bilateral ratification within ninety days.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Preserving historical boundary claims while making the protocol conditional on ninety-day bilateral ratification",
+          "textMm": "သမိုင်းဝင်နယ်နိမိတ်ရပ်တည်ချက်ကို မထိခိုက်စေဘဲ ရက် ၉၀ အတွင်း နှစ်နိုင်ငံတရားဝင်အတည်ပြုမှုအပေါ် မူတည်စေခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Permanently waiving all historical boundary submissions",
+          "textMm": "သမိုင်းဝင်နယ်နိမိတ်ရပ်တည်ချက်အားလုံးကို အပြီးအပိုင်စွန့်လွှတ်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Refusing to sign any interim river protocol",
+          "textMm": "မည်သည့်ယာယီမြစ်ကြောင်းသဘောတူညီချက်ကိုမျှ လက်မှတ်မထိုးရန် ငြင်းဆန်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Bypassing parliamentary ratification entirely",
+          "textMm": "လွှတ်တော်အတည်ပြုမှုကို လုံးဝကျော်လွှားခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—dual legal safeguards protect boundary claims and anchor a 90-day ratification deadline.",
+      "feedbackMm": "မှန်ကန်ပါသည် — နယ်နိမိတ်ရပ်တည်ချက်ကို ကာကွယ်ထားပြီး ရက် ၉၀ အတည်ပြုကာလကို တိကျစွာ ချိတ်ဆက်ထားသည်။"
+    },
+    {
+      "id": "c2-u5-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Diplomatic Synthesis Production",
+      "titleMm": "စိန်ခေါ်မှု ၇ — သံတမန်ပေါင်းစပ်ဝါကျ ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact words to complete the treaty summary.",
+      "promptMm": "စာချုပ်အနှစ်ချုပ်ဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "To break the ",
+        ", both states endorsed neutral ",
+        " and published a joint ",
+        "."
+      ],
+      "correctAnswers": [
+        "deadlock",
+        "arbitration",
+        "communique"
+      ],
+      "hintMm": "အရိပ်အမြွက် — လိပ်ခဲတည်းလည်းဖြစ်နေမှု / ခုံသမာဓိစီရင်ခြင်း / ပူးတွဲကြေညာချက်",
+      "feedbackEn": "Flawless C2 diplomatic diction.",
+      "feedbackMm": "အပြစ်အနာအဆာမရှိသော C2 သံတမန်ဝေါဟာရ အသုံးအနှုန်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u5-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Pronunciation Precision",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အသံထွက်တိကျမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which pronunciation guide is accurate for these C2 diplomatic terms?",
+      "promptMm": "ဤ C2 သံတမန်ဝေါဟာရများအတွက် မှန်ကန်သော အသံထွက်လမ်းညွှန်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Silent 'g' in 'SOV-er-eign-ty', final /keɪ/ in 'com-mu-ni-QUE', and 3rd-syllable stress in 'rec-i-PROC-i-ty'.",
+          "textMm": "'sovereignty' တွင် 'g' အသံဖျောက်၊ 'communique' တွင် '/keɪ/' ဖြင့်ဆုံးပြီး 'reciprocity' တွင် 'PROC' ကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Hard 'g' in 'sover-EIG-nty' and silent 'que' in 'communique'.",
+          "textMm": "'sovereignty' တွင် 'g' အသံပြင်းပြင်းထွက်ပြီး 'communique' တွင် 'que' ကို ဖျောက်ထားသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "First-syllable stress on 'REC-i-pro-ci-ty' and 'COM-mu-ni-cue'.",
+          "textMm": "စကားလုံးနှစ်ခုလုံးတွင် ပထမအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "'communique' rhymes with 'unique' (/juːˈniːk/).",
+          "textMm": "'communique' သည် 'unique' နှင့် ကာရန်တူသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—'/ˈsɒvrənti/', '/kəˈmjuːnɪkeɪ/', and '/ˌresɪˈprɒsəti/'.",
+      "feedbackMm": "မှန်ကန်ပါသည် — သံတမန်ဝေါဟာရ ၃ ခုလုံး၏ အသံထွက် တိကျမှန်ကန်ပါသည်။"
+    },
+    {
+      "id": "c2-u5-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Capstone Treaty Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ — အထွတ်အထိပ် စာချုပ်ပေါင်းစပ်ဝါကျ",
+      "promptEn": "Order the segments to produce a final C2 reflection on durable treaty craft.",
+      "promptMm": "ရေရှည်တည်တံ့သော စာချုပ်ရေးဆွဲမှုအတတ်ပညာဆိုင်ရာ နောက်ဆုံး C2 ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ရေရှည်တည်တံ့သော စာချုပ်များသည် အပေါ်ယံသံတမန်သိမ်မွေ့မှုနှင့် အောက်ခြေရှိ လက်တွေ့အရေးယူနိုင်သော တိကျမှုကို ပေါင်းစပ်ထားသည်။",
+      "scrambledWords": [
+        "diplomatic grace",
+        "Durable treaties",
+        "with enforceable precision",
+        "pair",
+        "underneath."
+      ],
+      "correctOrder": [
+        "Durable treaties",
+        "pair",
+        "diplomatic grace",
+        "with enforceable precision",
+        "underneath."
+      ],
+      "feedbackEn": "Outstanding—you have mastered CEFR C2 Unit 5: High-Stakes Diplomacy, Arbitration & Treaty Craft!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါသည် — CEFR C2 Unit 5 ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

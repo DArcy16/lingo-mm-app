@@ -1,0 +1,230 @@
+{
+  "lessonId": "c2-u11-l6",
+  "unitId": "c2-u11",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "AI Governance, Algorithmic Accountability & Technological Futures: Unit Boss Quiz",
+  "titleMm": "AI အုပ်ချုပ်မှု၊ အယ်လ်ဂိုရီသမ် တာဝန်ခံမှုနှင့် နည်းပညာအနာဂတ် — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u12-l1",
+  "slides": [
+    {
+      "id": "c2-u11-l6-s1",
+      "type": "mcq",
+      "titleEn": "Q1: Core Lexicon",
+      "titleMm": "မေးခွန်း ၁ — အဓိကဝေါဟာရ",
+      "promptEn": "Which noun refers to the lack of transparency that prevents users from seeing how a model reached a decision?",
+      "promptMm": "မော်ဒယ်တစ်ခု မည်သို့ဆုံးဖြတ်ချက်ချကြောင်း မမြင်နိုင်စေသည့် ပွင့်လင်းမြင်သာမှုမရှိခြင်းကို မည်သည့်ဝေါဟာရဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "opacity"
+        },
+        {
+          "id": "b",
+          "text": "auditability"
+        },
+        {
+          "id": "c",
+          "text": "mitigation"
+        },
+        {
+          "id": "d",
+          "text": "alignment"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Opacity describes an inscrutable black-box process.",
+      "feedbackMm": "မှန်ပါတယ်။ Opacity သည် ပွင့်လင်းမြင်သာမှုမရှိခြင်းကို ဆိုလိုပါသည်။"
+    },
+    {
+      "id": "c2-u11-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Q2: Rebuttal & Scope",
+      "titleMm": "မေးခွန်း ၂ — ချေပချက်နှင့် အတိုင်းအတာ",
+      "promptEn": "Type the two connectors that complete the sentence.",
+      "promptMm": "ဝါကျကို မှန်ကန်သော ချိတ်ဆက်စကားစုနှစ်ခုဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " eliminating error, opaque scoring requires audits ",
+        " rights are affected."
+      ],
+      "correctAnswers": [
+        "Far from",
+        "to the extent that"
+      ],
+      "hintMm": "'Far from' နှင့် 'to the extent that' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Exact.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l6-s3",
+      "type": "word_order",
+      "titleEn": "Q3: Inverted Timing",
+      "titleMm": "မေးခွန်း ၃ — အလျင်အမြန်အပြောင်းအလဲ ဝါကျ",
+      "promptEn": "Arrange the words into a formal 'No sooner...' clause.",
+      "promptMm": "'No sooner...' ပုံစံဖြင့် ဝါကျကို အစီအစဉ်တကျ စီပါ။",
+      "meaningMm": "မော်ဒယ်ကို ဖြန့်ချိလိုက်သည်နှင့်တစ်ပြိုင်နက် စစ်ဆေးရေးမှူးများက ဟာကွက်များကို တွေ့ရှိခဲ့သည်။",
+      "scrambledWords": [
+        "than auditors",
+        "No sooner",
+        "found gaps.",
+        "had it launched"
+      ],
+      "correctOrder": [
+        "No sooner",
+        "had it launched",
+        "than auditors",
+        "found gaps."
+      ],
+      "feedbackEn": "Clean inversion.",
+      "feedbackMm": "အလွန်ကောင်းမွန်သော ဝါကျတည်ဆောက်မှု ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l6-s4",
+      "type": "true_false",
+      "titleEn": "Q4: Reading Verification",
+      "titleMm": "မေးခွန်း ၄ — ဖတ်ရှုနားလည်မှု စစ်ဆေးချက်",
+      "promptEn": "Evaluate against Dr. Zin Mar's essay.",
+      "promptMm": "ဒေါက်တာဇင်မာ၏ ဆောင်းပါးအရ မှန်/မမှန် ဆုံးဖြတ်ပါ။",
+      "statementEn": "Statistical models are completely neutral because they rely solely on historical records.",
+      "statementMm": "စာရင်းအင်းမော်ဒယ်များသည် သမိုင်းဝင်မှတ်တမ်းများကိုသာ အားကိုးသောကြောင့် လုံးဝကြားနေဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Historical records contain gaps and skews that models inherit and amplify.",
+      "feedbackMm": "မှားပါတယ်။ သမိုင်းဝင်အချက်အလက်များထဲမှ ဘက်လိုက်မှုများကို မော်ဒယ်များက အမွေဆက်ခံချဲ့ထွင်တတ်ပါသည်။"
+    },
+    {
+      "id": "c2-u11-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Q5: Glossary Match",
+      "titleMm": "မေးခွန်း ၅ — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Pair each AI governance term with its Burmese meaning.",
+      "promptMm": "AI အုပ်ချုပ်မှုဝေါဟာရများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "red-teaming",
+          "rightMm": "ကြိုတင်ထိုးဖောက်စမ်းသပ်ခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "human-in-the-loop",
+          "rightMm": "လူသားပါဝင်ကြီးကြပ်ခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "algorithmic bias",
+          "rightMm": "အယ်လ်ဂိုရီသမ် ဘက်လိုက်မှု"
+        },
+        {
+          "id": "p4",
+          "leftEn": "liability",
+          "rightMm": "ဥပဒေအရ တာဝန်ယူမှု"
+        }
+      ],
+      "feedbackEn": "All four matched accurately.",
+      "feedbackMm": "၄ ခုလုံး အတိအကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l6-s6",
+      "type": "mcq",
+      "titleEn": "Q6: Listening Recall",
+      "titleMm": "မေးခွန်း ၆ — နားထောင်မှု ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Listen to U Hein Latt and identify what must stay non-negotiable for eligibility-determining tools.",
+      "promptMm": "ဦးဟိန်းလတ်၏ စကားကို နားထောင်ပြီး အကျိုးခံစားခွင့်ဆုံးဖြတ်သည့်စနစ်များအတွက် ညှိနှိုင်းမရသော အရာကို ရွေးပါ။",
+      "audioText": "That is precisely why rules should scale with impact. To the extent that a tool determines eligibility, independent auditability and human override must remain non-negotiable.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Independent auditability and human override"
+        },
+        {
+          "id": "b",
+          "text": "Eliminating all public appeals"
+        },
+        {
+          "id": "c",
+          "text": "Secret vendor-only scoring formulas"
+        },
+        {
+          "id": "d",
+          "text": "Replacing legal rules with ad hoc targets"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact recall.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Q7: Governance Noun",
+      "titleMm": "မေးခွန်း ၇ — အုပ်ချုပ်မှုနာမ် ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the noun meaning 'unpriced spillover effect' affecting society at large.",
+      "promptMm": "လူ့အဖွဲ့အစည်းတစ်ရပ်လုံးအပေါ် သက်ရောက်သည့် ဘေးထွက်အကျိုးသက်ရောက်မှုကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Synthetic disinformation is a systemic ",
+        " that vendors rarely price in."
+      ],
+      "correctAnswers": [
+        "externality"
+      ],
+      "hintMm": "'e' နှင့် စသော ဝေါဟာရကို ဖြည့်ပါ။",
+      "feedbackEn": "Precise term.",
+      "feedbackMm": "တိကျမှန်ကန်သော ဝေါဟာရ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l6-s8",
+      "type": "mcq",
+      "titleEn": "Q8: Policy Register",
+      "titleMm": "မေးခွန်း ၈ — မူဝါဒအပြောအဆို အဆင့်အတန်း",
+      "promptEn": "Which phrasing represents proportionate, evidence-driven AI oversight?",
+      "promptMm": "အချိုးကျပြီး အထောက်အထားအခြေပြု AI ထိန်းကျောင်းမှုကို အကောင်းဆုံးဖော်ပြသည့် ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "text": "To the extent that models impact rights, independent audits and mitigation are mandatory."
+        },
+        {
+          "id": "b",
+          "text": "Ban every computer immediately so zero risk can happen."
+        },
+        {
+          "id": "c",
+          "text": "Marketing promises replace legal accountability completely."
+        },
+        {
+          "id": "d",
+          "text": "Bias stops existing once math is automated."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Balanced and authoritative.",
+      "feedbackMm": "မျှတပြီး ဩဇာညောင်းသော အသုံးအနှုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l6-s9",
+      "type": "word_order",
+      "titleEn": "Q9: Final Synthesis",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးပေါင်းစပ်ဝါကျ",
+      "promptEn": "Assemble the closing synthesis sentence.",
+      "promptMm": "နိဂုံးချုပ်ပေါင်းစပ်ဝါကျကို စီပါ။",
+      "meaningMm": "တာဝန်ခံမှုရှိသော အလိုအလျောက်စနစ်သည် စစ်ဆေးနိုင်စွမ်းနှင့် ရှင်းလင်းသော တာဝန်ယူမှုအပေါ် မူတည်သည်။",
+      "scrambledWords": [
+        "rests on",
+        "auditability and clear liability.",
+        "Accountable automation"
+      ],
+      "correctOrder": [
+        "Accountable automation",
+        "rests on",
+        "auditability and clear liability."
+      ],
+      "feedbackEn": "Unit 11 mastered — only the C2 Capstone remains!",
+      "feedbackMm": "အခန်း ၁၁ ပြီးမြောက်ပါပြီ — C2 နောက်ဆုံးအခန်း (Unit 12) တစ်ခုသာ ကျန်ပါတော့သည်။"
+    }
+  ]
+}

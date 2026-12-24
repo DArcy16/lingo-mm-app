@@ -1,0 +1,183 @@
+{
+  "lessonId": "b2-u6-l4",
+  "unitId": "b2-u6",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "Why Cash Flow Matters More Than Paper Profits",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — စာရင်းပေါ်ကအမြတ်ထက် ငွေသားစီးဆင်းမှုက ဘာကြောင့် ပိုအရေးကြီးသနည်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u6-l5",
+  "slides": [
+    {
+      "id": "b2-u6-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Business & Finance Feature",
+      "titleMm": "စီးပွားရေးနှင့် ဘဏ္ဍာရေးဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Many profitable small businesses still run into trouble when customers pay late while rent and payroll are due today. Read this B2 analysis from Mekong Business & Finance Digest to unpack cash-flow discipline.",
+      "scenarioMm": "အမြတ်ထွက်နေတဲ့ လုပ်ငန်းငယ်အများအပြားဟာ ဖောက်သည်တွေ ငွေပေးချေမှုနောက်ကျပြီး ဆိုင်ခန်းခနဲ့ လစာတွေ ချက်ချင်းရှင်းရချိန်မှာ အခက်အခဲကြုံရတတ်ပါတယ်။ ငွေသားစီးဆင်းမှု စီမံခန့်ခွဲပုံကို ဒီ B2 ဆောင်းပါးမှာ ဖတ်ရှုလေ့လာပါ။",
+      "goalEn": "Distinguish profit from liquidity, interpret financial cause-and-effect, and master 6 finance terms.",
+      "goalMm": "အမြတ်အစွန်းနှင့် ငွေသားစီးဆင်းမှု ခြားနားချက်ကို နားလည်ပြီး ဘဏ္ဍာရေးဝေါဟာရ (၆) လုံးကို ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "b2-u6-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Why Cash Flow Matters More Than Paper Profits",
+      "titleMm": "စာရင်းပေါ်ကအမြတ်ထက် ငွေသားစီးဆင်းမှုက ဘာကြောင့် ပိုအရေးကြီးသနည်း",
+      "format": "article",
+      "senderOrAuthor": "Mekong Business & Finance Digest",
+      "paragraphs": [
+        "Every year, promising small businesses with healthy sales ledgers abruptly shut their doors. In most cases, the culprit is not a lack of demand—it is a sudden breakdown in cash flow. A company can look profitable on paper because it issued large invoices, yet still lack the immediate liquidity to cover monthly rent, supplier deposits, and staff payroll.",
+        "Inflation compounds this pressure from two directions. As fuel, utilities, and import costs climb, fixed overhead rises immediately, while customers often take longer to settle outstanding bills. Left unmanaged, persistent inflation can quietly erode both household purchasing power and corporate operating margins.",
+        "Resilient founders therefore manage timing as carefully as pricing. They negotiate shorter payment terms with corporate buyers, review recurring overhead every quarter, and maintain a dedicated cash buffer covering at least three months of essential expenses.",
+        "Finally, rather than trying to predict every market swing, experienced operators hedge against volatility by diversifying both suppliers and revenue streams. The steadier a firm's cash inflows are, the more confidently it can weather an uncertain quarter—and invest when competitors are forced to retreat."
+      ],
+      "glossary": [
+        {
+          "word": "cash flow",
+          "mm": "လုပ်ငန်းအတွင်း အမှန်တကယ် ဝင်ထွက်နေသော ငွေသားစီးဆင်းမှု"
+        },
+        {
+          "word": "overhead",
+          "mm": "ဆိုင်ခန်းခ၊ မီတာခ၊ လစာစသည့် ပုံမှန်လုပ်ငန်းလည်ပတ်စရိတ်များ"
+        },
+        {
+          "word": "erode",
+          "mm": "တဖြည်းဖြည်း လျော့ပါးတိုက်စားသွားစေသည်"
+        },
+        {
+          "word": "purchasing power",
+          "mm": "ငွေကြေးတစ်ယူနစ်ဖြင့် အမှန်တကယ် ဝယ်ယူနိုင်စွမ်း"
+        },
+        {
+          "word": "buffer",
+          "mm": "အရေးပေါ်အခြေအနေအတွက် ကြိုတင်ချန်ထားသော အရန်ငွေ"
+        },
+        {
+          "word": "hedge",
+          "mm": "ဈေးကွက်အတက်အကျအန္တရာယ်မှ ကြိုတင်ကာကွယ်ထားသည်"
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l4-s3",
+      "type": "mcq",
+      "titleEn": "Paper Profit vs. Cash Flow",
+      "titleMm": "စာရင်းပေါ်ကအမြတ်နှင့် ငွေသားစီးဆင်းမှု ခွဲခြားခြင်း",
+      "promptEn": "According to paragraph 1, how can a business look profitable on paper and still struggle to survive?",
+      "promptMm": "ပထမစာပိုဒ်အရ စာရင်းပေါ်တွင် အမြတ်ထွက်နေသော လုပ်ငန်းတစ်ခုသည် ဘာကြောင့် ရပ်တည်ရန် ခက်ခဲသွားနိုင်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because customers have stopped ordering its products altogether.",
+          "textMm": "ဖောက်သည်များက ကုန်ပစ္စည်းလုံးဝမမှာတော့သောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Because large unpaid invoices do not provide immediate cash to pay rent and payroll.",
+          "textMm": "ငွေမဝင်သေးသော ပြေစာကြီးများသည် ဆိုင်ခန်းခနှင့် လစာချက်ချင်းရှင်းရန် လက်ငင်းငွေသား မပေးနိုင်သောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Because keeping a three-month cash buffer is illegal.",
+          "textMm": "သုံးလစာ ငွေသားအရန်ထားရှိခြင်းသည် တရားမဝင်သောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Because overhead costs always fall during inflation.",
+          "textMm": "ငွေကြေးဖောင်းပွချိန်တွင် လုပ်ငန်းလည်ပတ်စရိတ် အမြဲကျဆင်းသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Unpaid invoices count as paper revenue, but rent and salaries require immediate liquidity.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ငွေမဝင်သေးတဲ့ ဘေလ်တွေက စာရင်းပေါ်မှာ ဝင်ငွေလို့ပေါ်ပေမယ့် ဆိုင်ခန်းခနဲ့ လစာရှင်းဖို့ လက်ငင်းငွေသား လိုအပ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Hedging Against Volatility",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — မတည်ငြိမ်မှုမှ ကြိုတင်ကာကွယ်ခြင်း",
+      "promptEn": "Read the excerpt and decide whether the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "excerptEn": "Finally, rather than trying to predict every market swing, experienced operators hedge against volatility by diversifying both suppliers and revenue streams.",
+      "statementEn": "Experienced business operators rely primarily on predicting every short-term market swing accurately.",
+      "statementMm": "အတွေ့အကြုံရှိသော လုပ်ငန်းရှင်များသည် ရေတိုဈေးကွက်အတက်အကျတိုင်းကို တိကျစွာခန့်မှန်းခြင်းအပေါ် အဓိကမှီခိုကြသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The excerpt notes that rather than trying to predict every swing, they hedge by diversifying suppliers and revenue streams.",
+      "feedbackMm": "မှားပါတယ်။ အတက်အကျတိုင်းကို လိုက်ခန့်မှန်းနေမယ့်အစား ပေးသွင်းသူနဲ့ ဝင်ငွေရင်းမြစ်တွေကို ခွဲဝေပြီး ကြိုတင်ကာကွယ်ကြတာပါ။"
+    },
+    {
+      "id": "b2-u6-l4-s5",
+      "type": "mcq",
+      "titleEn": "Double Squeeze of Inflation",
+      "titleMm": "ငွေကြေးဖောင်းပွမှု၏ နှစ်ဖက်ဖိအား",
+      "promptEn": "In paragraph 2, how does inflation squeeze small businesses from two directions?",
+      "promptMm": "ဒုတိယစာပိုဒ်အရ ငွေကြေးဖောင်းပွမှုက လုပ်ငန်းငယ်များကို မည်သို့ နှစ်ဖက်ညှပ်ဖိအားပေးသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Fixed overhead rises immediately while customers take longer to pay bills.",
+          "textMm": "လုပ်ငန်းလည်ပတ်စရိတ်များ ချက်ချင်းမြင့်တက်လာပြီး ဖောက်သည်များက ငွေပေးချေမှု ပိုကြာလာသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Banks eliminate savings interest while fuel becomes free.",
+          "textMm": "ဘဏ်များက အတိုးနှုန်းဖျက်သိမ်းပြီး လောင်စာဆီအခမဲ့ဖြစ်လာသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Suppliers offer longer payment deadlines while rent drops.",
+          "textMm": "ပေးသွင်းသူများက အကြွေးသက်တမ်းတိုးပေးပြီး ဆိုင်ခန်းခကျဆင်းသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Staff request shorter workweeks while demand triples.",
+          "textMm": "ဝန်ထမ်းများက အလုပ်ရက်လျှော့ရန်တောင်းဆိုပြီး ဝယ်လိုအား သုံးဆတက်သည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Cash goes out faster for overhead while incoming payments from customers slow down.",
+      "feedbackMm": "မှန်ပါတယ်။ လုပ်ငန်းစရိတ်တွေက ချက်ချင်းတက်ပြီး ဖောက်သည်ဆီက ငွေအဝင်က နှေးသွားတာကြောင့် နှစ်ဖက်ဖိအားဖြစ်စေတာပါ။"
+    },
+    {
+      "id": "b2-u6-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Finance Verb in Context",
+      "titleMm": "စာသားအတွင်းမှ ဘဏ္ဍာရေးကြိယာ ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing verb from paragraph 2 meaning 'to gradually wear away or reduce value'.",
+      "promptMm": "ဒုတိယစာပိုဒ်ထဲမှ 'တဖြည်းဖြည်း လျော့ပါးတိုက်စားသွားစေသည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Left unmanaged, persistent inflation can quietly ",
+        " both purchasing power and margins."
+      ],
+      "correctAnswers": [
+        "erode"
+      ],
+      "hintMm": "e- ဖြင့်စသော ကြိယာ (erode) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Erode purchasing power / margins' is classic financial journalism English.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'erode purchasing power' ဆိုတာ ဝယ်ယူနိုင်စွမ်း တဖြည်းဖြည်းကျဆင်းလာတာကို ဖော်ပြတဲ့ အသုံးအနှုန်းပါ။"
+    },
+    {
+      "id": "b2-u6-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "cash flow vs. paper profits",
+          "mm": "လက်ငင်းငွေသားစီးဆင်းမှု နှင့် စာရင်းပေါ်ကအမြတ်"
+        },
+        {
+          "en": "fixed overhead / erode purchasing power",
+          "mm": "ပုံသေလည်ပတ်စရိတ် / ဝယ်ယူနိုင်စွမ်းကို တဖြည်းဖြည်းလျော့ပါးစေသည်"
+        },
+        {
+          "en": "hedge against volatility",
+          "mm": "ဈေးကွက်မတည်ငြိမ်မှုအန္တရာယ်မှ ကြိုတင်ကာကွယ်သည်"
+        }
+      ],
+      "closingNoteEn": "Next, write a concise B2 quarterly budget outlook summarizing trends, forecasts, and cash-flow safeguards.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ လားရာ၊ ခန့်မှန်းချက်နဲ့ ငွေသားကာကွယ်မှုတွေပါဝင်တဲ့ B2 သုံးလပတ် ဘတ်ဂျက်အကျဉ်းချုပ်တစ်စောင် ရေးသားကြပါမယ်။"
+    }
+  ]
+}

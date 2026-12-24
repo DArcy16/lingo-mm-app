@@ -1,0 +1,248 @@
+{
+  "lessonId": "c1-u12-l6",
+  "unitId": "c1-u12",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "C1 Capstone Boss Quiz: Global Systems & Mastery",
+  "titleMm": "C1 အထွတ်အထိပ် Boss Quiz - ကမ္ဘာလုံးဆိုင်ရာစနစ်များနှင့် ကျွမ်းကျင်မှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u1-l1",
+  "slides": [
+    {
+      "id": "c1-u12-l6-s1",
+      "type": "mcq",
+      "titleEn": "Challenge 1: Counterfactual Inversion Mastery",
+      "titleMm": "စိန်ခေါ်မှု ၁ - Counterfactual ပြောင်းပြန်ဝါကျ ကျွမ်းကျင်မှု",
+      "promptEn": "Choose the grammatically accurate C1 counterfactual sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော C1 counterfactual ဝါကျကို ရွေးချယ်ပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Were it not for regional contingencies, a port shutdown would paralyze supply chains.",
+          "textMm": "ဒေသတွင်းအရေးပေါ်အရန်အစီအစဉ်များသာ မရှိခဲ့လျှင် ဆိပ်ကမ်းပိတ်ဆို့မှုတစ်ခုက ထောက်ပံ့ရေးကွင်းဆက်ကို ရပ်တန့်သွားစေမည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Was it not for regional contingencies, a port shutdown will paralyze supply chains.",
+          "textMm": "Was it not နှင့် will တွဲဖက်မှု မမှန်ပါ"
+        },
+        {
+          "id": "c",
+          "textEn": "Were it not regional contingencies, a port shutdown would paralyze supply chains.",
+          "textMm": "for ကျန်ခဲ့သည်"
+        },
+        {
+          "id": "d",
+          "textEn": "Were not it for regional contingencies, a port shutdown would paralyze supply chains.",
+          "textMm": "Were not it စကားလုံးစီစဉ်ပုံ မှားနေသည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'Were it not for + noun, S + would + V1' is the exact C1 formal counterfactual.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'Were it not for + နာမ်, S + would + V1' သည် တိကျသော C1 တရားဝင် counterfactual ပုံစံဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u12-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Challenge 2: Participial Synthesis Precision",
+      "titleMm": "စိန်ခေါ်မှု ၂ - Participle ပေါင်းစပ်မှု တိကျမှု",
+      "promptEn": "Type the two missing words to complete the executive strategy statement.",
+      "promptMm": "အမှုဆောင်မဟာဗျူဟာဝါကျ ပြည့်စုံစေရန် လိုအပ်သော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " stress-tested three monsoon scenarios, the firm expanded reserves, ",
+        " cutting recovery time in half."
+      ],
+      "correctAnswers": [
+        "Having",
+        "thereby"
+      ],
+      "hintMm": "ပြီးမြောက်ပြီးလုပ်ဆောင်ချက် (H... စာလုံးကြီးဖြင့်) နှင့် 'ထိုမှတစ်ဆင့်' (t...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact C1 executive synthesis!",
+      "feedbackMm": "C1 အမှုဆောင်ပေါင်းစပ်ဝါကျ အလွန်တိကျပါသည်။"
+    },
+    {
+      "id": "c1-u12-l6-s3",
+      "type": "word_order",
+      "titleEn": "Challenge 3: Build a 'Little Did' Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၃ - 'Little Did' ပြောင်းပြန်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Assemble the C1 foresight reflection.",
+      "promptMm": "C1 ကြိုတင်မျှော်မှန်းမှု သုံးသပ်ချက်ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "သီးခြားရိုက်ခတ်မှုများ မည်မျှလျင်မြန်စွာ ဘက်စုံအကျပ်အတည်းအဖြစ် ပေါင်းဆုံသွားမည်ကို စီမံကိန်းရေးဆွဲသူများ လုံးဝမမျှော်လင့်ခဲ့ကြပါ။",
+      "scrambledWords": [
+        "how rapidly",
+        "Little",
+        "isolated shocks would converge.",
+        "did planners anticipate"
+      ],
+      "correctOrder": [
+        "Little",
+        "did planners anticipate",
+        "how rapidly",
+        "isolated shocks would converge."
+      ],
+      "feedbackEn": "Crisp, authoritative C1 inversion!",
+      "feedbackMm": "ကျစ်လျစ်ခံ့ညားသော C1 ပြောင်းပြန်ဝါကျ ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u12-l6-s4",
+      "type": "true_false",
+      "titleEn": "Challenge 4: Feedback Loops & Polycrisis",
+      "titleMm": "စိန်ခေါ်မှု ၄ - Feedback Loop နှင့် ဘက်စုံအကျပ်အတည်း",
+      "promptEn": "Decide whether the systems-thinking statement below is True or False.",
+      "promptMm": "အောက်ပါ စနစ်တကျတွေးခေါ်မှုဆိုင်ရာ ဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "statementEn": "In a polycrisis, feedback loops cause disruptions in one sector—such as energy or climate—to amplify vulnerabilities across other sectors like logistics and finance.",
+      "statementMm": "ဘက်စုံအကျပ်အတည်း (polycrisis) တစ်ခုတွင် တုံ့ပြန်လည်ပတ်မှုကွင်းဆက် (feedback loop) များကြောင့် စွမ်းအင် သို့မဟုတ် ရာသီဥတုကဲ့သို့ ကဏ္ဍတစ်ခုမှ ထိခိုက်မှုက ထောက်ပံ့ပို့ဆောင်ရေးနှင့် ဘဏ္ဍာရေးကဲ့သို့ အခြားကဏ္ဍများ၏ အားနည်းချက်များကို ပိုမိုကြီးထွားစေသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! That cross-domain amplification is why interdisciplinary foresight is essential.",
+      "feedbackMm": "မှန်ပါသည်။ နယ်ပယ်ဖြတ်ကျော် ဆင့်ကဲသက်ရောက်မှုကြောင့်ပင် နယ်ပယ်စုံပေါင်းစပ် ကြိုတင်မျှော်မှန်းမှု မရှိမဖြစ် လိုအပ်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u12-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Challenge 5: Capstone Systems Lexicon",
+      "titleMm": "စိန်ခေါ်မှု ၅ - အထွတ်အထိပ် စနစ်ဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each C1 systems-thinking term with its Myanmar equivalent.",
+      "promptMm": "C1 စနစ်တကျတွေးခေါ်မှု ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftEn": "horizon scanning",
+          "rightMm": "အနာဂတ်အန္တရာယ်နှင့် အခွင့်အလမ်းများကို ကြိုတင်စူးစမ်းရှာဖွေခြင်း"
+        },
+        {
+          "id": "b2",
+          "leftEn": "antifragile",
+          "rightMm": "ဖိအားအောက်တွင် သင်ယူပြင်ဆင်ကာ ပိုမိုခိုင်မာလာနိုင်သော"
+        },
+        {
+          "id": "b3",
+          "leftEn": "paradigm",
+          "rightMm": "အခြေခံအတွေးအခေါ်ပုံစံ / စံနမူနာမူဘောင်"
+        },
+        {
+          "id": "b4",
+          "leftEn": "contingency",
+          "rightMm": "အရေးပေါ်အခြေအနေအတွက် ကြိုတင်ပြင်ဆင်ထားသော အရန်အစီအစဉ်"
+        }
+      ],
+      "feedbackEn": "All four capstone terms mastered!",
+      "feedbackMm": "အထွတ်အထိပ် ဝေါဟာရ ၄ လုံးလုံးကို ကျွမ်းကျင်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u12-l6-s6",
+      "type": "mcq",
+      "titleEn": "Challenge 6: Listening Cost-Benefit Detail",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှု ကုန်ကျစရိတ်အသေးစိတ်",
+      "promptEn": "Listen to Daw Htet Htet's risk comparison and identify the cost ratio she cites.",
+      "promptMm": "ဒေါ်ထက်ထက်၏ အန္တရာယ်နှိုင်းယှဉ်ချက်ကို နားထောင်ပြီး သူမကိုးကားသော ကုန်ကျစရိတ်အချိုးကို ရွေးပါ။",
+      "audioText": "One unplanned two-week shutdown usually costs five times more than maintaining disciplined contingency buffers.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "An unplanned two-week shutdown typically costs five times more than maintaining contingency buffers.",
+          "textMm": "မမျှော်လင့်သော နှစ်ပတ်ကြာ လုပ်ငန်းရပ်ဆိုင်းမှုသည် အရေးပေါ်အရန်ငွေထိန်းသိမ်းစရိတ်ထက် ငါးဆပိုကုန်ကျတတ်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Contingency buffers cost five times more than a two-week shutdown.",
+          "textMm": "အရေးပေါ်အရန်ငွေထိန်းသိမ်းစရိတ်သည် နှစ်ပတ်ရပ်ဆိုင်းမှုထက် ငါးဆပိုကုန်ကျသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Stress tests take five years to complete.",
+          "textMm": "စမ်းသပ်စစ်ဆေးမှုများ ပြီးစီးရန် ငါးနှစ်ကြာမြင့်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Regional boards have cut recovery times by five percent.",
+          "textMm": "ဒေသတွင်းဘုတ်အဖွဲ့များက ပြန်လည်နာလန်ထူချိန်ကို ၅ ရာခိုင်နှုန်း လျှော့ချခဲ့သည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! One unplanned two-week shutdown typically costs five times more than maintaining disciplined buffers.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ မမျှော်လင့်သော နှစ်ပတ်ကြာရပ်ဆိုင်းမှုသည် အရေးပေါ်အရန်ငွေထိန်းသိမ်းစရိတ်ထက် ငါးဆပိုကုန်ကျတတ်ကြောင်း သူမက ထောက်ပြခဲ့သည်။"
+    },
+    {
+      "id": "c1-u12-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Challenge 7: Complete the Leadership Principle",
+      "titleMm": "စိန်ခေါ်မှု ၇ - ခေါင်းဆောင်မှုမူဝါဒ ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the two exact words to complete the systems-leadership takeaway.",
+      "promptMm": "စနစ်တကျခေါင်းဆောင်မှု အနှစ်ချုပ်ဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Institutional ",
+        " transforms brittle organizations into ",
+        " systems that adapt under pressure."
+      ],
+      "correctAnswers": [
+        "foresight",
+        "antifragile"
+      ],
+      "hintMm": "'ကြိုတင်မျှော်မှန်းနိုင်စွမ်း' (f...) နှင့် 'ဖိအားအောက်တွင် ပိုမိုခိုင်မာလာနိုင်သော' (a...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Institutional foresight' and 'antifragile systems' capture the heart of Unit 12.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'institutional foresight' နှင့် 'antifragile systems' သည် Unit 12 ၏ အနှစ်သာရကို အပြည့်အဝ ဖော်ပြနိုင်သည်။"
+    },
+    {
+      "id": "c1-u12-l6-s8",
+      "type": "mcq",
+      "titleEn": "Challenge 8: Pronunciation Precision Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အသံထွက်တိကျမှု စစ်ဆေးချက်",
+      "promptEn": "Which pronunciation note is accurate for 'paradigm' and 'contingency'?",
+      "promptMm": "'paradigm' နှင့် 'contingency' တို့အတွက် မှန်ကန်သော အသံထွက်မှတ်ချက်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "'Paradigm' pronounces the 'g' clearly (/ˈpær.ə.dɪɡ.əm/); 'contingency' stresses the 1st syllable.",
+          "textMm": "'Paradigm' တွင် g အသံထွက်ပြီး 'contingency' တွင် ပထမအသံဖိသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "'Paradigm' has a silent 'g' (/ˈpær.ə.daɪm/); 'contingency' stresses the 2nd syllable (con-TIN-gen-cy).",
+          "textMm": "'Paradigm' တွင် 'g' အသံမထွက်ဘဲ 'contingency' တွင် ဒုတိယအသံကို ဖိပြောသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "'Paradigm' stresses the 2nd syllable; 'contingency' stresses the final syllable.",
+          "textMm": "'Paradigm' တွင် ဒုတိယအသံဖိပြီး 'contingency' တွင် နောက်ဆုံးအသံဖိသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Both words stress the 3rd syllable.",
+          "textMm": "စကားလုံးနှစ်လုံးလုံး တတိယအသံကို ဖိပြောသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Silent 'g' in PAR-a-digm (/ˈpær.ə.daɪm/) and 2nd-syllable stress in con-TIN-gen-cy (/kənˈtɪn.dʒən.si/).",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'paradigm' တွင် 'g' အသံမထွက်ဘဲ 'contingency' တွင် ဒုတိယအသံကို ဖိပြောရပါသည်။"
+    },
+    {
+      "id": "c1-u12-l6-s9",
+      "type": "word_order",
+      "titleEn": "Challenge 9: C1 Capstone Final Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ - C1 အထွတ်အထိပ် နောက်ဆုံးပေါင်းစပ်တည်ဆောက်မှု",
+      "promptEn": "Assemble the final capstone sentence to complete CEFR C1!",
+      "promptMm": "CEFR C1 ကို အောင်မြင်စွာ ပြီးဆုံးရန် နောက်ဆုံးအထွတ်အထိပ်ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ကဏ္ဍစုံကြိုတင်မျှော်မှန်းမှုသာ မရှိခဲ့လျှင် ဆင့်ကဲရိုက်ခတ်သော အကျပ်အတည်းများသည် ဒေသတွင်းကြံ့ကြံ့ခံနိုင်စွမ်းကို ဖိစီးလွှမ်းမိုးသွားလိမ့်မည်။",
+      "scrambledWords": [
+        "would overwhelm",
+        "Were it not for",
+        "regional resilience.",
+        "cross-sector foresight,",
+        "cascading shocks"
+      ],
+      "correctOrder": [
+        "Were it not for",
+        "cross-sector foresight,",
+        "cascading shocks",
+        "would overwhelm",
+        "regional resilience."
+      ],
+      "feedbackEn": "CEFR C1 COMPLETE! You have conquered all 12 C1 units and unlocked CEFR C2 Mastery!",
+      "feedbackMm": "CEFR C1 အားလုံး ပြီးမြောက်အောင်မြင်ပါပြီ။ C1 ယူနစ် ၁၂ ခုလုံးကို ကျော်ဖြတ်ပြီး CEFR C2 Mastery အဆင့်သို့ တက်လှမ်းနိုင်ပါပြီ။"
+    }
+  ]
+}

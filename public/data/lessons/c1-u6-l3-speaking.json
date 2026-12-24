@@ -1,0 +1,209 @@
+{
+  "lessonId": "c1-u6-l3",
+  "unitId": "c1-u6",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Defending Ethical Guardrails on a Panel",
+  "titleMm": "ဆွေးနွေးပွဲတွင် ကျင့်ဝတ်စည်းမျဉ်းများကို ခုခံတင်ပြခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u6-l4",
+  "slides": [
+    {
+      "id": "c1-u6-l3-s1",
+      "type": "intro",
+      "titleEn": "Articulating Nuanced Scientific Positions",
+      "titleMm": "သိမ်မွေ့သော သိပ္ပံနှင့် ကျင့်ဝတ်ဆိုင်ရာ ရပ်တည်ချက်များကို ပြောဆိုတင်ပြခြင်း",
+      "scenarioEn": "You are speaking on a regional frontier-tech ethics panel alongside biomedical researchers and hospital directors.",
+      "scenarioMm": "သင်သည် ဇီဝဆေးပညာ သုတေသီများနှင့် ဆေးရုံအုပ်ကြီးများနှင့်အတူ ဒေသတွင်း ခေတ်ရှေ့ပြေးနည်းပညာ ကျင့်ဝတ်ဆွေးနွေးပွဲတစ်ခုတွင် ပါဝင်ပြောဆိုနေပါသည်။",
+      "goalEn": "Deliver balanced, authoritative responses that endorse innovation while holding firm on oversight and consent.",
+      "goalMm": "ဆန်းသစ်တီထွင်မှုကို အားပေးရင်း တစ်ဖက်တွင်လည်း ကြီးကြပ်စစ်ဆေးမှုနှင့် သဘောတူခွင့်ပြုချက်အပေါ် ခိုင်မာစွာ ရပ်တည်ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u6-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Executive Model: Framing Strict Safeguards",
+      "titleMm": "စံပြအသုံးအနှုန်း - တင်းကျပ်သော အကာအကွယ်များကို တင်ပြခြင်း",
+      "targetPhrase": "Approval remains contingent upon independent oversight, lest irreversible clinical harm occur.",
+      "syllables": "Ap-PRO-val re-MAINS con-TIN-gent u-PON in-de-PEN-dent O-ver-sight, lest ir-re-VER-si-ble CLI-ni-cal harm oc-CUR.",
+      "mmPhonetic": "အပ်ပရူးဗယ်လ် ရီမိန်းစ် ကွန်တင်ဂျန့် အပွန်း အင်ဒီပန်ဒန့် အိုဗာဆိုက်၊ လက်စ် အီရီဗာဆီဘယ်လ် ကလီနီကယ်လ် ဟမ်း အော်ကာ။",
+      "meaningMm": "နောက်ပြန်လှည့်၍မရသော ဆေးဘက်ဆိုင်ရာ ထိခိုက်မှုများ မဖြစ်ပေါ်စေရန်အလို့ငှာ ခွင့်ပြုချက်သည် လွတ်လပ်သော ကြီးကြပ်စစ်ဆေးမှုအပေါ်တွင်သာ မူတည်နေပါသည်။",
+      "usageTipMm": "'contingent upon' နှင့် 'lest' ရှေ့တွင် အနည်းငယ် ရပ်တန့် (pause) ပေးခြင်းဖြင့် အသံနေအသံထား ပိုမိုခံ့ညားပြီး နားထောင်သူ စွဲမှတ်စေပါသည်။"
+    },
+    {
+      "id": "c1-u6-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Balanced Concession",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၁ - မျှတသော လိုက်လျောမှု",
+      "promptEn": "Shadow this balanced scientific assessment at 1.05x, stressing 'efficacy' and pausing briefly before 'albeit'.",
+      "promptMm": "'efficacy' ကို အသံဖိပြီး 'albeit' ရှေ့တွင် ခေတ္တရပ်ကာ 1.05x အမြန်နှုန်းဖြင့် လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "The therapy shows promising efficacy, albeit without long-term safety data across diverse populations.",
+      "mmPhonetic": "သီ သယ်ရာပီ ရှိုးစ် ပရောမစ်ဆင်း အက်ဖ်ဖိကစီ၊ အောဘီးအစ် ဝစ်သောက် လောင်းတမ်း ဆေ့ဖ်တီ ဒေတာ အခရော့စ် ဒိုင်ဗာ့စ် ပေါ့ပျူလေးရှင်းစ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u6-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Guarding Against Precedent",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၂ - ရှေ့ပြေးစံနမူနာကို သတိပေးခြင်း",
+      "promptEn": "Shadow this formal policy caution clearly, stressing the first syllable of 'precedent' and 'oversight'.",
+      "promptMm": "'precedent' နှင့် 'oversight' တို့၏ ပထမအသံကို ဖိပြီး ရှင်းလင်းစွာ လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "We must enforce transparent consent today, lest we set a precedent that compromises patient autonomy tomorrow.",
+      "mmPhonetic": "ဝီ မတ်စ် အင်ဖို့စ် ထရန်စပဲရန့် ကွန်ဆန့် တူဒေး၊ လက်စ် ဝီ ဆက် အ ပရက်စိဒန့် သက် ကွန်ပရိုမိုက်ဇစ် ပေးရှန့် အော်တောနမီ တူမောရိုး။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u6-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Responding to Innovation Pressure",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ - ဆန်းသစ်တီထွင်မှု ဖိအားကို တုံ့ပြန်ခြင်း",
+      "partnerName": "Prof. Kyaw Swar",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Don't you think demanding extra oversight will delay life-saving biotech breakthroughs for years?",
+      "partnerLineMm": "အပိုကြီးကြပ်စစ်ဆေးမှုတွေ တောင်းဆိုနေတာက အသက်ကယ်နိုင်မယ့် ဇီဝနည်းပညာ တိုးတက်မှုတွေကို နှစ်ပေါင်းများစွာ နှောင့်နှေးစေမယ်လို့ မထင်ဘူးလား။",
+      "userPromptEn": "Acknowledge the urgency of innovation using 'albeit', then insist that rollout remains contingent upon independent oversight lest irreversible harm occur.",
+      "userPromptMm": "'albeit' ကိုသုံး၍ ဆန်းသစ်တီထွင်မှု၏ အရေးကြီးပုံကို အသိအမှတ်ပြုပြီး၊ နောက်ပြန်လှည့်မရသော ထိခိုက်မှုမဖြစ်စေရန် ('lest') လွတ်လပ်သော ကြီးကြပ်မှုအပေါ် မူတည်ကြောင်း ('contingent upon') တုံ့ပြန်ပြောဆိုပါ။",
+      "expectedKeywords": [
+        "albeit",
+        "contingent",
+        "oversight",
+        "lest",
+        "irreversible"
+      ]
+    },
+    {
+      "id": "c1-u6-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Clarifying AI Triage Consent",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ - AI ရောဂါစိစစ်မှု သဘောတူခွင့်ပြုချက်ကို ရှင်းပြခြင်း",
+      "partnerName": "Dr. May Thu",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "If our hospital adopts autonomous triage tools, how should we explain the risks to patients without causing panic?",
+      "partnerLineMm": "ကျွန်မတို့ဆေးရုံက ကိုယ်ပိုင်ဆုံးဖြတ်စိစစ်တဲ့ AI ကိရိယာတွေကို သုံးမယ်ဆိုရင် လူနာတွေ ထိတ်လန့်မှုမရှိဘဲ အန္တရာယ်တွေကို ဘယ်လိုရှင်းပြသင့်သလဲ။",
+      "userPromptEn": "Recommend plain-language informed consent and emphasize that clinicians retain final sign-off, lest public trust erode.",
+      "userPromptMm": "နားလည်လွယ်သော သဘောတူခွင့်ပြုချက် ('consent') ကို အကြံပြုပြီး ပြည်သူ့ယုံကြည်မှု မပျက်ပြားစေရန် ('lest') ဆရာဝန်များကသာ နောက်ဆုံးအတည်ပြုခွင့် ရှိကြောင်း ပြောဆိုပါ။",
+      "expectedKeywords": [
+        "consent",
+        "autonomous",
+        "clinician",
+        "lest",
+        "trust"
+      ]
+    },
+    {
+      "id": "c1-u6-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Diplomatic Panel Framing",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၁ - သံတမန်ဆန်သော ဆွေးနွေးပွဲအသုံးအနှုန်း",
+      "promptEn": "Which opening best acknowledges a researcher's results while still raising a serious ethical concern?",
+      "promptMm": "သုတေသီတစ်ဦး၏ ရလဒ်ကို အသိအမှတ်ပြုရင်း တစ်ဖက်တွင် လေးနက်သော ကျင့်ဝတ်စိုးရိမ်မှုကိုပါ တင်ပြရန် မည်သည့်အစပျိုးစကားက အသင့်တော်ဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Your study is totally reckless and should be shut down immediately.",
+          "textMm": "ခင်ဗျားတို့သုတေသနက လုံးဝမဆင်မခြင်ဖြစ်နေလို့ ချက်ချင်းပိတ်သင့်တယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "The clinical efficacy is genuinely encouraging, albeit contingent upon far stronger independent oversight.",
+          "textMm": "ဆေးဘက်ဆိုင်ရာ ထိရောက်မှုက တကယ်အားရစရာကောင်းသော်ငြားလည်း ပိုမိုခိုင်မာသော လွတ်လပ်သည့် ကြီးကြပ်စစ်ဆေးမှုအပေါ် မူတည်နေပါသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Maybe the data is okay, I guess, but who really knows?",
+          "textMm": "ဒေတာက ကောင်းချင်ကောင်းမှာပေါ့၊ ဘယ်သူသိနိုင်မလဲ။"
+        },
+        {
+          "id": "d",
+          "textEn": "We should never use any new technology in hospitals.",
+          "textMm": "ဆေးရုံတွေမှာ ဘယ်နည်းပညာအသစ်ကိုမှ မသုံးသင့်ပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! C1 panel register validates genuine scientific progress before anchoring the ethical condition.",
+      "feedbackMm": "အလွန်မှန်ကန်ပါသည်။ C1 အဆင့် ဆွေးနွေးပွဲအသုံးအနှုန်းသည် စစ်မှန်သော သိပ္ပံတိုးတက်မှုကို အရင်အသိအမှတ်ပြုပြီးမှ ကျင့်ဝတ်ဆိုင်ရာ ကန့်သတ်ချက်ကို ခိုင်မာစွာ တင်ပြလေ့ရှိသည်။"
+    },
+    {
+      "id": "c1-u6-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Bioethics Phrases to Meaning",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၂ - ဇီဝကျင့်ဝတ် စကားစုများကို အဓိပ္ပာယ်နှင့် တွဲပါ",
+      "promptEn": "Match each C1 bioethics expression with its accurate Myanmar meaning.",
+      "promptMm": "C1 ဇီဝကျင့်ဝတ် အသုံးအနှုန်းတစ်ခုချင်းစီကို မှန်ကန်သော မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "informed consent",
+          "rightMm": "အချက်အလက်အပြည့်အစုံ သိရှိနားလည်ပြီးမှ ပေးသော သဘောတူခွင့်ပြုချက်"
+        },
+        {
+          "id": "p2",
+          "leftEn": "set a dangerous precedent",
+          "rightMm": "အန္တရာယ်များသော ရှေ့ပြေးစံနမူနာတစ်ခု ချမှတ်မိသည်"
+        },
+        {
+          "id": "p3",
+          "leftEn": "independent oversight",
+          "rightMm": "လွတ်လပ်သော ကြီးကြပ်စစ်ဆေးမှု"
+        },
+        {
+          "id": "p4",
+          "leftEn": "irreversible harm",
+          "rightMm": "နောက်ပြန်လှည့်၍မရသော ထိခိုက်နစ်နာမှု"
+        }
+      ],
+      "feedbackEn": "All four pairs matched accurately!",
+      "feedbackMm": "အတွဲ ၄ တွဲလုံး မှန်ကန်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u6-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Build a Concise Concession",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၃ - တိုတောင်းသော လိုက်လျောမှုဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the segments into a polished C1 panel statement.",
+      "promptMm": "စကားစုများကို သပ်ရပ်သော C1 ဆွေးနွေးပွဲပြောစကားတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကိုယ်ပိုင်ဆုံးဖြတ်စိစစ်ရေး ကိရိယာများသည် တင်းကျပ်သော လူသားကြီးကြပ်မှုအောက်တွင်သာ ဖြစ်သော်ငြားလည်း ဆရာဝန်များအတွက် အချိန်ကုန်သက်သာစေနိုင်သည်။",
+      "scrambledWords": [
+        "albeit",
+        "can save clinicians time,",
+        "under strict human oversight.",
+        "Autonomous triage tools"
+      ],
+      "correctOrder": [
+        "Autonomous triage tools",
+        "can save clinicians time,",
+        "albeit",
+        "under strict human oversight."
+      ],
+      "feedbackEn": "Smooth and authoritative! 'albeit under strict human oversight' is concise and natural for spoken C1 panels.",
+      "feedbackMm": "ချောမွေ့ပြီး ခံ့ညားပါသည်။ 'albeit under strict human oversight' သည် C1 စကားပြောဆွေးနွေးပွဲများအတွက် တိုတောင်းပြီး သဘာဝကျပါသည်။"
+    },
+    {
+      "id": "c1-u6-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Complete",
+      "titleMm": "စကားပြောသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Approval remains contingent upon independent oversight…",
+          "mm": "ခွင့်ပြုချက်သည် လွတ်လပ်သော ကြီးကြပ်စစ်ဆေးမှုအပေါ် မူတည်နေပါသည်..."
+        },
+        {
+          "en": "…lest irreversible clinical harm occur.",
+          "mm": "...နောက်ပြန်လှည့်မရသော ဆေးဘက်ဆိုင်ရာ ထိခိုက်မှု မဖြစ်စေရန်အလို့ငှာ။"
+        },
+        {
+          "en": "…albeit without long-term safety data.",
+          "mm": "...ရေရှည်ဘေးကင်းရေး အချက်အလက် မရှိသေးသော်ငြားလည်း။"
+        },
+        {
+          "en": "…lest we set a precedent that compromises autonomy.",
+          "mm": "...ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်ကို ထိခိုက်စေမည့် ရှေ့ပြေးစံနမူနာ မဖြစ်စေရန်။"
+        }
+      ],
+      "closingNoteEn": "Next, read a long-form science journalism feature on gene editing, algorithmic transparency, and global bioethics.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် မျိုးဗီဇပြုပြင်ခြင်း၊ အယ်လ်ဂိုရီသမ် ပွင့်လင်းမြင်သာမှုနှင့် ကမ္ဘာလုံးဆိုင်ရာ ဇီဝကျင့်ဝတ်များအကြောင်း သိပ္ပံဆောင်းပါးတစ်ပုဒ်ကို ဖတ်ရှုကြပါမည်။"
+    }
+  ]
+}

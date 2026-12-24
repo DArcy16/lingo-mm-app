@@ -1,0 +1,223 @@
+{
+  "lessonId": "c2-u10-l1",
+  "unitId": "c2-u10",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Bioethics, Public Health Governance & Global Equity: Foundation & Core Vocab",
+  "titleMm": "ဇီဝကျင့်ဝတ်၊ ပြည်သူ့ကျန်းမာရေး အုပ်ချုပ်မှုနှင့် ကမ္ဘာလုံးဆိုင်ရာ တန်းတူညီမျှမှု — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u10-l2",
+  "slides": [
+    {
+      "id": "c2-u10-l1-s1",
+      "type": "intro",
+      "titleEn": "Balancing Duty, Consent, and Scarcity",
+      "titleMm": "တာဝန်ဝတ္တရား၊ သဘောတူညီချက်နှင့် အရင်းအမြစ်ရှားပါးမှုကို ချိန်ညှိခြင်း",
+      "scenarioEn": "Public health crises force hard trade-offs between individual freedom, speed, and fairness. C2 bioethics language lets you concede operational realities while holding firm to ethical boundaries.",
+      "scenarioMm": "ပြည်သူ့ကျန်းမာရေး အကျပ်အတည်းများတွင် တစ်ဦးချင်းလွတ်လပ်ခွင့်၊ မြန်ဆန်မှုနှင့် တရားမျှတမှုတို့အကြား ခက်ခဲသော ရွေးချယ်မှုများ ပြုလုပ်ရပါသည်။ C2 ဇီဝကျင့်ဝတ် အသုံးအနှုန်းများဖြင့် လက်တွေ့အကန့်အသတ်များကို အသိအမှတ်ပြုရင်း ကျင့်ဝတ်စံနှုန်းများကို ခိုင်မာစွာ ထိန်းသိမ်းပြောဆိုနိုင်ပါသည်။",
+      "goalEn": "Master 6 bioethics terms and three formal structures: Even granting that, lest, and Not only does... but.",
+      "goalMm": "အဓိက ဇီဝကျင့်ဝတ်ဝေါဟာရ ၆ လုံးနှင့် Even granting that၊ lest၊ Not only does... but သဒ္ဒါပုံစံ ၃ ခုကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        {
+          "en": "autonomy",
+          "mm": "ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်"
+        },
+        {
+          "en": "beneficence",
+          "mm": "အကျိုးပြုလိုမှု"
+        },
+        {
+          "en": "triage",
+          "mm": "ဦးစားပေးခွဲခြားကုသမှုစနစ်"
+        },
+        {
+          "en": "stewardship",
+          "mm": "တာဝန်ယူစီမံထိန်းသိမ်းမှု"
+        }
+      ]
+    },
+    {
+      "id": "c2-u10-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Bioethics Lexicon",
+      "titleMm": "အဓိက ဇီဝကျင့်ဝတ် ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "autonomy",
+          "ipa": "/ɔːˈtɒnəmi/",
+          "mm": "ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်",
+          "partOfSpeech": "noun",
+          "exampleEn": "Respecting patient autonomy requires clinicians to disclose material risks before seeking consent.",
+          "exampleMm": "လူနာ၏ ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်ကို လေးစားခြင်းဆိုသည်မှာ သဘောတူညီချက်မတောင်းခင် အရေးကြီးသော အန္တရာယ်များကို ပွင့်လင်းစွာ ရှင်းပြရခြင်းဖြစ်သည်။"
+        },
+        {
+          "en": "beneficence",
+          "ipa": "/bəˈnefɪsns/",
+          "mm": "အကျိုးပြုလိုမှု / ကောင်းကျိုးဆောင်ရွက်မှု",
+          "partOfSpeech": "noun",
+          "exampleEn": "Beneficence obliges health systems to act actively for patients' well-being, not merely avoid harm.",
+          "exampleMm": "အကျိုးပြုလိုမှုမူက ကျန်းမာရေးစနစ်များကို အန္တရာယ်ရှောင်ရုံသာမက လူနာများ၏ ကောင်းကျိုးအတွက် တက်ကြွစွာ ဆောင်ရွက်ရန် တာဝန်ပေးသည်။"
+        },
+        {
+          "en": "triage",
+          "ipa": "/ˈtriːɑːʒ/",
+          "mm": "ဦးစားပေးခွဲခြားကုသမှုစနစ်",
+          "partOfSpeech": "noun",
+          "exampleEn": "Transparent triage protocols prevent ad hoc favoritism when intensive-care beds run short.",
+          "exampleMm": "အထူးကြပ်မတ်ကုသဆောင် ကုတင်များ မလုံလောက်ချိန်တွင် ပွင့်လင်းမြင်သာသော ဦးစားပေးခွဲခြားမှုစနစ်က မျက်နှာလိုက်မှုများကို ကာကွယ်ပေးသည်။"
+        },
+        {
+          "en": "equity",
+          "ipa": "/ˈekwɪti/",
+          "mm": "တရားမျှတစွာ ခွဲဝေမှု / သာတူညီမျှမှု",
+          "partOfSpeech": "noun",
+          "exampleEn": "Health equity accounts for baseline vulnerability rather than giving every district an identical quota.",
+          "exampleMm": "ကျန်းမာရေးဆိုင်ရာ သာတူညီမျှမှုသည် မြို့နယ်တိုင်းကို အညီအမျှပေးရုံသာမက ထိခိုက်လွယ်မှုအခြေအနေကိုပါ ထည့်သွင်းစဉ်းစားသည်။"
+        },
+        {
+          "en": "stewardship",
+          "ipa": "/ˈstjuːərdʃɪp/",
+          "mm": "တာဝန်ယူစီမံထိန်းသိမ်းမှု",
+          "partOfSpeech": "noun",
+          "exampleEn": "Responsible antimicrobial stewardship preserves life-saving drugs for future generations.",
+          "exampleMm": "တာဝန်ယူမှုရှိသော ပဋိဇီဝဆေးဝါး စီမံထိန်းသိမ်းမှုက အသက်ကယ်ဆေးများကို အနာဂတ်မျိုးဆက်များအတွက် ထိန်းသိမ်းပေးသည်။"
+        },
+        {
+          "en": "consent",
+          "ipa": "/kənˈsent/",
+          "mm": "အသိအမှတ်ပြု သဘောတူညီချက်",
+          "partOfSpeech": "noun",
+          "exampleEn": "Voluntary consent cannot remain valid when participants feel coerced by the threat of losing basic care.",
+          "exampleMm": "အခြေခံကုသမှု ဆုံးရှုံးမည်ကို စိုးရိမ်၍ ဖိအားပေးခံရသလို ခံစားရပါက ဆန္ဒအလျောက် သဘောတူညီချက်သည် တရားဝင်မဖြစ်နိုင်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u10-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Concession, Precaution & Escalation",
+      "titleMm": "လက်ခံအသိအမှတ်ပြုခြင်း၊ ကြိုတင်သတိပေးခြင်းနှင့် အလေးအနက်တိုးမြှင့်ခြင်း",
+      "ruleTitleEn": "High-Register Bioethics Syntax",
+      "ruleTitleMm": "အဆင့်မြင့် ဇီဝကျင့်ဝတ် ဝါကျဖွဲ့စည်းပုံ",
+      "explanationEn": "Use 'Even granting that + clause' to concede a counter-argument fairly before refuting it. Use 'lest + subject + verb (base/should)' to express a formal safeguard against an undesirable outcome. Use 'Not only does/is + subject + ..., but...' to heighten twin policy stakes.",
+      "explanationMm": "တစ်ဖက်လူ၏ အချက်ကို မျှတစွာ လက်ခံပြပြီးမှ ဆက်လက်ချေပရန် 'Even granting that + ဝါကျ'၊ မလိုလားအပ်သော ရလဒ်ကို ကြိုတင်ကာကွယ်ရန် 'lest + ကတ္တား + ကြိယာအရင်း' နှင့် အရေးကြီးအချက်နှစ်ခုကို အလေးထားတိုးမြှင့်ပြရန် 'Not only does/is + ကတ္တား + ..., but...' တို့ကို သုံးပါ။",
+      "formula": "Even granting that [X], we must [Y] lest [Z]. Not only does [A], but [B].",
+      "examples": [
+        {
+          "en": "Even granting that trials must move quickly, agencies must publish safety data lest public trust collapse.",
+          "mm": "စမ်းသပ်မှုများ မြန်ဆန်ရန်လိုသည်ကို လက်ခံသော်လည်း အများပြည်သူယုံကြည်မှု ပြိုလဲမသွားစေရန် ဘေးကင်းရေးအချက်အလက်များကို ထုတ်ပြန်ရမည်။"
+        },
+        {
+          "en": "Protocols require plain-language consent lest vulnerable patients misunderstand the risks.",
+          "mm": "ထိခိုက်လွယ်သော လူနာများ အန္တရာယ်များကို နားလည်မှုမလွဲစေရန် ရိုးရှင်းသောစကားလုံးဖြင့် သဘောတူညီချက်ယူရမည်ဟု သတ်မှတ်ထားသည်။"
+        },
+        {
+          "en": "Not only does inequitable access prolong pandemics, but it also breeds preventable viral variants.",
+          "mm": "မမျှတသော ဆေးဝါးရရှိမှုသည် ကပ်ရောဂါကို ရှည်ကြာစေရုံသာမက ကာကွယ်နိုင်သည့် ဗိုင်းရပ်စ်မျိုးကွဲများကိုပါ ဖြစ်ပေါ်စေသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u10-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Exact Bioethics Term",
+      "titleMm": "အသင့်တော်ဆုံး ဇီဝကျင့်ဝတ်ဝေါဟာရကို ရွေးပါ",
+      "promptEn": "Which term describes the ethical obligation to preserve shared medical resources—such as effective antibiotics—for future use?",
+      "promptMm": "ထိရောက်သော ပဋိဇီဝဆေးဝါးများကဲ့သို့ မျှဝေသုံးစွဲရသည့် ဆေးဘက်ဆိုင်ရာ အရင်းအမြစ်များကို အနာဂတ်အတွက် တာဝန်ယူထိန်းသိမ်းရသည့် ကျင့်ဝတ်တာဝန်ကို မည်သို့ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "stewardship"
+        },
+        {
+          "id": "b",
+          "text": "triage"
+        },
+        {
+          "id": "c",
+          "text": "autonomy"
+        },
+        {
+          "id": "d",
+          "text": "consent"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Stewardship emphasizes responsible management of finite shared goods across time.",
+      "feedbackMm": "မှန်ပါတယ်။ Stewardship သည် အကန့်အသတ်ရှိသော အရင်းအမြစ်များကို အနာဂတ်မျိုးဆက်အတွက် တာဝန်ယူစီမံထိန်းသိမ်းခြင်းကို ဆိုလိုပါသည်။",
+      "srsSeed": true
+    },
+    {
+      "id": "c2-u10-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Formal Concession & Precaution",
+      "titleMm": "လက်ခံအသိအမှတ်ပြုခြင်းနှင့် ကြိုတင်သတိပေးစကားစု ဖြည့်ပါ",
+      "promptEn": "Complete the sentence using the exact formal connectors.",
+      "promptMm": "ဝါကျကို မှန်ကန်သော တရားဝင်ချိတ်ဆက်စကားလုံးများဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " emergency stocks are limited, guidelines must stay transparent ",
+        " citizens suspect hidden favoritism."
+      ],
+      "correctAnswers": [
+        "Even granting that",
+        "lest"
+      ],
+      "hintMm": "ပထမကွက်လပ်တွင် 'Even granting that' နှင့် ဒုတိယကွက်လပ်တွင် မလိုလားအပ်သောအကျိုးဆက်ကို တားဆီးပြသည့် 'lest' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Spot on. Notice how 'lest' takes the simple subjunctive or present form 'suspect' without 'not'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'lest' သည် အနုတ်အဓိပ္ပာယ်ပါပြီးသားဖြစ်သောကြောင့် နောက်တွင် 'not' ထပ်ထည့်ရန် မလိုပါ။"
+    },
+    {
+      "id": "c2-u10-l1-s6",
+      "type": "word_order",
+      "titleEn": "Inverted Escalation",
+      "titleMm": "အလေးအနက်တိုးမြှင့်ဝါကျ ပြန်စီပါ",
+      "promptEn": "Arrange the words into a formal inverted sentence.",
+      "promptMm": "တရားဝင် အလေးအနက်တိုးမြှင့်ဝါကျ ဖြစ်လာစေရန် စကားစုများကို စီပါ။",
+      "meaningMm": "မမျှတသော ကာကွယ်ဆေးခွဲဝေမှုသည် ကျန်းမာရေးအကျပ်အတည်းကို ရှည်ကြာစေရုံသာမက ကမ္ဘာလုံးဆိုင်ရာ ယုံကြည်မှုကိုပါ ထိခိုက်စေသည်။",
+      "scrambledWords": [
+        "erodes global trust.",
+        "does unequal access",
+        "Not only",
+        "but it also",
+        "prolong crises,"
+      ],
+      "correctOrder": [
+        "Not only",
+        "does unequal access",
+        "prolong crises,",
+        "but it also",
+        "erodes global trust."
+      ],
+      "feedbackEn": "Sharp inversion: auxiliary 'does' moves right after 'Not only'.",
+      "feedbackMm": "'Not only' နောက်တွင် 'does' ကို ကပ်ထားသည့် အလွန်ကောင်းမွန်သော ဝါကျဖွဲ့စည်းပုံ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l1-s7",
+      "type": "recap",
+      "titleEn": "Unit 10 Foundation Cheat Sheet",
+      "titleMm": "အခန်း ၁၀ အခြေခံ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Even granting that + [clause]",
+          "mm": "အခြေအနေတစ်ခုကို အသိအမှတ်ပြုလက်ခံသော်လည်း"
+        },
+        {
+          "en": "lest + [S] + [V1]",
+          "mm": "မလိုလားအပ်သောအရာ မဖြစ်စေရန် (not မထည့်ရ)"
+        },
+        {
+          "en": "Not only does [S] [V1], but...",
+          "mm": "...ရုံသာမက ...ကိုပါ (အလေးအနက်တိုးမြှင့်ပုံစံ)"
+        },
+        {
+          "en": "triage / stewardship",
+          "mm": "ဦးစားပေးခွဲခြားကုသမှု / တာဝန်ယူစီမံထိန်းသိမ်းမှု"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-speaker global health roundtable at natural rapid pace (1.1x).",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် ကမ္ဘာလုံးဆိုင်ရာ ကျန်းမာရေးဆိုင်ရာ ဆွေးနွေးပွဲကို 1.1x အမြန်နှုန်းဖြင့် နားထောင်ရပါမည်။"
+    }
+  ]
+}

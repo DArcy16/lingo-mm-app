@@ -1,0 +1,167 @@
+{
+  "lessonId": "c2-u8-l5",
+  "unitId": "c2-u8",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Economic Strategy, Institutions & Long-Run Growth: Sentence Writing",
+  "titleMm": "စီးပွားရေးမဟာဗျူဟာ၊ အဖွဲ့အစည်းများနှင့် ရေရှည်ဖွံ့ဖြိုးတိုးတက်မှု — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u8-l6",
+  "slides": [
+    {
+      "id": "c2-u8-l5-s1",
+      "type": "intro",
+      "titleEn": "Drafting a C2 Economic Strategy Memorandum",
+      "titleMm": "C2 အဆင့် စီးပွားရေးမဟာဗျူဟာ မူဝါဒမှတ်တမ်း ရေးသားခြင်း",
+      "scenarioEn": "A regional development ministry is weighing whether to spend its remaining fiscal headroom on broad tax holidays or on grid/port bottlenecks and transparent licensing reform. Write a 60+ word C2 policy memo recommending the stronger path.",
+      "scenarioMm": "ဒေသဆိုင်ရာ ဖွံ့ဖြိုးရေးဝန်ကြီးဌာနတစ်ခုက ကျန်ရှိသောဘဏ္ဍာရေးအခန်းအနားကို အခွန်ကင်းလွတ်ခွင့်များအတွက် သုံးမလား၊ လျှပ်စစ်နှင့်ဆိပ်ကမ်း အဟန့်အတားပြုပြင်ရေးနှင့် ပွင့်လင်းသောလိုင်စင်စနစ်အတွက် သုံးမလား ချိန်ဆနေသည်။ စကားလုံး ၆၀ ကျော်ပါ C2 အကြံပြုမှတ်တမ်း ရေးသားပါ။",
+      "goalEn": "Compose a 60+ word memo combining 'In light of', 'At the risk of', and 'No amount of'.",
+      "goalMm": "'In light of'၊ 'At the risk of' နှင့် 'No amount of' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါ မူဝါဒမှတ်တမ်း ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "c2-u8-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C2 Economic Policy Blueprint",
+      "titleMm": "C2 စီးပွားရေးမူဝါဒမှတ်တမ်း ၃ ဆင့်ပုံစံ",
+      "patternTitleEn": "Ground Context (In light of…) → Flag Limit (No amount of…) → Recommend Candidly (At the risk of…)",
+      "patternTitleMm": "အခြေအနေတင်ပြ (In light of…) → အကန့်အသတ်ထောက်ပြ (No amount of…) → ပွင့်လင်းအကြံပြု (At the risk of…)",
+      "burmeseOrderBlocks": [
+        "၁။ နာတာရှည် အဟန့်အတားများအရ ဘဏ္ဍာရေးအခန်းအနားကို ထိရောက်စွာ သုံးသင့်ကြောင်း ဖော်ပြခြင်း (In light of)",
+        "၂။ မည်သည့်ရေတိုအခွန်လျှော့ပေါ့မှုကမျှ ယုံကြည်စိတ်ချရသော အဖွဲ့အစည်းများကို အစားမထိုးနိုင်ကြောင်း ထောက်ပြခြင်း (No amount of)",
+        "၃။ ပွင့်လင်းသော်လည်း အဓိကပြုပြင်ပြောင်းလဲမှုသည် ရေရှည်ဖွံ့ဖြိုးမှုအတွက် မရှိမဖြစ်လိုအပ်ကြောင်း ပိတ်သိမ်းခြင်း (At the risk of)"
+      ],
+      "englishOrderBlocks": [
+        "1. In light of [bottlenecks/trends], scarce fiscal headroom should prioritize [structural reform].",
+        "2. No amount of [tax holidays/subsidies] can substitute for [credibility / contract enforcement].",
+        "3. At the risk of [challenging convention], [endogenous drivers] deliver durable prosperity."
+      ],
+      "noteMm": "မူဝါဒအကြံပြုစာတွင် အဟန့်အတားအချက်အလက်ကို ဦးစွာဖော်ပြပြီးမှ ရေတိုအဖြေ၏ အကန့်အသတ်ကို ထောက်ပြ၍ ရေရှည်ပြုပြင်ပြောင်းလဲရေးကို အကြံပြုခြင်းက ပိုမိုယုံကြည်စိတ်ချရစေသည်။"
+    },
+    {
+      "id": "c2-u8-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Grounding Fiscal Trade-Offs",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — ဘဏ္ဍာရေးအပေးအယူကို ချိတ်ဆက်ခြင်း",
+      "promptEn": "Assemble Move 1 to ground your fiscal recommendation.",
+      "promptMm": "ဘဏ္ဍာရေးအကြံပြုချက်ကို အခြေခံအချက်အလက်ဖြင့် စတင်တည်ဆောက်ပါ။",
+      "meaningMm": "နာတာရှည် ဆိပ်ကမ်းနှင့် လျှပ်စစ်အဟန့်အတားများအရ ကျန်ရှိသောဘဏ္ဍာရေးအခန်းအနားကို အခြေခံအဆောက်အဦပြုပြင်ရေးအတွက် ဦးစားပေးသင့်သည်။",
+      "scrambledWords": [
+        "should target infrastructure.",
+        "fiscal headroom",
+        "chronic power bottlenecks,",
+        "In light of"
+      ],
+      "correctOrder": [
+        "In light of",
+        "chronic power bottlenecks,",
+        "fiscal headroom",
+        "should target infrastructure."
+      ],
+      "feedbackEn": "Crisp executive opening anchored in structural reality.",
+      "feedbackMm": "ဖွဲ့စည်းပုံဆိုင်ရာ လက်တွေ့အခြေအနေအပေါ် အခြေခံထားသော တိကျသည့် စတင်ပုံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Exposing the Subsidy Limit",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — ထောက်ပံ့ကြေးအကန့်အသတ် ထောက်ပြခြင်း",
+      "promptEn": "Select the exact words to construct the 'No amount of' boundary.",
+      "promptMm": "'No amount of' အကန့်အသတ်ဝါကျဖြစ်အောင် စကားလုံးများ ရွေးချယ်ဖြည့်သွင်းပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "No ",
+        " of tax holidays can compensate for weak ",
+        " or distorted capital ",
+        "."
+      ],
+      "correctAnswers": [
+        "amount",
+        "credibility",
+        "allocation"
+      ],
+      "wordBank": [
+        "amount",
+        "credibility",
+        "allocation",
+        "number",
+        "rumor"
+      ],
+      "hintMm": "အရိပ်အမြွက် — No amount of / ယုံကြည်စိတ်ချမှု / ခွဲဝေချထားခြင်း",
+      "feedbackEn": "Exact—sharp diagnostic framing.",
+      "feedbackMm": "တိကျမှန်ကန်ပြီး ထက်မြက်သော သုံးသပ်ချက်ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Candid Policy Close",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — ပွင့်လင်းသော မူဝါဒပိတ်သိမ်းချက်",
+      "promptEn": "Type the missing words to complete the closing recommendation.",
+      "promptMm": "နိဂုံးချုပ်အကြံပြုဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "At the ",
+        " of sounding unfashionable, curbing ",
+        " unlocks lasting ",
+        " growth."
+      ],
+      "correctAnswers": [
+        "risk",
+        "rent-seeking",
+        "endogenous"
+      ],
+      "hintMm": "အရိပ်အမြွက် — At the risk of / အခွင့်ထူးအမြတ်ရှာမှု (rent-seeking) / အတွင်းအင်အားအခြေပြု",
+      "feedbackEn": "Authoritative close aligning institutional discipline with long-run prosperity.",
+      "feedbackMm": "အဖွဲ့အစည်းစည်းကမ်းနှင့် ရေရှည်ဖွံ့ဖြိုးမှုကို ချိတ်ဆက်ပေးသော ဩဇာရှိသည့် ပိတ်သိမ်းဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l5-s6",
+      "type": "short_answer",
+      "titleEn": "C2 Free-Write: Economic Policy Memo (60+ Words)",
+      "titleMm": "C2 ကိုယ်တိုင်ရေးသားခြင်း — စီးပွားရေးမူဝါဒမှတ်တမ်း (စကားလုံး ၆၀ နှင့်အထက်)",
+      "promptEn": "Write a 60+ word policy memo advising a ministry to allocate fiscal headroom toward grid/port bottlenecks and licensing reform rather than blanket tax holidays. Include (1) 'In light of', (2) 'No amount of', and (3) 'At the risk of'.",
+      "promptMm": "ဘဏ္ဍာရေးအခန်းအနားကို အခွန်ကင်းလွတ်ခွင့်များအစား လျှပ်စစ်/ဆိပ်ကမ်းအဟန့်အတား ပြုပြင်ရေးနှင့် ပွင့်လင်းသောလိုင်စင်စနစ်အတွက် သုံးစွဲရန် အကြံပြုသည့် စကားလုံး ၆၀ ကျော်ပါ မူဝါဒမှတ်တမ်း ရေးသားပါ။ (၁) 'In light of'၊ (၂) 'No amount of' နှင့် (၃) 'At the risk of' တို့ ပါဝင်ရမည်။",
+      "minWords": 60,
+      "placeholderEn": "In light of persistent power and port bottlenecks, the ministry should direct its remaining fiscal headroom...",
+      "requiredKeywords": [
+        "in light of",
+        "no amount of",
+        "at the risk of",
+        "credibility",
+        "allocation"
+      ],
+      "selfCheckItems": [
+        "Opened with 'In light of…' linking fiscal headroom to structural bottlenecks",
+        "Used 'No amount of…' to expose the limits of blanket tax holidays",
+        "Addressed perverse incentives, externalities, or rent-seeking",
+        "Closed candidly with 'At the risk of…' recommending endogenous growth drivers",
+        "Reached at least 60 words in crisp, executive C2 prose"
+      ],
+      "modelAnswerEn": "In light of persistent power and port bottlenecks, the ministry should direct its remaining fiscal headroom toward reliable infrastructure and transparent licensing rather than blanket tax holidays. No amount of short-term fiscal giveaways can substitute for institutional credibility, fair contract enforcement, and efficient capital allocation. Moreover, pricing environmental externalities honestly prevents perverse incentives that quietly erode long-run productivity. At the risk of sounding unfashionable, curbing rent-seeking builds endogenous resilience far more reliably than headline subsidies.",
+      "modelAnswerMm": "ဆက်လက်ဖြစ်ပွားနေသော လျှပ်စစ်ဓာတ်အားနှင့် ဆိပ်ကမ်းအဟန့်အတားများအရ ဝန်ကြီးဌာနသည် ကျန်ရှိသော ဘဏ္ဍာရေးအခန်းအနားကို အခွန်ကင်းလွတ်ခွင့်များအစား ယုံကြည်စိတ်ချရသော အခြေခံအဆောက်အဦနှင့် ပွင့်လင်းမြင်သာသော လိုင်စင်စနစ်အတွက် သုံးစွဲသင့်သည်။ မည်သည့်ရေတိုဘဏ္ဍာရေးလျှော့ပေါ့မှု ပမာဏကမျှ အဖွဲ့အစည်းယုံကြည်စိတ်ချမှု၊ တရားမျှတသော စာချုပ်ဥပဒေစိုးမိုးမှုနှင့် ထိရောက်သော အရင်းအနှီးခွဲဝေမှုကို အစားမထိုးနိုင်ပါ။ ထို့အပြင် သဘာဝပတ်ဝန်းကျင် ပြင်ပဆိုးကျိုးများကို ရိုးသားစွာ တန်ဖိုးသတ်မှတ်ခြင်းက ရေရှည်ထုတ်လုပ်နိုင်စွမ်းကို တိုက်စားစေသော လွဲမှားသည့်မက်လုံးများကို တားဆီးပေးသည်။ ခေတ်မစားသလိုဖြစ်နိုင်သော်လည်း rent-seeking ကို ထိန်းချုပ်ခြင်းသည် အပေါ်ယံထောက်ပံ့ကြေးများထက် စနစ်အတွင်းပိုင်း ကြံ့ကြံ့ခံနိုင်စွမ်းကို ပိုမိုယုံကြည်စိတ်ချရစွာ တည်ဆောက်ပေးနိုင်သည်။",
+      "feedbackEn": "Executive-grade C2 economic writing—lucid, decisive, and grounded in institutional realism.",
+      "feedbackMm": "အမှုဆောင်အဆင့် C2 စီးပွားရေးအရေးအသားဖြစ်သည် — ရှင်းလင်းပြတ်သားပြီး လက်တွေ့ကျပါသည်။"
+    },
+    {
+      "id": "c2-u8-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: In light of chronic bottlenecks…",
+          "mm": "အဟန့်အတားအချက်အလက်နှင့် မူဝါဒကို ချိတ်ဆက်ခြင်း"
+        },
+        {
+          "en": "Move 2: No amount of tax holidays can…",
+          "mm": "ရေတိုအဖြေ၏ အကန့်အသတ်ကို ပြတ်သားစွာ ဖော်ပြခြင်း"
+        },
+        {
+          "en": "Move 3: At the risk of…, curbing rent-seeking…",
+          "mm": "ရေရှည်ပြုပြင်ပြောင်းလဲမှုကို ပွင့်လင်းစွာ အကြံပြုခြင်း"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C2 Unit 8 Boss Quiz (80% pass threshold)!",
+      "closingNoteMm": "C2 Unit 8 အခန်းဆုံး စစ်ဆေးမှု (အောင်မှတ် ၈၀%) အတွက် အသင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "lessonId": "c1-u11-l1",
+  "unitId": "c1-u11",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Verification Lexicon & Evidential Precision",
+  "titleMm": "သတင်းစိစစ်ရေး ဝေါဟာရများနှင့် သက်သေအခြေခံ တိကျသော ဝါကျတည်ဆောက်ပုံ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u11-l2",
+  "slides": [
+    {
+      "id": "c1-u11-l1-s1",
+      "type": "intro",
+      "titleEn": "Separating Signal from Viral Noise",
+      "titleMm": "ပျံ့နှံ့နေသော သတင်းမှားများကြားမှ အမှန်တရားကို ခွဲခြားစိစစ်ခြင်း",
+      "scenarioEn": "You are part of an editorial verification team investigating viral synthetic clips, coordinated rumors, and source credibility.",
+      "scenarioMm": "သင်သည် အွန်လိုင်းပေါ်တွင် လျင်မြန်စွာပျံ့နှံ့နေသော လုပ်ကြံဖန်တီးထားသည့် အသံ/ဗီဒီယိုဖိုင်များ၊ စုပေါင်းဖြန့်ဝေသော ကောလာဟလများနှင့် သတင်းအရင်းအမြစ် ယုံကြည်စိတ်ချရမှုကို စိစစ်နေသည့် အယ်ဒီတာအဖွဲ့တွင် ပါဝင်ဆောင်ရွက်နေပါသည်။",
+      "goalEn": "Master 6 media-literacy terms and report viral claims with critical distance using 'No sooner had… than…', 'be purported to…', and 'Contrary to…'.",
+      "goalMm": "မီဒီယာသတိရှိမှု ဝေါဟာရ ၆ လုံးကို ကျွမ်းကျင်စွာ အသုံးပြုပြီး 'No sooner had… than…'၊ 'be purported to…' နှင့် 'Contrary to…' တို့ဖြင့် သတင်းစိစစ်ချက်များကို တိကျစွာ ရေးသားပြောဆိုနိုင်ရန်။",
+      "previewWords": [
+        "disinformation",
+        "corroborate",
+        "fabricate",
+        "amplify",
+        "echo chamber",
+        "credibility"
+      ]
+    },
+    {
+      "id": "c1-u11-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Media Literacy & Verification Vocabulary",
+      "titleMm": "အဓိက မီဒီယာသတိရှိမှုနှင့် သတင်းစိစစ်ရေး ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "disinformation",
+          "ipa": "/ˌdɪs.ɪn.fəˈmeɪ.ʃən/",
+          "mm": "ရည်ရွယ်ချက်ရှိရှိ လှည့်ဖြားရန် ဖန်တီးဖြန့်ဝေသော သတင်းမှား",
+          "exampleEn": "Unlike accidental mistakes, disinformation is deliberately engineered to deceive audiences.",
+          "exampleMm": "မတော်တဆမှားယွင်းမှုများနှင့်မတူဘဲ disinformation သည် ပရိသတ်ကို လှည့်ဖြားရန် ရည်ရွယ်ချက်ရှိရှိ ဖန်တီးထားသော သတင်းမှားဖြစ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "corroborate",
+          "ipa": "/kəˈrɒb.ə.reɪt/",
+          "mm": "အခြားသီးခြားသက်သေအထောက်အထားဖြင့် ထပ်မံအတည်ပြုသည်",
+          "exampleEn": "Editors refused to publish the leaked memo until two independent sources could corroborate it.",
+          "exampleMm": "သီးခြားလွတ်လပ်သော သတင်းအရင်းအမြစ်နှစ်ခုက ထပ်မံအတည်ပြုမပေးနိုင်မချင်း အယ်ဒီတာများက ပေါက်ကြားလာသောစာကို ထုတ်ဝေရန် ငြင်းဆိုခဲ့ကြသည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "fabricate",
+          "ipa": "/ˈfæb.rɪ.keɪt/",
+          "mm": "မဟုတ်မမှန် လုပ်ကြံဖန်တီးသည်",
+          "exampleEn": "Forensic audio checks revealed that the viral clip had been fabricated using voice-cloning software.",
+          "exampleMm": "အသံပိုင်းဆိုင်ရာ စစ်ဆေးမှုများအရ ပျံ့နှံ့နေသောအသံဖိုင်သည် အသံတုပဆော့ဖ်ဝဲဖြင့် လုပ်ကြံဖန်တီးထားခြင်းဖြစ်ကြောင်း ပေါ်ပေါက်ခဲ့သည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "amplify",
+          "ipa": "/ˈæm.plɪ.faɪ/",
+          "mm": "ပိုမိုကျယ်ပြန့်အောင် ချဲ့ထွင်ဖြန့်ဝေသည်",
+          "exampleEn": "Engagement algorithms often amplify outrage far faster than nuanced corrections.",
+          "exampleMm": "လူမှုကွန်ရက် အယ်လ်ဂိုရီသမ်များသည် သိမ်မွေ့သော အမှန်ပြင်ဆင်ချက်များထက် ဒေါသထွက်စေသော ပို့စ်များကို ပိုမိုလျင်မြန်စွာ ချဲ့ထွင်ဖြန့်ဝေလေ့ရှိသည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "echo chamber",
+          "ipa": "/ˈek.əʊ ˌtʃeɪm.bər/",
+          "mm": "မိမိယုံကြည်ချက်နှင့်တူသော အမြင်များသာ ထပ်တလဲလဲ ပဲ့တင်ထပ်နေသည့် အသိုင်းအဝိုင်း",
+          "exampleEn": "Closed messaging groups can turn into echo chambers where unverified rumors go unchallenged.",
+          "exampleMm": "အလုံပိတ်စာတိုပို့အဖွဲ့များသည် အတည်မပြုရသေးသော ကောလာဟလများကို မည်သူမျှမစစ်ဆေးဘဲ လက်ခံကြသည့် echo chamber များအဖြစ် ပြောင်းလဲသွားနိုင်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "credibility",
+          "ipa": "/ˌkred.əˈbɪl.ə.ti/",
+          "mm": "ယုံကြည်စိတ်ချရမှု",
+          "exampleEn": "A single unverified headline can cost a newsroom years of hard-earned credibility.",
+          "exampleMm": "အတည်မပြုရသေးသော သတင်းခေါင်းစဉ်တစ်ခုတည်းကြောင့် သတင်းဌာနတစ်ခုသည် နှစ်ပေါင်းများစွာ တည်ဆောက်ခဲ့ရသော ယုံကြည်စိတ်ချရမှုကို ဆုံးရှုံးသွားနိုင်သည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c1-u11-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Rapid Sequence Inversion, Evidential Distance & Refutation",
+      "titleMm": "လျင်မြန်သောဖြစ်စဉ် ပြောင်းပြန်ဝါကျ၊ သက်သေအခြေခံအသုံးနှင့် ချေပချက်တည်ဆောက်ပုံ",
+      "ruleTitleEn": "No sooner had + S + V3 + than… | be purported to (have V3) | Contrary to + N, …",
+      "ruleTitleMm": "No sooner had… than… (...ပြီးလျှင်ပြီးချင်း) | be purported to (...ဟု ဆိုထားသော်လည်း) | Contrary to (...နှင့် ဆန့်ကျင်ဘက်အားဖြင့်)",
+      "explanationEn": "Use 'No sooner had + S + V3 + than + past simple' to emphasize how instantaneously viral rumors spread (never pair 'No sooner' with 'when'—always 'than'). Use 'be purported to + V1 / have V3' to report unverified claims with journalistic skepticism. Use 'Contrary to + noun' to refute widespread myths cleanly.",
+      "explanationMm": "သတင်းမှားများ မည်မျှလျင်မြန်စွာ ပျံ့နှံ့ကြောင်း အလေးပေးရန် 'No sooner had + S + V3 + than + V2' ('...ပြီးလျှင်ပြီးချင်း') ကို သုံးသည် ('No sooner' နှင့် 'than' ကိုသာ တွဲရမည်၊ 'when' မတွဲရ)။ အတည်မပြုရသေးသော ပြောဆိုချက်ကို သတင်းစာပညာအရ သံသယအကွာအဝေးထား၍ ဖော်ပြရန် 'be purported to + V1 / have V3' ကို သုံးပြီး၊ အထင်မှားမှုကို ချေပရန် 'Contrary to + နာမ်' ကို သုံးသည်။",
+      "formula": "No sooner had [S] [V3] than [S] [V2]  |  be purported to [V1 / have V3]  |  Contrary to [Noun], …",
+      "examples": [
+        {
+          "en": "No sooner had the fabricated clip surfaced than coordinated accounts amplified it.",
+          "mm": "လုပ်ကြံဖန်တီးထားသော ဗီဒီယိုဖိုင် ထွက်ပေါ်လာပြီးလျှင်ပြီးချင်း စုပေါင်းထိန်းချုပ်ထားသော အကောင့်များက ချက်ချင်းချဲ့ထွင်ဖြန့်ဝေခဲ့ကြသည်။"
+        },
+        {
+          "en": "The screenshot was purported to have been leaked by a health official, yet no evidence corroborated it.",
+          "mm": "ထိုစခရင်ရှော့သည် ကျန်းမာရေးအရာရှိတစ်ဦးထံမှ ပေါက်ကြားလာသည်ဟု ဆိုထားသော်လည်း မည်သည့်သက်သေကမျှ ထပ်မံအတည်မပြုနိုင်ခဲ့ပါ။"
+        },
+        {
+          "en": "Contrary to popular assumption, simple 'False' tags rarely persuade audiences inside echo chambers.",
+          "mm": "လူအများထင်မြင်ယူဆချက်နှင့် ဆန့်ကျင်ဘက်အားဖြင့် ရိုးရှင်းသော 'သတင်းမှား' တံဆိပ်ကပ်ရုံဖြင့် echo chamber အတွင်းရှိ ပရိသတ်များကို ဆွဲဆောင်နိုင်ခဲပါသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u11-l1-s4",
+      "type": "mcq",
+      "titleEn": "Check 1: Accurate 'No Sooner … Than' Inversion",
+      "titleMm": "စစ်ဆေးချက် ၁ - မှန်ကန်သော 'No Sooner … Than' ပြောင်းပြန်ဝါကျ",
+      "promptEn": "Which sentence applies 'No sooner… than…' with accurate C1 inversion and pairing?",
+      "promptMm": "'No sooner… than…' ကို သဒ္ဒါမှန်ကန်စွာ ပြောင်းပြန်စီ၍ တွဲဖက်အသုံးပြုထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "No sooner had the rumor appeared when automated bots shared it.",
+          "textMm": "No sooner နှင့် when ကို မှားတွဲထားသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "No sooner the rumor had appeared than automated bots shared it.",
+          "textMm": "had နှင့် the rumor နေရာမပြောင်းထားပါ"
+        },
+        {
+          "id": "c",
+          "textEn": "No sooner had the rumor appeared than automated bots amplified it.",
+          "textMm": "ကောလာဟလ ထွက်ပေါ်လာပြီးလျှင်ပြီးချင်း အလိုအလျောက်ဘော့တ်များက ချက်ချင်းချဲ့ထွင်ဖြန့်ဝေခဲ့ကြသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "No sooner did the rumor appeared than automated bots shared it.",
+          "textMm": "did နောက်တွင် appeared (V2) မသုံးရ"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Spot on! 'No sooner' triggers inversion ('had the rumor appeared') and always pairs with 'than', never 'when'.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'No sooner' သည် ပြောင်းပြန်ဝါကျ ('had the rumor appeared') ကို ဖြစ်စေပြီး 'when' မဟုတ်ဘဲ 'than' နှင့်သာ အမြဲတွဲဖက်ရပါသည်။",
+      "srsSeed": {
+        "en": "corroborate",
+        "mm": "အခြားသီးခြားသက်သေအထောက်အထားဖြင့် ထပ်မံအတည်ပြုသည်",
+        "exampleEn": "Editors waited until two independent sources could corroborate the leaked memo."
+      }
+    },
+    {
+      "id": "c1-u11-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Check 2: Type the Evidential Distance & Refutation Linkers",
+      "titleMm": "စစ်ဆေးချက် ၂ - သက်သေအခြေခံနှင့် ချေပချက် စကားလုံးများ ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two exact words to complete this C1 fact-checking note.",
+      "promptMm": "C1 သတင်းစိစစ်ချက်မှတ်စု ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " to viral posts, the clip ",
+        " to show an official briefing was actually fabricated."
+      ],
+      "correctAnswers": [
+        "Contrary",
+        "purported"
+      ],
+      "hintMm": "ပထမကွက်လပ် '...နှင့် ဆန့်ကျင်ဘက်အားဖြင့်' (C... စာလုံးကြီးဖြင့်) နှင့် ဒုတိယကွက်လပ် '...ဟု ဆိုထားသော' (p... past participle) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp verification prose! 'Contrary to…' refutes the rumor, while 'purported to show' signals clear journalistic distance.",
+      "feedbackMm": "သတင်းစိစစ်ရေး အရေးအသား အလွန်တိကျပါသည်။ 'Contrary to...' ဖြင့် ကောလာဟလကို ချေပပြီး 'purported to show' ဖြင့် သတင်းစာပညာဆိုင်ရာ အကွာအဝေးကို ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u11-l1-s6",
+      "type": "word_order",
+      "titleEn": "Check 3: Assemble a Rapid-Spread Inversion",
+      "titleMm": "စစ်ဆေးချက် ၃ - လျင်မြန်သောပျံ့နှံ့မှု ပြောင်းပြန်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a crisp C1 newsroom sentence.",
+      "promptMm": "စကားစုများကို ကျစ်လျစ်သော C1 သတင်းခန်းဝါကျတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့အဖွဲ့က မက်တာဒေတာကို စစ်ဆေးပြီးလျှင်ပြီးချင်း အသံဖိုင်သည် လုပ်ကြံဖန်တီးထားခြင်းဖြစ်ကြောင်း တွေ့ရှိခဲ့သည်။",
+      "scrambledWords": [
+        "our team checked the metadata",
+        "No sooner had",
+        "the audio was fabricated.",
+        "than we confirmed"
+      ],
+      "correctOrder": [
+        "No sooner had",
+        "our team checked the metadata",
+        "than we confirmed",
+        "the audio was fabricated."
+      ],
+      "feedbackEn": "Clean C1 inversion! 'No sooner had our team checked… than we confirmed…' captures immediate verification.",
+      "feedbackMm": "C1 ပြောင်းပြန်ဝါကျ အလွန်သပ်ရပ်ပါသည်။ 'No sooner had our team checked… than we confirmed…' ဖြင့် ချက်ချင်းစစ်ဆေးတွေ့ရှိမှုကို ထိမိစွာ ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u11-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Complete",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "disinformation / corroborate / fabricate",
+          "mm": "ရည်ရွယ်ချက်ရှိရှိသတင်းမှား / ထပ်မံအတည်ပြုသည် / လုပ်ကြံဖန်တီးသည်"
+        },
+        {
+          "en": "amplify / echo chamber / credibility",
+          "mm": "ချဲ့ထွင်ဖြန့်ဝေသည် / တူညီအမြင်ပဲ့တင်အသိုင်းအဝိုင်း / ယုံကြည်စိတ်ချရမှု"
+        },
+        {
+          "en": "No sooner had [S] [V3] than [S] [V2]",
+          "mm": "...ပြီးလျှင်ပြီးချင်း (ပြောင်းပြန်ဝါကျ)"
+        },
+        {
+          "en": "be purported to [V1 / have V3]",
+          "mm": "...ဟု ဆိုထားသော်လည်း (သက်သေမခိုင်လုံသေး)"
+        },
+        {
+          "en": "Contrary to [Noun], …",
+          "mm": "...နှင့် ဆန့်ကျင်ဘက်အားဖြင့်..."
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-speaker Newsroom Verification Desk investigating a viral deepfake audio clip at 1.05x speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ပျံ့နှံ့နေသော deepfake အသံဖိုင်တစ်ခုကို စိစစ်နေသည့် သတင်းခန်းအယ်ဒီတာအဖွဲ့၏ ဆွေးနွေးမှုကို နားထောင်ကြည့်ပါမည်။"
+    }
+  ]
+}

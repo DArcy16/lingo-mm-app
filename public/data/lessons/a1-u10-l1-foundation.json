@@ -1,0 +1,205 @@
+{
+  "lessonId": "a1-u10-l1",
+  "unitId": "a1-u10",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Jobs & Workplaces: Foundation & Core Vocab",
+  "titleMm": "အလုပ်အကိုင်နှင့် လုပ်ငန်းခွင် — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u10-l2",
+  "slides": [
+    {
+      "id": "a1-u10-l1-s1",
+      "type": "intro",
+      "titleEn": "What Do You Do?",
+      "titleMm": "ဘာအလုပ်လုပ်သလဲ?",
+      "scenarioEn": "When you meet someone new, one of the first questions is 'What do you do?' Let's learn common jobs and workplaces so you can answer confidently.",
+      "scenarioMm": "လူသစ်တစ်ယောက်နဲ့ စတွေ့တဲ့အခါ အမေးအများဆုံး မေးခွန်းတစ်ခုက 'What do you do?' (ဘာအလုပ်လုပ်လဲ?) ပါ။ အသုံးများတဲ့ အလုပ်အကိုင်နဲ့ လုပ်ငန်းခွင်ဝေါဟာရတွေကို ယုံကြည်မှုရှိရှိ ပြောတတ်အောင် လေ့လာကြရအောင်။",
+      "goalEn": "Name common jobs and workplaces, and use 'a/an + job' and 'work(s) in/at' accurately.",
+      "goalMm": "အလုပ်အကိုင်နဲ့ လုပ်ငန်းခွင်အမည်တွေကို ပြောတတ်ပြီး 'a/an + အလုပ်အကိုင်' နဲ့ 'work(s) in/at' ကို မှန်ကန်စွာ သုံးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "teacher", "mm": "ဆရာ / ဆရာမ", "phonetic": "တီးချာ" },
+        { "word": "engineer", "mm": "အင်ဂျင်နီယာ", "phonetic": "အင်ဂျင်နီးယား" },
+        { "word": "hospital", "mm": "ဆေးရုံ", "phonetic": "ဟော့စ်ပီတယ်လ်" },
+        { "word": "office", "mm": "ရုံး", "phonetic": "အော့ဖစ်(စ်)" }
+      ]
+    },
+    {
+      "id": "a1-u10-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Jobs & Workplaces",
+      "titleMm": "အလုပ်အကိုင်များနှင့် လုပ်ငန်းခွင်များ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "teacher",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈtiː.tʃər/",
+          "mm": "ဆရာ / ဆရာမ",
+          "exampleEn": "My aunt is an English teacher.",
+          "exampleMm": "ကျွန်တော့်အဒေါ်က အင်္ဂလိပ်စာဆရာမပါ။"
+        },
+        {
+          "id": "v2",
+          "word": "doctor",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈdɒk.tər/",
+          "mm": "ဆရာဝန်",
+          "exampleEn": "The doctor helps sick patients.",
+          "exampleMm": "ဆရာဝန်က လူနာတွေကို ကုသကူညီပေးတယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "nurse",
+          "partOfSpeech": "noun",
+          "phonetic": "/nɜːs/",
+          "mm": "သူနာပြု",
+          "exampleEn": "She is a kind nurse at the clinic.",
+          "exampleMm": "သူမက ဆေးခန်းက စိတ်ထားကောင်းတဲ့ သူနာပြုတစ်ယောက်ပါ။"
+        },
+        {
+          "id": "v4",
+          "word": "engineer",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˌen.dʒɪˈnɪər/",
+          "mm": "အင်ဂျင်နီယာ",
+          "exampleEn": "My older brother is an engineer.",
+          "exampleMm": "ကျွန်တော့်အစ်ကိုက အင်ဂျင်နီယာတစ်ယောက်ပါ။"
+        },
+        {
+          "id": "v5",
+          "word": "office",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈɒf.ɪs/",
+          "mm": "ရုံး",
+          "exampleEn": "I work in an office downtown.",
+          "exampleMm": "ကျွန်တော် မြို့လယ်က ရုံးတစ်ရုံးမှာ အလုပ်လုပ်တယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "hospital",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈhɒs.pɪ.təl/",
+          "mm": "ဆေးရုံ",
+          "exampleEn": "He works at a big hospital.",
+          "exampleMm": "သူက ဆေးရုံအကြီးကြီးတစ်ခုမှာ အလုပ်လုပ်တယ်။"
+        },
+        {
+          "id": "v7",
+          "word": "school",
+          "partOfSpeech": "noun",
+          "phonetic": "/skuːl/",
+          "mm": "ကျောင်း",
+          "exampleEn": "My sister works at a primary school.",
+          "exampleMm": "ကျွန်တော့်ညီမက မူလတန်းကျောင်းတစ်ကျောင်းမှာ အလုပ်လုပ်တယ်။"
+        },
+        {
+          "id": "v8",
+          "word": "shop",
+          "partOfSpeech": "noun",
+          "phonetic": "/ʃɒp/",
+          "mm": "ဆိုင်",
+          "exampleEn": "They have a small coffee shop.",
+          "exampleMm": "သူတို့မှာ ကော်ဖီဆိုင်သေးသေးလေးတစ်ဆိုင် ရှိတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "'a / an + Job' & 'work(s) in/at'",
+      "titleMm": "အလုပ်အကိုင်ရှေ့ 'a / an' နှင့် 'work(s) in/at' သုံးနည်း",
+      "ruleTitleEn": "Always Use 'a' or 'an' Before a Singular Job",
+      "ruleTitleMm": "အလုပ်အကိုင်ရှေ့မှာ 'a' သို့မဟုတ် 'an' အမြဲထည့်ပါ",
+      "explanationEn": "In English, never say 'I am teacher.' Always add 'a' (before consonant sounds) or 'an' (before vowel sounds like a, e, i, o, u). For He/She, add '-s' to 'work' → 'works'.",
+      "explanationMm": "အင်္ဂလိပ်စာမှာ 'I am teacher' လို့ မပြောရပါဘူး။ အလုပ်အကိုင်ရှေ့မှာ 'a' (ဗျည်းသံ) သို့မဟုတ် 'an' (သရသံ a, e, i, o, u) အမြဲထည့်ရပါတယ်။ 'He / She' နဲ့တွဲရင် 'works' လို့ '-s' ထည့်ပါ။",
+      "formula": "Subject + am/is/are + a/an + Job  |  Subject + work(s) + in/at + Workplace",
+      "examples": [
+        {
+          "en": "I am a teacher. I work at a school.",
+          "mm": "ကျွန်တော်က ဆရာပါ။ ကျောင်းမှာ အလုပ်လုပ်တယ်။",
+          "highlight": "a teacher"
+        },
+        {
+          "en": "He is an engineer. He works in an office.",
+          "mm": "သူက အင်ဂျင်နီယာပါ။ ရုံးမှာ အလုပ်လုပ်တယ်။",
+          "highlight": "an engineer"
+        },
+        {
+          "en": "She is a nurse. She works at a hospital.",
+          "mm": "သူမက သူနာပြုပါ။ ဆေးရုံမှာ အလုပ်လုပ်တယ်။",
+          "highlight": "works at"
+        }
+      ]
+    },
+    {
+      "id": "a1-u10-l1-s4",
+      "type": "match_pairs",
+      "titleEn": "Match Jobs & Workplaces",
+      "titleMm": "အလုပ်အကိုင်နှင့် လုပ်ငန်းခွင်များကို တွဲပါ",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "nurse", "rightText": "သူနာပြု", "audioText": "nurse" },
+        { "id": "p2", "leftText": "engineer", "rightText": "အင်ဂျင်နီယာ", "audioText": "engineer" },
+        { "id": "p3", "leftText": "office", "rightText": "ရုံး", "audioText": "office" },
+        { "id": "p4", "leftText": "hospital", "rightText": "ဆေးရုံ", "audioText": "hospital" },
+        { "id": "p5", "leftText": "school", "rightText": "ကျောင်း", "audioText": "school" }
+      ],
+      "feedbackEn": "Great job! You know all five job and workplace words.",
+      "feedbackMm": "တော်လိုက်တာ! အလုပ်အကိုင်နဲ့ လုပ်ငန်းခွင် ဝေါဟာရ ၅ လုံးလုံး မှန်အောင်တွဲနိုင်ခဲ့တယ်။",
+      "srsSeed": {
+        "term": "engineer",
+        "meaningMm": "အင်ဂျင်နီယာ",
+        "exampleEn": "My older brother is an engineer."
+      }
+    },
+    {
+      "id": "a1-u10-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Choose 'a' or 'an'",
+      "titleMm": "'a' သို့မဟုတ် 'an' ရွေးပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence with 'a' or 'an'.",
+      "promptMm": "ဝါကျမှန်ကန်အောင် 'a' သို့မဟုတ် 'an' ကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["My older brother is ", " engineer."],
+      "correctAnswers": ["an"],
+      "wordBank": ["an", "a", "are"],
+      "hintMm": "'engineer' က သရသံ 'e' နဲ့ စပါတယ်။",
+      "feedbackEn": "Correct! 'engineer' starts with a vowel sound, so we use 'an engineer'.",
+      "feedbackMm": "မှန်ပါတယ်! 'engineer' က သရသံနဲ့စလို့ 'an engineer' လို့ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "an engineer",
+        "meaningMm": "အင်ဂျင်နီယာတစ်ယောက်",
+        "exampleEn": "My older brother is an engineer."
+      }
+    },
+    {
+      "id": "a1-u10-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build the Sentence",
+      "titleMm": "ဝါကျစီကြည့်ရအောင်",
+      "promptEn": "Tap the tiles in order to say where she works.",
+      "promptMm": "သူမ ဘယ်မှာအလုပ်လုပ်လဲ ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "သူမက ဆေးရုံတစ်ရုံမှာ အလုပ်လုပ်တယ်။",
+      "scrambledWords": ["in a hospital.", "She", "works"],
+      "correctOrder": ["She", "works", "in a hospital."],
+      "feedbackEn": "Spot on! Remember 'She works' with an '-s'.",
+      "feedbackMm": "မှန်ပါတယ်! 'She' နဲ့တွဲတဲ့အခါ 'works' လို့ '-s' ထည့်ရတာကို မမေ့ပါနဲ့။"
+    },
+    {
+      "id": "a1-u10-l1-s7",
+      "type": "recap",
+      "titleEn": "Lesson 1 Cheat Sheet",
+      "titleMm": "သင်ခန်းစာ (၁) အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "teacher / doctor / nurse / engineer", "mm": "ဆရာ / ဆရာဝန် / သူနာပြု / အင်ဂျင်နီယာ" },
+        { "en": "office / hospital / school / shop", "mm": "ရုံး / ဆေးရုံ / ကျောင်း / ဆိုင်" },
+        { "en": "I am a teacher. / He is an engineer.", "mm": "ကျွန်တော်က ဆရာပါ။ / သူက အင်ဂျင်နီယာပါ။" },
+        { "en": "She works in a hospital.", "mm": "သူမက ဆေးရုံမှာ အလုပ်လုပ်တယ်။" }
+      ],
+      "closingNoteEn": "Next, listen to three people introducing their jobs at a friendly dinner in Yangon!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်က ညစာစားပွဲတစ်ခုမှာ လူသုံးယောက် အလုပ်အကိုင်အကြောင်း မိတ်ဆက်နေတာကို နားထောင်ကြမယ်!"
+    }
+  ]
+}

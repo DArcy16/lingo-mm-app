@@ -1,0 +1,213 @@
+{
+  "lessonId": "b2-u12-l3",
+  "unitId": "b2-u12",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Speaking with Diplomatic Authority",
+  "titleMm": "သံတမန်ရေးရာ လိမ္မာပါးနပ်မှုနှင့် ခေါင်းဆောင်မှုလေသံဖြင့် ပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u12-l4",
+  "slides": [
+    {
+      "id": "b2-u12-l3-s1",
+      "type": "intro",
+      "titleEn": "Leading High-Stakes Conversations",
+      "titleMm": "အရေးကြီးသော ညှိနှိုင်းဆွေးနွေးပွဲများကို ဦးဆောင်ခြင်း",
+      "scenarioEn": "When partners disagree or uncertainty strikes, strong leaders stay calm, acknowledge every stakeholder, and offer pragmatic next steps.",
+      "scenarioMm": "မိတ်ဖက်များ သဘောထားကွဲလွဲချိန် သို့မဟုတ် မရေရာမှုများကြုံရချိန်တွင် ခေါင်းဆောင်ကောင်းများသည် တည်ငြိမ်စွာဖြင့် ပါဝင်ပတ်သက်သူအားလုံးကို အသိအမှတ်ပြုပြီး လက်တွေ့ကျသော ရှေ့ဆက်ရမည့်အဆင့်များကို အဆိုပြုကြသည်။",
+      "goalEn": "Use inverted conditionals and diplomatic framing to resolve disagreements and present contingency plans.",
+      "goalMm": "Inverted Conditionals နှင့် သံတမန်ရေးရာစကားလုံးများကိုသုံးပြီး သဘောထားကွဲလွဲမှုများကို ညှိနှိုင်းကာ အရန်အစီအစဉ်များ တင်ပြနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u12-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Executive Contingency Model Phrase",
+      "titleMm": "အမှုဆောင်အရန်အစီအစဉ် စံပြစကားစု",
+      "targetPhrase": "Should any stakeholder raise concerns about the timeline, we can adopt a pragmatic phased rollout.",
+      "syllables": "SHOULD a-ny STAKE-hol-der RAISE con-CERNS a-bout the TIME-line, we can a-DOPT a prag-MA-tic PHASED ROLL-out.",
+      "mmPhonetic": "ရှုဒ် အန်နီ စတိတ်ခ်ဟိုးလ်ဒါ ရေ့စ် ကန်ဆန်းစ် အဘောက်တ် သယ် တိုင်းမ်လိုင်း၊ ဝီ ကန် အဒေါ့ပ်တ် အ ပရက်ဂ်မက်တစ် ဖေ့စ်ဒ် ရိုးလ်အောက်တ်။",
+      "meaningMm": "သက်ဆိုင်ရာပါဝင်ပတ်သက်သူတစ်ဦးဦးက အချိန်ဇယားနှင့်ပတ်သက်၍ စိုးရိမ်မှုတင်ပြလာခဲ့သော် လက်တွေ့ကျသော အဆင့်လိုက်အကောင်အထည်ဖော်မှုကို ကျင့်သုံးနိုင်ပါသည်။",
+      "usageTipMm": "'Should any stakeholder…' ကို တည်ငြိမ်နှေးကွေးစွာ စတင်ပြီး 'phased rollout' တွင် ယုံကြည်မှုအပြည့်ဖြင့် အဆုံးသတ်ပါ။"
+    },
+    {
+      "id": "b2-u12-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Reflecting Diplomatically on Lessons Learned",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၁ - အတိတ်သင်ခန်းစာကို လိမ္မာပါးနပ်စွာ သုံးသပ်ခြင်း",
+      "promptEn": "Shadow this calm, blame-free reflection at natural 1.0x speed.",
+      "promptMm": "အပြစ်တင်ခြင်းမပါဘဲ တည်ငြိမ်စွာသုံးသပ်သော ဝါကျကို 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Had we aligned our mandate earlier, we would have reached consensus with far less friction.",
+      "mmPhonetic": "ဟက်ဒ် ဝီ အလိုင်းဒ် အာဝါ မန်ဒိတ် အားလီးယား၊ ဝီ ဝုဒ် ဟက်ဗ် ရိချ်ဒ် ကန်ဆန့်ဆက်စ် ဝစ်သ် ဖား လက်စ် ဖရစ်ရှင်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u12-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Calling for Shared Commitment",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၂ - ဘုံကတိကဝတ် တောင်းဆိုခြင်း",
+      "promptEn": "Shadow this executive closing statement.",
+      "promptMm": "အမှုဆောင်အဆင့် နိဂုံးချုပ်စကားကို လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "It is imperative that we pair quiet diplomacy with measurable action to strengthen community resilience.",
+      "mmPhonetic": "အစ်တ် အစ်စ် အင်ပယ်ရတစ်ဗ် သက်တ် ဝီ ပဲ ကွိုင်းယက်တ် ဒီပလိုးမဆီ ဝစ်သ် မက်ရှာရဘယ်လ် အက်ရှင် တူ စထရန်သန် ကမြူနတီ ရီဇီးလ်ယန့်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u12-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Bridging Disagreement Between Partners",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၁ - မိတ်ဖက်များအကြား သဘောထားကွဲလွဲမှု ညှိနှိုင်းခြင်း",
+      "partnerName": "U Hlaing Bwar",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Two of our partner organizations are deadlocked over the Q2 budget. How do you suggest we move forward without alienating either side?",
+      "partnerLineMm": "ကျွန်တော်တို့ရဲ့ မိတ်ဖက်အဖွဲ့အစည်းနှစ်ခုက ဒုတိယသုံးလပတ် ဘတ်ဂျက်ကိစ္စမှာ ညှိမရဖြစ်နေတယ်။ ဘယ်ဘက်ကိုမှ စိတ်မကွက်စေဘဲ ဘယ်လိုရှေ့ဆက်သင့်လဲ။",
+      "userPromptEn": "Suggest listening to each stakeholder and proposing a pragmatic compromise to reach consensus.",
+      "userPromptMm": "ပါဝင်ပတ်သက်သူတစ်ဦးချင်းစီ၏ အမြင်ကိုနားထောင်ပြီး ဘုံသဘောတူညီချက်ရရှိရန် လက်တွေ့ကျသော အလျှော့အတင်းနည်းလမ်းကို အဆိုပြုပါ။",
+      "expectedKeywords": [
+        "stakeholder",
+        "pragmatic",
+        "consensus"
+      ]
+    },
+    {
+      "id": "b2-u12-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Presenting a Contingency Plan",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၂ - အရန်အစီအစဉ် တင်ပြခြင်း",
+      "partnerName": "Ma Khaing Zar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our international donors like the proposal, but what happens if regulatory approval takes two months longer than expected?",
+      "partnerLineMm": "နိုင်ငံတကာအလှူရှင်တွေက အဆိုပြုချက်ကို သဘောကျပေမဲ့ စည်းမျဉ်းခွင့်ပြုချက်က မျှော်မှန်းထားတာထက် နှစ်လပိုကြာသွားရင် ဘယ်လိုလုပ်မလဲ။",
+      "userPromptEn": "Reassure Ma Khaing Zar using an inverted 'Should…' conditional, mentioning your clear mandate and operational resilience.",
+      "userPromptMm": "'Should…' ရှေ့နောက်ပြောင်းဝါကျ၊ တိကျသောလုပ်ပိုင်ခွင့်နှင့် လုပ်ငန်းကြံ့ကြံ့ခံနိုင်စွမ်းတို့ကို ဖော်ပြ၍ မခိုင်ဇာကို စိတ်ချစေပါ။",
+      "expectedKeywords": [
+        "should",
+        "mandate",
+        "resilience"
+      ]
+    },
+    {
+      "id": "b2-u12-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Most Diplomatic Leadership Response",
+      "titleMm": "သံတမန်ရေးရာအကျဆုံး ခေါင်းဆောင်မှုအဖြေကို ရွေးပါ",
+      "promptEn": "During a tense meeting, a partner interrupts and says the timeline is impossible. Which response best demonstrates B2/C1 diplomacy?",
+      "promptMm": "တင်းမာနေသော အစည်းအဝေးအတွင်း မိတ်ဖက်တစ်ဦးက အချိန်ဇယားမဖြစ်နိုင်ကြောင်း ဖြတ်ပြောလာသည်။ မည်သည့်တုံ့ပြန်မှုက အလိမ္မာပါးနပ်ဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "You agreed to this timeline last month, so stop complaining now.",
+          "textMm": "မင်းတို့ မနှစ်ကတည်းက သဘောတူထားတာပဲ၊ အခုမှမညည်းနဲ့။"
+        },
+        {
+          "id": "b",
+          "textEn": "Thank you for flagging that—should the current timeline prove too tight for your team, let's explore a pragmatic two-phase option.",
+          "textMm": "အဲဒါကို ထောက်ပြပေးလို့ ကျေးဇူးပါ—လက်ရှိအချိန်ဇယားက သင့်အဖွဲ့အတွက် ကျပ်လွန်းနေခဲ့သော် လက်တွေ့ကျတဲ့ အဆင့်နှစ်ဆင့်နည်းလမ်းကို ဆွေးနွေးကြည့်ရအောင်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Fine, let's just cancel the entire partnership then.",
+          "textMm": "ကောင်းပြီ၊ အဲဒါဆို ပူးပေါင်းဆောင်ရွက်မှုတစ်ခုလုံး ဖျက်လိုက်ကြတာပေါ့။"
+        },
+        {
+          "id": "d",
+          "textEn": "I don't think your team is working hard enough.",
+          "textMm": "မင်းတို့အဖွဲ့ အလုပ်သေချာမလုပ်လို့ ထင်တယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exemplary diplomacy! Thanking the speaker defuses tension, and 'should the current timeline prove…' pivots immediately to problem-solving.",
+      "feedbackMm": "အလွန်လိမ္မာပါးနပ်သော တုံ့ပြန်မှုဖြစ်ပါတယ်။ ထောက်ပြမှုကို ကျေးဇူးတင်ပြီးမှ လက်တွေ့ကျသော ဖြေရှင်းနည်းဘက်သို့ ချက်ချင်းလမ်းကြောင်းပြောင်းပေးနိုင်သည်။"
+    },
+    {
+      "id": "b2-u12-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Diplomatic Functions",
+      "titleMm": "သံတမန်ရေးရာ ပြောဆိုမှုရည်ရွယ်ချက်များကို တွဲစပ်ပါ",
+      "promptEn": "Match each leadership phrase to its strategic purpose.",
+      "promptMm": "ခေါင်းဆောင်မှုစကားစုတစ်ခုချင်းစီကို ၎င်း၏ရည်ရွယ်ချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "Should any bottleneck arise...",
+          "rightMm": "ဖြစ်နိုင်ခြေရှိသော အတားအဆီးအတွက် အရန်အစီအစဉ်ပြောခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "Had we consulted earlier...",
+          "rightMm": "အတိတ်သင်ခန်းစာကို အပြစ်မတင်ဘဲ ပြန်လည်သုံးသပ်ခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "Let's build a pragmatic consensus.",
+          "rightMm": "လက်တွေ့ကျသော ဘုံသဘောတူညီချက်ရရန် ဦးဆောင်ခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "It is imperative that every stakeholder...",
+          "rightMm": "မဖြစ်မနေလုပ်ဆောင်ရမည့် တာဝန်ကို အလေးပေးပြောခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched! You now command the core verbal toolkit of international meetings.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ နိုင်ငံတကာအစည်းအဝေးများအတွက် အဓိကစကားပြောနည်းဗျူဟာများကို ပိုင်နိုင်သွားပါပြီ။"
+    },
+    {
+      "id": "b2-u12-l3-s9",
+      "type": "word_order",
+      "titleEn": "Assemble an Executive Reflection",
+      "titleMm": "အမှုဆောင်အဆင့် သုံးသပ်ချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Put the words in order to form a past inverted conditional.",
+      "promptMm": "အတိတ်သင်ခန်းစာ ရှေ့နောက်ပြောင်းဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့သာ စောစောညှိနှိုင်းခဲ့မယ်ဆိုရင် ဘုံသဘောတူညီချက် ပိုမြန်မြန်ရခဲ့မှာပါ။",
+      "scrambledWords": [
+        "reached",
+        "sooner.",
+        "Had",
+        "have",
+        "earlier,",
+        "we",
+        "consensus",
+        "coordinated",
+        "would",
+        "we"
+      ],
+      "correctOrder": [
+        "Had",
+        "we",
+        "coordinated",
+        "earlier,",
+        "we",
+        "would",
+        "have",
+        "reached",
+        "consensus",
+        "sooner."
+      ],
+      "feedbackEn": "Clean, crisp, and C1-ready!",
+      "feedbackMm": "ရှင်းလင်းပြတ်သားပြီး C1 အဆင့်သို့ အသင့်ဖြစ်နေပါပြီ။"
+    },
+    {
+      "id": "b2-u12-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Should any stakeholder raise concerns, we can...",
+          "mm": "ပါဝင်ပတ်သက်သူတစ်ဦးဦးက စိုးရိမ်မှုတင်ပြလာခဲ့သော် ..."
+        },
+        {
+          "en": "Had we aligned our mandate earlier, we would have...",
+          "mm": "တာဝန်ပေးအပ်ချက်ကိုသာ စောစောညှိနှိုင်းခဲ့မယ်ဆိုရင် ..."
+        },
+        {
+          "en": "pair quiet diplomacy with measurable action",
+          "mm": "တည်ငြိမ်သော သံတမန်ရေးရာကျွမ်းကျင်မှုကို လက်တွေ့တိုင်းတာနိုင်သော လုပ်ဆောင်ချက်နှင့် တွဲဖက်သည်"
+        }
+      ],
+      "closingNoteEn": "Next, read our B2 capstone essay on why pragmatic diplomacy outlasts top-down control.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် လက်တွေ့ကျသော သံတမန်ရေးရာဦးဆောင်မှုက ဘာကြောင့် ရေရှည်တည်တံ့သလဲဆိုသည့် B2 အနှစ်ချုပ်ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

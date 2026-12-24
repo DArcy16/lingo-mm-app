@@ -1,0 +1,207 @@
+{
+  "lessonId": "c2-u1-l3",
+  "unitId": "c2-u1",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Nuance, Tone & Rhetoric: Speaking & Shadowing",
+  "titleMm": "အနုစိတ်အဓိပ္ပာယ်၊ လေသံနှင့် စကားအလှ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u1-l4",
+  "slides": [
+    {
+      "id": "c2-u1-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking with Cadence, Restraint & Authority",
+      "titleMm": "စည်းချက်၊ ထိန်းချုပ်မှုနှင့် ဩဇာရှိရှိ ပြောဆိုခြင်း",
+      "scenarioEn": "In executive panels and editorial reviews, sounding overly blunt undermines credibility—while sounding overly vague signals weakness. Here you will master measured C2 delivery.",
+      "scenarioMm": "အဆင့်မြင့် ဆွေးနွေးပွဲများနှင့် အယ်ဒီတာ့သုံးသပ်ချက်များတွင် အလွန်အကျွံ တိုက်ရိုက်ပြောလွန်းပါက ယုံကြည်စိတ်ချရမှု လျော့နည်းနိုင်သကဲ့သို့ ဝေဝါးလွန်းပါကလည်း အားနည်းသယောင် ထင်ရတတ်သည်။ ဤသင်ခန်းစာတွင် တည်ငြိမ်ထက်မြက်သော C2 ပြောဆိုဟန်ကို လေ့ကျင့်ပါမည်။",
+      "goalEn": "Deliver concessive fronting, litotes, and antithetical pivots aloud at 1.1x native pace.",
+      "goalMm": "1.1x မြန်နှုန်းဖြင့် Concessive fronting၊ litotes နှင့် antithesis ဝါကျများကို သဘာဝကျစွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "c2-u1-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C2 Executive Model Sentence",
+      "titleMm": "C2 အဆင့်မြင့် စံပြဝါကျ",
+      "targetPhrase": "Eloquent though the proposal was, its equivocal phrasing left a not insignificant gap in accountability.",
+      "syllables": "EL-o-quent though the pro-PO-sal was, | its e-QUIV-o-cal PHRA-sing | left a not in-sig-NIF-i-cant gap in ac-count-a-BIL-i-ty.",
+      "mmPhonetic": "အယ်လ်-လို-ကွန့် သိုး သ ပရို-ပိုး-ဇယ်လ် ဝေါ့စ် | အစ်စ် အီ-ကွစ်-ဗ-ကယ်လ် ဖရေး-ဇင်း | လက်ဖ် အ နော့တ် အင်-ဆစ်ဂ်-နစ်-ဖီ-ကန့် ဂက်ပ် အင် အကောင့်-တ-ဘီ-လီ-တီ",
+      "meaningMm": "အဆိုပြုချက်သည် အပြောအဟော ကောင်းမွန်သော်ငြားလည်း ၎င်း၏ မပြတ်မသား စကားလုံးသုံးနှုန်းမှုက တာဝန်ခံမှုပိုင်းတွင် သေးငယ်ခြင်းမရှိသော ကွက်လပ်တစ်ခု ချန်ထားခဲ့သည်။",
+      "usageTipMm": "'was' အပြီးတွင် ခဏရပ်ပြီး 'not insignificant' ကို အေးဆေးတည်ငြိမ်သော လေသံဖြင့် ဖိပြောခြင်းဖြင့် အပြစ်တင်သည့်ဟန်မပေါ်ဘဲ ဝေဖန်ချက်ကို ထက်မြက်စေပါ။"
+    },
+    {
+      "id": "c2-u1-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 1: Antithetical Cadence",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — Antithesis စကားစည်းချက်",
+      "promptEn": "Shadow the balanced two-part rhythm, stressing 'euphemisms' and 'candor'.",
+      "promptMm": "'euphemisms' နှင့် 'candor' တို့ကို ဖိထွက်ကာ နှစ်ပိုင်းညီမျှသော စည်းချက်အတိုင်း လိုက်ဆိုပါ။",
+      "targetText": "Credible leadership rests not merely on soothing euphemisms, but on trenchant candor when the subtext turns uncomfortable.",
+      "mmPhonetic": "ခရက်-ဒီ-ဘယ်လ် လီး-ဒါ-ရှစ်ပ် ရက်စ် နော့တ် မီယာ-လီ အွန် ဆူး-သင်း ယူး-ဖ-မစ်-ဇမ်စ် | ဘတ် အွန် ထရန့်ချ်-အန့် ကန်-ဒါ ဝှန် သ ဆပ်-တက်စ် ထန်းစ် အန်-ကမ်-ဖတ-ဘယ်လ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u1-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 2: Diplomatic Understatement",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — သံတမန်ဆန်သော လျှော့ပြောဟန်",
+      "promptEn": "Pause lightly before 'hardly' to let the understatement land with quiet authority.",
+      "promptMm": "'hardly' မပြောမီ ခဏရပ်ကာ တည်ငြိမ်သော ဩဇာလေသံဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "To describe a three-quarter compliance lapse as a temporary bottleneck is, to put it mildly, hardly persuasive.",
+      "mmPhonetic": "တူ ဒစ်-စခရိုက်ဘ် အ သရီး-ကွာ-တာ ကွန်-ပလိုင်း-အန့် လက်ပ်စ် အက်စ် အ တမ်-ပရီ ဘော့-တယ်လ်-နက်ခ် အစ် | တူ ပွတ် အစ် မိုင်း-လီ | ဟာ့ဒ်-လီ ပါ-ဆွေး-ဆစ်ဗ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u1-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Editorial Board Verdict",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ — အယ်ဒီတာအဖွဲ့ သုံးသပ်ချက်",
+      "partnerName": "Daw Khin Mar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our draft editorial on the banking reform feels either too aggressive or too timid. How would you frame our core critique with C2 restraint?",
+      "partnerLineMm": "ဘဏ်လုပ်ငန်းပြုပြင်ပြောင်းလဲရေးဆိုင်ရာ ကျွန်မတို့ရဲ့ အယ်ဒီတာ့အာဘော်မူကြမ်းက ပြင်းထန်လွန်းတာ ဒါမှမဟုတ် ပျော့ညံ့လွန်းတာမျိုး ဖြစ်နေတယ်။ C2 အဆင့် ထိန်းချုပ်ဟန်နဲ့ အဓိကဝေဖန်ချက်ကို ဘယ်လိုဖွဲ့ဆိုမလဲ။",
+      "userPromptEn": "Acknowledge the reform's ambition using concessive fronting ('Ambitious though...'), then deliver a trenchant yet measured critique using litotes ('not insignificant' or 'hardly').",
+      "userPromptMm": "ပြုပြင်ပြောင်းလဲမှု၏ ရည်မှန်းချက်ကို concessive fronting ('Ambitious though...') ဖြင့် အသိအမှတ်ပြုပြီး litotes ('not insignificant' သို့မဟုတ် 'hardly') ဖြင့် ထက်မြက်တည်ငြိမ်စွာ ဝေဖန်ပြောဆိုပါ။",
+      "expectedKeywords": [
+        "though",
+        "not",
+        "subtext",
+        "trenchant",
+        "hardly"
+      ]
+    },
+    {
+      "id": "c2-u1-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Countering a Euphemistic Concession",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ — ယဉ်ကျေးစကားဖြင့် ရှောင်လွှဲမှုကို တုံ့ပြန်ခြင်း",
+      "partnerName": "U Zaw Lin",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "We prefer to frame the delayed rollout as a 'phased optimization' rather than a missed milestone. Surely that keeps stakeholders calm?",
+      "partnerLineMm": "နောက်ကျသွားတဲ့ အကောင်အထည်ဖော်မှုကို မှတ်တိုင်လွတ်သွားတယ်လို့ မပြောဘဲ 'အဆင့်လိုက် အကောင်းဆုံးပြင်ဆင်ခြင်း' လို့ သုံးနှုန်းချင်ပါတယ်။ အဲဒါက သက်ဆိုင်သူတွေကို စိတ်အေးစေမှာ မဟုတ်ဘူးလား။",
+      "userPromptEn": "Push back diplomatically using an antithetical contrast ('not merely... but...') to explain why equivocal euphemisms erode trust.",
+      "userPromptMm": "မပြတ်မသား ယဉ်ကျေးစကားများက ယုံကြည်မှုကို အဘယ်ကြောင့် လျော့ပါးစေကြောင်း antithesis ('not merely... but...') ဖြင့် သံတမန်ဆန်စွာ ပြန်လည်ထောက်ပြပါ။",
+      "expectedKeywords": [
+        "euphemism",
+        "equivocal",
+        "not merely",
+        "but",
+        "cadence"
+      ]
+    },
+    {
+      "id": "c2-u1-l3-s7",
+      "type": "mcq",
+      "titleEn": "Spoken Register Calibration",
+      "titleMm": "ပြောဆိုလေသံ ချိန်ညှိမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which spoken phrasing best counters a colleague's vague claim without escalating conflict?",
+      "promptMm": "ပဋိပက္ခမကြီးထွားစေဘဲ လုပ်ဖော်ကိုင်ဖက်၏ ဝေဝါးသောအဆိုကို အကောင်းဆုံးတုံ့ပြန်သည့် စကားရပ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "You are deliberately hiding behind meaningless corporate jargon.",
+          "textMm": "ခင်ဗျား အဓိပ္ပာယ်မရှိတဲ့ ကော်ပိုရိတ်စကားလုံးတွေနောက်မှာ တမင်ပုန်းနေတာပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "Reassuring though that framing sounds, the underlying subtext remains somewhat equivocal.",
+          "textMm": "အဲဒီအသုံးအနှုန်းက စိတ်အေးစရာကောင်းသော်ငြားလည်း အောက်ခံအတွင်းသဘောက မပြတ်မသားဖြစ်နေဆဲပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Whatever you want to call it is fine with me, I guess.",
+          "textMm": "ခင်ဗျား ဘယ်လိုပဲခေါ်ချင်ခေါ် ကျွန်တော့်အတွက် အဆင်ပြေပါတယ်ထင်တယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "That is completely false and everyone in this room knows it.",
+          "textMm": "အဲဒါ လုံးဝအမှားကြီးဖြစ်ပြီး ဒီအခန်းထဲက လူတိုင်းသိပါတယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Concessive fronting ('Reassuring though...') paired with measured understatement ('somewhat equivocal') maintains collegial authority while demanding clarity.",
+      "feedbackMm": "Concessive fronting နှင့် ထိန်းချုပ်ထားသော understatement ကို တွဲဖက်အသုံးပြုခြင်းက ဆက်ဆံရေးမပျက်စေဘဲ တိကျရှင်းလင်းမှုကို တောင်းဆိုနိုင်သည်။"
+    },
+    {
+      "id": "c2-u1-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Rhetorical Moves to Burmese Nuance",
+      "titleMm": "စကားအလှနည်းစနစ်များနှင့် မြန်မာအနက် တွဲစပ်ခြင်း",
+      "promptEn": "Match each C2 rhetorical phrase to its pragmatic function.",
+      "promptMm": "C2 စကားအလှအသုံးအနှုန်းတစ်ခုစီကို ၎င်း၏ လက်တွေ့ရည်ရွယ်ချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "not without risk",
+          "rightMm": "အန္တရာယ်မကင်းကြောင်း သံတမန်ဆန်စွာ သတိပေးခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "Compelling though the thesis is,",
+          "rightMm": "အားသာချက်ကို အသိအမှတ်ပြုပြီး ဝေဖန်ချက်သို့ ကူးပြောင်းခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "to put it mildly",
+          "rightMm": "ပြင်းထန်သောအမှန်တရားကို တမင်လျှော့ပြော၍ ထိမိစေခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "not merely style, but substance",
+          "rightMm": "အပေါ်ယံဟန်ထက် အနှစ်သာရကို နှိုင်းယှဉ်အလေးပေးခြင်း"
+        }
+      ],
+      "feedbackEn": "Excellent—recognizing the pragmatic job behind each phrase lets you deploy tone intentionally in live speech.",
+      "feedbackMm": "အလွန်ကောင်းပါသည် — စကားရပ်တစ်ခုစီ၏ လက်တွေ့အာနိသင်ကို သိရှိခြင်းဖြင့် တကယ့်စကားဝိုင်းတွင် လေသံကို ရည်ရွယ်ချက်ရှိရှိ အသုံးချနိုင်မည်။"
+    },
+    {
+      "id": "c2-u1-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build an Antithetical Spoken Pivot",
+      "titleMm": "Antithesis ပြောဆိုမှုဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Order the phrases to craft a crisp, high-cadence spoken rebuttal.",
+      "promptMm": "စည်းချက်ညီပြီး ထက်မြက်သော ပြန်လည်ချေပမှုဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့၏ တာဝန်မှာ စိတ်မသက်သာစရာ အချက်အလက်များကို ယဉ်ကျေးစကားဖြင့် ဖုံးကွယ်ရန်မဟုတ်ဘဲ ၎င်းတို့ကို ထက်မြက်ပြတ်သားစွာ ဖြေရှင်းရန်ဖြစ်သည်။",
+      "scrambledWords": [
+        "is not to disguise",
+        "Our mandate",
+        "behind euphemisms,",
+        "inconvenient facts",
+        "but to confront them with trenchant clarity."
+      ],
+      "correctOrder": [
+        "Our mandate",
+        "is not to disguise",
+        "inconvenient facts",
+        "behind euphemisms,",
+        "but to confront them with trenchant clarity."
+      ],
+      "feedbackEn": "Notice the parallel infinitives ('not to disguise ... but to confront ...')—that symmetry creates instant C2 cadence.",
+      "feedbackMm": "'not to disguise ... but to confront ...' ဟူသော တူညီသည့် infinitive ဖွဲ့စည်းပုံက C2 အဆင့် စကားစည်းချက်ကို ချက်ချင်းဖြစ်ပေါ်စေသည်။"
+    },
+    {
+      "id": "c2-u1-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Eloquent though X was, ...",
+          "mm": "X သည် အပြောကောင်းသော်ငြားလည်း..."
+        },
+        {
+          "en": "to put it mildly / hardly persuasive",
+          "mm": "ညင်သာစွာပြောရလျှင် / ယုံကြည်စရာလုံးဝမကောင်းသော"
+        },
+        {
+          "en": "not to disguise..., but to confront...",
+          "mm": "ဖုံးကွယ်ရန်မဟုတ်ဘဲ ရင်ဆိုင်ဖြေရှင်းရန်"
+        }
+      ],
+      "closingNoteEn": "Next, you will read an analytical essay dissecting how subtext, litotes, and gravitas shape public persuasion.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အတွင်းသဘော၊ litotes နှင့် လေးနက်တည်ကြည်မှုတို့က လူထုဆွဲဆောင်မှုကို မည်သို့ပုံဖော်ကြောင်း သုံးသပ်ဆောင်းပါးတစ်ပုဒ် ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

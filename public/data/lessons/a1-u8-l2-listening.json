@@ -1,0 +1,217 @@
+{
+  "lessonId": "a1-u8-l2",
+  "unitId": "a1-u8",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Home & Rooms: Listening Practice",
+  "titleMm": "အိမ်နှင့် အခန်းများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u8-l3",
+  "slides": [
+    {
+      "id": "a1-u8-l2-s1",
+      "type": "intro",
+      "titleEn": "An Apartment Tour",
+      "titleMm": "တိုက်ခန်းအသစ် လိုက်ကြည့်ခြင်း",
+      "scenarioEn": "Su Su and Ko Zaw are showing their new apartment in Yangon to their friend Emma. Listen carefully to how they describe each room.",
+      "scenarioMm": "စုစုနဲ့ ကိုဇော်တို့က သူတို့ရဲ့ သူငယ်ချင်း Emma ကို ရန်ကုန်က တိုက်ခန်းအသစ်လေး လိုက်ပြနေပါတယ်။ အခန်းတစ်ခန်းချင်းစီကို ဘယ်လိုပြောပြလဲ သေချာနားထောင်ကြည့်ရအောင်။",
+      "goalEn": "Understand room descriptions, numbers of rooms, and simple locations.",
+      "goalMm": "အခန်းအရေအတွက်နဲ့ အခန်းတည်နေရာတွေကို နားထောင်ပြီး နားလည်နိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "apartment", "mm": "တိုက်ခန်း", "phonetic": "အပါ့တ်မန့်" },
+        { "word": "bright", "mm": "အလင်းရောင်ကောင်းသော", "phonetic": "ဘရိုက်" },
+        { "word": "clean", "mm": "သန့်ရှင်းသော", "phonetic": "ကလင်း" },
+        { "word": "next to", "mm": "ဘေးမှာ", "phonetic": "နက်စ် တူ" }
+      ]
+    },
+    {
+      "id": "a1-u8-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Big Picture",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "mode": "first_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Don't worry about every word. Listen for how many bedrooms they have and what Emma likes.",
+      "contextHintMm": "စကားလုံးတိုင်း နားမလည်လည်း စိတ်မပူပါနဲ့။ အိပ်ခန်းဘယ်နှခန်းရှိလဲနဲ့ Emma ဘာကိုသဘောကျလဲ အဓိကနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Su Su",
+          "gender": "female",
+          "en": "Welcome to our new apartment, Emma! This is the living room.",
+          "mm": "တို့ရဲ့ တိုက်ခန်းအသစ်က ကြိုဆိုပါတယ် Emma! ဒါက ဧည့်ခန်းပါ။"
+        },
+        {
+          "speaker": "Emma",
+          "gender": "female",
+          "en": "Wow, it is very bright! I love the big window and the green sofa.",
+          "mm": "ဝါး အလင်းရောင် အရမ်းကောင်းတာပဲ! ပြတင်းပေါက်အကြီးကြီးနဲ့ အစိမ်းရောင်ဆိုဖာလေးကို သဘောကျလိုက်တာ။"
+        },
+        {
+          "speaker": "Ko Zaw",
+          "gender": "male",
+          "en": "Thank you! There is a small balcony next to the living room too.",
+          "mm": "ကျေးဇူးပါ! ဧည့်ခန်းဘေးမှာ ဝရန်တာသေးသေးလေးလည်း ရှိသေးတယ်။"
+        },
+        {
+          "speaker": "Emma",
+          "gender": "female",
+          "en": "That is great. How many bedrooms are there?",
+          "mm": "ကောင်းလိုက်တာ။ အိပ်ခန်းက ဘယ်နှခန်းရှိလဲ?"
+        },
+        {
+          "speaker": "Su Su",
+          "gender": "female",
+          "en": "There are two bedrooms and one bathroom.",
+          "mm": "အိပ်ခန်းနှစ်ခန်းနဲ့ ရေချိုးခန်းတစ်ခန်း ရှိတယ်။"
+        },
+        {
+          "speaker": "Ko Zaw",
+          "gender": "male",
+          "en": "And here is the kitchen. It is small, but it is very clean.",
+          "mm": "ဒီမှာက မီးဖိုချောင်ပါ။ နည်းနည်းသေးပေမဲ့ အရမ်းသန့်ရှင်းတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u8-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "စာသားကြည့်ပြီး ပြန်နားထောင်ခြင်း",
+      "mode": "guided_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Tap any line to hear it again. Notice 'There is' (one balcony) and 'There are' (two bedrooms).",
+      "contextHintMm": "ကြိုက်တဲ့စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်နိုင်ပါတယ်။ 'There is' (တစ်ခု) နဲ့ 'There are' (နှစ်ခု) သုံးသွားတာကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Su Su",
+          "gender": "female",
+          "en": "Welcome to our new apartment, Emma! This is the living room.",
+          "mm": "တို့ရဲ့ တိုက်ခန်းအသစ်က ကြိုဆိုပါတယ် Emma! ဒါက ဧည့်ခန်းပါ။"
+        },
+        {
+          "speaker": "Emma",
+          "gender": "female",
+          "en": "Wow, it is very bright! I love the big window and the green sofa.",
+          "mm": "ဝါး အလင်းရောင် အရမ်းကောင်းတာပဲ! ပြတင်းပေါက်အကြီးကြီးနဲ့ အစိမ်းရောင်ဆိုဖာလေးကို သဘောကျလိုက်တာ။"
+        },
+        {
+          "speaker": "Ko Zaw",
+          "gender": "male",
+          "en": "Thank you! There is a small balcony next to the living room too.",
+          "mm": "ကျေးဇူးပါ! ဧည့်ခန်းဘေးမှာ ဝရန်တာသေးသေးလေးလည်း ရှိသေးတယ်။"
+        },
+        {
+          "speaker": "Emma",
+          "gender": "female",
+          "en": "That is great. How many bedrooms are there?",
+          "mm": "ကောင်းလိုက်တာ။ အိပ်ခန်းက ဘယ်နှခန်းရှိလဲ?"
+        },
+        {
+          "speaker": "Su Su",
+          "gender": "female",
+          "en": "There are two bedrooms and one bathroom.",
+          "mm": "အိပ်ခန်းနှစ်ခန်းနဲ့ ရေချိုးခန်းတစ်ခန်း ရှိတယ်။"
+        },
+        {
+          "speaker": "Ko Zaw",
+          "gender": "male",
+          "en": "And here is the kitchen. It is small, but it is very clean.",
+          "mm": "ဒီမှာက မီးဖိုချောင်ပါ။ နည်းနည်းသေးပေမဲ့ အရမ်းသန့်ရှင်းတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u8-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: The 'th' Sound",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် 'th' အသံထွက်",
+      "focusSound": "Soft & Voiced 'th' (/θ/ & /ð/)",
+      "tipEn": "In English, 'th' in 'there' and 'bathroom' is made by gently touching your tongue tip between your front teeth—not a hard 'd' or 's'.",
+      "tipMm": "အင်္ဂလိပ်စာမှာ 'there' နဲ့ 'bathroom' လို 'th' အသံတွေကို ထွက်တဲ့အခါ လျှာဖျားလေးကို ရှေ့သွားကြားမှာ ဖွဖွလေးထားပြီး အသံထွက်ရပါတယ်။ မြန်မာ 'သ' အသံနဲ့ ခပ်ဆင်ဆင်တူပြီး 'ဒ' သို့မဟုတ် 'စ' အသံမထွက်မိအောင် သတိထားပါ။",
+      "examples": [
+        {
+          "text": "There is",
+          "mmPhonetic": "သဲ(ရ်) အစ်(စ်)",
+          "noteMm": "လျှာဖျားလေးကို သွားကြားမှာထားပြီး လည်ချောင်းတုန်သံနဲ့ ထွက်ပါ"
+        },
+        {
+          "text": "bathroom",
+          "mmPhonetic": "ဘားသ် ရွမ်း",
+          "noteMm": "'ဘတ်စရွမ်း' လို့ မထွက်ဘဲ 'သ်' အသံလေးနဲ့ လေထုတ်ပါ"
+        },
+        {
+          "text": "three rooms",
+          "mmPhonetic": "သရီး ရွမ်း(စ်)",
+          "noteMm": "'သရီး' လို့ လျှာဖျားထုတ်ပြီး ကြည်ကြည်လင်လင် ထွက်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u8-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "How many bedrooms are in Su Su and Ko Zaw's apartment?",
+      "promptMm": "စုစုနဲ့ ကိုဇော်တို့ တိုက်ခန်းမှာ အိပ်ခန်းဘယ်နှခန်း ရှိသလဲ?",
+      "audioText": "There are two bedrooms and one bathroom.",
+      "options": [
+        { "id": "a", "textEn": "One bedroom", "textMm": "အိပ်ခန်းတစ်ခန်း" },
+        { "id": "b", "textEn": "Two bedrooms", "textMm": "အိပ်ခန်းနှစ်ခန်း" },
+        { "id": "c", "textEn": "Three bedrooms", "textMm": "အိပ်ခန်းသုံးခန်း" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Su Su says, 'There are two bedrooms and one bathroom.'",
+      "feedbackMm": "မှန်ပါတယ်! စုစုက 'There are two bedrooms and one bathroom.' လို့ ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "There is a small balcony next to the living room too.",
+      "statementEn": "The balcony is next to the kitchen.",
+      "statementMm": "ဝရန်တာက မီးဖိုချောင်ဘေးမှာ ရှိတယ်။",
+      "excerptEn": "There is a small balcony next to the living room too.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—the small balcony is next to the living room, not the kitchen.",
+      "feedbackMm": "မှန်ပါတယ်! ဝရန်တာက မီးဖိုချောင်ဘေးမှာ မဟုတ်ဘဲ ဧည့်ခန်းဘေးမှာ (next to the living room) ရှိတာပါ။"
+    },
+    {
+      "id": "a1-u8-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃)",
+      "mode": "wordbank",
+      "promptEn": "Listen to Ko Zaw and fill in the missing word.",
+      "promptMm": "ကိုဇော်ပြောတာကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "And here is the kitchen. It is small, but it is very clean.",
+      "sentenceParts": ["The kitchen is small, but it is very ", "."],
+      "correctAnswers": ["clean"],
+      "wordBank": ["clean", "big", "dark"],
+      "hintMm": "မီးဖိုချောင်က သေးပေမဲ့ အရမ်း... (သန့်ရှင်းတယ်)",
+      "feedbackEn": "Well done! Ko Zaw says the kitchen is small, but very clean.",
+      "feedbackMm": "တော်လိုက်တာ! မီးဖိုချောင်က သေးပေမဲ့ အရမ်းသန့်ရှင်းတယ် (very clean) လို့ ပြောသွားတာပါ။",
+      "srsSeed": {
+        "term": "next to the living room",
+        "meaningMm": "ဧည့်ခန်းဘေးမှာ",
+        "exampleEn": "There is a small balcony next to the living room."
+      }
+    },
+    {
+      "id": "a1-u8-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "Welcome to our new apartment!", "mm": "တို့ရဲ့ တိုက်ခန်းအသစ်က ကြိုဆိုပါတယ်!" },
+        { "en": "It is very bright.", "mm": "အလင်းရောင် အရမ်းကောင်းတယ်။" },
+        { "en": "How many bedrooms are there?", "mm": "အိပ်ခန်း ဘယ်နှခန်းရှိလဲ?" },
+        { "en": "It is small, but it is very clean.", "mm": "သေးပေမဲ့ အရမ်းသန့်ရှင်းတယ်။" }
+      ],
+      "closingNoteEn": "Great listening! Next, let's practice speaking about your own home.",
+      "closingNoteMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်အိမ်အကြောင်း ကိုယ်တိုင်ပြောကြည့်ရအောင်။"
+    }
+  ]
+}

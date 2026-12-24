@@ -1,0 +1,226 @@
+{
+  "lessonId": "c2-u3-l2",
+  "unitId": "c2-u3",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Epistemology, Critical Inquiry & Evidence Evaluation: Listening Practice",
+  "titleMm": "အသိပညာသီအိုရီ၊ ဝေဖန်ပိုင်းခြားစုံစမ်းမှုနှင့် အထောက်အထားဆန်းစစ်ခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u3-l3",
+  "slides": [
+    {
+      "id": "c2-u3-l2-s1",
+      "type": "intro",
+      "titleEn": "Auditing a Policy Study Under Peer Review",
+      "titleMm": "သုတေသနအစီရင်ခံစာကို ကျွမ်းကျင်ပညာရှင်များ စိစစ်ဆွေးနွေးမှု နားထောင်ခြင်း",
+      "scenarioEn": "Listen to research chair Dr. Nandar, econometrician U Htet Aung, and policy auditor Daw Ei Mon examine why a seemingly impressive micro-enterprise study failed evidentiary scrutiny.",
+      "scenarioMm": "သုတေသနဥက္ကဋ္ဌ ဒေါက်တာနန္ဒာ၊ စီးပွားရေးစာရင်းအင်းပညာရှင် ဦးထက်အောင်နှင့် မူဝါဒစစ်ဆေးသူ ဒေါ်အိမွန်တို့က အသေးစားလုပ်ငန်းစစ်တမ်းတစ်ခု အဘယ်ကြောင့် အထောက်အထားမခိုင်လုံဖြစ်ခဲ့ကြောင်း ဆွေးနွေးသည်ကို နားထောင်ပါ။",
+      "goalEn": "Spot sampling flaws, counterfactual reasoning, and calibrated epistemic hedging at 1.1x native speed.",
+      "goalMm": "1.1x မြန်နှုန်းတွင် နမူနာကောက်ယူမှု အားနည်းချက်၊ counterfactual သုံးသပ်ချက်နှင့် epistemic hedging တို့ကို တိကျစွာ ဖမ်းယူနိုင်မည်။"
+    },
+    {
+      "id": "c2-u3-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Auditing the Core Claim",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကအဆိုကို စိစစ်ခြင်း",
+      "speechRate": 1.1,
+      "contextHintEn": "Focus on what failed to corroborate the authors' thirty-percent survival claim.",
+      "contextHintMm": "၃၀ ရာခိုင်နှုန်း ရှင်သန်မှုတိုးတက်သည်ဟူသော အဆိုကို မည်သည့်အချက်အလက်က ထပ်လောင်းအတည်မပြုနိုင်ခဲ့သည်ကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "Let's review the draft impact assessment before it reaches the regional board. The headline claims a thirty-percent jump in micro-enterprise survival—yet I have serious epistemic reservations.",
+          "mm": "အစီရင်ခံစာမူကြမ်းကို ဒေသဆိုင်ရာဘုတ်အဖွဲ့ထံ မပို့မီ ပြန်လည်စိစစ်ကြရအောင်။ ခေါင်းစီးမှာ အသေးစားလုပ်ငန်းရှင်သန်မှု ၃၀ ရာခိုင်နှုန်း တိုးလာတယ်လို့ ဖော်ပြထားပေမဲ့ အထောက်အထားခိုင်လုံမှုအပေါ် ကျွန်မ လေးလေးနက်နက် စိုးရိမ်နေပါတယ်။"
+        },
+        {
+          "speaker": "U Htet Aung",
+          "gender": "male",
+          "en": "I share your concern, not least because the study relies on a single-year convenience sample. It mistakes post-subsidy survival for genuine causality—a textbook empirical fallacy.",
+          "mm": "ကျွန်တော်လည်း အလားတူစိုးရိမ်ပါတယ် — အဓိကအားဖြင့် တစ်နှစ်စာ အဆင်ပြေသလိုကောက်ထားတဲ့ နမူနာအပေါ်သာ မူတည်ထားလို့ပါ။ ထောက်ပံ့ကြေးရပြီးနောက် ရှင်သန်မှုကို တကယ့်အကြောင်းအကျိုးဆက်စပ်မှုလို့ မှားယွင်းယူဆထားတာဟာ လက်တွေ့အချက်အလက်ဆိုင်ရာ အမှားတစ်ခုပါပဲ။"
+        },
+        {
+          "speaker": "Daw Ei Mon",
+          "gender": "female",
+          "en": "Exactly. Worse still, the authors used a quick heuristic instead of running a falsifiable control comparison. Had it not been for our audit team cross-checking tax filings, that distortion would have gone straight to print.",
+          "mm": "ဟုတ်ပါတယ် — ပိုဆိုးတာက စာရေးသူတွေဟာ မှားကြောင်းသက်သေပြနိုင်တဲ့ နှိုင်းယှဉ်စမ်းသပ်မှု မလုပ်ဘဲ အမြန်မှတ်သားနည်းကိုပဲ သုံးထားတာပါ။ ကျွန်မတို့ စစ်ဆေးရေးအဖွဲ့က အခွန်မှတ်တမ်းတွေကို ပြန်လည်တိုက်ဆိုင်မစစ်ဆေးခဲ့ရင် ဒီလွဲချော်မှုဟာ ပုံနှိပ်ထုတ်ဝေတဲ့အဆင့်အထိ ရောက်သွားမှာပါ။"
+        },
+        {
+          "speaker": "U Htet Aung",
+          "gender": "male",
+          "en": "And once we reviewed the independent municipal records, they failed to corroborate any lasting gain beyond six months.",
+          "mm": "လွတ်လပ်တဲ့ စည်ပင်မှတ်တမ်းတွေကို ပြန်ကြည့်လိုက်တဲ့အခါမှာလည်း ၆ လထက်ကျော်လွန်တဲ့ ရေရှည်တိုးတက်မှုကို ထပ်လောင်းအတည်ပြုနိုင်ခြင်း မရှိပါဘူး။"
+        },
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "Then our recommendation is straightforward: until multi-year datasets corroborate the claim, it would be premature to conclude that the subsidy drove sustainable growth.",
+          "mm": "ဒါဆိုရင် ကျွန်မတို့ရဲ့ အကြံပြုချက်က ရှင်းပါတယ် — နှစ်ရှည်အချက်အလက်တွေက ဒီအဆိုကို ထပ်လောင်းအတည်မပြုနိုင်မီ ထောက်ပံ့ကြေးကြောင့် ရေရှည်တိုးတက်မှုဖြစ်လာတယ်လို့ ကောက်ချက်ချဖို့ စောလွန်းပါသေးတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u3-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Transcript & Methodological Markers",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စာသားနှင့် နည်းစနစ်ဆိုင်ရာ အချက်ပြများ",
+      "speechRate": 1.1,
+      "contextHintEn": "Track 'not least because', 'Had it not been for', and 'it would be premature to conclude that'.",
+      "contextHintMm": "'not least because'၊ 'Had it not been for' နှင့် 'it would be premature to conclude that' အသုံးအနှုန်းများကို လိုက်လံကြည့်ရှုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "Let's review the draft impact assessment before it reaches the regional board. The headline claims a thirty-percent jump in micro-enterprise survival—yet I have serious epistemic reservations.",
+          "mm": "အစီရင်ခံစာမူကြမ်းကို ဒေသဆိုင်ရာဘုတ်အဖွဲ့ထံ မပို့မီ ပြန်လည်စိစစ်ကြရအောင်။ ခေါင်းစီးမှာ အသေးစားလုပ်ငန်းရှင်သန်မှု ၃၀ ရာခိုင်နှုန်း တိုးလာတယ်လို့ ဖော်ပြထားပေမဲ့ အထောက်အထားခိုင်လုံမှုအပေါ် ကျွန်မ လေးလေးနက်နက် စိုးရိမ်နေပါတယ်။"
+        },
+        {
+          "speaker": "U Htet Aung",
+          "gender": "male",
+          "en": "I share your concern, not least because the study relies on a single-year convenience sample. It mistakes post-subsidy survival for genuine causality—a textbook empirical fallacy.",
+          "mm": "ကျွန်တော်လည်း အလားတူစိုးရိမ်ပါတယ် — အဓိကအားဖြင့် တစ်နှစ်စာ အဆင်ပြေသလိုကောက်ထားတဲ့ နမူနာအပေါ်သာ မူတည်ထားလို့ပါ။ ထောက်ပံ့ကြေးရပြီးနောက် ရှင်သန်မှုကို တကယ့်အကြောင်းအကျိုးဆက်စပ်မှုလို့ မှားယွင်းယူဆထားတာဟာ လက်တွေ့အချက်အလက်ဆိုင်ရာ အမှားတစ်ခုပါပဲ။"
+        },
+        {
+          "speaker": "Daw Ei Mon",
+          "gender": "female",
+          "en": "Exactly. Worse still, the authors used a quick heuristic instead of running a falsifiable control comparison. Had it not been for our audit team cross-checking tax filings, that distortion would have gone straight to print.",
+          "mm": "ဟုတ်ပါတယ် — ပိုဆိုးတာက စာရေးသူတွေဟာ မှားကြောင်းသက်သေပြနိုင်တဲ့ နှိုင်းယှဉ်စမ်းသပ်မှု မလုပ်ဘဲ အမြန်မှတ်သားနည်းကိုပဲ သုံးထားတာပါ။ ကျွန်မတို့ စစ်ဆေးရေးအဖွဲ့က အခွန်မှတ်တမ်းတွေကို ပြန်လည်တိုက်ဆိုင်မစစ်ဆေးခဲ့ရင် ဒီလွဲချော်မှုဟာ ပုံနှိပ်ထုတ်ဝေတဲ့အဆင့်အထိ ရောက်သွားမှာပါ။"
+        },
+        {
+          "speaker": "U Htet Aung",
+          "gender": "male",
+          "en": "And once we reviewed the independent municipal records, they failed to corroborate any lasting gain beyond six months.",
+          "mm": "လွတ်လပ်တဲ့ စည်ပင်မှတ်တမ်းတွေကို ပြန်ကြည့်လိုက်တဲ့အခါမှာလည်း ၆ လထက်ကျော်လွန်တဲ့ ရေရှည်တိုးတက်မှုကို ထပ်လောင်းအတည်ပြုနိုင်ခြင်း မရှိပါဘူး။"
+        },
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "Then our recommendation is straightforward: until multi-year datasets corroborate the claim, it would be premature to conclude that the subsidy drove sustainable growth.",
+          "mm": "ဒါဆိုရင် ကျွန်မတို့ရဲ့ အကြံပြုချက်က ရှင်းပါတယ် — နှစ်ရှည်အချက်အလက်တွေက ဒီအဆိုကို ထပ်လောင်းအတည်မပြုနိုင်မီ ထောက်ပံ့ကြေးကြောင့် ရေရှည်တိုးတက်မှုဖြစ်လာတယ်လို့ ကောက်ချက်ချဖို့ စောလွန်းပါသေးတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u3-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Pronunciation Tip: /hjʊə/ & Academic Stress Shifts",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်လမ်းညွှန် — အသံဖိထွက်မှုနှင့် ဗျည်းတွဲ",
+      "focusSound": "Stress in 'ep-i-STE-mic', 'cor-ROB-o-rate', and initial /hj/ in 'heu-RIS-tic'",
+      "tipEn": "In 'epistemic', stress the third syllable ('ep-i-STEE-mik'). In 'corroborate', stress the second syllable ('kuh-ROB-uh-rayt') rather than the first. For 'heuristic', sound the initial /hj/ glide cleanly ('hyoo-RIS-tik') and hit the middle syllable.",
+      "tipMm": "'epistemic' တွင် တတိယအသံ ('STEE') ကို ဖိထွက်ပါ။ 'corroborate' တွင် ဒုတိယအသံ ('ROB') ကို ဖိထွက်ပါ။ 'heuristic' တွင် ရှေ့ဆုံး 'h' အသံပါအောင် 'ဟျူး-ရစ်စ်-တစ်ခ်' ဟုထွက်ပြီး အလယ်အသံကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "epistemic",
+          "ipa": "/ˌepɪˈstiːmɪk/",
+          "mmGuide": "အက်ပ်-ပီ-စတီး-မစ်ခ် ('စတီး' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "corroborate",
+          "ipa": "/kəˈrɒbəreɪt/",
+          "mmGuide": "က-ရော့ဘ်-ဘ-ရိတ်တ် ('ရော့ဘ်' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "heuristic",
+          "ipa": "/hjʊəˈrɪstɪk/",
+          "mmGuide": "ဟျူး-ရစ်စ်-တစ်ခ် ('ရစ်စ်' ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c2-u3-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Diagnosing the Flaw",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၁ — နည်းစနစ်အားနည်းချက် ဖော်ထုတ်ခြင်း",
+      "promptEn": "Why did U Htet Aung describe the study's conclusion as a 'textbook empirical fallacy'?",
+      "promptMm": "ဦးထက်အောင်က သုတေသန၏ နိဂုံးချုပ်ချက်ကို 'empirical fallacy' ဟု အဘယ်ကြောင့် သုံးသပ်ခဲ့သနည်း။",
+      "audioText": "I share your concern, not least because the study relies on a single-year convenience sample. It mistakes post-subsidy survival for genuine causality—a textbook empirical fallacy.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because it relied on a single-year convenience sample and mistook post-subsidy survival for causality",
+          "textMm": "တစ်နှစ်စာ အဆင်ပြေသလိုကောက်ယူထားသော နမူနာကိုသုံးပြီး ထောက်ပံ့ကြေးနောက်ပိုင်းရှင်သန်မှုကို အကြောင်းအကျိုးဆက်စပ်မှုဟု မှားယွင်းယူဆသောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because the sample size exceeded ten years of municipal records",
+          "textMm": "နမူနာပမာဏသည် ဆယ်နှစ်စာ စည်ပင်မှတ်တမ်းထက် ကျော်လွန်နေသောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because the regional board refused to fund any micro-enterprises",
+          "textMm": "ဒေသဆိုင်ရာဘုတ်အဖွဲ့က အသေးစားလုပ်ငန်းများကို ရန်ပုံငွေပေးရန် ငြင်းဆန်သောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because tax filings were unavailable in every township",
+          "textMm": "မြို့နယ်တိုင်းတွင် အခွန်မှတ်တမ်းများ မရှိသောကြောင့်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact—a convenience sample over one year cannot establish genuine causal impact.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — တစ်နှစ်စာ အဆင်ပြေသလိုကောက်ထားသော နမူနာဖြင့် တကယ့်အကြောင်းအကျိုးဆက်စပ်မှုကို မသတ်မှတ်နိုင်ပါ။"
+    },
+    {
+      "id": "c2-u3-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Independent Verification",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၂ — လွတ်လပ်စွာ အတည်ပြုစစ်ဆေးမှု",
+      "promptEn": "Decide whether the statement aligns with the audit team's findings.",
+      "promptMm": "အောက်ပါဝါကျသည် စစ်ဆေးရေးအဖွဲ့၏ တွေ့ရှိချက်နှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "audioText": "And once we reviewed the independent municipal records, they failed to corroborate any lasting gain beyond six months.",
+      "statementEn": "Independent municipal records corroborated durable business survival gains lasting well over a year.",
+      "statementMm": "လွတ်လပ်သော စည်ပင်မှတ်တမ်းများက တစ်နှစ်ကျော်ကြာ ရေရှည်လုပ်ငန်းရှင်သန်မှု တိုးတက်လာကြောင်း ထပ်လောင်းအတည်ပြုပေးခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Municipal records failed to corroborate any lasting gain beyond six months.",
+      "feedbackMm": "မှားပါသည်။ စည်ပင်မှတ်တမ်းများတွင် ၆ လထက်ကျော်လွန်သော ရေရှည်တိုးတက်မှုကို အတည်မပြုနိုင်ခဲ့ပါ။"
+    },
+    {
+      "id": "c2-u3-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capturing the Epistemic Hedge",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၃ — Epistemic Hedge ကို ဖြည့်သွင်းခြင်း",
+      "promptEn": "Listen to Dr. Nandar's closing recommendation and type the exact missing words.",
+      "promptMm": "ဒေါက်တာနန္ဒာ၏ နိဂုံးချုပ်အကြံပြုချက်ကို နားထောင်ပြီး ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "audioText": "Until multi-year datasets corroborate the claim, it would be premature to conclude that the subsidy drove sustainable growth.",
+      "mode": "type",
+      "sentenceParts": [
+        "Until multi-year datasets ",
+        " the claim, it would be ",
+        " to conclude that the subsidy drove ",
+        " growth."
+      ],
+      "correctAnswers": [
+        "corroborate",
+        "premature",
+        "sustainable"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ထပ်လောင်းအတည်ပြု / စောလွန်းသော / ရေရှည်တည်တံ့သော",
+      "feedbackEn": "Accurate—'corroborate', 'premature', and 'sustainable' capture the exact C2 audit conclusion.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤစကားလုံး ၃ လုံးက စိစစ်ရေးအဖွဲ့၏ နိဂုံးချုပ်ချက်ကို အတိအကျဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u3-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "convenience sample vs. falsifiable control",
+          "mm": "အဆင်ပြေသလိုကောက်ယူနမူနာ နှင့် နှိုင်းယှဉ်စမ်းသပ်မှု"
+        },
+        {
+          "en": "failed to corroborate any lasting gain",
+          "mm": "ရေရှည်တိုးတက်မှုကို ထပ်လောင်းအတည်မပြုနိုင်ခဲ့"
+        },
+        {
+          "en": "premature to conclude that…",
+          "mm": "...ဟု ကောက်ချက်ချရန် စောလွန်းသည်"
+        }
+      ],
+      "closingNoteEn": "Next, you will practice articulating evidence audits and epistemic hedging aloud at 1.1x native pace.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အထောက်အထားစိစစ်မှုနှင့် epistemic hedging တို့ကို 1.1x မြန်နှုန်းဖြင့် ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

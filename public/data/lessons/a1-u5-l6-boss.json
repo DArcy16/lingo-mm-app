@@ -1,0 +1,232 @@
+{
+  "lessonId": "a1-u5-l6",
+  "unitId": "a1-u5",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Numbers, Prices & Shopping: Unit Boss Quiz",
+  "titleMm": "ကိန်းဂဏန်း၊ ဈေးနှုန်းနှင့် ဈေးဝယ်ခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u6-l1",
+  "slides": [
+    {
+      "id": "a1-u5-l6-s1",
+      "type": "mcq",
+      "promptEn": "Choose the correct question for one backpack.",
+      "promptMm": "ကျောပိုးအိတ်တစ်လုံးအတွက် မှန်ကန်သောဈေးမေးဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "How much is this backpack?",
+          "textMm": "How much is this backpack?"
+        },
+        {
+          "id": "b",
+          "textEn": "How much are this backpack?",
+          "textMm": "How much are this backpack?"
+        },
+        {
+          "id": "c",
+          "textEn": "This backpack how much is?",
+          "textMm": "This backpack how much is?"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! One item uses 'How much is this...?'.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ပစ္စည်းတစ်ခုတည်းအတွက် 'How much is this...?' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l6-s2",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the question for a pair of pants.",
+      "promptMm": "ဘောင်းဘီ (these pants) အတွက် မှန်ကန်သောကြိယာကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "Excuse me, how much ",
+        " these pants?"
+      ],
+      "correctAnswers": [
+        "are"
+      ],
+      "wordBank": [
+        "are",
+        "is",
+        "am"
+      ],
+      "hintMm": "'these pants' က အများကိန်း (plural) ပုံစံဖြစ်လို့ 'are' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! 'pants' and 'shoes' are always plural in English.",
+      "feedbackMm": "မှန်ပါတယ်။ အင်္ဂလိပ်လိုမှာ pants နဲ့ shoes ကို အမြဲတမ်း အများကိန်း ('are') နဲ့ သုံးပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l6-s3",
+      "type": "mcq",
+      "promptEn": "Listen to the audio. What is the discount if you buy two items?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး နှစ်ထည်ဝယ်ရင် လျှော့ဈေးဘယ်လောက်ရလဲ ရွေးပါ။",
+      "audioText": "Today we have a ten percent discount if you buy two items.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "10% discount",
+          "textMm": "၁၀% လျှော့ဈေး"
+        },
+        {
+          "id": "b",
+          "textEn": "20% discount",
+          "textMm": "၂၀% လျှော့ဈေး"
+        },
+        {
+          "id": "c",
+          "textEn": "50% discount",
+          "textMm": "၅၀% လျှော့ဈေး"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! It is a 10% discount when you buy two items.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ နှစ်ထည်ဝယ်ရင် ၁၀% လျှော့ဈေးပါ။"
+    },
+    {
+      "id": "a1-u5-l6-s4",
+      "type": "word_order",
+      "promptEn": "Put the words in the right order to ask if you can try on a jacket.",
+      "promptMm": "ဂျာကင်ဝတ်စမ်းကြည့်လို့ရမလား မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "ဒီဂျာကင်ကို ဝတ်စမ်းကြည့်လို့ ရမလား။",
+      "scrambledWords": [
+        "jacket?",
+        "this",
+        "on",
+        "try",
+        "I",
+        "Can"
+      ],
+      "correctOrder": [
+        "Can",
+        "I",
+        "try",
+        "on",
+        "this",
+        "jacket?"
+      ],
+      "feedbackEn": "Perfect! 'Can I try on this jacket?' is natural and polite.",
+      "feedbackMm": "ဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l6-s5",
+      "type": "match_pairs",
+      "promptEn": "Match each shopping word with its Myanmar meaning.",
+      "promptMm": "ဈေးဝယ်စကားလုံးများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "cheap",
+          "rightText": "ဈေးသက်သာသော",
+          "audioText": "cheap"
+        },
+        {
+          "id": "b2",
+          "leftText": "discount",
+          "rightText": "လျှော့ဈေး",
+          "audioText": "discount"
+        },
+        {
+          "id": "b3",
+          "leftText": "fitting room",
+          "rightText": "အဝတ်လဲခန်း",
+          "audioText": "fitting room"
+        },
+        {
+          "id": "b4",
+          "leftText": "receipt",
+          "rightText": "ငွေရှင်းပြေစာ",
+          "audioText": "receipt"
+        }
+      ],
+      "feedbackEn": "All four pairs matched accurately!",
+      "feedbackMm": "လေးတွဲလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l6-s6",
+      "type": "true_false",
+      "promptEn": "Read the shop policy and decide: True or False?",
+      "promptMm": "ဆိုင်စည်းကမ်းကို ဖတ်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "excerptEn": "Please keep your receipt — size exchanges are free within 7 days!",
+      "statementEn": "Customers can exchange a size for free within 7 days if they keep the receipt.",
+      "statementMm": "ပြေစာသိမ်းထားရင် ၇ ရက်အတွင်း ဆိုက်ဒ်အခမဲ့ လဲလှယ်နိုင်တယ်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Free size exchanges are allowed within 7 days with a receipt.",
+      "feedbackMm": "မှန်ပါတယ်။ ပြေစာရှိရင် ၇ ရက်အတွင်း ဆိုက်ဒ်အခမဲ့ လဲလှယ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l6-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the phrase to tell the cashier you want to buy the shirt.",
+      "promptMm": "ဝယ်မယ်လို့ပြောတဲ့ အင်္ဂလိပ်စကားစုကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "It fits great! I will ",
+        " it, please."
+      ],
+      "correctAnswers": [
+        "take"
+      ],
+      "wordBank": [
+        "take",
+        "eat",
+        "sleep"
+      ],
+      "hintMm": "'ယူမယ်' လို့ ပြောချင်ရင် 'I will take it' ကို သုံးပါတယ်။",
+      "feedbackEn": "Correct! 'I will take it!' means 'I'll buy it!'",
+      "feedbackMm": "မှန်ပါတယ်။ 'I will take it!' က ဝယ်မယ်လို့ ပြောတဲ့ အသုံးအများဆုံးစကားစုပါ။"
+    },
+    {
+      "id": "a1-u5-l6-s8",
+      "type": "word_order",
+      "promptEn": "Arrange the words to ask if you can pay by mobile pay.",
+      "promptMm": "မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလား မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလား။",
+      "scrambledWords": [
+        "pay?",
+        "mobile",
+        "by",
+        "pay",
+        "I",
+        "Can"
+      ],
+      "correctOrder": [
+        "Can",
+        "I",
+        "pay",
+        "by",
+        "mobile",
+        "pay?"
+      ],
+      "feedbackEn": "Great job! 'Can I pay by mobile pay?' is clear and practical.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l6-s9",
+      "type": "short_answer",
+      "promptEn": "Final Boss Challenge: Write 2 sentences asking the price of an item and checking if they have your size.",
+      "promptMm": "နောက်ဆုံးစိန်ခေါ်မှု — ပစ္စည်းတစ်ခုရဲ့ ဈေးနှုန်းနဲ့ ကိုယ်လိုချင်တဲ့ဆိုက်ဒ် ရှိမရှိ မေးတဲ့ ဝါကျ ၂ ကြောင်း ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Example: Excuse me, how much is this jacket? Do you have it in size large?",
+      "requiredKeywords": [
+        "how much",
+        "size"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'How much is/are...?' correctly",
+          "mm": "'How much is/are...?' ကို မှန်ကန်စွာ သုံးထားတယ်"
+        },
+        {
+          "en": "Asked for a specific size politely",
+          "mm": "ဆိုက်ဒ်ကို ယဉ်ကျေးစွာ ထည့်မေးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "Excuse me, how much is this blue shirt? Do you have it in size medium, please?",
+      "modelAnswerMm": "တစ်ဆိတ်လောက် ဒီအပြာရောင်အင်္ကျီက ဘယ်လောက်လဲခင်ဗျာ။ M ဆိုက်ဒ် ရှိပါသလား။",
+      "feedbackEn": "Unit 5 Boss Quiz complete! You're ready for Unit 6: Places & Directions.",
+      "feedbackMm": "အခန်း (၅) Boss Quiz ပြီးဆုံးပါပြီ! အခန်း (၆) ကို ဆက်လေ့လာဖို့ အဆင်သင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

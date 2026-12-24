@@ -1,0 +1,192 @@
+{
+  "lessonId": "b1-u6-l1",
+  "unitId": "b1-u6",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Reporting Conversations & Updates: Foundation & Core Vocab",
+  "titleMm": "စကားပြောများနှင့် အကြောင်းကြားချက်များကို ပြန်လည်ပြောပြခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u6-l2",
+  "slides": [
+    {
+      "id": "b1-u6-l1-s1",
+      "type": "intro",
+      "titleEn": "Passing On Messages Accurately",
+      "titleMm": "တစ်ဆင့်စကားများကို တိကျမှန်ကန်စွာ ပြန်လည်ပြောပြခြင်း",
+      "scenarioEn": "At work and in daily life, you constantly report what a manager, client, or friend said. Mastering 'say vs. tell', tense backshifting, and reporting verbs makes your updates crystal clear.",
+      "scenarioMm": "အလုပ်မှာရော နေ့စဉ်ဘဝမှာပါ မန်နေဂျာ၊ client ဒါမှမဟုတ် သူငယ်ချင်းပြောလိုက်တဲ့စကားကို တစ်ဆင့်ပြန်ပြောရတဲ့အခါ 'say vs. tell'၊ ကာလနောက်ဆုတ်ပြောင်းလဲပုံနဲ့ reporting verbs တွေကို ကျွမ်းကျင်ဖို့ လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Learn 6 precise reporting verbs and master Reported Statements & Requests.",
+      "goalMm": "တိကျသော reporting verbs (၆) လုံးနှင့် Reported Speech ဝါကျတည်ဆောက်ပုံကို ကျွမ်းကျင်မည်။",
+      "previewWords": [
+        { "word": "mention", "mm": "ထည့်သွင်းပြောကြားသည်", "phonetic": "/ˈmen.ʃən/" },
+        { "word": "remind", "mm": "သတိပေးသည်", "phonetic": "/rɪˈmaɪnd/" },
+        { "word": "clarify", "mm": "ရှင်းလင်းအောင်ပြောပြသည်", "phonetic": "/ˈklær.ə.faɪ/" }
+      ]
+    },
+    {
+      "id": "b1-u6-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Reporting Verbs",
+      "titleMm": "တစ်ဆင့်ပြန်ပြောရာတွင် သုံးသော အဓိကကြိယာများ",
+      "cards": [
+        {
+          "id": "v-mention",
+          "word": "mention",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈmen.ʃən/",
+          "mm": "ထည့်သွင်းပြောကြားသည် / အမှတ်တမဲ့ပြောသည်",
+          "exampleEn": "She mentioned that the office might close early on Friday.",
+          "exampleMm": "သောကြာနေ့မှာ ရုံးစောစောပိတ်နိုင်တယ်လို့ သူမက ထည့်ပြောသွားတယ်။"
+        },
+        {
+          "id": "v-explain",
+          "word": "explain",
+          "partOfSpeech": "verb",
+          "phonetic": "/ɪkˈspleɪn/",
+          "mm": "ရှင်းပြသည်",
+          "exampleEn": "The engineer explained that the server needed a quick restart.",
+          "exampleMm": "အင်ဂျင်နီယာက ဆာဗာကို ခဏပြန်ဖွင့်ဖို့လိုကြောင်း ရှင်းပြခဲ့တယ်။"
+        },
+        {
+          "id": "v-promise",
+          "word": "promise",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈprɒm.ɪs/",
+          "mm": "ကတိပေးသည်",
+          "exampleEn": "The supplier promised to ship the spare parts by Monday.",
+          "exampleMm": "ပစ္စည်းပေးသွင်းသူက တနင်္လာနေ့အမီ အပိုပစ္စည်းတွေပို့ပေးမယ်လို့ ကတိပေးခဲ့တယ်။"
+        },
+        {
+          "id": "v-remind",
+          "word": "remind",
+          "partOfSpeech": "verb",
+          "phonetic": "/rɪˈmaɪnd/",
+          "mm": "သတိပေးသည် / အမှတ်ရစေသည်",
+          "exampleEn": "HR reminded us to submit our leave forms before noon.",
+          "exampleMm": "HR က မွန်းတည့်မတိုင်ခင် ခွင့်တိုင်စာတွေတင်ဖို့ ကျွန်တော်တို့ကို သတိပေးခဲ့တယ်။"
+        },
+        {
+          "id": "v-warn",
+          "word": "warn",
+          "partOfSpeech": "verb",
+          "phonetic": "/wɔːn/",
+          "mm": "သတိပေးတားမြစ်သည်",
+          "exampleEn": "The driver warned us not to leave bags on the front seat.",
+          "exampleMm": "ကားမောင်းသူက ရှေ့ခုံပေါ်မှာ အိတ်တွေမထားခဲ့ဖို့ သတိပေးခဲ့တယ်။"
+        },
+        {
+          "id": "v-clarify",
+          "word": "clarify",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈklær.ə.faɪ/",
+          "mm": "ရှင်းလင်းတိကျအောင် ပြောပြသည်",
+          "exampleEn": "Could you clarify what the client meant by 'phase two'?",
+          "exampleMm": "Client ပြောတဲ့ 'phase two' ဆိုတာ ဘာကိုဆိုလိုသလဲ ရှင်းပြပေးလို့ရမလား။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Reported Speech: say vs. tell & Backshifting",
+      "titleMm": "Reported Speech — say နှင့် tell ကွာခြားချက်နှင့် ကာလပြောင်းလဲပုံ",
+      "ruleTitleEn": "said (that)... vs. told + person + (that)... | asked/told + person + to V1",
+      "ruleTitleMm": "said နောက်တွင် လူမထည့်ရ / told နောက်တွင် လူထည့်ရသည်",
+      "explanationEn": "Never say 'He said me'. Use 'said (that) + clause' OR 'told + person + (that) + clause'. When reporting past speech, shift verbs one step back: am/is -> was, will -> would, can -> could. For requests/commands, use 'asked/told + person + (not) to + V1'.",
+      "explanationMm": "'He said me' လို့ ဘယ်တော့မှ မပြောပါနဲ့။ 'said (that)...' သို့မဟုတ် 'told + လူ + (that)...' ကို သုံးပါ။ အတိတ်ကပြောခဲ့တဲ့စကားကို ပြန်ပြောရင် ကာလကို တစ်ဆင့်နောက်ဆုတ်ပါ (is -> was, will -> would, can -> could)။ တောင်းဆို/ညွှန်ကြားချက်အတွက် 'asked/told + လူ + (not) to + V1' သုံးပါ။",
+      "formula": "said (that) S + past V | told [me/us] (that) S + past V | asked [me/us] (not) to + V1",
+      "examples": [
+        {
+          "en": "\"I will call tomorrow.\" -> She said (that) she would call the next day.",
+          "mm": "သူမက နောက်နေ့ဖုန်းဆက်မယ်လို့ ပြောခဲ့တယ်။",
+          "highlight": "said ... would call"
+        },
+        {
+          "en": "\"We can offer a discount.\" -> He told me they could offer a discount.",
+          "mm": "သူတို့ လျှော့ဈေးပေးနိုင်တယ်လို့ သူက ကျွန်တော့်ကို ပြောခဲ့တယ်။",
+          "highlight": "told me ... could offer"
+        },
+        {
+          "en": "\"Please don't share this link.\" -> She asked us not to share the link.",
+          "mm": "ဒီလင့်ခ်ကို မမျှဝေဖို့ သူမက ကျွန်တော်တို့ကို တောင်းဆိုခဲ့တယ်။",
+          "highlight": "asked us not to share"
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Correct Reported Sentence",
+      "titleMm": "မှန်ကန်သော Reported Speech ဝါကျကို ရွေးပါ",
+      "promptEn": "Direct speech: \"I am busy today.\" Which reported sentence is grammatically correct?",
+      "promptMm": "\"I am busy today.\" ကို တစ်ဆင့်ပြန်ပြောရာမှာ ဘယ်ဝါကျက သဒ္ဒါမှန်ကန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "He said me that he was busy." },
+        { "id": "b", "textEn": "He told that he was busy." },
+        { "id": "c", "textEn": "He told me that he was busy." },
+        { "id": "d", "textEn": "He told to me that he was busy." }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Spot on! 'told' takes a person directly with NO 'to' ('told me'), while 'said' never takes a person directly.",
+      "feedbackMm": "မှန်ပါတယ်။ 'told' နောက်မှာ 'to' မပါဘဲ လူကိုတိုက်ရိုက်ထည့်ရပြီး ('told me') 'said' နောက်မှာ လူတိုက်ရိုက်မထည့်ရပါဘူး။",
+      "srsSeed": {
+        "term": "told + person + (that)",
+        "meaningMm": "...ကို ...ဟု ပြောခဲ့သည် (to မထည့်ရ)",
+        "exampleEn": "He told me that he was busy."
+      }
+    },
+    {
+      "id": "b1-u6-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Backshift the Modal Verb (Typed)",
+      "titleMm": "ကာလနောက်ဆုတ်ပြောင်းလဲပြီး ရိုက်ထည့်ပါ",
+      "promptEn": "Direct speech: \"We will send the quote by Friday.\" Type the two missing words.",
+      "promptMm": "\"We will send the quote by Friday.\" ကို ပြန်ပြောဖို့ လိုနေတဲ့ စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "They promised that they ",
+        " ",
+        " the quote by Friday."
+      ],
+      "correctAnswers": ["would", "send"],
+      "hintMm": "'will' ကို နောက်ဆုတ်ရင် 'would' ဖြစ်ပြီး နောက်မှာ V1 (send) လိုက်ရပါတယ်။",
+      "feedbackEn": "Correct! 'will send' backshifts cleanly to 'would send'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'will send' ကို 'would send' အဖြစ် ပြောင်းရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l1-s6",
+      "type": "word_order",
+      "titleEn": "Report a Negative Request",
+      "titleMm": "တားမြစ်ချက်ကို တစ်ဆင့်ပြန်ပြောပါ",
+      "promptEn": "Arrange the words to report: \"Please don't forget the invoice.\"",
+      "promptMm": "\"Please don't forget the invoice.\" ကို ပြန်ပြောတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "မန်နေဂျာက ကျွန်တော်တို့ကို ငွေတောင်းခံလွှာ မမေ့ဖို့ သတိပေးခဲ့တယ်။",
+      "scrambledWords": ["to", "reminded", "The", "not", "manager", "forget", "us", "the", "invoice."],
+      "correctOrder": ["The", "manager", "reminded", "us", "not", "to", "forget", "the", "invoice."],
+      "feedbackEn": "Clean structure! Notice 'not' comes BEFORE 'to' ('reminded us not to forget').",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'not' ကို 'to' ရှေ့မှာ ('not to forget') ထားရပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "He said (that)... | He told me (that)... (NEVER 'said me' or 'told to me')",
+          "mm": "said နှင့် told တွဲဖက်အသုံးမှန်"
+        },
+        {
+          "en": "Backshift: am/is -> was | will -> would | can -> could",
+          "mm": "အတိတ်စကားပြန်ပြောရာတွင် ကာလတစ်ဆင့်နောက်ဆုတ်ခြင်း"
+        },
+        {
+          "en": "asked / reminded / warned + person + (not) to + V1",
+          "mm": "တောင်းဆိုချက်နှင့် သတိပေးချက်များ ပြန်ပြောခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a normal-speed (1.0x) team debrief after a supplier phone call.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ supplier နဲ့ ဖုန်းပြောပြီးနောက် အဖွဲ့သားတွေ အချင်းချင်းပြန်ပြောပြကြတာကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "lessonId": "b2-u12-l4",
+  "unitId": "b2-u12",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "Leading Without Borders: Pragmatic Diplomacy",
+  "titleMm": "နယ်နိမိတ်မဲ့ ဦးဆောင်မှု - လက်တွေ့ကျသော သံတမန်ရေးရာကျွမ်းကျင်မှု",
+  "xpReward": 25,
+  "nextLessonId": "b2-u12-l5",
+  "slides": [
+    {
+      "id": "b2-u12-l4-s1",
+      "type": "intro",
+      "titleEn": "B2 Capstone Reading",
+      "titleMm": "B2 အနှစ်ချုပ် စာဖတ်သင်ခန်းစာ",
+      "scenarioEn": "Read a governance essay by Dr. Tun Aung examining why modern global challenges—from climate resilience to digital standards—require coalition-building rather than unilateral orders.",
+      "scenarioMm": "ရာသီဥတုကြံ့ကြံ့ခံနိုင်စွမ်းမှ ဒစ်ဂျစ်တယ်စံနှုန်းများအထိ ခေတ်သစ်ကမ္ဘာ့စိန်ခေါ်မှုများကို တစ်ဖက်သတ်အမိန့်ထက် မဟာမိတ်ပူးပေါင်းဆောင်ရွက်မှုဖြင့် ဘာကြောင့်ဖြေရှင်းရသလဲဆိုသည်ကို ဒေါက်တာထွန်းအောင်၏ ဆောင်းပါးတွင် ဖတ်ရှုပါ။",
+      "goalEn": "Synthesize complex leadership arguments and master 6 governance terms bridging B2 to C1.",
+      "goalMm": "ခေါင်းဆောင်မှုဆိုင်ရာ အဆင့်မြင့်အကြောင်းပြချက်များကို ခြုံငုံနားလည်ပြီး B2 မှ C1 သို့ ကူးပြောင်းပေးမည့် ဝေါဟာရ ၆ လုံးကို လေ့လာရန်။"
+    },
+    {
+      "id": "b2-u12-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Leading Without Borders: Why Pragmatic Diplomacy Outlasts Control",
+      "titleMm": "နယ်နိမိတ်မဲ့ ဦးဆောင်မှု - လက်တွေ့ကျသော သံတမန်ရေးရာကျွမ်းကျင်မှု",
+      "format": "article",
+      "senderOrAuthor": "Dr. Tun Aung — Global Governance Fellow",
+      "paragraphs": [
+        "For decades, leadership was widely pictured as a single decisive figure issuing orders from the top. Yet in an interconnected century—where supply chains, public health, and digital privacy cross borders daily—unilateral decisions rarely survive contact with reality. Lasting progress now depends on building a durable coalition of partners who share both risk and responsibility.",
+        "Effective international leaders practice pragmatic diplomacy. Rather than waiting for perfect agreement on every detail, they use patient mediation to identify practical ground where competing stakeholders can act together today. Had regional climate initiatives waited for unanimous philosophical alignment, few coastal communities would have received early-warning systems in time.",
+        "Equally vital is earned legitimacy. A formal mandate on paper means little if local communities feel excluded from the decisions shaping their livelihoods. Should any cross-border program overlook ground-level realities, enthusiasm quickly fades into quiet resistance. Leaders who listen first and adapt policies to local evidence foster genuine resilience.",
+        "Ultimately, modern leadership is less about personal authority than long-term stewardship. Combining strategic foresight with humility allows teams to weather shocks, bridge cultural divides, and turn fragile agreements into institutions that endure."
+      ],
+      "glossary": [
+        {
+          "word": "coalition",
+          "mm": "ဘုံရည်မှန်းချက်အတွက် ပူးပေါင်းဖွဲ့စည်းထားသော မဟာမိတ်အဖွဲ့"
+        },
+        {
+          "word": "mediation",
+          "mm": "ကြားဝင်စေ့စပ်ညှိနှိုင်းပေးခြင်း"
+        },
+        {
+          "word": "legitimacy",
+          "mm": "တရားဝင်မှုနှင့် ယုံကြည်လက်ခံခံရမှု"
+        },
+        {
+          "word": "unilateral",
+          "mm": "တစ်ဖက်သတ်ဖြစ်သော"
+        },
+        {
+          "word": "foresight",
+          "mm": "အနာဂတ်ကို ကြိုတင်မြော်မြင်နိုင်စွမ်း"
+        },
+        {
+          "word": "stewardship",
+          "mm": "ရေရှည်တာဝန်ယူထိန်းသိမ်းစောင့်ရှောက်မှု"
+        }
+      ]
+    },
+    {
+      "id": "b2-u12-l4-s3",
+      "type": "mcq",
+      "titleEn": "Core Argument Check",
+      "titleMm": "အဓိကအကြောင်းပြချက် စစ်ဆေးခြင်း",
+      "promptEn": "Why does Dr. Tun Aung argue that unilateral top-down decisions rarely succeed in today's world?",
+      "promptMm": "ဒေါက်တာထွန်းအောင်က ယနေ့ခေတ်တွင် တစ်ဖက်သတ်အမိန့်ပေးဆုံးဖြတ်ချက်များ ဘာကြောင့် အောင်မြင်ခဲသနည်းဟု ဆိုထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because modern leaders no longer have formal mandates.",
+          "textMm": "ခေတ်သစ်ခေါင်းဆောင်များတွင် တရားဝင်လုပ်ပိုင်ခွင့် မရှိတော့သောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Because major challenges like supply chains and digital privacy cross borders and require shared coalitions.",
+          "textMm": "ထောက်ပံ့ရေးကွင်းဆက်နှင့် ဒစ်ဂျစ်တယ်ကိုယ်ရေးလုံခြုံမှုကဲ့သို့ စိန်ခေါ်မှုကြီးများသည် နယ်စပ်ဖြတ်ကျော်နေပြီး ပူးပေါင်းမဟာမိတ်လိုအပ်သောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Because coastal communities refuse early-warning systems.",
+          "textMm": "ကမ်းရိုးတန်းဒေသခံများက ကြိုတင်သတိပေးစနစ်ကို ငြင်းပယ်သောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Because mediation is faster than issuing a direct order.",
+          "textMm": "ကြားဝင်ညှိနှိုင်းခြင်းက တိုက်ရိုက်အမိန့်ပေးခြင်းထက် ပိုမြန်သောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Interconnected cross-border challenges require durable coalitions sharing risk and responsibility.",
+      "feedbackMm": "မှန်ပါတယ်။ နယ်စပ်ဖြတ်ကျော် စိန်ခေါ်မှုများကို ဖြေရှင်းရန် အန္တရာယ်နှင့်တာဝန်ကို မျှဝေယူမည့် ပူးပေါင်းမဟာမိတ်အဖွဲ့ လိုအပ်ကြောင်း ထောက်ပြထားသည်။"
+    },
+    {
+      "id": "b2-u12-l4-s4",
+      "type": "true_false",
+      "titleEn": "Detail Verification",
+      "titleMm": "အသေးစိတ်အချက်အလက် စစ်ဆေးခြင်း",
+      "promptEn": "Check the excerpt and decide if the statement is True or False.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "excerptEn": "A formal mandate on paper means little if local communities feel excluded from the decisions shaping their livelihoods. Should any cross-border program overlook ground-level realities, enthusiasm quickly fades into quiet resistance.",
+      "statementEn": "Having a formal written mandate guarantees that local communities will enthusiastically support a cross-border program.",
+      "statementMm": "စာရွက်ပေါ်တွင် တရားဝင်လုပ်ပိုင်ခွင့်ရှိရုံဖြင့် ဒေသခံများက နယ်စပ်ဖြတ်ကျော်စီမံကိန်းကို တက်ကြွစွာထောက်ခံမည်ဟု အာမခံနိုင်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The author stresses that a paper mandate means little without local inclusion and attention to ground-level realities.",
+      "feedbackMm": "မှားပါတယ်။ ဒေသခံများပါဝင်မှုနှင့် မြေပြင်အခြေအနေကို ထည့်သွင်းစဉ်းစားမှုမရှိလျှင် စာရွက်ပေါ်က လုပ်ပိုင်ခွင့်သက်သက်ဖြင့် မလုံလောက်ကြောင်း ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "b2-u12-l4-s5",
+      "type": "mcq",
+      "titleEn": "Vocabulary in Context",
+      "titleMm": "ဝါကျအတွင်း ဝေါဟာရနားလည်မှု",
+      "promptEn": "In paragraph 4, what does 'stewardship' imply about leadership?",
+      "promptMm": "စာပိုဒ် ၄ ပါ 'stewardship' သည် ခေါင်းဆောင်မှုနှင့်ပတ်သက်၍ ဘာကိုဆိုလိုသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Exercising absolute personal power over a team",
+          "textMm": "အဖွဲ့အပေါ် ကိုယ်ပိုင်အာဏာ အကြွင်းမဲ့ကျင့်သုံးခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Responsible long-term care for shared resources and institutions",
+          "textMm": "ဘုံအရင်းအမြစ်နှင့် အဖွဲ့အစည်းများကို ရေရှည်တာဝန်ယူထိန်းသိမ်းစောင့်ရှောက်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Avoiding difficult decisions during a crisis",
+          "textMm": "အကျပ်အတည်းကာလတွင် ခက်ခဲသောဆုံးဖြတ်ချက်များကို ရှောင်လွှဲခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Replacing formal institutions with informal chats",
+          "textMm": "တရားဝင်အဖွဲ့အစည်းများအစား အလွတ်သဘောဆွေးနွေးမှုများဖြင့် အစားထိုးခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Stewardship' emphasizes responsible, long-term care rather than short-term personal control.",
+      "feedbackMm": "မှန်ပါတယ်။ 'stewardship' ဆိုသည်မှာ ရေတိုကိုယ်ပိုင်အာဏာထက် ရေရှည်တာဝန်ယူထိန်းသိမ်းစောင့်ရှောက်ခြင်းကို အလေးပေးသည်။"
+    },
+    {
+      "id": "b2-u12-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Capstone Insight",
+      "titleMm": "အနှစ်ချုပ်အမြင်ကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type one glossary noun from the article meaning 'the ability to anticipate future developments'.",
+      "promptMm": "'အနာဂတ်ကို ကြိုတင်မြော်မြင်နိုင်စွမ်း' ဟု အဓိပ္ပာယ်ရသော နာမ်စကားလုံးကို ဆောင်းပါးထဲမှ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Combining strategic ",
+        " with humility helps institutions weather unexpected shocks."
+      ],
+      "correctAnswers": [
+        "foresight"
+      ],
+      "hintMm": "fore + sight (f... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Strategic foresight' is a key C1-level leadership phrase.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'strategic foresight' သည် C1 အဆင့် ခေါင်းဆောင်မှုဆိုင်ရာ အဓိကဝေါဟာရဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u12-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "စာဖတ်သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "coalition / mediation / legitimacy",
+          "mm": "မဟာမိတ်အဖွဲ့ / ကြားဝင်စေ့စပ်ညှိနှိုင်းခြင်း / တရားဝင်ယုံကြည်လက်ခံခံရမှု"
+        },
+        {
+          "en": "unilateral / foresight / stewardship",
+          "mm": "တစ်ဖက်သတ်ဖြစ်သော / ကြိုတင်မြော်မြင်နိုင်စွမ်း / ရေရှည်တာဝန်ယူစောင့်ရှောက်မှု"
+        }
+      ],
+      "closingNoteEn": "Next, write your B2 Capstone Executive Briefing Memo in Lesson 5.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ တွင် B2 အနှစ်ချုပ် အမှုဆောင်အစီရင်ခံစာတိုတစ်စောင် ရေးသားပါမည်။"
+    }
+  ]
+}

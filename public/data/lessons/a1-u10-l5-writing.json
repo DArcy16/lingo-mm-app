@@ -1,0 +1,125 @@
+{
+  "lessonId": "a1-u10-l5",
+  "unitId": "a1-u10",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Jobs & Workplaces: Sentence Writing",
+  "titleMm": "အလုပ်အကိုင်နှင့် လုပ်ငန်းခွင် — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u10-l6",
+  "slides": [
+    {
+      "id": "a1-u10-l5-s1",
+      "type": "intro",
+      "titleEn": "Write About Work",
+      "titleMm": "အလုပ်အကိုင်အကြောင်း ရေးသားခြင်း",
+      "scenarioEn": "In Myanmar, we put the workplace before 'အလုပ်လုပ်တယ်' (work). In English, put 'work / works' right after the person, then add the workplace!",
+      "scenarioMm": "မြန်မာလိုမှာ လုပ်ငန်းခွင်နေရာကို 'အလုပ်လုပ်တယ်' ရဲ့ အရှေ့မှာ ထားလေ့ရှိပါတယ်။ အင်္ဂလိပ်လိုမှာတော့ လူ (Subject) ပြီးတာနဲ့ 'work / works' ကို အရင်ရေးပြီးမှ လုပ်ငန်းခွင်နေရာကို နောက်မှာထားရပါတယ်။",
+      "goalEn": "Write clear sentences about jobs and workplaces using correct 'a/an' and 'work/works'.",
+      "goalMm": "'a/an' နဲ့ 'work/works' ကို မှန်ကန်စွာသုံးပြီး အလုပ်အကိုင်နဲ့ လုပ်ငန်းခွင်အကြောင်း စာတိုလေး ရေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "work at", "mm": "...မှာ အလုပ်လုပ်သည်", "phonetic": "ဝါ့ခ် အက်" },
+        { "word": "work in", "mm": "...ထဲမှာ အလုပ်လုပ်သည်", "phonetic": "ဝါ့ခ် အင်" },
+        { "word": "colleagues", "mm": "လုပ်ဖော်ကိုင်ဖက်များ", "phonetic": "ကော့လိဂ်(စ်)" }
+      ]
+    },
+    {
+      "id": "a1-u10-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese SOV → English SVO",
+      "titleMm": "မြန်မာ SOV မှ အင်္ဂလိပ် SVO သို့",
+      "patternTitleEn": "Person + works + Workplace",
+      "patternTitleMm": "လူ + works + လုပ်ငန်းခွင်နေရာ",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော့်အမေက", "role": "subject" },
+        { "label": "Workplace", "textMm": "ကျောင်းတစ်ကျောင်းမှာ", "role": "other" },
+        { "label": "Verb", "textMm": "အလုပ်လုပ်တယ်။", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "My mother", "role": "subject" },
+        { "label": "Verb", "textEn": "works", "role": "verb" },
+        { "label": "Workplace", "textEn": "at a school.", "role": "other" }
+      ],
+      "noteMm": "အင်္ဂလိပ်ဝါကျမှာ ကြိယာ 'works' ကို ကတ္တားနောက်မှာ ချက်ချင်းထားပြီး လုပ်ငန်းခွင်နေရာ ('at a school' / 'in an office') ကို နောက်ဆုံးမှာ ထားရေးပါ။"
+    },
+    {
+      "id": "a1-u10-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁)",
+      "promptEn": "Put the tiles in order to introduce your father's job.",
+      "promptMm": "အဖေ့အလုပ်အကိုင်ကို မိတ်ဆက်တဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ကျွန်တော့်အဖေက ဆရာဝန်တစ်ယောက်ပါ။",
+      "scrambledWords": ["a doctor.", "My father", "is"],
+      "correctOrder": ["My father", "is", "a doctor."],
+      "feedbackEn": "Clean and accurate! Don't forget 'a' before 'doctor'.",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! 'doctor' ရှေ့မှာ 'a' ထည့်ရတာကို မှတ်ထားပါ။"
+    },
+    {
+      "id": "a1-u10-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂)",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb form for 'He'.",
+      "promptMm": "'He' နဲ့ ကိုက်ညီတဲ့ ကြိယာပုံစံကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["He ", " at a clinic in Mandalay."],
+      "correctAnswers": ["works"],
+      "wordBank": ["works", "work", "working"],
+      "hintMm": "'He' နဲ့တွဲရင် 'work' နောက်မှာ '-s' ထည့်ရပါတယ်။",
+      "feedbackEn": "Correct! 'He works at a clinic in Mandalay.'",
+      "feedbackMm": "မှန်ပါတယ်! 'He works' လို့ '-s' ထည့်သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "He works at a clinic.",
+        "meaningMm": "သူက ဆေးခန်းမှာ အလုပ်လုပ်တယ်။",
+        "exampleEn": "He works at a clinic in Mandalay."
+      }
+    },
+    {
+      "id": "a1-u10-l5-s5",
+      "type": "word_order",
+      "titleEn": "Guided Builder 3",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃)",
+      "promptEn": "Arrange the tiles to describe your office and colleagues.",
+      "promptMm": "ရုံးနဲ့ လုပ်ဖော်ကိုင်ဖက်တွေအကြောင်း ပြောတဲ့ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကျွန်တော် ဖော်ရွေတဲ့ လုပ်ဖော်ကိုင်ဖက်တွေနဲ့ ရုံးတစ်ရုံးမှာ အလုပ်လုပ်တယ်။",
+      "scrambledWords": ["with friendly colleagues.", "in an office", "I", "work"],
+      "correctOrder": ["I", "work", "in an office", "with friendly colleagues."],
+      "feedbackEn": "Great sentence! 'I' + 'work' + 'in an office' + 'with friendly colleagues.'",
+      "feedbackMm": "ဝါကျအရမ်းလှပါတယ်! 'I' + 'work' + 'in an office' + 'with friendly colleagues.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u10-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Jobs & Workplaces",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — အလုပ်အကိုင်နှင့် လုပ်ငန်းခွင်",
+      "promptEn": "Write 2–3 short sentences about your job (or studies) and a family member's job. Include 'is' and 'work' (or 'works').",
+      "promptMm": "သင့်ရဲ့အလုပ် (သို့မဟုတ် ကျောင်းသားဖြစ်ကြောင်း) နဲ့ မိသားစုဝင်တစ်ဦးရဲ့ အလုပ်အကြောင်း ဝါကျတို ၂–၃ ကြောင်း ရေးကြည့်ပါ။ 'is' နဲ့ 'work' (သို့) 'works' ကို ထည့်သုံးပါ။",
+      "minWords": 10,
+      "placeholderEn": "I am a student. My sister is a nurse. She works at a clinic in Yangon...",
+      "requiredKeywords": ["work", "is"],
+      "selfCheckItems": [
+        { "en": "I used 'a' or 'an' before every job title.", "mm": "အလုပ်အကိုင်နာမည်တိုင်းရှေ့မှာ 'a' သို့မဟုတ် 'an' ထည့်ရေးထားတယ်။" },
+        { "en": "I used 'works' (with -s) for he/she/my sister/brother.", "mm": "He/She နဲ့တွဲတဲ့နေရာမှာ '-s' ပါတဲ့ 'works' ကို သုံးထားတယ်။" },
+        { "en": "I put the workplace at the end of the sentence.", "mm": "လုပ်ငန်းခွင်နေရာကို ဝါကျနောက်ဆုံးမှာ ထားရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "I am a designer and I work in a small office. My sister is a nurse. She works at a friendly clinic in Yangon.",
+      "modelAnswerMm": "ကျွန်တော်က ဒီဇိုင်နာတစ်ယောက်ဖြစ်ပြီး ရုံးသေးသေးလေးတစ်ခုမှာ အလုပ်လုပ်တယ်။ ကျွန်တော့်ညီမက သူနာပြုပါ။ သူမက ရန်ကုန်က ဖော်ရွေတဲ့ဆေးခန်းတစ်ခုမှာ အလုပ်လုပ်ပါတယ်။",
+      "feedbackEn": "Awesome writing! Compare your sentences with the model answer to double-check 'a/an' and 'works'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! နမူနာအဖြေလေးနဲ့ ယှဉ်ကြည့်ပြီး 'a/an' နဲ့ 'works' မှန်/မမှန် ပြန်စစ်ကြည့်ပါဦး။"
+    },
+    {
+      "id": "a1-u10-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "My father is a doctor.", "mm": "ကျွန်တော့်အဖေက ဆရာဝန်ပါ။" },
+        { "en": "My mother works at a school.", "mm": "ကျွန်တော့်အမေက ကျောင်းမှာ အလုပ်လုပ်တယ်။" },
+        { "en": "I work in an office with friendly colleagues.", "mm": "ကျွန်တော် ဖော်ရွေတဲ့ လုပ်ဖော်ကိုင်ဖက်တွေနဲ့ ရုံးမှာ အလုပ်လုပ်တယ်။" }
+      ],
+      "closingNoteEn": "You are ready for the Unit 10 Boss Quiz! Score 80% or higher to unlock Unit 11.",
+      "closingNoteMm": "အခန်း (၁၀) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်နေပါပြီ! ၈၀% နဲ့အထက်ရအောင် ဖြေပြီး အခန်း (၁၁) ကို ဖွင့်လိုက်ကြရအောင်။"
+    }
+  ]
+}

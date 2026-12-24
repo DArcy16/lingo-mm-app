@@ -1,0 +1,220 @@
+{
+  "lessonId": "a2-u8-l5",
+  "unitId": "a2-u8",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Rules, Signs & Conditions: Sentence Writing",
+  "titleMm": "စည်းကမ်းများ၊ ဆိုင်းဘုတ်များနှင့် အခြေအနေပြဝါကျများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u8-l6",
+  "slides": [
+    {
+      "id": "a2-u8-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Clear Rules & Conditions",
+      "titleMm": "စည်းကမ်းနှင့် အခြေအနေပြဝါကျများ ရှင်းလင်းစွာ ရေးသားခြင်း",
+      "scenarioEn": "A friend from abroad is staying at your apartment or visiting your study space for the weekend. Write clear, polite notes explaining one rule and one helpful 'If...' tip.",
+      "scenarioMm": "နိုင်ငံခြားက သူငယ်ချင်းတစ်ယောက် စနေတနင်္ဂနွေမှာ ကိုယ့်တိုက်ခန်း ဒါမှမဟုတ် စာလေ့လာခန်းမှာ လာတည်းမယ်ဆိုရင် စည်းကမ်း ၁ ခုနဲ့ အသုံးဝင်တဲ့ 'If...' အကြံပြုချက် ၁ ခုကို ယဉ်ကျေးရှင်းလင်းစွာ ရေးပေးပါမယ်။",
+      "goalEn": "Contrast Burmese '...ရင် ...မယ်' with English 'If + Present, ... will ...', complete 3 builders, and write a guest note.",
+      "goalMm": "မြန်မာ '...ရင် ...မယ်' နဲ့ အင်္ဂလိပ် 'If + Present, ... will ...' စီစဉ်ပုံကို နှိုင်းယှဉ်ပြီး ဝါကျ ၃ ကြောင်း တည်ဆောက်ကာ ဧည့်သည်မှတ်စုတို ကိုယ်တိုင်ရေးပါမယ်။"
+    },
+    {
+      "id": "a2-u8-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese '...ရင် ...မယ်' vs English 'If..., ... will ...'",
+      "titleMm": "မြန်မာ '...ရင် ...မယ်' နှင့် အင်္ဂလိပ် 'If..., ... will ...' ဝါကျစီစဉ်ပုံ",
+      "patternTitleEn": "Start with 'If', use Present Simple, add a comma, then 'will'",
+      "patternTitleMm": "'If' နဲ့စပြီး Present Simple သုံးပါ၊ ကော်မာခံပြီးမှ 'will + ကြိယာမူရင်း' ထည့်ပါ",
+      "burmeseOrderBlocks": [
+        {
+          "label": "Condition + ရင်",
+          "textMm": "မိုးရွာရင်",
+          "role": "other"
+        },
+        {
+          "label": "Subject",
+          "textMm": "ငါတို့",
+          "role": "subject"
+        },
+        {
+          "label": "Place",
+          "textMm": "အထဲမှာ",
+          "role": "object"
+        },
+        {
+          "label": "Verb + မယ်",
+          "textMm": "နေကြမယ်",
+          "role": "verb"
+        }
+      ],
+      "englishOrderBlocks": [
+        {
+          "label": "If + Present",
+          "textEn": "If it rains,",
+          "role": "other"
+        },
+        {
+          "label": "Subject",
+          "textEn": "we",
+          "role": "subject"
+        },
+        {
+          "label": "will + Verb",
+          "textEn": "will stay",
+          "role": "verb"
+        },
+        {
+          "label": "Place",
+          "textEn": "inside.",
+          "role": "object"
+        }
+      ],
+      "noteMm": "မြန်မာလို '...ရင်' က အခြေအနေအဆုံးမှာနေပေမယ့် အင်္ဂလိပ်မှာ 'If' ကို အရှေ့ဆုံးမှာထားပါ။ 'If' ပါတဲ့အပိုင်းမှာ 'will' လုံးဝမထည့်ဘဲ Present Simple ပဲသုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u8-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Helpful Guest Tip",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၁ — ဧည့်သည်အတွက် အသုံးဝင်တဲ့အကြံပြုချက်",
+      "promptEn": "Arrange the words to tell your guest how to get help.",
+      "promptMm": "Wi-Fi စကားဝှက်လိုရင် မက်ဆေ့ချ်ပို့လိုက်ပါဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "Wi-Fi စကားဝှက်လိုရင် ငါ့ကိုမက်ဆေ့ချ်ပို့လိုက်၊ ငါချက်ချင်းပြန်ပို့ပေးမယ်။",
+      "scrambledWords": [
+        "help",
+        "you",
+        "will",
+        "text",
+        "If",
+        "me,",
+        "I",
+        "you."
+      ],
+      "correctOrder": [
+        "If",
+        "you",
+        "text",
+        "me,",
+        "I",
+        "will",
+        "help",
+        "you."
+      ],
+      "feedbackEn": "Clean and warm! 'If you text me, I will help you.'",
+      "feedbackMm": "ရှင်းလင်းပြီး နွေးထွေးပါတယ်! If you text me, I will help you."
+    },
+    {
+      "id": "a2-u8-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: House Rules Note",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၂ — အိမ်စည်းကမ်းမှတ်စု",
+      "promptEn": "Complete the guest note using 'mustn't' and 'don't have to'.",
+      "promptMm": "ဧည့်သည်မှတ်စုကို 'mustn't' နဲ့ 'don't have to' မှန်ကန်စွာ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "You ",
+        " bring your own towel—there are clean ones in the closet—but you ",
+        " smoke on the balcony."
+      ],
+      "correctAnswers": [
+        "don't have to",
+        "mustn't"
+      ],
+      "wordBank": [
+        "don't have to",
+        "mustn't",
+        "must",
+        "will"
+      ],
+      "hintMm": "မျက်နှာသုတ်ပဝါ ယူလာဖို့မလိုဘူး (don't have to) + ဝရန်တာမှာ ဆေးလိပ်လုံးဝမသောက်ရ (mustn't)",
+      "feedbackEn": "Spot on! Clear difference between optional ('don't have to') and forbidden ('mustn't').",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! မလိုအပ်တာ ('don't have to') နဲ့ တားမြစ်တာ ('mustn't') ကို ကောင်းကောင်းခွဲခြားတတ်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u8-l5-s5",
+      "type": "mcq",
+      "titleEn": "Guided Builder 3: Spot the Correct Conditional",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၃ — သဒ္ဒါမှန်ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence has NO grammar mistake?",
+      "promptMm": "သဒ္ဒါအမှား လုံးဝမပါတဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "If you will forget the key, call the guard.",
+          "textMm": "If နောက်မှာ will ထည့်ထားလို့ မှား"
+        },
+        {
+          "id": "b",
+          "textEn": "If you forget the key, the guard will open the gate.",
+          "textMm": "သော့မေ့ခဲ့ရင် လုံခြုံရေးက တံခါးဖွင့်ပေးလိမ့်မယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "If you forgot the key, the guard will open the gate.",
+          "textMm": "Past + will မှား"
+        },
+        {
+          "id": "d",
+          "textEn": "You mustn't to forget the key.",
+          "textMm": "mustn't + to မှား"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'If you forget' (Present Simple) + 'will open' (future result).",
+      "feedbackMm": "မှန်ပါတယ်! 'If you forget' (Present Simple) နဲ့ 'will open' (အနာဂတ်ရလဒ်) ပါ။"
+    },
+    {
+      "id": "a2-u8-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Welcome Note for a Guest",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — ဧည့်သည်အတွက် ကြိုဆိုမှတ်စု",
+      "promptEn": "Write a 2–3 sentence welcome note for a friend staying at your home. Include one rule using 'mustn't' (or 'must') and one helpful 'If ..., ... will ...' tip.",
+      "promptMm": "ကိုယ့်အိမ်မှာ လာတည်းမယ့် သူငယ်ချင်းအတွက် ကြိုဆိုမှတ်စု စာကြောင်း ၂–၃ ကြောင်း ရေးပါ။ 'mustn't' (သို့) 'must' ပါတဲ့ စည်းကမ်း ၁ ခုနဲ့ 'If ..., ... will ...' ပါတဲ့ အကြံပြုချက် ၁ ခု ထည့်ရေးပါ။",
+      "minWords": 15,
+      "placeholderEn": "Welcome! Please remember you mustn't... If you need anything, I will...",
+      "requiredKeywords": [
+        "If",
+        "will"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'must' or 'mustn't' + base verb (no 'to')",
+          "mm": "'must' သို့မဟုတ် 'mustn't' + ကြိယာမူရင်း ('to' မပါဘဲ) သုံးထားသလား"
+        },
+        {
+          "en": "Used Present Simple right after 'If' (no 'will' in the If-part)",
+          "mm": "'If' နောက်မှာ Present Simple ကိုပဲ သုံးထားသလား"
+        },
+        {
+          "en": "Used 'will' in the result part of the sentence",
+          "mm": "ရလဒ်အပိုင်းမှာ 'will' မှန်ကန်စွာ သုံးထားသလား"
+        }
+      ],
+      "modelAnswerEn": "Welcome to my apartment! You don't have to bring snacks, but please remember you mustn't wear shoes inside the bedroom. If you get hungry at night, I will leave fresh fruit and tea in the kitchen for you.",
+      "modelAnswerMm": "ငါ့တိုက်ခန်းကနေ ကြိုဆိုပါတယ်! မုန့်တွေယူလာဖို့မလိုပါဘူး၊ ဒါပေမဲ့ အိပ်ခန်းထဲကို ဖိနပ်မစီးဝင်ဖို့တော့ သတိရပေးနော်။ ညဘက်ဗိုက်ဆာရင် မီးဖိုခန်းထဲမှာ သစ်သီးနဲ့ လက်ဖက်ရည် ချန်ထားပေးမယ်။",
+      "feedbackEn": "Warm and well-structured! Compare your note with the model answer above.",
+      "feedbackMm": "နွေးထွေးပြီး သပ်ရပ်ပါတယ်! ကိုယ်ရေးထားတာကို အပေါ်က နမူနာအဖြေနဲ့ တိုက်ကြည့်လိုက်ပါ။"
+    },
+    {
+      "id": "a2-u8-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "If + Present Simple, Subject + will + V1",
+          "mm": "If you need help, I will call you."
+        },
+        {
+          "en": "mustn't = strictly forbidden",
+          "mm": "လုံးဝမလုပ်ရ"
+        },
+        {
+          "en": "don't have to = not necessary",
+          "mm": "လုပ်ဖို့မလိုဘူး"
+        }
+      ],
+      "closingNoteEn": "Ready for the A2 Unit 8 Boss Quiz? Score 80%+ to master Rules, Signs & Conditions!",
+      "closingNoteMm": "A2 အခန်း ၈ Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက်ရအောင် ဖြေပြီး ဒီအခန်းကို အောင်မြင်စွာ ပြီးဆုံးလိုက်ပါ!"
+    }
+  ]
+}

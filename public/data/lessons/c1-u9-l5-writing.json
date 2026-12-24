@@ -1,0 +1,166 @@
+{
+  "lessonId": "c1-u9-l5",
+  "unitId": "c1-u9",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Drafting an Institutional Governance Brief",
+  "titleMm": "အဖွဲ့အစည်းအုပ်ချုပ်ရေး အကျဉ်းချုပ်စာတမ်း ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u9-l6",
+  "slides": [
+    {
+      "id": "c1-u9-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Formal Legal-Governance Recommendations",
+      "titleMm": "တရားဝင် ဥပဒေနှင့် အုပ်ချုပ်ရေး အကြံပြုချက်များ ရေးသားခြင်း",
+      "scenarioEn": "You are drafting a concise governance brief advising a municipal council on codifying procurement disclosure and ombudsman redress.",
+      "scenarioMm": "သင်သည် တင်ဒါထုတ်ဖော်ပြသမှုနှင့် ပြည်သူ့တိုင်ကြားစာစိစစ်ရေးမှူး၏ ကုစားဖြေရှင်းမှုကို စနစ်တကျပြဋ္ဌာန်းရန် မြို့တော်ကောင်စီအား အကြံပြုသည့် အကျဉ်းချုပ်စာတမ်းတစ်စောင် ရေးသားနေပါသည်။",
+      "goalEn": "Write a 50+ word C1 governance brief combining 'Pursuant to', 'stipulate that + S + V1', and 'Not only + inversion'.",
+      "goalMm": "'Pursuant to'၊ 'stipulate that + S + V1' နှင့် 'Not only' ပြောင်းပြန်ဝါကျတို့ကို ပေါင်းစပ်၍ စကားလုံး ၅၀ နှင့်အထက်ပါဝင်သော C1 အုပ်ချုပ်ရေးအကျဉ်းချုပ်စာတမ်းတစ်စောင် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u9-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C1 Governance Brief Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ C1 အုပ်ချုပ်ရေး အကျဉ်းချုပ်ပုံစံ",
+      "patternTitleEn": "Cite Authority (Pursuant to) → Codify Rule (Stipulate that + V1) → Show Dual Payoff (Not only + Aux + S + V)",
+      "patternTitleMm": "ဥပဒေကိုးကား (Pursuant to) → စည်းမျဉ်းပြဋ္ဌာန်း (Stipulate that + V1) → နှစ်ထပ်အကျိုးပြ (Not only + Aux + S + V)",
+      "burmeseOrderBlocks": [
+        "၁။ 'Pursuant to...' သုံး၍ သက်ဆိုင်ရာ ပြဋ္ဌာန်းဥပဒေ သို့မဟုတ် ပဋိညာဉ်ကို ကိုးကားကာ လုပ်ပိုင်ခွင့်နယ်ပယ်ကို အစပျိုးပါ",
+        "၂။ 'stipulate that + S + V1' ဖြင့် ဌာနတိုင်း တင်ဒါအချက်အလက် ထုတ်ဖော်ရမည်ဟု တိကျစွာ သတ်မှတ်ပါ",
+        "၃။ 'Not only + Aux + S + V, but … also …' ဖြင့် အဂတိလျော့နည်းစေရုံသာမက အဖွဲ့အစည်း၏ တရားဝင်ယုံကြည်မှုကိုပါ ခိုင်မာစေကြောင်း အဆုံးသတ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Pursuant to [statute/charter], [council/agency] holds jurisdiction to codify oversight.",
+        "2. Updated regulations should stipulate that every agency disclose [bids/subcontractors] and preserve due process.",
+        "3. Not only does independent redress deter abuse, but it also strengthens institutional legitimacy."
+      ],
+      "noteMm": "'stipulate that' နှင့် 'mandate that' နောက်တွင် အနည်းကိန်းကတ္တားဖြစ်သော်လည်း ကြိယာမူရင်း (disclose, publish, remain — s မပါ) ကိုသာ အသုံးပြုရန် အထူးသတိပြုပါ။"
+    },
+    {
+      "id": "c1-u9-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Grounding Legal Authority",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၁ - ဥပဒေအခြေခံကို ကိုးကားခြင်း",
+      "promptEn": "Assemble the formal opening sentence citing municipal jurisdiction.",
+      "promptMm": "မြို့တော်ကောင်စီ၏ စီရင်ပိုင်ခွင့်ကို ကိုးကားသည့် တရားဝင်အဖွင့်ဝါကျကို စီပါ။",
+      "meaningMm": "မြို့တော်ပဋိညာဉ်နှင့်အညီ ကောင်စီသည် အများပြည်သူတင်ဒါများအပေါ် ကြီးကြပ်စစ်ဆေးရေးစည်းမျဉ်းများ ပြဋ္ဌာန်းပိုင်ခွင့် ရှိပါသည်။",
+      "scrambledWords": [
+        "Pursuant to",
+        "holds jurisdiction",
+        "the municipal charter,",
+        "the council",
+        "to codify procurement oversight."
+      ],
+      "correctOrder": [
+        "Pursuant to",
+        "the municipal charter,",
+        "the council",
+        "holds jurisdiction",
+        "to codify procurement oversight."
+      ],
+      "feedbackEn": "Crisp statutory opening!",
+      "feedbackMm": "ဥပဒေကိုးကား အဖွင့်ဝါကျ အလွန်ကျစ်လျစ်သပ်ရပ်ပါသည်။"
+    },
+    {
+      "id": "c1-u9-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Drafting the Subjunctive Clause",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၂ - Subjunctive ပြဋ္ဌာန်းချက်ဝါကျ ရေးသားခြင်း",
+      "promptEn": "Select the exact words from the bank to codify the disclosure mandate.",
+      "promptMm": "ထုတ်ဖော်ပြသမှု တာဝန်ကို ပြဋ္ဌာန်းရန် စကားလုံးများကို ရွေးဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "The revised ",
+        " should stipulate that every municipal department ",
+        " subcontractor lists and uphold ",
+        " process."
+      ],
+      "correctAnswers": [
+        "statute",
+        "disclose",
+        "due"
+      ],
+      "wordBank": [
+        "statute",
+        "disclose",
+        "due",
+        "discloses",
+        "arbitration"
+      ],
+      "hintMm": "ပြဋ္ဌာန်းဥပဒေ (statute)၊ မူရင်းကြိယာ (disclose — s မပါ) နှင့် တရားဝင်လုပ်ထုံးလုပ်နည်း (due process) တို့ကို အစဉ်လိုက် ရွေးပါ။",
+      "feedbackEn": "Spot on! Notice 'disclose' (not 'discloses') after 'stipulate that every municipal department'.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'stipulate that every municipal department' နောက်တွင် 'discloses' မဟုတ်ဘဲ မူရင်းကြိယာ 'disclose' ကို ရွေးချယ်နိုင်ခဲ့သည်။"
+    },
+    {
+      "id": "c1-u9-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Emphasizing Dual Institutional Value",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၃ - နှစ်ထပ်အကျိုးကျေးဇူးကို အလေးပေးဖော်ပြခြင်း",
+      "promptEn": "Type the two missing words to complete the inverted closing sentence.",
+      "promptMm": "ပြောင်းပြန်ဝါကျ အဆုံးသတ်စာကြောင်း ပြည့်စုံစေရန် စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Not only ",
+        " an independent ombudsman provide timely redress, but it also strengthens institutional ",
+        "."
+      ],
+      "correctAnswers": [
+        "does",
+        "legitimacy"
+      ],
+      "hintMm": "အနည်းကိန်းအကူကြိယာ (d...) နှင့် 'တရားဝင်ယုံကြည်မှု' (l...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Authoritative and balanced! Ready for the full 50+ word governance brief.",
+      "feedbackMm": "ခံ့ညားပြီး မျှတပါသည်။ စကားလုံး ၅၀+ အုပ်ချုပ်ရေးအကျဉ်းချုပ်ရေးရန် အဆင်သင့်ဖြစ်ပါပြီ။"
+    },
+    {
+      "id": "c1-u9-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Institutional Governance Brief (50+ Words)",
+      "titleMm": "လွတ်လပ်စွာရေးသားခြင်း - အဖွဲ့အစည်းအုပ်ချုပ်ရေး အကျဉ်းချုပ်စာတမ်း (စကားလုံး ၅၀+)",
+      "promptEn": "Draft a 50+ word governance brief advising a municipal council on procurement transparency. Cite legal authority with 'Pursuant to', specify a disclosure rule using 'stipulate that + S + V1', and close with a 'Not only + inversion' sentence linking redress to institutional legitimacy.",
+      "promptMm": "တင်ဒါပွင့်လင်းမြင်သာမှုအတွက် မြို့တော်ကောင်စီသို့ အကြံပြုသည့် စကားလုံး ၅၀ နှင့်အထက် အုပ်ချုပ်ရေးအကျဉ်းချုပ်စာတမ်းတစ်စောင် ရေးပါ။ 'Pursuant to'၊ 'stipulate that + S + V1' နှင့် 'Not only' ပြောင်းပြန်ဝါကျတို့ကို ထည့်သွင်းအသုံးပြုပါ။",
+      "minWords": 50,
+      "placeholderEn": "Pursuant to the municipal charter, the council holds clear jurisdiction to codify...",
+      "requiredKeywords": [
+        "pursuant",
+        "stipulate",
+        "not only",
+        "redress",
+        "legitimacy"
+      ],
+      "selfCheckItems": [
+        "Grounded the recommendation in legal authority using 'Pursuant to…'",
+        "Used the formal mandative subjunctive ('stipulate/mandate that + singular subject + V1')",
+        "Applied accurate 'Not only + Aux + S + V, but … also …' inversion",
+        "Maintained an impartial, formal C1 institutional tone (50+ words)"
+      ],
+      "modelAnswerEn": "Pursuant to the municipal charter, the council holds clear jurisdiction to codify binding procurement safeguards. Updated administrative rules should stipulate that every department disclose subcontractor registries prior to contract execution and preserve due process even under emergency mandates. Pairing open bidding with an independent ombudsman ensures excluded bidders receive timely redress. Not only does transparent oversight shield the municipality from costly arbitration, but it also strengthens long-term institutional legitimacy and civic trust.",
+      "modelAnswerMm": "မြို့တော်ပဋိညာဉ်နှင့်အညီ ကောင်စီသည် အတည်ဖြစ်သော တင်ဒါကြီးကြပ်ရေးအကာအကွယ်များကို စနစ်တကျပြဋ္ဌာန်းရန် ရှင်းလင်းသော စီရင်ပိုင်ခွင့်ရှိပါသည်။ ပြင်ဆင်ထားသော အုပ်ချုပ်ရေးစည်းမျဉ်းများတွင် ဌာနတိုင်းသည် စာချုပ်မချုပ်ဆိုမီ တစ်ဆင့်ခံကန်ထရိုက်တာစာရင်းများကို ထုတ်ဖော်ပြသရမည်ဖြစ်ပြီး အရေးပေါ်လုပ်ပိုင်ခွင့်အောက်တွင်ပင် ဥပဒေလုပ်ထုံးလုပ်နည်းကို ထိန်းသိမ်းရမည်ဟု ပြဋ္ဌာန်းထားသင့်သည်။ ပွင့်လင်းသောတင်ဒါစနစ်ကို လွတ်လပ်သော ပြည်သူ့တိုင်ကြားစာစိစစ်ရေးမှူးနှင့် တွဲဖက်ခြင်းဖြင့် ချန်လှပ်ခံရသော တင်ဒါရှင်များအတွက် အချိန်မီကုစားဖြေရှင်းမှု ရရှိစေမည်ဖြစ်သည်။ ပွင့်လင်းမြင်သာသော ကြီးကြပ်စစ်ဆေးမှုသည် မြို့တော်ကို ကုန်ကျစရိတ်များသော ကြားဝင်ဖျန်ဖြေမှုများမှ ကာကွယ်ပေးရုံသာမက ရေရှည်အဖွဲ့အစည်းတရားဝင်ယုံကြည်မှုနှင့် ပြည်သူ့ယုံကြည်မှုကိုပါ ခိုင်မာစေပါသည်။",
+      "feedbackEn": "Impressive C1 institutional writing! Compare your brief with the model answer to check your subjunctive verb form and 'Not only' inversion.",
+      "feedbackMm": "C1 အဆင့် အဖွဲ့အစည်းအုပ်ချုပ်ရေး အရေးအသား အလွန်ကောင်းမွန်ပါသည်။ subjunctive ကြိယာပုံစံနှင့် 'Not only' ပြောင်းပြန်ဝါကျကို စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "c1-u9-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Complete",
+      "titleMm": "အရေးသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Pursuant to [statute/charter], …",
+          "mm": "အဆင့် ၁ - သက်ဆိုင်ရာ ဥပဒေ/ပဋိညာဉ်ကို ကိုးကား"
+        },
+        {
+          "en": "Move 2: stipulate that every department disclose…",
+          "mm": "အဆင့် ၂ - Subjunctive ဖြင့် တိကျသောစည်းမျဉ်း ပြဋ္ဌာန်း"
+        },
+        {
+          "en": "Move 3: Not only does oversight shield…, but it also strengthens legitimacy.",
+          "mm": "အဆင့် ၃ - ပြောင်းပြန်ဝါကျဖြင့် နှစ်ထပ်အကျိုးကျေးဇူးကို အလေးပေး"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C1 Unit 9 Boss Quiz! Score at least 80% across 9 mixed-skill challenges to master this unit.",
+      "closingNoteMm": "C1 Unit 9 Boss Quiz အတွက် အဆင်သင့်ဖြစ်ပါပြီ။ ကျွမ်းကျင်မှုစုံ စိန်ခေါ်မှု ၉ ခုတွင် အနည်းဆုံး ၈၀% ရရှိအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "lessonId": "c1-u8-l5",
+  "unitId": "c1-u8",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Drafting a Macroeconomic Risk Brief",
+  "titleMm": "မက်ခရိုစီးပွားရေး အန္တရာယ်အကျဉ်းချုပ် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u8-l6",
+  "slides": [
+    {
+      "id": "c1-u8-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Institutional Market Commentary",
+      "titleMm": "ဘဏ္ဍာရေးအဖွဲ့အစည်းများအတွက် ဈေးကွက်သုံးသပ်ချက် ရေးသားခြင်း",
+      "scenarioEn": "Your research desk has asked you to draft a concise Q4 macroeconomic risk brief for regional corporate CFOs.",
+      "scenarioMm": "သင့်သုတေသနဌာနက ဒေသတွင်း ကုမ္ပဏီ CFO များအတွက် တိုတောင်းကျစ်လျစ်သော စတုတ္ထသုံးလပတ် မက်ခရိုစီးပွားရေး အန္တရာယ်အကျဉ်းချုပ်တစ်စောင် ရေးသားပေးရန် တာဝန်ပေးထားပါသည်။",
+      "goalEn": "Write a 50+ word C1 market brief combining 'Seldom/Rarely + inversion', 'The + comparative…, the + comparative…', and 'Barring + N'.",
+      "goalMm": "'Seldom/Rarely' ပြောင်းပြန်ဝါကျ၊ 'The + comparative…, the + comparative…' နှင့် 'Barring + N' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၅၀ နှင့်အထက်ပါဝင်သော C1 ဈေးကွက်အကျဉ်းချုပ်တစ်စောင် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u8-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C1 Macro Brief Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ C1 မက်ခရိုစီးပွားရေး အကျဉ်းချုပ်ပုံစံ",
+      "patternTitleEn": "Signal Rarity (Seldom/Rarely) → Map Mechanism (The + comp…, the + comp…) → Hedge Outlook (Barring + N)",
+      "patternTitleMm": "ရှားပါးအခြေအနေပြ (Seldom/Rarely) → ယန္တရားချိတ်ဆက် (The + comp…, the + comp…) → ကန့်သတ်ခန့်မှန်း (Barring + N)",
+      "burmeseOrderBlocks": [
+        "၁။ 'Seldom' သို့မဟုတ် 'Rarely' ပြောင်းပြန်ဝါကျဖြင့် လက်ရှိငွေကြေးဖောင်းပွမှုနှင့် အတိုးနှုန်းအခြေအနေ ရှားပါးခက်ခဲပုံကို အစပျိုးပါ",
+        "၂။ 'The + comparative…, the + comparative…' သုံး၍ အတိုးနှုန်းကွာဟချက်နှင့် ငွေကြေးတန်ဖိုးကျဆင်းမှု ဆက်စပ်ပုံကို ရှင်းပြပါ",
+        "၃။ 'Barring + N' ဖြင့် ပြင်ပရိုက်ခတ်မှုမရှိလျှင် ဖြစ်လာမည့် ခန့်မှန်းချက်နှင့် ကုမ္ပဏီများ ကြိုတင်ကာကွယ်သင့်သည့်အချက်ကို အဆုံးသတ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Seldom / Rarely have [central banks / CFOs] navigated [macro challenge].",
+        "2. The tighter [liquidity / rate gap] becomes, the faster [currencies depreciate / costs climb].",
+        "3. Barring [an external energy/commodity shock], [outlook]—yet firms should lock in [hedging & fiscal buffers]."
+      ],
+      "noteMm": "ဘဏ္ဍာရေးအစီရင်ခံစာများတွင် '100% guaranteed' ကဲ့သို့ တစ်ဖက်သတ်အာမခံစကားများကို ရှောင်ကြဉ်ပြီး 'Barring...' နှင့် 'should stabilize' ကဲ့သို့ ချိန်ဆထားသော အသုံးအနှုန်းများကို အသုံးပြုပါ။"
+    },
+    {
+      "id": "c1-u8-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Inverted Opening Hook",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၁ - ပြောင်းပြန်ဝါကျ အဖွင့်စာကြောင်း",
+      "promptEn": "Assemble the authoritative opening sentence using 'Seldom' inversion.",
+      "promptMm": "'Seldom' ပြောင်းပြန်ဝါကျကိုသုံး၍ ခံ့ညားသော အဖွင့်ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ဒေသတွင်း ကုမ္ပဏီဘဏ္ဍာရေးမှူးများသည် ငွေဖြစ်လွယ်မှုတင်းကျပ်ခြင်းနှင့် ငွေကြေးဖောင်းပွမှုဖိအား နှစ်မျိုးလုံးကို တစ်ပြိုင်နက် ရင်ဆိုင်ရခဲပါသည်။",
+      "scrambledWords": [
+        "tight liquidity and inflationary pressure",
+        "Seldom",
+        "simultaneously.",
+        "have regional CFOs faced"
+      ],
+      "correctOrder": [
+        "Seldom",
+        "have regional CFOs faced",
+        "tight liquidity and inflationary pressure",
+        "simultaneously."
+      ],
+      "feedbackEn": "Strong institutional opener! 'Seldom have regional CFOs faced…' sets an immediate C1 tone.",
+      "feedbackMm": "အဖွင့်ဝါကျ အလွန်ခံ့ညားပါသည်။ 'Seldom have regional CFOs faced…' သည် C1 အဆင့် ဘဏ္ဍာရေးအစီရင်ခံစာဟန်ကို ချက်ချင်းပေါ်လွင်စေသည်။"
+    },
+    {
+      "id": "c1-u8-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Mapping the FX Mechanism",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၂ - ငွေလဲနှုန်းယန္တရား ချိတ်ဆက်ဖော်ပြခြင်း",
+      "promptEn": "Select the exact words from the bank to map the rate-currency relationship.",
+      "promptMm": "အတိုးနှုန်းနှင့် ငွေလဲနှုန်းဆက်စပ်မှုကို ဖော်ပြရန် စကားလုံးများကို ရွေးဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "The more ",
+        " major central banks turn, the faster unhedged currencies tend to ",
+        ", raising ",
+        " refinancing costs."
+      ],
+      "correctAnswers": [
+        "hawkish",
+        "depreciate",
+        "sovereign"
+      ],
+      "wordBank": [
+        "hawkish",
+        "depreciate",
+        "sovereign",
+        "austerity",
+        "stagflation"
+      ],
+      "hintMm": "တင်းကျပ်သော (hawkish)၊ တန်ဖိုးကျဆင်းသည် (depreciate) နှင့် နိုင်ငံတော်ကြွေးမြီ (sovereign) တို့ကို အစဉ်လိုက် ရွေးပါ။",
+      "feedbackEn": "Crisp macro-transmission sentence!",
+      "feedbackMm": "မက်ခရိုစီးပွားရေး ချိတ်ဆက်မှုဝါကျ အလွန်တိကျသပ်ရပ်ပါသည်။"
+    },
+    {
+      "id": "c1-u8-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Hedging the Q4 Forecast",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၃ - စတုတ္ထသုံးလပတ် ခန့်မှန်းချက်ကို ကန့်သတ်ရေးသားခြင်း",
+      "promptEn": "Type the two missing words to complete the hedged market recommendation.",
+      "promptMm": "ကန့်သတ်ခန့်မှန်းချက်နှင့် အကြံပြုချက်ဝါကျ ပြည့်စုံစေရန် စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " a fresh energy shock, inflation should ease by Q4, yet firms must maintain disciplined ",
+        " buffers."
+      ],
+      "correctAnswers": [
+        "Barring",
+        "fiscal"
+      ],
+      "hintMm": "'...မဖြစ်ပေါ်ခဲ့လျှင်' (B... စာလုံးကြီးဖြင့်) နှင့် 'ဘဏ္ဍာရေးဆိုင်ရာ' (f...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Calibrated and professional! Ready for the full 50+ word brief.",
+      "feedbackMm": "ချိန်ဆတိကျပြီး ပရော်ဖက်ရှင်နယ်ကျပါသည်။ စကားလုံး ၅၀+ အကျဉ်းချုပ်ရေးရန် အဆင်သင့်ဖြစ်ပါပြီ။"
+    },
+    {
+      "id": "c1-u8-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Q4 Macroeconomic Risk Brief (50+ Words)",
+      "titleMm": "လွတ်လပ်စွာရေးသားခြင်း - စတုတ္ထသုံးလပတ် မက်ခရိုစီးပွားရေး အန္တရာယ်အကျဉ်းချုပ် (စကားလုံး ၅၀+)",
+      "promptEn": "Draft a 50+ word Q4 macroeconomic risk brief for regional CFOs. Open with 'Seldom' or 'Rarely' inversion, explain liquidity or currency dynamics using 'the + comparative…, the + comparative…', and close with a hedged forecast using 'Barring' plus a hedging or fiscal-buffer recommendation.",
+      "promptMm": "ဒေသတွင်း ကုမ္ပဏီ CFO များအတွက် စကားလုံး ၅၀ နှင့်အထက် စတုတ္ထသုံးလပတ် မက်ခရိုစီးပွားရေး အန္တရာယ်အကျဉ်းချုပ်တစ်စောင် ရေးပါ။ 'Seldom' သို့မဟုတ် 'Rarely' ပြောင်းပြန်ဝါကျဖြင့် အစပျိုးပြီး 'the + comparative…, the + comparative…' နှင့် 'Barring' တို့ကို ထည့်သွင်းအသုံးပြုပါ။",
+      "minWords": 50,
+      "placeholderEn": "Seldom have regional CFOs navigated tight global liquidity and stubborn inflationary pressure simultaneously...",
+      "requiredKeywords": [
+        "liquidity",
+        "depreciate",
+        "barring",
+        "fiscal",
+        "hedging"
+      ],
+      "selfCheckItems": [
+        "Opened with accurate subject-auxiliary inversion ('Seldom/Rarely + aux + S + V')",
+        "Connected rate, liquidity, or currency shifts using a parallel double comparative ('The…, the…')",
+        "Hedged the Q4 forecast using 'Barring + noun phrase'",
+        "Recommended concrete fiscal discipline or currency hedging in formal C1 register (50+ words)"
+      ],
+      "modelAnswerEn": "Seldom have regional CFOs navigated tight global liquidity and stubborn inflationary pressure simultaneously. The longer major central banks maintain a hawkish stance, the faster unhedged emerging currencies tend to depreciate, inflating dollar-denominated refinancing costs and heightening stagflation risks. Barring an abrupt commodity or shipping shock, core inflation should moderate by the fourth quarter. Nevertheless, corporate treasurers should strengthen fiscal buffers and lock in prudent currency hedging before year-end debt maturities arrive.",
+      "modelAnswerMm": "ဒေသတွင်း ကုမ္ပဏီ CFO များသည် တင်းကျပ်သော ကမ္ဘာ့ငွေကြေးလည်ပတ်စီးဆင်းမှုနှင့် တင်းမာနေသော ငွေကြေးဖောင်းပွမှုဖိအား နှစ်မျိုးလုံးကို တစ်ပြိုင်နက် ကျော်ဖြတ်ရခဲပါသည်။ အဓိကဗဟိုဘဏ်များက တင်းကျပ်သော အတိုးနှုန်းမူဝါဒကို ကြာရှည်စွာ ဆက်လက်ထားရှိလေလေ အကာအကွယ်မယူထားသော ဖွံ့ဖြိုးဆဲငွေကြေးများက ပိုမိုလျင်မြန်စွာ တန်ဖိုးကျဆင်းလေလေ ဖြစ်ကာ ဒေါ်လာကြွေးမြီ ပြန်လည်ချေးငှားစရိတ်ကို မြင့်တက်စေပြီး stagflation အန္တရာယ်ကို ပိုမိုကြီးမားစေသည်။ ရုတ်တရက် ကုန်စည် သို့မဟုတ် ရေကြောင်းပို့ဆောင်ရေး ရိုက်ခတ်မှုမဖြစ်ပေါ်ခဲ့လျှင် စတုတ္ထသုံးလပတ်တွင် အခြေခံငွေကြေးဖောင်းပွမှု လျော့ကျလာသင့်သည်။ သို့သော် ကုမ္ပဏီဘဏ္ဍာရေးမှူးများအနေနဲ့ နှစ်ကုန်ကြွေးမြီသက်တမ်းမစေ့မီ ဘဏ္ဍာရေးအရန်ငွေများကို ခိုင်မာအောင်တည်ဆောက်ပြီး သတိရှိသော ငွေလဲနှုန်းအကာအကွယ် (currency hedging) များ ကြိုတင်ချိတ်ဆက်ထားသင့်ပါသည်။",
+      "feedbackEn": "Authoritative C1 financial writing! Compare your brief against the model answer to verify inversion word order and calibrated forecasting tone.",
+      "feedbackMm": "C1 အဆင့် ဘဏ္ဍာရေးအရေးအသား အလွန်ခံ့ညားပါသည်။ ပြောင်းပြန်ဝါကျစီစဉ်ပုံနှင့် ချိန်ဆထားသော ခန့်မှန်းချက်လေသံကို စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "c1-u8-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Complete",
+      "titleMm": "အရေးသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Seldom / Rarely + Aux + S + V (rarity hook)",
+          "mm": "အဆင့် ၁ - ပြောင်းပြန်ဝါကျဖြင့် ရှားပါးခက်ခဲသော အခြေအနေကို အစပျိုး"
+        },
+        {
+          "en": "Move 2: The [comp]…, the [comp]… (macro mechanism)",
+          "mm": "အဆင့် ၂ - အချိုးကျဝါကျဖြင့် ဈေးကွက်ယန္တရားကို ရှင်းပြ"
+        },
+        {
+          "en": "Move 3: Barring + N, [hedged forecast] + action",
+          "mm": "အဆင့် ၃ - Barring ဖြင့် ကန့်သတ်ခန့်မှန်းပြီး ကြိုတင်ကာကွယ်ရန် အကြံပြု"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C1 Unit 8 Boss Quiz! Score at least 80% across 9 mixed-skill challenges to master this unit.",
+      "closingNoteMm": "C1 Unit 8 Boss Quiz အတွက် အဆင်သင့်ဖြစ်ပါပြီ။ ကျွမ်းကျင်မှုစုံ စိန်ခေါ်မှု ၉ ခုတွင် အနည်းဆုံး ၈၀% ရရှိအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

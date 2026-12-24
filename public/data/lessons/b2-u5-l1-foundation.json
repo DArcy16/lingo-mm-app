@@ -1,0 +1,219 @@
+{
+  "lessonId": "b2-u5-l1",
+  "unitId": "b2-u5",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Urban Climate Vocab & Cause-Effect Precision",
+  "titleMm": "မြို့ပြရာသီဥတု ဝေါဟာရများနှင့် အကြောင်းအကျိုး တိကျစွာဖော်ပြပုံ",
+  "xpReward": 20,
+  "nextLessonId": "b2-u5-l2",
+  "slides": [
+    {
+      "id": "b2-u5-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to Climate, Sustainability & Urban Living",
+      "titleMm": "ရာသီဥတု၊ ရေရှည်တည်တံ့မှုနှင့် မြို့ပြနေထိုင်မှု သင်ခန်းစာမှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Rising summer temperatures, monsoon flooding, and heavy traffic affect cities across Southeast Asia. At B2 level, you need precise policy vocabulary and exact cause-and-effect grammar to propose practical urban solutions.",
+      "scenarioMm": "မြင့်တက်လာသော နွေရာသီအပူချိန်၊ မိုးတွင်းရေကြီးမှုနှင့် ယာဉ်ကြောပိတ်ဆို့မှုများသည် အရှေ့တောင်အာရှမြို့ကြီးများတွင် ရင်ဆိုင်နေရသော စိန်ခေါ်မှုများဖြစ်သည်။ B2 အဆင့်တွင် လက်တွေ့ကျသော မြို့ပြဖြေရှင်းနည်းများ တင်ပြနိုင်ရန် တိကျသော ဝေါဟာရနှင့် အကြောင်းအကျိုးသဒ္ဒါပုံစံများကို လေ့လာကြပါမယ်။",
+      "goalEn": "Master 6 urban-sustainability terms plus 'stem from / result in', 'It is high time + Past Simple', and 'ought to have + V3'.",
+      "goalMm": "မြို့ပြရေရှည်တည်တံ့ရေး ဝေါဟာရ (၆) လုံးနှင့် အကြောင်းအကျိုးဖော်ပြပုံ (stem from / result in)၊ 'It is high time + Past Simple' သဒ္ဒါပုံစံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "mitigate",
+        "emissions",
+        "resilient",
+        "congestion",
+        "infrastructure",
+        "sustainable"
+      ]
+    },
+    {
+      "id": "b2-u5-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Urban Sustainability Terms",
+      "titleMm": "မြို့ပြရေရှည်တည်တံ့ရေးအတွက် မရှိမဖြစ် ဝေါဟာရ (၆) လုံး",
+      "cards": [
+        {
+          "id": "b2-u5-v1",
+          "word": "mitigate",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈmɪt.ɪ.ɡeɪt/",
+          "mm": "အန္တရာယ် သို့မဟုတ် ဆိုးကျိုးကို လျော့ပါးသက်သာစေသည်",
+          "exampleEn": "Planting shade trees along main avenues helps mitigate extreme urban heat.",
+          "exampleMm": "လမ်းမကြီးများတစ်လျှောက် အရိပ်ရသစ်ပင်များ စိုက်ပျိုးခြင်းက ပြင်းထန်သော မြို့ပြအပူဒဏ်ကို လျော့ပါးစေသည်။"
+        },
+        {
+          "id": "b2-u5-v2",
+          "word": "emissions",
+          "partOfSpeech": "noun",
+          "phonetic": "/ɪˈmɪʃ.ənz/",
+          "mm": "ကာဗွန်နှင့် မီးခိုးငွေ့ ထုတ်လွှတ်မှုများ",
+          "exampleEn": "Expanding electric bus routes can sharply cut city transport emissions.",
+          "exampleMm": "လျှပ်စစ်ဘတ်စ်ကားလိုင်းများ တိုးချဲ့ခြင်းက မြို့တွင်းသယ်ယူပို့ဆောင်ရေး မီးခိုးငွေ့ထုတ်လွှတ်မှုကို သိသိသာသာ လျှော့ချနိုင်သည်။"
+        },
+        {
+          "id": "b2-u5-v3",
+          "word": "resilient",
+          "partOfSpeech": "adjective",
+          "phonetic": "/rɪˈzɪl.jənt/",
+          "mm": "ဒဏ်ခံနိုင်ရည်ရှိသော၊ အမြန်ပြန်လည်ထူထောင်နိုင်သော",
+          "exampleEn": "Upgraded drainage networks make coastal neighborhoods far more resilient to floods.",
+          "exampleMm": "အဆင့်မြှင့်တင်ထားသော ရေမြောင်းစနစ်များက ကမ်းရိုးတန်းရပ်ကွက်များကို ရေကြီးမှုဒဏ် ပိုမိုခံနိုင်ရည်ရှိစေသည်။"
+        },
+        {
+          "id": "b2-u5-v4",
+          "word": "congestion",
+          "partOfSpeech": "noun",
+          "phonetic": "/kənˈdʒes.tʃən/",
+          "mm": "ယာဉ်ကြောပိတ်ဆို့မှု",
+          "exampleEn": "Chronic traffic congestion wastes hours of productivity every week.",
+          "exampleMm": "နေ့စဉ်ဖြစ်ပွားနေသော ယာဉ်ကြောပိတ်ဆို့မှုက အပတ်စဉ် အလုပ်ချိန်နာရီပေါင်းများစွာကို အလဟဿဖြစ်စေသည်။"
+        },
+        {
+          "id": "b2-u5-v5",
+          "word": "infrastructure",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈɪn.frə.strʌk.tʃər/",
+          "mm": "လမ်း၊ တံတား၊ လျှပ်စစ်၊ ရေမြောင်းစသည့် အခြေခံအဆောက်အအုံ",
+          "exampleEn": "Reliable public transit requires steady investment in basic infrastructure.",
+          "exampleMm": "စိတ်ချရသော အများပြည်သူသယ်ယူပို့ဆောင်ရေးအတွက် အခြေခံအဆောက်အအုံတွင် စဉ်ဆက်မပြတ် ရင်းနှီးမြှုပ်နှံရန် လိုအပ်သည်။"
+        },
+        {
+          "id": "b2-u5-v6",
+          "word": "sustainable",
+          "partOfSpeech": "adjective",
+          "phonetic": "/səˈsteɪ.nə.bəl/",
+          "mm": "သဘာဝပတ်ဝန်းကျင်ကို မထိခိုက်ဘဲ ရေရှည်တည်တံ့နိုင်သော",
+          "exampleEn": "Solar-powered street lighting offers a sustainable way to cut municipal power bills.",
+          "exampleMm": "ဆိုလာလမ်းမီးများသည် စည်ပင်လျှပ်စစ်ကုန်ကျစရိတ်ကို လျှော့ချပေးနိုင်သော ရေရှည်တည်တံ့သည့် နည်းလမ်းဖြစ်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Cause-Effect Verbs & 'It is high time + Past Simple'",
+      "titleMm": "အကြောင်းအကျိုး ကြိယာများနှင့် 'It is high time + Past Simple'",
+      "ruleTitleEn": "Expressing Root Causes and Urgent Action",
+      "ruleTitleMm": "အခြေခံအကြောင်းရင်းနှင့် အရေးတကြီးလုပ်ဆောင်သင့်သည်များကို ဖော်ပြခြင်း",
+      "explanationEn": "Use 'stem from' to trace an effect back to its root cause (Effect stems from Cause) and 'result in' to move from cause to outcome (Cause results in Effect). To urge overdue action politely yet firmly, use 'It is high time + Subject + Past Simple'—even though the meaning is present/future!",
+      "explanationMm": "အကျိုးရလဒ်၏ အခြေခံအကြောင်းရင်းကို ညွှန်ပြရန် 'stem from' (အကျိုး stems from အကြောင်း) ကိုသုံးပြီး အကြောင်းမှအကျိုးသို့ပြရန် 'result in' ကိုသုံးပါ။ လုပ်သင့်တာကြာပြီဖြစ်ကြောင်း တိုက်တွန်းရန် 'It is high time + Subject + Past Simple (V2)' ကိုသုံးပါ (အဓိပ္ပာယ်မှာ လက်ရှိ/အနာဂတ်အတွက်ဖြစ်သော်လည်း ကြိယာကို V2 ထားရပါသည်)။",
+      "formula": "Effect + stems from + Cause  |  Cause + results in + Effect  |  It is high time + Subject + Past Simple (V2)",
+      "examples": [
+        {
+          "en": "Severe urban flooding often stems from blocked drainage and shrinking green spaces.",
+          "mm": "ပြင်းထန်သော မြို့ပြရေကြီးမှုသည် ပိတ်ဆို့နေသော ရေမြောင်းများနှင့် စိမ်းလန်းမြေနေရာ နည်းပါးလာခြင်းတို့မှ အရင်းခံလေ့ရှိသည်။"
+        },
+        {
+          "en": "Unchecked traffic congestion results in higher emissions and lost work hours.",
+          "mm": "မထိန်းချုပ်နိုင်သော ယာဉ်ကြောပိတ်ဆို့မှုသည် မီးခိုးငွေ့ထုတ်လွှတ်မှု ပိုများစေပြီး အလုပ်ချိန်များ ဆုံးရှုံးစေသည်။"
+        },
+        {
+          "en": "It is high time cities invested in shaded walkways and electric buses.",
+          "mm": "မြို့ကြီးများအနေဖြင့် အရိပ်ရလူသွားလမ်းများနှင့် လျှပ်စစ်ဘတ်စ်ကားများတွင် ရင်းနှီးမြှုပ်နှံသင့်ချိန် တန်နေပါပြီ။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Exact Policy Verb",
+      "titleMm": "တိကျသော မူဝါဒဆိုင်ရာ ကြိယာကို ရွေးပါ",
+      "promptEn": "Which verb means 'to make a negative impact or risk less severe'?",
+      "promptMm": "'ဆိုးကျိုး သို့မဟုတ် အန္တရာယ်တစ်ခုကို လျော့ပါးသက်သာစေသည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "mitigate",
+          "textMm": "လျော့ပါးသက်သာစေသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "congest",
+          "textMm": "ပိတ်ဆို့စေသည်"
+        },
+        {
+          "id": "c",
+          "textEn": "emit",
+          "textMm": "ထုတ်လွှတ်သည်"
+        },
+        {
+          "id": "d",
+          "textEn": "drain",
+          "textMm": "ရေစီးဆင်းစေသည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'Mitigate' is the go-to B2 verb for reducing climate, financial, or operational risks.",
+      "feedbackMm": "မှန်ပါတယ်။ ရာသီဥတု၊ ဘဏ္ဍာရေး သို့မဟုတ် လုပ်ငန်းဆိုင်ရာ ဆိုးကျိုးတွေကို လျော့ပါးစေတာကို 'mitigate' လို့ သုံးပါတယ်။",
+      "srsSeed": {
+        "word": "mitigate",
+        "mm": "အန္တရာယ် သို့မဟုတ် ဆိုးကျိုးကို လျော့ပါးသက်သာစေသည်",
+        "exampleEn": "Planting shade trees along main avenues helps mitigate extreme urban heat."
+      }
+    },
+    {
+      "id": "b2-u5-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Master 'It is high time + Past Simple'",
+      "titleMm": "'It is high time + Past Simple' ဝါကျဖြည့်စွက်ပါ",
+      "promptEn": "Type the correct verb form of 'upgrade' to express overdue urban action.",
+      "promptMm": "လုပ်သင့်တာကြာပြီဖြစ်ကြောင်း ဖော်ပြရန် 'upgrade' ၏ မှန်ကန်သော ကြိယာပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "It is high time local authorities ",
+        " our aging drainage infrastructure."
+      ],
+      "correctAnswers": [
+        "upgraded"
+      ],
+      "hintMm": "'It is high time + subject' နောက်တွင် Past Simple (V2) ကို အမြဲသုံးရပါသည်။",
+      "feedbackEn": "Spot on! Even though we mean now, 'It is high time' always takes the Past Simple ('upgraded').",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ လက်ရှိလုပ်သင့်တာကို ဆိုလိုပေမယ့် 'It is high time' နောက်မှာ Past Simple (upgraded) ကို အမြဲသုံးရပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l1-s6",
+      "type": "word_order",
+      "titleEn": "Trace an Effect to Its Root Cause",
+      "titleMm": "အကျိုးရလဒ်ကို အခြေခံအကြောင်းရင်းနှင့် ချိတ်ဆက်တည်ဆောက်ပါ",
+      "promptEn": "Order the chunks using 'stems from' accurately.",
+      "promptMm": "'stems from' ကို မှန်ကန်စွာအသုံးပြုပြီး ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "မြို့ပြယာဉ်ကြောပိတ်ဆို့မှု အများစုသည် အများပြည်သူသယ်ယူပို့ဆောင်ရေး အားနည်းခြင်းမှ အရင်းခံပါသည်။",
+      "scrambledWords": [
+        "weak public transit.",
+        "Much of our",
+        "stems from",
+        "urban congestion"
+      ],
+      "correctOrder": [
+        "Much of our",
+        "urban congestion",
+        "stems from",
+        "weak public transit."
+      ],
+      "feedbackEn": "Clean and exact! Effect ('urban congestion') comes first, followed by 'stems from' + Cause ('weak public transit').",
+      "feedbackMm": "ရှင်းလင်းမှန်ကန်ပါတယ်။ အကျိုးရလဒ်ကို အရင်ထားပြီး 'stems from' နောက်မှာ အကြောင်းရင်းကို ထည့်ရေးရပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "mitigate / emissions / resilient",
+          "mm": "လျော့ပါးစေသည် / မီးခိုးငွေ့ထုတ်လွှတ်မှု / ဒဏ်ခံနိုင်ရည်ရှိသော"
+        },
+        {
+          "en": "Effect stems from Cause",
+          "mm": "အကျိုးရလဒ်သည် အကြောင်းရင်းမှ အရင်းခံသည်"
+        },
+        {
+          "en": "It is high time + Subject + V2",
+          "mm": "…လုပ်သင့်ချိန် တန်နေပါပြီ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-person urban planning panel discussing heatwaves, transit, and shade canopies.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ မြို့ပြအပူဒဏ်နဲ့ သယ်ယူပို့ဆောင်ရေးအကြောင်း ပညာရှင် (၃) ဦး ဆွေးနွေးနေကြပုံကို နားထောင်ကြပါမယ်။"
+    }
+  ]
+}

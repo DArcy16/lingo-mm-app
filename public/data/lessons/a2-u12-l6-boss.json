@@ -1,0 +1,156 @@
+{
+  "lessonId": "a2-u12-l6",
+  "unitId": "a2-u12",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Past Habits, Childhood & Life Changes: Unit Boss Quiz",
+  "titleMm": "ငယ်ဘဝအလေ့အထများနှင့် ဘဝအပြောင်းအလဲများ — Unit Boss စာမေးပွဲ",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u1-l1",
+  "slides": [
+    {
+      "id": "a2-u12-l6-q1",
+      "type": "mcq",
+      "titleEn": "Boss Question 1",
+      "titleMm": "Boss မေးခွန်း (၁)",
+      "promptEn": "Choose the grammatically correct sentence about a childhood habit.",
+      "promptMm": "ငယ်ဘဝအလေ့အထအကြောင်း သဒ္ဒါမှန်ကန်သော ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "I used to riding my bike to school." },
+        { "id": "b", "textEn": "I used to ride my bike to school." },
+        { "id": "c", "textEn": "I use to rode my bike to school." },
+        { "id": "d", "textEn": "I was used to ride my bike to school." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Always use 'used to + V1' (base verb) for past habits.",
+      "feedbackMm": "မှန်ပါတယ်။ အတိတ်အလေ့အထအတွက် 'used to + V1' ကို အမြဲသုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l6-q2",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 2",
+      "titleMm": "Boss မေးခွန်း (၂)",
+      "promptEn": "Complete the negative past habit and present contrast.",
+      "promptMm": "အတိတ်အငြင်းအလေ့အထနှင့် လက်ရှိအခြေအနေကို ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "My sister didn't ",
+        " to like vegetables, but ",
+        " she eats salad every day."
+      ],
+      "correctAnswers": ["use", "now"],
+      "wordBank": ["use", "used", "now", "anymore"],
+      "hintMm": "'didn't' နောက်မှာ 'use' (d မပါ) နဲ့ 'အခုတော့' (now) ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! Drop the '-d' after 'didn't' -> 'didn't use to'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'didn't' ပါရင် 'use' မှာ -d မထည့်ဘဲ 'didn't use to' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l6-q3",
+      "type": "word_order",
+      "titleEn": "Boss Question 3",
+      "titleMm": "Boss မေးခွန်း (၃)",
+      "promptEn": "Arrange the words to ask about a past habit.",
+      "promptMm": "အတိတ်က အလေ့အထအကြောင်း မေးခွန်းတည်ဆောက်ပါ။",
+      "meaningMm": "မင်း အရင်က မန္တလေးမှာ နေခဲ့ဖူးလား။",
+      "scrambledWords": ["live", "Did", "Mandalay?", "use", "you", "to", "in"],
+      "correctOrder": ["Did", "you", "use", "to", "live", "in", "Mandalay?"],
+      "feedbackEn": "Great job! 'Did + subject + use to + V1?' is the exact question form.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ မေးခွန်းပုံစံ 'Did + S + use to + V1?' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l6-q4",
+      "type": "true_false",
+      "titleEn": "Boss Question 4",
+      "titleMm": "Boss မေးခွန်း (၄)",
+      "promptEn": "Decide if the following grammar rule is True or False.",
+      "promptMm": "အောက်ပါ သဒ္ဒါစည်းမျဉ်း မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "statementEn": "We should use 'I use to go to the gym every day' to talk about a current present habit.",
+      "statementMm": "လက်ရှိပစ္စုပ္ပန် အလေ့အထတစ်ခုကို ပြောဖို့ 'I use to go to the gym every day' လို့ သုံးသင့်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'used to' is ONLY for the past. For present habits, use Present Simple with 'usually' (e.g., 'I usually go to the gym').",
+      "feedbackMm": "မှားပါတယ်။ 'used to' ကို အတိတ်အတွက်ပဲ သုံးပါတယ်။ လက်ရှိအလေ့အထအတွက် 'usually + Present Simple' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l6-q5",
+      "type": "match_pairs",
+      "titleEn": "Boss Question 5",
+      "titleMm": "Boss မေးခွန်း (၅)",
+      "promptEn": "Match each English word with its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတစ်ခုချင်းစီကို မှန်ကန်တဲ့ မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "b1", "leftText": "neighborhood", "rightText": "ရပ်ကွက် / အိမ်နီးချင်းဝန်းကျင်" },
+        { "id": "b2", "leftText": "peaceful", "rightText": "ငြိမ်းချမ်းသော / အေးချမ်းသော" },
+        { "id": "b3", "leftText": "crowded", "rightText": "လူစည်ကားသော / ကျပ်ညပ်သော" },
+        { "id": "b4", "leftText": "childhood", "rightText": "ငယ်ဘဝ / ကလေးဘဝ" }
+      ],
+      "feedbackEn": "Awesome vocabulary mastery!",
+      "feedbackMm": "ဝေါဟာရအားလုံးကို မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l6-q6",
+      "type": "mcq",
+      "titleEn": "Boss Question 6 (Audio)",
+      "titleMm": "Boss မေးခွန်း (၆ — အသံနားထောင်ပါ)",
+      "promptEn": "Listen carefully. What is true about the speaker's neighborhood NOW?",
+      "promptMm": "သေချာနားထောင်ပါ။ ပြောသူရဲ့ ရပ်ကွက်နဲ့ပတ်သက်ပြီး အခုလက်ရှိ ဘယ်အချက်က မှန်သလဲ။",
+      "audioText": "There used to be a quiet rice field behind our house, and we flew kites there every summer. Now there is a busy shopping mall in that exact spot.",
+      "options": [
+        { "id": "a", "textEn": "There is still a quiet rice field behind the house." },
+        { "id": "b", "textEn": "Children fly kites there every summer now." },
+        { "id": "c", "textEn": "There is a busy shopping mall there now." },
+        { "id": "d", "textEn": "The speaker moved away last summer." }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! The rice field was in the past; now there is a busy shopping mall.",
+      "feedbackMm": "မှန်ပါတယ်။ စပါးခင်းက အရင်ကရှိခဲ့တာဖြစ်ပြီး အခုတော့ လူစည်ကားတဲ့ ဈေးဝယ်စင်တာ ဖြစ်နေပါပြီ။"
+    },
+    {
+      "id": "a2-u12-l6-q7",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 7",
+      "titleMm": "Boss မေးခွန်း (၇)",
+      "promptEn": "Type the missing word to show that a past habit has stopped.",
+      "promptMm": "အရင်ကအလေ့အထ အခုမလုပ်တော့ကြောင်းပြဖို့ လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "I used to collect stamps when I was ten, but I don't ",
+        "."
+      ],
+      "correctAnswers": ["anymore"],
+      "hintMm": "'မ...တော့ဘူး' လို့ အဓိပ္ပာယ်ရတဲ့ စကားလုံး (a နဲ့စ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Perfect! 'anymore' sits at the end of a negative sentence to mean 'no longer'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'anymore' ကို အငြင်းဝါကျအဆုံးမှာ ထည့်ပြီး 'အခုမလုပ်တော့ဘူး' လို့ ဖော်ပြပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l6-q8",
+      "type": "mcq",
+      "titleEn": "Boss Question 8",
+      "titleMm": "Boss မေးခွန်း (၈)",
+      "promptEn": "Which sentence correctly describes a place that existed in the past?",
+      "promptMm": "အရင်က ရှိခဲ့ဖူးတဲ့ နေရာတစ်ခုကို မှန်ကန်စွာ ဖော်ပြထားတဲ့ ဝါကျက ဘယ်ဟာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "There used to be a wooden bridge over the river." },
+        { "id": "b", "textEn": "There used to being a wooden bridge over the river." },
+        { "id": "c", "textEn": "There use to was a wooden bridge over the river." },
+        { "id": "d", "textEn": "It used to have a wooden bridge over the river." }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Always use 'There used to be + Noun' for things that existed in the past.",
+      "feedbackMm": "မှန်ပါတယ်။ အရင်က ရှိခဲ့ဖူးတဲ့နေရာ/အရာတွေအတွက် 'There used to be + Noun' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l6-q9",
+      "type": "word_order",
+      "titleEn": "Boss Question 9",
+      "titleMm": "Boss မေးခွန်း (၉)",
+      "promptEn": "Arrange the words to complete your final A2 sentence!",
+      "promptMm": "A2 အဆင့်ရဲ့ နောက်ဆုံးဝါကျကို မှန်ကန်စွာ တည်ဆောက်ပါ။",
+      "meaningMm": "ကျွန်တော် အရင်က အင်္ဂလိပ်စကားပြောရမှာ ကြောက်ခဲ့ဖူးပေမဲ့ အခုတော့ ယုံကြည်မှုရှိနေပြီ။",
+      "scrambledWords": ["to", "nervous,", "I", "feel", "used", "now", "but", "confident.", "I'm"],
+      "correctOrder": ["I", "used", "to", "feel", "nervous,", "but", "now", "I'm", "confident."],
+      "feedbackEn": "Congratulations! You've completed A2 Unit 12 and finished the entire CEFR A2 track—welcome to B1!",
+      "feedbackMm": "ဂုဏ်ယူပါတယ်။ A2 Unit 12 နဲ့ CEFR A2 အဆင့်တစ်ခုလုံးကို အောင်မြင်စွာ ပြီးဆုံးသွားပါပြီ။ B1 အဆင့်မှ ကြိုဆိုပါတယ်။"
+    }
+  ]
+}

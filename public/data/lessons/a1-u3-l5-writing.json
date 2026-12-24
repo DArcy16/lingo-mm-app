@@ -1,0 +1,202 @@
+{
+  "lessonId": "a1-u3-l5",
+  "unitId": "a1-u3",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Daily Routines & Time: Sentence Writing",
+  "titleMm": "နေ့စဉ်လုပ်ငန်းစဉ်နှင့် အချိန် — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u3-l6",
+  "slides": [
+    {
+      "id": "a1-u3-l5-s1",
+      "type": "intro",
+      "titleEn": "Write Your Daily Schedule",
+      "titleMm": "သင့်တစ်နေ့တာအချိန်ဇယားကို ဝါကျရေးသားခြင်း",
+      "scenarioEn": "In Burmese, time often comes near the start and the verb comes last. In English, put Subject + Verb + Object first, and place the clock time at the end!",
+      "scenarioMm": "မြန်မာလိုမှာ အချိန်က ရှေ့နားမှာနေပြီး ကြိယာက နောက်ဆုံးမှာနေပေမဲ့ အင်္ဂလိပ်လိုမှာတော့ Subject + Verb + Object အရင်ရေးပြီး နာရီအချိန်ကို ဝါကျအဆုံးမှာ ထားရေးလေ့ရှိပါတယ်။",
+      "goalEn": "Build clean SVO + Time sentences and write a short 3-sentence summary of your own day.",
+      "goalMm": "SVO + Time ပုံစံဝါကျများ တည်ဆောက်ပြီး မိမိတစ်နေ့တာအကြောင်း စာပိုဒ်တိုလေး ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "a1-u3-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese Time-First → English Time-at-End",
+      "titleMm": "မြန်မာအစီအစဉ်မှ အင်္ဂလိပ် SVO + Time အစီအစဉ်သို့",
+      "patternTitleEn": "Subject + Verb + Object + Time",
+      "patternTitleMm": "ကတ္တား + ကြိယာ + ကံ + အချိန်",
+      "burmeseOrderBlocks": [
+        {
+          "label": "Subject",
+          "textMm": "ကျွန်တော်",
+          "role": "subject"
+        },
+        {
+          "label": "Time",
+          "textMm": "၇ နာရီမှာ",
+          "role": "time"
+        },
+        {
+          "label": "Object",
+          "textMm": "မနက်စာ",
+          "role": "object"
+        },
+        {
+          "label": "Verb",
+          "textMm": "စားတယ်",
+          "role": "verb"
+        }
+      ],
+      "englishOrderBlocks": [
+        {
+          "label": "Subject",
+          "textEn": "I",
+          "role": "subject"
+        },
+        {
+          "label": "Verb",
+          "textEn": "eat",
+          "role": "verb"
+        },
+        {
+          "label": "Object",
+          "textEn": "breakfast",
+          "role": "object"
+        },
+        {
+          "label": "Time",
+          "textEn": "at 7:00.",
+          "role": "time"
+        }
+      ],
+      "noteMm": "အင်္ဂလိပ်လို ရေးတဲ့အခါ 'I eat breakfast' ကို အရင်တွဲရေးပြီးမှ အချိန် (at 7:00) ကို နောက်ဆုံးမှာ ကပ်ထည့်ပေးပါ။"
+    },
+    {
+      "id": "a1-u3-l5-s3",
+      "type": "word_order",
+      "promptEn": "Guided Builder 1: Arrange the tiles in clean English SVO + Time order.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၁) — အင်္ဂလိပ် SVO + Time အစီအစဉ်အတိုင်း စီပါ။",
+      "meaningMm": "ကျွန်တော် ည ၈ နာရီမှာ အင်္ဂလိပ်စာ လေ့ကျင့်တယ်။",
+      "scrambledWords": [
+        "8:00.",
+        "at",
+        "English",
+        "study",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "study",
+        "English",
+        "at",
+        "8:00."
+      ],
+      "feedbackEn": "Clean and natural! Subject (I) → Verb (study) → Object (English) → Time (at 8:00).",
+      "feedbackMm": "ဝါကျတည်ဆောက်ပုံ မှန်ကန်ပါတယ်။ I → study → English → at 8:00 အစီအစဉ်အတိုင်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l5-s4",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Guided Builder 2: Complete this daily schedule sentence.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၂) — ကွက်လပ်များကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "sentenceParts": [
+        "She ",
+        " to work ",
+        " 8:00 every morning."
+      ],
+      "correctAnswers": [
+        "goes",
+        "at"
+      ],
+      "wordBank": [
+        "goes",
+        "go",
+        "at",
+        "in"
+      ],
+      "hintMm": "She နဲ့ဆို 'goes' ကို သုံးပြီး နာရီအချိန်ရှေ့မှာ 'at' ကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'She goes' + 'at 8:00'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'She goes' နဲ့ နာရီအချိန် 'at 8:00' ကို မှန်ကန်စွာ တွဲသုံးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l5-s5",
+      "type": "mcq",
+      "promptEn": "Which sentence puts the time phrase in the most natural English position?",
+      "promptMm": "အချိန်ပြစကားစုကို အသဘာဝအကျဆုံးနေရာမှာ ထားရေးထားတဲ့ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I at 6:30 wake up.",
+          "textMm": "I at 6:30 wake up."
+        },
+        {
+          "id": "b",
+          "textEn": "I wake up at 6:30.",
+          "textMm": "I wake up at 6:30."
+        },
+        {
+          "id": "c",
+          "textEn": "Wake up I at 6:30.",
+          "textMm": "Wake up I at 6:30."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exactly right! Keep 'I wake up' together and place 'at 6:30' at the end.",
+      "feedbackMm": "မှန်ပါတယ်။ 'I wake up' ကို အရင်ရေးပြီး 'at 6:30' ကို ဝါကျအဆုံးမှာ ထားရပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l5-s6",
+      "type": "short_answer",
+      "promptEn": "Write 3 short sentences about your morning, afternoon/work, and evening routine.",
+      "promptMm": "သင့်ရဲ့ မနက်ပိုင်း၊ နေ့လယ်ပိုင်းနဲ့ ညနေပိုင်း လုပ်ငန်းစဉ်တွေအကြောင်း ဝါကျ ၃ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 12,
+      "placeholderEn": "Example: I wake up at 6:30 and eat breakfast at 7:00. In the evening, I study English and go to bed at 10:30.",
+      "requiredKeywords": [
+        "wake up",
+        "at",
+        "evening"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'at' before clock times (e.g., at 6:30)",
+          "mm": "နာရီအချိန်ရှေ့မှာ 'at' ကို မှန်ကန်စွာ သုံးထားတယ်"
+        },
+        {
+          "en": "Placed clock times at the end of each clause",
+          "mm": "နာရီအချိန်ကို ဝါကျအဆုံးမှာ ထားရေးထားတယ်"
+        },
+        {
+          "en": "Mentioned both a morning and an evening activity",
+          "mm": "မနက်ပိုင်းနဲ့ ညနေပိုင်း လုပ်ငန်းစဉ်နှစ်ခုလုံး ပါဝင်တယ်"
+        }
+      ],
+      "modelAnswerEn": "I wake up at 6:30 and eat breakfast at 7:00. I go to work at 8:00 every weekday. In the evening, I take a rest, study English at 8:30, and go to bed at 10:30.",
+      "modelAnswerMm": "ကျွန်တော် မနက် ၆ နာရီခွဲအိပ်ရာထပြီး ၇ နာရီမှာ မနက်စာစားတယ်။ ရုံးဖွင့်ရက်တိုင်း မနက် ၈ နာရီမှာ အလုပ်သွားတယ်။ ညနေပိုင်းမှာ ခဏနားပြီး ၈ နာရီခွဲမှာ အင်္ဂလိပ်စာလေ့ကျင့်ကာ ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တယ်။",
+      "feedbackEn": "Well written! You can now describe your entire day clearly in English.",
+      "feedbackMm": "ရေးသားမှု ကောင်းမွန်ပါတယ်။ ကိုယ့်တစ်နေ့တာအချိန်ဇယားကို အင်္ဂလိပ်လို ရှင်းရှင်းလင်းလင်း ရေးတတ်သွားပါပြီ။"
+    },
+    {
+      "id": "a1-u3-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Complete!",
+      "titleMm": "ဝါကျရေးသားခြင်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Subject + Verb + Object + at [Time]",
+          "mm": "ကတ္တား + ကြိယာ + ကံ + at [အချိန်]"
+        },
+        {
+          "en": "I eat breakfast at 7:00.",
+          "mm": "ကျွန်တော် ၇ နာရီမှာ မနက်စာစားတယ်။"
+        },
+        {
+          "en": "In the evening, I study English at 8:30.",
+          "mm": "ညနေပိုင်းမှာ ၈ နာရီခွဲ အင်္ဂလိပ်စာလေ့ကျင့်တယ်။"
+        }
+      ],
+      "closingNoteEn": "Ready for the Unit 3 Boss Quiz? Score 80%+ to unlock Unit 4: Food & Tea Shop English!",
+      "closingNoteMm": "အခန်း (၃) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပါပြီ! ၈၀% အထက်ရရင် အခန်း (၄) ပွင့်သွားပါမယ်။"
+    }
+  ]
+}

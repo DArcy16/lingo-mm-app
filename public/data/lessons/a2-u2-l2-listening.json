@@ -1,0 +1,216 @@
+{
+  "lessonId": "a2-u2-l2",
+  "unitId": "a2-u2",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Travel & Transport: Listening Practice",
+  "titleMm": "ခရီးသွားခြင်းနှင့် သယ်ယူပို့ဆောင်ရေး — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u2-l3",
+  "slides": [
+    {
+      "id": "a2-u2-l2-s1",
+      "type": "intro",
+      "titleEn": "At the Airport Check-In Counter",
+      "titleMm": "လေဆိပ် Check-in ကောင်တာ၌",
+      "scenarioEn": "Kyaw Zin and Htet Htet are checking in at Yangon International Airport for their flight to Bangkok. Listen carefully for seat requests, gate numbers, and schedule updates.",
+      "scenarioMm": "ကျော်ဇင်နဲ့ ထက်ထက်တို့ ရန်ကုန်လေဆိပ်မှာ ဘန်ကောက်သွားမယ့်လေယာဉ်အတွက် Check-in ဝင်နေကြပါတယ်။ ထိုင်ခုံတောင်းဆိုတာ၊ ဂိတ်နံပါတ်နဲ့ အချိန်အပြောင်းအလဲတွေကို သေချာနားထောင်ကြည့်ရအောင်။",
+      "goalEn": "Understand airport check-in questions, gate numbers, and flight delay notices.",
+      "goalMm": "လေဆိပ် Check-in မေးခွန်းတွေ၊ ဂိတ်နံပါတ်နဲ့ လေယာဉ်နောက်ကျကြောင်း အသိပေးချက်တွေကို နားလည်နိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "window seat", "mm": "ပြတင်းပေါက်ဘေးထိုင်ခုံ", "phonetic": "ဝင်းဒိုး ဆိ(တ်)" },
+        { "word": "aisle seat", "mm": "လူသွားလမ်းဘေးထိုင်ခုံ", "phonetic": "အိုင်းလ် ဆိ(တ်)" },
+        { "word": "carry-on bag", "mm": "လေယာဉ်ပေါ်သယ်ခွင့်ရ လက်ဆွဲအိတ်", "phonetic": "ကယ်ရီအွန် ဘက်ဂ်" }
+      ]
+    },
+    {
+      "id": "a2-u2-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Check-In Dialogue",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen for the seat preference, the boarding gate number, and how long the flight is delayed.",
+      "contextHintMm": "ဘယ်ထိုင်ခုံတောင်းလဲ၊ ဘယ်ဂိတ်ကထွက်မလဲနဲ့ ဘယ်နှမိနစ်နောက်ကျနေလဲ အဓိကနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Check-in Staff",
+          "gender": "female",
+          "en": "Good morning! Where are you flying today? May I see your passports, please?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ! ဒီနေ့ ဘယ်ကိုခရီးသွားကြမှာလဲ? နိုင်ငံကူးလက်မှတ်လေးတွေ ပြပေးပါဦးရှင့်။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "Good morning! We are flying to Bangkok. Here are our passports. Could I have a window seat, please?",
+          "mm": "မင်္ဂလာပါ! ဘန်ကောက်ကို သွားမှာပါ။ ဒီမှာ နိုင်ငံကူးလက်မှတ်တွေပါ။ ပြတင်းပေါက်ဘေးထိုင်ခုံ ရနိုင်မလားခင်ဗျ?"
+        },
+        {
+          "speaker": "Check-in Staff",
+          "gender": "female",
+          "en": "Of course! Are you checking any luggage today, or just carry-on bags?",
+          "mm": "ရပါတယ်ရှင့်! ဒီနေ့ ခရီးဆောင်အိတ်အကြီး အပ်မှာလား၊ လက်ဆွဲအိတ်ပဲလား?"
+        },
+        {
+          "speaker": "Htet Htet",
+          "gender": "female",
+          "en": "Just one suitcase to check in, and two small carry-on bags.",
+          "mm": "အပ်မယ့် ခရီးဆောင်အိတ်ကြီးတစ်လုံးနဲ့ လက်ဆွဲအိတ်သေး နှစ်လုံးပါ။"
+        },
+        {
+          "speaker": "Check-in Staff",
+          "gender": "female",
+          "en": "Great. Here are your boarding passes. Please note that your flight is delayed by twenty minutes. Boarding starts at Gate 4.",
+          "mm": "ဟုတ်ကဲ့။ ဒီမှာ လေယာဉ်တက်ခွင့်ကတ်တွေပါ။ လေယာဉ်က မိနစ် ၂၀ နောက်ကျနေပါတယ်။ ဂိတ် (၄) ကနေ စတင်တက်ရောက်ရပါမယ်။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "Thank you so much! Let's grab a coffee near Gate 4, Htet Htet.",
+          "mm": "ကျေးဇူးအများကြီးတင်ပါတယ်! ဂိတ် (၄) နားမှာ ကော်ဖီဝင်သောက်ကြရအောင် ထက်ထက်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "စာသားကြည့်ပြီး ပြန်နားထောင်ခြင်း",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Tap any line to replay. Notice polite phrases: 'May I see...?', 'Could I have...?', and 'Please note that...'",
+      "contextHintMm": "ကြိုက်တဲ့စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်ပါ။ 'May I see...?'၊ 'Could I have...?' နဲ့ 'Please note that...' လို ယဉ်ကျေးတဲ့အသုံးအနှုန်းတွေကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Check-in Staff",
+          "gender": "female",
+          "en": "Good morning! Where are you flying today? May I see your passports, please?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ! ဒီနေ့ ဘယ်ကိုခရီးသွားကြမှာလဲ? နိုင်ငံကူးလက်မှတ်လေးတွေ ပြပေးပါဦးရှင့်။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "Good morning! We are flying to Bangkok. Here are our passports. Could I have a window seat, please?",
+          "mm": "မင်္ဂလာပါ! ဘန်ကောက်ကို သွားမှာပါ။ ဒီမှာ နိုင်ငံကူးလက်မှတ်တွေပါ။ ပြတင်းပေါက်ဘေးထိုင်ခုံ ရနိုင်မလားခင်ဗျ?"
+        },
+        {
+          "speaker": "Check-in Staff",
+          "gender": "female",
+          "en": "Of course! Are you checking any luggage today, or just carry-on bags?",
+          "mm": "ရပါတယ်ရှင့်! ဒီနေ့ ခရီးဆောင်အိတ်အကြီး အပ်မှာလား၊ လက်ဆွဲအိတ်ပဲလား?"
+        },
+        {
+          "speaker": "Htet Htet",
+          "gender": "female",
+          "en": "Just one suitcase to check in, and two small carry-on bags.",
+          "mm": "အပ်မယ့် ခရီးဆောင်အိတ်ကြီးတစ်လုံးနဲ့ လက်ဆွဲအိတ်သေး နှစ်လုံးပါ။"
+        },
+        {
+          "speaker": "Check-in Staff",
+          "gender": "female",
+          "en": "Great. Here are your boarding passes. Please note that your flight is delayed by twenty minutes. Boarding starts at Gate 4.",
+          "mm": "ဟုတ်ကဲ့။ ဒီမှာ လေယာဉ်တက်ခွင့်ကတ်တွေပါ။ လေယာဉ်က မိနစ် ၂၀ နောက်ကျနေပါတယ်။ ဂိတ် (၄) ကနေ စတင်တက်ရောက်ရပါမယ်။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "Thank you so much! Let's grab a coffee near Gate 4, Htet Htet.",
+          "mm": "ကျေးဇူးအများကြီးတင်ပါတယ်! ဂိတ် (၄) နားမှာ ကော်ဖီဝင်သောက်ကြရအောင် ထက်ထက်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Silent Letters in Travel Words",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် ခရီးသွားဝေါဟာရ အသံတိတ်အက္ခရာများ",
+      "focusSound": "Silent 's' in 'aisle' & silent 'p' in 'receipt'",
+      "tipEn": "Watch out for two famous silent letters when traveling: 'aisle' (လူသွားလမ်း) sounds like 'I'll' (/aɪl/, silent 's'), and 'receipt' (ပြေစာ) sounds like 're-SEET' (/rɪˈsiːt/, silent 'p')!",
+      "tipMm": "ခရီးသွားတဲ့အခါ အသံတိတ်အက္ခရာပါတဲ့ စကားလုံးနှစ်လုံးကို သတိထားပါ — 'aisle' (လူသွားလမ်း) မှာ 's' ကို အသံမထွက်ဘဲ 'အိုင်းလ်' လို့ထွက်ပြီး 'receipt' (ပြေစာ) မှာ 'p' ကို အသံမထွက်ဘဲ 'ရီ-ဆိ(တ်)' လို့ ထွက်ရပါတယ်။",
+      "examples": [
+        {
+          "text": "aisle seat",
+          "mmPhonetic": "အိုင်းလ် ဆိ(တ်)",
+          "noteMm": "'အိုင်းစယ်လ်' မဟုတ်ဘဲ 's' အသံဖျောက်ပြီး 'အိုင်းလ်' လို့ ထွက်ပါ"
+        },
+        {
+          "text": "receipt",
+          "mmPhonetic": "ရီ-ဆိ(တ်)",
+          "noteMm": "'ရီ-ဆစ်ပ်' မဟုတ်ဘဲ 'p' အသံဖျောက်ပြီး 'ရီ-ဆိ(တ်)' လို့ ထွက်ပါ"
+        },
+        {
+          "text": "luggage",
+          "mmPhonetic": "လဂ်-ဂေ့ချ်",
+          "noteMm": "အများကိန်း '-s' မထည့်ရပါဘူး ('luggages' လို့ မသုံးပါနဲ့)"
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Which seat did Kyaw Zin politely ask for?",
+      "promptMm": "ကျော်ဇင်က ဘယ်ထိုင်ခုံကို ယဉ်ကျေးစွာ တောင်းဆိုခဲ့သလဲ?",
+      "audioText": "Good morning! We are flying to Bangkok. Here are our passports. Could I have a window seat, please?",
+      "options": [
+        { "id": "a", "textEn": "A window seat", "textMm": "ပြတင်းပေါက်ဘေးထိုင်ခုံ" },
+        { "id": "b", "textEn": "An aisle seat", "textMm": "လူသွားလမ်းဘေးထိုင်ခုံ" },
+        { "id": "c", "textEn": "A middle seat", "textMm": "အလယ်ထိုင်ခုံ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Kyaw Zin asked, 'Could I have a window seat, please?'",
+      "feedbackMm": "မှန်ပါတယ်! ကျော်ဇင်က ပြတင်းပေါက်ဘေးထိုင်ခုံ (a window seat) တောင်းဆိုခဲ့တာပါ။"
+    },
+    {
+      "id": "a2-u2-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to the staff member and decide if the statement is True or False.",
+      "promptMm": "လေဆိပ်ဝန်ထမ်းပြောတာကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Please note that your flight is delayed by twenty minutes. Boarding starts at Gate 4.",
+      "statementEn": "Boarding for their Bangkok flight starts at Gate 9.",
+      "statementMm": "ဘန်ကောက်သွားမယ့်လေယာဉ်က ဂိတ် (၉) ကနေ စတင်တက်ရောက်ရမယ်။",
+      "excerptEn": "Please note that your flight is delayed by twenty minutes. Boarding starts at Gate 4.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—boarding starts at Gate 4, not Gate 9.",
+      "feedbackMm": "မှန်ပါတယ်! ဂိတ် (၉) မဟုတ်ဘဲ ဂိတ် (၄) (Gate 4) ကနေ စတင်တက်ရောက်ရမှာပါ။"
+    },
+    {
+      "id": "a2-u2-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃)",
+      "mode": "wordbank",
+      "promptEn": "Listen and fill in the missing word about the flight status.",
+      "promptMm": "လေယာဉ်အခြေအနေအကြောင်း နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "Please note that your flight is delayed by twenty minutes.",
+      "sentenceParts": ["Their flight to Bangkok is ", " by twenty minutes."],
+      "correctAnswers": ["delayed"],
+      "wordBank": ["delayed", "canceled", "early"],
+      "hintMm": "မိနစ် ၂၀... (နောက်ကျနေတယ်)",
+      "feedbackEn": "Spot on! The flight is delayed by twenty minutes.",
+      "feedbackMm": "မှန်ပါတယ်! လေယာဉ်က မိနစ် ၂၀ နောက်ကျနေ (delayed) တာပါ။",
+      "srsSeed": {
+        "term": "delayed by twenty minutes",
+        "meaningMm": "မိနစ် ၂၀ နောက်ကျနေသည်",
+        "exampleEn": "Your flight is delayed by twenty minutes."
+      }
+    },
+    {
+      "id": "a2-u2-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "Could I have a window / aisle seat, please?", "mm": "ပြတင်းပေါက်ဘေး / လူသွားလမ်းဘေးထိုင်ခုံ ရနိုင်မလား?" },
+        { "en": "carry-on bags / check in luggage", "mm": "လက်ဆွဲအိတ် / ခရီးဆောင်အိတ်အပ်နှံခြင်း" },
+        { "en": "Your flight is delayed by twenty minutes.", "mm": "လေယာဉ်က မိနစ် ၂၀ နောက်ကျနေပါတယ်။" },
+        { "en": "aisle (/aɪl/) & receipt (/rɪˈsiːt/)", "mm": "အသံတိတ်အက္ခရာပါသော ခရီးသွားစကားလုံးများ" }
+      ],
+      "closingNoteEn": "Great listening! Next, practice speaking politely at an airport and in a taxi.",
+      "closingNoteMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ လေဆိပ်နဲ့ တက္ကစီပေါ်မှာ ယဉ်ယဉ်ကျေးကျေး ပြောဆိုတတ်အောင် လေ့ကျင့်ကြမယ်။"
+    }
+  ]
+}

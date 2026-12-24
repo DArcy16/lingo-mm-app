@@ -1,0 +1,195 @@
+{
+  "lessonId": "b2-u1-l1",
+  "unitId": "b2-u1",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Emphasis & Persuasive Structure",
+  "titleMm": "အလေးပေးဖော်ပြခြင်းနှင့် ဆွဲဆောင်မှုရှိသော တင်ဆက်မှုဖွဲ့စည်းပုံ",
+  "xpReward": 20,
+  "nextLessonId": "b2-u1-l2",
+  "slides": [
+    {
+      "id": "b2-u1-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to CEFR B2: Presentations & Persuasion",
+      "titleMm": "CEFR B2 မှ ကြိုဆိုပါတယ် — တင်ဆက်မှုနှင့် ဆွဲဆောင်ပြောဆိုခြင်း",
+      "scenarioEn": "At B2, being grammatically correct isn't enough—you need to spotlight your strongest point, guide listeners between slides, and persuade skeptical decision-makers.",
+      "scenarioMm": "B2 အဆင့်မှာ သဒ္ဒါမှန်ရုံတင်မကဘဲ ကိုယ့်ရဲ့ အားအကောင်းဆုံးအချက်ကို ပေါ်လွင်အောင် အလေးပေးတင်ပြဖို့၊ နားထောင်သူတွေကို လမ်းညွှန်ပေးဖို့နဲ့ ဆုံးဖြတ်ချက်ချသူတွေကို ဆွဲဆောင်ပြောဆိုတတ်ဖို့ လိုအပ်ပါတယ်။",
+      "goalEn": "Use What-clefts, It-clefts, and 'Not only... but also...' to emphasize key arguments persuasively.",
+      "goalMm": "What-cleft, It-cleft နဲ့ 'Not only... but also...' တို့ကို သုံးပြီး အဓိကအချက်တွေကို ထိထိရောက်ရောက် အလေးပေးတင်ပြတတ်စေရန်။",
+      "previewWords": [
+        "compelling",
+        "stakeholder",
+        "signpost",
+        "objection",
+        "benchmark",
+        "takeaway"
+      ]
+    },
+    {
+      "id": "b2-u1-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Key Presentation & Persuasion Vocabulary",
+      "titleMm": "တင်ဆက်မှုနှင့် ဆွဲဆောင်ပြောဆိုမှု အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "compelling",
+          "partOfSpeech": "adjective",
+          "phonetic": "/kəmˈpel.ɪŋ/",
+          "mm": "ဆွဲဆောင်မှုအားကောင်းသော / ယုံကြည်လက်ခံချင်စရာကောင်းသော",
+          "exampleEn": "She opened the pitch with a compelling real-world case study.",
+          "exampleMm": "သူမက ဆွဲဆောင်မှုအားကောင်းတဲ့ လက်တွေ့ဖြစ်ရပ်တစ်ခုနဲ့ တင်ဆက်မှုကို စတင်ခဲ့တယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "stakeholder",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈsteɪkˌhəʊl.dər/",
+          "mm": "သက်ဆိုင်ရာပါဝင်ပတ်သက်သူ (အကျိုးသက်ရောက်မှုရှိသူ)",
+          "exampleEn": "Every key stakeholder must see clear value in the proposal.",
+          "exampleMm": "သက်ဆိုင်ရာပါဝင်ပတ်သက်သူတိုင်း ဒီအဆိုပြုချက်ရဲ့ တန်ဖိုးကို ရှင်းရှင်းလင်းလင်း မြင်နိုင်ရမယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "signpost",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈsaɪn.pəʊst/",
+          "mm": "အကြောင်းအရာအကူးအပြောင်းကို လမ်းညွှန်ပြောပြသည်",
+          "exampleEn": "Good presenters signpost each section so the audience never gets lost.",
+          "exampleMm": "တင်ဆက်သူကောင်းတွေဟာ နားထောင်သူ မရှုပ်သွားအောင် အပိုင်းအကူးအပြောင်းတိုင်းကို လမ်းညွှန်ပြောပြလေ့ရှိတယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "objection",
+          "partOfSpeech": "noun",
+          "phonetic": "/əbˈdʒek.ʃən/",
+          "mm": "ကန့်ကွက်ချက် / စိုးရိမ်မေးခွန်း",
+          "exampleEn": "What convinced the board was how calmly he addressed their budget objection.",
+          "exampleMm": "ဘုတ်အဖွဲ့ကို ယုံကြည်သွားစေတာက ဘတ်ဂျက်ကန့်ကွက်ချက်ကို သူတည်တည်ငြိမ်ငြိမ် ဖြေရှင်းပြနိုင်ခဲ့တာပါ။"
+        },
+        {
+          "id": "v5",
+          "word": "benchmark",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbentʃ.mɑːk/",
+          "mm": "နှိုင်းယှဉ်စံနှုန်း",
+          "exampleEn": "Our pilot outperformed the regional industry benchmark by 18%.",
+          "exampleMm": "ကျွန်တော်တို့ စမ်းသပ်စီမံကိန်းက ဒေသတွင်းစံနှုန်းထက် ၁၈% ပိုမိုကောင်းမွန်ခဲ့တယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "takeaway",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈteɪk.ə.weɪ/",
+          "mm": "အဓိကမှတ်သားစရာအချက်",
+          "exampleEn": "If there is one takeaway from today's briefing, it is speed of execution.",
+          "exampleMm": "ဒီနေ့ရှင်းလင်းပွဲကနေ အဓိကမှတ်သားစရာတစ်ချက်ရှိရင် အဲဒါက လက်တွေ့အကောင်အထည်ဖော်မှု အမြန်နှုန်းပါပဲ။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Cleft Sentences & Inverted Emphasis",
+      "titleMm": "အလေးပေး Cleft Sentences နှင့် Not only ဖွဲ့စည်းပုံ",
+      "ruleTitleEn": "What ... is ...  |  It is ... that ...  |  Not only + aux + S + V, but also ...",
+      "ruleTitleMm": "What-Cleft, It-Cleft နှင့် Not only ဖြင့် အလေးပေးခြင်း",
+      "explanationEn": "To spotlight a key idea in a presentation, use a What-cleft ('What matters most is...') or an It-cleft ('It was the pilot data that won approval'). When you open a sentence with 'Not only', invert the subject and auxiliary verb ('Not only DOES this cut costs, but it also saves time').",
+      "explanationMm": "တင်ဆက်မှုမှာ အဓိကအချက်ကို မီးမောင်းထိုးပြချင်ရင် What-cleft ('What matters most is...') သို့မဟုတ် It-cleft ('It was the pilot data that...') ကို သုံးပါ။ ဝါကျအစမှာ 'Not only' နဲ့ စရင် အကူကြိယာကို Subject ရှေ့ထား (inversion) ရေးရပါတယ် ('Not only does this cut costs, but it also...')။",
+      "formula": "What + clause + is + [focus]   |   It is/was + [focus] + that + clause   |   Not only + do/does/did/will + S + V, but ... also ...",
+      "examples": [
+        {
+          "en": "What sets our proposal apart is its low maintenance cost.",
+          "mm": "ကျွန်တော်တို့အဆိုပြုချက်ကို ထူးခြားစေတာက ပြုပြင်ထိန်းသိမ်းစရိတ် နည်းပါးခြင်းပါပဲ။",
+          "highlight": "What sets ... apart is"
+        },
+        {
+          "en": "It was the three-month pilot data that convinced the investors.",
+          "mm": "ရင်းနှီးမြှုပ်နှံသူတွေကို ယုံကြည်သွားစေတာက သုံးလစမ်းသပ်ဒေတာပဲ ဖြစ်ပါတယ်။",
+          "highlight": "It was ... that convinced"
+        },
+        {
+          "en": "Not only does this workflow reduce errors, but it also halves training time.",
+          "mm": "ဒီလုပ်ငန်းစဉ်က အမှားတွေကို လျှော့ချပေးရုံတင်မကဘဲ သင်တန်းချိန်ကိုပါ တစ်ဝက်လျှော့ချပေးပါတယ်။",
+          "highlight": "Not only does this workflow reduce"
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Correct Inversion",
+      "titleMm": "မှန်ကန်သော Not only ဖွဲ့စည်းပုံကို ရွေးပါ",
+      "promptEn": "Which opening sentence is grammatically accurate at B2 level?",
+      "promptMm": "B2 အဆင့် သဒ္ဒါမှန်ကန်သော ဝါကျအစက ဘယ်ဟာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Not only this app saves time, but it also works offline." },
+        { "id": "b", "textEn": "Not only does this app save time, but it also works offline." },
+        { "id": "c", "textEn": "Not only does this app saves time, but it also works offline." },
+        { "id": "d", "textEn": "Not only is this app save time, but it also works offline." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! After sentence-initial 'Not only', invert with 'does' + subject + base verb ('save', without -s).",
+      "feedbackMm": "မှန်ပါတယ်။ ဝါကျအစမှာ 'Not only' ပါရင် 'does' + subject + V1 ('save' — '-s' မပါ) လို့ ပြောင်းရေးရပါတယ်။",
+      "srsSeed": {
+        "term": "Not only + aux + S + V, but ... also ...",
+        "meaningMm": "...ရုံတင်မကဘဲ ...ပါ (အလေးပေး Inversion ပုံစံ)",
+        "exampleEn": "Not only does this app save time, but it also works offline."
+      }
+    },
+    {
+      "id": "b2-u1-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Type the Cleft Opening",
+      "titleMm": "What-Cleft ဝါကျအစကို ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two missing words ('What' and 'is') to form a persuasive What-cleft.",
+      "promptMm": "ဆွဲဆောင်မှုရှိတဲ့ What-cleft ဖြစ်အောင် လွတ်နေသော စကားလုံးနှစ်လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " our clients value most ",
+        " transparent pricing with no hidden fees."
+      ],
+      "correctAnswers": ["What", "is"],
+      "hintMm": "What-cleft ဝါကျကို 'What' နဲ့ စပြီး အလေးပေးမယ့်အချက်ရှေ့မှာ 'is' ထည့်ရပါတယ်။",
+      "feedbackEn": "Spot on! 'What our clients value most is...' pulls the audience's attention straight to your key benefit.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'What our clients value most is...' က နားထောင်သူရဲ့ အာရုံကို အဓိကအားသာချက်ဆီ ဆွဲခေါ်ပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an It-Cleft for Emphasis",
+      "titleMm": "အလေးပေး It-Cleft ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to spotlight the exact reason the proposal succeeded.",
+      "promptMm": "အဆိုပြုချက် အောင်မြင်ရတဲ့ အဓိကအကြောင်းရင်းကို မီးမောင်းထိုးပြနိုင်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ဘုတ်အဖွဲ့ကို ယုံကြည်သွားစေတာက ရှင်းလင်းတဲ့ ကုန်ကျစရိတ်ခွဲခြမ်းစိတ်ဖြာမှုပါပဲ။",
+      "scrambledWords": ["that", "It", "cost", "was", "board.", "breakdown", "the", "convinced", "clear", "the"],
+      "correctOrder": ["It", "was", "the", "clear", "cost", "breakdown", "that", "convinced", "the", "board."],
+      "feedbackEn": "Sharp emphasis! 'It was [the clear cost breakdown] that [convinced the board].'",
+      "feedbackMm": "အလေးပေးပုံ အရမ်းကောင်းပါတယ်။ 'It was ... that ...' နဲ့ အဓိကအချက်ကို ပေါ်လွင်အောင် စီနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u1-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "What-cleft: 'What matters most / What sets us apart is [key point].'",
+          "mm": "What-cleft — အဓိကအချက်ကို မီးမောင်းထိုးပြရန်"
+        },
+        {
+          "en": "It-cleft: 'It was [specific factor] that [result].'",
+          "mm": "It-cleft — တိကျတဲ့အကြောင်းရင်းတစ်ခုကို အလေးပေးရန်"
+        },
+        {
+          "en": "Inversion: 'Not only does/did/will + S + V1, but S + also...'",
+          "mm": "ဝါကျအစ 'Not only' နောက်မှာ အကူကြိယာ + Subject + V1 အစီအစဉ် သုံးပါ။"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a real-world startup pitch and investor Q&A in Yangon at 1.0x speed!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်က startup pitch တင်ဆက်မှုနဲ့ ရင်းနှီးမြှုပ်နှံသူ မေးခွန်းဖြေကြားပုံကို နားထောင်လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

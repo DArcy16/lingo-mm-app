@@ -1,0 +1,158 @@
+{
+  "lessonId": "a2-u3-l3",
+  "unitId": "a2-u3",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Shopping & Services: Speaking & Shadowing",
+  "titleMm": "ဈေးဝယ်ခြင်းနှင့် ဝန်ဆောင်မှုများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u3-l4",
+  "slides": [
+    {
+      "id": "a2-u3-l3-s1",
+      "type": "intro",
+      "titleEn": "Speak Politely at Any Shop",
+      "titleMm": "ဆိုင်တိုင်းမှာ ယဉ်ကျေးစွာ ပြောဆိုမယ်",
+      "scenarioEn": "Practice asking for fitting rooms, larger sizes, and exchanges with calm, polite English phrasing.",
+      "scenarioMm": "အဝတ်စမ်းဝတ်ခန်းမေးတာ၊ ဆိုက်ပိုကြီးတာတောင်းတာနဲ့ ပစ္စည်းပြန်လဲတာတွေကို ယဉ်ယဉ်ကျေးကျေး ပြောတတ်အောင် လေ့ကျင့်ကြရအောင်။",
+      "goalEn": "Ask to try items on, check sizes, and request exchanges politely.",
+      "goalMm": "အဝတ်စမ်းဝတ်ခွင့်တောင်းတာ၊ ဆိုက်မေးတာနဲ့ ပစ္စည်းပြန်လဲဖို့ ယဉ်ကျေးစွာ ပြောတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "try on", "mm": "စမ်းဝတ်ကြည့်သည်", "phonetic": "ထရိုင်း အွန်" },
+        { "word": "larger size", "mm": "ဆိုက်ပိုကြီးသော", "phonetic": "လာဂျာ ဆိုက်(စ်)" },
+        { "word": "mobile payment", "mm": "မိုဘိုင်းငွေပေးချေမှု", "phonetic": "မိုဘိုင်း ပေးမန့်" }
+      ]
+    },
+    {
+      "id": "a2-u3-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံဖိအား လေ့ကျင့်ခြင်း",
+      "targetPhrase": "Could I exchange this size?",
+      "syllables": [
+        { "text": "Could", "stressed": false },
+        { "text": "I", "stressed": false },
+        { "text": "ex", "stressed": false },
+        { "text": "CHANGE", "stressed": true },
+        { "text": "this", "stressed": false },
+        { "text": "SIZE?", "stressed": true }
+      ],
+      "mmPhonetic": "ကွတ်ဒ် အိုင် အစ်ခ်စ်-ချိန်းဂျ် သစ်(စ်) ဆိုက်(စ်)?",
+      "meaningMm": "ဒီဆိုက်ကို ပြန်လဲလို့ရမလား?",
+      "usageTipMm": "'ex-CHANGE' မှာ 'CHANGE' ကို ဖိထွက်ပြီး 'SIZE' ကို ရှင်းရှင်းလင်းလင်း အဆုံးသတ်ပါ။"
+    },
+    {
+      "id": "a2-u3-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Finding the Fitting Room",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁)",
+      "promptEn": "Listen to the polite question and repeat smoothly.",
+      "promptMm": "ယဉ်ကျေးတဲ့မေးခွန်းလေးကို နားထောင်ပြီး အတူတူလိုက်ပြောကြည့်ပါ။",
+      "targetText": "Excuse me, where is the fitting room?",
+      "mmPhonetic": "အစ်ခ်စ်ကျူး(စ်) မီ၊ ဝှဲ(ရ်) အစ်(စ်) သယ် ဖစ်တင်း ရွမ်း?",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u3-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Asking for a Larger Size",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂)",
+      "promptEn": "Stress 'shirt' and 'larger size'. Repeat aloud!",
+      "promptMm": "'shirt' နဲ့ 'larger size' ကို ဖိပြီး ကြည်ကြည်လင်လင် လိုက်ပြောပါ။",
+      "targetText": "Do you have this shirt in a larger size?",
+      "mmPhonetic": "ဒူ ယူ ဟက်ဗ် သစ်(စ်) ရှပ်(တ်) အင် အ လာဂျာ ဆိုက်(စ်)?",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u3-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Asking for Another Size",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၁)",
+      "partnerName": "Shop Assistant",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hi! How can I help you today?",
+      "partnerLineMm": "မင်္ဂလာပါ! ဒီနေ့ ဘာများကူညီပေးရမလဲရှင့်?",
+      "userPromptEn": "This shirt is too small. Could I try a medium, please?",
+      "userPromptMm": "ဒီရှပ်အင်္ကျီက သေးလွန်းနေတယ်။ M ဆိုက် စမ်းဝတ်ကြည့်လို့ရမလားခင်ဗျ?",
+      "expectedKeywords": ["small", "medium", "please"]
+    },
+    {
+      "id": "a2-u3-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Exchanging an Item",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၂)",
+      "partnerName": "Customer Service",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Certainly! Do you have your receipt with you?",
+      "partnerLineMm": "ရပါတယ်ခင်ဗျ! ပြေစာ ပါလာပါသလား?",
+      "userPromptEn": "Yes, here is my receipt. I would like to exchange this bag.",
+      "userPromptMm": "ဟုတ်ကဲ့၊ ဒီမှာပြေစာပါ။ ဒီအိတ်ကို ပြန်လဲချင်လို့ပါရှင့်။",
+      "expectedKeywords": ["receipt", "exchange", "bag"]
+    },
+    {
+      "id": "a2-u3-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Natural Phrase",
+      "titleMm": "သဘာဝကျတဲ့ စကားစုကို ရွေးပါ",
+      "promptEn": "You want to test how a jacket looks on you before buying it. What do you ask?",
+      "promptMm": "ဂျာကင်မဝယ်ခင် စမ်းဝတ်ကြည့်ချင်ရင် ဘယ်လိုမေးမလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Can I try this on, please?", "textMm": "ဒါလေး စမ်းဝတ်ကြည့်လို့ရမလား?" },
+        { "id": "b", "textEn": "Can I refund this on?", "textMm": "မမှန်ကန်ပါ" },
+        { "id": "c", "textEn": "Where is my boarding pass?", "textMm": "လေဆိပ်သုံးဝါကျဖြစ်သည်" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'try (something) on' means testing clothes or shoes for fit.",
+      "feedbackMm": "မှန်ပါတယ်! အဝတ်အစားနဲ့ ဖိနပ်စမ်းဝတ်ကြည့်တာကို 'try ... on' လို့ သုံးပါတယ်။",
+      "srsSeed": {
+        "term": "Can I try this on, please?",
+        "meaningMm": "ဒါလေး စမ်းဝတ်ကြည့်လို့ရမလား?",
+        "exampleEn": "Can I try this on, please?"
+      }
+    },
+    {
+      "id": "a2-u3-l3-s8",
+      "type": "word_order",
+      "titleEn": "Ask About Payment",
+      "titleMm": "ငွေပေးချေမှု မေးခွန်းစီပါ",
+      "promptEn": "Arrange the words to ask if the shop accepts mobile payment.",
+      "promptMm": "ဒီမှာ မိုဘိုင်းငွေပေးချေမှု လက်ခံလားလို့ မေးတဲ့ဝါကျစီပါ။",
+      "meaningMm": "ဒီမှာ မိုဘိုင်းငွေပေးချေမှု လက်ခံပါသလား?",
+      "scrambledWords": ["here?", "mobile payment", "accept", "Do you"],
+      "correctOrder": ["Do you", "accept", "mobile payment", "here?"],
+      "feedbackEn": "Clear and useful! 'Do you accept mobile payment here?'",
+      "feedbackMm": "အရမ်းအသုံးဝင်ပါတယ်! 'Do you accept mobile payment here?' လို့ မေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l3-s9",
+      "type": "fill_blank",
+      "titleEn": "Complete the Fit Description",
+      "titleMm": "အရွယ်အစားဝါကျ ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank after the adjective 'big'.",
+      "promptMm": "'big' နောက်မှာ မှန်ကန်တဲ့စကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["This backpack is not big ", " for my laptop."],
+      "correctAnswers": ["enough"],
+      "wordBank": ["enough", "too", "very"],
+      "hintMm": "နာမဝိသေသန ('big') ရဲ့ အနောက်မှာ 'enough' ကို ထားရပါတယ်။",
+      "feedbackEn": "Correct! 'not big enough' means not large enough to fit your laptop.",
+      "feedbackMm": "မှန်ပါတယ်! 'not big enough' (လုံလောက်အောင် မကြီးဘူး) လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "Can I try this on, please?", "mm": "ဒါလေး စမ်းဝတ်ကြည့်လို့ရမလား?" },
+        { "en": "Do you have this in a larger size?", "mm": "ဒါ ဆိုက်ပိုကြီးတာ ရှိမလား?" },
+        { "en": "Could I ex-CHANGE this SIZE?", "mm": "ဒီဆိုက်ကို ပြန်လဲလို့ရမလား?" },
+        { "en": "Do you accept mobile payment here?", "mm": "ဒီမှာ မိုဘိုင်းငွေပေးချေမှု လက်ခံလား?" }
+      ],
+      "closingNoteEn": "Awesome speaking! Next, read an online store confirmation and return-policy email.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ အွန်လိုင်းဆိုင်က ပို့တဲ့ အော်ဒါအတည်ပြုအီးမေးလ်လေး ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

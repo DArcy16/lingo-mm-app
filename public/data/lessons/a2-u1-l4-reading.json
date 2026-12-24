@@ -1,0 +1,137 @@
+{
+  "lessonId": "a2-u1-l4",
+  "unitId": "a2-u1",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Past Stories & Memories: Reading Comprehension",
+  "titleMm": "အတိတ်က အဖြစ်အပျက်နှင့် အမှတ်တရများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u1-l5",
+  "slides": [
+    {
+      "id": "a2-u1-l4-s1",
+      "type": "intro",
+      "titleEn": "An Unforgettable Day in Kalaw",
+      "titleMm": "ကလောမြို့မှ မမေ့နိုင်သော တစ်နေ့တာ",
+      "scenarioEn": "Read Thant Zin's short travel diary entry about a memorable trek in Kalaw. Tap highlighted words to see their Myanmar meanings.",
+      "scenarioMm": "ကလောမြို့မှာ တောင်တက်ခရီးထွက်ခဲ့တဲ့ သန့်ဇင်ရဲ့ ခရီးသွားဒိုင်ယာရီစာတိုလေးကို ဖတ်ကြည့်ပါ။ အရောင်တင်ထားတဲ့ စကားလုံးတွေကို နှိပ်ပြီး အဓိပ္ပာယ်ကြည့်နိုင်ပါတယ်။",
+      "goalEn": "Follow a sequence of past events in a short story and pick out key details.",
+      "goalMm": "ပုံပြင်/ဒိုင်ယာရီထဲက အတိတ်အဖြစ်အပျက် အစီအစဉ်တွေကို နားလည်ပြီး အဓိကအချက်အလက်တွေကို ရှာဖွေနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "unforgettable", "mm": "မမေ့နိုင်သော", "phonetic": "အန်ဖော်ဂက်တေဘယ်လ်" },
+        { "word": "trek", "mm": "တောင်တက်လမ်းလျှောက်ခရီး", "phonetic": "ထရက်ခ်" },
+        { "word": "suddenly", "mm": "ရုတ်တရက်", "phonetic": "ဆဒ်ဒန်လီ" }
+      ]
+    },
+    {
+      "id": "a2-u1-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "An Unforgettable Day in Kalaw",
+      "titleMm": "ကလောမြို့မှ မမေ့နိုင်သော တစ်နေ့တာ",
+      "format": "article",
+      "senderOrAuthor": "Thant Zin's Travel Diary",
+      "paragraphs": [
+        {
+          "en": "Last October, I went on a weekend trip to Kalaw with three university friends. On Saturday morning, we woke up at 6:00 AM and ate hot mohinga at the busy local market.",
+          "mm": "ပြီးခဲ့တဲ့ အောက်တိုဘာလက ကျွန်တော် တက္ကသိုလ်သူငယ်ချင်းသုံးယောက်နဲ့ ကလောမြို့ကို ပိတ်ရက်ခရီးထွက်ခဲ့တယ်။ စနေနေ့မနက် ၆ နာရီမှာ နိုးပြီး စည်ကားနေတဲ့ ဒေသခံဈေးထဲမှာ မုန့်ဟင်းခါးပူပူလေး စားခဲ့ကြတယ်။"
+        },
+        {
+          "en": "After breakfast, we started a three-hour trek through the quiet pine hills. The views were amazing, and we took dozens of photos. Suddenly, dark clouds appeared and heavy rain began to fall!",
+          "mm": "မနက်စာစားပြီးတော့ တိတ်ဆိတ်တဲ့ ထင်းရှူးတောင်ကုန်းတွေကြား ၃ နာရီကြာ တောင်တက်လမ်းလျှောက်ခရီး စခဲ့ကြတယ်။ ရှုခင်းတွေက အရမ်းလှပြီး ဓာတ်ပုံတွေ အများကြီးရိုက်ခဲ့ကြတယ်။ ရုတ်တရက် မိုးတိမ်မည်းတွေ တက်လာပြီး မိုးသည်းကြီးမည်းကြီး ရွာချလာပါလေရော!"
+        },
+        {
+          "en": "We got completely drenched, so we ran into a tiny wooden teahouse near a village. The kind owner served us hot green tea and fried tofu. Even though we were wet, we laughed for an hour—it became an unforgettable memory.",
+          "mm": "ကျွန်တော်တို့ တစ်ကိုယ်လုံး ရွှဲရွှဲစိုသွားလို့ ရွာနားက သစ်သားလက်ဖက်ရည်ဆိုင်သေးသေးလေးထဲ ပြေးဝင်ခဲ့ကြတယ်။ စိတ်ထားကောင်းတဲ့ ဆိုင်ရှင်က ရေနွေးကြမ်းပူပူလေးနဲ့ တို့ဟူးကြော် တည်ခင်းပေးတယ်။ တစ်ကိုယ်လုံးစိုနေပေမဲ့ တစ်နာရီလောက် ရယ်မောနေခဲ့ကြပြီး မမေ့နိုင်စရာ အမှတ်တရတစ်ခု ဖြစ်သွားခဲ့တယ်။"
+        }
+      ],
+      "glossary": [
+        { "word": "unforgettable", "partOfSpeech": "adjective", "mm": "မမေ့နိုင်သော", "phonetic": "/ˌʌn.fəˈɡet.ə.bəl/" },
+        { "word": "trek", "partOfSpeech": "noun", "mm": "တောင်တက်လမ်းလျှောက်ခရီး", "phonetic": "/trek/" },
+        { "word": "pine hills", "partOfSpeech": "noun phrase", "mm": "ထင်းရှူးတောင်ကုန်းများ", "phonetic": "/paɪn hɪlz/" },
+        { "word": "suddenly", "partOfSpeech": "adverb", "mm": "ရုတ်တရက်", "phonetic": "/ˈsʌd.ən.li/" },
+        { "word": "drenched", "partOfSpeech": "adjective", "mm": "တစ်ကိုယ်လုံး ရွှဲရွှဲစိုသော", "phonetic": "/drentʃt/" },
+        { "word": "served", "partOfSpeech": "verb (past of serve)", "mm": "တည်ခင်းဧည့်ခံခဲ့သည်", "phonetic": "/sɜːvd/" }
+      ]
+    },
+    {
+      "id": "a2-u1-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What did Thant Zin and his friends eat at the morning market in Kalaw?",
+      "promptMm": "သန့်ဇင်နဲ့ သူငယ်ချင်းတွေ ကလောမနက်ဈေးမှာ ဘာစားခဲ့ကြသလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Hot mohinga", "textMm": "မုန့်ဟင်းခါးပူပူ" },
+        { "id": "b", "textEn": "Fresh seafood", "textMm": "ပင်လယ်စာ" },
+        { "id": "c", "textEn": "Chocolate cake", "textMm": "ချောကလက်ကိတ်မုန့်" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! They woke up at 6:00 AM and ate hot mohinga at the local market.",
+      "feedbackMm": "မှန်ပါတယ်! မနက် ၆ နာရီထပြီး ဒေသခံဈေးမှာ မုန့်ဟင်းခါးပူပူလေး စားခဲ့ကြတာပါ။"
+    },
+    {
+      "id": "a2-u1-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Based on the diary entry, is this statement True or False?",
+      "promptMm": "ဒိုင်ယာရီစာတိုအရ အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "statementEn": "The weather stayed dry and sunny during the entire trek.",
+      "statementMm": "တောင်တက်ခရီးတစ်လျှောက်လုံး ရာသီဥတုခြောက်သွေ့ပြီး နေသာနေခဲ့တယ်။",
+      "excerptEn": "Suddenly, dark clouds appeared and heavy rain began to fall! We got completely drenched...",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—heavy rain suddenly started and they got completely drenched.",
+      "feedbackMm": "မှန်ပါတယ်! ရုတ်တရက် မိုးသည်းကြီးမည်းကြီး ရွာချလာလို့ တစ်ကိုယ်လုံး ရွှဲရွှဲစိုသွားခဲ့ကြတာပါ။"
+    },
+    {
+      "id": "a2-u1-l4-s5",
+      "type": "match_pairs",
+      "titleEn": "Story Vocabulary Match",
+      "titleMm": "ပုံပြင်ဝေါဟာရ တွဲစပ်ပါ",
+      "promptEn": "Match each word from Thant Zin's diary to its Myanmar meaning.",
+      "promptMm": "သန့်ဇင်ရဲ့ ဒိုင်ယာရီထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "unforgettable", "rightText": "မမေ့နိုင်သော", "audioText": "unforgettable" },
+        { "id": "p2", "leftText": "trek", "rightText": "တောင်တက်လမ်းလျှောက်ခရီး", "audioText": "trek" },
+        { "id": "p3", "leftText": "suddenly", "rightText": "ရုတ်တရက်", "audioText": "suddenly" },
+        { "id": "p4", "leftText": "drenched", "rightText": "တစ်ကိုယ်လုံး ရွှဲရွှဲစိုသော", "audioText": "drenched" }
+      ],
+      "feedbackEn": "Great vocabulary! These vivid words make your past stories much more interesting.",
+      "feedbackMm": "ဝေါဟာရ အရမ်းကောင်းတယ်! ဒီလိုစကားလုံးတွေထည့်သုံးရင် ကိုယ့်အတိတ်အကြောင်းပြောတာ ပိုပြီးစိတ်ဝင်စားစရာကောင်းလာပါတယ်။",
+      "srsSeed": {
+        "term": "unforgettable",
+        "meaningMm": "မမေ့နိုင်သော",
+        "exampleEn": "It became an unforgettable memory."
+      }
+    },
+    {
+      "id": "a2-u1-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Summary",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank based on the end of Thant Zin's story.",
+      "promptMm": "သန့်ဇင်ရဲ့ ဇာတ်လမ်းအဆုံးသတ်အရ ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["The kind teahouse owner served them hot green tea and fried ", "."],
+      "correctAnswers": ["tofu"],
+      "wordBank": ["tofu", "cake", "rice"],
+      "hintMm": "လက်ဖက်ရည်ဆိုင်ရှင်က ရေနွေးကြမ်းနဲ့အတူ ဘာကြော်တည်ခင်းပေးခဲ့လဲ?",
+      "feedbackEn": "Spot on! The owner served them hot green tea and fried tofu.",
+      "feedbackMm": "မှန်ပါတယ်! ရေနွေးကြမ်းပူပူလေးနဲ့ တို့ဟူးကြော် (fried tofu) တည်ခင်းပေးခဲ့တာပါ။"
+    },
+    {
+      "id": "a2-u1-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "woke up / ate / started / took", "mm": "နိုးခဲ့ / စားခဲ့ / စတင်ခဲ့ / ရိုက်ခဲ့" },
+        { "en": "Suddenly, heavy rain began to fall.", "mm": "ရုတ်တရက် မိုးသည်းကြီးမည်းကြီး ရွာချလာတယ်။" },
+        { "en": "got completely drenched", "mm": "တစ်ကိုယ်လုံး ရွှဲရွှဲစိုသွားခဲ့တယ်" },
+        { "en": "an unforgettable memory", "mm": "မမေ့နိုင်စရာ အမှတ်တရတစ်ခု" }
+      ],
+      "closingNoteEn": "Well read! Next, practice writing your own short past story in English.",
+      "closingNoteMm": "ဖတ်ရှုနားလည်မှု ကောင်းမွန်ပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်ရဲ့အမှတ်တရအကြောင်း ဝါကျရေးကြည့်ကြမယ်။"
+    }
+  ]
+}

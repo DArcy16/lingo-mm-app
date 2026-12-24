@@ -1,0 +1,225 @@
+{
+  "lessonId": "c2-u2-l1",
+  "unitId": "c2-u2",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Cross-Cultural Synthesis: Foundation & Core Vocab",
+  "titleMm": "ယဉ်ကျေးမှုစုံ ပေါင်းစပ်နားလည်မှု — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u2-l2",
+  "slides": [
+    {
+      "id": "c2-u2-l1-s1",
+      "type": "intro",
+      "titleEn": "Bridging Cultural Frameworks Without Losing Precision",
+      "titleMm": "တိကျမှုမပျောက်စေဘဲ ယဉ်ကျေးမှုစနစ်များကို ပေါင်းကူးနားလည်ခြင်း",
+      "scenarioEn": "True C2 fluency goes beyond literal translation. In international joint ventures, diplomacy, and global scholarship, you must mediate between high-context deference (such as Myanmar 'ah-nar-de') and low-context directness without stereotyping either side.",
+      "scenarioMm": "စစ်မှန်သော C2 ကျွမ်းကျင်မှုသည် စာသားအတိုင်း ဘာသာပြန်ရုံထက် ကျော်လွန်သည်။ နိုင်ငံတကာ ဖက်စပ်လုပ်ငန်းများနှင့် သံတမန်ရေးရာများတွင် မြန်မာ့ 'အားနာခြင်း' ကဲ့သို့ အရိပ်အမြွက်အခြေပြု ယဉ်ကျေးမှုနှင့် တိုက်ရိုက်ပြောဆိုသော ယဉ်ကျေးမှုကြား တစ်ဖက်သတ်မဆန်ဘဲ ပေါင်းကူးညှိနှိုင်းနိုင်ရမည်။",
+      "goalEn": "Master 6 intercultural discourse terms plus 'Far from + V-ing', contrastive framing, and 'Only when' inversion.",
+      "goalMm": "ယဉ်ကျေးမှုစုံ ဆက်သွယ်ရေးဝေါဟာရ ၆ လုံးနှင့်အတူ 'Far from + V-ing'၊ နှိုင်းယှဉ်တည်ဆောက်ပုံနှင့် 'Only when' inversion တို့ကို ပိုင်နိုင်စွာ အသုံးပြုနိုင်မည်။",
+      "previewWords": [
+        "syncretism",
+        "idiomatic",
+        "pragmatics",
+        "interlocutor",
+        "high-context",
+        "calibration"
+      ]
+    },
+    {
+      "id": "c2-u2-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Cross-Cultural Discourse Vocabulary",
+      "titleMm": "ယဉ်ကျေးမှုစုံ ဆက်သွယ်ရေး အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "syncretism",
+          "ipa": "/ˈsɪŋkrətɪzəm/",
+          "mm": "မတူညီသော ယဉ်ကျေးမှုနှင့် အတွေးအခေါ်များကို ပေါင်းစပ်ဖွဲ့စည်းခြင်း",
+          "exampleEn": "Yangon's contemporary architecture reflects a vibrant syncretism of colonial heritage, Buddhist motifs, and modern minimalism.",
+          "exampleMm": "ရန်ကုန်၏ ခေတ်သစ်ဗိသုကာပညာသည် ကိုလိုနီအမွေအနှစ်၊ ဗုဒ္ဓဘာသာအနုပညာနှင့် ခေတ်မီရိုးရှင်းဟန်တို့ ပေါင်းစပ်ဖွဲ့စည်းထားမှုကို ထင်ဟပ်နေသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "idiomatic",
+          "ipa": "/ˌɪdiəˈmætɪk/",
+          "mm": "ဘာသာစကား၏ သဘာဝအသုံးအနှုန်းနှင့် ကိုက်ညီသော",
+          "exampleEn": "Rendering Burmese proverbs into idiomatic English requires capturing emotional resonance rather than word-for-word equivalents.",
+          "exampleMm": "မြန်မာစကားပုံများကို သဘာဝကျသော အင်္ဂလိပ်အသုံးအနှုန်းသို့ ပြန်ဆိုရာတွင် စကားလုံးတစ်လုံးချင်းထက် ခံစားချက်အနက်ကို ဖမ်းယူနိုင်ရန် လိုအပ်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "pragmatics",
+          "ipa": "/præɡˈmætɪks/",
+          "mm": "အခြေအနေနှင့် ဆက်ဆံရေးအလိုက် ဘာသာစကားအသုံးချပညာ",
+          "exampleEn": "Even grammatically flawless English can misfire if a speaker overlooks the pragmatics of seniority and indirect refusal.",
+          "exampleMm": "ဝါကျသဒ္ဒါ အပြစ်ကင်းသော်လည်း ဝါစဉ်ကြီးငယ်နှင့် သွယ်ဝိုက်ငြင်းဆိုမှုဆိုင်ရာ ဘာသာစကားအသုံးချပညာကို လျစ်လျူရှုပါက ဆက်သွယ်မှုလွဲချော်နိုင်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "interlocutor",
+          "ipa": "/ˌɪntərˈlɒkjətər/",
+          "mm": "စကားပြောဖက် / ဆွေးနွေးညှိနှိုင်းဖက်",
+          "exampleEn": "A skilled mediator constantly reads how an interlocutor interprets silence, eye contact, and hesitant agreement.",
+          "exampleMm": "ကျွမ်းကျင်သော ညှိနှိုင်းရေးမှူးတစ်ဦးသည် စကားပြောဖက်က တိတ်ဆိတ်မှု၊ အကြည့်နှင့် တွန့်ဆုတ်သဘောတူမှုတို့ကို မည်သို့အဓိပ္ပာယ်ကောက်သည်ကို အမြဲအကဲခတ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "high-context",
+          "ipa": "/ˌhaɪ ˈkɒntekst/",
+          "mm": "အရိပ်အမြွက်နှင့် ပတ်ဝန်းကျင်အခြေအနေကို အဓိကထားသော (ဆက်သွယ်ရေးပုံစံ)",
+          "exampleEn": "In high-context cultures, a polite pause or gentle deflection often communicates a firmer 'no' than an explicit rejection.",
+          "exampleMm": "အရိပ်အမြွက်အခြေပြု ယဉ်ကျေးမှုများတွင် ယဉ်ကျေးစွာ ခဏရပ်လိုက်ခြင်း သို့မဟုတ် လမ်းကြောင်းလွှဲလိုက်ခြင်းက တိုက်ရိုက်ငြင်းဆိုမှုထက် ပိုမိုပြတ်သားသော 'မဟုတ်ဘူး' ကို ဆိုလိုတတ်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "calibration",
+          "ipa": "/ˌkælɪˈbreɪʃn/",
+          "mm": "တိကျစွာ ချိန်ညှိခြင်း / ယဉ်ကျေးမှုဟန်ချက်ညှိယူခြင်း",
+          "exampleEn": "Successful cross-border teams depend on continuous cultural calibration rather than forcing one headquarters style on everyone.",
+          "exampleMm": "အောင်မြင်သော နိုင်ငံတကာအဖွဲ့များသည် ရုံးချုပ်ပုံစံတစ်ခုတည်းကို အတင်းအကျပ်သတ်မှတ်ခြင်းထက် စဉ်ဆက်မပြတ် ယဉ်ကျေးမှုချိန်ညှိမှုအပေါ် မူတည်သည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c2-u2-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C2 Synthesis Syntax: Reframing, Contrast & Conditional Inversion",
+      "titleMm": "C2 ပေါင်းစပ်သဒ္ဒါ — အမြင်ပြောင်းဖွင့်ဆိုခြင်း၊ နှိုင်းယှဉ်ခြင်းနှင့် Inversion",
+      "ruleTitleEn": "Reframing Cultural Misreadings with Analytical Precision",
+      "ruleTitleMm": "ယဉ်ကျေးမှုလွဲမှားနားလည်မှုများကို တိကျစွာ ပြန်လည်ရှင်းလင်းခြင်း",
+      "explanationEn": "To synthesize cross-cultural perspectives at C2 level without crude stereotypes, combine three structures: (1) 'Far from + V-ing/N, S + V' overturns a hasty assumption; (2) 'Whereas [Culture/Style A] foregrounds X, [B] privileges Y' contrasts norms neutrally; (3) 'Only when [clause] + Aux + S + V' spotlights the decisive condition for mutual understanding.",
+      "explanationMm": "တစ်ဖက်သတ်စွဲမှတ်မှုမပါဘဲ ယဉ်ကျေးမှုစုံအမြင်များကို C2 အဆင့်ဖြင့် ပေါင်းစပ်တင်ပြရန် ပုံစံ ၃ မျိုးကို တွဲဖက်သုံးပါ — (၁) 'Far from + V-ing/N, S + V' ဖြင့် အလျင်စလို ယူဆချက်ကို ပြန်လည်ချေပခြင်း၊ (၂) 'Whereas A foregrounds X, B privileges Y' ဖြင့် ဓလေ့နှစ်ခုကို ဘက်မလိုက်ဘဲ နှိုင်းယှဉ်ခြင်း၊ (၃) 'Only when [clause] + Aux + S + V' ဖြင့် စစ်မှန်သော နားလည်မှုရရှိမည့် အဓိကအခြေအနေကို မီးမောင်းထိုးပြခြင်းတို့ဖြစ်သည်။",
+      "formula": "1) Far from + V-ing / N, S + V\n2) Whereas [A] foregrounds [X], [B] privileges [Y]\n3) Only when + [clause] + Aux + S + V",
+      "examples": [
+        {
+          "en": "Far from signaling indifference, a deliberate pause in high-context dialogue often conveys respect.",
+          "mm": "ဂရုမစိုက်ကြောင်း ပြသခြင်းလုံးဝမဟုတ်ဘဲ အရိပ်အမြွက်အခြေပြု စကားဝိုင်းတွင် ခဏရပ်တန့်ခြင်းသည် လေးစားမှုကို ဖော်ပြလေ့ရှိသည်။"
+        },
+        {
+          "en": "Whereas low-context teams foreground explicit contractual clauses, high-context partners privilege relational trust.",
+          "mm": "တိုက်ရိုက်ဆက်သွယ်ရေးအဖွဲ့များက တိကျသောစာချုပ်အချက်အလက်ကို ရှေ့တန်းတင်ချိန်တွင် အရိပ်အမြွက်အခြေပြု မိတ်ဖက်များက ဆက်ဆံရေးယုံကြည်မှုကို ဦးစားပေးသည်။"
+        },
+        {
+          "en": "Only when both sides decode each other's pragmatics can genuine cross-cultural calibration begin.",
+          "mm": "နှစ်ဖက်စလုံးက တစ်ဖက်နှင့်တစ်ဖက်၏ ဘာသာစကားအသုံးချပုံကို နားလည်သဘောပေါက်မှသာ စစ်မှန်သော ယဉ်ကျေးမှုချိန်ညှိမှု စတင်နိုင်မည်ဖြစ်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u2-l1-s4",
+      "type": "mcq",
+      "titleEn": "Pragmatic Reframing Check",
+      "titleMm": "အမြင်ပြောင်းဖွင့်ဆိုမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which sentence correctly uses 'Only when' inversion to state a condition for intercultural alignment?",
+      "promptMm": "ယဉ်ကျေးမှုစုံ ညီညွတ်မှုအတွက် အခြေအနေကို 'Only when' inversion ဖြင့် မှန်ကန်စွာ ဖော်ပြထားသည့် ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Only when teams acknowledge hidden pragmatics they can prevent friction.",
+          "textMm": "အဖွဲ့များက မြှုပ်ထားသော pragmatics ကို အသိအမှတ်ပြုမှသာ ပွတ်တိုက်မှုကို တားဆီးနိုင်မည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Only when teams acknowledge hidden pragmatics can they prevent recurring friction.",
+          "textMm": "အဖွဲ့များက မြှုပ်ထားသော pragmatics ကို အသိအမှတ်ပြုမှသာ ထပ်ခါတလဲလဲဖြစ်သော ပွတ်တိုက်မှုကို တားဆီးနိုင်မည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Only when do teams acknowledge hidden pragmatics, they prevent friction.",
+          "textMm": "အဖွဲ့များက pragmatics ကို အသိအမှတ်ပြုမှသာ ပွတ်တိုက်မှုကို တားဆီးသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Teams only when acknowledge hidden pragmatics can prevent friction.",
+          "textMm": "အဖွဲ့များက pragmatics ကို အသိအမှတ်ပြုမှသာ တားဆီးနိုင်သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "With 'Only when + [subordinate clause]', inversion occurs in the main clause ('can they prevent'), never inside the 'when' clause.",
+      "feedbackMm": "'Only when + [clause]' တွင် ကြိယာအကူရှေ့ထုတ်ခြင်း (inversion) သည် အဓိကဝါကျ ('can they prevent') ၌သာ ဖြစ်ပွားသည်။",
+      "srsSeed": {
+        "en": "Only when [clause] + can/do + S + V",
+        "mm": "...မှသာလျှင် ...နိုင်မည် (C2 inversion)",
+        "exampleEn": "Only when teams acknowledge hidden pragmatics can they prevent recurring friction."
+      }
+    },
+    {
+      "id": "c2-u2-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Lexical Precision in Intercultural Context",
+      "titleMm": "ယဉ်ကျေးမှုစုံ ဝေါဟာရ တိကျစွာ ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact C2 terms that complete this analysis.",
+      "promptMm": "ဤသုံးသပ်ချက် ပြည့်စုံစေရန် C2 ဝေါဟာရအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "To avoid misreading an ",
+        " from a ",
+        " culture, leaders must invest in pragmatic ",
+        "."
+      ],
+      "correctAnswers": [
+        "interlocutor",
+        "high-context",
+        "calibration"
+      ],
+      "hintMm": "အရိပ်အမြွက် — စကားပြောဖက် / အရိပ်အမြွက်အခြေပြု / ချိန်ညှိခြင်း",
+      "feedbackEn": "Exact—'interlocutor', 'high-context', and 'calibration' form the core vocabulary of cross-cultural synthesis.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — 'interlocutor'၊ 'high-context' နှင့် 'calibration' တို့သည် ယဉ်ကျေးမှုစုံ ပေါင်းစပ်နားလည်မှု၏ အဓိကဝေါဟာရများဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l1-s6",
+      "type": "word_order",
+      "titleEn": "Reframing with 'Far from + V-ing'",
+      "titleMm": "'Far from + V-ing' ဖြင့် အမြင်ပြောင်းဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to overturn a common cross-cultural misconception.",
+      "promptMm": "ယဉ်ကျေးမှုဆိုင်ရာ အထင်လွဲမှုတစ်ခုကို ပြန်လည်ရှင်းလင်းသော ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "အားနာ၍ ယဉ်ကျေးစွာ ရှောင်လွှဲခြင်းသည် ယုံကြည်မှုကင်းမဲ့ကြောင်း ပြသခြင်းလုံးဝမဟုတ်ဘဲ ရေရှည်ဆက်ဆံရေးကို ထိန်းသိမ်းလိုသော သဘောဖြစ်လေ့ရှိသည်။",
+      "scrambledWords": [
+        "lack of confidence,",
+        "Far from",
+        "often protects",
+        "signaling",
+        "polite deference",
+        "long-term relational harmony."
+      ],
+      "correctOrder": [
+        "Far from",
+        "signaling",
+        "lack of confidence,",
+        "polite deference",
+        "often protects",
+        "long-term relational harmony."
+      ],
+      "feedbackEn": "Smooth C2 reframing: 'Far from signaling...' dismantles the misconception before presenting the real cultural logic.",
+      "feedbackMm": "'Far from signaling...' က မှားယွင်းသောအယူအဆကို ဦးစွာဖယ်ရှားပြီး စစ်မှန်သော ယဉ်ကျေးမှုသဘောတရားကို တင်ပြပေးသည်။"
+    },
+    {
+      "id": "c2-u2-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "syncretism / idiomatic / pragmatics",
+          "mm": "ယဉ်ကျေးမှုပေါင်းစပ်မှု / သဘာဝအသုံးအနှုန်းကျသော / ဘာသာစကားအသုံးချပညာ"
+        },
+        {
+          "en": "interlocutor / high-context / calibration",
+          "mm": "စကားပြောဖက် / အရိပ်အမြွက်အခြေပြု / ဟန်ချက်ချိန်ညှိခြင်း"
+        },
+        {
+          "en": "Far from + V-ing, S + V",
+          "mm": "...ခြင်းလုံးဝမဟုတ်ဘဲ ...ဖြစ်သည်"
+        },
+        {
+          "en": "Only when [clause] + Aux + S + V",
+          "mm": "...မှသာလျှင် ...နိုင်မည်"
+        }
+      ],
+      "closingNoteEn": "Next, you will listen to a three-speaker mediation panel resolving a Myanmar–Nordic joint-venture misunderstanding at 1.1x speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် မြန်မာ-နော်ဒစ် ဖက်စပ်လုပ်ငန်းအတွင်း ဖြစ်ပွားသော ယဉ်ကျေးမှုလွဲချော်မှုကို ဖြေရှင်းသည့် ဆွေးနွေးပွဲအား 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "lessonId": "a1-u6-l2",
+  "unitId": "a1-u6",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Places & Directions: Listening Practice",
+  "titleMm": "နေရာများနှင့် လမ်းညွှန်ခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u6-l3",
+  "slides": [
+    {
+      "id": "a1-u6-l2-s1",
+      "type": "intro",
+      "titleEn": "Helping a Visitor Downtown",
+      "titleMm": "မြို့ထဲမှာ ခရီးသွားတစ်ဦးကို လမ်းညွှန်ပေးခြင်း",
+      "scenarioEn": "Anna asks Ko Htet and May how to walk to the nearest pharmacy and bus stop.",
+      "scenarioMm": "အန်နာက ကိုထက်နဲ့ မေတို့ကို အနီးဆုံးဆေးဆိုင်နဲ့ ဘတ်စ်ကားမှတ်တိုင် ဘယ်လိုသွားရမလဲ လမ်းမေးနေတဲ့ စကားဝိုင်းကို နားထောင်ပါမယ်။",
+      "goalEn": "Follow step-by-step walking directions and landmarks in a clear 3-speaker dialogue.",
+      "goalMm": "လူသုံးယောက် စကားဝိုင်းထဲက လမ်းညွှန်အဆင့်ဆင့်နဲ့ အထင်ကရနေရာတွေကို ဖမ်းနားထောင်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u6-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Follow the Route",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — လမ်းကြောင်းကို နားထောင်ပါ",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen without looking at the text first. Should Anna turn left or right at the traffic light? Where is the bus stop?",
+      "contextHintMm": "စာသားမဖွင့်ဘဲ အရင်နားထောင်ကြည့်ပါ။ မီးပွိုင့်မှာ ဘယ်ကွေ့ရမလား၊ ညာကွေ့ရမလား၊ ဘတ်စ်ကားမှတ်တိုင်က ဘယ်နားမှာလဲ မှတ်ထားပါ။",
+      "transcript": [
+        {
+          "speaker": "Anna",
+          "gender": "female",
+          "en": "Excuse me! Can you help me? Where is the nearest pharmacy?",
+          "mm": "တစ်ဆိတ်လောက်ရှင့်! ကူညီပေးလို့ရမလား။ အနီးဆုံးဆေးဆိုင်က ဘယ်မှာလဲရှင့်။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "Sure! Go straight down this street for two blocks, then turn right at the traffic light.",
+          "mm": "ရပါတယ်! ဒီလမ်းအတိုင်း နှစ်လမ်းကျော်လောက် တည့်တည့်သွားပြီး မီးပွိုင့်မှာ ညာဘက်ကွေ့လိုက်ပါ။"
+        },
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "Yes, you will see a green pharmacy right next to the bakery. It is only a three-minute walk.",
+          "mm": "ဟုတ်တယ်၊ မုန့်တိုက်ဘေးကပ်လျက်မှာ အစိမ်းရောင်ဆေးဆိုင်လေး တွေ့ပါလိမ့်မယ်။ လမ်းလျှောက်ရင် သုံးမိနစ်လောက်ပဲ ကြာပါတယ်။"
+        },
+        {
+          "speaker": "Anna",
+          "gender": "female",
+          "en": "Thank you so much! Also, is there a bus stop near the pharmacy?",
+          "mm": "ကျေးဇူးအများကြီးတင်ပါတယ်! ပြီးတော့ ဆေးဆိုင်နားမှာ ဘတ်စ်ကားမှတ်တိုင် ရှိလားရှင့်။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "Yes! The bus stop is directly across from the pharmacy, right in front of the park.",
+          "mm": "ရှိပါတယ်! ဘတ်စ်ကားမှတ်တိုင်က ဆေးဆိုင်နဲ့ တည့်တည့်မျက်နှာချင်းဆိုင်၊ ပန်းခြံရှေ့တည့်တည့်မှာပါ။"
+        },
+        {
+          "speaker": "Anna",
+          "gender": "female",
+          "en": "That is super easy to find. Have a great day, both of you!",
+          "mm": "ရှာရတာ အရမ်းလွယ်တာပဲ။ နှစ်ယောက်လုံး ပျော်ရွှင်သောနေ့လေး ဖြစ်ပါစေရှင့်!"
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Tap Any Line",
+      "titleMm": "စာသားနှင့်တွဲဖက် နားထောင်ခြင်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Follow the color-coded speakers and tap any line to replay directions clearly.",
+      "contextHintMm": "အရောင်ခွဲပြထားတဲ့ စကားပြောသူတွေကို ကြည့်ပြီး လိုချင်တဲ့လမ်းညွှန်စာကြောင်းကို နှိပ်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Anna",
+          "gender": "female",
+          "en": "Excuse me! Can you help me? Where is the nearest pharmacy?",
+          "mm": "တစ်ဆိတ်လောက်ရှင့်! ကူညီပေးလို့ရမလား။ အနီးဆုံးဆေးဆိုင်က ဘယ်မှာလဲရှင့်။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "Sure! Go straight down this street for two blocks, then turn right at the traffic light.",
+          "mm": "ရပါတယ်! ဒီလမ်းအတိုင်း နှစ်လမ်းကျော်လောက် တည့်တည့်သွားပြီး မီးပွိုင့်မှာ ညာဘက်ကွေ့လိုက်ပါ။"
+        },
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "Yes, you will see a green pharmacy right next to the bakery. It is only a three-minute walk.",
+          "mm": "ဟုတ်တယ်၊ မုန့်တိုက်ဘေးကပ်လျက်မှာ အစိမ်းရောင်ဆေးဆိုင်လေး တွေ့ပါလိမ့်မယ်။ လမ်းလျှောက်ရင် သုံးမိနစ်လောက်ပဲ ကြာပါတယ်။"
+        },
+        {
+          "speaker": "Anna",
+          "gender": "female",
+          "en": "Thank you so much! Also, is there a bus stop near the pharmacy?",
+          "mm": "ကျေးဇူးအများကြီးတင်ပါတယ်! ပြီးတော့ ဆေးဆိုင်နားမှာ ဘတ်စ်ကားမှတ်တိုင် ရှိလားရှင့်။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "Yes! The bus stop is directly across from the pharmacy, right in front of the park.",
+          "mm": "ရှိပါတယ်! ဘတ်စ်ကားမှတ်တိုင်က ဆေးဆိုင်နဲ့ တည့်တည့်မျက်နှာချင်းဆိုင်၊ ပန်းခြံရှေ့တည့်တည့်မှာပါ။"
+        },
+        {
+          "speaker": "Anna",
+          "gender": "female",
+          "en": "That is super easy to find. Have a great day, both of you!",
+          "mm": "ရှာရတာ အရမ်းလွယ်တာပဲ။ နှစ်ယောက်လုံး ပျော်ရွှင်သောနေ့လေး ဖြစ်ပါစေရှင့်!"
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Clear 'L' (Left) vs 'R' (Right)",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်အကြံပြုချက် — 'Left' နှင့် 'Right'",
+      "focusSound": "Clear /l/ in left vs /r/ in right & straight",
+      "tipEn": "Mixing up 'left' and 'right' can send someone the wrong way! For 'L' (left), touch your tongue tip right behind your top front teeth. For 'R' (right), curl your tongue back slightly without touching the roof of your mouth.",
+      "tipMm": "'left' (ဘယ်) နဲ့ 'right' (ညာ) ကို အသံကြည်ကြည်လင်လင် ခွဲထွက်ဖို့ အရေးကြီးပါတယ်။ 'L' (left) အတွက် လျှာဖျားကို အပေါ်သွားနောက်မှာ ထိပြီးထွက်ပါ။ 'R' (right) အတွက် လျှာကို အာခေါင်မထိဘဲ နောက်နည်းနည်းလိပ်ပြီး ထွက်ပါ။",
+      "examples": [
+        {
+          "text": "turn left",
+          "mmPhonetic": "တန်းန် လက်ဖ်တ်",
+          "noteMm": "f နဲ့ t ကို ခပ်ပေါ့ပေါ့လေး ပိတ်ထွက်ပါ"
+        },
+        {
+          "text": "turn right",
+          "mmPhonetic": "တန်းန် ရိုက်တ်",
+          "noteMm": "r အသံကို လျှာလိပ်ပြီး ရှင်းရှင်းထွက်ပါ"
+        },
+        {
+          "text": "go straight",
+          "mmPhonetic": "ဂိုး စထရိတ်တ်",
+          "noteMm": "str ကို တစ်ဆက်တည်း ပေါင်းထွက်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l2-s5",
+      "type": "mcq",
+      "promptEn": "Listen to Ko Htet. What should Anna do at the traffic light?",
+      "promptMm": "ကိုထက်ပြောတာကို နားထောင်ပြီး မီးပွိုင့်မှာ အန်နာ ဘယ်ဘက်ကွေ့ရမလဲ ရွေးပါ။",
+      "audioText": "Sure! Go straight down this street for two blocks, then turn right at the traffic light.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Turn left",
+          "textMm": "ဘယ်ဘက်ကွေ့ရမယ်"
+        },
+        {
+          "id": "b",
+          "textEn": "Turn right",
+          "textMm": "ညာဘက်ကွေ့ရမယ်"
+        },
+        {
+          "id": "c",
+          "textEn": "Go back",
+          "textMm": "နောက်ပြန်လှည့်ရမယ်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Go straight for two blocks, then turn right at the traffic light.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ နှစ်လမ်းကျော်တည့်တည့်သွားပြီး မီးပွိုင့်မှာ ညာဘက်ကွေ့ (turn right) ရမှာပါ။"
+    },
+    {
+      "id": "a1-u6-l2-s6",
+      "type": "true_false",
+      "promptEn": "Listen to May's tip. True or False?",
+      "promptMm": "မေပြောတာကို နားထောင်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "audioText": "Yes, you will see a green pharmacy right next to the bakery. It is only a three-minute walk.",
+      "statementEn": "The green pharmacy is a thirty-minute walk away.",
+      "statementMm": "အစိမ်းရောင်ဆေးဆိုင်က လမ်းလျှောက်ရင် မိနစ် ၃၀ ကြာတယ်။",
+      "excerptEn": "It is only a three-minute walk.",
+      "correctAnswer": false,
+      "feedbackEn": "False! It is only a three-minute walk, right next to the bakery.",
+      "feedbackMm": "မှားပါတယ်။ လမ်းလျှောက်ရင် သုံးမိနစ် (three-minute walk) ပဲ ကြာတာပါ။"
+    },
+    {
+      "id": "a1-u6-l2-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Listen to Ko Htet and fill in where the bus stop is.",
+      "promptMm": "ကိုထက်ပြောတာကို နားထောင်ပြီး ဘတ်စ်ကားမှတ်တိုင်နေရာကို ဖြည့်ပါ။",
+      "audioText": "Yes! The bus stop is directly across from the pharmacy, right in front of the park.",
+      "sentenceParts": [
+        "The bus stop is directly ",
+        " the pharmacy."
+      ],
+      "correctAnswers": [
+        "across from"
+      ],
+      "wordBank": [
+        "across from",
+        "turn left",
+        "straight"
+      ],
+      "hintMm": "မျက်နှာချင်းဆိုင်မှာ ဆိုတဲ့ စကားစုကို ရွေးပါ။",
+      "feedbackEn": "Nice listening! The bus stop is directly across from the pharmacy.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ ဆေးဆိုင်နဲ့ တည့်တည့်မျက်နှာချင်းဆိုင် (across from) မှာ ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l2-s8",
+      "type": "recap",
+      "titleEn": "Direction Listening Complete!",
+      "titleMm": "နားထောင်မှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Go straight for two blocks, then turn right.",
+          "mm": "နှစ်လမ်းကျော် တည့်တည့်သွားပြီး ညာဘက်ကွေ့ပါ။"
+        },
+        {
+          "en": "It is right next to the bakery.",
+          "mm": "မုန့်တိုက်ဘေးကပ်လျက်မှာ ရှိတယ်။"
+        },
+        {
+          "en": "It is only a three-minute walk.",
+          "mm": "လမ်းလျှောက်ရင် သုံးမိနစ်ပဲ ကြာတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next: practice asking for and giving directions aloud in Speaking & Shadowing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လမ်းမေးတာနဲ့ လမ်းညွှန်ပေးတာတွေကို ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

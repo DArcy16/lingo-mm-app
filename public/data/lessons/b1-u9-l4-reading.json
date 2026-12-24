@@ -1,0 +1,160 @@
+{
+  "lessonId": "b1-u9-l4",
+  "unitId": "b1-u9",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Three Lessons From My First Online Store",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — ပထမဆုံး အွန်လိုင်းစတိုးမှ သင်ခန်းစာ ၃ ခု",
+  "xpReward": 25,
+  "nextLessonId": "b1-u9-l5",
+  "slides": [
+    {
+      "id": "b1-u9-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Personal Reflections",
+      "titleMm": "အတွေ့အကြုံ ပြန်လည်သုံးသပ်ချက် ဆောင်းပါးဖတ်ရှုခြင်း",
+      "scenarioEn": "Entrepreneurs often share honest post-mortems about what went wrong during a launch and how those mistakes shaped their success later. Read Ko Ye Yint's reflection.",
+      "scenarioMm": "လုပ်ငန်းစတင်သူတွေဟာ ပထမဆုံးစတင်ချိန်မှာ ကြုံခဲ့ရတဲ့ အမှားတွေနဲ့ အဲဒီကနေ ရလိုက်တဲ့ သင်ခန်းစာတွေကို ပွင့်ပွင့်လင်းလင်း မျှဝေလေ့ရှိပါတယ်။ ကိုရဲရင့်ရဲ့ ဆောင်းပါးကို ဖတ်ကြည့်ပါ။",
+      "goalEn": "Distinguish what actually happened from what the writer imagines would have happened.",
+      "goalMm": "တကယ်ဖြစ်ခဲ့တဲ့အရာနဲ့ တစ်မျိုးလုပ်ခဲ့ရင် ဖြစ်လာနိုင်ခဲ့မယ့်အရာကို တိတိကျကျ ခွဲခြားဖတ်ရှုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u9-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Three Lessons From My First Online Store",
+      "titleMm": "ကျွန်တော့်ရဲ့ ပထမဆုံး အွန်လိုင်းစတိုးမှ သင်ခန်းစာ ၃ ခု",
+      "format": "article",
+      "senderOrAuthor": "Ko Ye Yint — Small Business Blog, Yangon",
+      "paragraphs": [
+        "When I launched my first online tote-bag store two years ago, I spent almost my entire budget on 500 printed bags before asking a single customer for feedback. In hindsight, I shouldn't have ordered such huge inventory on day one.",
+        "If I had started with a small test batch of fifty bags, I would have discovered much earlier that customers preferred zip closures over open tops. Because my first batch felt overpriced to students, sales crawled for the first two months.",
+        "Looking back, I also should have invested in clear product photos instead of rushing the launch. Still, if that first store hadn't struggled, I might never have learned how to listen to buyers—and our second collection achieved a complete turnaround in just six weeks."
+      ],
+      "glossary": [
+        {
+          "word": "launch",
+          "partOfSpeech": "verb",
+          "mm": "စတင်မိတ်ဆက်သည် / စတင်ဖွင့်လှစ်သည်",
+          "phonetic": "/lɔːntʃ/"
+        },
+        {
+          "word": "budget",
+          "partOfSpeech": "noun",
+          "mm": "ဘတ်ဂျက် / သုံးစွဲရန်ငွေပမာဏ",
+          "phonetic": "/ˈbʌdʒ.ɪt/"
+        },
+        {
+          "word": "feedback",
+          "partOfSpeech": "noun",
+          "mm": "အကြံပြုချက် / တုံ့ပြန်ချက်",
+          "phonetic": "/ˈfiːd.bæk/"
+        },
+        {
+          "word": "inventory",
+          "partOfSpeech": "noun",
+          "mm": "ကုန်ပစ္စည်းလက်ကျန်",
+          "phonetic": "/ˈɪn.vən.tər.i/"
+        },
+        {
+          "word": "overpriced",
+          "partOfSpeech": "adjective",
+          "mm": "ဈေးကြီးလွန်းသော",
+          "phonetic": "/ˌəʊ.vəˈpraɪst/"
+        },
+        {
+          "word": "turnaround",
+          "partOfSpeech": "noun",
+          "mm": "အခြေအနေ ပြန်လည်ကောင်းမွန်ပြောင်းလဲလာမှု",
+          "phonetic": "/ˈtɜːn.ə.raʊnd/"
+        }
+      ]
+    },
+    {
+      "id": "b1-u9-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check: First Mistake",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — ပထမဆုံးအမှား",
+      "promptEn": "What did Ko Ye Yint actually do before asking customers for feedback?",
+      "promptMm": "ဖောက်သည်တွေဆီက အကြံပြုချက် မတောင်းခင် ကိုရဲရင့် တကယ်တမ်း ဘာလုပ်ခဲ့သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "He ordered a small test batch of 50 bags." },
+        { "id": "b", "textEn": "He spent almost his entire budget on 500 bags." },
+        { "id": "c", "textEn": "He hired a professional photographer in Yangon." },
+        { "id": "d", "textEn": "He designed zip closures for every bag." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He actually ordered 500 bags; the 50-bag test batch is only what he imagines ('If I had started with...').",
+      "feedbackMm": "မှန်ပါတယ်။ တကယ်တမ်း အိတ် ၅၀၀ မှာခဲ့တာဖြစ်ပြီး အိတ် ၅၀ စမ်းသပ်မှာတာက တကယ်မလုပ်ခဲ့မိတဲ့ စိတ်ကူးသုံးသပ်ချက်ပါ။"
+    },
+    {
+      "id": "b1-u9-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Customer Preference",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ဖောက်သည်အကြိုက်",
+      "promptEn": "Check the excerpt and decide if the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "excerptEn": "If I had started with a small test batch of fifty bags, I would have discovered much earlier that customers preferred zip closures over open tops.",
+      "statementEn": "Customers preferred tote bags with zip closures rather than open tops.",
+      "statementMm": "ဖောက်သည်တွေက အပေါ်ဖွင့်အိတ်တွေထက် ဇစ်ပါတဲ့အိတ်တွေကို ပိုကြိုက်နှစ်သက်ခဲ့ကြသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! He discovered that customers preferred zip closures—he just wished he had discovered it earlier.",
+      "feedbackMm": "မှန်ပါတယ်။ ဖောက်သည်တွေ ဇစ်ပါတဲ့အိတ်ကို ပိုကြိုက်တာ တကယ်ဖြစ်ပြီး အဲဒါကို ပိုစောစောသိခဲ့ရင် ကောင်းမှာပဲလို့ ပြောထားတာပါ။"
+    },
+    {
+      "id": "b1-u9-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check: Silver Lining",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — အကောင်းမြင်သင်ခန်းစာ",
+      "promptEn": "How does Ko Ye Yint view his difficult first launch now?",
+      "promptMm": "ခက်ခဲခဲ့တဲ့ ပထမဆုံးစတင်မှုအပေါ် ကိုရဲရင့် အခု ဘယ်လိုမြင်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "He gave up on online retail completely." },
+        { "id": "b", "textEn": "He credits those struggles with teaching him to listen to buyers." },
+        { "id": "c", "textEn": "He still refuses to change his product photos." },
+        { "id": "d", "textEn": "He says his second collection also failed." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'if that first store hadn't struggled, I might never have learned how to listen to buyers.'",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ ပထမစတိုးသာ မရုန်းကန်ခဲ့ရရင် ဝယ်သူတွေရဲ့အသံကို နားထောင်တတ်ဖို့ ဘယ်တော့မှ သင်ယူမိမှာမဟုတ်ဘူးလို့ ဆိုထားပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Recall the Past Regret Structure",
+      "titleMm": "အတိတ်နောင်တဖွဲ့စည်းပုံ ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Type the two missing words used in the article to say what he regrets doing.",
+      "promptMm": "မလုပ်ခဲ့သင့်ဘူးလို့ ဆောင်းပါးထဲသုံးထားတဲ့ စကားလုံးနှစ်လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "In hindsight, I ",
+        " ordered such huge inventory on day one."
+      ],
+      "correctAnswers": ["shouldn't have"],
+      "hintMm": "မလုပ်ခဲ့သင့်ဘူးလို့ ပြောတဲ့ အငြင်းပုံစံ ('shouldn't' + 'have') ပါ။",
+      "feedbackEn": "Exact! 'shouldn't have ordered' expresses regret about an action he did take.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'shouldn't have ordered' က မမှာခဲ့သင့်ဘူးလို့ နောင်တရကြောင်း ဖော်ပြပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Watch for 'If + had + V3' vs. past simple facts to tell real events apart from imagined alternatives.",
+          "mm": "တကယ်ဖြစ်ခဲ့တဲ့ Past Simple အချက်တွေနဲ့ စိတ်ကူးသုံးသပ်ချက် Third Conditional ကို ခွဲခြားဖတ်ပါ။"
+        },
+        {
+          "en": "'If X hadn't happened, I might never have...' is a classic way to highlight a silver lining.",
+          "mm": "'If X hadn't happened, I might never have...' ဟာ အခက်အခဲကနေ ရခဲ့တဲ့ အကျိုးကျေးဇူးကို ဖော်ပြတဲ့ ပုံစံကောင်းပါ။"
+        },
+        {
+          "en": "Key vocabulary: launch, budget, feedback, inventory, overpriced, turnaround.",
+          "mm": "အဓိကဝေါဟာရများ — launch, budget, feedback, inventory, overpriced, turnaround"
+        }
+      ],
+      "closingNoteEn": "Next, you'll write your own reflective lesson-learned paragraph in Lesson 5!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ မှာ ကိုယ်တိုင် အတိတ်သင်ခန်းစာ ပြန်လည်သုံးသပ်ချက် စာပိုဒ်တို ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

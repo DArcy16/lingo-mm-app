@@ -1,0 +1,137 @@
+{
+  "lessonId": "a1-u10-l4",
+  "unitId": "a1-u10",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Jobs & Workplaces: Reading Comprehension",
+  "titleMm": "အလုပ်အကိုင်နှင့် လုပ်ငန်းခွင် — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u10-l5",
+  "slides": [
+    {
+      "id": "a1-u10-l4-s1",
+      "type": "intro",
+      "titleEn": "Welcome to the Team!",
+      "titleMm": "အဖွဲ့သားအသစ်များကို ကြိုဆိုခြင်း",
+      "scenarioEn": "Ko Aung from HR sent a short welcome email to introduce three new colleagues at Mingalar Tech. Read the email and tap highlighted words for Myanmar meanings.",
+      "scenarioMm": "Mingalar Tech က HR ဌာနက ကိုအောင်ဟာ လုပ်ဖော်ကိုင်ဖက်အသစ်သုံးယောက်ကို မိတ်ဆက်ပေးတဲ့ အီးမေးလ်တိုလေး ပို့ထားပါတယ်။ အီးမေးလ်ကိုဖတ်ပြီး အရောင်တင်ထားတဲ့ စကားလုံးတွေကို နှိပ်ကြည့်ပါ။",
+      "goalEn": "Read a simple workplace email and identify each colleague's role.",
+      "goalMm": "ရုံးသုံးအီးမေးလ်တိုလေးကို ဖတ်ပြီး လုပ်ဖော်ကိုင်ဖက်တစ်ဦးချင်းစီရဲ့ ရာထူးနဲ့တာဝန်ကို ခွဲခြားနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "colleague", "mm": "လုပ်ဖော်ကိုင်ဖက်", "phonetic": "ကော့လိဂ်" },
+        { "word": "manager", "mm": "မန်နေဂျာ", "phonetic": "မန်နေဂျာ" },
+        { "word": "friendly", "mm": "ဖော်ရွေသော", "phonetic": "ဖရန့်ဒ်လီ" }
+      ]
+    },
+    {
+      "id": "a1-u10-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Subject: Meet Our New Colleagues!",
+      "titleMm": "အကြောင်းအရာ — လုပ်ဖော်ကိုင်ဖက်အသစ်များနှင့် မိတ်ဆက်ခြင်း",
+      "format": "email",
+      "senderOrAuthor": "Ko Aung (HR Team, Mingalar Tech)",
+      "paragraphs": [
+        {
+          "en": "Hello everyone! This week, three new colleagues are joining our company in Yangon. Please say hello and make them feel welcome.",
+          "mm": "အားလုံးပဲ မင်္ဂလာပါ! ဒီတစ်ပတ်မှာ ရန်ကုန်က ကျွန်တော်တို့ကုမ္ပဏီကို လုပ်ဖော်ကိုင်ဖက်အသစ် သုံးယောက် ရောက်လာပါပြီ။ သူတို့ကို နှုတ်ဆက်ပြီး နွေးနွေးထွေးထွေး ကြိုဆိုပေးကြပါဦး။"
+        },
+        {
+          "en": "First, Zin Mar is our new graphic designer. She works on the fourth floor and creates posters and app icons. Next, Ko Htet is a software engineer. He builds our mobile app and loves drinking black coffee.",
+          "mm": "ပထမတစ်ယောက်ကတော့ ဂရပ်ဖစ်ဒီဇိုင်နာအသစ် ဇင်မာပါ။ သူမက လေးလွှာမှာ အလုပ်လုပ်ပြီး ပိုစတာတွေနဲ့ App icon တွေ ဖန်တီးပေးပါတယ်။ နောက်တစ်ယောက်ကတော့ ဆော့ဖ်ဝဲအင်ဂျင်နီယာ ကိုထက်ပါ။ သူက ကျွန်တော်တို့ရဲ့ မိုဘိုင်း App ကို ရေးဆွဲပြီး ကော်ဖီအမည်းသောက်ရတာ အရမ်းကြိုက်ပါတယ်။"
+        },
+        {
+          "en": "Finally, Rachel is our new project manager. She is very friendly and helps the whole team stay organized. Let's have team lunch together on Friday at 12:30 PM!",
+          "mm": "နောက်ဆုံးတစ်ယောက်ကတော့ ပရောဂျက်မန်နေဂျာအသစ် Rachel ပါ။ သူမက အရမ်းဖော်ရွေပြီး တစ်ဖွဲ့လုံး စနစ်တကျအလုပ်လုပ်နိုင်အောင် ကူညီပေးပါတယ်။ သောကြာနေ့ နေ့လယ် ၁၂ နာရီခွဲမှာ အဖွဲ့လိုက် နေ့လယ်စာ အတူစားကြရအောင်!"
+        }
+      ],
+      "glossary": [
+        { "word": "colleague", "partOfSpeech": "noun", "mm": "လုပ်ဖော်ကိုင်ဖက်", "phonetic": "/ˈkɒl.iːɡ/" },
+        { "word": "company", "partOfSpeech": "noun", "mm": "ကုမ္ပဏီ", "phonetic": "/ˈkʌm.pə.ni/" },
+        { "word": "designer", "partOfSpeech": "noun", "mm": "ဒီဇိုင်နာ", "phonetic": "/dɪˈzaɪ.nər/" },
+        { "word": "engineer", "partOfSpeech": "noun", "mm": "အင်ဂျင်နီယာ", "phonetic": "/ˌen.dʒɪˈnɪər/" },
+        { "word": "manager", "partOfSpeech": "noun", "mm": "မန်နေဂျာ", "phonetic": "/ˈmæn.ɪ.dʒər/" },
+        { "word": "friendly", "partOfSpeech": "adjective", "mm": "ဖော်ရွေသော", "phonetic": "/ˈfrend.li/" }
+      ]
+    },
+    {
+      "id": "a1-u10-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What is Zin Mar's job at Mingalar Tech?",
+      "promptMm": "Mingalar Tech မှာ ဇင်မာရဲ့ အလုပ်အကိုင်က ဘာလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Graphic designer", "textMm": "ဂရပ်ဖစ်ဒီဇိုင်နာ" },
+        { "id": "b", "textEn": "Software engineer", "textMm": "ဆော့ဖ်ဝဲအင်ဂျင်နီယာ" },
+        { "id": "c", "textEn": "Project manager", "textMm": "ပရောဂျက်မန်နေဂျာ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Zin Mar is the new graphic designer on the fourth floor.",
+      "feedbackMm": "မှန်ပါတယ်! ဇင်မာက လေးလွှာမှာ အလုပ်လုပ်တဲ့ ဂရပ်ဖစ်ဒီဇိုင်နာ (graphic designer) ပါ။"
+    },
+    {
+      "id": "a1-u10-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Based on the email, is this statement True or False?",
+      "promptMm": "အီးမေးလ်အရ အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Ko Htet builds the company's mobile app.",
+      "statementMm": "ကိုထက်က ကုမ္ပဏီရဲ့ မိုဘိုင်း App ကို ရေးဆွဲတယ်။",
+      "excerptEn": "Next, Ko Htet is a software engineer. He builds our mobile app and loves drinking black coffee.",
+      "correctAnswer": true,
+      "feedbackEn": "True! Ko Htet is a software engineer who builds the mobile app.",
+      "feedbackMm": "မှန်ပါတယ်! ကိုထက်က မိုဘိုင်း App ရေးဆွဲတဲ့ ဆော့ဖ်ဝဲအင်ဂျင်နီယာပါ။"
+    },
+    {
+      "id": "a1-u10-l4-s5",
+      "type": "match_pairs",
+      "titleEn": "Workplace Vocabulary Match",
+      "titleMm": "လုပ်ငန်းခွင် ဝေါဟာရ တွဲစပ်ပါ",
+      "promptEn": "Match each workplace word from the email to its Myanmar meaning.",
+      "promptMm": "အီးမေးလ်ထဲက လုပ်ငန်းခွင်ဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "colleague", "rightText": "လုပ်ဖော်ကိုင်ဖက်", "audioText": "colleague" },
+        { "id": "p2", "leftText": "company", "rightText": "ကုမ္ပဏီ", "audioText": "company" },
+        { "id": "p3", "leftText": "manager", "rightText": "မန်နေဂျာ", "audioText": "manager" },
+        { "id": "p4", "leftText": "friendly", "rightText": "ဖော်ရွေသော", "audioText": "friendly" }
+      ],
+      "feedbackEn": "Well done! These words appear in almost every workplace email.",
+      "feedbackMm": "တော်လိုက်တာ! ဒီစကားလုံးတွေက ရုံးသုံးအီးမေးလ်တိုင်းနီးပါးမှာ ပါလေ့ရှိပါတယ်။",
+      "srsSeed": {
+        "term": "colleague",
+        "meaningMm": "လုပ်ဖော်ကိုင်ဖက်",
+        "exampleEn": "Three new colleagues are joining our company."
+      }
+    },
+    {
+      "id": "a1-u10-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Summary",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence about Rachel based on the email.",
+      "promptMm": "အီးမေးလ်အရ Rachel အကြောင်း ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["Rachel is our new project ", " and she is very friendly."],
+      "correctAnswers": ["manager"],
+      "wordBank": ["manager", "nurse", "teacher"],
+      "hintMm": "Rachel က ပရောဂျက်... (မန်နေဂျာ) အသစ်ဖြစ်ပါတယ်။",
+      "feedbackEn": "Correct! Rachel is the new project manager.",
+      "feedbackMm": "မှန်ပါတယ်! Rachel က ပရောဂျက်မန်နေဂျာ (project manager) အသစ်ပါ။"
+    },
+    {
+      "id": "a1-u10-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "new colleagues", "mm": "လုပ်ဖော်ကိုင်ဖက်အသစ်များ" },
+        { "en": "graphic designer / software engineer", "mm": "ဂရပ်ဖစ်ဒီဇိုင်နာ / ဆော့ဖ်ဝဲအင်ဂျင်နီယာ" },
+        { "en": "project manager", "mm": "ပရောဂျက်မန်နေဂျာ" },
+        { "en": "team lunch on Friday", "mm": "သောကြာနေ့ အဖွဲ့လိုက် နေ့လယ်စာစားပွဲ" }
+      ],
+      "closingNoteEn": "Great reading! Next, write clean sentences about your own job or a family member's job.",
+      "closingNoteMm": "ဖတ်ရှုနားလည်မှု ကောင်းမွန်ပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်အလုပ် (သို့) မိသားစုဝင်တစ်ဦးရဲ့ အလုပ်အကြောင်း ဝါကျရေးကြည့်ကြမယ်။"
+    }
+  ]
+}

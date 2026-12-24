@@ -1,0 +1,196 @@
+{
+  "lessonId": "a2-u10-l1",
+  "unitId": "a2-u10",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Stories & Interrupted Moments: Foundation & Core Vocab",
+  "titleMm": "အဖြစ်အပျက်များနှင့် ဇာတ်လမ်းပြန်ပြောပြခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u10-l2",
+  "slides": [
+    {
+      "id": "a2-u10-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to A2 Unit 10",
+      "titleMm": "A2 အခန်း ၁၀ မှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Have you ever tried telling a funny story about a sudden rainstorm or power blackout? Combining Past Continuous ('was walking') with Past Simple ('when it rained') brings your stories to life.",
+      "scenarioMm": "ရုတ်တရက်မိုးသည်းသွားတာ ဒါမှမဟုတ် မီးပျက်သွားတဲ့အဖြစ်အပျက်ကို ပြန်ပြောပြဖူးလား။ Past Continuous ('...နေတုန်း') နဲ့ Past Simple ('...ဖြစ်သွားတယ်') ကို တွဲသုံးတတ်ရင် ဇာတ်လမ်းတွေ ပိုအသက်ဝင်လာပါတယ်။",
+      "goalEn": "Learn 6 storytelling words and master Past Continuous (was/were + V-ing) with 'when' and 'while'.",
+      "goalMm": "အဖြစ်အပျက်ပြန်ပြောပြတဲ့ ဝေါဟာရ ၆ လုံးနဲ့ Past Continuous (was/were + V-ing) ကို 'when / while' နဲ့ တွဲသုံးနည်း လေ့လာပါမယ်။",
+      "previewWords": [
+        { "word": "suddenly", "mm": "ရုတ်တရက်", "phonetic": "/ˈsʌd.ən.li/" },
+        { "word": "blackout", "mm": "မီးပျက်ခြင်း", "phonetic": "/ˈblæk.aʊt/" },
+        { "word": "realize", "mm": "သတိထားမိသည် / သဘောပေါက်သည်", "phonetic": "/ˈrɪə.laɪz/" },
+        { "word": "relief", "mm": "စိတ်သက်သာရာရခြင်း", "phonetic": "/rɪˈliːf/" }
+      ]
+    },
+    {
+      "id": "a2-u10-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Storytelling Vocabulary",
+      "titleMm": "အဖြစ်အပျက်ပြန်ပြောပြခြင်း ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "suddenly",
+          "partOfSpeech": "adverb",
+          "phonetic": "/ˈsʌd.ən.li/",
+          "mm": "ရုတ်တရက်",
+          "exampleEn": "We were walking to the market when it suddenly started to rain.",
+          "exampleMm": "ဈေးကိုလမ်းလျှောက်သွားနေတုန်း ရုတ်တရက် မိုးစရွာချလာတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "interrupt",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌɪn.təˈrʌpt/",
+          "mm": "ကြားဖြတ်နှောင့်ယှက်သည် / စကားဖြတ်သည်",
+          "exampleEn": "A loud phone call interrupted our meeting.",
+          "exampleMm": "အသံကျယ်တဲ့ ဖုန်းဝင်လာမှုတစ်ခုက ငါတို့အစည်းအဝေးကို ကြားဖြတ်နှောင့်ယှက်သွားတယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "blackout",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈblæk.aʊt/",
+          "mm": "လျှပ်စစ်မီးပျက်ခြင်း",
+          "exampleEn": "There was a sudden blackout while I was saving my report.",
+          "exampleMm": "အစီရင်ခံစာကို save လုပ်နေတုန်း ရုတ်တရက် မီးပျက်သွားတယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "pour",
+          "partOfSpeech": "verb",
+          "phonetic": "/pɔːr/",
+          "mm": "မိုးသည်းထန်စွာရွာသည် / လောင်းထည့်သည်",
+          "exampleEn": "It started to pour just as we left the tea shop.",
+          "exampleMm": "လက်ဖက်ရည်ဆိုင်က ထွက်လိုက်တာနဲ့ မိုးအရမ်းသည်းချလာတယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "realize",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈrɪə.laɪz/",
+          "mm": "သတိထားမိသည် / သိလိုက်ရသည်",
+          "exampleEn": "While I was paying, I realized my wallet was still at home.",
+          "exampleMm": "ငွေရှင်းနေတုန်း ပိုက်ဆံအိတ်အိမ်မှာကျန်ခဲ့မှန်း သတိထားမိလိုက်တယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "relief",
+          "partOfSpeech": "noun",
+          "phonetic": "/rɪˈliːf/",
+          "mm": "စိတ်သက်သာရာရခြင်း / သက်ပြင်းချနိုင်ခြင်း",
+          "exampleEn": "What a relief when the lights came back on!",
+          "exampleMm": "မီးပြန်လာတော့မှပဲ စိတ်သက်သာရာရသွားတော့တယ်!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u10-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Past Continuous + Past Simple (when / while)",
+      "titleMm": "Past Continuous နှင့် Past Simple တွဲသုံးခြင်း (when / while)",
+      "ruleTitleEn": "was / were + V-ing (long background action)  +  when + V2 (short interruption)",
+      "ruleTitleMm": "was / were + V-ing (...နေတုန်း) + when + V2 (ရုတ်တရက်ဖြစ်သွားတဲ့အရာ)",
+      "explanationEn": "Use Past Continuous ('was / were + V-ing') for the longer action already in progress, and Past Simple (V2) for the shorter event that interrupted it. Usually 'while' goes before the '-ing' action, and 'when' goes before the sudden V2 event.",
+      "explanationMm": "အရင်ကတည်းက ဖြစ်နေတဲ့ ကြာရှည်လုပ်ရပ် (...နေတုန်း) အတွက် 'was / were + V-ing' ကိုသုံးပြီး၊ ကြားဖြတ်ရုတ်တရက်ဖြစ်သွားတဲ့ အဖြစ်အပျက်အတွက် Past Simple (V2) ကို သုံးပါ။ ပုံမှန်အားဖြင့် 'while' နောက်မှာ V-ing၊ 'when' နောက်မှာ V2 လိုက်လေ့ရှိပါတယ်။",
+      "formula": "I/He/She/It + was + V-ing   |   You/We/They + were + V-ing   +   when + Past Simple (V2)",
+      "examples": [
+        {
+          "en": "I was cooking dinner when the power went out.",
+          "mm": "ညစာချက်နေတုန်း မီးပျက်သွားတယ်။",
+          "highlight": "was cooking ... went out"
+        },
+        {
+          "en": "We were waiting for the bus when it started to pour.",
+          "mm": "ဘတ်စ်ကားစောင့်နေတုန်း မိုးအရမ်းသည်းလာတယ်။",
+          "highlight": "were waiting ... started"
+        },
+        {
+          "en": "While she was studying, her friend called her.",
+          "mm": "သူမ စာလေ့လာနေတုန်း သူငယ်ချင်းက ဖုန်းဆက်လာတယ်။",
+          "highlight": "While she was studying"
+        },
+        {
+          "en": "What were you doing when the blackout happened?",
+          "mm": "မီးပျက်သွားတုန်းက မင်းဘာလုပ်နေတာလဲ။",
+          "highlight": "were you doing"
+        }
+      ]
+    },
+    {
+      "id": "a2-u10-l1-s4",
+      "type": "mcq",
+      "titleEn": "Quick Check: Background vs Interruption",
+      "titleMm": "အမြန်စစ်ဆေးချက် — ဖြစ်နေဆဲနှင့် ရုတ်တရက်ကြားဖြတ်မှု",
+      "promptEn": "Choose the correct sentence combining an ongoing past action with a sudden interruption.",
+      "promptMm": "ဖြစ်နေဆဲလုပ်ရပ်နဲ့ ရုတ်တရက်ကြားဖြတ်မှုကို မှန်ကန်စွာတွဲထားတဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "We were eating dinner when the lights went out.", "textMm": "ငါတို့ညစာစားနေတုန်း မီးပျက်သွားတယ်။" },
+        { "id": "b", "textEn": "We was eating dinner when the lights went out.", "textMm": "We + was မှား (were သုံးရမယ်)" },
+        { "id": "c", "textEn": "We were eat dinner when the lights went out.", "textMm": "were + V-ing ဖြစ်ရမယ်" },
+        { "id": "d", "textEn": "We eating dinner when the lights go out.", "textMm": "were ပျောက်နေပြီး tense မှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'We' takes 'were + V-ing' ('were eating'), interrupted by Past Simple ('went out').",
+      "feedbackMm": "မှန်ပါတယ်! 'We' နဲ့ 'were eating' တွဲပြီး ကြားဖြတ်မှုကို Past Simple ('went out') သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "was/were + V-ing when + V2",
+        "meaningMm": "...နေတုန်း ...ဖြစ်သွားတယ်",
+        "exampleEn": "We were eating dinner when the lights went out."
+      }
+    },
+    {
+      "id": "a2-u10-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Interrupted Story",
+      "titleMm": "ဇာတ်လမ်းဝါကျကို ဖြည့်ပါ",
+      "promptEn": "Fill in the blanks with the right Past Continuous and Past Simple forms.",
+      "promptMm": "Past Continuous နဲ့ Past Simple ကို မှန်ကန်စွာ ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "While I ",
+        " home from work, I suddenly ",
+        " I left my umbrella at the office."
+      ],
+      "correctAnswers": ["was walking", "realized"],
+      "wordBank": ["was walking", "were walking", "realized", "realizing"],
+      "hintMm": "I + was walking (လမ်းလျှောက်နေတုန်း) + Past Simple (realized)",
+      "feedbackEn": "Great! 'While I was walking...' sets the scene, and 'realized' is the sudden moment.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! 'While I was walking' က ဖြစ်နေဆဲအခြေအနေဖြစ်ပြီး 'realized' က ရုတ်တရက်သတိရလိုက်တာပါ။",
+      "srsSeed": {
+        "term": "realized",
+        "meaningMm": "သတိထားမိလိုက်သည်",
+        "exampleEn": "I suddenly realized I left my umbrella at the office."
+      }
+    },
+    {
+      "id": "a2-u10-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Story Question",
+      "titleMm": "မေးခွန်းဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to ask what your friend was doing when it rained.",
+      "promptMm": "မိုးစရွာတုန်းက မင်းဘာလုပ်နေတာလဲလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မိုးစရွာတုန်းက မင်းဘာလုပ်နေတာလဲ။",
+      "scrambledWords": ["doing", "were", "when", "it", "you", "What", "rained?"],
+      "correctOrder": ["What", "were", "you", "doing", "when", "it", "rained?"],
+      "feedbackEn": "Clean question structure: What + were + you + doing + when + it rained?",
+      "feedbackMm": "မေးခွန်းပုံစံ အရမ်းမှန်ပါတယ်! What were you doing when it rained?"
+    },
+    {
+      "id": "a2-u10-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "I/He/She/It + was + V-ing", "mm": "I was cooking dinner." },
+        { "en": "You/We/They + were + V-ing", "mm": "We were waiting for the bus." },
+        { "en": "while + Past Continuous | when + Past Simple", "mm": "While I was walking, it started to pour." },
+        { "en": "What a relief!", "mm": "စိတ်သက်သာရာရလိုက်တာ!" }
+      ],
+      "closingNoteEn": "Next in Lesson 2: Listen to three friends trading funny stories about last night's sudden rainstorm!",
+      "closingNoteMm": "သင်ခန်းစာ ၂ မှာ မနေ့ညက ရုတ်တရက်မိုးသည်းပြီး မီးပျက်သွားတုန်း ကြုံခဲ့ရတာတွေကို သူငယ်ချင်း ၃ ယောက် ပြန်ပြောနေတာ နားထောင်ကြည့်ကြမယ်!"
+    }
+  ]
+}

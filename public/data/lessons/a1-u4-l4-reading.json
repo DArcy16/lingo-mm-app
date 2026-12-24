@@ -1,0 +1,195 @@
+{
+  "lessonId": "a1-u4-l4",
+  "unitId": "a1-u4",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Food & Tea Shop English: Reading Comprehension",
+  "titleMm": "အစားအစာနှင့် လက်ဖက်ရည်ဆိုင် အင်္ဂလိပ်စာ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u4-l5",
+  "slides": [
+    {
+      "id": "a1-u4-l4-s1",
+      "type": "intro",
+      "titleEn": "Read a Tea Shop Menu",
+      "titleMm": "လက်ဖက်ရည်ဆိုင် မီနူးဖတ်ရှုခြင်း",
+      "scenarioEn": "Check the specials, prices, and drink options on the Golden Teacup Café menu.",
+      "scenarioMm": "Golden Teacup ဆိုင်ရဲ့ အထူးဟင်းပွဲတွေ၊ ဈေးနှုန်းတွေနဲ့ အအေးရွေးချယ်စရာတွေကို မီနူးထဲမှာ ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Tap highlighted menu words to learn their meanings and answer 4 comprehension questions.",
+      "goalMm": "မီနူးထဲက ဝေါဟာရအသစ်တွေကို နှိပ်ကြည့်ပြီး ဖတ်ရှုနားလည်မှု မေးခွန်း ၄ ခုကို ဖြေဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u4-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Golden Teacup Café — Morning Menu",
+      "titleMm": "Golden Teacup ကော်ဖီဆိုင် — မနက်စာ မီနူး",
+      "format": "menu",
+      "senderOrAuthor": "Open Daily 6:30 AM – 8:00 PM",
+      "paragraphs": [
+        {
+          "en": "HOT & ICED DRINKS: Signature Myanmar Milk Tea (1,500 MMK) — rich and creamy; ask for less sugar anytime! Fresh Lime Juice (2,000 MMK) and Iced Coffee (2,500 MMK).",
+          "mm": "အပူနှင့် အအေးများ — ဆိုင်၏အထူး မြန်မာလက်ဖက်ရည် (၁,၅၀၀ ကျပ်) အရသာစိမ့်ပြီး အချိုလျှော့အချိန်မရွေး မှာနိုင်ပါသည်။ လတ်ဆတ်သော သံပုရာရည် (၂,၀၀၀ ကျပ်) နှင့် ကော်ဖီအေး (၂,၅၀၀ ကျပ်)။"
+        },
+        {
+          "en": "MORNING SPECIALS: Traditional Fish Noodle Soup (3,000 MMK) — warm, not spicy, served with crispy fritters. Chicken Fried Rice (4,500 MMK) — cooked fresh with eggs and vegetables.",
+          "mm": "မနက်စာ အထူးပွဲများ — မုန့်ဟင်းခါး (၃,၀၀၀ ကျပ်) ပူပူနွေးနွေး၊ မစပ်ပါ၊ အကြော်ကြွပ်ကြွပ်လေးနှင့် တွဲဖက်ပေးသည်။ ကြက်သားထမင်းကြော် (၄,၅၀၀ ကျပ်) ကြက်ဥနှင့် ဟင်းသီးဟင်းရွက်များဖြင့် လတ်လတ်ဆတ်ဆတ် ကြော်ထားသည်။"
+        },
+        {
+          "en": "NOTE: All meals are available for dine-in or takeaway. Free hot green tea is served at every table!",
+          "mm": "မှတ်ချက် — အစားအစာအားလုံး ဆိုင်ထိုင်စားနိုင်သလို ပါဆယ်လည်း ဝယ်သွားနိုင်ပါသည်။ စားပွဲတိုင်းတွင် ရေနွေးကြမ်း အခမဲ့ တည်ခင်းပေးပါသည်။"
+        }
+      ],
+      "glossary": [
+        {
+          "word": "Signature",
+          "partOfSpeech": "adjective",
+          "mm": "ဆိုင်၏အထူး / နာမည်ကြီး",
+          "phonetic": "/ˈsɪɡ.nə.tʃər/"
+        },
+        {
+          "word": "less sugar",
+          "partOfSpeech": "phrase",
+          "mm": "အချိုလျှော့",
+          "phonetic": "/les ˈʃʊɡ.ər/"
+        },
+        {
+          "word": "Fresh",
+          "partOfSpeech": "adjective",
+          "mm": "လတ်ဆတ်သော",
+          "phonetic": "/freʃ/"
+        },
+        {
+          "word": "crispy",
+          "partOfSpeech": "adjective",
+          "mm": "ကြွပ်ရွသော",
+          "phonetic": "/ˈkrɪs.pi/"
+        },
+        {
+          "word": "dine-in",
+          "partOfSpeech": "noun / adj",
+          "mm": "ဆိုင်ထိုင်စားခြင်း",
+          "phonetic": "/daɪn ɪn/"
+        },
+        {
+          "word": "takeaway",
+          "partOfSpeech": "noun",
+          "mm": "ပါဆယ် (အိမ်ပြန်ယူသွားခြင်း)",
+          "phonetic": "/ˈteɪk.ə.weɪ/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l4-s3",
+      "type": "true_false",
+      "promptEn": "Check the menu: Is this statement True or False?",
+      "promptMm": "မီနူးကို ကြည့်ပြီး ဒီအချက် မှန်လား မှားလား ရွေးပါ။",
+      "statementEn": "Customers have to pay extra for hot green tea at the table.",
+      "statementMm": "စားပွဲပေါ်က ရေနွေးကြမ်းအတွက် ပိုက်ဆံထပ်ပေးရတယ်။",
+      "excerptEn": "Free hot green tea is served at every table!",
+      "correctAnswer": false,
+      "feedbackEn": "False! Hot green tea is free at every table.",
+      "feedbackMm": "မှားပါတယ်။ စားပွဲတိုင်းမှာ ရေနွေးကြမ်း အခမဲ့ (free) တည်ခင်းပေးပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l4-s4",
+      "type": "mcq",
+      "promptEn": "How much does one bowl of Traditional Fish Noodle Soup cost?",
+      "promptMm": "မုန့်ဟင်းခါး (Traditional Fish Noodle Soup) တစ်ပွဲ ဘယ်လောက်ကျလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "1,500 MMK",
+          "textMm": "၁,၅၀၀ ကျပ်"
+        },
+        {
+          "id": "b",
+          "textEn": "3,000 MMK",
+          "textMm": "၃,၀၀၀ ကျပ်"
+        },
+        {
+          "id": "c",
+          "textEn": "4,500 MMK",
+          "textMm": "၄,၅၀၀ ကျပ်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Traditional Fish Noodle Soup is 3,000 MMK.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ မုန့်ဟင်းခါးတစ်ပွဲကို ၃,၀၀၀ ကျပ်ပါ။"
+    },
+    {
+      "id": "a1-u4-l4-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the menu detail about taking food home.",
+      "promptMm": "အစားအစာကို ပါဆယ်ဝယ်သွားလို့ရကြောင်း ဖော်ပြတဲ့စာကြောင်းကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "All meals are available for dine-in or ",
+        "."
+      ],
+      "correctAnswers": [
+        "takeaway"
+      ],
+      "wordBank": [
+        "takeaway",
+        "breakfast",
+        "sugar"
+      ],
+      "hintMm": "ပါဆယ်ဝယ်သွားခြင်း ဆိုတဲ့စကားလုံးကို ရွေးပါ။",
+      "feedbackEn": "Spot on! 'Takeaway' (or 'to go') means packing food to eat at home.",
+      "feedbackMm": "မှန်ပါတယ်။ 'takeaway' ဆိုတာ ပါဆယ်ထုပ်ပြီး အိမ်ပြန်ယူသွားတာကို ဆိုလိုပါတယ်။",
+      "srsSeed": {
+        "term": "takeaway",
+        "meaningMm": "ပါဆယ် (အိမ်ပြန်ယူသွားခြင်း)",
+        "exampleEn": "Can I get two cups of milk tea for takeaway?"
+      }
+    },
+    {
+      "id": "a1-u4-l4-s6",
+      "type": "mcq",
+      "promptEn": "What is served with the Traditional Fish Noodle Soup?",
+      "promptMm": "မုန့်ဟင်းခါးနဲ့အတူ ဘာတွဲဖက်ပေးလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Iced coffee",
+          "textMm": "ကော်ဖီအေး"
+        },
+        {
+          "id": "b",
+          "textEn": "Crispy fritters",
+          "textMm": "အကြော်ကြွပ်ကြွပ်လေး"
+        },
+        {
+          "id": "c",
+          "textEn": "Fresh lime juice",
+          "textMm": "သံပုရာရည်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Yum! It is served with crispy fritters.",
+      "feedbackMm": "မှန်ပါတယ်။ အကြော်ကြွပ်ကြွပ်လေး (crispy fritters) နဲ့ တွဲဖက်ပေးပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l4-s7",
+      "type": "recap",
+      "titleEn": "Menu Reading Complete!",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "dine-in or takeaway",
+          "mm": "ဆိုင်ထိုင်စားမလား၊ ပါဆယ်ယူမလား"
+        },
+        {
+          "en": "less sugar",
+          "mm": "အချိုလျှော့"
+        },
+        {
+          "en": "warm, not spicy, served with crispy fritters",
+          "mm": "ပူပူနွေးနွေး၊ မစပ်ပါ၊ အကြော်ကြွပ်ကြွပ်လေးနဲ့ တွဲဖက်ပေးတယ်"
+        }
+      ],
+      "closingNoteEn": "Next: practice writing clean café orders and food preferences in Writing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ အစားအသောက်မှာတဲ့ဝါကျတွေကို မှန်မှန်ကန်ကန် ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

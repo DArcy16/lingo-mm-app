@@ -1,0 +1,186 @@
+{
+  "lessonId": "c2-u4-l4",
+  "unitId": "c2-u4",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "Philosophical Argumentation & Ethical Dilemmas: Reading Comprehension",
+  "titleMm": "ဒဿနိကဗေဒဆိုင်ရာ ဆင်ခြင်တုံတရားနှင့် ကျင့်ဝတ်ဆိုင်ရာ အကျပ်အတည်းများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u4-l5",
+  "slides": [
+    {
+      "id": "c2-u4-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Philosophical Prose on Competing Moral Goods",
+      "titleMm": "ဆန့်ကျင်ဘက် ကျင့်ဝတ်တန်ဖိုးများဆိုင်ရာ ဒဿနိကဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read an essay from Asian Ethics Quarterly examining how institutions reconcile consequentialist efficiency with deontological duty of care and proportionality.",
+      "scenarioMm": "အဖွဲ့အစည်းများသည် အကျိုးရလဒ်အခြေပြု စွမ်းဆောင်ရည်နှင့် တာဝန်ဝတ္တရားအခြေပြု စောင့်ရှောက်မှုတို့ကို မည်သို့ချိန်ညှိသင့်ကြောင်း ဆွေးနွေးသည့် ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Analyze consequentialism, paternalism, moral hazard, and proportionality in a C2 philosophical essay.",
+      "goalMm": "C2 ဒဿနိကဆောင်းပါးအတွင်းရှိ consequentialism၊ paternalism၊ moral hazard နှင့် proportionality တို့ကို ခွဲခြမ်းစိတ်ဖြာနိုင်မည်။"
+    },
+    {
+      "id": "c2-u4-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Competing Goods: Moral Trade-Offs in Algorithmic Governance",
+      "titleMm": "ယှဉ်ပြိုင်နေသော တန်ဖိုးကောင်းများ — အယ်လ်ဂိုရီသမ်အုပ်ချုပ်မှုရှိ ကျင့်ဝတ်အပေးအယူများ",
+      "format": "article",
+      "senderOrAuthor": "Prof. Tun Lin — Asian Ethics Quarterly",
+      "paragraphs": [
+        "Public institutions increasingly deploy predictive algorithms to allocate scarce credit, clinic appointments, and disaster aid. Defenders invoke consequentialism: if automated scoring reaches thousands more citizens faster, aggregate welfare rises. Be that as it may, unchecked optimization frequently slips into quiet paternalism—making life-altering determinations for citizens without affording them transparent recourse or preserving their autonomy.",
+        "Equally troubling is institutional moral hazard. When decision-makers outsource sensitive judgments to opaque black-box vendors, accountability diffuses; errors are blamed on 'the model' rather than human governance. From a deontological standpoint, however, a public body's duty of care cannot be delegated to software. Should an automated rule systematically exclude marginalized communities, continuing to deploy it constitutes passive complicity.",
+        "Resolving these dilemmas does not require rejecting innovation altogether. Rather, mature ethical governance applies the principle of proportionality: interventions must remain transparent, contestable, and equitably audited relative to the stakes involved. Whether an algorithm promises modest savings or dramatic speed, normative legitimacy endures only where human accountability stays visible."
+      ],
+      "glossary": [
+        {
+          "word": "consequentialism",
+          "mm": "လုပ်ရပ်တစ်ခု၏ မှန်ကန်မှုကို ၎င်း၏နောက်ဆက်တွဲအကျိုးရလဒ်ဖြင့်သာ တိုင်းတာသော ကျင့်ဝတ်သဘောတရား"
+        },
+        {
+          "word": "paternalism",
+          "mm": "အခြားသူများ၏ အကျိုးအတွက်ဟုဆိုကာ ၎င်းတို့၏ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်ကို ကန့်သတ်ဝင်ရောက်စွက်ဖက်ခြင်း"
+        },
+        {
+          "word": "moral hazard",
+          "mm": "ဆုံးရှုံးမှုတာဝန်ကို မိမိတိုက်ရိုက်မခံရသောအခါ အန္တရာယ်များသော ဆုံးဖြတ်ချက်များချမိသည့် ကျင့်ဝတ်အန္တရာယ်"
+        },
+        {
+          "word": "duty of care",
+          "mm": "အခြားသူများအား မလိုအပ်ဘဲ ထိခိုက်နစ်နာမှုမရှိစေရန် ဂရုတစိုက်ကာကွယ်ပေးရမည့် ဥပဒေနှင့်ကျင့်ဝတ်တာဝန်"
+        },
+        {
+          "word": "proportionality",
+          "mm": "အခြေအနေ၏ အရေးကြီးမှုအတိုင်းအတာနှင့် လျော်ညီမျှတအောင် ဆောင်ရွက်ခြင်း"
+        },
+        {
+          "word": "accountability",
+          "mm": "မိမိ၏ဆုံးဖြတ်ချက်နှင့် ရလဒ်များအတွက် ပွင့်လင်းစွာ တာဝန်ယူတာဝန်ခံမှု"
+        }
+      ]
+    },
+    {
+      "id": "c2-u4-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: Institutional Moral Hazard",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၁ — အဖွဲ့အစည်းဆိုင်ရာ ကျင့်ဝတ်အန္တရာယ်",
+      "promptEn": "How does outsourcing sensitive judgments to black-box vendors create 'moral hazard', according to paragraph 2?",
+      "promptMm": "အပိုဒ် ၂ အရ အရေးကြီးဆုံးဖြတ်ချက်များကို ပြင်ပဆော့ဖ်ဝဲလ်ကုမ္ပဏီများထံ လွှဲအပ်ခြင်းက 'moral hazard' ကို မည်သို့ဖြစ်ပေါ်စေသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It diffuses accountability so officials can blame 'the model' instead of owning human governance errors.",
+          "textMm": "တာဝန်ခံမှုကို ဝေဝါးစေပြီး အမှားဖြစ်လာသောအခါ လူသားအုပ်ချုပ်မှုအစား 'စနစ်ကြောင့်' ဟု အပြစ်လွှဲချနိုင်စေသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "It guarantees that software vendors assume full legal duty of care for every citizen.",
+          "textMm": "ဆော့ဖ်ဝဲလ်ကုမ္ပဏီများက နိုင်ငံသားတိုင်းအတွက် ဥပဒေတာဝန်အပြည့်ယူမည်ဟု အာမခံပေးသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "It forces institutions to abandon all digital tools permanently.",
+          "textMm": "အဖွဲ့အစည်းများကို ဒစ်ဂျစ်တယ်ကိရိယာအားလုံး အပြီးအပိုင်စွန့်လွှတ်စေသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "It eliminates every risk of excluding marginalized communities.",
+          "textMm": "ထိခိုက်လွယ်သော လူ့အဖွဲ့အစည်းများ ချန်လှပ်ခံရမည့်အန္တရာယ်ကို လုံးဝဖယ်ရှားပေးသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—blaming 'the model' insulates human decision-makers from direct accountability.",
+      "feedbackMm": "မှန်ကန်ပါသည် — 'စနစ်ကြောင့်' ဟု လွှဲချနိုင်ခြင်းက ဆုံးဖြတ်ချက်ချသူများအား တိုက်ရိုက်တာဝန်ခံမှုမှ လွတ်မြောက်သယောင် ဖြစ်စေသည်။"
+    },
+    {
+      "id": "c2-u4-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Proportionality vs. Rejection",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၂ — အချိုးညီမှုနှင့် ငြင်းပယ်မှု",
+      "promptEn": "Evaluate this statement against paragraph 3.",
+      "promptMm": "အပိုဒ် ၃ နှင့် နှိုင်းယှဉ်၍ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "excerptEn": "Resolving these dilemmas does not require rejecting innovation altogether. Rather, mature ethical governance applies the principle of proportionality.",
+      "statementEn": "Prof. Tun Lin argues that ethical governance requires banning all predictive algorithms from public services.",
+      "statementMm": "ပါမောက္ခထွန်းလင်းက ကျင့်ဝတ်နှင့်ညီသော အုပ်ချုပ်မှုအတွက် ပြည်သူ့ဝန်ဆောင်မှုများတွင် ခန့်မှန်းအယ်လ်ဂိုရီသမ်အားလုံးကို ပိတ်ပင်ရမည်ဟု ဆိုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. He explicitly rejects banning innovation, advocating proportionality, transparency, and contestability instead.",
+      "feedbackMm": "မှားပါသည်။ ဆန်းသစ်တီထွင်မှုကို လုံးဝပယ်ချရန်မလိုဘဲ အချိုးညီမှု၊ ပွင့်လင်းမြင်သာမှုနှင့် ပြန်လည်စိစစ်နိုင်ခွင့်တို့ဖြင့် ထိန်းကျောင်းသင့်ကြောင်း ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c2-u4-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Defining Quiet Paternalism",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၃ — Paternalism ကို နားလည်ခြင်း",
+      "promptEn": "What characterizes 'quiet paternalism' in paragraph 1?",
+      "promptMm": "အပိုဒ် ၁ တွင် ဖော်ပြထားသော 'quiet paternalism' ၏ လက္ခဏာမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Making life-altering decisions for citizens without transparent recourse or respect for autonomy",
+          "textMm": "ပွင့်လင်းသော အယူခံခွင့်နှင့် ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်မပေးဘဲ နိုင်ငံသားများကိုယ်စား ဘဝအပြောင်းအလဲဖြစ်စေမည့် ဆုံးဖြတ်ချက်များချခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Consulting every community before designing clinic schedules",
+          "textMm": "ဆေးခန်းအချိန်ဇယား မရေးဆွဲမီ လူ့အဖွဲ့အစည်းတိုင်းနှင့် တိုင်ပင်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Allowing citizens to audit public software openly",
+          "textMm": "နိုင်ငံသားများအား ပြည်သူ့ဆော့ဖ်ဝဲလ်ကို ပွင့်လင်းစွာ စစ်ဆေးခွင့်ပြုခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Refusing to allocate disaster aid during emergencies",
+          "textMm": "အရေးပေါ်အခြေအနေတွင် ဘေးအန္တရာယ်အကူအညီ ခွဲဝေပေးရန် ငြင်းဆန်ခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact—deciding for people 'for their own good' without recourse or autonomy is textbook paternalism.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — အယူခံခွင့်နှင့် ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်မပေးဘဲ ကိုယ်စားဆုံးဖြတ်ပေးခြင်းသည် paternalism ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u4-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Lexical Synthesis",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၄ — ဝေါဟာရပေါင်းစပ်ဖြည့်သွင်းခြင်း",
+      "promptEn": "Complete the summary sentence using exact terms from the essay.",
+      "promptMm": "ဆောင်းပါးမှ စကားလုံးအတိအကျများဖြင့် အနှစ်ချုပ်ဝါကျကို ဖြည့်သွင်းပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Ethical governance balances ",
+        " speed against ",
+        " and visible human ",
+        "."
+      ],
+      "correctAnswers": [
+        "consequentialism",
+        "proportionality",
+        "accountability"
+      ],
+      "hintMm": "အရိပ်အမြွက် — အကျိုးရလဒ်အခြေပြုသဘောတရား (consequentialism) / အချိုးညီမှု / တာဝန်ယူတာဝန်ခံမှု",
+      "feedbackEn": "Well done—all three philosophical pillars are accurately synthesized.",
+      "feedbackMm": "ကောင်းမွန်ပါသည် — ဒဿနိကတိုင်ကြီး ၃ ခုလုံးကို တိကျစွာ ပေါင်းစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u4-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "consequentialism vs. quiet paternalism",
+          "mm": "အကျိုးရလဒ်အခြေပြုအမြင် နှင့် ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်ကန့်သတ်သော ဝင်ရောက်စွက်ဖက်မှု"
+        },
+        {
+          "en": "moral hazard & diffused accountability",
+          "mm": "ကျင့်ဝတ်အန္တရာယ် နှင့် တာဝန်ခံမှုဝေဝါးခြင်း"
+        },
+        {
+          "en": "proportionality & contestable governance",
+          "mm": "အချိုးညီမှု နှင့် ပြန်လည်စိစစ်အယူခံနိုင်သော အုပ်ချုပ်မှု"
+        }
+      ],
+      "closingNoteEn": "Next, you will draft a 60+ word C2 ethical position statement reconciling efficiency with human rights.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် စွမ်းဆောင်ရည်နှင့် လူ့အခွင့်အရေးကို ချိန်ညှိသည့် စကားလုံး ၆၀ ကျော်ပါ C2 ကျင့်ဝတ်ရပ်တည်ချက် ရေးသားပါမည်။"
+    }
+  ]
+}

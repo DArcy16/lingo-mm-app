@@ -1,0 +1,240 @@
+{
+  "lessonId": "c1-u12-l2",
+  "unitId": "c1-u12",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Asia-Pacific Strategic Foresight Forum",
+  "titleMm": "အာရှ-ပစိဖိတ် မဟာဗျူဟာ ကြိုတင်မျှော်မှန်းရေးဖိုရမ်",
+  "xpReward": 25,
+  "nextLessonId": "c1-u12-l3",
+  "slides": [
+    {
+      "id": "c1-u12-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to Executive Systems Synthesis",
+      "titleMm": "အမှုဆောင်အဆင့် စနစ်ပေါင်းစပ်ဆွေးနွေးပွဲကို နားထောင်လေ့လာခြင်း",
+      "scenarioEn": "Dr. Myint Zu (Foresight Director), U Kyaw Thu (Infrastructure Advisor), and Daw Htet Htet (Chief Risk Officer) discuss converging systemic risks.",
+      "scenarioMm": "ဒေါက်တာမြင့်ဇူ (ကြိုတင်မျှော်မှန်းရေး ညွှန်ကြားရေးမှူး)၊ ဦးကျော်သူ (အခြေခံအဆောက်အအုံအကြံပေး) နှင့် ဒေါ်ထက်ထက် (အန္တရာယ်စီမံခန့်ခွဲမှုအရာရှိချုပ်) တို့က ပေါင်းဆုံလာသော စနစ်ဆိုင်ရာအန္တရာယ်များကို ဆွေးနွေးနေကြသည်။",
+      "goalEn": "Follow high-level executive synthesis, quantitative risk comparisons, and C1 capstone grammar at 1.05x speed.",
+      "goalMm": "1.05x အမြန်နှုန်းဖြင့် ပြောဆိုသော အမှုဆောင်အဆင့် ပေါင်းစပ်သုံးသပ်ချက်များ၊ ကိန်းဂဏန်းနှိုင်းယှဉ်ချက်များနှင့် C1 အထွတ်အထိပ်သဒ္ဒါပုံစံများကို ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c1-u12-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Cost Comparison",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - ကုန်ကျစရိတ်နှိုင်းယှဉ်ချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Listen without reading first. How much more does an unplanned two-week shutdown typically cost than maintaining contingency buffers?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ မမျှော်လင့်သော နှစ်ပတ်ကြာ လုပ်ငန်းရပ်ဆိုင်းမှုသည် အရေးပေါ်အရန်ငွေထိန်းသိမ်းစရိတ်ထက် ပုံမှန်အားဖြင့် မည်မျှပိုကုန်ကျတတ်သနည်း။",
+      "transcript": [
+        {
+          "speaker": "Dr. Myint Zu",
+          "gender": "female",
+          "en": "Welcome to our closing keynote panel. Little did planners anticipate ten years ago how rapidly climate shocks, AI disruption, and trade bottlenecks would converge.",
+          "mm": "ကျွန်မတို့ရဲ့ ပိတ်ပွဲအဓိကဆွေးနွေးပွဲကနေ ကြိုဆိုပါတယ်။ လွန်ခဲ့တဲ့ ဆယ်နှစ်က စီမံကိန်းရေးဆွဲသူတွေဟာ ရာသီဥတုရိုက်ခတ်မှုတွေ၊ AI အပြောင်းအလဲတွေနဲ့ ကုန်သွယ်ရေးပိတ်ဆို့မှုတွေ ဘယ်လောက်မြန်မြန် ပေါင်းဆုံလာမလဲဆိုတာ လုံးဝမမျှော်လင့်ခဲ့ကြပါဘူး။"
+        },
+        {
+          "speaker": "U Kyaw Thu",
+          "gender": "male",
+          "en": "Exactly. That convergence forces a paradigm shift. Were it not for cross-sector coordination, a single port delay or power outage would trigger cascading failures across healthcare and finance.",
+          "mm": "ဟုတ်ပါတယ်။ အဲဒီလို ပေါင်းဆုံလာမှုက အခြေခံအတွေးအခေါ်ပုံစံ (paradigm) ကို ပြောင်းလဲဖို့ တွန်းအားပေးနေပါတယ်။ ကဏ္ဍစုံညှိနှိုင်းဆောင်ရွက်မှုသာ မရှိခဲ့ရင် ဆိပ်ကမ်းတစ်ခုနှောင့်နှေးတာ ဒါမှမဟုတ် မီးပြတ်တာလေးတစ်ခုကနေ ကျန်းမာရေးနဲ့ ဘဏ္ဍာရေးကဏ္ဍအထိ ဆင့်ကဲပြိုလဲမှုတွေ ဖြစ်သွားနိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Daw Htet Htet",
+          "gender": "female",
+          "en": "From a risk-management perspective, efficiency without resilience is fragile. Having stress-tested three severe monsoon scenarios last year, our logistics group expanded regional contingency reserves, thereby cutting recovery time in half.",
+          "mm": "အန္တရာယ်စီမံခန့်ခွဲမှုရှုထောင့်က ကြည့်ရင် ကြံ့ကြံ့ခံနိုင်စွမ်းမရှိတဲ့ စွမ်းဆောင်ရည်ဟာ ကျိုးပဲ့လွယ်ပါတယ်။ မနှစ်က ပြင်းထန်တဲ့မုတ်သုံအခြေအနေသုံးမျိုးကို စမ်းသပ်စစ်ဆေးပြီးနောက် ကျွန်မတို့ ထောက်ပံ့ပို့ဆောင်ရေးအဖွဲ့က ဒေသတွင်းအရေးပေါ်အရန်အစီအစဉ်တွေကို တိုးချဲ့ခဲ့တာကြောင့် ပြန်လည်နာလန်ထူချိန်ကို ထက်ဝက်လျှော့ချနိုင်ခဲ့ပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Myint Zu",
+          "gender": "female",
+          "en": "Yet many boards still resist funding contingency plans because systemic foresight looks expensive during calm quarters.",
+          "mm": "ဒါပေမဲ့ ဘုတ်အဖွဲ့အတော်များများကတော့ အေးချမ်းနေတဲ့ကာလတွေမှာ စနစ်တကျကြိုတင်ပြင်ဆင်မှုက ကုန်ကျစရိတ်များတယ်လို့ ထင်နေကြတုန်းမို့ အရန်အစီအစဉ်တွေအတွက် ဘတ်ဂျက်ချပေးဖို့ တွန့်ဆုတ်နေကြဆဲပါ။"
+        },
+        {
+          "speaker": "Daw Htet Htet",
+          "gender": "female",
+          "en": "True—until the first crisis hits. One unplanned two-week shutdown usually costs five times more than maintaining disciplined contingency buffers.",
+          "mm": "မှန်ပါတယ်—ပထမဆုံးအကျပ်အတည်း မကြုံမချင်းပေါ့။ မမျှော်လင့်ဘဲ နှစ်ပတ်လောက် လုပ်ငန်းရပ်ဆိုင်းလိုက်ရတာက စည်းကမ်းရှိတဲ့ အရေးပေါ်အရန်ငွေတွေ ထိန်းသိမ်းထားရတဲ့စရိတ်ထက် ပုံမှန်အားဖြင့် ငါးဆလောက် ပိုကုန်ကျတတ်ပါတယ်။"
+        },
+        {
+          "speaker": "U Kyaw Thu",
+          "gender": "male",
+          "en": "That is the core lesson of twenty-first-century leadership: institutional foresight is not an overhead cost—it is the foundation of survival.",
+          "mm": "အဲဒါက ၂၁ ရာစု ခေါင်းဆောင်မှုရဲ့ အဓိကသင်ခန်းစာပါပဲ - အဖွဲ့အစည်းဆိုင်ရာ ကြိုတင်မျှော်မှန်းနိုင်စွမ်းဆိုတာ အပိုကုန်ကျစရိတ်မဟုတ်ဘဲ ရေရှည်ရှင်သန်ရပ်တည်ရေးရဲ့ အခြေခံအုတ်မြစ်ဖြစ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u12-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Capstone Grammar in Action",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - C1 အထွတ်အထိပ်သဒ္ဒါပုံစံများကို လေ့လာပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Follow the transcript and notice 'Little did planners anticipate…', 'Were it not for…', and 'Having stress-tested…, thereby cutting…'.",
+      "contextHintMm": "စာသားကို လိုက်ကြည့်ရင်း 'Little did planners anticipate…'၊ 'Were it not for…' နှင့် 'Having stress-tested…, thereby cutting…' တို့ကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Myint Zu",
+          "gender": "female",
+          "en": "Welcome to our closing keynote panel. Little did planners anticipate ten years ago how rapidly climate shocks, AI disruption, and trade bottlenecks would converge.",
+          "mm": "ကျွန်မတို့ရဲ့ ပိတ်ပွဲအဓိကဆွေးနွေးပွဲကနေ ကြိုဆိုပါတယ်။ လွန်ခဲ့တဲ့ ဆယ်နှစ်က စီမံကိန်းရေးဆွဲသူတွေဟာ ရာသီဥတုရိုက်ခတ်မှုတွေ၊ AI အပြောင်းအလဲတွေနဲ့ ကုန်သွယ်ရေးပိတ်ဆို့မှုတွေ ဘယ်လောက်မြန်မြန် ပေါင်းဆုံလာမလဲဆိုတာ လုံးဝမမျှော်လင့်ခဲ့ကြပါဘူး။"
+        },
+        {
+          "speaker": "U Kyaw Thu",
+          "gender": "male",
+          "en": "Exactly. That convergence forces a paradigm shift. Were it not for cross-sector coordination, a single port delay or power outage would trigger cascading failures across healthcare and finance.",
+          "mm": "ဟုတ်ပါတယ်။ အဲဒီလို ပေါင်းဆုံလာမှုက အခြေခံအတွေးအခေါ်ပုံစံ (paradigm) ကို ပြောင်းလဲဖို့ တွန်းအားပေးနေပါတယ်။ ကဏ္ဍစုံညှိနှိုင်းဆောင်ရွက်မှုသာ မရှိခဲ့ရင် ဆိပ်ကမ်းတစ်ခုနှောင့်နှေးတာ ဒါမှမဟုတ် မီးပြတ်တာလေးတစ်ခုကနေ ကျန်းမာရေးနဲ့ ဘဏ္ဍာရေးကဏ္ဍအထိ ဆင့်ကဲပြိုလဲမှုတွေ ဖြစ်သွားနိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Daw Htet Htet",
+          "gender": "female",
+          "en": "From a risk-management perspective, efficiency without resilience is fragile. Having stress-tested three severe monsoon scenarios last year, our logistics group expanded regional contingency reserves, thereby cutting recovery time in half.",
+          "mm": "အန္တရာယ်စီမံခန့်ခွဲမှုရှုထောင့်က ကြည့်ရင် ကြံ့ကြံ့ခံနိုင်စွမ်းမရှိတဲ့ စွမ်းဆောင်ရည်ဟာ ကျိုးပဲ့လွယ်ပါတယ်။ မနှစ်က ပြင်းထန်တဲ့မုတ်သုံအခြေအနေသုံးမျိုးကို စမ်းသပ်စစ်ဆေးပြီးနောက် ကျွန်မတို့ ထောက်ပံ့ပို့ဆောင်ရေးအဖွဲ့က ဒေသတွင်းအရေးပေါ်အရန်အစီအစဉ်တွေကို တိုးချဲ့ခဲ့တာကြောင့် ပြန်လည်နာလန်ထူချိန်ကို ထက်ဝက်လျှော့ချနိုင်ခဲ့ပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Myint Zu",
+          "gender": "female",
+          "en": "Yet many boards still resist funding contingency plans because systemic foresight looks expensive during calm quarters.",
+          "mm": "ဒါပေမဲ့ ဘုတ်အဖွဲ့အတော်များများကတော့ အေးချမ်းနေတဲ့ကာလတွေမှာ စနစ်တကျကြိုတင်ပြင်ဆင်မှုက ကုန်ကျစရိတ်များတယ်လို့ ထင်နေကြတုန်းမို့ အရန်အစီအစဉ်တွေအတွက် ဘတ်ဂျက်ချပေးဖို့ တွန့်ဆုတ်နေကြဆဲပါ။"
+        },
+        {
+          "speaker": "Daw Htet Htet",
+          "gender": "female",
+          "en": "True—until the first crisis hits. One unplanned two-week shutdown usually costs five times more than maintaining disciplined contingency buffers.",
+          "mm": "မှန်ပါတယ်—ပထမဆုံးအကျပ်အတည်း မကြုံမချင်းပေါ့။ မမျှော်လင့်ဘဲ နှစ်ပတ်လောက် လုပ်ငန်းရပ်ဆိုင်းလိုက်ရတာက စည်းကမ်းရှိတဲ့ အရေးပေါ်အရန်ငွေတွေ ထိန်းသိမ်းထားရတဲ့စရိတ်ထက် ပုံမှန်အားဖြင့် ငါးဆလောက် ပိုကုန်ကျတတ်ပါတယ်။"
+        },
+        {
+          "speaker": "U Kyaw Thu",
+          "gender": "male",
+          "en": "That is the core lesson of twenty-first-century leadership: institutional foresight is not an overhead cost—it is the foundation of survival.",
+          "mm": "အဲဒါက ၂၁ ရာစု ခေါင်းဆောင်မှုရဲ့ အဓိကသင်ခန်းစာပါပဲ - အဖွဲ့အစည်းဆိုင်ရာ ကြိုတင်မျှော်မှန်းနိုင်စွမ်းဆိုတာ အပိုကုန်ကျစရိတ်မဟုတ်ဘဲ ရေရှည်ရှင်သန်ရပ်တည်ရေးရဲ့ အခြေခံအုတ်မြစ်ဖြစ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u12-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Silent 'g' in 'Paradigm' & Executive Stress",
+      "titleMm": "'Paradigm' မှ အသံမထွက်သော 'g' နှင့် အမှုဆောင်ဝေါဟာရ အသံဖိအား",
+      "focusSound": "Silent 'g' in PAR-a-digm (/ˈpær.ə.daɪm/), 2nd-syllable stress in sys-TEM-ic & con-TIN-gen-cy",
+      "tipEn": "In 'paradigm' (/ˈpær.ə.daɪm/), the 'g' is completely silent—say 'PAR-uh-dime', never 'para-dig-um'. Stress the SECOND syllable in both 'sys-TEM-ic' (/sɪˈstem.ɪk/) and 'con-TIN-gen-cy' (/kənˈtɪn.dʒən.si/).",
+      "tipMm": "'paradigm' (ပဲ-ရ-ဒိုင်းမ်) တွင် 'g' သည် လုံးဝအသံမထွက်ပါ—'ပဲရဒစ်ဂမ်' ဟု မထွက်ဘဲ 'ပဲ-ရ-ဒိုင်းမ်' ဟုသာ ထွက်ပါ။ 'sys-TEM-ic' (စစ်-စတမ်-မစ်ခ်) နှင့် 'con-TIN-gen-cy' (ကွန်-တင်-ဂျန်-စီ) တို့တွင် ဒုတိယအသံကို ဖိပြောပါ။",
+      "examples": [
+        {
+          "word": "paradigm",
+          "ipa": "/ˈpær.ə.daɪm/",
+          "mmGuide": "ပဲ-ရ-ဒိုင်းမ် ('g' အသံမထွက်ပါ)"
+        },
+        {
+          "word": "systemic",
+          "ipa": "/sɪˈstem.ɪk/",
+          "mmGuide": "စစ်-စတမ်-မစ်ခ် (ဒုတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "contingency",
+          "ipa": "/kənˈtɪn.dʒən.si/",
+          "mmGuide": "ကွန်-တင်-ဂျန်-စီ (ဒုတိယအသံ ဖိပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c1-u12-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Measurable Result of Stress Testing",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ - စမ်းသပ်စစ်ဆေးမှု၏ တိုင်းတာနိုင်သော ရလဒ်",
+      "promptEn": "What measurable result did Daw Htet Htet's logistics group achieve by expanding regional contingency reserves?",
+      "promptMm": "ဒေါ်ထက်ထက်၏ ထောက်ပံ့ပို့ဆောင်ရေးအဖွဲ့သည် ဒေသတွင်းအရေးပေါ်အရန်အစီအစဉ်များကို တိုးချဲ့ခြင်းဖြင့် မည်သည့်ရလဒ်ကို ရရှိခဲ့သနည်း။",
+      "audioText": "Having stress-tested three severe monsoon scenarios last year, our logistics group expanded regional contingency reserves, thereby cutting recovery time in half.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It eliminated all monsoon storms across the region.",
+          "textMm": "ဒေသတွင်း မုတ်သုံမုန်တိုင်းအားလုံးကို ပပျောက်စေခဲ့သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "It cut recovery time in half.",
+          "textMm": "ပြန်လည်နာလန်ထူချိန်ကို ထက်ဝက်လျှော့ချနိုင်ခဲ့သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "It increased unplanned shutdowns fivefold.",
+          "textMm": "မမျှော်လင့်သော လုပ်ငန်းရပ်ဆိုင်းမှုများကို ငါးဆတိုးစေခဲ့သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "It closed regional warehouses to save overhead.",
+          "textMm": "အပိုကုန်ကျစရိတ်သက်သာစေရန် ဒေသတွင်းဂိုဒေါင်များကို ပိတ်သိမ်းခဲ့သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Expanding contingency reserves after stress-testing cut recovery time in half.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ စမ်းသပ်စစ်ဆေးပြီး အရေးပေါ်အရန်အစီအစဉ်များ တိုးချဲ့ခဲ့ခြင်းဖြင့် ပြန်လည်နာလန်ထူချိန်ကို ထက်ဝက်လျှော့ချနိုင်ခဲ့သည်။"
+    },
+    {
+      "id": "c1-u12-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Core Leadership Lesson",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ - ခေါင်းဆောင်မှု အဓိကသင်ခန်းစာ",
+      "promptEn": "Listen to U Kyaw Thu's closing statement and decide whether the statement is True or False.",
+      "promptMm": "ဦးကျော်သူ၏ နိဂုံးချုပ်ပြောစကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "audioText": "That is the core lesson of twenty-first-century leadership: institutional foresight is not an overhead cost—it is the foundation of survival.",
+      "statementEn": "U Kyaw Thu concludes that institutional foresight is an unnecessary overhead cost that organizations should cut during calm periods.",
+      "statementMm": "အဖွဲ့အစည်းဆိုင်ရာ ကြိုတင်မျှော်မှန်းနိုင်စွမ်းသည် အေးချမ်းသောကာလများတွင် ဖြတ်တောက်သင့်သည့် မလိုအပ်သော အပိုကုန်ကျစရိတ်ဖြစ်ကြောင်း ဦးကျော်သူက နိဂုံးချုပ်ပြောကြားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He explicitly argues the opposite: institutional foresight is NOT an overhead cost, but the foundation of survival.",
+      "feedbackMm": "မှားပါသည်။ အဖွဲ့အစည်းဆိုင်ရာ ကြိုတင်မျှော်မှန်းနိုင်စွမ်းသည် အပိုကုန်ကျစရိတ်မဟုတ်ဘဲ ရေရှည်ရှင်သန်ရပ်တည်ရေး၏ အခြေခံအုတ်မြစ်ဖြစ်ကြောင်း သူက ပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c1-u12-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capture the Counterfactual Warning",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ - Counterfactual သတိပေးချက် စကားလုံးများ ဖြည့်ပါ",
+      "promptEn": "Listen carefully and type the two exact words U Kyaw Thu uses.",
+      "promptMm": "သေချာနားထောင်ပြီး ဦးကျော်သူ အသုံးပြုသွားသော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "audioText": "Were it not for cross-sector coordination, a single port delay or power outage would trigger cascading failures across healthcare and finance.",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " it not for cross-sector coordination, a single port delay would trigger ",
+        " failures across healthcare and finance."
+      ],
+      "correctAnswers": [
+        "Were",
+        "cascading"
+      ],
+      "hintMm": "ပထမကွက်လပ် '...သာမရှိခဲ့လျှင်' (W... စာလုံးကြီးဖြင့်) နှင့် ဒုတိယကွက်လပ် 'ဆင့်ကဲရိုက်ခတ်ဖြစ်ပေါ်သော' (c...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Were it not for…' + 'cascading failures' captures systemic interdependence cleanly.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'Were it not for…' နှင့် 'cascading failures' သည် စနစ်များအပြန်အလှန်မှီခိုနေပုံကို တိကျစွာ ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u12-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Complete",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Little did planners anticipate how rapidly…",
+          "mm": "မည်မျှလျင်မြန်စွာ ...လာမည်ကို စီမံကိန်းရေးဆွဲသူများ လုံးဝမမျှော်လင့်ခဲ့ကြပါ"
+        },
+        {
+          "en": "Were it not for cross-sector coordination…",
+          "mm": "ကဏ္ဍစုံညှိနှိုင်းဆောင်ရွက်မှုသာ မရှိခဲ့လျှင်..."
+        },
+        {
+          "en": "Having stress-tested…, thereby cutting recovery time in half",
+          "mm": "စမ်းသပ်စစ်ဆေးပြီးနောက် ...ထိုမှတစ်ဆင့် ပြန်လည်နာလန်ထူချိန်ကို ထက်ဝက်လျှော့ချနိုင်ခဲ့သည်"
+        },
+        {
+          "en": "not an overhead cost—the foundation of survival",
+          "mm": "အပိုကုန်ကျစရိတ်မဟုတ်ဘဲ ရေရှည်ရှင်သန်ရပ်တည်ရေး၏ အခြေခံအုတ်မြစ်"
+        }
+      ],
+      "closingNoteEn": "Next, step into the keynote chair in Speaking to defend strategic foresight before skeptical executives.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် သံသယရှိနေသော အမှုဆောင်များရှေ့၌ မဟာဗျူဟာကြိုတင်မျှော်မှန်းမှုကို ကိုယ်တိုင်ခုခံဆွေးနွေး လေ့ကျင့်ကြပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "lessonId": "c2-u6-l2",
+  "unitId": "c2-u6",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Literary Stylistics, Irony & Aesthetic Criticism: Listening Practice",
+  "titleMm": "စာပေဟန်ပန်ဗေဒ၊ သရော်မှုအနုပညာနှင့် အလှဗေဒဝေဖန်ရေး — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u6-l3",
+  "slides": [
+    {
+      "id": "c2-u6-l2-s1",
+      "type": "intro",
+      "titleEn": "Critiquing Film Craft & Subtle Irony",
+      "titleMm": "ရုပ်ရှင်အနုပညာနှင့် သိမ်မွေ့သော သရော်မှုကို ဝေဖန်နားထောင်ခြင်း",
+      "scenarioEn": "Listen to arts host Daw Phyu Phyu, film critic U Ye Htut, and literature professor Dr. Sandar dissect an acclaimed independent film at 1.1x native speed.",
+      "scenarioMm": "အနုပညာအစီအစဉ်တင်ဆက်သူ ဒေါ်ဖြူဖြူ၊ ရုပ်ရှင်ဝေဖန်ရေးဆရာ ဦးရဲထွဋ်နှင့် စာပေပါမောက္ခ ဒေါက်တာစန္ဒာတို့က 'မုတ်သုံကူးတို့' ရုပ်ရှင်ကို သုံးသပ်ဆွေးနွေးသည်အား 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါ။",
+      "goalEn": "Identify irony, recurring motif, and aesthetic pseudo-cleft emphasis at 1.1x speed.",
+      "goalMm": "1.1x မြန်နှုန်းတွင် သရော်မှု၊ အထပ်ထပ်ပါဝင်သော နိမိတ်ပုံနှင့် အလှဗေဒဆိုင်ရာ အလေးပေးပြောဆိုပုံတို့ကို တိကျစွာ ဖမ်းယူနိုင်မည်။"
+    },
+    {
+      "id": "c2-u6-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Absorbing Critical Tone",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ဝေဖန်ရေးလေသံကို ခံစားနားထောင်ခြင်း",
+      "speechRate": 1.1,
+      "contextHintEn": "Notice how the critics contrast the concrete bridge with the rusted ferry motif.",
+      "contextHintMm": "ကွန်ကရစ်တံတားသစ်နှင့် သံချေးတက်နေသော ကူးတို့ဆိပ် နိမိတ်ပုံကို ဝေဖန်ရေးဆရာများ မည်သို့နှိုင်းယှဉ်ပြသည်ကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Phyu Phyu",
+          "gender": "female",
+          "en": "Welcome back to our arts and criticism podcast. Tonight we are reviewing the new independent film 'Monsoon Ferry.' Ko Ye, did its restrained style win you over?",
+          "mm": "အနုပညာနှင့် ဝေဖန်ရေး ပေါ့ဒ်ကတ်စ်မှ ပြန်လည်ကြိုဆိုပါတယ်။ ဒီညမှာတော့ လွတ်လပ်သော ရုပ်ရှင်သစ် 'မုတ်သုံကူးတို့' ကို သုံးသပ်သွားပါမယ်။ ကိုရဲ၊ သူ့ရဲ့ ထိန်းချုပ်ထားတဲ့ ဟန်ပန်က ခင်ဗျားကို ဆွဲဆောင်နိုင်ခဲ့လား။"
+        },
+        {
+          "speaker": "U Ye Htut",
+          "gender": "male",
+          "en": "Completely. Seldom has a debut director captured pastoral loneliness with such austere precision. There is no melodramatic score—just wind, oars, and long static frames.",
+          "mm": "လုံးဝဆွဲဆောင်နိုင်ခဲ့ပါတယ်။ ပွဲဦးထွက်ဒါရိုက်တာတစ်ဦးက ကျေးလက်အထီးကျန်မှုကို ဒီလောက် ရိုးရှင်းတည်ကြည်တိကျစွာ ပုံဖော်နိုင်တာ ရှားပါးလှပါတယ်။ အလွန်အကျွံ ဝမ်းနည်းစရာ တေးဂီတမပါဘဲ လေသံ၊ လှော်တက်သံနဲ့ တည်ငြိမ်တဲ့ ရိုက်ချက်တွေချည်းပါပဲ။"
+        },
+        {
+          "speaker": "Dr. Sandar",
+          "gender": "female",
+          "en": "And what makes the script unforgettable is its juxtaposition of tenderness and quiet irony. The town celebrates a new concrete bridge as triumph, yet the recurring motif of the rusted ferry reveals what the villagers are quietly losing.",
+          "mm": "ဇာတ်ညွှန်းကို မမေ့နိုင်စရာဖြစ်စေတာကတော့ နူးညံ့မှုနဲ့ သိမ်မွေ့တဲ့ သရော်မှုကို ယှဉ်တွဲထားတာပါ။ မြို့က ကွန်ကရစ်တံတားသစ်ကို အောင်မြင်မှုအဖြစ် အောင်ပွဲခံနေချိန်မှာ သံချေးတက်နေတဲ့ ကူးတို့ဆိပ် နိမိတ်ပုံက ရွာသူရွာသားတွေ တိတ်တဆိတ် ဆုံးရှုံးနေရတဲ့အရာကို ဖော်ပြနေပါတယ်။"
+        },
+        {
+          "speaker": "U Ye Htut",
+          "gender": "male",
+          "en": "More than merely evoking nostalgia, the ending interrogates the human price of speed. That evocative final shot stays with you for days.",
+          "mm": "လွမ်းဆွတ်မှုကို နှိုးဆွရုံထက် ကျော်လွန်ပြီး အဆုံးသတ်ခန်းက အမြန်နှုန်းရဲ့ လူသားတန်ဖိုးကို မေးခွန်းထုတ်ထားပါတယ်။ ခံစားမှုနိုးကြားစေတဲ့ အဲဒီနောက်ဆုံးရိုက်ချက်က ရက်ပေါင်းများစွာ စိတ်ထဲစွဲကျန်နေစေတယ်။"
+        },
+        {
+          "speaker": "Daw Phyu Phyu",
+          "gender": "female",
+          "en": "A trenchant verdict: when cinema trusts understatement over spectacle, restraint itself becomes the loudest voice on screen.",
+          "mm": "ထိမိတဲ့ သုံးသပ်ချက်ပါပဲ — ရုပ်ရှင်က အပေါ်ယံခမ်းနားမှုထက် လျှော့ပြောခြင်းကို ယုံကြည်လာတဲ့အခါ ထိန်းချုပ်မှုကိုယ်တိုင်က ဖန်သားပြင်ပေါ်က အကျယ်လောင်ဆုံးအသံ ဖြစ်လာပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u6-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Transcript & Stylistic Devices",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စာသားနှင့် ဟန်ပန်နည်းစနစ်များ",
+      "speechRate": 1.1,
+      "contextHintEn": "Track 'Seldom has', 'what makes the script unforgettable is', and 'More than merely'.",
+      "contextHintMm": "'Seldom has'၊ 'what makes the script unforgettable is' နှင့် 'More than merely' တည်ဆောက်ပုံများကို လိုက်လံကြည့်ရှုပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Phyu Phyu",
+          "gender": "female",
+          "en": "Welcome back to our arts and criticism podcast. Tonight we are reviewing the new independent film 'Monsoon Ferry.' Ko Ye, did its restrained style win you over?",
+          "mm": "အနုပညာနှင့် ဝေဖန်ရေး ပေါ့ဒ်ကတ်စ်မှ ပြန်လည်ကြိုဆိုပါတယ်။ ဒီညမှာတော့ လွတ်လပ်သော ရုပ်ရှင်သစ် 'မုတ်သုံကူးတို့' ကို သုံးသပ်သွားပါမယ်။ ကိုရဲ၊ သူ့ရဲ့ ထိန်းချုပ်ထားတဲ့ ဟန်ပန်က ခင်ဗျားကို ဆွဲဆောင်နိုင်ခဲ့လား။"
+        },
+        {
+          "speaker": "U Ye Htut",
+          "gender": "male",
+          "en": "Completely. Seldom has a debut director captured pastoral loneliness with such austere precision. There is no melodramatic score—just wind, oars, and long static frames.",
+          "mm": "လုံးဝဆွဲဆောင်နိုင်ခဲ့ပါတယ်။ ပွဲဦးထွက်ဒါရိုက်တာတစ်ဦးက ကျေးလက်အထီးကျန်မှုကို ဒီလောက် ရိုးရှင်းတည်ကြည်တိကျစွာ ပုံဖော်နိုင်တာ ရှားပါးလှပါတယ်။ အလွန်အကျွံ ဝမ်းနည်းစရာ တေးဂီတမပါဘဲ လေသံ၊ လှော်တက်သံနဲ့ တည်ငြိမ်တဲ့ ရိုက်ချက်တွေချည်းပါပဲ။"
+        },
+        {
+          "speaker": "Dr. Sandar",
+          "gender": "female",
+          "en": "And what makes the script unforgettable is its juxtaposition of tenderness and quiet irony. The town celebrates a new concrete bridge as triumph, yet the recurring motif of the rusted ferry reveals what the villagers are quietly losing.",
+          "mm": "ဇာတ်ညွှန်းကို မမေ့နိုင်စရာဖြစ်စေတာကတော့ နူးညံ့မှုနဲ့ သိမ်မွေ့တဲ့ သရော်မှုကို ယှဉ်တွဲထားတာပါ။ မြို့က ကွန်ကရစ်တံတားသစ်ကို အောင်မြင်မှုအဖြစ် အောင်ပွဲခံနေချိန်မှာ သံချေးတက်နေတဲ့ ကူးတို့ဆိပ် နိမိတ်ပုံက ရွာသူရွာသားတွေ တိတ်တဆိတ် ဆုံးရှုံးနေရတဲ့အရာကို ဖော်ပြနေပါတယ်။"
+        },
+        {
+          "speaker": "U Ye Htut",
+          "gender": "male",
+          "en": "More than merely evoking nostalgia, the ending interrogates the human price of speed. That evocative final shot stays with you for days.",
+          "mm": "လွမ်းဆွတ်မှုကို နှိုးဆွရုံထက် ကျော်လွန်ပြီး အဆုံးသတ်ခန်းက အမြန်နှုန်းရဲ့ လူသားတန်ဖိုးကို မေးခွန်းထုတ်ထားပါတယ်။ ခံစားမှုနိုးကြားစေတဲ့ အဲဒီနောက်ဆုံးရိုက်ချက်က ရက်ပေါင်းများစွာ စိတ်ထဲစွဲကျန်နေစေတယ်။"
+        },
+        {
+          "speaker": "Daw Phyu Phyu",
+          "gender": "female",
+          "en": "A trenchant verdict: when cinema trusts understatement over spectacle, restraint itself becomes the loudest voice on screen.",
+          "mm": "ထိမိတဲ့ သုံးသပ်ချက်ပါပဲ — ရုပ်ရှင်က အပေါ်ယံခမ်းနားမှုထက် လျှော့ပြောခြင်းကို ယုံကြည်လာတဲ့အခါ ထိန်းချုပ်မှုကိုယ်တိုင်က ဖန်သားပြင်ပေါ်က အကျယ်လောင်ဆုံးအသံ ဖြစ်လာပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u6-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Pronunciation Tip: French 'motif', /ɔː/ in 'austere' & 'juxtaposition'",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်လမ်းညွှန် — အလှဗေဒဝေါဟာရ အသံထွက်များ",
+      "focusSound": "Final stress in 'mo-TIF', /ɔːˈstɪə/ in 'austere', and 'jux-ta-po-SI-tion'",
+      "tipEn": "In 'motif', stress the second syllable with a crisp long /iː/ ('mo-TEEF'). For 'austere', glide cleanly into '/ɔːˈstɪə/' ('aw-STEER'). In 'juxtaposition', place primary stress on '-SI-' ('juk-stə-pə-ZISH-ən').",
+      "tipMm": "'motif' တွင် ဒုတိယအသံကို ရှည်ရှည်ဖိထွက်ပါ ('မို-တိဖ်')။ 'austere' ကို 'အော-စတီးယား' (/ɔːˈstɪə/) ဟုထွက်ပါ။ 'juxtaposition' တွင် '-SI-' အသံကို အဓိကဖိထွက်ပါ ('ဂျက်ခ်-စတ-ပ-ဇစ်-ရှင်း')။",
+      "examples": [
+        {
+          "word": "motif",
+          "ipa": "/məʊˈtiːf/",
+          "mmGuide": "မို-တိဖ် ('တိဖ်' ကို ရှည်ရှည်ဖိထွက်ပါ)"
+        },
+        {
+          "word": "austere",
+          "ipa": "/ɔːˈstɪə(r)/",
+          "mmGuide": "အော-စတီးယား ('စတီးယား' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "juxtaposition",
+          "ipa": "/ˌdʒʌkstəpəˈzɪʃn/",
+          "mmGuide": "ဂျက်ခ်-စတ-ပ-ဇစ်-ရှင်း ('ဇစ်' ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c2-u6-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Symbolic Irony",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၁ — နိမိတ်ပုံနှင့် သရော်မှု",
+      "promptEn": "What role does the recurring motif of the rusted ferry play in 'Monsoon Ferry'?",
+      "promptMm": "'မုတ်သုံကူးတို့' ရုပ်ရှင်တွင် သံချေးတက်နေသော ကူးတို့ဆိပ် နိမိတ်ပုံက မည်သည့်အခန်းကဏ္ဍမှ ပါဝင်သနည်း။",
+      "audioText": "The town celebrates a new concrete bridge as triumph, yet the recurring motif of the rusted ferry reveals what the villagers are quietly losing.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It reveals what the villagers are quietly losing even as they celebrate the new bridge",
+          "textMm": "တံတားသစ်ကို အောင်ပွဲခံနေကြချိန်တွင် ရွာသူရွာသားများ တိတ်တဆိတ် ဆုံးရှုံးနေရသည့်အရာကို ဖော်ပြပေးသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "It serves purely as comic relief with no deeper meaning",
+          "textMm": "နက်ရှိုင်းသောအဓိပ္ပာယ်မရှိဘဲ ဟာသအနေဖြင့်သာ ပါဝင်သည်"
+        },
+        {
+          "id": "c",
+          "textEn": "It proves the town never built a concrete bridge",
+          "textMm": "မြို့တွင် ကွန်ကရစ်တံတား လုံးဝမတည်ဆောက်ခဲ့ကြောင်း သက်သေပြသည်"
+        },
+        {
+          "id": "d",
+          "textEn": "It celebrates rapid urbanization without any ambiguity",
+          "textMm": "သံသယလုံးဝမရှိဘဲ လျင်မြန်သော မြို့ပြဖွံ့ဖြိုးမှုကို ချီးကျူးသည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—the juxtaposition between concrete bridge and rusted ferry creates poignant irony.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ကွန်ကရစ်တံတားနှင့် သံချေးတက်ကူးတို့ဆိပ်ကို ယှဉ်တွဲပြသခြင်းက နက်ရှိုင်းသော သရော်မှုကို ဖြစ်ပေါ်စေသည်။"
+    },
+    {
+      "id": "c2-u6-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Musical Restraint",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၂ — တေးဂီတထိန်းချုပ်မှု",
+      "promptEn": "Decide whether the statement matches U Ye Htut's review.",
+      "promptMm": "အောက်ပါဝါကျသည် ဦးရဲထွဋ်၏ သုံးသပ်ချက်နှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "audioText": "There is no melodramatic score—just wind, oars, and long static frames.",
+      "statementEn": "U Ye Htut praised the film for its soaring orchestral soundtrack and rapid action cuts.",
+      "statementMm": "ဦးရဲထွဋ်က ရုပ်ရှင်၏ ကြီးကျယ်သော သံစုံတီးဝိုင်းတေးဂီတနှင့် မြန်ဆန်သော ရိုက်ချက်ဖြတ်တောက်မှုများကို ချီးကျူးခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. He explicitly praised the absence of a melodramatic score—just wind, oars, and static frames.",
+      "feedbackMm": "မှားပါသည်။ အလွန်အကျွံတေးဂီတမပါဘဲ လေသံ၊ လှော်တက်သံနှင့် တည်ငြိမ်သောရိုက်ချက်များကိုသာ ချီးကျူးခဲ့ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u6-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capturing the Thematic Elevation",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၃ — အကြောင်းအရာမြှင့်တင်မှု ဖြည့်သွင်းခြင်း",
+      "promptEn": "Listen to U Ye Htut's reflection and type the exact missing words.",
+      "promptMm": "ဦးရဲထွဋ်၏ သုံးသပ်ချက်ကို နားထောင်ပြီး ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "audioText": "More than merely evoking nostalgia, the ending interrogates the human price of speed.",
+      "mode": "type",
+      "sentenceParts": [
+        "More than ",
+        " evoking ",
+        ", the ending interrogates the human ",
+        " of speed."
+      ],
+      "correctAnswers": [
+        "merely",
+        "nostalgia",
+        "price"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...ရုံသက်သက် (merely) / လွမ်းဆွတ်မှု / တန်ဖိုး",
+      "feedbackEn": "Accurate—'merely', 'nostalgia', and 'price' elevate description into thematic criticism.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤစကားလုံး ၃ လုံးက ဖော်ပြချက်ကို နက်ရှိုင်းသော ဝေဖန်ချက်အဆင့်သို့ မြှင့်တင်ပေးသည်။"
+    },
+    {
+      "id": "c2-u6-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "austere precision (no melodramatic score)",
+          "mm": "အပိုအဆာမပါ ရိုးရှင်းတည်ကြည်တိကျမှု"
+        },
+        {
+          "en": "juxtaposition of tenderness and quiet irony",
+          "mm": "နူးညံ့မှုနှင့် သိမ်မွေ့သောသရော်မှု ယှဉ်တွဲမှု"
+        },
+        {
+          "en": "More than merely evoking nostalgia, ...",
+          "mm": "လွမ်းဆွတ်မှုကို နှိုးဆွရုံထက် ကျော်လွန်၍..."
+        }
+      ],
+      "closingNoteEn": "Next, you will practice articulating literary and cinematic criticism aloud at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် စာပေနှင့် ရုပ်ရှင်ဝေဖန်ချက်များကို 1.1x မြန်နှုန်းဖြင့် ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

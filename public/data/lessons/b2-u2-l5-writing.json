@@ -1,0 +1,158 @@
+{
+  "lessonId": "b2-u2-l5",
+  "unitId": "b2-u2",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Writing a Balanced Fact-Check Brief",
+  "titleMm": "မျှတတိကျသော အချက်အလက်စိစစ်ချက် အကျဉ်းချုပ် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u2-l6",
+  "slides": [
+    {
+      "id": "b2-u2-l5-s1",
+      "type": "intro",
+      "titleEn": "From Emotional Reactions to Evidence-Based Briefs",
+      "titleMm": "စိတ်ခံစားချက်ဖြင့် တုံ့ပြန်ခြင်းမှ အထောက်အထားအခြေပြု ရေးသားခြင်းသို့",
+      "scenarioEn": "A misleading rumor about a sudden fee hike is circulating in your community group. Your task is to draft a concise, trustworthy B2 fact-check note that states the claim neutrally, presents verified evidence, and gives a clear takeaway.",
+      "scenarioMm": "ဝန်ဆောင်ခ ရုတ်တရက် တိုးမြှင့်မည်ဆိုသော အထင်မှားစေသည့် ကောလာဟလတစ်ခု သင့်အသိုင်းအဝိုင်းအဖွဲ့ထဲတွင် ပျံ့နှံ့နေပါသည်။ ပြောဆိုချက်ကို ဘက်မလိုက်ဘဲဖော်ပြပြီး အတည်ပြုပြီးသား အထောက်အထားနှင့် ရှင်းလင်းသော အကြံပြုချက်ပါဝင်သည့် B2 အချက်အလက်စိစစ်ချက်တစ်စောင် ရေးသားရပါမည်။",
+      "goalEn": "Follow the 3-part fact-check pattern (Claim → Verification → Takeaway) and write a 40+ word brief.",
+      "goalMm": "အဆင့် (၃) ဆင့်ပါ အချက်အလက်စိစစ်ချက်ပုံစံ (ပြောဆိုချက် → အထောက်အထားစိစစ်ချက် → အနှစ်ချုပ်) ဖြင့် စကားလုံး ၄၀ အထက် အကျဉ်းချုပ် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u2-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Part B2 Fact-Check Formula",
+      "titleMm": "အဆင့် (၃) ဆင့်ပါ B2 အချက်အလက်စိစစ်ချက် ရေးသားပုံ",
+      "patternTitleEn": "B1 Blunt Denial vs. B2 Balanced Attribution",
+      "patternTitleMm": "B1 တိုက်ရိုက်ငြင်းဆိုပုံနှင့် B2 မျှတတိကျစွာ ဖော်ပြပုံ နှိုင်းယှဉ်ချက်",
+      "burmeseOrderBlocks": [
+        "B1 (တိုက်ရိုက်): That post is fake! Don't believe it.",
+        "B2 အဆင့် ၁ (ခွာဖော်ပြ): It is widely claimed that…",
+        "B2 အဆင့် ၂ (အထောက်အထား): However, official records indicate…",
+        "B2 အဆင့် ၃ (အကြံပြု): Readers should verify…"
+      ],
+      "englishOrderBlocks": [
+        "1. State claim neutrally: It is widely claimed online that [rumor].",
+        "2. Present evidence: However, official records / reverse image checks show that [verified fact].",
+        "3. Give clear guidance: Until corroborated by [authority], readers should avoid sharing unverified screenshots."
+      ],
+      "noteMm": "စကားလုံးရွေးချယ်ရာတွင် 'fake' သို့မဟုတ် 'lie' ဟု စိတ်ခံစားချက်ဖြင့် တိုက်ရိုက်မရေးဘဲ 'unverified', 'misleading', 'taken out of context', 'corroborated by' တို့ကို သုံးခြင်းက ယုံကြည်စိတ်ချရမှု (credibility) ကို မြှင့်တင်ပေးပါသည်။"
+    },
+    {
+      "id": "b2-u2-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Framing the Claim Neutrally",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၁) — ပြောဆိုချက်ကို ဘက်မလိုက်ဘဲ ဖော်ပြခြင်း",
+      "promptEn": "Order the chunks to open a fact-check brief objectively.",
+      "promptMm": "အချက်အလက်စိစစ်ချက် အဖွင့်ဝါကျကို ဘက်မလိုက်သောပုံစံဖြင့် စီပါ။",
+      "meaningMm": "မိုဘိုင်းငွေလွှဲခများ မနက်ဖြန်တွင် နှစ်ဆတက်မည်ဟု အွန်လိုင်း၌ ကျယ်ကျယ်ပြန့်ပြန့် ပြောဆိုနေကြသည်။",
+      "scrambledWords": [
+        "mobile transfer fees",
+        "It is widely",
+        "will double tomorrow.",
+        "claimed online that"
+      ],
+      "correctOrder": [
+        "It is widely",
+        "claimed online that",
+        "mobile transfer fees",
+        "will double tomorrow."
+      ],
+      "feedbackEn": "Great opening! Readers immediately know what rumor is being examined without you endorsing it.",
+      "feedbackMm": "အဖွင့်ကောင်းပါတယ်။ မိမိဘက်က ထောက်ခံတာမဟုတ်ဘဲ ဘယ်ကောလာဟလကို စစ်ဆေးနေကြောင်း ချက်ချင်းရှင်းလင်းစေပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Presenting the Evidence",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၂) — အထောက်အထား တင်ပြခြင်း",
+      "promptEn": "Select the best B2 words from the word bank to contrast the rumor with verified evidence.",
+      "promptMm": "ကောလာဟလနှင့် အတည်ပြုပြီးသား အထောက်အထားကို နှိုင်းယှဉ်ဖော်ပြရန် သင့်လျော်သော စကားလုံးများကို ရွေးပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "However, the bank's official notice ",
+        " that rates remain unchanged, and the viral screenshot appears to have been ",
+        "."
+      ],
+      "correctAnswers": [
+        "confirms",
+        "fabricated"
+      ],
+      "wordBank": [
+        "confirms",
+        "fabricated",
+        "guesses",
+        "echoed"
+      ],
+      "hintMm": "တရားဝင်ထုတ်ပြန်ချက်က အတည်ပြုသည် (confirms) + ပုံကို လုပ်ကြံဖန်တီးထားပုံရသည် (fabricated)။",
+      "feedbackEn": "Crisp and authoritative! Pairing 'official notice confirms' with 'appears to have been fabricated' is textbook B2 style.",
+      "feedbackMm": "တိကျပြီး ယုံကြည်စိတ်ချရတဲ့ ရေးဟန်ပါ။ 'official notice confirms' နဲ့ 'appears to have been fabricated' တွဲသုံးပုံက B2 အဆင့်နဲ့ အံဝင်ခွင်ကျပါပဲ။"
+    },
+    {
+      "id": "b2-u2-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Closing Advice",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၃) — နိဂုံးချုပ် အကြံပြုချက်",
+      "promptEn": "Type the missing B2 verb meaning 'to examine closely and carefully'.",
+      "promptMm": "'အသေးစိတ် စေ့စေ့စပ်စပ် စစ်ဆေးသည်' ဟု အဓိပ္ပာယ်ရသော B2 ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Before forwarding financial alerts, readers should ",
+        " the source and check official channels."
+      ],
+      "correctAnswers": [
+        "scrutinize"
+      ],
+      "hintMm": "s- ဖြင့်စသော ကြိယာ (scrutinize) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Scrutinize the source' sounds far more precise than 'look at the source'.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'look at the source' ထက် 'scrutinize the source' က B2 အဆင့်မှာ ပိုမိုတိကျလေးနက်ပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your Own Fact-Check Brief (40+ Words)",
+      "titleMm": "ကိုယ်ပိုင် အချက်အလက်စိစစ်ချက် အကျဉ်းချုပ် ရေးသားပါ (စကားလုံး ၄၀ အထက်)",
+      "promptEn": "A viral post in your neighborhood group claims that the local water supply will be cut off for five days starting tomorrow, using an undated screenshot. Write a calm 40+ word fact-check brief stating the claim with distancing language, noting that the municipal office confirmed normal service, and advising neighbors to verify before sharing.",
+      "promptMm": "ရပ်ကွက်အဖွဲ့ထဲတွင် ရက်စွဲမပါသော ဖန်သားပြင်ဓာတ်ပုံတစ်ပုံဖြင့် မနက်ဖြန်မှစ၍ ရေပေးဝေမှု ငါးရက်ပြတ်တောက်မည်ဟု ပျံ့နှံ့နေပါသည်။ စည်ပင်ရုံးက ပုံမှန်ရေပေးဝေမည်ဟု အတည်ပြုထားကြောင်း ထည့်သွင်းပြီး စကားလုံး ၄၀ အထက် မျှတတိကျသော အချက်အလက်စိစစ်ချက်တစ်စောင် ရေးသားပါ။",
+      "minWords": 40,
+      "placeholderEn": "It is widely claimed in local groups that the water supply will be cut off for five days...",
+      "requiredKeywords": [
+        "claimed",
+        "official",
+        "verify"
+      ],
+      "selfCheckItems": [
+        "Used distancing language for the rumor (e.g., It is widely claimed that… / is reported to…)",
+        "Cited the municipal office's confirmation clearly and neutrally",
+        "Noted why the viral screenshot is misleading (undated / unverified)",
+        "Ended with a polite, actionable reminder to verify before sharing"
+      ],
+      "modelAnswerEn": "It is widely claimed in local groups that our neighborhood water supply will be cut off for five days starting tomorrow. However, the municipal water office has confirmed that regular service will continue without interruption, and the viral screenshot appears to be an undated notice from an earlier maintenance cycle. Before forwarding alarming alerts, neighbors should scrutinize the source and verify updates through official channels.",
+      "modelAnswerMm": "မနက်ဖြန်မှစ၍ ကျွန်ုပ်တို့ရပ်ကွက် ရေပေးဝေမှု ငါးရက်ပြတ်တောက်မည်ဟု ဒေသခံအဖွဲ့များတွင် ကျယ်ကျယ်ပြန့်ပြန့် ပြောဆိုနေကြပါသည်။ သို့သော် စည်ပင်ရေပေးဝေရေးရုံးက ပုံမှန်အတိုင်း ရေဆက်လက်ပေးဝေမည်ဖြစ်ကြောင်း အတည်ပြုထားပြီး ပျံ့နှံ့နေသော ဖန်သားပြင်ဓာတ်ပုံမှာ ယခင်ပြုပြင်ထိန်းသိမ်းမှုကာလမှ ရက်စွဲမပါသည့် အသိပေးချက်ဟောင်းတစ်ခု ဖြစ်ပုံရပါသည်။ စိုးရိမ်ဖွယ်သတိပေးချက်များကို ဆက်လက်မမျှဝေမီ အိမ်နီးချင်းများအနေဖြင့် သတင်းရင်းမြစ်ကို အသေးစိတ်စစ်ဆေးပြီး တရားဝင်ချန်နယ်များမှတစ်ဆင့် အတည်ပြုသင့်ပါသည်။",
+      "feedbackEn": "Strong work! Compare your draft against the model answer to check your distancing verbs and neutral tone.",
+      "feedbackMm": "ကောင်းမွန်ပါတယ်! မိမိရေးထားသောစာကို စံပြအဖြေနှင့် နှိုင်းယှဉ်ပြီး ခွာဖော်ပြပုံနှင့် ဘက်မလိုက်သောလေသံ မှန်မမှန် စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u2-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Claim → Verification → Takeaway",
+          "mm": "ပြောဆိုချက် → အထောက်အထားစိစစ်ချက် → အနှစ်ချုပ်အကြံပြုချက်"
+        },
+        {
+          "en": "appears to be an undated notice",
+          "mm": "ရက်စွဲမပါသော အသိပေးချက်ဟောင်း ဖြစ်ပုံရသည်"
+        },
+        {
+          "en": "verify updates through official channels",
+          "mm": "တရားဝင်ချန်နယ်များမှတစ်ဆင့် အတည်ပြုသည်"
+        }
+      ],
+      "closingNoteEn": "You are ready for the B2 Unit 2 Boss Quiz! Score 80% or higher to complete Unit 2.",
+      "closingNoteMm": "B2 Unit 2 အပြီးသတ် Boss Quiz ဖြေဆိုဖို့ အသင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရရှိအောင် ကြိုးစားလိုက်ပါ။"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "lessonId": "b2-u5-l2",
+  "unitId": "b2-u5",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Yangon Urban Heat & Transit Panel",
+  "titleMm": "မြို့ပြအပူချိန်နှင့် အများပြည်သူသယ်ယူပို့ဆောင်ရေး ဆွေးနွေးပွဲ",
+  "xpReward": 25,
+  "nextLessonId": "b2-u5-l3",
+  "slides": [
+    {
+      "id": "b2-u5-l2-s1",
+      "type": "intro",
+      "titleEn": "Making Cities Cooler and More Livable",
+      "titleMm": "မြို့ကြီးများကို ပိုမိုအေးမြပြီး နေချင်စဖွယ်ဖြစ်အောင် ဖန်တီးခြင်း",
+      "scenarioEn": "Urban planner Dr. May, transit engineer Ko Thura, and community organizer Ma Aye sit on a local panel to debate why April heat feels harsher every year and which infrastructure upgrades deliver the fastest relief.",
+      "scenarioMm": "မြို့ပြစီမံကိန်းပညာရှင် ဒေါက်တာမေ၊ သယ်ယူပို့ဆောင်ရေးအင်ဂျင်နီယာ ကိုသူရနှင့် ရပ်ရွာစည်းရုံးရေးမှူး မအေးတို့ နှစ်စဉ် ဧပြီလအပူချိန် ပိုပြင်းလာရသည့်အကြောင်းရင်းနှင့် အမြန်ဆုံးသက်သာစေမည့် မြို့ပြအဆင့်မြှင့်တင်မှုများကို ဆွေးနွေးနေကြပါသည်။",
+      "goalEn": "Track cause-and-effect chains and policy recommendations at natural 1.0x speed.",
+      "goalMm": "သဘာဝအမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုသော အကြောင်းအကျိုးဆက်စပ်မှုများနှင့် မြို့ပြမူဝါဒ အကြံပြုချက်များကို နားလည်ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u5-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Main Solutions",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကဖြေရှင်းနည်းများကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for what causes extreme street-level heat and the three practical solutions the panelists propose.",
+      "contextHintMm": "လမ်းမပေါ်အပူချိန် ပြင်းထန်ရခြင်းအကြောင်းရင်းနှင့် ပညာရှင်များ အကြံပြုသော ဖြေရှင်းနည်း (၃) ခုကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. May",
+          "gender": "female",
+          "en": "Much of the extreme April heat downtown stems from dark asphalt, dense concrete, and the steady loss of mature shade trees.",
+          "mm": "မြို့လယ်ခေါင်က ပြင်းထန်တဲ့ ဧပြီလအပူဒဏ်အများစုဟာ ကတ္တရာလမ်းအနက်တွေ၊ ထူထပ်တဲ့ကွန်ကရစ်တိုက်တွေနဲ့ အရိပ်ရသစ်ပင်ကြီးတွေ လျော့နည်းလာတာကနေ အရင်းခံပါတယ်။"
+        },
+        {
+          "speaker": "Ko Thura",
+          "gender": "male",
+          "en": "And heavy traffic congestion exacerbates the problem. Thousands of idling engines trap heat at street level while pushing daily emissions even higher.",
+          "mm": "ပြီးတော့ ယာဉ်ကြောပိတ်ဆို့မှုက ပြဿနာကို ပိုဆိုးစေပါတယ်။ ရပ်တန့်နေတဲ့ ကားအင်ဂျင်ထောင်ပေါင်းများစွာက လမ်းမပေါ်မှာ အပူတွေစုစေပြီး နေ့စဉ်မီးခိုးငွေ့ထုတ်လွှတ်မှုကိုပါ ပိုများစေတယ်။"
+        },
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "Residents feel it most at bus stops. Honestly, we ought to have built shaded pedestrian corridors years ago, because right now walking ten minutes in midday sun is exhausting.",
+          "mm": "မြို့ခံတွေက ဘတ်စ်ကားမှတ်တိုင်တွေမှာ အပူဒဏ်ကို အသိသာဆုံးခံစားရပါတယ်။ တကယ်တော့ လွန်ခဲ့တဲ့နှစ်တွေကတည်းက အရိပ်ရလူသွားစင်္ကြံတွေ ဆောက်ခဲ့သင့်တာ—အခုဆို နေ့လယ်နေပူထဲ ၁၀ မိနစ်လမ်းလျှောက်ရတာတောင် အရမ်းမောပါတယ်။"
+        },
+        {
+          "speaker": "Dr. May",
+          "gender": "female",
+          "en": "I completely agree. It is high time municipal planners prioritized green infrastructure—things like tree-lined walkways, reflective roofs, and permeable pavements that also absorb monsoon rain.",
+          "mm": "ကျွန်မ အပြည့်အဝသဘောတူပါတယ်။ စည်ပင်စီမံကိန်းရေးဆွဲသူတွေအနေနဲ့ သစ်ပင်တန်းပါလူသွားလမ်းတွေ၊ အပူပြန်ခေါင်မိုးတွေနဲ့ မိုးရေစုပ်ယူနိုင်တဲ့ လမ်းခင်းပြားတွေလို စိမ်းလန်းအခြေခံအဆောက်အအုံကို ဦးစားပေးသင့်ချိန် တန်နေပါပြီ။"
+        },
+        {
+          "speaker": "Ko Thura",
+          "gender": "male",
+          "en": "On the transit side, dedicated bus lanes can cut commute times by thirty percent. That results in fewer private cars on the road and noticeably cleaner air.",
+          "mm": "သယ်ယူပို့ဆောင်ရေးဘက်မှာဆိုရင် သီးသန့်ဘတ်စ်ကားလမ်းကြောင်းတွေက ခရီးသွားချိန်ကို ၃၀% လျှော့ချပေးနိုင်ပါတယ်။ ဒါက လမ်းပေါ်က ကိုယ်ပိုင်ကားအရေအတွက်ကို လျော့ကျစေပြီး လေထုကိုပါ သိသိသာသာ သန့်ရှင်းစေပါတယ်။"
+        },
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "And when neighborhoods co-design pocket parks with the city, communities maintain them proudly—making the whole district far more resilient.",
+          "mm": "ပြီးတော့ ရပ်ကွက်တွေက မြို့တော်နဲ့ပူးပေါင်းပြီး ပန်းခြံငယ်လေးတွေ အတူဒီဇိုင်းဆွဲတဲ့အခါ ရပ်ရွာကလည်း ဂုဏ်ယူစွာထိန်းသိမ်းကြလို့ တစ်မြို့နယ်လုံး ပိုမိုဒဏ်ခံနိုင်ရည်ရှိလာပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Notice the Cause-Effect & Urgency Cues",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — အကြောင်းအကျိုးနှင့် အရေးတကြီးတိုက်တွန်းချက်များကို သတိပြုပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen closely for 'stems from', 'exacerbates', 'ought to have built', 'It is high time… prioritized', and 'results in'.",
+      "contextHintMm": "'stems from'၊ 'exacerbates'၊ 'ought to have built'၊ 'It is high time… prioritized' နှင့် 'results in' တို့ကို သတိပြုနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. May",
+          "gender": "female",
+          "en": "Much of the extreme April heat downtown stems from dark asphalt, dense concrete, and the steady loss of mature shade trees.",
+          "mm": "မြို့လယ်ခေါင်က ပြင်းထန်တဲ့ ဧပြီလအပူဒဏ်အများစုဟာ ကတ္တရာလမ်းအနက်တွေ၊ ထူထပ်တဲ့ကွန်ကရစ်တိုက်တွေနဲ့ အရိပ်ရသစ်ပင်ကြီးတွေ လျော့နည်းလာတာကနေ အရင်းခံပါတယ်။"
+        },
+        {
+          "speaker": "Ko Thura",
+          "gender": "male",
+          "en": "And heavy traffic congestion exacerbates the problem. Thousands of idling engines trap heat at street level while pushing daily emissions even higher.",
+          "mm": "ပြီးတော့ ယာဉ်ကြောပိတ်ဆို့မှုက ပြဿနာကို ပိုဆိုးစေပါတယ်။ ရပ်တန့်နေတဲ့ ကားအင်ဂျင်ထောင်ပေါင်းများစွာက လမ်းမပေါ်မှာ အပူတွေစုစေပြီး နေ့စဉ်မီးခိုးငွေ့ထုတ်လွှတ်မှုကိုပါ ပိုများစေတယ်။"
+        },
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "Residents feel it most at bus stops. Honestly, we ought to have built shaded pedestrian corridors years ago, because right now walking ten minutes in midday sun is exhausting.",
+          "mm": "မြို့ခံတွေက ဘတ်စ်ကားမှတ်တိုင်တွေမှာ အပူဒဏ်ကို အသိသာဆုံးခံစားရပါတယ်။ တကယ်တော့ လွန်ခဲ့တဲ့နှစ်တွေကတည်းက အရိပ်ရလူသွားစင်္ကြံတွေ ဆောက်ခဲ့သင့်တာ—အခုဆို နေ့လယ်နေပူထဲ ၁၀ မိနစ်လမ်းလျှောက်ရတာတောင် အရမ်းမောပါတယ်။"
+        },
+        {
+          "speaker": "Dr. May",
+          "gender": "female",
+          "en": "I completely agree. It is high time municipal planners prioritized green infrastructure—things like tree-lined walkways, reflective roofs, and permeable pavements that also absorb monsoon rain.",
+          "mm": "ကျွန်မ အပြည့်အဝသဘောတူပါတယ်။ စည်ပင်စီမံကိန်းရေးဆွဲသူတွေအနေနဲ့ သစ်ပင်တန်းပါလူသွားလမ်းတွေ၊ အပူပြန်ခေါင်မိုးတွေနဲ့ မိုးရေစုပ်ယူနိုင်တဲ့ လမ်းခင်းပြားတွေလို စိမ်းလန်းအခြေခံအဆောက်အအုံကို ဦးစားပေးသင့်ချိန် တန်နေပါပြီ။"
+        },
+        {
+          "speaker": "Ko Thura",
+          "gender": "male",
+          "en": "On the transit side, dedicated bus lanes can cut commute times by thirty percent. That results in fewer private cars on the road and noticeably cleaner air.",
+          "mm": "သယ်ယူပို့ဆောင်ရေးဘက်မှာဆိုရင် သီးသန့်ဘတ်စ်ကားလမ်းကြောင်းတွေက ခရီးသွားချိန်ကို ၃၀% လျှော့ချပေးနိုင်ပါတယ်။ ဒါက လမ်းပေါ်က ကိုယ်ပိုင်ကားအရေအတွက်ကို လျော့ကျစေပြီး လေထုကိုပါ သိသိသာသာ သန့်ရှင်းစေပါတယ်။"
+        },
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "And when neighborhoods co-design pocket parks with the city, communities maintain them proudly—making the whole district far more resilient.",
+          "mm": "ပြီးတော့ ရပ်ကွက်တွေက မြို့တော်နဲ့ပူးပေါင်းပြီး ပန်းခြံငယ်လေးတွေ အတူဒီဇိုင်းဆွဲတဲ့အခါ ရပ်ရွာကလည်း ဂုဏ်ယူစွာထိန်းသိမ်းကြလို့ တစ်မြို့နယ်လုံး ပိုမိုဒဏ်ခံနိုင်ရည်ရှိလာပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Rhythm & Stress in Sustainability Terms",
+      "titleMm": "အသံထွက်လေ့ကျင့်ချက် — ရေရှည်တည်တံ့ရေး စကားလုံးရှည်များ၏ အလေးသံ",
+      "focusSound": "Clear primary stress in 3–4 syllable policy words",
+      "tipEn": "Long policy nouns and adjectives sound far clearer when you punch one main syllable and let unstressed syllables stay light and quick—especially in 'sus-TAIN-a-ble', 're-SIL-ient', and 'IN-fra-struc-ture'.",
+      "tipMm": "မူဝါဒဆိုင်ရာ စကားလုံးရှည်တွေကို ထွက်ဆိုတဲ့အခါ အဓိကအသံတစ်ခုကို ပြတ်ပြတ်သားသား ဖိထွက်ပြီး ကျန်အသံတွေကို ပေါ့ပေါ့လေးထွက်ပေးမှ သဘာဝကျပြီး ရှင်းလင်းပါတယ်။",
+      "examples": [
+        {
+          "en": "IN-fra-struc-ture (/ˈɪn.frə.strʌk.tʃər/)",
+          "mm": "အင်း-ဖရ-စထရပ်ခ်-ချာ (IN ကို အဓိကဖိထွက်ပါ)"
+        },
+        {
+          "en": "sus-TAIN-a-ble (/səˈsteɪ.nə.bəl/)",
+          "mm": "ဆ-စတိန်း-န-ဘယ်လ် (TAIN ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "re-SIL-ient (/rɪˈzɪl.jənt/)",
+          "mm": "ရီ-ဇီးလ်-ယန့်တ် (SIL ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l2-s5",
+      "type": "mcq",
+      "titleEn": "Identify the Transit Impact",
+      "titleMm": "သယ်ယူပို့ဆောင်ရေး အကျိုးသက်ရောက်မှုကို ဖော်ထုတ်ပါ",
+      "promptEn": "According to Ko Thura, what is the direct benefit of dedicated bus lanes?",
+      "promptMm": "ကိုသူရ၏ ပြောကြားချက်အရ သီးသန့်ဘတ်စ်ကားလမ်းကြောင်းများ၏ တိုက်ရိုက်အကျိုးကျေးဇူးမှာ အဘယ်နည်း။",
+      "audioText": "On the transit side, dedicated bus lanes can cut commute times by thirty percent. That results in fewer private cars on the road and noticeably cleaner air.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "They eliminate the need for shade trees downtown.",
+          "textMm": "မြို့လယ်ခေါင်တွင် အရိပ်ရသစ်ပင်များ မလိုအပ်တော့စေခြင်း။"
+        },
+        {
+          "id": "b",
+          "textEn": "They can cut commute times by 30%, leading to fewer private cars and cleaner air.",
+          "textMm": "ခရီးသွားချိန်ကို ၃၀% လျှော့ချပေးပြီး ကိုယ်ပိုင်ကားနည်းပါးကာ လေထုပိုမိုသန့်ရှင်းစေခြင်း။"
+        },
+        {
+          "id": "c",
+          "textEn": "They double parking spaces in residential districts.",
+          "textMm": "လူနေရပ်ကွက်များတွင် ကားပါကင်နေရာ နှစ်ဆတိုးစေခြင်း။"
+        },
+        {
+          "id": "d",
+          "textEn": "They absorb monsoon rainwater automatically.",
+          "textMm": "မိုးရာသီမိုးရေကို အလိုအလျောက် စုပ်ယူပေးခြင်း။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Cutting commute times by 30% encourages drivers to switch, resulting in fewer private cars and cleaner air.",
+      "feedbackMm": "မှန်ပါတယ်။ ခရီးသွားချိန် ၃၀% လျော့ကျသွားတဲ့အခါ ကိုယ်ပိုင်ကားအသုံးပြုမှု နည်းသွားပြီး လေထုပိုသန့်ရှင်းလာမှာပါ။"
+    },
+    {
+      "id": "b2-u5-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Community Pocket Parks",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — ရပ်ကွက်ပန်းခြံငယ်များ",
+      "promptEn": "Listen to Ma Aye's closing remark and decide whether the statement is true or false.",
+      "promptMm": "မအေး၏ နိဂုံးချုပ်စကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "audioText": "And when neighborhoods co-design pocket parks with the city, communities maintain them proudly—making the whole district far more resilient.",
+      "statementEn": "Ma Aye says residents rarely care for pocket parks even when they help design them.",
+      "statementMm": "ရပ်ကွက်ပန်းခြံငယ်များကို အတူဒီဇိုင်းဆွဲခဲ့သော်လည်း ရပ်ကွက်နေပြည်သူများက ထိန်းသိမ်းလေ့မရှိကြောင်း မအေးက ဆိုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Ma Aye emphasizes that when neighborhoods co-design pocket parks, communities maintain them proudly.",
+      "feedbackMm": "မှားပါတယ်။ ရပ်ကွက်တွေနဲ့အတူ ဒီဇိုင်းဆွဲတဲ့အခါ ရပ်ရွာက ဂုဏ်ယူစွာထိန်းသိမ်းကြတယ်လို့ မအေးက အလေးပေးပြောထားပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Exact Verb Recall",
+      "titleMm": "ကြားလိုက်ရသော ကြိယာကို ပြန်လည်ဖြည့်စွက်ပါ",
+      "promptEn": "Listen and type the exact verb Ko Thura uses meaning 'makes a bad problem even worse'.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး 'ပြဿနာကို ပိုမိုဆိုးရွားစေသည်' ဟု အဓိပ္ပာယ်ရသော ကိုသူရသုံးလိုက်သည့် ကြိယာကို ရိုက်ထည့်ပါ။",
+      "audioText": "And heavy traffic congestion exacerbates the problem. Thousands of idling engines trap heat at street level while pushing daily emissions even higher.",
+      "mode": "type",
+      "sentenceParts": [
+        "Heavy traffic congestion ",
+        " the problem."
+      ],
+      "correctAnswers": [
+        "exacerbates"
+      ],
+      "hintMm": "e- ဖြင့်စသော ကြိယာ (exacerbate + s) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Exacerbates' is a classic B2/C1 verb for making an existing problem worse.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ ရှိပြီးသားပြဿနာကို ပိုဆိုးစေတာကို 'exacerbates' လို့ သုံးပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "exacerbates the problem",
+          "mm": "ပြဿနာကို ပိုမိုဆိုးရွားစေသည်"
+        },
+        {
+          "en": "ought to have built… years ago",
+          "mm": "လွန်ခဲ့သောနှစ်များကတည်းက ဆောက်လုပ်ခဲ့သင့်သည်"
+        },
+        {
+          "en": "prioritized green infrastructure",
+          "mm": "စိမ်းလန်းအခြေခံအဆောက်အအုံကို ဦးစားပေးသည်"
+        }
+      ],
+      "closingNoteEn": "Next, practice advocating practical, realistic green solutions in spoken discussions.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ လက်တွေ့ကျတဲ့ သဘာဝပတ်ဝန်းကျင်ဖြေရှင်းနည်းတွေကို ကိုယ်တိုင်ပြောဆိုလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

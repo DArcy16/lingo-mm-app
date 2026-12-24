@@ -1,0 +1,217 @@
+{
+  "lessonId": "b1-u4-l2",
+  "unitId": "b1-u4",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Imaginary Scenarios & Tough Choices: Listening Practice",
+  "titleMm": "စိတ်ကူးယဉ်အခြေအနေများနှင့် ခက်ခဲသောရွေးချယ်မှုများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u4-l3",
+  "slides": [
+    {
+      "id": "b1-u4-l2-s1",
+      "type": "intro",
+      "titleEn": "A Tough Career Dilemma",
+      "titleMm": "ခက်ခဲသော အလုပ်အကိုင် ရွေးချယ်မှု",
+      "scenarioEn": "Zayar has two job offers: a stable bank role in Yangon and an exciting startup job in Singapore. Listen at normal speed (1.0x) as Poe Ei and Kyi Thar share what they would do in his shoes.",
+      "scenarioMm": "ဇေယျာမှာ ရန်ကုန်က တည်ငြိမ်တဲ့ဘဏ်အလုပ်နဲ့ စင်ကာပူက startup အလုပ်နှစ်ခု ကမ်းလှမ်းခံထားရပါတယ်။ ပိုးအိနဲ့ ကြည်သာတို့ သူ့နေရာမှာဆို ဘာလုပ်မလဲ အကြံပေးကြတာကို နားထောင်ပါ။",
+      "goalEn": "Catch contracted conditionals ('I'd', 'wouldn't') and different risk perspectives at 1.0x speed.",
+      "goalMm": "'I'd', 'wouldn't' အတိုကောက်အသံထွက်များနှင့် စွန့်စားမှုအပေါ် မတူညီသောအမြင်များကို ဖမ်းယူနားလည်မည်။"
+    },
+    {
+      "id": "b1-u4-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Weigh Both Offers",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ကမ်းလှမ်းချက်နှစ်ခုကို နားထောင်ပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for why Zayar is hesitant and what Poe Ei advises him to negotiate first.",
+      "contextHintMm": "ဇေယျာ ဘာကြောင့်တွေဝေနေသလဲနဲ့ ပိုးအိက ဘာကိုအရင်ညှိနှိုင်းဖို့ အကြံပေးသလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Zayar",
+          "gender": "male",
+          "en": "Guys, I'm stuck in a real dilemma. A startup in Singapore offered me a product role, but I also have a safe bank offer right here in Yangon.",
+          "mm": "သူငယ်ချင်းတို့ရေ၊ ငါတကယ်ဝေခွဲရခက်နေပြီ။ စင်ကာပူက startup တစ်ခုက product ရာထူးကမ်းလှမ်းထားသလို ရန်ကုန်မှာပဲ စိတ်ချရတဲ့ဘဏ်အလုပ်တစ်ခုလည်း ရထားတယ်။"
+        },
+        {
+          "speaker": "Poe Ei",
+          "gender": "female",
+          "en": "Wow, congratulations! If I were you, I'd look closely at the living costs in Singapore before deciding. Startups are exciting, but rent there is expensive.",
+          "mm": "ဝိုး၊ ဂုဏ်ယူပါတယ်။ ငါသာ မင်းနေရာမှာဆိုရင် မဆုံးဖြတ်ခင် စင်ကာပူရဲ့နေထိုင်စရိတ်ကို သေချာတွက်ကြည့်မယ်။ Startup တွေက စိတ်လှုပ်ရှားစရာကောင်းပေမဲ့ အဲဒီမှာ အိမ်ငှားခက ဈေးကြီးတယ်လေ။"
+        },
+        {
+          "speaker": "Kyi Thar",
+          "gender": "male",
+          "en": "True, although if I had the chance to work abroad in my twenties, I would probably take the risk. You'd learn so fast in a startup!",
+          "mm": "မှန်တယ်၊ ဒါပေမဲ့ ငါသာ အသက်နှစ်ဆယ်ကျော်မှာ နိုင်ငံခြားထွက်အလုပ်လုပ်ခွင့်ရမယ်ဆိုရင် စွန့်စားကြည့်မယ်ထင်တယ်။ Startup မှာ အများကြီးမြန်မြန်သင်ယူနိုင်မှာ။"
+        },
+        {
+          "speaker": "Zayar",
+          "gender": "male",
+          "en": "That's what worries me—if I chose the safe bank job, I might regret not trying something bold. On the other hand, if the startup ran out of funding, I'd be far from home.",
+          "mm": "ငါစိုးရိမ်နေတာ အဲဒါပဲ—စိတ်ချရတဲ့ဘဏ်အလုပ်ကို ရွေးလိုက်ရင် ရဲရဲတင်းတင်း မစမ်းကြည့်မိလို့ နောင်တရနိုင်တယ်။ တစ်ဖက်မှာလည်း startup က ရန်ပုံငွေပြတ်သွားရင် အိမ်နဲ့ဝေးနေမှာ။"
+        },
+        {
+          "speaker": "Poe Ei",
+          "gender": "female",
+          "en": "If I were in your shoes, I'd ask the startup about their financial stability and see if they could include a relocation allowance.",
+          "mm": "ငါသာ မင်းနေရာမှာဆိုရင် startup ရဲ့ ငွေကြေးတည်ငြိမ်မှုအကြောင်း မေးကြည့်ပြီး ပြောင်းရွှေ့စရိတ်ထောက်ပံ့ပေးနိုင်မလား ညှိနှိုင်းကြည့်မယ်။"
+        },
+        {
+          "speaker": "Kyi Thar",
+          "gender": "male",
+          "en": "Smart advice! If they offered a relocation package, that would make the decision much easier.",
+          "mm": "အကြံဉာဏ်အရမ်းကောင်းတယ်။ သူတို့သာ ပြောင်းရွှေ့စရိတ်ထည့်ပေးမယ်ဆိုရင် ဆုံးဖြတ်ရတာ အများကြီးပိုလွယ်သွားမှာ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Notice 'would' vs. 'might' & 'could'",
+      "titleMm": "ဒုတိယအကြိမ် — would / might / could ကွာခြားချက်ကို လေ့လာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice 'I might regret' (possibility) and 'If I were in your shoes' (an idiom meaning 'If I were you').",
+      "contextHintMm": "'I might regret' (ဖြစ်နိုင်ခြေ) နဲ့ 'If I were in your shoes' (ငါသာမင်းနေရာမှာဆိုရင်) အသုံးအနှုန်းတွေကို မှတ်သားပါ။",
+      "transcript": [
+        {
+          "speaker": "Zayar",
+          "gender": "male",
+          "en": "Guys, I'm stuck in a real dilemma. A startup in Singapore offered me a product role, but I also have a safe bank offer right here in Yangon.",
+          "mm": "သူငယ်ချင်းတို့ရေ၊ ငါတကယ်ဝေခွဲရခက်နေပြီ။ စင်ကာပူက startup တစ်ခုက product ရာထူးကမ်းလှမ်းထားသလို ရန်ကုန်မှာပဲ စိတ်ချရတဲ့ဘဏ်အလုပ်တစ်ခုလည်း ရထားတယ်။"
+        },
+        {
+          "speaker": "Poe Ei",
+          "gender": "female",
+          "en": "Wow, congratulations! If I were you, I'd look closely at the living costs in Singapore before deciding. Startups are exciting, but rent there is expensive.",
+          "mm": "ဝိုး၊ ဂုဏ်ယူပါတယ်။ ငါသာ မင်းနေရာမှာဆိုရင် မဆုံးဖြတ်ခင် စင်ကာပူရဲ့နေထိုင်စရိတ်ကို သေချာတွက်ကြည့်မယ်။ Startup တွေက စိတ်လှုပ်ရှားစရာကောင်းပေမဲ့ အဲဒီမှာ အိမ်ငှားခက ဈေးကြီးတယ်လေ။"
+        },
+        {
+          "speaker": "Kyi Thar",
+          "gender": "male",
+          "en": "True, although if I had the chance to work abroad in my twenties, I would probably take the risk. You'd learn so fast in a startup!",
+          "mm": "မှန်တယ်၊ ဒါပေမဲ့ ငါသာ အသက်နှစ်ဆယ်ကျော်မှာ နိုင်ငံခြားထွက်အလုပ်လုပ်ခွင့်ရမယ်ဆိုရင် စွန့်စားကြည့်မယ်ထင်တယ်။ Startup မှာ အများကြီးမြန်မြန်သင်ယူနိုင်မှာ။"
+        },
+        {
+          "speaker": "Zayar",
+          "gender": "male",
+          "en": "That's what worries me—if I chose the safe bank job, I might regret not trying something bold. On the other hand, if the startup ran out of funding, I'd be far from home.",
+          "mm": "ငါစိုးရိမ်နေတာ အဲဒါပဲ—စိတ်ချရတဲ့ဘဏ်အလုပ်ကို ရွေးလိုက်ရင် ရဲရဲတင်းတင်း မစမ်းကြည့်မိလို့ နောင်တရနိုင်တယ်။ တစ်ဖက်မှာလည်း startup က ရန်ပုံငွေပြတ်သွားရင် အိမ်နဲ့ဝေးနေမှာ။"
+        },
+        {
+          "speaker": "Poe Ei",
+          "gender": "female",
+          "en": "If I were in your shoes, I'd ask the startup about their financial stability and see if they could include a relocation allowance.",
+          "mm": "ငါသာ မင်းနေရာမှာဆိုရင် startup ရဲ့ ငွေကြေးတည်ငြိမ်မှုအကြောင်း မေးကြည့်ပြီး ပြောင်းရွှေ့စရိတ်ထောက်ပံ့ပေးနိုင်မလား ညှိနှိုင်းကြည့်မယ်။"
+        },
+        {
+          "speaker": "Kyi Thar",
+          "gender": "male",
+          "en": "Smart advice! If they offered a relocation package, that would make the decision much easier.",
+          "mm": "အကြံဉာဏ်အရမ်းကောင်းတယ်။ သူတို့သာ ပြောင်းရွှေ့စရိတ်ထည့်ပေးမယ်ဆိုရင် ဆုံးဖြတ်ရတာ အများကြီးပိုလွယ်သွားမှာ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Silent 'l' in 'would/could' & Fast 'I'd / You'd'",
+      "titleMm": "'would/could' မှ အသံမထွက်သော 'l' နှင့် 'I'd / You'd' အတိုကောက်",
+      "focusSound": "would -> /wʊd/ (silent 'l') | I would -> I'd (/aɪd/)",
+      "tipEn": "Never pronounce the 'l' in 'would', 'could', or 'should'—say 'wud', 'kud', 'shud'. In natural conversation, 'I would' almost always contracts to 'I'd' (/aɪd/) and 'you would' to 'you'd' (/juːd/).",
+      "tipMm": "'would', 'could', 'should' တွေမှာ 'l' က လုံးဝအသံမထွက်ပါဘူး။ စကားပြောမှာ 'I would' ကို 'I'd' (အိုက်ဒ်)၊ 'you would' ကို 'you'd' (ယူးဒ်) လို့ အတိုချုံးပြောလေ့ရှိပါတယ်။",
+      "examples": [
+        {
+          "text": "I'd look closely at the costs.",
+          "mmPhonetic": "အိုက်ဒ် လွတ်ခ် ကလို့စ်လီ အက်တ် သဲ ကော့စ်တ်စ်။",
+          "noteMm": "'I'd' နောက်မှာ V1 လိုက်ရင် 'I would' လို့ အဓိပ္ပာယ်ရပါတယ်။"
+        },
+        {
+          "text": "You'd learn so fast!",
+          "mmPhonetic": "ယူးဒ် လန်း ဆိုး ဖတ်စ်တ်!",
+          "noteMm": "'You'd' ကို တစ်ဆက်တည်း ပေါ့ပေါ့လေးထွက်ပါ။"
+        },
+        {
+          "text": "I wouldn't rush.",
+          "mmPhonetic": "အိုင် ဝုဒန့် ရပ်ရှ်။",
+          "noteMm": "'wouldn't' မှာလည်း 'l' အသံမထွက်ပါဘူး။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What does Zayar worry might happen if he chooses the safe bank job?",
+      "promptMm": "စိတ်ချရတဲ့ ဘဏ်အလုပ်ကို ရွေးလိုက်ရင် ဘာဖြစ်မှာကို ဇေယျာစိုးရိမ်နေသလဲ။",
+      "audioText": "That's what worries me—if I chose the safe bank job, I might regret not trying something bold.",
+      "options": [
+        { "id": "a", "textEn": "The bank might run out of funding." },
+        { "id": "b", "textEn": "He might regret not trying something bold." },
+        { "id": "c", "textEn": "He would have to pay high rent in Singapore." },
+        { "id": "d", "textEn": "He would be too far from his family." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He worries he might regret playing it too safe instead of trying something bold.",
+      "feedbackMm": "မှန်ပါတယ်။ ရဲရဲတင်းတင်း မစမ်းကြည့်မိလို့ နောင်တရမှာကို စိုးရိမ်နေတာပါ။"
+    },
+    {
+      "id": "b1-u4-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Kyi Thar and decide if the statement is True or False.",
+      "promptMm": "ကြည်သာပြောတာကို နားထောင်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "audioText": "True, although if I had the chance to work abroad in my twenties, I would probably take the risk. You'd learn so fast in a startup!",
+      "statementEn": "Kyi Thar thinks taking a risk abroad in your twenties is a bad idea.",
+      "statementMm": "ကြည်သာက အသက်နှစ်ဆယ်ကျော်မှာ နိုင်ငံခြားထွက်စွန့်စားတာ မကောင်းဘူးလို့ ထင်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Kyi Thar says he would probably take the risk because you learn so fast in a startup.",
+      "feedbackMm": "မှားပါတယ်။ Startup မှာ အများကြီးမြန်မြန်သင်ယူနိုင်လို့ စွန့်စားကြည့်မယ်လို့ ပြောသွားတာပါ။"
+    },
+    {
+      "id": "b1-u4-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3 (Typed)",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Listen to Poe Ei's advice and type the two missing words.",
+      "promptMm": "ပိုးအိရဲ့ အကြံဉာဏ်ကို နားထောင်ပြီး လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "If I were in your shoes, I'd ask the startup about their financial stability and see if they could include a relocation allowance.",
+      "mode": "type",
+      "sentenceParts": [
+        "I'd ask the startup about their financial ",
+        " and see if they could include a ",
+        " allowance."
+      ],
+      "correctAnswers": ["stability", "relocation"],
+      "hintMm": "'တည်ငြိမ်မှု' (stability) နဲ့ 'ပြောင်းရွှေ့စရိတ်' (relocation) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp listening! 'financial stability' and 'relocation allowance' are practical real-world job phrases.",
+      "feedbackMm": "အကြားစွမ်းရည် အရမ်းကောင်းပါတယ်။ 'stability' နဲ့ 'relocation' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "If I were in your shoes, I'd...",
+          "mm": "ငါသာ မင်းနေရာမှာဆိုရင် ... လုပ်မယ်။"
+        },
+        {
+          "en": "If I chose..., I might regret...",
+          "mm": "...ကို ရွေးလိုက်ရင် ... နောင်တရနိုင်တယ်။"
+        },
+        {
+          "en": "If they offered..., that would make the decision easier.",
+          "mm": "သူတို့သာ ... ကမ်းလှမ်းမယ်ဆိုရင် ဆုံးဖြတ်ရတာ ပိုလွယ်သွားမှာ။"
+        }
+      ],
+      "closingNoteEn": "Now let's practice giving empathetic advice and answering hypothetical questions out loud!",
+      "closingNoteMm": "အခု အကြံဉာဏ်ပေးတာနဲ့ စိတ်ကူးယဉ်မေးခွန်းတွေကို အသံထွက်ပြောလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "lessonId": "b1-u8-l4",
+  "unitId": "b1-u8",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Incident Note: Tracking the Outage",
+  "titleMm": "အီးမေးလ်ဖတ်ရှုခြင်း — စနစ်ပြတ်တောက်မှု စုံစမ်းစစ်ဆေးချက်",
+  "xpReward": 25,
+  "nextLessonId": "b1-u8-l5",
+  "slides": [
+    {
+      "id": "b1-u8-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Analytical Updates",
+      "titleMm": "ပြဿနာသုံးသပ်ချက် အီးမေးလ်ဖတ်ရှုခြင်း",
+      "scenarioEn": "In workplace incident notes, writers carefully separate confirmed facts from probable causes using modals of deduction. Read an update from the Mandalay fulfillment team.",
+      "scenarioMm": "လုပ်ငန်းခွင် ပြဿနာအစီရင်ခံစာတွေမှာ အတည်ပြုပြီးသားအချက်တွေနဲ့ ဖြစ်နိုင်ခြေရှိတဲ့ အကြောင်းရင်းတွေကို Modals of Deduction နဲ့ ခွဲခြားရေးသားလေ့ရှိပါတယ်။ မန္တလေးပစ္စည်းပို့ဆောင်ရေးအဖွဲ့ရဲ့ အီးမေးလ်ကို ဖတ်ကြည့်ပါ။",
+      "goalEn": "Distinguish certain conclusions, ruled-out causes, and open possibilities in a workplace email.",
+      "goalMm": "လုပ်ငန်းခွင်အီးမေးလ်ထဲက သေချာတဲ့ကောက်ချက်၊ ပယ်ချထားတဲ့အကြောင်းရင်းနဲ့ ဖြစ်နိုင်ခြေတွေကို တိတိကျကျ ခွဲခြားဖတ်ရှုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u8-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Subject: Update on Morning Checkout Outage",
+      "titleMm": "ခေါင်းစဉ် — မနက်ပိုင်း Checkout စနစ်ပြတ်တောက်မှု အကြောင်းကြားချက်",
+      "format": "email",
+      "senderOrAuthor": "Ko Lin Htet — Operations Lead, Mandalay Hub",
+      "paragraphs": [
+        "Hi Team, here is a quick summary of this morning's 25-minute checkout outage. At first, we worried it might be a regional power issue, but our backup system stayed at 100%, so it can't have been a power failure.",
+        "After reviewing the server evidence, we found that a corrupted plugin update went live at 9:05 a.m. The timing matches the first customer complaint at 9:06 a.m., so that update must have triggered the outage.",
+        "Our payment records are completely safe—no customer orders were lost. However, a few mobile users might have seen a blank confirmation screen before we rolled back to the previous version. Please verify any pending orders from 9:05 to 9:30 a.m. so we can confirm the root cause is fully resolved."
+      ],
+      "glossary": [
+        {
+          "word": "outage",
+          "partOfSpeech": "noun",
+          "mm": "စနစ် သို့မဟုတ် မီး ပြတ်တောက်မှု",
+          "phonetic": "/ˈaʊ.tɪdʒ/"
+        },
+        {
+          "word": "backup",
+          "partOfSpeech": "noun",
+          "mm": "အရန်စနစ် / အရန်မိတ္တူ",
+          "phonetic": "/ˈbæk.ʌp/"
+        },
+        {
+          "word": "evidence",
+          "partOfSpeech": "noun",
+          "mm": "အထောက်အထား",
+          "phonetic": "/ˈev.ɪ.dəns/"
+        },
+        {
+          "word": "corrupted",
+          "partOfSpeech": "adjective",
+          "mm": "ဖိုင်ပျက်စီးနေသော",
+          "phonetic": "/kəˈrʌp.tɪd/"
+        },
+        {
+          "word": "verify",
+          "partOfSpeech": "verb",
+          "mm": "တိုက်ဆိုင်စစ်ဆေး အတည်ပြုသည်",
+          "phonetic": "/ˈver.ɪ.faɪ/"
+        },
+        {
+          "word": "root cause",
+          "partOfSpeech": "noun",
+          "mm": "အဓိကအခြေခံ အကြောင်းရင်း",
+          "phonetic": "/ˌruːt ˈkɔːz/"
+        }
+      ]
+    },
+    {
+      "id": "b1-u8-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check: Ruled-Out Cause",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — ပယ်ချလိုက်သော အကြောင်းရင်း",
+      "promptEn": "Why did Ko Lin Htet rule out a power failure?",
+      "promptMm": "မီးပျက်တာကြောင့် မဖြစ်နိုင်ဘူးလို့ ကိုလင်းထက် ဘာကြောင့် ပယ်ချခဲ့သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "The office was closed until 10:00 a.m." },
+        { "id": "b", "textEn": "The backup system stayed at 100%." },
+        { "id": "c", "textEn": "Customers only ordered on desktop computers." },
+        { "id": "d", "textEn": "The plugin update was canceled before 9:00 a.m." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Because the backup stayed at 100%, 'it can't have been a power failure.'",
+      "feedbackMm": "မှန်ပါတယ်။ အရန်မီးစနစ်က ၁၀၀% အပြည့်ရှိနေတာမို့ မီးပျက်တာ မဖြစ်နိုင်ဘူးလို့ ပယ်ချခဲ့တာပါ။"
+    },
+    {
+      "id": "b1-u8-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Customer Orders",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ဖောက်သည်အော်ဒါများ",
+      "promptEn": "Check the excerpt and decide if the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "excerptEn": "Our payment records are completely safe—no customer orders were lost. However, a few mobile users might have seen a blank confirmation screen before we rolled back to the previous version.",
+      "statementEn": "Several customer orders were permanently deleted during the outage.",
+      "statementMm": "စနစ်ပြတ်တောက်နေချိန်အတွင်း ဖောက်သည်အော်ဒါအချို့ အပြီးတိုင် ပျောက်ဆုံးသွားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Payment records are safe and 'no customer orders were lost.'",
+      "feedbackMm": "မှားပါတယ်။ ငွေပေးချေမှုမှတ်တမ်းတွေ လုံးဝလုံခြုံပြီး ဖောက်သည်အော်ဒါ တစ်ခုမှ မပျောက်ဆုံးခဲ့ပါဘူး။"
+    },
+    {
+      "id": "b1-u8-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check: Certainty Level",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — သေချာမှုအဆင့်",
+      "promptEn": "Which event does the email treat as a strong logical conclusion (~95% sure)?",
+      "promptMm": "အီးမေးလ်ထဲမှာ ဘယ်အချက်ကို အလွန်သေချာတဲ့ ကောက်ချက် (~၉၅%) အဖြစ် ဖော်ပြထားသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Every mobile user saw a blank screen." },
+        { "id": "b", "textEn": "The corrupted plugin update triggered the outage." },
+        { "id": "c", "textEn": "A regional power cut hit Mandalay at 9:05 a.m." },
+        { "id": "d", "textEn": "Orders after 9:30 a.m. were also affected." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'that update must have triggered the outage' expresses high certainty backed by matching timestamps.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ အချိန်ကိုက်ညီမှုအရ 'that update must have triggered the outage' လို့ သေချာစွာ ကောက်ချက်ချထားပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Recall the Modal Phrase",
+      "titleMm": "Modal စကားစု ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Type the two words (modal + have) used in the email to express a possibility for mobile users.",
+      "promptMm": "မိုဘိုင်းအသုံးပြုသူတွေ ကြုံတွေ့နိုင်ခြေကို ဖော်ပြရာမှာ အီးမေးလ်ထဲသုံးထားတဲ့ စကားလုံးနှစ်လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "A few mobile users ",
+        " seen a blank confirmation screen."
+      ],
+      "correctAnswers": ["might have"],
+      "hintMm": "ဖြစ်နိုင်ခြေ (~၅၀%) ကို ပြတဲ့ အတိတ် Modal စကားစုပါ။",
+      "feedbackEn": "Correct! 'might have seen' signals a realistic possibility without overstating it as a guaranteed fact.",
+      "feedbackMm": "မှန်ပါတယ်။ 'might have seen' က ဖြစ်နိုင်ခြေရှိကြောင်း တိတိကျကျ ချိန်ညှိဖော်ပြထားတာပါ။"
+    },
+    {
+      "id": "b1-u8-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "In incident notes, 'must have' = evidence-backed conclusion; 'might have' = possible impact; 'can't have' = ruled out.",
+          "mm": "အစီရင်ခံစာတွေမှာ 'must have' = အထောက်အထားခိုင်လုံတဲ့ ကောက်ချက်၊ 'might have' = ဖြစ်နိုင်ခြေ၊ 'can't have' = ပယ်ချထားတဲ့အချက်။"
+        },
+        {
+          "en": "Never confuse a 'might have' possibility with a confirmed fact when summarizing.",
+          "mm": "'might have' နဲ့ ရေးထားတဲ့ ဖြစ်နိုင်ခြေကို အတည်ပြုပြီးသား အချက်နဲ့ မရောထွေးပါနဲ့။"
+        },
+        {
+          "en": "Key vocabulary: outage, backup, evidence, corrupted, verify, root cause.",
+          "mm": "အဓိကဝေါဟာရများ — outage, backup, evidence, corrupted, verify, root cause"
+        }
+      ],
+      "closingNoteEn": "Next, you'll write your own clear troubleshooting update in Lesson 5!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ မှာ ကိုယ်တိုင် ပြဿနာသုံးသပ်ချက် အကြောင်းကြားစာတို ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

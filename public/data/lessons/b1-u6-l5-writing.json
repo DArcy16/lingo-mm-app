@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u6-l5",
+  "unitId": "b1-u6",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Reporting Conversations & Updates: Sentence Writing",
+  "titleMm": "စကားပြောများနှင့် အကြောင်းကြားချက်များကို ပြန်လည်ပြောပြခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u6-l6",
+  "slides": [
+    {
+      "id": "b1-u6-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Clean Reported Debriefs",
+      "titleMm": "ရှင်းလင်းတိကျသော တစ်ဆင့်တင်ပြစာများ ရေးသားခြင်း",
+      "scenarioEn": "Watch out for the two biggest B1 reported-speech traps: writing 'said me' instead of 'told me', and forgetting to backshift 'will -> would' or 'can -> could'. Let's practice turning direct notes into a sharp debrief.",
+      "scenarioMm": "'said me' လို့ မှားရေးမိတာနဲ့ 'will -> would', 'can -> could' ကာလပြောင်းဖို့မေ့တာကို ရှောင်ရှားပြီး သပ်ရပ်တဲ့ တစ်ဆင့်တင်ပြစာတစ်စောင် ရေးလေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Build error-free reported statements/requests and write a 4-sentence team debrief.",
+      "goalMm": "အမှားကင်းသော Reported Speech ဝါကျများ တည်ဆောက်ပြီး စာကြောင်း (၄) ကြောင်းပါ debrief စာတစ်စောင် ရေးသားမည်။"
+    },
+    {
+      "id": "b1-u6-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Direct Quote -> Reported Sentence",
+      "titleMm": "တိုက်ရိုက်စကားမှ တစ်ဆင့်ပြန်ပြောဝါကျသို့ ပြောင်းလဲပုံ",
+      "patternTitleEn": "Subject + told + Person + (that) + S + Backshifted Verb",
+      "patternTitleMm": "ကတ္တား + told + လူ + (that) + ကတ္တား + နောက်ဆုတ်ကာလကြိယာ",
+      "burmeseOrderBlocks": [
+        { "label": "Speaker", "textMm": "သူမက", "role": "subject" },
+        { "label": "Listener", "textMm": "ကျွန်တော့်ကို", "role": "object" },
+        { "label": "Reported Content", "textMm": "ဖိုင်ကိုမနက်ဖြန်ပို့နိုင်မယ်လို့", "role": "time" },
+        { "label": "Reporting Verb", "textMm": "ပြောခဲ့တယ်", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Speaker", "textEn": "She", "role": "subject" },
+        { "label": "told + Listener", "textEn": "told me", "role": "verb" },
+        { "label": "that + S + could", "textEn": "that she could send", "role": "other" },
+        { "label": "Object + Time", "textEn": "the file the next day.", "role": "object" }
+      ],
+      "noteMm": "သတိပြုရန် — 'She said me' သို့မဟုတ် 'She told to me' လို့ မရေးပါနဲ့။ 'She told me that she could send...' လို့ ရေးပါ။"
+    },
+    {
+      "id": "b1-u6-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Reporting a Warning",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁) — သတိပေးချက်ကို ပြန်ပြောခြင်း",
+      "promptEn": "Arrange the words to report a manager's warning.",
+      "promptMm": "မန်နေဂျာရဲ့ သတိပေးချက်ကို ပြန်ပြောတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "သူမက ကျွန်တော်တို့ကို စာချုပ်မူကြမ်းကို ပြင်ပသို့မမျှဝေဖို့ သတိပေးခဲ့တယ်။",
+      "scrambledWords": ["share", "She", "not", "warned", "to", "us", "draft", "the", "contract."],
+      "correctOrder": ["She", "warned", "us", "not", "to", "share", "the", "draft", "contract."],
+      "feedbackEn": "Clean structure! 'warned + person + not to + V1'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'warned us not to share' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Choosing 'said' vs. 'told'",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂) — 'said' နှင့် 'told' ရွေးချယ်ခြင်း",
+      "promptEn": "Choose 'said' or 'told' to fit each blank accurately.",
+      "promptMm": "ကွက်လပ်တစ်ခုချင်းစီအတွက် 'said' သို့မဟုတ် 'told' ကို ရွေးပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "The client ",
+        " that they loved our design, and they ",
+        " me to prepare the final invoice."
+      ],
+      "correctAnswers": ["said", "told"],
+      "wordBank": ["said", "told", "explained", "mentioned"],
+      "hintMm": "ပထမကွက်လပ်နောက်မှာ လူမပါဘဲ 'that' တန်းလိုက်လို့ 'said'၊ ဒုတိယကွက်လပ်နောက်မှာ 'me' ပါလို့ 'told' ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! 'said that...' (no person) vs. 'told me to...' (with person).",
+      "feedbackMm": "မှန်ပါတယ်။ 'said' နဲ့ 'told' ခွဲခြားသုံးပုံ လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Reported Question",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃) — ကိုယ်တိုင်ရိုက်ထည့်ပါ",
+      "promptEn": "Report this direct question: \"Can you offer a discount?\" Type the two missing words.",
+      "promptMm": "\"Can you offer a discount?\" ကို ပြန်ပြောဖို့ လိုနေတဲ့ စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "He asked ",
+        " we ",
+        " offer a small discount."
+      ],
+      "correctAnswers": ["if", "could"],
+      "hintMm": "Yes/No မေးခွန်းအတွက် 'if' နဲ့ 'can' ကို နောက်ဆုတ်တဲ့ 'could' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent! 'asked if we could offer...' is crisp B1 reported speech.",
+      "feedbackMm": "တော်လိုက်တာ။ 'if' နဲ့ 'could' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Write a Short Call Debrief",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — ဖုန်းခေါ်ဆိုမှု အကျဉ်းချုပ်တင်ပြစာ",
+      "promptEn": "Imagine you just finished a call with a client or teacher. Write a 4-sentence debrief message to your team/classmate. Include: (1) 'told me that...' with a backshifted verb, (2) a specific reporting verb ('promised', 'mentioned', or 'warned'), (3) a reported request ('asked us to...' or 'reminded me to...'), and (4) a clear next step.",
+      "promptMm": "Client သို့မဟုတ် ဆရာတစ်ဦးနဲ့ ဖုန်းပြောပြီးခါစလို့ စိတ်ကူးပြီး အဖွဲ့သား/အတန်းဖော်ဆီ စာကြောင်း (၄) ကြောင်းပါ အကျဉ်းချုပ်စာရေးပါ။ (၁) 'told me that...' + backshifted verb၊ (၂) reporting verb ('promised', 'mentioned', 'warned' တစ်ခုခု)၊ (၃) 'asked us to...' သို့ 'reminded me to...'၊ (၄) နောက်တစ်ဆင့်လုပ်ဆောင်ချက် ထည့်ရေးပါ။",
+      "minWords": 30,
+      "placeholderEn": "Hi team, I just spoke with... They told me that... They also promised... Finally, they asked us to...",
+      "requiredKeywords": ["told me", "asked"],
+      "selfCheckItems": [
+        {
+          "en": "I used 'told me' (NOT 'said me') and backshifted past verbs accurately.",
+          "mm": "'told me' ('said me' မဟုတ်) နှင့် ကာလနောက်ဆုတ်ပြောင်းလဲမှုကို မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "I used at least one strong reporting verb ('promised', 'mentioned', 'warned', or 'reminded').",
+          "mm": "'promised', 'mentioned', 'warned' သို့မဟုတ် 'reminded' အနည်းဆုံးတစ်ခု သုံးထားသည်။"
+        },
+        {
+          "en": "I reported a request or instruction using '(not) to + V1'.",
+          "mm": "တောင်းဆိုချက်/ညွှန်ကြားချက်ကို '(not) to + V1' ဖြင့် မှန်ကန်စွာ ရေးထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Hi team, I just finished a quick call with our Mandalay distributor. He told me that our latest shipment had arrived safely and that customers were happy with the new packaging. He also mentioned that they would like to double their next order in November. Finally, he asked us to send the updated price list by tomorrow afternoon so his manager can approve it.",
+      "modelAnswerMm": "ဟိုင်း အဖွဲ့သားတို့ရေ — မန္တလေးဖြန့်ဖြူးရေးကိုယ်စားလှယ်နဲ့ ဖုန်းပြောပြီးခါစပါ။ နောက်ဆုံးပို့လိုက်တဲ့ကုန်ပစ္စည်းတွေ ဘေးကင်းစွာရောက်ရှိပြီး ဖောက်သည်တွေက ထုပ်ပိုးမှုအသစ်ကို သဘောကျကြတယ်လို့ သူကပြောပါတယ်။ နိုဝင်ဘာလမှာ နောက်တစ်ကြိမ်အော်ဒါကို နှစ်ဆတိုးမှာချင်တယ်လို့လည်း ထည့်ပြောသွားပါတယ်။ နောက်ဆုံးအနေနဲ့ သူ့မန်နေဂျာ အတည်ပြုနိုင်အောင် မနက်ဖြန်မွန်းလွဲအမီ ဈေးနှုန်းစာရင်းအသစ် ပို့ပေးဖို့ ကျွန်တော်တို့ကို တောင်းဆိုသွားပါတယ်။",
+      "feedbackEn": "Clear, professional debrief! Check your reporting verbs and backshifted tenses against the model.",
+      "feedbackMm": "တစ်ဆင့်တင်ပြစာ အရမ်းရှင်းလင်းသပ်ရပ်ပါတယ်။ နမူနာအဖြေနဲ့ တိုက်စစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u6-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "said (that) + clause | told + person + (that) + clause",
+          "mm": "said နှင့် told အသုံးမှန်"
+        },
+        {
+          "en": "asked + person + if / wh-word + S + V (statement order)",
+          "mm": "Reported questions ရေးသားပုံ"
+        },
+        {
+          "en": "reminded / warned / asked + person + (not) to + V1",
+          "mm": "တောင်းဆိုချက်နှင့် သတိပေးချက်များ ရေးသားပုံ"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 6 Boss Quiz? Score 80%+ to master Reported Speech!",
+      "closingNoteMm": "B1 Unit 6 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက်ရအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "lessonId": "a1-u11-l4",
+  "unitId": "a1-u11",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Health & Feelings: Reading Comprehension",
+  "titleMm": "ကျန်းမာရေးနှင့် ခံစားချက်များ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u11-l5",
+  "slides": [
+    {
+      "id": "a1-u11-l4-s1",
+      "type": "intro",
+      "titleEn": "Get Well Soon!",
+      "titleMm": "မြန်မြန်နေကောင်းပါစေ!",
+      "scenarioEn": "Khin Khin's friend caught a cold in the Yangon rain. Read Khin Khin's caring chat message and tap any highlighted word to see its meaning.",
+      "scenarioMm": "ခင်ခင့်သူငယ်ချင်းက ရန်ကုန်မိုးမိပြီး အအေးမိနေပါတယ်။ ခင်ခင်ပို့ထားတဲ့ ဂရုတစိုက် စာတိုလေးကို ဖတ်ပြီး အရောင်တင်ထားတဲ့ စကားလုံးတွေကို နှိပ်ကြည့်ပါ။",
+      "goalEn": "Read a short caring message and understand everyday health vocabulary.",
+      "goalMm": "ဂရုစိုက်မှုစာတိုလေးကို ဖတ်ပြီး နေ့စဉ်သုံး ကျန်းမာရေးဝေါဟာရတွေကို နားလည်နိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "pharmacy", "mm": "ဆေးဆိုင်", "phonetic": "ဖားမစီ" },
+        { "word": "medicine", "mm": "ဆေးဝါး", "phonetic": "မက်ဒီစင်" },
+        { "word": "ginger tea", "mm": "ချင်းပြုတ်ရည် / ချင်းလက်ဖက်ရည်", "phonetic": "ဂျင်းဂျာ တီး" }
+      ]
+    },
+    {
+      "id": "a1-u11-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Chat Message from Khin Khin",
+      "titleMm": "ခင်ခင့်ဆီမှ စာတို",
+      "format": "chat",
+      "senderOrAuthor": "Khin Khin",
+      "paragraphs": [
+        {
+          "en": "Hi! I heard you caught a cold in the heavy rain yesterday. Are you still feeling tired with a sore throat?",
+          "mm": "ဟိုင်း! မနေ့က မိုးသည်းထဲမိပြီး အအေးမိနေတယ်လို့ ကြားတယ်။ အခုထိ နွမ်းပြီး လည်ချောင်းနာနေတုန်းပဲလား?"
+        },
+        {
+          "en": "I stopped by the pharmacy near my house and bought some throat lozenges and cold medicine for you. I also made warm ginger tea with honey.",
+          "mm": "ငါ့အိမ်နားက ဆေးဆိုင်မှာ ဝင်ပြီး မင်းအတွက် လည်ချောင်းငုံဆေးနဲ့ အအေးမိသက်သာဆေး ဝယ်လာပေးတယ်။ ပျားရည်နဲ့ ချင်းပြုတ်ရည်နွေးနွေးလေးလည်း ကျိုထားပေးသေးတယ်။"
+        },
+        {
+          "en": "Please stay in bed, drink lots of water, and sleep early tonight. If your fever does not go down tomorrow, let's visit a doctor together. Hope you feel better soon!",
+          "mm": "အိပ်ရာထဲမှာပဲ နားနေ၊ ရေများများသောက်ပြီး ဒီညစောစောအိပ်နော်။ မနက်ဖြန် အဖျားမကျသေးရင် ဆရာဝန်ဆီ အတူသွားပြကြမယ်။ မြန်မြန်နေကောင်းပါစေ!"
+        }
+      ],
+      "glossary": [
+        { "word": "sore throat", "partOfSpeech": "noun", "mm": "လည်ချောင်းနာခြင်း", "phonetic": "/ˌsɔː ˈθrəʊt/" },
+        { "word": "pharmacy", "partOfSpeech": "noun", "mm": "ဆေးဆိုင်", "phonetic": "/ˈfɑː.mə.si/" },
+        { "word": "medicine", "partOfSpeech": "noun", "mm": "ဆေးဝါး", "phonetic": "/ˈmed.ɪ.sən/" },
+        { "word": "fever", "partOfSpeech": "noun", "mm": "အဖျား", "phonetic": "/ˈfiː.vər/" },
+        { "word": "rest", "partOfSpeech": "verb / noun", "mm": "အနားယူခြင်း", "phonetic": "/rest/" },
+        { "word": "better", "partOfSpeech": "adjective", "mm": "ပိုသက်သာသော / ပိုကောင်းသော", "phonetic": "/ˈbet.ər/" }
+      ]
+    },
+    {
+      "id": "a1-u11-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What warm drink did Khin Khin make for her friend?",
+      "promptMm": "ခင်ခင်က သူ့သူငယ်ချင်းအတွက် ဘာသောက်စရာနွေးနွေးလေး လုပ်ပေးထားသလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Iced coffee", "textMm": "ကော်ဖီအေး" },
+        { "id": "b", "textEn": "Warm ginger tea with honey", "textMm": "ပျားရည်နဲ့ ချင်းပြုတ်ရည်နွေးနွေး" },
+        { "id": "c", "textEn": "Cold orange juice", "textMm": "လိမ္မော်ရည်အေး" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Khin Khin made warm ginger tea with honey.",
+      "feedbackMm": "မှန်ပါတယ်! ခင်ခင်က ပျားရည်နဲ့ ချင်းပြုတ်ရည်နွေးနွေးလေး (warm ginger tea with honey) လုပ်ပေးထားတာပါ။"
+    },
+    {
+      "id": "a1-u11-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Based on Khin Khin's message, is this statement True or False?",
+      "promptMm": "ခင်ခင့်စာတိုအရ အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Khin Khin bought cold medicine at the pharmacy near her house.",
+      "statementMm": "ခင်ခင်က သူ့အိမ်နားက ဆေးဆိုင်မှာ အအေးမိသက်သာဆေး ဝယ်ပေးခဲ့တယ်။",
+      "excerptEn": "I stopped by the pharmacy near my house and bought some throat lozenges and cold medicine for you.",
+      "correctAnswer": true,
+      "feedbackEn": "True! She stopped by the pharmacy near her house to buy lozenges and cold medicine.",
+      "feedbackMm": "မှန်ပါတယ်! သူမက အိမ်နားက ဆေးဆိုင် (pharmacy) မှာ ဝင်ဝယ်ပေးခဲ့တာပါ။"
+    },
+    {
+      "id": "a1-u11-l4-s5",
+      "type": "match_pairs",
+      "titleEn": "Health Vocabulary Match",
+      "titleMm": "ကျန်းမာရေး ဝေါဟာရ တွဲစပ်ပါ",
+      "promptEn": "Match each word from the message to its Myanmar meaning.",
+      "promptMm": "စာတိုထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "pharmacy", "rightText": "ဆေးဆိုင်", "audioText": "pharmacy" },
+        { "id": "p2", "leftText": "medicine", "rightText": "ဆေးဝါး", "audioText": "medicine" },
+        { "id": "p3", "leftText": "sore throat", "rightText": "လည်ချောင်းနာခြင်း", "audioText": "sore throat" },
+        { "id": "p4", "leftText": "better", "rightText": "ပိုသက်သာသော", "audioText": "better" }
+      ],
+      "feedbackEn": "Great job! These are super useful health words to know.",
+      "feedbackMm": "တော်လိုက်တာ! ဒီကျန်းမာရေးဝေါဟာရ ၄ လုံးစလုံး အရမ်းအသုံးဝင်ပါတယ်။",
+      "srsSeed": {
+        "term": "pharmacy",
+        "meaningMm": "ဆေးဆိုင်",
+        "exampleEn": "I bought some medicine at the pharmacy."
+      }
+    },
+    {
+      "id": "a1-u11-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Summary",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank based on Khin Khin's message.",
+      "promptMm": "ခင်ခင့်စာတိုအရ ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["If the fever does not go down tomorrow, they will visit a ", "."],
+      "correctAnswers": ["doctor"],
+      "wordBank": ["doctor", "teacher", "park"],
+      "hintMm": "အဖျားမကျသေးရင် ဘယ်သူ့ဆီသွားပြကြမလဲ?",
+      "feedbackEn": "Correct! Khin Khin wrote: 'let's visit a doctor together.'",
+      "feedbackMm": "မှန်ပါတယ်! အဖျားမကျသေးရင် ဆရာဝန် (doctor) ဆီ အတူသွားပြကြမယ်လို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "pharmacy / cold medicine", "mm": "ဆေးဆိုင် / အအေးမိသက်သာဆေး" },
+        { "en": "drink lots of water", "mm": "ရေများများသောက်ပါ" },
+        { "en": "visit a doctor", "mm": "ဆရာဝန်ဆီ သွားပြသည်" },
+        { "en": "Hope you feel better soon!", "mm": "မြန်မြန်နေကောင်းပါစေ!" }
+      ],
+      "closingNoteEn": "Well read! Next, practice writing clean sentences about feelings and health.",
+      "closingNoteMm": "ဖတ်ရှုနားလည်မှု ကောင်းမွန်ပါတယ်! နောက်သင်ခန်းစာမှာ ခံစားချက်နဲ့ ကျန်းမာရေးအကြောင်း ဝါကျရေးကြည့်ကြမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "lessonId": "a1-u5-l3",
+  "unitId": "a1-u5",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Numbers, Prices & Shopping: Speaking & Shadowing",
+  "titleMm": "ကိန်းဂဏန်း၊ ဈေးနှုန်းနှင့် ဈေးဝယ်ခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u5-l4",
+  "slides": [
+    {
+      "id": "a1-u5-l3-s1",
+      "type": "intro",
+      "titleEn": "Shop With Confidence",
+      "titleMm": "ယုံကြည်မှုရှိရှိ ဈေးဝယ်စကားပြောခြင်း",
+      "scenarioEn": "Practice asking prices, requesting sizes, and checking payment options smoothly in real shop conversations.",
+      "scenarioMm": "ဈေးနှုန်းမေးတာ၊ ဆိုက်ဒ်မေးတာနဲ့ ငွေရှင်းနည်းမေးတာတွေကို သဘာဝကျကျ ပြောတတ်အောင် လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Stress the key shopping words and complete two shopkeeper roleplay turns.",
+      "goalMm": "အဓိကစကားလုံးတွေကို အသံဖိပြောပြီး ဆိုင်ရှင်နဲ့ စကားပြောအတို ၂ ခု လေ့ကျင့်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u5-l3-s2",
+      "type": "speaking_model",
+      "targetPhrase": "How much is this shirt?",
+      "syllables": [
+        {
+          "text": "HOW",
+          "stressed": true
+        },
+        {
+          "text": "MUCH",
+          "stressed": true
+        },
+        {
+          "text": "is",
+          "stressed": false
+        },
+        {
+          "text": "this",
+          "stressed": false
+        },
+        {
+          "text": "SHIRT?",
+          "stressed": true
+        }
+      ],
+      "mmPhonetic": "ဟောင်း မတ်ချ် အစ်စ် သစ်စ် ရှပ်တ်?",
+      "meaningMm": "ဒီအင်္ကျီက ဘယ်လောက်လဲ။",
+      "usageTipMm": "HOW MUCH နဲ့ SHIRT ကို ရှင်းရှင်းလင်းလင်း အသံဖိပြောပြီး is this ကို ခပ်မြန်မြန် ချိတ်ပြောပါ။"
+    },
+    {
+      "id": "a1-u5-l3-s3",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 1: Practice asking for a different size politely.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၁) — ဆိုက်ဒ်မေးတဲ့စာကြောင်းကို လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Excuse me, do you have this shirt in size medium?",
+      "mmPhonetic": "အိတ်စ်ကျူးစ် မီ၊ ဒူး ယူ ဟက်ဖ် သစ်စ် ရှပ်တ် အင်န် ဆိုက်ဇ် မီဒီယမ်?",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u5-l3-s4",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 2: Practice saying you'll buy an item and asking how to pay.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ဝယ်မယ်လို့ပြောပြီး ငွေရှင်းနည်းမေးတဲ့စာကြောင်းကို လိုက်ပြောကြည့်ပါ။",
+      "targetText": "I will take it! Can I pay by mobile pay?",
+      "mmPhonetic": "အိုင် ဝေးလ် တိတ်ခ် အစ်တ်! ခန် အိုင် ပေး ဘိုင် မိုဘိုင်း ပေး?",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u5-l3-s5",
+      "type": "speaking_roleplay",
+      "partnerName": "May (Shopkeeper)",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hello! That jacket looks great on you. Would you like to try a different size?",
+      "partnerLineMm": "မင်္ဂလာပါ! အဲဒီဂျာကင်က မင်းနဲ့အရမ်းလိုက်တယ်။ တခြားဆိုက်ဒ် စမ်းဝတ်ကြည့်ဦးမလား။",
+      "userPromptEn": "Yes, please! Do you have this jacket in size large? How much is it?",
+      "userPromptMm": "ဟုတ်ကဲ့ L ဆိုက်ဒ် ရှိလား၊ ဈေးဘယ်လောက်လဲလို့ မေးကြည့်ပါ။",
+      "expectedKeywords": [
+        "size",
+        "large",
+        "how much"
+      ]
+    },
+    {
+      "id": "a1-u5-l3-s6",
+      "type": "speaking_roleplay",
+      "partnerName": "David (Cashier)",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Your total is twenty thousand kyats with the discount. How would you like to pay?",
+      "partnerLineMm": "လျှော့ဈေးနုတ်ပြီး စုစုပေါင်း ၂၀,၀၀၀ ကျပ်ပါခင်ဗျာ။ ဘယ်လိုငွေရှင်းမလဲ။",
+      "userPromptEn": "Can I pay by mobile pay? Could I have a receipt, please?",
+      "userPromptMm": "မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလား၊ ပြေစာလေးပါ ပေးပါဦးလို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "mobile pay",
+        "receipt",
+        "please"
+      ]
+    },
+    {
+      "id": "a1-u5-l3-s7",
+      "type": "mcq",
+      "promptEn": "You want to test if a pair of shoes fits before buying. What do you ask?",
+      "promptMm": "ဖိနပ်မဝယ်ခင် စီးစမ်းကြည့်ချင်ရင် ဘယ်လိုမေးမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Can I try on these shoes?",
+          "textMm": "ဒီဖိနပ်လေး စီးစမ်းကြည့်လို့ ရမလား။"
+        },
+        {
+          "id": "b",
+          "textEn": "Can I eat these shoes?",
+          "textMm": "Can I eat these shoes?"
+        },
+        {
+          "id": "c",
+          "textEn": "How much try shoes?",
+          "textMm": "How much try shoes?"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Natural and polite! 'Can I try on...?' works for shirts, jackets, and shoes.",
+      "feedbackMm": "မှန်ပါတယ်။ အဝတ်အစားရော ဖိနပ်ရော စမ်းဝတ်/စမ်းစီးကြည့်ချင်ရင် 'Can I try on...?' လို့ မေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l3-s8",
+      "type": "word_order",
+      "promptEn": "Build this question to ask the price of a pair of shoes.",
+      "promptMm": "ဖိနပ်ဈေးနှုန်းမေးတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "ဒီဖိနပ်တွေက ဘယ်လောက်လဲ။",
+      "scrambledWords": [
+        "shoes?",
+        "these",
+        "are",
+        "much",
+        "How"
+      ],
+      "correctOrder": [
+        "How",
+        "much",
+        "are",
+        "these",
+        "shoes?"
+      ],
+      "feedbackEn": "Perfect! Use 'are these' for plural items like shoes.",
+      "feedbackMm": "တိကျပါတယ်။ အများကိန်း (shoes) အတွက် 'How much are these shoes?' လို့ မေးရပါတယ်။",
+      "srsSeed": {
+        "term": "How much are these...?",
+        "meaningMm": "ဒါတွေက ဘယ်လောက်လဲ",
+        "exampleEn": "Excuse me, how much are these shoes?"
+      }
+    },
+    {
+      "id": "a1-u5-l3-s9",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence to ask politely about a discount.",
+      "promptMm": "လျှော့ဈေးရှိမရှိ မေးတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Is there a ",
+        " if I buy two shirts?"
+      ],
+      "correctAnswers": [
+        "discount"
+      ],
+      "wordBank": [
+        "discount",
+        "receipt",
+        "room"
+      ],
+      "hintMm": "လျှော့ဈေး ဆိုတဲ့စကားလုံးကို ရွေးပါ။",
+      "feedbackEn": "Right! 'Is there a discount if I buy two?' is polite and effective.",
+      "feedbackMm": "မှန်ပါတယ်။ နှစ်ထည်ဝယ်ရင် လျှော့ဈေး (discount) ရှိလားလို့ ယဉ်ကျေးစွာ မေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l3-s10",
+      "type": "recap",
+      "titleEn": "Shopping Speaking Complete!",
+      "titleMm": "ပြောဆိုမှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "How much is this shirt? / How much are these shoes?",
+          "mm": "ဒီအင်္ကျီ / ဒီဖိနပ်တွေ ဘယ်လောက်လဲ။"
+        },
+        {
+          "en": "Do you have this in size medium?",
+          "mm": "ဒါကို M ဆိုက်ဒ် ရှိလား။"
+        },
+        {
+          "en": "I will take it! Can I pay by mobile pay?",
+          "mm": "ယူမယ်နော်! မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလား။"
+        }
+      ],
+      "closingNoteEn": "Next: read a weekend sale sign at Yangon Style Shop and check the fine print!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ Yangon Style Shop ရဲ့ ပိတ်ရက်လျှော့ဈေးကြော်ငြာကို ဖတ်ရှုလေ့လာပါမယ်။"
+    }
+  ]
+}

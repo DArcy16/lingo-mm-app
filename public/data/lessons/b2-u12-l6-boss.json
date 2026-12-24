@@ -1,0 +1,266 @@
+{
+  "lessonId": "b2-u12-l6",
+  "unitId": "b2-u12",
+  "level": "B2",
+  "skill": "boss_quiz",
+  "titleEn": "B2 Capstone Boss Challenge: Global Leadership & Synthesis",
+  "titleMm": "B2 အနှစ်ချုပ် စိန်ခေါ်မှုစာမေးပွဲ - ကမ္ဘာလုံးဆိုင်ရာ ဦးဆောင်မှုနှင့် သံတမန်ရေးရာ",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u1-l1",
+  "slides": [
+    {
+      "id": "b2-u12-l6-s1",
+      "type": "mcq",
+      "titleEn": "Capstone Q1: Inverted Conditional Precision",
+      "titleMm": "အနှစ်ချုပ် ၁ - Inverted Conditional တိကျမှု",
+      "promptEn": "Which sentence correctly uses an inverted future conditional without 'if'?",
+      "promptMm": "'If' မပါဘဲ အနာဂတ်အရန်အစီအစဉ် Inverted Conditional ကို မှန်ကန်စွာသုံးထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Should any stakeholder objects, we will revise the schedule.",
+          "textMm": "Should any stakeholder objects, we will revise the schedule."
+        },
+        {
+          "id": "b",
+          "textEn": "Should any stakeholder object, we will revise the schedule.",
+          "textMm": "Should any stakeholder object, we will revise the schedule."
+        },
+        {
+          "id": "c",
+          "textEn": "Should objected any stakeholder, we will revise the schedule.",
+          "textMm": "Should objected any stakeholder, we will revise the schedule."
+        },
+        {
+          "id": "d",
+          "textEn": "If should any stakeholder object, we will revise the schedule.",
+          "textMm": "If should any stakeholder object, we will revise the schedule."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Should + Subject + base verb (object)' drops 'if' and never adds '-s'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Should + Subject + V1 (object)' ပုံစံတွင် 'if' ကိုဖြုတ်ပြီး ကြိယာမူရင်းကိုသာ သုံးရသည်။"
+    },
+    {
+      "id": "b2-u12-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Capstone Q2: Past Unreal Inversion",
+      "titleMm": "အနှစ်ချုပ် ၂ - အတိတ်သင်ခန်းစာ ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "promptEn": "Type the missing word to complete the inverted third conditional.",
+      "promptMm": "အတိတ်အခြေအနေ ရှေ့နောက်ပြောင်းဝါကျ ပြည့်စုံစေရန် လိုအပ်သောစကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " the coalition acted unilaterally, it would have lost local legitimacy."
+      ],
+      "correctAnswers": [
+        "Had"
+      ],
+      "hintMm": "'If the coalition had acted...' ကို ရှေ့နောက်ပြောင်းပါ (H...)",
+      "feedbackEn": "Spot on! 'Had + Subject + V3' is a hallmark of polished B2–C1 writing.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b2-u12-l6-s3",
+      "type": "word_order",
+      "titleEn": "Capstone Q3: Formal Subjunctive Call",
+      "titleMm": "အနှစ်ချုပ် ၃ - တရားဝင် Subjunctive တိုက်တွန်းချက်",
+      "promptEn": "Arrange the words to form an authoritative executive directive.",
+      "promptMm": "တရားဝင်အမှုဆောင်အဆင့် တိုက်တွန်းချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကိုယ်စားလှယ်တိုင်း ဘုံတာဝန်ပေးအပ်ချက်ကို လေးစားလိုက်နာရန် အလွန်အရေးကြီးပါသည်။",
+      "scrambledWords": [
+        "respect",
+        "is",
+        "mandate.",
+        "every",
+        "that",
+        "It",
+        "imperative",
+        "shared",
+        "delegate",
+        "the"
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "imperative",
+        "that",
+        "every",
+        "delegate",
+        "respect",
+        "the",
+        "shared",
+        "mandate."
+      ],
+      "feedbackEn": "Flawless! Notice the formal subjunctive 'every delegate respect' (base verb).",
+      "feedbackMm": "အလွန်တိကျမှန်ကန်ပါတယ်။ 'every delegate respect' တွင် ကြိယာမူရင်းသုံးထားသည်ကို သတိပြုပါ။"
+    },
+    {
+      "id": "b2-u12-l6-s4",
+      "type": "true_false",
+      "titleEn": "Capstone Q4: Governance Nuance",
+      "titleMm": "အနှစ်ချုပ် ၄ - ခေါင်းဆောင်မှုဝေါဟာရ နားလည်မှု",
+      "promptEn": "Decide if the following definition is True or False.",
+      "promptMm": "အောက်ပါဝေါဟာရအဓိပ္ပာယ်ဖွင့်ဆိုချက် မှန်/မှား ရွေးပါ။",
+      "statementEn": "A 'unilateral' decision is one made jointly after consulting every partner and reaching broad consensus.",
+      "statementMm": "'unilateral' ဆုံးဖြတ်ချက်ဆိုသည်မှာ မိတ်ဖက်အားလုံးနှင့် တိုင်ပင်ပြီး ဘုံသဘောတူညီချက်ဖြင့် ပူးပေါင်းချမှတ်သော ဆုံးဖြတ်ချက်ဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'Unilateral' means acting alone on one side without consulting or involving other partners.",
+      "feedbackMm": "မှားပါတယ်။ 'unilateral' ဆိုသည်မှာ အခြားမိတ်ဖက်များနှင့် မတိုင်ပင်ဘဲ တစ်ဖက်သတ်ဆုံးဖြတ်လုပ်ဆောင်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u12-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Capstone Q5: Executive Vocabulary Synthesis",
+      "titleMm": "အနှစ်ချုပ် ၅ - အမှုဆောင်ဝေါဟာရများ တွဲစပ်ခြင်း",
+      "promptEn": "Match each B2 capstone term with its Myanmar meaning.",
+      "promptMm": "B2 အနှစ်ချုပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "coalition",
+          "rightMm": "ဘုံရည်မှန်းချက်အတွက် ပူးပေါင်းဖွဲ့စည်းထားသော မဟာမိတ်အဖွဲ့"
+        },
+        {
+          "id": "m2",
+          "leftEn": "pragmatic",
+          "rightMm": "လက်တွေ့ကျသော"
+        },
+        {
+          "id": "m3",
+          "leftEn": "resilience",
+          "rightMm": "ကြံ့ကြံ့ခံနိုင်စွမ်း / ပြန်လည်ထူထောင်နိုင်စွမ်း"
+        },
+        {
+          "id": "m4",
+          "leftEn": "stewardship",
+          "rightMm": "ရေရှည်တာဝန်ယူထိန်းသိမ်းစောင့်ရှောက်မှု"
+        }
+      ],
+      "feedbackEn": "All four matched with precision!",
+      "feedbackMm": "လေးခုစလုံး တိကျမှန်ကန်စွာ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u12-l6-s6",
+      "type": "mcq",
+      "titleEn": "Capstone Q6: Summit Listening Check",
+      "titleMm": "အနှစ်ချုပ် ၆ - ထိပ်သီးဆွေးနွေးပွဲ နားထောင်မှုစစ်ဆေးခြင်း",
+      "promptEn": "Listen to the advisor's summary. What is the main reason the new program succeeded?",
+      "promptMm": "အကြံပေး၏ အနှစ်ချုပ်ကို နားထောင်ပါ။ စီမံကိန်းအသစ် အောင်မြင်ရခြင်း၏ အဓိကအကြောင်းရင်းမှာ အဘယ်နည်း။",
+      "audioText": "Much as we appreciated the initial international funding, the program earned genuine legitimacy only after patient mediation brought every rural stakeholder into the planning room.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It had the largest international budget in the region.",
+          "textMm": "ဒေသတွင်း အများဆုံးနိုင်ငံတကာဘတ်ဂျက် ရရှိခဲ့သောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Patient mediation included every rural stakeholder in the planning process.",
+          "textMm": "စိတ်ရှည်စွာ ကြားဝင်ညှိနှိုင်းမှုဖြင့် ကျေးလက်ပါဝင်ပတ်သက်သူအားလုံးကို စီမံကိန်းရေးဆွဲရာတွင် ပါဝင်စေခဲ့သောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The leaders issued strict unilateral orders from headquarters.",
+          "textMm": "ခေါင်းဆောင်များက ဌာနချုပ်မှ တစ်ဖက်သတ်အမိန့်များ ထုတ်ပြန်ခဲ့သောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "The planning phase was skipped to save time.",
+          "textMm": "အချိန်ကုန်သက်သာအောင် စီမံကိန်းရေးဆွဲခြင်းအဆင့်ကို ကျော်သွားခဲ့သောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Genuine legitimacy came from patient mediation and including rural stakeholders in planning.",
+      "feedbackMm": "မှန်ပါတယ်။ စိတ်ရှည်စွာ ကြားဝင်ညှိနှိုင်းပြီး ကျေးလက်ပါဝင်ပတ်သက်သူအားလုံးကို ထည့်သွင်းတိုင်ပင်ခဲ့သောကြောင့် စစ်မှန်သော ယုံကြည်လက်ခံမှု ရရှိခဲ့ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u12-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Capstone Q7: Reaching Agreement",
+      "titleMm": "အနှစ်ချုပ် ၇ - ဘုံသဘောတူညီချက်",
+      "promptEn": "Type the noun meaning 'general shared agreement among a group'.",
+      "promptMm": "'အဖွဲ့အတွင်း ဘုံသဘောတူညီချက်' ဟု အဓိပ္ပာယ်ရသော နာမ်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Through quiet diplomacy, the delegates finally reached a broad ",
+        " on the climate framework."
+      ],
+      "correctAnswers": [
+        "consensus"
+      ],
+      "hintMm": "ဘုံသဘောတူညီချက် (c... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Reach a broad consensus' is a staple phrase in leadership and diplomacy.",
+      "feedbackMm": "မှန်ပါတယ်။ 'reach a broad consensus' သည် ခေါင်းဆောင်မှုနှင့် သံတမန်ရေးရာတွင် အသုံးများသော စကားစုဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u12-l6-s8",
+      "type": "mcq",
+      "titleEn": "Capstone Q8: Cross-Unit B2 Synthesis",
+      "titleMm": "အနှစ်ချုပ် ၈ - B2 သဒ္ဒါပေါင်းစပ်စစ်ဆေးခြင်း",
+      "promptEn": "Which executive statement is grammatically flawless and most appropriate for a formal policy summit?",
+      "promptMm": "တရားဝင်မူဝါဒထိပ်သီးဆွေးနွေးပွဲအတွက် သဒ္ဒါအမှားအယွင်းကင်းပြီး အသင့်တော်ဆုံးဖြစ်သည့် ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Under no circumstances should local stakeholders be excluded from decisions affecting their resilience.",
+          "textMm": "Under no circumstances should local stakeholders be excluded from decisions affecting their resilience."
+        },
+        {
+          "id": "b",
+          "textEn": "Under no circumstances local stakeholders should be excluded from decisions affecting their resilience.",
+          "textMm": "Under no circumstances local stakeholders should be excluded from decisions affecting their resilience."
+        },
+        {
+          "id": "c",
+          "textEn": "Much as we need consensus, but unilateral orders are faster.",
+          "textMm": "Much as we need consensus, but unilateral orders are faster."
+        },
+        {
+          "id": "d",
+          "textEn": "Had we consulted them, we will avoid the bottleneck.",
+          "textMm": "Had we consulted them, we will avoid the bottleneck."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Bravo! Option A nails both negative inversion ('Under no circumstances should…') and passive modal precision.",
+      "feedbackMm": "အလွန်ကောင်းပါတယ်။ A သည် Negative Inversion နှင့် Passive Modal နှစ်မျိုးစလုံးကို အပြစ်အနာအဆာကင်းစွာ သုံးထားသည်။"
+    },
+    {
+      "id": "b2-u12-l6-s9",
+      "type": "word_order",
+      "titleEn": "Capstone Q9: Final B2 Victory Sentence",
+      "titleMm": "အနှစ်ချုပ် ၉ - B2 အောင်မြင်မှု နောက်ဆုံးဝါကျ",
+      "promptEn": "Order the words to complete your final CEFR B2 challenge!",
+      "promptMm": "CEFR B2 အဆင့်၏ နောက်ဆုံးစိန်ခေါ်မှုဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ!",
+      "meaningMm": "မမျှော်လင့်သော အကျပ်အတည်းတစ်ခုခု ပေါ်ပေါက်လာခဲ့သော် ကျွန်ုပ်တို့၏ မဟာမိတ်အဖွဲ့သည် ကြံ့ကြံ့ခံနိုင်စွမ်းဖြင့် တုံ့ပြန်ပါမည်။",
+      "scrambledWords": [
+        "respond",
+        "our",
+        "any",
+        "with",
+        "Should",
+        "will",
+        "crisis",
+        "coalition",
+        "arise,",
+        "resilience."
+      ],
+      "correctOrder": [
+        "Should",
+        "any",
+        "crisis",
+        "arise,",
+        "our",
+        "coalition",
+        "will",
+        "respond",
+        "with",
+        "resilience."
+      ],
+      "feedbackEn": "Congratulations! You've conquered all 12 units of CEFR B2 and are ready to step into C1 Advanced!",
+      "feedbackMm": "ဂုဏ်ယူပါတယ်! CEFR B2 ယူနစ် ၁၂ ခုလုံးကို အောင်မြင်စွာ ပြီးမြောက်သွားပြီး C1 အဆင့်မြင့်သင်ခန်းစာများသို့ တက်လှမ်းရန် အသင့်ဖြစ်ပါပြီ!"
+    }
+  ]
+}

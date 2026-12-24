@@ -1,0 +1,161 @@
+{
+  "lessonId": "b1-u5-l3",
+  "unitId": "b1-u5",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "News, Processes & Passive Voice: Speaking & Shadowing",
+  "titleMm": "သတင်းများ၊ လုပ်ငန်းစဉ်များနှင့် Passive Voice — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u5-l4",
+  "slides": [
+    {
+      "id": "b1-u5-l3-s1",
+      "type": "intro",
+      "titleEn": "Describing Processes & Giving Diplomatic Updates",
+      "titleMm": "လုပ်ငန်းစဉ်ရှင်းပြခြင်းနှင့် သံတမန်ဆန်သော အခြေအနေတင်ပြခြင်း",
+      "scenarioEn": "Passive Voice is also a secret weapon for workplace diplomacy: saying 'The file wasn't uploaded yet' sounds calm and professional, unlike blaming someone directly ('You forgot to upload it!').",
+      "scenarioMm": "Passive Voice က လုပ်ငန်းခွင်မှာ တစ်စုံတစ်ယောက်ကို တိုက်ရိုက်အပြစ်မတင်ဘဲ ('The file wasn't uploaded yet') ယဉ်ကျေးတည်ငြိမ်စွာ တင်ပြရာမှာလည်း အရမ်းအသုံးဝင်ပါတယ်။",
+      "goalEn": "Practice Passive Voice rhythm at 1.0x, shadow 2 sentences, and complete 2 roleplays.",
+      "goalMm": "Passive Voice စည်းချက်အသံထွက်၊ shadowing (၂) ခုနှင့် roleplay (၂) ခု လေ့ကျင့်မည်။"
+    },
+    {
+      "id": "b1-u5-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Passive News Stress Model",
+      "titleMm": "Passive သတင်းဝါကျ အလေးပေးပုံစံ",
+      "targetPhrase": "The NEW bridge will be O-pened next MONTH.",
+      "syllables": [
+        { "text": "The", "stressed": false },
+        { "text": "NEW", "stressed": true },
+        { "text": "bridge", "stressed": false },
+        { "text": "will", "stressed": false },
+        { "text": "be", "stressed": false },
+        { "text": "O-", "stressed": true },
+        { "text": "pened", "stressed": false },
+        { "text": "next", "stressed": false },
+        { "text": "MONTH.", "stressed": true }
+      ],
+      "mmPhonetic": "သဲ နယူး ဘရစ်ဂျ် ဝစ်လ် ဘီ အိုး-ပန့်ဒ် နက်စ်တ် မန့်သ်။",
+      "meaningMm": "တံတားအသစ်ကို နောက်လမှာ ဖွင့်လှစ်သွားပါမယ်။",
+      "usageTipMm": "'will be' ကို ပေါ့ပေါ့လေးဆက်ထွက်ပြီး NEW, O-pened, MONTH ကို အလေးပေးပြောပါ။"
+    },
+    {
+      "id": "b1-u5-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Describing a Process",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — ထုတ်လုပ်မှုလုပ်ငန်းစဉ် ရှင်းပြခြင်း",
+      "promptEn": "Shadow at natural speed (1.0x), pronouncing '-ed' clearly on 'harvested' and 'roasted'.",
+      "promptMm": "ပုံမှန်နှုန်း (1.0x) နဲ့ 'harvested', 'roasted' တို့ရဲ့ /ɪd/ အဆုံးသတ်ကို ရှင်းရှင်းလင်းလင်း လိုက်ပြောပါ။",
+      "targetText": "Our coffee beans are harvested by hand and roasted locally.",
+      "mmPhonetic": "အာဝါ ကော်ဖီ ဘီးန်စ် အာ ဟားဗက်စ်တက်ဒ် ဘိုင် ဟန့်ဒ် အန်ဒ် ရို့စ်တက်ဒ် လိုကယ်လီ။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u5-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Workplace Status Update",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — လုပ်ငန်းခွင် အခြေအနေတင်ပြခြင်း",
+      "promptEn": "Keep 'has already been' smooth and stress 'ap-PROVED' and 'BOARD'.",
+      "promptMm": "'has already been' ကို ချောချောမွေ့မွေ့ဆက်ထွက်ပြီး 'approved' နဲ့ 'board' ကို အလေးပေးပါ။",
+      "targetText": "The final budget has already been approved by the board.",
+      "mmPhonetic": "သဲ ဖိုင်နယ်လ် ဘတ်ဂျက် ဟက်စ် အောလ်ရက်ဒီ ဘင်န် အ-ပရုဗ်ဒ် ဘိုင် သဲ ဘုတ်ဒ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u5-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Explaining a Local Craft",
+      "titleMm": "လက်တွေ့စကားပြော (၁) — ပြည်တွင်းထုတ်ကုန်လုပ်ငန်းစဉ် ရှင်းပြခြင်း",
+      "partnerName": "Sarah",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "This Shan coffee tastes amazing! How is it produced here?",
+      "partnerLineMm": "ဒီရှမ်းကော်ဖီက အရသာအရမ်းကောင်းတာပဲ။ ဒီမှာ ဘယ်လိုထုတ်လုပ်ကြတာလဲ။",
+      "userPromptEn": "The beans are grown in the mountains, harvested by hand, and dried naturally in the sun.",
+      "userPromptMm": "ကော်ဖီစေ့တွေကို တောင်ပေါ်မှာစိုက်ပြီး လက်နဲ့ခူးကာ နေရောင်ခြည်နဲ့ သဘာဝအတိုင်း အခြောက်လှန်းကြတာပါ။",
+      "expectedKeywords": ["grown", "harvested", "dried"]
+    },
+    {
+      "id": "b1-u5-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Diplomatic Project Update",
+      "titleMm": "လက်တွေ့စကားပြော (၂) — ယဉ်ကျေးသော ပရောဂျက်အခြေအနေတင်ပြခြင်း",
+      "partnerName": "Ko Tun",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Hi! Has the client report been sent out yet?",
+      "partnerLineMm": "ဟိုင်း၊ client အစီရင်ခံစာ ပို့ပြီးသွားပြီလား။",
+      "userPromptEn": "Not yet, but the figures have been double-checked and it will be sent before 5 PM.",
+      "userPromptMm": "မပို့ရသေးပါဘူး၊ ဒါပေမဲ့ ကိန်းဂဏန်းတွေ ပြန်စစ်ပြီးသွားပြီမို့ ညနေ ၅ နာရီမတိုင်ခင် ပို့လိုက်ပါမယ်။",
+      "expectedKeywords": ["checked", "will be sent", "5"]
+    },
+    {
+      "id": "b1-u5-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Diplomatic Workplace Phrasing",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၁)",
+      "promptEn": "During a meeting, you notice an invoice has a mistake. Which sentence sounds the most diplomatic and avoids blaming a teammate?",
+      "promptMm": "အစည်းအဝေးမှာ invoice မှားနေတာတွေ့ရင် လုပ်ဖော်ကိုင်ဖက်ကို အပြစ်မတင်ဘဲ အယဉ်ကျေးဆုံးပြောတဲ့ဝါကျက ဘယ်ဟာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "You typed the wrong price on this invoice!" },
+        { "id": "b", "textEn": "It looks like the wrong price was entered on this invoice—let's update it." },
+        { "id": "c", "textEn": "Why did you make such a silly mistake?" },
+        { "id": "d", "textEn": "The wrong price entered itself." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Great diplomacy! Passive Voice ('was entered') keeps the focus on fixing the issue, not blaming a person.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ Passive Voice ('was entered') ကိုသုံးခြင်းဖြင့် လူကိုအပြစ်မတင်ဘဲ ပြဿနာဖြေရှင်းဖို့ အာရုံစိုက်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Passive Tenses to Meaning",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၂) — Passive ကာလနှင့် အဓိပ္ပာယ် တွဲပါ",
+      "promptEn": "Match each passive sentence with the time it describes.",
+      "promptMm": "Passive ဝါကျတစ်ခုချင်းစီကို မှန်ကန်တဲ့အချိန်ကာလနဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "Coffee is exported to Japan.", "rightText": "General fact / routine process (Present)" },
+        { "id": "p2", "leftText": "The bridge was built in 2019.", "rightText": "Completed past event (Past)" },
+        { "id": "p3", "leftText": "The budget has been approved.", "rightText": "Recently completed with present result (Perfect)" },
+        { "id": "p4", "leftText": "The parcels will be delivered tomorrow.", "rightText": "Scheduled future action (Future)" }
+      ],
+      "feedbackEn": "Spot on! Controlling all four passive tenses makes your English sound super crisp.",
+      "feedbackMm": "မှန်ပါတယ်။ Passive ကာလ (၄) မျိုးလုံးကို ခွဲခြားနားလည်သွားပါပြီ။"
+    },
+    {
+      "id": "b1-u5-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Asking a Passive Status Question",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၃)",
+      "promptEn": "Arrange the words to ask if an order has been shipped.",
+      "promptMm": "အော်ဒါပို့ပြီးပြီလားလို့ Passive မေးခွန်း စီပါ။",
+      "meaningMm": "ဖောက်သည်ရဲ့ အော်ဒါကို ပို့ဆောင်ပြီးသွားပြီလား။",
+      "scrambledWords": ["shipped", "the", "Has", "order", "yet?", "client's", "been"],
+      "correctOrder": ["Has", "the", "client's", "order", "been", "shipped", "yet?"],
+      "feedbackEn": "Clean question! 'Has + Subject + been + V3 + yet?'",
+      "feedbackMm": "မှန်ပါတယ်။ 'Has the client's order been shipped yet?' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "The beans are grown, harvested, and roasted locally.",
+          "mm": "ထုတ်လုပ်မှုအဆင့်ဆင့်ကို Present Passive ဖြင့် ရှင်းပြခြင်း"
+        },
+        {
+          "en": "It looks like the wrong figure was entered.",
+          "mm": "တစ်စုံတစ်ယောက်ကို အပြစ်မတင်ဘဲ ယဉ်ကျေးစွာ ထောက်ပြခြင်း"
+        },
+        {
+          "en": "Has the report been sent yet? -> It will be sent by 5 PM.",
+          "mm": "အစီရင်ခံစာ ပို့ပြီးပြီလား -> ညနေ ၅ နာရီအမီ ပို့ပါမယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, read a feature article on how Myanmar specialty coffee travels from mountain farms to global cafes.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ မြန်မာ့အထူးတန်းကော်ဖီ တောင်ပေါ်စိုက်ခင်းကနေ ကမ္ဘာ့ကော်ဖီဆိုင်တွေဆီ ဘယ်လိုရောက်ရှိသလဲဆိုတဲ့ ဆောင်းပါးကို ဖတ်ပါမယ်။"
+    }
+  ]
+}

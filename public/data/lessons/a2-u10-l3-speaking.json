@@ -1,0 +1,154 @@
+{
+  "lessonId": "a2-u10-l3",
+  "unitId": "a2-u10",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Stories & Interrupted Moments: Speaking & Shadowing",
+  "titleMm": "အဖြစ်အပျက်များနှင့် ဇာတ်လမ်းပြန်ပြောပြခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u10-l4",
+  "slides": [
+    {
+      "id": "a2-u10-l3-s1",
+      "type": "intro",
+      "titleEn": "Tell Stories with Rhythm",
+      "titleMm": "အသံစည်းချက်ကျကျ ဇာတ်လမ်းပြန်ပြောပြခြင်း",
+      "scenarioEn": "Good storytellers keep 'was / were' light and punch the surprise words ('SUD-den-ly', 'POURED', 'BLACK-out'). Practice that rhythm so friends lean in when you speak!",
+      "scenarioMm": "ဇာတ်လမ်းပြောကောင်းသူတွေက 'was / were' ကို ခပ်ဖွဖွထွက်ပြီး အံ့ဩစရာစကားလုံးတွေ ('SUD-den-ly', 'POURED', 'BLACK-out') ကို ဖိပြောတတ်ကြပါတယ်။ အဲဒီစည်းချက်ကို လေ့ကျင့်ကြည့်ပါမယ်။",
+      "goalEn": "Master storytelling stress, shadow two vivid sentences, and complete two conversational roleplays.",
+      "goalMm": "ဇာတ်လမ်းပြော အသံအဖိအဖော့ကို လေ့ကျင့်ပြီး အသံတု ၂ ခုနဲ့ roleplay ၂ ခုကို လက်တွေ့ပြောကြည့်ပါမယ်။"
+    },
+    {
+      "id": "a2-u10-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံအဖိအဖော့ ပုံစံ",
+      "targetPhrase": "I was walking home when it suddenly rained.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "was", "stressed": false },
+        { "text": "WALK-", "stressed": true },
+        { "text": "ing", "stressed": false },
+        { "text": "HOME", "stressed": true },
+        { "text": "when", "stressed": false },
+        { "text": "it", "stressed": false },
+        { "text": "SUD-", "stressed": true },
+        { "text": "den-ly", "stressed": false },
+        { "text": "RAINED.", "stressed": true }
+      ],
+      "mmPhonetic": "အိုင် ဝဇ် ဝေါ့-ကင်း ဟုမ်း ဝှန် အစ်တ် ဆဒ်-ဒန်-လီ ရိန်းဒ်",
+      "meaningMm": "အိမ်ပြန်လမ်းလျှောက်နေတုန်း ရုတ်တရက် မိုးရွာချလာတယ်။",
+      "usageTipMm": "'I was' နဲ့ 'when it' ကို ခပ်မြန်မြန်လေးဆက်ပြီး WALK, HOME, SUD, RAINED ကို ဖိပြောပေးပါ။"
+    },
+    {
+      "id": "a2-u10-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Telling a Power-Cut Story",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — မီးပျက်သွားတဲ့အဖြစ်အပျက် ပြောပြခြင်း",
+      "promptEn": "Listen to the dramatic contrast between 'was saving' and 'went out', then repeat.",
+      "promptMm": "'was saving' နဲ့ 'went out' ကြားက အသံအတက်အကျကို နားထောင်ပြီး လိုက်ပြောပါ။",
+      "targetText": "I was saving my presentation when the power suddenly went out.",
+      "mmPhonetic": "အိုင် ဝဇ် ဆေး-ဗင်း မိုင် ပရီ-ဇန်-တေး-ရှင် ဝှန် သ ပါ-ဝါ ဆဒ်-ဒန်-လီ ဝင့်တ် အောက်တ်",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u10-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Reacting with Relief",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — စိတ်သက်သာရာရကြောင်း ပြောခြင်း",
+      "promptEn": "Practice starting with 'While' and finishing with warm relief.",
+      "promptMm": "'While' နဲ့စပြီး စိတ်သက်သာရာရတဲ့အသံလေးနဲ့ လိုက်ပြောကြည့်ပါ။",
+      "targetText": "While I was looking for my phone, a friend called it—what a relief!",
+      "mmPhonetic": "ဝှိုင်းလ် အိုင် ဝဇ် လွတ်-ကင်း ဖော် မိုင် ဖုန်း၊ အ ဖရန့်ဒ် ကောလ်ဒ် အစ်တ် — ဝှတ် အ ရီ-လိဖ်",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u10-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Chatting About Last Night's Storm",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — မနေ့ညက မိုးသက်လေပြင်းအကြောင်း",
+      "partnerName": "May Myat",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hey! What were you doing when the heavy rain started last night?",
+      "partnerLineMm": "ဟေး! မနေ့ညက မိုးအရမ်းသည်းချလာတုန်းက မင်းဘာလုပ်နေတာလဲ။",
+      "userPromptEn": "I was walking home from the market when it suddenly started to pour!",
+      "userPromptMm": "ဈေးကနေ အိမ်ပြန်လမ်းလျှောက်နေတုန်း ရုတ်တရက် မိုးသည်းချလာတာ!",
+      "expectedKeywords": ["was walking", "when", "pour"]
+    },
+    {
+      "id": "a2-u10-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Explaining Why You Missed a Call",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — ဖုန်းမကိုင်မိတဲ့အကြောင်း ရှင်းပြခြင်း",
+      "partnerName": "Ko Ye",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "I called you around 7 PM yesterday, but there was no answer. Everything okay?",
+      "partnerLineMm": "မနေ့ည ၇ နာရီလောက်က ဖုန်းဆက်တာ မကိုင်လို့။ အဆင်ပြေရဲ့လား။",
+      "userPromptEn": "Sorry! I was cooking dinner when you called, and my phone was in the other room.",
+      "userPromptMm": "ဆောရီးနော်! နင်ဖုန်းဆက်တုန်း ငါညစာချက်နေတာ၊ ဖုန်းက တခြားအခန်းထဲမှာ ကျန်နေလို့။",
+      "expectedKeywords": ["was cooking", "when", "called"]
+    },
+    {
+      "id": "a2-u10-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Explaining a Missed Call",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၁ — ဖုန်းမကိုင်မိကြောင်း ရှင်းပြခြင်း",
+      "promptEn": "Your friend says 'I called you at 6 PM!' Choose the most natural reply.",
+      "promptMm": "'ညနေ ၆ နာရီက ဖုန်းဆက်သေးတယ်' လို့ ပြောတဲ့အခါ အသဘာဝအကျဆုံး ပြန်ဖြေချက်ကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "Sorry, I was driving when you called.", "textMm": "ဆောရီး၊ မင်းဖုန်းဆက်တုန်း ငါကားမောင်းနေလို့ပါ။" },
+        { "id": "b", "textEn": "Sorry, I drove when you were calling.", "textMm": "အဓိပ္ပာယ်မသဘာဝကျ" },
+        { "id": "c", "textEn": "Sorry, I were driving when you called.", "textMm": "I + were မှား" },
+        { "id": "d", "textEn": "Sorry, I was drive when you called.", "textMm": "was + drive မှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'I was driving when you called' is the exact everyday phrasing native speakers use.",
+      "feedbackMm": "မှန်ပါတယ်! 'I was driving when you called' က နေ့စဉ်စကားပြောမှာ အသုံးအများဆုံးပုံစံပါ။"
+    },
+    {
+      "id": "a2-u10-l3-s8",
+      "type": "word_order",
+      "titleEn": "Speaking Check 2: Using 'While'",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၂ — 'While' ဝါကျ စီပါ",
+      "promptEn": "Put the words in order to start a story with 'While'.",
+      "promptMm": "'While' နဲ့စတဲ့ ဇာတ်လမ်းဝါကျကို မှန်အောင်စီပါ။",
+      "meaningMm": "ကျွန်တော် ငွေရှင်းနေတုန်း ပိုက်ဆံအိတ်မေ့ခဲ့မှန်း သတိရလိုက်တယ်။",
+      "scrambledWords": ["was", "my", "While", "paying,", "I", "forgot", "I", "wallet."],
+      "correctOrder": ["While", "I", "was", "paying,", "I", "forgot", "my", "wallet."],
+      "feedbackEn": "Clean structure: While + Past Continuous ('I was paying'), + Past Simple.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! While I was paying, I forgot my wallet."
+    },
+    {
+      "id": "a2-u10-l3-s9",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 3: Match Background to Interruption",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၃ — ဖြစ်နေဆဲနှင့် ကြားဖြတ်ဖြစ်ရပ် တွဲပါ",
+      "promptEn": "Match each ongoing past action with the sudden event that interrupted it.",
+      "promptMm": "ဖြစ်နေဆဲလုပ်ရပ်တစ်ခုချင်းစီကို ကိုက်ညီတဲ့ ရုတ်တရက်ဖြစ်ရပ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "I was baking a cake", "rightText": "when the power suddenly went out." },
+        { "id": "p2", "leftText": "He was riding his bike", "rightText": "when it started to pour." },
+        { "id": "p3", "leftText": "We were having a meeting", "rightText": "when a loud phone call interrupted us." },
+        { "id": "p4", "leftText": "She was looking for her keys", "rightText": "when she found them in her pocket." }
+      ],
+      "feedbackEn": "4/4! You can now tell smooth, engaging stories about everyday surprises.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! နေ့စဉ်အံ့ဩစရာအဖြစ်အပျက်တွေကို ချောချောမွေ့မွေ့ ပြန်ပြောပြတတ်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u10-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "I was WALK-ing HOME when it SUD-den-ly RAINED.", "mm": "was/were ကို ဖွဖွထွက်ပြီး အဓိကကြိယာကို ဖိပြောပါ။" },
+        { "en": "Sorry, I was driving when you called.", "mm": "ဆောရီး၊ မင်းဖုန်းဆက်တုန်း ကားမောင်းနေလို့ပါ။" },
+        { "en": "While I was looking for my phone...", "mm": "ဖုန်းရှာနေတုန်း..." },
+        { "en": "What a relief!", "mm": "စိတ်သက်သာရာရလိုက်တာ!" }
+      ],
+      "closingNoteEn": "Great speaking! Next in Lesson 4, read a short story about an unforgettable evening at a night market.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! သင်ခန်းစာ ၄ မှာ ညဈေးမှာကြုံခဲ့ရတဲ့ မမေ့နိုင်စရာ မိုးသည်းတဲ့ညအကြောင်း ဇာတ်လမ်းတိုကို ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

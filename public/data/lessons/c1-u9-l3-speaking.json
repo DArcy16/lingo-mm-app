@@ -1,0 +1,211 @@
+{
+  "lessonId": "c1-u9-l3",
+  "unitId": "c1-u9",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Upholding Due Process in Public Hearings",
+  "titleMm": "အများပြည်သူကြားနာပွဲများတွင် ဥပဒေလုပ်ထုံးလုပ်နည်းကို ထိန်းသိမ်းပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u9-l4",
+  "slides": [
+    {
+      "id": "c1-u9-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking with Institutional Authority",
+      "titleMm": "အဖွဲ့အစည်းဆိုင်ရာ ခံ့ညားမှုဖြင့် ပြောဆိုတင်ပြခြင်း",
+      "scenarioEn": "You are serving on an administrative oversight board responding to municipal officials and legal counsel.",
+      "scenarioMm": "သင်သည် မြို့တော်တာဝန်ရှိသူများနှင့် ဥပဒေအကြံပေးများ၏ မေးခွန်းများကို တုံ့ပြန်နေသည့် အုပ်ချုပ်ရေးကြီးကြပ်မှုဘုတ်အဖွဲ့တွင် ပါဝင်ဆောင်ရွက်နေပါသည်။",
+      "goalEn": "Cite statutory mandates calmly, uphold due process under time pressure, and explain arbitration trade-offs clearly.",
+      "goalMm": "ဥပဒေလုပ်ပိုင်ခွင့်များကို တည်ငြိမ်စွာကိုးကားပြီး အချိန်ဖိအားအောက်တွင် ဥပဒေလုပ်ထုံးလုပ်နည်းကို ထိန်းသိမ်းကာ ကြားဝင်ဖျန်ဖြေမှု အကျိုးအပြစ်များကို ရှင်းလင်းစွာ ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u9-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Executive Model: Citing Statutory Authority",
+      "titleMm": "စံပြအသုံးအနှုန်း - ပြဋ္ဌာန်းဥပဒေကို ကိုးကားတင်ပြခြင်း",
+      "targetPhrase": "Pursuant to the procurement statute, not only must agencies publish tender criteria, but they must also guarantee timely redress.",
+      "syllables": "Pur-SU-ant to the pro-CURE-ment STAT-ute, not ON-ly must A-gen-cies PUB-lish TEN-der cri-TE-ri-a, but they must AL-so gua-ran-TEE TIME-ly re-DRESS.",
+      "mmPhonetic": "ပါဆူးအန့် တူ သီ ပရိုကျူးမန့် စတက်ချုတ်၊ နော့ အုန်းလီ မတ်စ် အေဂျင်စီစ် ပတ်ဘလစ်ရှ် တင်ဒါ ခရိုင်တီးရီးယား၊ ဘတ် သေး မတ်စ် အောလ်ဆို ဂါရန်တီ တိုင်းမလီ ရီဒရက်စ်။",
+      "meaningMm": "တင်ဒါပြဋ္ဌာန်းဥပဒေနှင့်အညီ ဌာနများသည် တင်ဒါစံနှုန်းများကို ထုတ်ပြန်ရမည့်အပြင် အချိန်မီ တရားဝင်ကုစားဖြေရှင်းမှုကိုပါ အာမခံရမည်။",
+      "usageTipMm": "'statute' အဆုံးတွင် /t/ သံကို ရှင်းရှင်းထွက်ပြီး 'not only must agencies' တွင် ခိုင်မာသော အသံနေအသံထားဖြင့် ပြောပါ။"
+    },
+    {
+      "id": "c1-u9-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Stating a Statutory Mandate",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၁ - ပြဋ္ဌာန်းဥပဒေ သတ်မှတ်ချက်ကို ပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.05x, keeping 'disclose' in the bare infinitive and stressing 'le-GIT-i-ma-cy'.",
+      "promptMm": "'disclose' ကို s မပါဘဲ မူရင်းအတိုင်းထားပြီး 'le-GIT-i-ma-cy' ၏ ဒုတိယအသံကိုဖိကာ 1.05x ဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "The statute stipulates that every agency disclose procurement records to preserve institutional legitimacy.",
+      "mmPhonetic": "သီ စတက်ချုတ် စတစ်ပျူလိတ်စ် သက် အက်ဗရီ အေဂျင်စီ ဒစ်စကလို့စ် ပရိုကျူးမန့် ရက်ကော့ဒ်စ် တူ ပရီဇာ့ဗ် အင်စတီကျူးရှင်းနယ်လ် လီဂျစ်တီမစီ။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u9-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Clarifying Jurisdiction & Arbitration",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၂ - တရားစီရင်ပိုင်ခွင့်နှင့် ကြားဝင်ဖျန်ဖြေမှုကို ရှင်းပြခြင်း",
+      "promptEn": "Shadow clearly, stressing 'ju-ris-DIC-tion' and 'ar-bi-TRA-tion'.",
+      "promptMm": "'ju-ris-DIC-tion' နှင့် 'ar-bi-TRA-tion' တို့၏ တတိယအသံကို ဖိပြီး ရှင်းလင်းစွာ လိုက်ဆိုပါ။",
+      "targetText": "When cross-border jurisdiction is disputed, binding arbitration offers faster redress than prolonged litigation.",
+      "mmPhonetic": "ဝှန်း ခရော့စ်-ဘော်ဒါ ဂျူရစ်စ်ဒစ်ခ်ရှင်း အစ် ဒစ်စပျုတက်၊ ဘိုင်းဒင်း အာဘီထရေးရှင်း အော့ဖာစ် ဖတ်စတာ ရီဒရက်စ် သန်း ပရိုလောင်း လီတီဂေးရှင်း။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u9-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Holding the Line on Emergency Disclosure",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ - အရေးပေါ်အခြေအနေတွင် ပွင့်လင်းမြင်သာမှုကို ထိန်းသိမ်းခြင်း",
+      "partnerName": "U Soe Tint",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "We have floodwaters rising right now. Surely an emergency mandate lets us skip public subcontractor disclosure?",
+      "partnerLineMm": "အခုချိန်မှာ ရေကြီးနေပြီလေ။ အရေးပေါ်လုပ်ပိုင်ခွင့်အရ တစ်ဆင့်ခံကန်ထရိုက်တာစာရင်း ထုတ်ပြန်တာကို ကျော်လွှားခွင့် ရှိသင့်တာမဟုတ်ဘူးလား။",
+      "userPromptEn": "Acknowledge the flood urgency, then cite the statute ('pursuant to' / 'stipulates that') to insist emergency speed cannot erase due process or institutional legitimacy.",
+      "userPromptMm": "ရေကြီးမှုအရေးကြီးကြောင်း အသိအမှတ်ပြုပြီး ဥပဒေကိုကိုးကား၍ ('pursuant to' / 'stipulates that') အရေးပေါ်အခြေအနေက ဥပဒေလုပ်ထုံးလုပ်နည်းနှင့် တရားဝင်ယုံကြည်မှု ('legitimacy') ကို မပယ်ဖျက်နိုင်ကြောင်း ပြောဆိုပါ။",
+      "expectedKeywords": [
+        "pursuant",
+        "statute",
+        "stipulates",
+        "legitimacy",
+        "disclose"
+      ]
+    },
+    {
+      "id": "c1-u9-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Recommending Arbitration Over Litigation",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ - တရားစွဲဆိုမှုထက် ကြားဝင်ဖျန်ဖြေမှုကို အကြံပြုခြင်း",
+      "partnerName": "Daw Kyi Kyi",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our foreign engineering partner is challenging our local court's jurisdiction. Should we fight them in court for years?",
+      "partnerLineMm": "ကျွန်မတို့ရဲ့ နိုင်ငံခြားအင်ဂျင်နီယာမိတ်ဖက်က ပြည်တွင်းတရားရုံးရဲ့ စီရင်ပိုင်ခွင့်ကို ကန့်ကွက်နေတယ်။ တရားရုံးမှာ နှစ်ပေါင်းများစွာ အမှုရင်ဆိုင်သင့်သလား။",
+      "userPromptEn": "Use 'Not only does…' inversion to recommend binding arbitration, noting it resolves jurisdiction deadlocks faster and preserves timely redress.",
+      "userPromptMm": "'Not only does…' ပြောင်းပြန်ဝါကျသုံး၍ ကြားဝင်ဖျန်ဖြေမှု ('arbitration') သည် စီရင်ပိုင်ခွင့် ('jurisdiction') အကျပ်အတည်းကို ပိုမြန်စွာဖြေရှင်းပေးရုံသာမက အချိန်မီကုစားမှု ('redress') ကိုပါ ပေးစွမ်းနိုင်ကြောင်း အကြံပြုပါ။",
+      "expectedKeywords": [
+        "not only",
+        "arbitration",
+        "jurisdiction",
+        "redress",
+        "faster"
+      ]
+    },
+    {
+      "id": "c1-u9-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Impartial Institutional Tone",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၁ - ဘက်မလိုက်သော အဖွဲ့အစည်းဆိုင်ရာ လေသံ",
+      "promptEn": "Which response best reflects an impartial C1 ombudsman addressing a contested municipal award?",
+      "promptMm": "အငြင်းပွားဖွယ် မြို့တော်တင်ဒါတစ်ခုကို ကိုင်တွယ်နေသည့် ဘက်မလိုက်သော C1 ပြည်သူ့တိုင်ကြားစာစိစစ်ရေးမှူးအတွက် အသင့်တော်ဆုံး တုံ့ပြန်ချက်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Everyone knows the city office is hiding something shady.",
+          "textMm": "မြို့တော်ရုံးက မသမာတာတစ်ခုခု ဖုံးကွယ်ထားမှန်း လူတိုင်းသိတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Pursuant to Section Nine, we must audit the disclosure record impartially before determining whether redress is warranted.",
+          "textMm": "ပုဒ်မ ၉ နှင့်အညီ နစ်နာမှုကုစားဖြေရှင်းရန် လိုအပ်ခြင်းရှိမရှိ မဆုံးဖြတ်မီ ထုတ်ပြန်ချက်မှတ်တမ်းကို ဘက်မလိုက်ဘဲ စစ်ဆေးရမည်ဖြစ်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Just ignore the rules whenever there is heavy rain.",
+          "textMm": "မိုးသည်းတိုင်း စည်းမျဉ်းတွေကို လျစ်လျူရှုလိုက်ပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "I personally like the winning contractor, so case closed.",
+          "textMm": "အနိုင်ရကန်ထရိုက်တာကို ကျွန်တော် ကိုယ်တိုင်သဘောကျလို့ အမှုပိတ်လိုက်ပြီ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Grounding the review in statutory procedure maintains impartiality and institutional legitimacy.",
+      "feedbackMm": "အလွန်မှန်ကန်ပါသည်။ ပြဋ္ဌာန်းဥပဒေလုပ်ထုံးလုပ်နည်းအပေါ် အခြေခံစစ်ဆေးခြင်းဖြင့် ဘက်မလိုက်မှုနှင့် အဖွဲ့အစည်း၏ ယုံကြည်ကိုးစားခံရမှုကို ထိန်းသိမ်းနိုင်သည်။"
+    },
+    {
+      "id": "c1-u9-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Legal & Governance Phrases",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၂ - ဥပဒေနှင့် အုပ်ချုပ်ရေး စကားစုများ တွဲပါ",
+      "promptEn": "Match each C1 governance phrase with its accurate Myanmar meaning.",
+      "promptMm": "C1 အုပ်ချုပ်ရေးစကားစုတစ်ခုချင်းစီကို မှန်ကန်သော မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "statutory mandate",
+          "rightMm": "ဥပဒေအရ ပေးအပ်ထားသော တရားဝင်လုပ်ပိုင်ခွင့်"
+        },
+        {
+          "id": "p2",
+          "leftEn": "binding arbitration",
+          "rightMm": "အတည်ဖြစ်သော ကြားဝင်ဖျန်ဖြေဆုံးဖြတ်ခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "timely redress",
+          "rightMm": "အချိန်မီ တရားဝင်ကုစားဖြေရှင်းပေးမှု"
+        },
+        {
+          "id": "p4",
+          "leftEn": "institutional legitimacy",
+          "rightMm": "အဖွဲ့အစည်း၏ တရားဝင်မှုနှင့် ပြည်သူ့ယုံကြည်မှု"
+        }
+      ],
+      "feedbackEn": "All four legal collocations matched accurately!",
+      "feedbackMm": "ဥပဒေတွဲဖက်အသုံးအနှုန်း ၄ တွဲလုံး မှန်ကန်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u9-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Frame a Statutory Mandate",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၃ - ပြဋ္ဌာန်းဥပဒေ သတ်မှတ်ချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a formal C1 legal statement.",
+      "promptMm": "စကားစုများကို တရားဝင် C1 ဥပဒေဝါကျတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "အုပ်ချုပ်ရေးဥပဒေတွင် တင်ဒါတင်သွင်းသူတိုင်း လက်မှတ်မထိုးမီ တစ်ဆင့်ခံကန်ထရိုက်တာများကို ထုတ်ဖော်ပြသရမည်ဟု ပြဋ္ဌာန်းထားသည်။",
+      "scrambledWords": [
+        "disclose subcontractors",
+        "The statute",
+        "prior to signing.",
+        "stipulates that",
+        "every bidder"
+      ],
+      "correctOrder": [
+        "The statute",
+        "stipulates that",
+        "every bidder",
+        "disclose subcontractors",
+        "prior to signing."
+      ],
+      "feedbackEn": "Authoritative and exact—notice the subjunctive 'disclose' after 'every bidder'.",
+      "feedbackMm": "ခံ့ညားပြီး တိကျပါသည်—'every bidder' နောက်တွင် subjunctive 'disclose' ကို မှန်ကန်စွာ သုံးထားသည်။"
+    },
+    {
+      "id": "c1-u9-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Complete",
+      "titleMm": "စကားပြောသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Pursuant to the procurement statute…",
+          "mm": "တင်ဒါပြဋ္ဌာန်းဥပဒေနှင့်အညီ..."
+        },
+        {
+          "en": "stipulates that every agency disclose…",
+          "mm": "ဌာနတိုင်း ထုတ်ဖော်ပြသရမည်ဟု ပြဋ္ဌာန်းထားသည်..."
+        },
+        {
+          "en": "Not only must agencies publish criteria, but they must also guarantee redress.",
+          "mm": "ဌာနများသည် စံနှုန်းများကို ထုတ်ပြန်ရမည့်အပြင် ကုစားဖြေရှင်းမှုကိုပါ အာမခံရမည်။"
+        },
+        {
+          "en": "binding arbitration vs. prolonged litigation",
+          "mm": "အတည်ဖြစ်သော ကြားဝင်ဖျန်ဖြေမှု နှင့် ရှည်ကြာသော တရားရုံးအမှုအခင်း"
+        }
+      ],
+      "closingNoteEn": "Next, read an essay on constitutional design, judicial review, due process, and why institutions outlast individuals.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဖွဲ့စည်းပုံဒီဇိုင်း၊ တရားစီရင်ရေးပြန်လည်သုံးသပ်မှု၊ ဥပဒေလုပ်ထုံးလုပ်နည်းနှင့် အဖွဲ့အစည်းများ၏ ရေရှည်တည်တံ့မှုအကြောင်း ဆောင်းပါးကို ဖတ်ရှုကြပါမည်။"
+    }
+  ]
+}

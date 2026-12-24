@@ -1,0 +1,186 @@
+{
+  "lessonId": "c2-u2-l4",
+  "unitId": "c2-u2",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "Cross-Cultural Synthesis: Reading Comprehension",
+  "titleMm": "ယဉ်ကျေးမှုစုံ ပေါင်းစပ်နားလည်မှု — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u2-l5",
+  "slides": [
+    {
+      "id": "c2-u2-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Analytical Prose on Intercultural Pragmatics",
+      "titleMm": "ယဉ်ကျေးမှုစုံ ဘာသာစကားအသုံးချပညာဆိုင်ရာ ဆောင်းပါးဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a feature essay from the Intercultural Strategy Journal examining why fluent global English frequently hides deep pragmatic divergence—and how deliberate code-switching builds durable alliances.",
+      "scenarioMm": "နိုင်ငံတကာ အင်္ဂလိပ်စကား ကျွမ်းကျင်စွာ ပြောဆိုနေသည့်တိုင် နက်ရှိုင်းသော ယဉ်ကျေးမှုကွဲလွဲချက်များ မည်သို့ဖုံးကွယ်နေတတ်ကြောင်းနှင့် code-switching ဖြင့် ရေရှည်မဟာမိတ်တည်ဆောက်ပုံကို ဖတ်ရှုလေ့လာပါ။",
+      "goalEn": "Evaluate nuanced arguments on ethnocentrism, politeness strategies, and cultural bridging in a C2 essay.",
+      "goalMm": "C2 အဆင့် ဆောင်းပါးအတွင်းရှိ မိမိယဉ်ကျေးမှုဗဟိုပြုအမြင် (ethnocentrism)၊ ယဉ်ကျေးမှုနည်းဗျူဟာနှင့် ပေါင်းကူးဆက်သွယ်မှုဆိုင်ရာ သုံးသပ်ချက်များကို နားလည်ဝေဖန်နိုင်မည်။"
+    },
+    {
+      "id": "c2-u2-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Beyond Translation: Pragmatic Calibration in Global Partnerships",
+      "titleMm": "ဘာသာပြန်ရုံထက်ကျော်လွန်၍ — နိုင်ငံတကာမိတ်ဖက်လုပ်ငန်းများရှိ ယဉ်ကျေးမှုချိန်ညှိမှု",
+      "format": "article",
+      "senderOrAuthor": "Dr. Thura Aung — Intercultural Strategy Journal",
+      "paragraphs": [
+        "The paradox of global English is that shared vocabulary often creates a false illusion of shared pragmatics. Two executives may use identical contractual terms while operating on incompatible politeness strategies. Whereas low-context environments treat explicit disagreement as a healthy sign of analytical rigor, high-context settings frequently rely on face-saving indirection so that institutional relationships survive difficult negotiations.",
+        "Left unexamined, this divergence breeds quiet ethnocentrism: each interlocutor mistakes a different communication code for a character flaw—labeling candor as rudeness, or deference as duplicity. Far from demanding that either side abandon its heritage, effective cross-cultural synthesis depends on conscious code-switching and deliberate bridging. Leaders who master idiomatic flexibility can translate not just sentences, but social intent.",
+        "In practice, the highest-performing multinational ventures cultivate operational syncretism. Rather than imposing a single headquarters template, they design hybrid rituals—pairing transparent risk registers with trust-building dialogue. Only when organizations treat cultural calibration as a core strategic discipline rather than a cosmetic courtesy do cross-border alliances realize their full potential."
+      ],
+      "glossary": [
+        {
+          "word": "low-context",
+          "mm": "အရိပ်အမြွက်ထက် တိုက်ရိုက်ရှင်းလင်းသော စကားလုံးအတိအကျကို အဓိကထားသော ဆက်သွယ်ရေးပုံစံ"
+        },
+        {
+          "word": "face-saving",
+          "mm": "တစ်ဖက်သား သို့မဟုတ် မိမိ၏ ဂုဏ်သိက္ခာနှင့် မျက်နှာမပျက်စေရန် ထိန်းသိမ်းပြောဆိုခြင်း"
+        },
+        {
+          "word": "code-switching",
+          "mm": "ပရိသတ်နှင့် ယဉ်ကျေးမှုအခြေအနေအလိုက် ဘာသာစကားနှင့် ဆက်သွယ်ရေးဟန်ကို ကျွမ်းကျင်စွာ ပြောင်းလဲအသုံးပြုခြင်း"
+        },
+        {
+          "word": "ethnocentrism",
+          "mm": "မိမိ၏ ယဉ်ကျေးမှုစံနှုန်းကိုသာ အမှန်အကန်ဟု ယူဆ၍ အခြားယဉ်ကျေးမှုကို တိုင်းတာဝေဖန်ခြင်း"
+        },
+        {
+          "word": "politeness strategy",
+          "mm": "ဆက်ဆံရေးပြေပြစ်စေရန် အသုံးပြုသော ယဉ်ကျေးမှုဆိုင်ရာ ပြောဆိုနည်းဗျူဟာ"
+        },
+        {
+          "word": "bridging",
+          "mm": "မတူညီသော ယဉ်ကျေးမှုအမြင်နှစ်ခုကြား နားလည်မှုတံတားထိုး ပေါင်းကူးပေးခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "c2-u2-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: The Paradox of Global English",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၁ — နိုင်ငံတကာအင်္ဂလိပ်စာ၏ ဆန့်ကျင်ဘက်သဘော",
+      "promptEn": "What is the 'paradox of global English' described in paragraph 1?",
+      "promptMm": "အပိုဒ် ၁ တွင် ဖော်ပြထားသော 'နိုင်ငံတကာအင်္ဂလိပ်စာ၏ ဆန့်ကျင်ဘက်သဘော' (paradox) မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Shared English vocabulary can mask incompatible underlying politeness strategies and pragmatics.",
+          "textMm": "တူညီသော အင်္ဂလိပ်ဝေါဟာရများ သုံးနေခြင်းက မတူညီသော ယဉ်ကျေးမှုနည်းဗျူဟာနှင့် pragmatics များကို ဖုံးကွယ်ထားနိုင်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Contractual vocabulary in English is too simple for multinational negotiations.",
+          "textMm": "အင်္ဂလိပ်စာချုပ်ဝေါဟာရများသည် နိုင်ငံတကာညှိနှိုင်းမှုအတွက် ရိုးရှင်းလွန်းသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Executives who speak English fluently never encounter cross-cultural conflict.",
+          "textMm": "အင်္ဂလိပ်စကား ကျွမ်းကျင်သော အမှုဆောင်များသည် ယဉ်ကျေးမှုပဋိပက္ခ လုံးဝမကြုံရပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "High-context cultures refuse to sign written agreements in English.",
+          "textMm": "High-context ယဉ်ကျေးမှုများသည် အင်္ဂလိပ်ဘာသာဖြင့် စာချုပ်ချုပ်ဆိုရန် ငြင်းဆန်ကြသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—using the same English words can lull speakers into assuming they share the same pragmatic rules.",
+      "feedbackMm": "မှန်ကန်ပါသည် — တူညီသော အင်္ဂလိပ်စကားလုံးများ သုံးနေသဖြင့် ဘာသာစကားအသုံးချပုံပါ တူညီသည်ဟု အထင်မှားသွားစေတတ်သည်။"
+    },
+    {
+      "id": "c2-u2-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Diagnosing Ethnocentrism",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၂ — Ethnocentrism ကို သုံးသပ်ခြင်း",
+      "promptEn": "Evaluate this statement against the excerpt.",
+      "promptMm": "ကောက်နုတ်ချက်နှင့် နှိုင်းယှဉ်၍ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "excerptEn": "Left unexamined, this divergence breeds quiet ethnocentrism: each interlocutor mistakes a different communication code for a character flaw—labeling candor as rudeness, or deference as duplicity.",
+      "statementEn": "According to the author, ethnocentrism arises when people misinterpret unfamiliar communication norms as personal moral failings.",
+      "statementMm": "စာရေးသူ၏ အဆိုအရ မရင်းနှီးသော ဆက်သွယ်ရေးဓလေ့များကို ပုဂ္ဂိုလ်ရေးအကျင့်စာရိတ္တချို့ယွင်းချက်အဖြစ် အထင်မှားရာမှ ethnocentrism ဖြစ်ပေါ်လာသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True—mistaking a different communication code for a character flaw (rudeness or duplicity) is how quiet ethnocentrism takes hold.",
+      "feedbackMm": "မှန်ပါသည် — မတူညီသော ဆက်သွယ်ရေးပုံစံကို ရိုင်းစိုင်းမှု သို့မဟုတ် လှည့်ဖြားမှုဟူသော ကိုယ်ကျင့်တရားအားနည်းချက်အဖြစ် အထင်မှားရာမှ ဖြစ်ပေါ်လာခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Operational Syncretism",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၃ — လက်တွေ့ယဉ်ကျေးမှုပေါင်းစပ်မှု",
+      "promptEn": "How do high-performing multinational ventures put cross-cultural synthesis into practice, according to paragraph 3?",
+      "promptMm": "အပိုဒ် ၃ အရ အောင်မြင်သော နိုင်ငံတကာလုပ်ငန်းများသည် ယဉ်ကျေးမှုပေါင်းစပ်မှုကို လက်တွေ့တွင် မည်သို့ကျင့်သုံးကြသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "By standardizing every regional office under one strict headquarters communication template",
+          "textMm": "ဒေသဆိုင်ရာရုံးတိုင်းကို ရုံးချုပ်ပုံစံတစ်ခုတည်းအောက်တွင် တင်းကျပ်စွာ စံသတ်မှတ်ခြင်းဖြင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "By designing hybrid rituals that pair transparent risk registers with trust-building dialogue",
+          "textMm": "ပွင့်လင်းမြင်သာသော အန္တရာယ်မှတ်တမ်းများကို ယုံကြည်မှုတည်ဆောက်သော ဆွေးနွေးမှုများနှင့် တွဲဖက်သည့် ပေါင်းစပ်လုပ်ထုံးလုပ်နည်းများ ဖန်တီးခြင်းဖြင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "By treating cultural calibration as an optional social courtesy for holiday events",
+          "textMm": "ယဉ်ကျေးမှုချိန်ညှိမှုကို ပွဲတော်အခမ်းအနားများအတွက် သာမန်လူမှုရေးယဉ်ကျေးမှုအဖြစ်သာ သတ်မှတ်ခြင်းဖြင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "By asking local teams to give up their heritage norms entirely",
+          "textMm": "ဒေသခံအဖွဲ့များအား ၎င်းတို့၏ ရိုးရာဓလေ့များကို လုံးဝစွန့်လွှတ်ခိုင်းခြင်းဖြင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exactly—operational syncretism designs hybrid rituals rather than imposing one side's template.",
+      "feedbackMm": "မှန်ကန်ပါသည် — တစ်ဖက်တည်း၏ ပုံစံကို အတင်းအကျပ်မချမှတ်ဘဲ နှစ်ဖက်အားသာချက်ကို ပေါင်းစပ်သော လုပ်ထုံးလုပ်နည်းများ ဖန်တီးခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Lexical Synthesis",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၄ — ဝေါဟာရပေါင်းစပ်ဖြည့်သွင်းခြင်း",
+      "promptEn": "Complete the summary using exact terms from the passage.",
+      "promptMm": "ဆောင်းပါးမှ စကားလုံးအတိအကျများဖြင့် အနှစ်ချုပ်ဝါကျကို ဖြည့်သွင်းပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Effective cross-cultural synthesis counters quiet ",
+        " through conscious ",
+        " and hybrid operational ",
+        "."
+      ],
+      "correctAnswers": [
+        "ethnocentrism",
+        "code-switching",
+        "syncretism"
+      ],
+      "hintMm": "အရိပ်အမြွက် — မိမိယဉ်ကျေးမှုဗဟိုပြုအမြင် / ဟန်ပြောင်းလဲသုံးစွဲခြင်း / ပေါင်းစပ်ဖွဲ့စည်းမှု",
+      "feedbackEn": "Spot on—'ethnocentrism', 'code-switching', and 'syncretism' synthesize the essay's full arc.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ဤဝေါဟာရ ၃ ခုက ဆောင်းပါးတစ်ပုဒ်လုံး၏ အဓိကအနှစ်သာရကို ပေါင်းစပ်ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u2-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "shared vocabulary ≠ shared pragmatics",
+          "mm": "ဝေါဟာရတူသော်လည်း ဘာသာစကားအသုံးချပုံ မတူနိုင်ခြင်း"
+        },
+        {
+          "en": "ethnocentrism vs. code-switching",
+          "mm": "မိမိယဉ်ကျေးမှုဗဟိုပြုအမြင် နှင့် အခြေအနေအလိုက် ဟန်ပြောင်းလဲနိုင်မှု"
+        },
+        {
+          "en": "operational syncretism",
+          "mm": "လုပ်ငန်းခွင်အတွင်း ယဉ်ကျေးမှုစုံ ပေါင်းစပ်လုပ်ထုံးလုပ်နည်း"
+        }
+      ],
+      "closingNoteEn": "Next, you will draft a 60+ word C2 cross-cultural executive briefing note synthesizing these frameworks.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဤသဘောတရားများကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါသော C2 ယဉ်ကျေးမှုစုံ အမှုဆောင်ရှင်းလင်းချက်မှတ်တမ်း ရေးသားပါမည်။"
+    }
+  ]
+}

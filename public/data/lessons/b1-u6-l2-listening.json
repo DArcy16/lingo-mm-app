@@ -1,0 +1,217 @@
+{
+  "lessonId": "b1-u6-l2",
+  "unitId": "b1-u6",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Reporting Conversations & Updates: Listening Practice",
+  "titleMm": "စကားပြောများနှင့် အကြောင်းကြားချက်များကို ပြန်လည်ပြောပြခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u6-l3",
+  "slides": [
+    {
+      "id": "b1-u6-l2-s1",
+      "type": "intro",
+      "titleEn": "Debriefing After a Supplier Call",
+      "titleMm": "Supplier နှင့် ဖုန်းပြောအပြီး အဖွဲ့သားများ ပြန်လည်တင်ပြခြင်း",
+      "scenarioEn": "Hlaing just got off the phone with a packaging supplier. Listen at normal speed (1.0x) as she reports the update to Bo Bo and Nwe using varied reporting verbs.",
+      "scenarioMm": "လှိုင်က ထုပ်ပိုးမှု supplier နဲ့ ဖုန်းပြောပြီးခါစပါ။ ဘိုဘိုနဲ့ နွယ်တို့ကို ဘာတွေပြောခဲ့၊ ကတိပေးခဲ့၊ တောင်းဆိုခဲ့သလဲ ပြန်ပြောပြတာကို ပုံမှန်နှုန်း (1.0x) နဲ့ နားထောင်ပါ။",
+      "goalEn": "Track reported promises, warnings, and requests in a natural workplace debrief.",
+      "goalMm": "လုပ်ငန်းခွင် debrief ထဲမှ ကတိများ၊ သတိပေးချက်များနှင့် တောင်းဆိုချက်များကို ဖမ်းယူနားလည်မည်။"
+    },
+    {
+      "id": "b1-u6-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Key Updates",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကအကြောင်းကြားချက်များကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for why the boxes are delayed and what the supplier asked the team to confirm.",
+      "contextHintMm": "သေတ္တာတွေ ဘာကြောင့်နောက်ကျမလဲနဲ့ supplier က ဘာကိုအတည်ပြုပေးဖို့ တောင်းဆိုသလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Bo Bo",
+          "gender": "male",
+          "en": "Hey Hlaing, how did the call with the packaging supplier go? Are the new boxes still arriving on Wednesday?",
+          "mm": "ဟေး လှိုင်၊ ထုပ်ပိုးမှု supplier နဲ့ ဖုန်းပြောတာ ဘယ်လိုအခြေအနေရှိလဲ။ သေတ္တာအသစ်တွေ ဗုဒ္ဓဟူးနေ့ ရောက်မယ်တဲ့လား။"
+        },
+        {
+          "speaker": "Hlaing",
+          "gender": "female",
+          "en": "Well, the manager explained that one of their printing machines had broken down, so the shipment would be delayed by two days.",
+          "mm": "အင်း၊ မန်နေဂျာက သူတို့ပုံနှိပ်စက်တစ်လုံး ပျက်သွားလို့ ပစ္စည်းပို့တာ နှစ်ရက်နောက်ကျမယ်လို့ ရှင်းပြတယ်။"
+        },
+        {
+          "speaker": "Nwe",
+          "gender": "female",
+          "en": "Oh no, that's tight! Did he promise that they could definitely deliver by Friday morning?",
+          "mm": "အိုး၊ အချိန်ကပ်သွားပြီပေါ့။ သောကြာနေ့မနက်တော့ သေချာပေါက်ပို့ပေးနိုင်မယ်လို့ သူကတိပေးလိုက်လား။"
+        },
+        {
+          "speaker": "Hlaing",
+          "gender": "female",
+          "en": "Yes, he promised that the truck would leave their factory on Thursday night. He also mentioned that they could give us a ten percent discount for the inconvenience.",
+          "mm": "ဟုတ်တယ်၊ ကြာသပတေးညမှာ စက်ရုံကနေ ကားထွက်မယ်လို့ ကတိပေးတယ်။ ပြီးတော့ အဆင်မပြေဖြစ်ရတဲ့အတွက် ၁၀ ရာခိုင်နှုန်း လျှော့ဈေးပေးနိုင်တယ်လို့လည်း ထည့်ပြောသွားတယ်။"
+        },
+        {
+          "speaker": "Bo Bo",
+          "gender": "male",
+          "en": "That's fair of them. Did they ask us to do anything before Thursday?",
+          "mm": "သူတို့ဘက်က တရားမျှတပါတယ်။ ကြာသပတေးနေ့မတိုင်ခင် ငါတို့ဘက်က ဘာလုပ်ပေးဖို့ မှာလိုက်သေးလဲ။"
+        },
+        {
+          "speaker": "Hlaing",
+          "gender": "female",
+          "en": "Yes—he reminded me to confirm the warehouse address by email, and he warned us not to change the logo file again or it would cause another delay.",
+          "mm": "ဟုတ်တယ်—ဂိုဒေါင်လိပ်စာကို အီးမေးလ်နဲ့ အတည်ပြုပေးဖို့ သတိပေးပြီး လိုဂိုဖိုင်ကို ထပ်မပြောင်းဖို့လည်း သတိပေးလိုက်တယ်၊ မဟုတ်ရင် ထပ်နောက်ကျနိုင်တယ်တဲ့။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Notice the Reporting Verbs",
+      "titleMm": "ဒုတိယအကြိမ် — Reporting Verbs များ အသုံးပြုပုံကို လေ့လာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice how Hlaing avoids repeating 'said' by using 'explained', 'promised', 'mentioned', 'reminded', and 'warned'.",
+      "contextHintMm": "'said' တစ်လုံးတည်း ထပ်ခါတလဲလဲမသုံးဘဲ 'explained', 'promised', 'mentioned', 'reminded', 'warned' တို့ကို ပြောင်းသုံးသွားပုံကို မှတ်သားပါ။",
+      "transcript": [
+        {
+          "speaker": "Bo Bo",
+          "gender": "male",
+          "en": "Hey Hlaing, how did the call with the packaging supplier go? Are the new boxes still arriving on Wednesday?",
+          "mm": "ဟေး လှိုင်၊ ထုပ်ပိုးမှု supplier နဲ့ ဖုန်းပြောတာ ဘယ်လိုအခြေအနေရှိလဲ။ သေတ္တာအသစ်တွေ ဗုဒ္ဓဟူးနေ့ ရောက်မယ်တဲ့လား။"
+        },
+        {
+          "speaker": "Hlaing",
+          "gender": "female",
+          "en": "Well, the manager explained that one of their printing machines had broken down, so the shipment would be delayed by two days.",
+          "mm": "အင်း၊ မန်နေဂျာက သူတို့ပုံနှိပ်စက်တစ်လုံး ပျက်သွားလို့ ပစ္စည်းပို့တာ နှစ်ရက်နောက်ကျမယ်လို့ ရှင်းပြတယ်။"
+        },
+        {
+          "speaker": "Nwe",
+          "gender": "female",
+          "en": "Oh no, that's tight! Did he promise that they could definitely deliver by Friday morning?",
+          "mm": "အိုး၊ အချိန်ကပ်သွားပြီပေါ့။ သောကြာနေ့မနက်တော့ သေချာပေါက်ပို့ပေးနိုင်မယ်လို့ သူကတိပေးလိုက်လား။"
+        },
+        {
+          "speaker": "Hlaing",
+          "gender": "female",
+          "en": "Yes, he promised that the truck would leave their factory on Thursday night. He also mentioned that they could give us a ten percent discount for the inconvenience.",
+          "mm": "ဟုတ်တယ်၊ ကြာသပတေးညမှာ စက်ရုံကနေ ကားထွက်မယ်လို့ ကတိပေးတယ်။ ပြီးတော့ အဆင်မပြေဖြစ်ရတဲ့အတွက် ၁၀ ရာခိုင်နှုန်း လျှော့ဈေးပေးနိုင်တယ်လို့လည်း ထည့်ပြောသွားတယ်။"
+        },
+        {
+          "speaker": "Bo Bo",
+          "gender": "male",
+          "en": "That's fair of them. Did they ask us to do anything before Thursday?",
+          "mm": "သူတို့ဘက်က တရားမျှတပါတယ်။ ကြာသပတေးနေ့မတိုင်ခင် ငါတို့ဘက်က ဘာလုပ်ပေးဖို့ မှာလိုက်သေးလဲ။"
+        },
+        {
+          "speaker": "Hlaing",
+          "gender": "female",
+          "en": "Yes—he reminded me to confirm the warehouse address by email, and he warned us not to change the logo file again or it would cause another delay.",
+          "mm": "ဟုတ်တယ်—ဂိုဒေါင်လိပ်စာကို အီးမေးလ်နဲ့ အတည်ပြုပေးဖို့ သတိပေးပြီး လိုဂိုဖိုင်ကို ထပ်မပြောင်းဖို့လည်း သတိပေးလိုက်တယ်၊ မဟုတ်ရင် ထပ်နောက်ကျနိုင်တယ်တဲ့။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Pronouncing 'said' (/sed/) — NOT 'sayd'!",
+      "titleMm": "'said' ကို 'ဆက်ဒ်' (/sed/) ဟု မှန်ကန်စွာ အသံထွက်နည်း",
+      "focusSound": "said -> /sed/ (rhymes with 'bed', NOT 'paid')",
+      "tipEn": "Even though 'said' is spelled with 'ai', it is pronounced with a short 'e' like 'bed' (/sed/)! Likewise, 'says' is pronounced /sez/ (like 'fez'), NOT 'sayz'.",
+      "tipMm": "'said' မှာ 'ai' ပါပေမဲ့ 'ဆေးဒ်' လို့ မထွက်ရပါဘူး—'bed' နဲ့အသံတူတဲ့ 'ဆက်ဒ်' (/sed/) လို့ အတိုထွက်ရပါတယ်။ 'says' ကိုလည်း 'ဆက်ဇ်' (/sez/) လို့ ထွက်ပါတယ်။",
+      "examples": [
+        {
+          "text": "She said it was ready.",
+          "mmPhonetic": "ရှီ ဆက်ဒ် အစ်တ် ဝါ့စ် ရက်ဒီ။",
+          "noteMm": "'said' ကို 'ဆက်ဒ်' လို့ ခပ်တိုတိုထွက်ပါ။"
+        },
+        {
+          "text": "He says we can start.",
+          "mmPhonetic": "ဟီ ဆက်ဇ် ဝီ ခန် စတတ်တ်။",
+          "noteMm": "'says' ကို 'ဆေးဇ်' မဟုတ်ဘဲ 'ဆက်ဇ်' လို့ ထွက်ပါ။"
+        },
+        {
+          "text": "He told me to wait.",
+          "mmPhonetic": "ဟီ တိုးလ်ဒ် မီ တူ ဝိတ်တ်။",
+          "noteMm": "'told me' ကို ချောချောမွေ့မွေ့ ဆက်ထွက်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u6-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Why will the packaging shipment be delayed by two days?",
+      "promptMm": "ထုပ်ပိုးပစ္စည်းပို့ဆောင်မှု ဘာကြောင့် နှစ်ရက်နောက်ကျမှာလဲ။",
+      "audioText": "Well, the manager explained that one of their printing machines had broken down, so the shipment would be delayed by two days.",
+      "options": [
+        { "id": "a", "textEn": "The delivery truck broke down." },
+        { "id": "b", "textEn": "One of their printing machines broke down." },
+        { "id": "c", "textEn": "The warehouse address was wrong." },
+        { "id": "d", "textEn": "They ran out of cardboard." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! One of their printing machines had broken down.",
+      "feedbackMm": "မှန်ပါတယ်။ ပုံနှိပ်စက်တစ်လုံး ပျက်သွားလို့ နှစ်ရက်နောက်ကျမှာ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Hlaing's update and decide if the statement is True or False.",
+      "promptMm": "လှိုင်ပြောတာကို နားထောင်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "audioText": "Yes, he promised that the truck would leave their factory on Thursday night. He also mentioned that they could give us a ten percent discount for the inconvenience.",
+      "statementEn": "The supplier offered a twenty percent discount for the delay.",
+      "statementMm": "Supplier က နောက်ကျမှုအတွက် ၂၀ ရာခိုင်နှုန်း လျှော့ဈေးပေးဖို့ ကမ်းလှမ်းသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He mentioned a TEN percent discount, not twenty percent.",
+      "feedbackMm": "မှားပါတယ်။ ၂၀ ရာခိုင်နှုန်းမဟုတ်ဘဲ ၁၀ ရာခိုင်နှုန်း လျှော့ဈေးပေးနိုင်တယ်လို့ ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u6-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3 (Typed)",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Listen to the supplier's final warning and type the two missing words.",
+      "promptMm": "Supplier ရဲ့ နောက်ဆုံးသတိပေးချက်ကို နားထောင်ပြီး လိုနေတဲ့ စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "audioText": "He reminded me to confirm the warehouse address by email, and he warned us not to change the logo file again.",
+      "mode": "type",
+      "sentenceParts": [
+        "He reminded me to ",
+        " the warehouse address, and he warned us not to ",
+        " the logo file again."
+      ],
+      "correctAnswers": ["confirm", "change"],
+      "hintMm": "'အတည်ပြုသည်' (confirm) နဲ့ 'ပြောင်းလဲသည်' (change) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp listening! Both 'confirm' and 'change' are spot on.",
+      "feedbackMm": "အကြားစွမ်းရည် အရမ်းကောင်းပါတယ်။ 'confirm' နဲ့ 'change' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "The manager explained that... / promised that... / mentioned that...",
+          "mm": "ရှင်းပြခဲ့ / ကတိပေးခဲ့ / ထည့်ပြောခဲ့သည်"
+        },
+        {
+          "en": "He reminded me to confirm... / warned us not to change...",
+          "mm": "အတည်ပြုဖို့ သတိပေးခဲ့ / မပြောင်းဖို့ သတိပေးတားမြစ်ခဲ့သည်"
+        },
+        {
+          "en": "Pronunciation: said = /sed/, says = /sez/",
+          "mm": "အသံထွက် — said (ဆက်ဒ်)၊ says (ဆက်ဇ်)"
+        }
+      ],
+      "closingNoteEn": "Next, practice reporting updates and instructions out loud at natural speed!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ တစ်ဆင့်စကားတွေနဲ့ ညွှန်ကြားချက်တွေကို အသံထွက်ပြောလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

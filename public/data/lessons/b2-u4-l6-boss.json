@@ -1,0 +1,244 @@
+{
+  "lessonId": "b2-u4-l6",
+  "unitId": "b2-u4",
+  "level": "B2",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 4 Boss Quiz: Technology, AI & the Future of Work",
+  "titleMm": "Unit 4 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက် (B2)",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b2-u5-l1",
+  "slides": [
+    {
+      "id": "b2-u4-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: AI Vocabulary Precision",
+      "titleMm": "စိန်ခေါ်မှု (၁) — AI ဝေါဟာရ တိကျမှန်ကန်မှု",
+      "promptEn": "What verb is used when an AI model confidently generates false, invented facts or figures?",
+      "promptMm": "AI မော်ဒယ်တစ်ခုက မရှိသောအချက်အလက် သို့မဟုတ် ကိန်းဂဏန်းအမှားများကို အမှန်သဖွယ် ယုံကြည်မှုရှိရှိ ဖန်တီးဖော်ပြခြင်းကို မည်သည့်ကြိယာဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "upskill",
+          "textMm": "ကျွမ်းကျင်မှုမြှင့်တင်သည်"
+        },
+        {
+          "id": "b",
+          "textEn": "hallucinate",
+          "textMm": "မှားယွင်းဖန်တီးဖော်ပြသည် (hallucinate)"
+        },
+        {
+          "id": "c",
+          "textEn": "deploy",
+          "textMm": "လက်တွေ့အသုံးချသည်"
+        },
+        {
+          "id": "d",
+          "textEn": "augment",
+          "textMm": "ပံ့ပိုးအားဖြည့်သည်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Hallucinate' describes AI producing plausible-sounding but fabricated information.",
+      "feedbackMm": "မှန်ပါတယ်။ AI က မရှိတဲ့အချက်အလက်ကို အမှန်သဖွယ် ဖန်တီးရေးသားတာကို 'hallucinate' လို့ ခေါ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Perfect Participle Clause",
+      "titleMm": "စိန်ခေါ်မှု (၂) — Perfect Participle Clause",
+      "promptEn": "Type the two missing words to show the team finished training before launching the new workflow.",
+      "promptMm": "လုပ်ငန်းစီးဆင်းပုံအသစ် မစတင်မီ သင်တန်းပြီးစီးခဲ့ကြောင်း ဖော်ပြရန် စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " ",
+        " the upskilling workshop, the support team launched the new workflow smoothly."
+      ],
+      "correctAnswers": [
+        "Having",
+        "completed"
+      ],
+      "hintMm": "Having + V3 (complete -> completed) ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'Having completed…' expresses a finished prior action concisely.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Having completed…' က ရှေ့လုပ်ရပ်ပြီးစီးပြီးမှ နောက်လုပ်ရပ်စကြောင်း ကျစ်လျစ်စွာဖော်ပြပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Concession with 'Despite'",
+      "titleMm": "စိန်ခေါ်မှု (၃) — 'Despite' ဖြင့် နှိုင်းယှဉ်ဝါကျ",
+      "promptEn": "Arrange the chunks into a grammatically accurate B2 concession sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော B2 နှိုင်းယှဉ်ဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "စက္ကန့်ပိုင်းအတွင်း စာမူကြမ်းများ ရေးပေးနိုင်သော်လည်း ဆော့ဖ်ဝဲသည် လူကိုယ်တိုင်အတည်ပြုချက် လိုအပ်နေဆဲဖြစ်သည်။",
+      "scrambledWords": [
+        "the software still requires",
+        "manual approval.",
+        "Despite generating",
+        "drafts in seconds,"
+      ],
+      "correctOrder": [
+        "Despite generating",
+        "drafts in seconds,",
+        "the software still requires",
+        "manual approval."
+      ],
+      "feedbackEn": "Clean structure! 'Despite + V-ing' links the advantage and the safeguard seamlessly.",
+      "feedbackMm": "ဝါကျဖွဲ့စည်းပုံ သပ်ရပ်ပါတယ်။ 'Despite + V-ing' ကို မှန်ကန်စွာ အသုံးပြုနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u4-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Workplace AI Principle",
+      "titleMm": "စိန်ခေါ်မှု (၄) — လုပ်ငန်းခွင် AI မူဝါဒ",
+      "promptEn": "Decide whether the statement accurately reflects Unit 4's core workplace takeaway.",
+      "promptMm": "အောက်ပါဖော်ပြချက်သည် Unit 4 ၏ အဓိကအနှစ်ချုပ်နှင့် ကိုက်ညီမှု ရှိမရှိ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Pairing AI deployment with human oversight and staff reskilling generally outperforms rushed full replacement.",
+      "statementMm": "AI အသုံးချမှုကို လူ့ကြီးကြပ်မှုနှင့် ဝန်ထမ်းကျွမ်းကျင်မှုမြှင့်တင်ရေးတို့နှင့် တွဲဖက်ဆောင်ရွက်ခြင်းက အလျင်စလို အပြည့်အဝအစားထိုးခြင်းထက် ယေဘုယျအားဖြင့် ပိုမိုအောင်မြင်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Thoughtful augmentation paired with reskilling protects accuracy, trust, and long-term performance.",
+      "feedbackMm": "မှန်ပါတယ်။ စနစ်တကျ ပံ့ပိုးအားဖြည့်ခြင်းနဲ့ ကျွမ်းကျင်မှုမြှင့်တင်ခြင်းက တိကျမှုနဲ့ ယုံကြည်မှုကို ကာကွယ်ပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Tech & Talent Match",
+      "titleMm": "စိန်ခေါ်မှု (၅) — နည်းပညာဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each B2 term from Unit 4 to its exact meaning.",
+      "promptMm": "Unit 4 မှ B2 ဝေါဟာရတစ်ခုစီကို မှန်ကန်သောအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "left": "workflow",
+          "right": "The step-by-step sequence of tasks in a process"
+        },
+        {
+          "id": "m2",
+          "left": "bottleneck",
+          "right": "A point of congestion that slows a process down"
+        },
+        {
+          "id": "m3",
+          "left": "oversight",
+          "right": "Responsible supervision and quality checking"
+        },
+        {
+          "id": "m4",
+          "left": "accountability",
+          "right": "Ownership and responsibility for outcomes"
+        }
+      ],
+      "feedbackEn": "Perfect four-for-four! You've locked in Unit 4's executive vocabulary.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ Unit 4 ရဲ့ အဓိကဝေါဟာရတွေကို ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "b2-u4-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Listening for Policy Details",
+      "titleMm": "စိန်ခေါ်မှု (၆) — မူဝါဒအသေးစိတ် နားထောင်စစ်ဆေးခြင်း",
+      "promptEn": "Listen to the IT analyst. How will the company test the new AI tool before rolling it out company-wide?",
+      "promptMm": "IT ခွဲခြမ်းစိတ်ဖြာသူ၏ ပြောစကားကို နားထောင်ပါ။ ကုမ္ပဏီတစ်ခုလုံး မဖြန့်ကျက်မီ AI ကိရိယာကို မည်သို့စမ်းသပ်မည်နည်း။",
+      "audioText": "We'll start with a small four-week pilot and gather weekly feedback from the agents before rolling it out company-wide.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "By launching it across all departments overnight",
+          "textMm": "ဌာနအားလုံးတွင် ညတွင်းချင်း စတင်အသုံးပြုခြင်းဖြင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "With a small four-week pilot and weekly agent feedback",
+          "textMm": "လေးပတ်စာ စမ်းသပ်ကာလအသေးစားနှင့် အပတ်စဉ် ဝန်ထမ်းအကြံပြုချက် ကောက်ခံခြင်းဖြင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "By hiring an external agency to replace support staff",
+          "textMm": "ဝန်ထမ်းများအစား ပြင်ပအေဂျင်စီ ငှားရမ်းခြင်းဖြင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "By running a one-year silent test without telling staff",
+          "textMm": "ဝန်ထမ်းများကို အသိမပေးဘဲ တစ်နှစ်ကြာ တိတ်တဆိတ်စမ်းသပ်ခြင်းဖြင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! A four-week pilot with weekly agent feedback lets the team refine the workflow safely.",
+      "feedbackMm": "မှန်ပါတယ်။ လေးပတ်စာ စမ်းသပ်ကာလနဲ့ အပတ်စဉ် ဝန်ထမ်းအကြံပြုချက် ကောက်ခံပြီးမှ ဖြန့်ကျက်မှာပါ။"
+    },
+    {
+      "id": "b2-u4-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Passive Participle Opener",
+      "titleMm": "စိန်ခေါ်မှု (၇) — Passive Participle အဖွင့်",
+      "promptEn": "Type the missing past participle (V3) to open this analytical sentence.",
+      "promptMm": "သုံးသပ်ချက်ဝါကျ အဖွင့်ပြည့်စုံစေရန် လိုအပ်သော V3 စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " by a sharp rise in support volume, the company introduced an AI drafting assistant."
+      ],
+      "correctAnswers": [
+        "Driven"
+      ],
+      "hintMm": "drive ၏ V3 (Driven) ကို အကြီးစာလုံးဖြင့် စရေးပါ။",
+      "feedbackEn": "Exact! 'Driven by…' is a crisp, high-impact opener for reports and presentations.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Driven by…' ဆိုတာ အစီရင်ခံစာနဲ့ တင်ဆက်မှုတွေမှာ အလွန်ထိရောက်တဲ့ အဖွင့်ပုံစံပါ။"
+    },
+    {
+      "id": "b2-u4-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Choosing the Best Policy Sentence",
+      "titleMm": "စိန်ခေါ်မှု (၈) — အကောင်းဆုံး မူဝါဒဝါကျ ရွေးချယ်ခြင်း",
+      "promptEn": "Which sentence best balances AI efficiency with human responsibility in a formal memo?",
+      "promptMm": "တရားဝင်မှတ်စုတိုတွင် AI ၏ထိရောက်မှုနှင့် လူ့တာဝန်ခံမှုကို အမျှတဆုံးဖော်ပြသော ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Let's automate everything today and fix mistakes next quarter.",
+          "textMm": "ဒီနေ့အကုန်လုံး အလိုအလျောက်ပြောင်းပြီး အမှားတွေကို နောက်သုံးလပတ်မှ ပြင်ကြတာပေါ့။"
+        },
+        {
+          "id": "b",
+          "textEn": "Whereas automation can streamline routine summaries, human judgment and oversight must govern every client-facing decision.",
+          "textMm": "အလိုအလျောက်စနစ်က ပုံမှန်အနှစ်ချုပ်များကို ချောမွေ့စေနိုင်သော်လည်း ဖောက်သည်နှင့်သက်ဆိုင်သော ဆုံးဖြတ်ချက်တိုင်းကို လူ့ဆုံးဖြတ်ချက်နှင့် ကြီးကြပ်မှုဖြင့်သာ ထိန်းချုပ်ရပါမည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "AI is bad and nobody in our department should touch it.",
+          "textMm": "AI က မကောင်းလို့ ကျွန်တော်တို့ဌာနမှာ ဘယ်သူမှ မသုံးသင့်ဘူး။"
+        },
+        {
+          "id": "d",
+          "textEn": "Software never makes errors when properly installed.",
+          "textMm": "စနစ်တကျတပ်ဆင်ထားရင် ဆော့ဖ်ဝဲက ဘယ်တော့မှ မမှားပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Option B uses 'Whereas…' to draw a crisp, realistic boundary between automation and human governance.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ (b) က 'Whereas…' ကိုသုံးပြီး အလိုအလျောက်စနစ်နဲ့ လူ့ကြီးကြပ်မှုကြားက စည်းကို တိတိကျကျ ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Final Synthesis",
+      "titleMm": "စိန်ခေါ်မှု (၉) — နောက်ဆုံး အနှစ်ချုပ်ဝါကျ",
+      "promptEn": "Put the chunks in order to summarize the smartest workplace AI strategy.",
+      "promptMm": "အကောင်းဆုံး လုပ်ငန်းခွင် AI ဗျူဟာကို အနှစ်ချုပ်ဖော်ပြသည့် ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "စမတ်ကျသော ကုမ္ပဏီများသည် နည်းပညာက ဝန်ထမ်းများကို အစားထိုးမည့်အစား ပံ့ပိုးအားဖြည့်နိုင်စေရန် ကျွမ်းကျင်မှုမြှင့်တင်ရေးတွင် ရင်းနှီးမြှုပ်နှံကြသည်။",
+      "scrambledWords": [
+        "rather than replacing them.",
+        "Smart companies invest",
+        "so tools augment staff",
+        "in upskilling"
+      ],
+      "correctOrder": [
+        "Smart companies invest",
+        "in upskilling",
+        "so tools augment staff",
+        "rather than replacing them."
+      ],
+      "feedbackEn": "Fantastic finish! You've mastered B2 participle clauses, concession linkers, and future-of-work vocabulary.",
+      "feedbackMm": "အပိတ်လှပါတယ်! B2 အဆင့် Participle Clauses၊ နှိုင်းယှဉ်ဆက်စပ်စကားလုံးတွေနဲ့ အနာဂတ်အလုပ်အကိုင် ဝေါဟာရတွေကို ကျွမ်းကျင်သွားပါပြီ။"
+    }
+  ]
+}

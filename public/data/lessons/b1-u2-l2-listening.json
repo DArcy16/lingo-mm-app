@@ -1,0 +1,217 @@
+{
+  "lessonId": "b1-u2-l2",
+  "unitId": "b1-u2",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Opinions & Everyday Debates: Listening Practice",
+  "titleMm": "အမြင်များနှင့် နေ့စဉ်ဆွေးနွေးမှုများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u2-l3",
+  "slides": [
+    {
+      "id": "b1-u2-l2-s1",
+      "type": "intro",
+      "titleEn": "Debating Remote vs. Office Work",
+      "titleMm": "အိမ်ကအလုပ်လုပ်ခြင်းနှင့် ရုံးတက်ခြင်း ဆွေးနွေးပွဲ",
+      "scenarioEn": "Kyaw Swar, Htet Htet, and Aye Chan are discussing whether their company should stay fully remote or return to the office. Listen at natural speed (1.0x) to see how they agree, disagree politely, and find a compromise.",
+      "scenarioMm": "ကျော်စွာ၊ ထက်ထက်နဲ့ အေးချမ်းတို့ ကုမ္ပဏီက remote ပဲဆက်လုပ်သင့်လား၊ ရုံးပြန်တက်သင့်လား ဆွေးနွေးနေကြပါတယ်။ သူတို့ ဘယ်လိုယဉ်ကျေးစွာ သဘောထားကွဲလွဲပြီး အဖြေညှိကြသလဲ နားထောင်ပါ။",
+      "goalEn": "Identify each speaker's opinion, supporting reasons, and the final compromise.",
+      "goalMm": "ပြောသူတစ်ဦးချင်းစီရဲ့ အမြင်၊ အကြောင်းပြချက်နှင့် နောက်ဆုံးညှိနှိုင်းချက်ကို ဖမ်းယူနားလည်မည်။"
+    },
+    {
+      "id": "b1-u2-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Track Each Viewpoint",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — တစ်ဦးချင်းစီ၏ အမြင်ကို ဖမ်းယှဉ်ပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice who prefers remote work, who misses the office, and what compromise Aye Chan suggests.",
+      "contextHintMm": "ဘယ်သူက remote ကိုကြိုက်သလဲ၊ ဘယ်သူက ရုံးတက်ချင်သလဲနဲ့ အေးချမ်း ဘာညှိနှိုင်းချက်ပေးသလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Kyaw Swar",
+          "gender": "male",
+          "en": "From my perspective, working from home is much better. Despite the occasional internet hiccup, I save two hours of traffic every single day.",
+          "mm": "ကျွန်တော့်အမြင်ကတော့ အိမ်ကအလုပ်လုပ်တာ အများကြီးပိုကောင်းတယ်။ တစ်ခါတလေ အင်တာနက်နည်းနည်းထစ်တာကလွဲရင် နေ့တိုင်း ကားကျပ်တဲ့အချိန် နှစ်နာရီသက်သာတယ်။"
+        },
+        {
+          "speaker": "Htet Htet",
+          "gender": "female",
+          "en": "I see your point, Kyaw Swar, and saving commute time is a huge advantage. On the other hand, I find it harder to brainstorm creative ideas over video calls.",
+          "mm": "ကိုကျော်စွာပြောတာ နားလည်ပါတယ်၊ သွားလာချိန်သက်သာတာ တကယ့်အားသာချက်ကြီးပါ။ တစ်ဖက်မှာတော့ video call ကနေ ဖန်တီးမှုအိုင်ဒီယာတွေ ဆွေးနွေးရတာ ပိုခက်တယ်လို့ ခံစားရတယ်။"
+        },
+        {
+          "speaker": "Kyaw Swar",
+          "gender": "male",
+          "en": "That's fair, although we can still use shared whiteboards online. Don't you think people get more focused work done at home?",
+          "mm": "အဲဒါလည်း ဟုတ်ပါတယ်၊ ဒါပေမဲ့ အွန်လိုင်း whiteboard တွေ သုံးလို့ရနေတာပဲလေ။ အိမ်မှာဆို လူတွေ ပိုအာရုံစိုက်ပြီး အလုပ်ပိုပြီးတယ်လို့ မထင်ဘူးလား။"
+        },
+        {
+          "speaker": "Htet Htet",
+          "gender": "female",
+          "en": "For some people, yes. Personally, I miss quick face-to-face chats with teammates—especially when training new staff.",
+          "mm": "တချို့လူတွေအတွက် ဟုတ်ပါတယ်။ ကျွန်မကိုယ်တိုင်ကတော့ အဖွဲ့သားတွေနဲ့ မျက်နှာချင်းဆိုင် စကားမြန်မြန်ပြောရတာ—အထူးသဖြင့် ဝန်ထမ်းအသစ်တွေ သင်ပေးရတဲ့အခါမျိုး—ကို သတိရတယ်။"
+        },
+        {
+          "speaker": "Aye Chan",
+          "gender": "female",
+          "en": "Why not suggest a hybrid compromise? If we come to the office two days a week for meetings and work remotely for three days, everyone gets the best of both worlds.",
+          "mm": "Hybrid ညှိနှိုင်းမှုတစ်ခု အကြံပြုကြည့်ရင်ကော။ တစ်ပတ်မှာ နှစ်ရက် ရုံးတက်ပြီး အစည်းအဝေးလုပ်၊ သုံးရက် အိမ်ကလုပ်ရင် အားလုံးအတွက် နှစ်ဖက်စလုံးရဲ့ အကောင်းဆုံးတွေ ရနိုင်တာပေါ့။"
+        },
+        {
+          "speaker": "Kyaw Swar",
+          "gender": "male",
+          "en": "Actually, that makes a lot of sense. You've convinced me—let's propose that in Friday's town hall!",
+          "mm": "တကယ်တော့ အဲဒါ အရမ်းသင့်လျော်တယ်။ မင်းပြောတာ ငါလက်ခံသွားပြီ—သောကြာနေ့ town hall မှာ အဲဒါကို အဆိုပြုကြမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Diplomatic Phrases",
+      "titleMm": "ဒုတိယအကြိမ် — ယဉ်ကျေးသော ဆွေးနွေးစကားစုများကို လေ့လာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice how Htet Htet acknowledges Kyaw Swar's point ('I see your point...') BEFORE introducing her counter-argument ('On the other hand...').",
+      "contextHintMm": "ထက်ထက်က ကိုယ့်ဆန့်ကျင်ဘက်အမြင် ('On the other hand...') မပြောခင် တစ်ဖက်လူရဲ့အမြင်ကို အရင်အသိအမှတ်ပြု ('I see your point...') ပုံကို မှတ်သားပါ။",
+      "transcript": [
+        {
+          "speaker": "Kyaw Swar",
+          "gender": "male",
+          "en": "From my perspective, working from home is much better. Despite the occasional internet hiccup, I save two hours of traffic every single day.",
+          "mm": "ကျွန်တော့်အမြင်ကတော့ အိမ်ကအလုပ်လုပ်တာ အများကြီးပိုကောင်းတယ်။ တစ်ခါတလေ အင်တာနက်နည်းနည်းထစ်တာကလွဲရင် နေ့တိုင်း ကားကျပ်တဲ့အချိန် နှစ်နာရီသက်သာတယ်။"
+        },
+        {
+          "speaker": "Htet Htet",
+          "gender": "female",
+          "en": "I see your point, Kyaw Swar, and saving commute time is a huge advantage. On the other hand, I find it harder to brainstorm creative ideas over video calls.",
+          "mm": "ကိုကျော်စွာပြောတာ နားလည်ပါတယ်၊ သွားလာချိန်သက်သာတာ တကယ့်အားသာချက်ကြီးပါ။ တစ်ဖက်မှာတော့ video call ကနေ ဖန်တီးမှုအိုင်ဒီယာတွေ ဆွေးနွေးရတာ ပိုခက်တယ်လို့ ခံစားရတယ်။"
+        },
+        {
+          "speaker": "Kyaw Swar",
+          "gender": "male",
+          "en": "That's fair, although we can still use shared whiteboards online. Don't you think people get more focused work done at home?",
+          "mm": "အဲဒါလည်း ဟုတ်ပါတယ်၊ ဒါပေမဲ့ အွန်လိုင်း whiteboard တွေ သုံးလို့ရနေတာပဲလေ။ အိမ်မှာဆို လူတွေ ပိုအာရုံစိုက်ပြီး အလုပ်ပိုပြီးတယ်လို့ မထင်ဘူးလား။"
+        },
+        {
+          "speaker": "Htet Htet",
+          "gender": "female",
+          "en": "For some people, yes. Personally, I miss quick face-to-face chats with teammates—especially when training new staff.",
+          "mm": "တချို့လူတွေအတွက် ဟုတ်ပါတယ်။ ကျွန်မကိုယ်တိုင်ကတော့ အဖွဲ့သားတွေနဲ့ မျက်နှာချင်းဆိုင် စကားမြန်မြန်ပြောရတာ—အထူးသဖြင့် ဝန်ထမ်းအသစ်တွေ သင်ပေးရတဲ့အခါမျိုး—ကို သတိရတယ်။"
+        },
+        {
+          "speaker": "Aye Chan",
+          "gender": "female",
+          "en": "Why not suggest a hybrid compromise? If we come to the office two days a week for meetings and work remotely for three days, everyone gets the best of both worlds.",
+          "mm": "Hybrid ညှိနှိုင်းမှုတစ်ခု အကြံပြုကြည့်ရင်ကော။ တစ်ပတ်မှာ နှစ်ရက် ရုံးတက်ပြီး အစည်းအဝေးလုပ်၊ သုံးရက် အိမ်ကလုပ်ရင် အားလုံးအတွက် နှစ်ဖက်စလုံးရဲ့ အကောင်းဆုံးတွေ ရနိုင်တာပေါ့။"
+        },
+        {
+          "speaker": "Kyaw Swar",
+          "gender": "male",
+          "en": "Actually, that makes a lot of sense. You've convinced me—let's propose that in Friday's town hall!",
+          "mm": "တကယ်တော့ အဲဒါ အရမ်းသင့်လျော်တယ်။ မင်းပြောတာ ငါလက်ခံသွားပြီ—သောကြာနေ့ town hall မှာ အဲဒါကို အဆိုပြုကြမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Silent 'gh' in 'Although' & Contrastive Stress",
+      "titleMm": "'Although' မှ အသံမထွက်သော 'gh' နှင့် ဆန့်ကျင်ဘက် အလေးပေးအသံ",
+      "focusSound": "although -> /ɔːlˈðəʊ/ (silent 'gh', voiced 'th')",
+      "tipEn": "In 'although' and 'though', the letters 'gh' are completely silent! Say 'all-THOH' (/ɔːlˈðəʊ/). Also, when contrasting two sides, stress the contrast words ('ONE hand' vs. 'OTH-er hand').",
+      "tipMm": "'although' နဲ့ 'though' မှာ 'gh' က လုံးဝအသံမထွက်ပါဘူး—'အောလ်-သိုး' (/ɔːlˈðəʊ/) လို့ပဲ ထွက်ပါတယ်။ နှစ်ဖက်အမြင်နှိုင်းယှဉ်တဲ့အခါ 'ONE hand' နဲ့ 'OTH-er hand' ကို အလေးပေးပြောပါ။",
+      "examples": [
+        {
+          "text": "al-THOUGH / even THOUGH",
+          "mmPhonetic": "အောလ်-သိုး / အီးဗန် သိုး",
+          "noteMm": "'gh' ကို အသံမထွက်ဘဲ နူးညံ့တဲ့ 'သိုး' (/ðəʊ/) နဲ့ အဆုံးသတ်ပါ။"
+        },
+        {
+          "text": "On the OTH-er hand...",
+          "mmPhonetic": "အွန် သဲ အား-သား ဟန့်ဒ်...",
+          "noteMm": "'other' ကို အလေးပေးခြင်းဖြင့် ဆန့်ကျင်ဘက်အမြင် စပြီဆိုတာ နားထောင်သူ ချက်ချင်းသိပါတယ်။"
+        },
+        {
+          "text": "I SEE your point, BUT...",
+          "mmPhonetic": "အိုင် စီး ယွာ ပွိုင့်၊ ဘတ်...",
+          "noteMm": "'SEE' ကို ညင်သာစွာ အလေးပေးပြီးမှ 'but' နဲ့ ဆက်ပြောပါ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What drawback of remote work does Htet Htet mention first?",
+      "promptMm": "ထက်ထက်က အိမ်ကအလုပ်လုပ်ခြင်းရဲ့ ဘယ်အားနည်းချက်ကို ပထမဆုံး ထောက်ပြသွားသလဲ။",
+      "audioText": "I see your point, Kyaw Swar, and saving commute time is a huge advantage. On the other hand, I find it harder to brainstorm creative ideas over video calls.",
+      "options": [
+        { "id": "a", "textEn": "Internet connections are always slow at home." },
+        { "id": "b", "textEn": "It is harder to brainstorm creative ideas over video calls." },
+        { "id": "c", "textEn": "Commute time is too long." },
+        { "id": "d", "textEn": "Remote workers work fewer hours." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She says brainstorming creative ideas over video calls feels harder.",
+      "feedbackMm": "မှန်ပါတယ်။ Video call ကနေ ဖန်တီးမှုအိုင်ဒီယာတွေ ဆွေးနွေးရတာ ပိုခက်တယ်လို့ ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Aye Chan's proposal and decide if the statement is True or False.",
+      "promptMm": "အေးချမ်းရဲ့ အကြံပြုချက်ကို နားထောင်ပြီး မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "audioText": "Why not suggest a hybrid compromise? If we come to the office two days a week for meetings and work remotely for three days, everyone gets the best of both worlds.",
+      "statementEn": "Aye Chan suggests coming to the office three days a week and working remotely for two days.",
+      "statementMm": "အေးချမ်းက တစ်ပတ်မှာ သုံးရက်ရုံးတက်ပြီး နှစ်ရက်အိမ်ကအလုပ်လုပ်ဖို့ အကြံပြုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She suggests TWO days in the office and THREE days remotely.",
+      "feedbackMm": "မှားပါတယ်။ နှစ်ရက်ရုံးတက်ပြီး သုံးရက်အိမ်ကလုပ်ဖို့ အကြံပြုတာပါ။"
+    },
+    {
+      "id": "b1-u2-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3 (Typed)",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Listen to Kyaw Swar's final reaction and type the two missing words.",
+      "promptMm": "ကျော်စွာရဲ့ နောက်ဆုံးတုံ့ပြန်ချက်ကို နားထောင်ပြီး လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "Actually, that makes a lot of sense. You've convinced me—let's propose that in Friday's town hall!",
+      "mode": "type",
+      "sentenceParts": [
+        "Actually, that makes a lot of ",
+        ". You've ",
+        " me!"
+      ],
+      "correctAnswers": ["sense", "convinced"],
+      "hintMm": "'သင့်လျော်တယ် / အဓိပ္ပာယ်ရှိတယ်' (makes sense) နဲ့ 'လက်ခံအောင်နားချနိုင်ခဲ့တယ်' (convinced) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great ears! 'That makes a lot of sense' and 'You've convinced me' are natural ways to agree after a debate.",
+      "feedbackMm": "အကြားစွမ်းရည် အရမ်းကောင်းပါတယ်။ 'makes sense' နဲ့ 'convinced' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I see your point, ... On the other hand, ...",
+          "mm": "မင်းပြောတာ နားလည်ပါတယ် ... တစ်ဖက်မှာတော့ ..."
+        },
+        {
+          "en": "Everyone gets the best of both worlds.",
+          "mm": "နှစ်ဖက်စလုံးရဲ့ အကောင်းဆုံးအချက်တွေကို ရနိုင်ပါတယ်။"
+        },
+        {
+          "en": "That makes a lot of sense. You've convinced me.",
+          "mm": "အဲဒါ အရမ်းသင့်လျော်တယ်။ မင်းပြောတာ လက်ခံသွားပြီ။"
+        }
+      ],
+      "closingNoteEn": "Next, practice voicing your opinions and polite counter-arguments out loud!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ကိုယ့်အမြင်နဲ့ ယဉ်ကျေးတဲ့ တန်ပြန်အမြင်တွေကို အသံထွက်ပြောလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

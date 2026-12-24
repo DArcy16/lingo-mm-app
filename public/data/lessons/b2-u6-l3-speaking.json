@@ -1,0 +1,209 @@
+{
+  "lessonId": "b2-u6-l3",
+  "unitId": "b2-u6",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Discussing Risk & Financial Trade-Offs",
+  "titleMm": "ငွေကြေးအန္တရာယ်နှင့် ရွေးချယ်မှုများကို ချင့်ချိန်ပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u6-l4",
+  "slides": [
+    {
+      "id": "b2-u6-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking Clearly About Money & Risk",
+      "titleMm": "ငွေကြေးနှင့် အန္တရာယ်အကြောင်း ရှင်းလင်းချင့်ချိန် ပြောဆိုခြင်း",
+      "scenarioEn": "Whether advising a friend not to gamble their emergency fund or discussing pricing with business partners, B2 English helps you explain financial trade-offs calmly without sounding pushy.",
+      "scenarioMm": "မိတ်ဆွေတစ်ဦးကို အရေးပေါ်စုငွေအားလုံး မစွန့်စားမိအောင် အကြံပေးရာတွင်ဖြစ်စေ၊ လုပ်ငန်းမိတ်ဖက်များနှင့် ဈေးနှုန်းဆွေးနွေးရာတွင်ဖြစ်စေ ငွေကြေးရွေးချယ်မှုများကို တည်ငြိမ်စွာရှင်းပြနိုင်ရန် လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Master double-comparative rhythm, 1.0x shadowing, and two practical personal/SME finance roleplays.",
+      "goalMm": "Double Comparative အသံအနိမ့်အမြင့်၊ 1.0x အသံတုလေ့ကျင့်ခန်းနှင့် ငွေကြေးဆွေးနွေးမှု Roleplay (၂) ခုကို လေ့ကျင့်ရန်။"
+    },
+    {
+      "id": "b2-u6-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "The Risk-and-Reward Rhythm Model",
+      "titleMm": "အန္တရာယ်နှင့် အကျိုးအမြတ် နှိုင်းယှဉ်ပြောဆိုပုံ စံပြဝါကျ",
+      "targetPhrase": "The more volatile the market becomes, the more important it is to diversify.",
+      "syllables": [
+        "The more VOL-a-tile",
+        "the MAR-ket be-COMES,",
+        "the more im-POR-tant",
+        "it is to",
+        "di-VER-si-fy."
+      ],
+      "mmPhonetic": "ဒီ မော ဗော့-လ-တိုင်းလ် ဒီ မား-ကက်တ် ဘီ-ခမ်းစ်၊ ဒီ မော အင်-ပေါ-တန့်တ် အစ် အစ်စ် တူ ဒိုင်-ဗား-ဆီ-ဖိုင်း။",
+      "meaningMm": "ဈေးကွက် ပိုမိုမတည်မငြိမ်ဖြစ်လာလေ၊ ခွဲဝေရင်းနှီးမြှုပ်နှံဖို့ ပိုမိုအရေးကြီးလေပါပဲ။",
+      "usageTipMm": "ပထမအပိုင်းအဆုံး (becomes) မှာ အသံကို အနည်းငယ်တင်ထားပြီး ဒုတိယအပိုင်းအဆုံး (diversify) မှာ အသံချပိတ်ခြင်းက Double Comparative ရဲ့ ချိန်ခွင်လျှာကို ပေါ်လွင်စေပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Giving a Measured Forecast",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — သတိထားခန့်မှန်းချက် ပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.0x speed, stressing 'projected' and 'marginally'.",
+      "promptMm": "'projected' နှင့် 'marginally' ကို ရှင်းလင်းစွာဖိထွက်ပြီး 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Although shipping costs are projected to rise marginally, diversifying our suppliers should protect our operating margin.",
+      "mmPhonetic": "အောလ်-သိုး ရှစ်ပ်-ပင်း ခေါ့စ်တ်စ် အာ ပရို-ဂျက်ခ်-တက်ဒ် တူ ရိုက်စ် မာ-ဂျင်-နယ်လ်-လီ၊ ဒိုင်-ဗား-ဆီ-ဖိုင်း-ယင်း အာဝါ ဆ-ပလိုင်း-ယားစ် ရှွတ်ဒ် ပရို-တက်ခ်တ် အာဝါ အော့ပ်-ပ-ရိတ်-တင်း မာ-ဂျင်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u6-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Prioritizing Liquidity",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ငွေသားအရန်ထားရှိမှုကို ဦးစားပေးပြောဆိုခြင်း",
+      "promptEn": "Keep a calm, advisory tone across both clauses.",
+      "promptMm": "ဝါကျနှစ်ပိုင်းစလုံးကို တည်ငြိမ်သော အကြံပေးလေသံဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Before chasing higher returns, make sure you hold a three-month cash buffer for liquidity.",
+      "mmPhonetic": "ဘီ-ဖော ချေ့စ်-ဆင်း ဟိုင်း-ယာ ရီ-တန်းစ်၊ မိတ်ခ် ရှူး-ဝါ ယူ ဟိုးလ်ဒ် အ သရီး-မန့်သ် ခက်ရှ် ဘပ်ဖ်-ဖာ ဖော လီ-ကွစ်-ဒ-တီ။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u6-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Advising a Friend on Emergency Savings",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၁) — အရေးပေါ်စုငွေအတွက် မိတ်ဆွေကို အကြံပေးခြင်း",
+      "partnerName": "Ko Hlaing",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Everyone online says this new coin could double in a month! I'm thinking of putting all my emergency savings into it.",
+      "partnerLineMm": "အွန်လိုင်းမှာ လူတိုင်းက ဒီကွိုင်အသစ်က တစ်လအတွင်း နှစ်ဆတက်နိုင်တယ်လို့ ပြောနေကြတယ်။ ကျွန်တော့်အရေးပေါ်စုငွေအားလုံး ထည့်လိုက်ရမလား စဉ်းစားနေတယ်။",
+      "userPromptEn": "Caution Ko Hlaing gently about volatile swings, advise keeping his emergency buffer for liquidity, and suggest diversifying only spare funds.",
+      "userPromptMm": "အတက်အကျကြမ်းနိုင်ကြောင်း ညင်သာစွာသတိပေးပြီး အရေးပေါ်စုငွေကို liquidity အတွက် ချန်ထားကာ ပိုလျှံငွေကိုသာ ခွဲဝေရင်းနှီးသင့်ကြောင်း ကိုလှိုင်ကို အကြံပေးပါ။",
+      "expectedKeywords": [
+        "volatile",
+        "liquidity",
+        "diversify",
+        "buffer"
+      ]
+    },
+    {
+      "id": "b2-u6-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Pricing Strategy for a Small Online Shop",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၂) — အွန်လိုင်းဆိုင်ငယ်အတွက် ဈေးနှုန်းဗျူဟာ",
+      "partnerName": "Ma Poe",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "My packaging and delivery costs jumped again this month. Should I absorb the loss or hike prices by 20% right away?",
+      "partnerLineMm": "ဒီလ ထုပ်ပိုးခနဲ့ ပို့ဆောင်ခတွေ ထပ်တက်သွားပြန်ပြီ။ အရှုံးခံပြီး ဆက်ရောင်းရမလား၊ ဈေးကို ၂၀% ချက်ချင်းတင်လိုက်ရမလား။",
+      "userPromptEn": "Suggest a middle path: adjust prices marginally to protect her margin while diversifying suppliers to keep costs steady.",
+      "userPromptMm": "အလယ်အလတ်နည်းလမ်းအဖြစ် အမြတ်အစွန်းကာကွယ်ရန် ဈေးနှုန်းကို အနည်းငယ်ညှိပြီး ကုန်ပစ္စည်းပေးသွင်းသူ ခွဲဝေရှာဖွေသင့်ကြောင်း မပိုးကို အကြံပြုပါ။",
+      "expectedKeywords": [
+        "marginally",
+        "margin",
+        "diversify",
+        "costs"
+      ]
+    },
+    {
+      "id": "b2-u6-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Most Credible Financial Forecast",
+      "titleMm": "အယုံကြည်ရဆုံး ဘဏ္ဍာရေးခန့်မှန်းချက်ကို ရွေးပါ",
+      "promptEn": "In a business review, which statement sounds most grounded and B2-appropriate?",
+      "promptMm": "လုပ်ငန်းသုံးသပ်ချက်အစည်းအဝေးတွင် မည်သည့်ခန့်မှန်းချက်က အခြေအမြစ်အရှိဆုံးနှင့် B2 အဆင့်အကိုက်ညီဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Our profit will definitely triple next month—guaranteed!",
+          "textMm": "နောက်လ ကျွန်တော်တို့အမြတ် သုံးဆတက်မှာ သေချာပေါက် အာမခံတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "With raw material costs projected to stabilize, our net margin is expected to recover steadily in Q3.",
+          "textMm": "ကုန်ကြမ်းဈေးနှုန်းများ တည်ငြိမ်လာမည်ဟု ခန့်မှန်းရသဖြင့် Q3 တွင် ကျွန်တော်တို့ အသားတင်အမြတ် တဖြည်းဖြည်း ပြန်တက်လာမည်ဟု မျှော်မှန်းရသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Markets go up and down randomly, so planning is pointless.",
+          "textMm": "ဈေးကွက်က ထင်သလိုတက်လိုက်ကျလိုက်မို့ စီမံကိန်းဆွဲတာ အလကားပါပဲ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Inflation never affects small shops.",
+          "textMm": "ငွေကြေးဖောင်းပွမှုက ဆိုင်ငယ်လေးတွေကို ဘယ်တော့မှ မထိခိုက်ပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Pairing 'projected to stabilize' with 'expected to recover steadily' shows calm analytical credibility.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'projected to stabilize' နဲ့ 'expected to recover steadily' တွဲသုံးတာက တည်ငြိမ်ရင့်ကျက်တဲ့ ဘဏ္ဍာရေးအမြင်ကို ပြသပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Degree Adverbs to Chart Movements",
+      "titleMm": "ပြောင်းလဲမှုပြ ကြိယာဝိသေသနများနှင့် ဈေးကွက်လှုပ်ရှားမှုကို တွဲပါ",
+      "promptEn": "Pair each B2 trend adverb with the movement it describes.",
+      "promptMm": "B2 လားရာပြ ကြိယာဝိသေသနတစ်ခုစီကို ၎င်းဖော်ပြသော ဈေးကွက်လှုပ်ရှားမှုနှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "rise sharply",
+          "right": "Jump up suddenly by a large percentage"
+        },
+        {
+          "id": "p2",
+          "left": "adjust marginally",
+          "right": "Change by a very small, modest amount"
+        },
+        {
+          "id": "p3",
+          "left": "recover steadily",
+          "right": "Improve smoothly and consistently over time"
+        },
+        {
+          "id": "p4",
+          "left": "fluctuate wildly",
+          "right": "Swing up and down unpredictably"
+        }
+      ],
+      "feedbackEn": "All four matched! Precise adverbs let you describe any chart or budget report clearly.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ ဒီကြိယာဝိသေသနတွေက ဘယ်ဇယား ဒါမှမဟုတ် ဘတ်ဂျက်အစီရင်ခံစာကိုမဆို တိကျစွာရှင်းပြနိုင်စေပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a Spoken Double Comparative",
+      "titleMm": "စကားပြော Double Comparative ဝါကျတည်ဆောက်ပါ",
+      "promptEn": "Order the chunks to link inflation to household purchasing power.",
+      "promptMm": "ငွေကြေးဖောင်းပွမှုနှင့် ငွေသားဝယ်ယူနိုင်စွမ်းကို ချိတ်ဆက်သည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ငွေကြေးဖောင်းပွမှု ကြာရှည်စွာမြင့်တက်နေလေ၊ စုငွေများကို ခွဲဝေထားရန် ပိုမိုအရေးကြီးလေဖြစ်သည်။",
+      "scrambledWords": [
+        "the more vital",
+        "inflation stays high,",
+        "The longer",
+        "diversifying savings becomes."
+      ],
+      "correctOrder": [
+        "The longer",
+        "inflation stays high,",
+        "the more vital",
+        "diversifying savings becomes."
+      ],
+      "feedbackEn": "Smooth and memorable! 'The longer…, the more vital…' lands with real impact in spoken English.",
+      "feedbackMm": "ချောမွေ့ပြီး မှတ်သားရလွယ်ပါတယ်။ 'The longer…, the more vital…' ပုံစံက စကားပြောမှာ အလွန်ထိရောက်ပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "The more volatile…, the more important…",
+          "mm": "ပိုမတည်ငြိမ်လေ… ပိုအရေးကြီးလေ…"
+        },
+        {
+          "en": "hold a three-month cash buffer for liquidity",
+          "mm": "ငွေသားအဆင်သင့်ရှိရန် သုံးလစာ အရန်ငွေထားရှိသည်"
+        },
+        {
+          "en": "projected to rise marginally / recover steadily",
+          "mm": "အနည်းငယ်တက်မည် / တဖြည်းဖြည်းပြန်တက်မည်ဟု ခန့်မှန်းရသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read a practical business finance article on why cash flow often matters more than paper profits.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ စာရင်းပေါ်ကအမြတ်ထက် ငွေသားစီးဆင်းမှုက ဘာကြောင့် ပိုအရေးကြီးလဲဆိုတဲ့ ဆောင်းပါးကို ဖတ်ရှုကြပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "lessonId": "a1-u6-l1",
+  "unitId": "a1-u6",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Places & Directions: Foundation & Core Vocab",
+  "titleMm": "နေရာများနှင့် လမ်းညွှန်ခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u6-l2",
+  "slides": [
+    {
+      "id": "a1-u6-l1-s1",
+      "type": "intro",
+      "titleEn": "Find Your Way Around Town",
+      "titleMm": "မြို့ထဲမှာ လမ်းမေးခြင်းနှင့် လမ်းညွှန်ခြင်း",
+      "scenarioEn": "Learn essential place words and direction phrases so you can ask for help and guide others clearly.",
+      "scenarioMm": "မြို့ထဲသွားလာတဲ့အခါ နေရာမေးတာနဲ့ လမ်းညွှန်ပေးတာတွေကို ရှင်းရှင်းလင်းလင်း ပြောတတ်အောင် လေ့လာပါမယ်။",
+      "goalEn": "Master 6 direction & place phrases plus 'Where is the...?' and location prepositions (next to, across from).",
+      "goalMm": "လမ်းညွှန်ဝေါဟာရ ၆ ခု၊ 'Where is the...?' မေးခွန်းနဲ့ နေရာပြစကားလုံး (next to, across from) တွေကို မှန်ကန်စွာ သုံးနိုင်မည်။",
+      "previewWords": [
+        {
+          "word": "go straight",
+          "mm": "တည့်တည့်သွားပါ",
+          "phonetic": "/ɡəʊ streɪt/"
+        },
+        {
+          "word": "turn left",
+          "mm": "ဘယ်ဘက်ကွေ့ပါ",
+          "phonetic": "/tɜːn left/"
+        },
+        {
+          "word": "next to",
+          "mm": "ဘေးမှာ",
+          "phonetic": "/nekst tuː/"
+        },
+        {
+          "word": "bus stop",
+          "mm": "ဘတ်စ်ကားမှတ်တိုင်",
+          "phonetic": "/bʌs stɒp/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Places & Directions Cards",
+      "titleMm": "အဓိက နေရာနှင့် လမ်းညွှန် ဝေါဟာရကတ်များ",
+      "cards": [
+        {
+          "id": "v-go-straight",
+          "word": "go straight",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/ɡəʊ streɪt/",
+          "mm": "တည့်တည့်သွားသည်",
+          "exampleEn": "Go straight for two minutes.",
+          "exampleMm": "နှစ်မိနစ်လောက် တည့်တည့်သွားပါ။"
+        },
+        {
+          "id": "v-turn-left-right",
+          "word": "turn left / turn right",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/tɜːn left / raɪt/",
+          "mm": "ဘယ်ကွေ့သည် / ညာကွေ့သည်",
+          "exampleEn": "Turn left at the corner.",
+          "exampleMm": "လမ်းထောင့်မှာ ဘယ်ဘက်ကွေ့ပါ။"
+        },
+        {
+          "id": "v-next-to",
+          "word": "next to",
+          "partOfSpeech": "preposition",
+          "phonetic": "/nekst tuː/",
+          "mm": "ဘေးကပ်လျက်မှာ",
+          "exampleEn": "The café is next to the bank.",
+          "exampleMm": "ကော်ဖီဆိုင်က ဘဏ်ရဲ့ဘေးမှာ ရှိတယ်။"
+        },
+        {
+          "id": "v-across-from",
+          "word": "across from",
+          "partOfSpeech": "preposition",
+          "phonetic": "/əˈkrɒs frɒm/",
+          "mm": "မျက်နှာချင်းဆိုင်မှာ",
+          "exampleEn": "The bus stop is across from the park.",
+          "exampleMm": "ဘတ်စ်ကားမှတ်တိုင်က ပန်းခြံနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိတယ်။"
+        },
+        {
+          "id": "v-bus-stop",
+          "word": "bus stop",
+          "partOfSpeech": "noun",
+          "phonetic": "/bʌs stɒp/",
+          "mm": "ဘတ်စ်ကားမှတ်တိုင်",
+          "exampleEn": "Excuse me, where is the nearest bus stop?",
+          "exampleMm": "တစ်ဆိတ်လောက် အနီးဆုံးဘတ်စ်ကားမှတ်တိုင်က ဘယ်မှာလဲခင်ဗျာ။"
+        },
+        {
+          "id": "v-pharmacy",
+          "word": "pharmacy",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈfɑː.mə.si/",
+          "mm": "ဆေးဆိုင်",
+          "exampleEn": "There is a pharmacy next to the bakery.",
+          "exampleMm": "မုန့်တိုက်ဘေးမှာ ဆေးဆိုင်တစ်ဆိုင် ရှိတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Asking 'Where is...?' & Giving Directions",
+      "titleMm": "လမ်းမေးခြင်း ('Where is...?') နှင့် လမ်းညွှန်ပေးခြင်း",
+      "ruleTitleEn": "Start with 'Excuse me, where is the...?' + Use base verbs to guide",
+      "ruleTitleMm": "'Excuse me, where is the...?' နဲ့ ယဉ်ကျေးစွာမေးပြီး မူရင်းကြိယာ (Go / Turn) နဲ့ လမ်းညွှန်ပါ",
+      "explanationEn": "To ask for a place politely, start with 'Excuse me, where is the [place]?'. To give directions, start directly with the base verb: 'Go straight', 'Turn left', 'Walk two blocks'.",
+      "explanationMm": "နေရာတစ်ခုကို ယဉ်ကျေးစွာမေးချင်ရင် 'Excuse me, where is the [နေရာ]?' လို့ စမေးပါ။ လမ်းညွှန်ပေးတဲ့အခါ Subject (You) မထည့်ဘဲ ကြိယာအရင်း (Go straight / Turn right) နဲ့ တိုက်ရိုက်စပြောရပါတယ်။",
+      "formula": "Excuse me, where is the [place]?  →  Go straight & turn left.",
+      "examples": [
+        {
+          "en": "Excuse me, where is the pharmacy?",
+          "mm": "တစ်ဆိတ်လောက် ဆေးဆိုင်က ဘယ်မှာလဲခင်ဗျာ။",
+          "highlight": "where is"
+        },
+        {
+          "en": "Go straight and turn right at the corner.",
+          "mm": "တည့်တည့်သွားပြီး လမ်းထောင့်မှာ ညာဘက်ကွေ့ပါ။",
+          "highlight": "Go straight"
+        },
+        {
+          "en": "It is next to the bank, across from the park.",
+          "mm": "ဘဏ်ဘေးမှာ၊ ပန်းခြံနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိပါတယ်။",
+          "highlight": "next to"
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l1-s4",
+      "type": "match_pairs",
+      "promptEn": "Match each English direction phrase with its Myanmar meaning.",
+      "promptMm": "လမ်းညွှန် အင်္ဂလိပ်စကားစုများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "go straight",
+          "rightText": "တည့်တည့်သွားပါ",
+          "audioText": "go straight"
+        },
+        {
+          "id": "p2",
+          "leftText": "turn right",
+          "rightText": "ညာဘက်ကွေ့ပါ",
+          "audioText": "turn right"
+        },
+        {
+          "id": "p3",
+          "leftText": "next to",
+          "rightText": "ဘေးမှာ",
+          "audioText": "next to"
+        },
+        {
+          "id": "p4",
+          "leftText": "across from",
+          "rightText": "မျက်နှာချင်းဆိုင်မှာ",
+          "audioText": "across from"
+        }
+      ],
+      "feedbackEn": "Great match! These four phrases cover almost any walking direction.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဒီလေးခုသိထားရင် ဘယ်နေရာမဆို လွယ်လွယ်ကူကူ လမ်းညွှန်နိုင်ပါပြီ။",
+      "srsSeed": {
+        "term": "across from",
+        "meaningMm": "မျက်နှာချင်းဆိုင်မှာ",
+        "exampleEn": "The bookstore is across from the bus stop."
+      }
+    },
+    {
+      "id": "a1-u6-l1-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the direction sentence with the right location phrase.",
+      "promptMm": "နေရာပြစကားလုံး အမှန်ကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "The pharmacy is ",
+        " the bank."
+      ],
+      "correctAnswers": [
+        "next to"
+      ],
+      "wordBank": [
+        "next to",
+        "straight",
+        "turn"
+      ],
+      "hintMm": "ဘဏ်ရဲ့ဘေးမှာ ရှိတယ်လို့ ပြောချင်ရင် 'next to' ကို သုံးပါတယ်။",
+      "feedbackEn": "Spot on! 'next to' tells someone two places are right beside each other.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ဘေးချင်းကပ်လျက်ရှိတာကို 'next to' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l1-s6",
+      "type": "mcq",
+      "promptEn": "Which sentence politely asks for the location of the bus stop?",
+      "promptMm": "ဘတ်စ်ကားမှတ်တိုင်နေရာကို ယဉ်ကျေးစွာ မေးထားတဲ့ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Excuse me, where is the bus stop?",
+          "textMm": "Excuse me, where is the bus stop?"
+        },
+        {
+          "id": "b",
+          "textEn": "Bus stop where?",
+          "textMm": "Bus stop where?"
+        },
+        {
+          "id": "c",
+          "textEn": "What time is the bus stop?",
+          "textMm": "What time is the bus stop?"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Yes! Starting with 'Excuse me, where is the...?' is polite and natural.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Excuse me, where is the...?' လို့ စမေးတာက အယဉ်ကျေးဆုံးပါ။"
+    },
+    {
+      "id": "a1-u6-l1-s7",
+      "type": "recap",
+      "titleEn": "Direction Basics Unlocked!",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Excuse me, where is the pharmacy?",
+          "mm": "တစ်ဆိတ်လောက် ဆေးဆိုင်က ဘယ်မှာလဲခင်ဗျာ။"
+        },
+        {
+          "en": "Go straight and turn left at the corner.",
+          "mm": "တည့်တည့်သွားပြီး လမ်းထောင့်မှာ ဘယ်ဘက်ကွေ့ပါ။"
+        },
+        {
+          "en": "It is next to the bank.",
+          "mm": "ဘဏ်ရဲ့ဘေးမှာ ရှိပါတယ်။"
+        },
+        {
+          "en": "It is across from the park.",
+          "mm": "ပန်းခြံနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next up: listen to a real street conversation helping a visitor find a pharmacy and bus stop!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ခရီးသွားတစ်ဦးကို လမ်းညွှန်ပေးနေတဲ့ စကားဝိုင်းကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

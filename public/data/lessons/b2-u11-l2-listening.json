@@ -1,0 +1,210 @@
+{
+  "lessonId": "b2-u11-l2",
+  "unitId": "b2-u11",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Post-Screening Film Festival Debrief",
+  "titleMm": "ရုပ်ရှင်ပွဲတော်အပြီး သုံးသပ်ဆွေးနွေးခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u11-l3",
+  "slides": [
+    {
+      "id": "b2-u11-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to Nuanced Opinions",
+      "titleMm": "အနုစိတ်သုံးသပ်ချက်များကို နားထောင်ခြင်း",
+      "scenarioEn": "After an indie film festival screening, Ma Poe Ei (Film Critic), Ko Aung Myo (Visual Designer), and Ma Hsu Myat (Screenwriter) debate the film's pacing, visuals, and character depth.",
+      "scenarioMm": "အင်ဒီရုပ်ရှင်ပွဲတော် ပြသမှုအပြီးတွင် မပိုးအိ (ရုပ်ရှင်ဝေဖန်ရေး)၊ ကိုအောင်မျိုး (ဒီဇိုင်နာ) နှင့် မဆုမြတ် (ဇာတ်ညွှန်းရေးဆရာ) တို့က ဇာတ်လမ်းအရှိန်အဟုန်၊ ရိုက်ကူးမှုနှင့် ဇာတ်ကောင်အနက်အရှိုင်းတို့ကို ဆွေးနွေးနေကြသည်။",
+      "goalEn": "Distinguish partial agreement, concessions, and contrasting artistic viewpoints at 1.0x speed.",
+      "goalMm": "1.0x အမြန်နှုန်းတွင် တစ်စိတ်တစ်ပိုင်းသဘောတူမှု၊ ချိန်ညှိဝေဖန်မှုနှင့် မတူညီသော အနုပညာအမြင်များကို ခွဲခြားနားလည်ရန်။"
+    },
+    {
+      "id": "b2-u11-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Track Each Speaker's Stance",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - တစ်ဦးချင်းစီ၏ အမြင်ကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice who criticizes the pacing, who defends the stillness, and who praises the grandmother character.",
+      "contextHintMm": "ဇာတ်လမ်းအရှိန်အဟုန်ကို ဘယ်သူဝေဖန်သလဲ၊ ငြိမ်သက်မှုကို ဘယ်သူကာကွယ်ပြောသလဲနှင့် အဘွားဇာတ်ကောင်ကို ဘယ်သူချီးကျူးသလဲ သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Poe Ei",
+          "gender": "female",
+          "en": "So, what did you both make of the opening film? Much as I admired the evocative cinematography, I felt the pacing dragged a little in the second act.",
+          "mm": "ကဲ ဖွင့်ပွဲရုပ်ရှင်ကို နှစ်ယောက်လုံး ဘယ်လိုမြင်လဲ။ ခံစားချက်ကို နိုးထစေတဲ့ ရိုက်ကူးမှုအနုပညာကို အရမ်းသဘောကျပေမဲ့ ဒုတိယပိုင်းမှာ ဇာတ်လမ်းအရှိန်အဟုန် နည်းနည်းလေးနှေးသွားသလို ခံစားရတယ်။"
+        },
+        {
+          "speaker": "Ko Aung Myo",
+          "gender": "male",
+          "en": "Slow though the middle section was, I actually think the stillness worked. Every frame looked like an oil painting, and the rain scenes had real emotional resonance.",
+          "mm": "အလယ်ပိုင်းက နှေးပေမဲ့ အဲဒီငြိမ်သက်မှုက အလုပ်ဖြစ်တယ်လို့ ကျွန်တော်ထင်တယ်။ မြင်ကွင်းတိုင်းက ဆီဆေးပန်းချီကားလိုပဲ၊ မိုးရွာတဲ့အခန်းတွေဆို ရင်ထဲတကယ်စွဲထင်ကျန်ရစ်စေတယ်။"
+        },
+        {
+          "speaker": "Ma Hsu Myat",
+          "gender": "female",
+          "en": "I agree with Ko Aung Myo on the visuals. What impressed me most as a writer was the nuanced portrait of the grandmother—far from being a cliché, she felt completely real.",
+          "mm": "ရုပ်ပိုင်းဆိုင်ရာမှာတော့ ကိုအောင်မျိုးနဲ့ သဘောတူတယ်။ ဇာတ်ညွှန်းရေးသူတစ်ယောက်အနေနဲ့ ကျွန်မကို အထင်ကြီးဆုံးက အဘွားဇာတ်ကောင်ကို အနုစိတ်ပုံဖော်ထားတာပဲ—ပုံသေကားကျမဟုတ်ဘဲ တကယ်အသက်ဝင်နေတယ်။"
+        },
+        {
+          "speaker": "Ma Poe Ei",
+          "gender": "female",
+          "en": "Fair point. Far from being derivative of mainstream melodramas, the director trusted silence instead of loud background music. I'd still trim ten minutes, though!",
+          "mm": "ဟုတ်ပါတယ်။ ပင်မရေစီးကြောင်း ဒရာမာတွေကို ကူးယူမထားဘဲ ဒါရိုက်တာက ဆူညံတဲ့နောက်ခံတေးဂီတအစား တိတ်ဆိတ်မှုကို ယုံကြည်အသုံးချသွားတာ ကောင်းတယ်။ ဒါပေမဲ့ ဆယ်မိနစ်လောက်တော့ ဖြတ်ချင်သေးတယ်!"
+        }
+      ]
+    },
+    {
+      "id": "b2-u11-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Concessive Structures in Action",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - စကားဝိုင်းထဲမှ ချိန်ညှိဝေဖန်ပုံများ",
+      "speechRate": 1.0,
+      "contextHintEn": "Pay attention to 'Much as I admired…', 'Slow though…', and 'Far from being…' in natural speech.",
+      "contextHintMm": "သဘာဝစကားပြောထဲတွင် 'Much as I admired…' ၊ 'Slow though…' နှင့် 'Far from being…' သုံးသွားပုံကို လေ့လာပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Poe Ei",
+          "gender": "female",
+          "en": "So, what did you both make of the opening film? Much as I admired the evocative cinematography, I felt the pacing dragged a little in the second act.",
+          "mm": "ကဲ ဖွင့်ပွဲရုပ်ရှင်ကို နှစ်ယောက်လုံး ဘယ်လိုမြင်လဲ။ ခံစားချက်ကို နိုးထစေတဲ့ ရိုက်ကူးမှုအနုပညာကို အရမ်းသဘောကျပေမဲ့ ဒုတိယပိုင်းမှာ ဇာတ်လမ်းအရှိန်အဟုန် နည်းနည်းလေးနှေးသွားသလို ခံစားရတယ်။"
+        },
+        {
+          "speaker": "Ko Aung Myo",
+          "gender": "male",
+          "en": "Slow though the middle section was, I actually think the stillness worked. Every frame looked like an oil painting, and the rain scenes had real emotional resonance.",
+          "mm": "အလယ်ပိုင်းက နှေးပေမဲ့ အဲဒီငြိမ်သက်မှုက အလုပ်ဖြစ်တယ်လို့ ကျွန်တော်ထင်တယ်။ မြင်ကွင်းတိုင်းက ဆီဆေးပန်းချီကားလိုပဲ၊ မိုးရွာတဲ့အခန်းတွေဆို ရင်ထဲတကယ်စွဲထင်ကျန်ရစ်စေတယ်။"
+        },
+        {
+          "speaker": "Ma Hsu Myat",
+          "gender": "female",
+          "en": "I agree with Ko Aung Myo on the visuals. What impressed me most as a writer was the nuanced portrait of the grandmother—far from being a cliché, she felt completely real.",
+          "mm": "ရုပ်ပိုင်းဆိုင်ရာမှာတော့ ကိုအောင်မျိုးနဲ့ သဘောတူတယ်။ ဇာတ်ညွှန်းရေးသူတစ်ယောက်အနေနဲ့ ကျွန်မကို အထင်ကြီးဆုံးက အဘွားဇာတ်ကောင်ကို အနုစိတ်ပုံဖော်ထားတာပဲ—ပုံသေကားကျမဟုတ်ဘဲ တကယ်အသက်ဝင်နေတယ်။"
+        },
+        {
+          "speaker": "Ma Poe Ei",
+          "gender": "female",
+          "en": "Fair point. Far from being derivative of mainstream melodramas, the director trusted silence instead of loud background music. I'd still trim ten minutes, though!",
+          "mm": "ဟုတ်ပါတယ်။ ပင်မရေစီးကြောင်း ဒရာမာတွေကို ကူးယူမထားဘဲ ဒါရိုက်တာက ဆူညံတဲ့နောက်ခံတေးဂီတအစား တိတ်ဆိတ်မှုကို ယုံကြည်အသုံးချသွားတာ ကောင်းတယ်။ ဒါပေမဲ့ ဆယ်မိနစ်လောက်တော့ ဖြတ်ချင်သေးတယ်!"
+        }
+      ]
+    },
+    {
+      "id": "b2-u11-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Stressing Multi-Syllable Arts Words",
+      "titleMm": "ဝဏ္ဏများသော အနုပညာဝေါဟာရများကို ဖိသံမှန်အောင်ထွက်ခြင်း",
+      "focusSound": "Word Stress in 'cinematography', 'evocative', & 2-syllable 'nuanced'",
+      "tipEn": "Keep 'nuanced' to two crisp syllables (NU-anced /ˈnjuː.ɑːnst/, not three). In 'evocative', stress the second syllable (e-VOC-a-tive). In 'cinematography', put the primary stress on -TOG- (ci-ne-ma-TOG-ra-phy).",
+      "tipMm": "'nuanced' ကို ဝဏ္ဏ ၂ ခုသာ (နျူး-အန့်စ်တ်) ထွက်ပါ။ 'evocative' တွင် ဒုတိယဝဏ္ဏ (-VOC-) ကို ဖိထွက်ပြီး 'cinematography' တွင် (-TOG-) ကို အဓိကဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "nuanced",
+          "ipa": "/ˈnjuː.ɑːnst/",
+          "mmGuide": "နျူး-အန့်စ်တ်"
+        },
+        {
+          "word": "evocative",
+          "ipa": "/ɪˈvɒk.ə.tɪv/",
+          "mmGuide": "အီ-ဗော့-က-တစ်ဗ်"
+        },
+        {
+          "word": "cinematography",
+          "ipa": "/ˌsɪn.ə.məˈtɒɡ.rə.fi/",
+          "mmGuide": "ဆီ-န-မ-တော့ဂ်-ရ-ဖီ"
+        }
+      ]
+    },
+    {
+      "id": "b2-u11-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Ko Aung Myo's View",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - ကိုအောင်မျိုး၏ အမြင်",
+      "promptEn": "How does Ko Aung Myo respond to Ma Poe Ei's criticism of the middle section?",
+      "promptMm": "မပိုးအိ၏ အလယ်ပိုင်းနှေးကွေးမှု ဝေဖန်ချက်ကို ကိုအောင်မျိုးက ဘယ်လိုတုံ့ပြန်သနည်း။",
+      "audioText": "Slow though the middle section was, I actually think the stillness worked. Every frame looked like an oil painting, and the rain scenes had real emotional resonance.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "He agrees the middle section should be cut completely.",
+          "textMm": "အလယ်ပိုင်းကို လုံးဝဖြတ်ပစ်သင့်ကြောင်း သဘောတူသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "He concedes it was slow, but feels the stillness enhanced the visual and emotional impact.",
+          "textMm": "နှေးကွေးကြောင်း လက်ခံသော်လည်း ထိုငြိမ်သက်မှုက ရုပ်ပိုင်းနှင့် ခံစားချက်အားကို ပိုကောင်းစေသည်ဟု မြင်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "He says the rain scenes were too loud and distracting.",
+          "textMm": "မိုးရွာသည့်အခန်းများက ဆူညံပြီး အာရုံပျက်စေသည်ဟု ပြောသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "He did not watch the second act of the film.",
+          "textMm": "ဒုတိယပိုင်းကို မကြည့်လိုက်ရကြောင်း ပြောသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! He uses 'Slow though the middle section was' to concede the point before defending its artistic effect.",
+      "feedbackMm": "မှန်ပါတယ်။ နှေးကွေးကြောင်း အရင်လက်ခံ ('Slow though…') ပြီးမှ အနုပညာအရ ထိရောက်မှုရှိကြောင်း ရှင်းပြသွားသည်။"
+    },
+    {
+      "id": "b2-u11-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check: Director's Sound Choice",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - ဒါရိုက်တာ၏ အသံရွေးချယ်မှု",
+      "promptEn": "Listen to Ma Poe Ei's closing remark and decide if the statement is True or False.",
+      "promptMm": "မပိုးအိ၏ နောက်ဆုံးမှတ်ချက်ကို နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "Fair point. Far from being derivative of mainstream melodramas, the director trusted silence instead of loud background music. I'd still trim ten minutes, though!",
+      "statementEn": "Ma Poe Ei thinks the director copied mainstream melodramas by using loud background music.",
+      "statementMm": "မပိုးအိက ဒါရိုက်တာသည် ဆူညံသောနောက်ခံတေးဂီတသုံးပြီး ပင်မရေစီးကြောင်း ဒရာမာများကို ကူးယူထားသည်ဟု ထင်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She says the exact opposite: 'Far from being derivative of mainstream melodramas, the director trusted silence.'",
+      "feedbackMm": "မှားပါတယ်။ သူမက ပင်မရေစီးကြောင်းဒရာမာများကို ကူးယူမထားဘဲ တိတ်ဆိတ်မှုကို အသုံးချသွားကြောင်း ချီးကျူးထားသည်။"
+    },
+    {
+      "id": "b2-u11-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Detail: Character Praise",
+      "titleMm": "နားထောင်မှုအသေးစိတ် - ဇာတ်ကောင်ချီးကျူးချက်",
+      "promptEn": "Listen to Ma Hsu Myat and type the exact adjective she uses to describe the grandmother's portrait.",
+      "promptMm": "မဆုမြတ်၏ စကားကို နားထောင်ပြီး အဘွားဇာတ်ကောင်ပုံဖော်မှုအတွက် သုံးသွားသော နာမဝိသေသနကို ရိုက်ထည့်ပါ။",
+      "audioText": "What impressed me most as a writer was the nuanced portrait of the grandmother—far from being a cliché, she felt completely real.",
+      "mode": "type",
+      "sentenceParts": [
+        "Ma Hsu Myat admired the ",
+        " portrait of the grandmother."
+      ],
+      "correctAnswers": [
+        "nuanced"
+      ],
+      "hintMm": "အနုစိတ်ပြီး သိမ်မွေ့သော (n... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'A nuanced portrait' means a rich, layered, realistic depiction rather than a stereotype.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'a nuanced portrait' ဆိုသည်မှာ ပုံသေကားကျမဟုတ်ဘဲ အလွှာစုံအသက်ဝင်အောင် ပုံဖော်ထားခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u11-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Much as I admired..., I felt...",
+          "mm": "... ကို အရမ်းသဘောကျပေမဲ့ ... လို့ ခံစားရတယ်"
+        },
+        {
+          "en": "Slow though the middle section was, ...",
+          "mm": "အလယ်ပိုင်းက နှေးပေမဲ့ ..."
+        },
+        {
+          "en": "Far from being a cliché / derivative, ...",
+          "mm": "ပုံသေကားကျ / ကူးယူထားတာမဟုတ်ဘဲ ..."
+        }
+      ],
+      "closingNoteEn": "Next, practice giving balanced, constructive artistic feedback out loud in Lesson 3.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ တွင် မျှတပြီး အပြုသဘောဆောင်သော အနုပညာဝေဖန်သုံးသပ်ချက်များကို ကိုယ်တိုင်ပြောဆိုလေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

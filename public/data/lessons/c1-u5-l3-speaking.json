@@ -1,0 +1,209 @@
+{
+  "lessonId": "c1-u5-l3",
+  "unitId": "c1-u5",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Briefing Executives on Global Trade Risks",
+  "titleMm": "ကမ္ဘာ့ကုန်သွယ်ရေးအန္တရာယ်များကို အမှုဆောင်အဆင့် တင်ပြပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u5-l4",
+  "slides": [
+    {
+      "id": "c1-u5-l3-s1",
+      "type": "intro",
+      "titleEn": "Articulating Macro Trade-Offs",
+      "titleMm": "စီးပွားရေးအပေးအယူများကို ရှင်းလင်းတိကျစွာ တင်ပြခြင်း",
+      "scenarioEn": "When advising a CFO or speaking on a trade panel, C1 speakers synthesize multiple risks in one fluent sentence using absolute clauses and formal concessions.",
+      "scenarioMm": "ဘဏ္ဍာရေးအရာရှိချုပ်ကို အကြံပြုချိန် သို့မဟုတ် ကုန်သွယ်ရေးဆွေးနွေးပွဲတွင် ပြောဆိုချိန်၌ C1 အဆင့်ပြောဆိုသူများသည် အန္တရာယ်များစွာကို ဝါကျတစ်ကြောင်းတည်းတွင် ကျစ်လျစ်စွာပေါင်းစပ်တင်ပြနိုင်ကြသည်။",
+      "goalEn": "Justify supply-chain redundancy and discuss trade sovereignty with poised C1 fluency.",
+      "goalMm": "အရန်ထောက်ပံ့ရေးကွင်းဆက်လိုအပ်ချက်နှင့် ကုန်သွယ်ရေးအချုပ်အခြာအာဏာအကြောင်းကို C1 အဆင့် သွက်လက်တည်ငြိမ်စွာ ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u5-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C1 Trade Resilience Model Phrase",
+      "titleMm": "C1 ကုန်သွယ်ရေးကြံ့ကြံ့ခံနိုင်စွမ်း စံပြစကားစု",
+      "targetPhrase": "Notwithstanding short-term tariff volatility, diversifying our regional suppliers remains the most resilient strategy.",
+      "syllables": "Not-with-STAN-ding SHORT-term TA-riff vo-la-TI-li-ty, di-VER-si-fy-ing our RE-gio-nal sup-PLI-ers re-MAINS the most re-SI-lient STRA-te-gy.",
+      "mmPhonetic": "နော့တ်ဝစ်သ်စတန်းဒင်း ရှော့တ်-တမ်း တယ်ရစ်ဖ် ဗော့လတီလတီ၊ ဒိုင်ဗားဆီဖိုင်းအင်း အာဝါ ရီဂျင်နယ် ဆပ်ပလိုင်းယားစ် ရီမိန်းစ် သယ် မို့စ်တ် ရီဇီးလ်ယန့်တ် စထရက်တဂျီ။",
+      "meaningMm": "ရေတိုအကောက်ခွန်အတက်အကျ မတည်ငြိမ်မှုရှိနေသော်ငြားလည်း ဒေသတွင်းပေးသွင်းသူများကို ဖြန့်ကြက်ထားခြင်းသည် ကြံ့ကြံ့ခံနိုင်စွမ်းအရှိဆုံး မဟာဗျူဟာဖြစ်နေဆဲဖြစ်သည်။",
+      "usageTipMm": "'Notwithstanding…' ကို တည်ငြိမ်စွာဖတ်ပြီး 'volatility' အပြီးတွင် ခေတ္တရပ်၍ အဓိကမဟာဗျူဟာကို အလေးပေးပြောပါ။"
+    },
+    {
+      "id": "c1-u5-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Combining Dual Pressures",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၁ - ဖိအားနှစ်ခုကို ပေါင်းစပ်တင်ပြခြင်း",
+      "promptEn": "Shadow this crisp executive briefing line at 1.05x speed.",
+      "promptMm": "ကျစ်လျစ်သော အမှုဆောင်ရှင်းလင်းချက်ကို 1.05x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Coupled with port bottlenecks, rising freight rates have made single-source procurement far too risky.",
+      "mmPhonetic": "ကပ်ပယ်လ်ဒ် ဝစ်သ် ပေါ့တ် ဘော့တယ်လ်နက်ခ်စ်၊ ရိုက်ဇင်း ဖရိတ်တ် ရိတ်စ် ဟက်ဗ် မိတ်ဒ် ဆင်းဂယ်လ်-ဆို့စ် ပရိုကျူးယားမန့်တ် ဖား တူး ရစ်စ်ကီ။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u5-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Balancing Sovereignty & Interdependence",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၂ - အချုပ်အခြာအာဏာနှင့် အပြန်အလှန်မှီခိုမှု ချိန်ညှိခြင်း",
+      "promptEn": "Shadow this nuanced trade-panel observation.",
+      "promptMm": "အနုစိတ်ကုန်သွယ်ရေးဆွေးနွေးပွဲ သုံးသပ်ချက်ကို လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "With global supply chains deeply linked, pragmatic trade agreements balance economic interdependence with domestic sovereignty.",
+      "mmPhonetic": "ဝစ်သ် ဂလိုဘယ် ဆပ်ပလိုင်း ချိန်းစ် ဒိပ်ပလီ လင့်ခ်တ်၊ ပရက်ဂ်မက်တစ် ထရိတ်ဒ် အဂရီးမန့်စ် ဘယ်လန့်စ် အီကနော့မစ် အင်တာဒီပန်းဒန့်စ် ဝစ်သ် ဒိုမက်စတစ် ဆော့ဗ်ရန်တီ။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u5-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Convincing a Cost-Focused CFO",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၁ - ဘဏ္ဍာရေးအရာရှိချုပ်ကို ရှင်းပြစည်းရုံးခြင်း",
+      "partnerName": "U Myo Thant",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Adding a second regional supplier increases our unit cost by five percent. Why should finance approve that when our current vendor is cheaper?",
+      "partnerLineMm": "ဒေသတွင်းပေးသွင်းသူတစ်ဦး ထပ်ထည့်လိုက်ရင် တစ်ယူနစ်ကုန်ကျစရိတ် ၅ ရာခိုင်နှုန်းတက်သွားမယ်။ လက်ရှိပေးသွင်းသူက ပိုသက်သာနေတာကို ဘဏ္ဍာရေးအဖွဲ့က ဘာလို့ခွင့်ပြုသင့်တာလဲ။",
+      "userPromptEn": "Justify the 5% buffer as insurance against port bottlenecks and currency volatility, arguing why we must diversify.",
+      "userPromptMm": "'bottleneck' ၊ 'volatility' နှင့် 'diversify' တို့ကိုသုံး၍ ၅% ပိုကုန်ကျမှုသည် အန္တရာယ်ကာကွယ်ရေးအာမခံဖြစ်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "bottleneck",
+        "volatility",
+        "diversify"
+      ]
+    },
+    {
+      "id": "c1-u5-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Answering a Trade Panel Question",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၂ - ကုန်သွယ်ရေးဆွေးနွေးပွဲမေးခွန်း ဖြေကြားခြင်း",
+      "partnerName": "Daw Nwe Ni",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Critics argue that joining regional trade corridors weakens national sovereignty. How do you view that tension?",
+      "partnerLineMm": "ဝေဖန်သူတွေက ဒေသတွင်းကုန်သွယ်ရေးစင်္ကြံတွေမှာ ပါဝင်ခြင်းက နိုင်ငံ့အချုပ်အခြာအာဏာကို အားနည်းစေတယ်လို့ ပြောကြတယ်။ အဲဒီတင်းမာမှုကို ရှင်ဘယ်လိုမြင်လဲ။",
+      "userPromptEn": "Give a balanced C1 view addressing 'interdependence', 'sovereignty', and predictable 'tariff' rules.",
+      "userPromptMm": "'interdependence' ၊ 'sovereignty' နှင့် 'tariff' တို့ကိုသုံး၍ မျှတသော C1 ရှုထောင့်ဖြင့် ဖြေကြားပါ။",
+      "expectedKeywords": [
+        "interdependence",
+        "sovereignty",
+        "tariff"
+      ]
+    },
+    {
+      "id": "c1-u5-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choosing the Sharpest Macro Summary",
+      "titleMm": "အထက်မြက်ဆုံး စီးပွားရေးအနှစ်ချုပ်ကို ရွေးပါ",
+      "promptEn": "You have 15 seconds to summarize why Q3 export margins shrank. Which C1 sentence is most concise and authoritative?",
+      "promptMm": "တတိယသုံးလပတ် ပို့ကုန်အမြတ်အစွန်း ကျဉ်းမြောင်းသွားရခြင်းကို ၁၅ စက္ကန့်အတွင်း အကျစ်လျစ်ဆုံးတင်ပြနိုင်မည့် C1 ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Well, ports were jammed, and also currencies jumped around a lot, so profits went down.",
+          "textMm": "ဆိပ်ကမ်းတွေပိတ်ပြီး ငွေလဲနှုန်းတွေလည်း ခုန်တက်ခုန်ဆင်းဖြစ်လို့ အမြတ်ကျသွားတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Coupled with currency volatility, persistent port bottlenecks compressed Q3 export margins.",
+          "textMm": "ငွေလဲနှုန်းမတည်ငြိမ်မှုနှင့် ပေါင်းစပ်လိုက်သောအခါ ဆက်တိုက်ဖြစ်ပေါ်နေသော ဆိပ်ကမ်းပိတ်ဆို့မှုများက တတိယသုံးလပတ် ပို့ကုန်အမြတ်အစွန်းကို ကျဉ်းမြောင်းစေခဲ့သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Because volatility and bottlenecks happened, so export margins are small.",
+          "textMm": "မတည်ငြိမ်မှုနဲ့ ပိတ်ဆို့မှုဖြစ်လို့ အမြတ်နည်းသွားတယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Notwithstanding bottlenecks, margins dropped badly.",
+          "textMm": "ပိတ်ဆို့မှုရှိသော်လည်း အမြတ်ကျသွားသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Peak C1 economy! Notice why D is illogical—'Notwithstanding' expresses contrast, not cause.",
+      "feedbackMm": "အလွန်ကျစ်လျစ်ထက်မြက်ပါတယ်။ D သည် ဆန့်ကျင်ဘက်အဓိပ္ပာယ် ('Notwithstanding') ဖြစ်နေသဖြင့် မကိုက်ညီပါ။"
+    },
+    {
+      "id": "c1-u5-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match C1 Syntactic Linkers",
+      "titleMm": "C1 ဝါကျဆက်စပ်ပုံများကို တွဲစပ်ပါ",
+      "promptEn": "Match each formal linker to its logical relationship.",
+      "promptMm": "တရားဝင်ဆက်စပ်စကားလုံးတစ်ခုချင်းစီကို ၎င်း၏အဓိပ္ပာယ်ဆက်စပ်မှုနှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "Notwithstanding + N",
+          "rightMm": "အတားအဆီးရှိနေသော်ငြားလည်း (Concession / Despite)"
+        },
+        {
+          "id": "p2",
+          "leftEn": "Coupled with + N",
+          "rightMm": "အခြားအကြောင်းရင်းတစ်ခုနှင့် ပေါင်းစပ်လိုက်သောအခါ (Compounding cause)"
+        },
+        {
+          "id": "p3",
+          "leftEn": "With + N + V-ing",
+          "rightMm": "နောက်ခံအခြေအနေတစ်ခု ဖြစ်ပေါ်နေခြင်းနှင့်အတူ (Absolute condition)"
+        },
+        {
+          "id": "p4",
+          "leftEn": "Rather than + V-ing",
+          "rightMm": "... လုပ်မည့်အစား ပိုကောင်းသောနည်းလမ်းကို နှိုင်းယှဉ်ပြခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l3-s9",
+      "type": "word_order",
+      "titleEn": "Assemble a 'Coupled with' Sentence",
+      "titleMm": "'Coupled with' ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the words to combine two macro trade pressures smoothly.",
+      "promptMm": "ကုန်သွယ်ရေးဖိအားနှစ်ခုကို ချောမွေ့စွာပေါင်းစပ်သည့် ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "မြင့်တက်လာသော အကောက်ခွန်များနှင့်ပေါင်းစပ်လိုက်သောအခါ ဆိပ်ကမ်းပိတ်ဆို့မှုများက တင်ပို့မှုများကို နှောင့်နှေးစေခဲ့သည်။",
+      "scrambledWords": [
+        "port",
+        "rising",
+        "with",
+        "delayed",
+        "Coupled",
+        "shipments.",
+        "tariffs,",
+        "bottlenecks"
+      ],
+      "correctOrder": [
+        "Coupled",
+        "with",
+        "rising",
+        "tariffs,",
+        "port",
+        "bottlenecks",
+        "delayed",
+        "shipments."
+      ],
+      "feedbackEn": "Crisp and publication-ready!",
+      "feedbackMm": "ကျစ်လျစ်ပြီး အစီရင်ခံစာအဆင့် မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Notwithstanding short-term volatility, diversifying remains...",
+          "mm": "ရေတိုမတည်ငြိမ်မှုရှိနေသော်ငြားလည်း ဖြန့်ကြက်ထားခြင်းက ..."
+        },
+        {
+          "en": "Coupled with port bottlenecks, rising freight rates...",
+          "mm": "ဆိပ်ကမ်းပိတ်ဆို့မှုများနှင့် ပေါင်းစပ်လိုက်သောအခါ ပို့ဆောင်ခမြင့်တက်မှုက ..."
+        },
+        {
+          "en": "With global supply chains deeply linked...",
+          "mm": "ကမ္ဘာ့ထောက်ပံ့ရေးကွင်းဆက်များ နက်ရှိုင်းစွာချိတ်ဆက်နေခြင်းနှင့်အတူ ..."
+        }
+      ],
+      "closingNoteEn": "Next, read an analytical feature on the shift from 'Just-in-Time' efficiency to 'Just-in-Case' resilience.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် 'လိုမှမှာ' စနစ်မှ 'ကြိုတင်အရန်ထား' စနစ်သို့ ပြောင်းလဲလာသော ကမ္ဘာ့ကုန်သွယ်ရေးဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

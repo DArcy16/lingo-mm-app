@@ -1,0 +1,136 @@
+{
+  "lessonId": "a2-u6-l4",
+  "unitId": "a2-u6",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Life Experiences & Achievements: Reading Comprehension",
+  "titleMm": "ဘဝအတွေ့အကြုံများနှင့် အောင်မြင်မှုများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u6-l5",
+  "slides": [
+    {
+      "id": "a2-u6-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Learner Spotlight Story",
+      "titleMm": "သင်ယူသူတစ်ဦး၏ အတွေ့အကြုံဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a short profile about Ko Nay Lin, an English learner from Taunggyi who pushed past his fear of speaking and became a weekend tour volunteer.",
+      "scenarioMm": "တောင်ကြီးမြို့ကနေ အင်္ဂလိပ်စာပြောရမှာ ကြောက်စိတ်ကို ကျော်ဖြတ်ပြီး စနေတနင်္ဂနွေ ဧည့်လမ်းညွှန်စေတနာ့ဝန်ထမ်း ဖြစ်လာတဲ့ ကိုနေလင်းရဲ့ ဆောင်းပါးတိုကို ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Read the story, tap 6 highlighted glossary terms, and distinguish completed achievements from future goals.",
+      "goalMm": "ဆောင်းပါးကို ဖတ်ပြီး မျဉ်းသားထားတဲ့ ဝေါဟာရ ၆ လုံးကို နှိပ်ကြည့်ကာ လုပ်ပြီးသားအောင်မြင်မှုနဲ့ မလုပ်ရသေးတဲ့ပန်းတိုင်တွေကို ခွဲခြားပါမယ်။"
+    },
+    {
+      "id": "a2-u6-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "From Shy Beginner to Tour Volunteer",
+      "titleMm": "ရှက်တတ်တဲ့အခြေခံသင်ယူသူကနေ ဧည့်လမ်းညွှန်စေတနာ့ဝန်ထမ်းဆီသို့",
+      "format": "article",
+      "senderOrAuthor": "Lingo MM Learner Spotlight",
+      "paragraphs": [
+        {
+          "en": "Two years ago, Ko Nay Lin from Taunggyi could read basic English menus, but he was too nervous to speak with visitors. Today, he has guided over 40 travelers around local markets and tea shops.",
+          "mm": "လွန်ခဲ့တဲ့ ၂ နှစ်က တောင်ကြီးက ကိုနေလင်းဟာ အခြေခံအင်္ဂလိပ်မီနူးတွေလောက်ပဲ ဖတ်တတ်ပြီး ဧည့်သည်တွေနဲ့ စကားပြောဖို့ အရမ်းစိတ်လှုပ်ရှားခဲ့ပါတယ်။ ဒီနေ့မှာတော့ ဒေသခံဈေးတွေနဲ့ လက်ဖက်ရည်ဆိုင်တွေဆီ ခရီးသွား ၄၀ ကျော်ကို လိုက်ပို့ပေးခဲ့ပြီးပါပြီ။"
+        },
+        {
+          "en": "'My biggest challenge was worrying about grammar mistakes,' he says. 'Since I joined a weekend speaking club, I have practiced for 15 minutes every morning. I have also earned two online English certificates.'",
+          "mm": "'ကျွန်တော့်ရဲ့ အကြီးဆုံးစိန်ခေါ်မှုက သဒ္ဒါမှားမှာ စိုးရိမ်နေတာပါပဲ' လို့ သူက ပြောပါတယ်။ 'စနေတနင်္ဂနွေ စကားပြောကလပ် ဝင်ပြီးကတည်းက မနက်တိုင်း ၁၅ မိနစ် လေ့ကျင့်ခဲ့ပါတယ်။ အွန်လိုင်းအင်္ဂလိပ်စာ အောင်လက်မှတ် ၂ ခုလည်း ရထားပြီးပါပြီ။'"
+        },
+        {
+          "en": "Last December, Nay Lin volunteered at the Taunggyi Balloon Festival for the first time. He helped lost tourists find shuttle buses and explained local Shan dishes in English. 'Seeing their smiles made me feel truly proud,' he remembers.",
+          "mm": "ပြီးခဲ့တဲ့ ဒီဇင်ဘာလတုန်းက နေလင်းဟာ တောင်ကြီးတန်ဆောင်တိုင်မီးပုံးပျံပွဲတော်မှာ ပထမဆုံးအကြိမ် စေတနာ့ဝန်ထမ်း လုပ်ခဲ့ပါတယ်။ လမ်းပျောက်နေတဲ့ ခရီးသွားတွေကို ကားရှာကူပေးပြီး ရှမ်းရိုးရာအစားအစာတွေကို အင်္ဂလိပ်လို ရှင်းပြပေးခဲ့ပါတယ်။ 'သူတို့ပြုံးသွားတာမြင်ရတော့ တကယ်ဂုဏ်ယူမိတယ်' လို့ သူက ပြန်ပြောင်းပြောပြပါတယ်။"
+        },
+        {
+          "en": "Nay Lin has never traveled abroad yet, but he has already saved half of his budget for a short study trip to Thailand next year. 'Small daily habits have changed my life,' he smiles.",
+          "mm": "နေလင်းက နိုင်ငံခြားကို တစ်ခါမှ မသွားဖူးသေးပေမယ့် နောက်နှစ် ထိုင်းနိုင်ငံကို လေ့လာရေးခရီးတိုသွားဖို့ ဘတ်ဂျက်တစ်ဝက် စုပြီးသွားပါပြီ။ 'နေ့စဉ်အလေ့အကျင့်လေးတွေက ကျွန်တော့်ဘဝကို ပြောင်းလဲပေးခဲ့တာပါ' လို့ သူက ပြုံးပြီး ပြောပါတယ်။"
+        }
+      ],
+      "glossary": [
+        { "word": "nervous", "partOfSpeech": "adjective", "mm": "စိတ်လှုပ်ရှားသော / စိုးရိမ်သော", "phonetic": "/ˈnɜːr.vəs/" },
+        { "word": "guided", "partOfSpeech": "verb (V3)", "mm": "လမ်းညွှန်ပြသခဲ့သည်", "phonetic": "/ˈɡaɪ.dɪd/" },
+        { "word": "mistakes", "partOfSpeech": "noun", "mm": "အမှားများ", "phonetic": "/mɪˈsteɪks/" },
+        { "word": "festival", "partOfSpeech": "noun", "mm": "ပွဲတော်", "phonetic": "/ˈfes.tə.vəl/" },
+        { "word": "shuttle buses", "partOfSpeech": "noun phrase", "mm": "အကြိုအပို့ဘတ်စ်ကားများ", "phonetic": "/ˈʃʌt.əl ˈbʌs.ɪz/" },
+        { "word": "habits", "partOfSpeech": "noun", "mm": "အလေ့အကျင့်များ", "phonetic": "/ˈhæb.ɪts/" }
+      ]
+    },
+    {
+      "id": "a2-u6-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Biggest Challenge",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၁ — အကြီးဆုံးစိန်ခေါ်မှု",
+      "promptEn": "What was Ko Nay Lin's biggest challenge when he started learning to speak English?",
+      "promptMm": "ကိုနေလင်း အင်္ဂလိပ်စကားစပြောလေ့ကျင့်တုန်းက သူ့ရဲ့ အကြီးဆုံးစိန်ခေါ်မှုက ဘာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Finding local markets in Taunggyi", "textMm": "တောင်ကြီးက ဈေးတွေရှာရတာ" },
+        { "id": "b", "textEn": "Worrying about grammar mistakes", "textMm": "သဒ္ဒါမှားမှာ စိုးရိမ်နေတာ" },
+        { "id": "c", "textEn": "Reading basic English menus", "textMm": "အခြေခံမီနူးတွေ ဖတ်ရတာ" },
+        { "id": "d", "textEn": "Buying shuttle bus tickets", "textMm": "ဘတ်စ်ကားလက်မှတ် ဝယ်ရတာ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He said, 'My biggest challenge was worrying about grammar mistakes.'",
+      "feedbackMm": "မှန်ပါတယ်! သဒ္ဒါမှားမှာ စိုးရိမ်နေတာက သူ့ရဲ့ အကြီးဆုံးစိန်ခေါ်မှုဖြစ်ခဲ့ပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Travel Experience",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၂ — ခရီးသွားအတွေ့အကြုံ",
+      "promptEn": "Based on the article, is this statement True or False?",
+      "promptMm": "ဆောင်းပါးအရ အောက်ပါအချက် မှန်သလား၊ မှားသလား။",
+      "statementEn": "Ko Nay Lin has already traveled to Thailand twice.",
+      "statementMm": "ကိုနေလင်းက ထိုင်းနိုင်ငံကို ၂ ကြိမ် ရောက်ဖူးပြီးပါပြီ။",
+      "excerptEn": "Nay Lin has never traveled abroad yet, but he has already saved half of his budget for a short study trip to Thailand next year.",
+      "correctAnswer": false,
+      "feedbackEn": "False! He has never traveled abroad yet — he is still saving for his trip to Thailand next year.",
+      "feedbackMm": "မှားပါတယ်! သူက နိုင်ငံခြားကို တစ်ခါမှ မသွားဖူးသေးပါဘူး၊ နောက်နှစ်ထိုင်းသွားဖို့ ငွေစုနေတုန်းပါ။"
+    },
+    {
+      "id": "a2-u6-l4-s5",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 3: Key Achievements",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၃ — အဓိကအောင်မြင်မှုများ",
+      "promptEn": "Complete the summary using facts from the story.",
+      "promptMm": "ဆောင်းပါးထဲက အချက်အလက်တွေနဲ့ အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Nay Lin has guided over ",
+        " travelers and earned ",
+        " online English certificates."
+      ],
+      "correctAnswers": ["40", "two"],
+      "wordBank": ["15", "40", "two", "ten"],
+      "hintMm": "ခရီးသွား ၄၀ ကျော် (40) + အောင်လက်မှတ် ၂ ခု (two)",
+      "feedbackEn": "Spot on! Over 40 travelers guided, 15 minutes of daily practice, and 2 online certificates.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! ခရီးသွား ၄၀ ကျော်ကို လိုက်ပို့ပေးခဲ့ပြီး အောင်လက်မှတ် ၂ ခု ရထားပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l4-s6",
+      "type": "match_pairs",
+      "titleEn": "Reading Check 4: Glossary Match",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၄ — ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each word from the story to its Myanmar meaning.",
+      "promptMm": "ဆောင်းပါးထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "g1", "leftText": "nervous", "rightText": "စိတ်လှုပ်ရှားသော / စိုးရိမ်သော" },
+        { "id": "g2", "leftText": "habits", "rightText": "အလေ့အကျင့်များ" },
+        { "id": "g3", "leftText": "festival", "rightText": "ပွဲတော်" },
+        { "id": "g4", "leftText": "mistakes", "rightText": "အမှားများ" }
+      ],
+      "feedbackEn": "Awesome! Every single one is correct.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! ၄ ခုလုံး မှန်ပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "He has guided over 40 travelers.", "mm": "သူက ခရီးသွား ၄၀ ကျော်ကို လမ်းညွှန်ပေးခဲ့ပြီးပါပြီ။" },
+        { "en": "He has already saved half of his budget.", "mm": "သူက ဘတ်ဂျက်တစ်ဝက် စုပြီးသွားပါပြီ။" },
+        { "en": "Last December, he volunteered for the first time.", "mm": "အချိန်အတိအကျ (Last December) ပါလို့ Past Simple သုံးပါတယ်။" },
+        { "en": "Small daily habits have changed my life.", "mm": "နေ့စဉ်အလေ့အကျင့်လေးတွေက ကျွန်တော့်ဘဝကို ပြောင်းလဲပေးခဲ့တယ်။" }
+      ],
+      "closingNoteEn": "Next in Lesson 5: Write about your own life experiences and achievements!",
+      "closingNoteMm": "သင်ခန်းစာ ၅ မှာ ကိုယ့်ရဲ့ ဘဝအတွေ့အကြုံနဲ့ အောင်မြင်မှုတွေအကြောင်း ကိုယ်တိုင်ရေးကြည့်ကြမယ်!"
+    }
+  ]
+}

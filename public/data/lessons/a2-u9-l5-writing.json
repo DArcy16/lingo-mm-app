@@ -1,0 +1,123 @@
+{
+  "lessonId": "a2-u9-l5",
+  "unitId": "a2-u9",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Describing People & Places: Sentence Writing",
+  "titleMm": "လူနှင့် နေရာများ ဖော်ပြပြောဆိုခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u9-l6",
+  "slides": [
+    {
+      "id": "a2-u9-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Smooth Descriptions",
+      "titleMm": "လူနှင့် နေရာဖော်ပြချက်များ ချောမွေ့စွာ ရေးသားခြင်း",
+      "scenarioEn": "In Burmese, descriptions come BEFORE the noun ('...တဲ့ ဆိုင်'). In English, relative clauses come AFTER the noun ('the shop where...'). Mastering this flip makes your writing sound natural.",
+      "scenarioMm": "မြန်မာလို '...တဲ့ ဆိုင်' ဆိုပြီး ဖော်ပြချက်က နာမ်ရဲ့အရှေ့မှာ နေပေမယ့်၊ အင်္ဂလိပ်မှာတော့ နာမ်ကိုအရင်ရေးပြီးမှ 'who / that / where' ဖော်ပြချက်ကို နောက်ကလိုက်ရပါတယ်။",
+      "goalEn": "Master the Burmese-to-English noun-first flip, build 3 relative-clause sentences, and write a mini neighborhood guide.",
+      "goalMm": "မြန်မာနဲ့ အင်္ဂလိပ် ဖော်ပြဝါကျ ပြောင်းပြန်စီစဉ်ပုံကို လေ့လာပြီး ဝါကျ ၃ ကြောင်း တည်ဆောက်ကာ ကိုယ့်ရပ်ကွက်လမ်းညွှန်တိုတစ်ပုဒ် ကိုယ်တိုင်ရေးပါမယ်။"
+    },
+    {
+      "id": "a2-u9-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese '...တဲ့ + Noun' vs English 'Noun + where/who/that'",
+      "titleMm": "မြန်မာ '...တဲ့ + နာမ်' နှင့် အင်္ဂလိပ် 'နာမ် + where/who/that'",
+      "patternTitleEn": "Name the person/place FIRST, then describe it with who / that / where",
+      "patternTitleMm": "လူ သို့မဟုတ် နေရာကို အရင်ရေးပြီးမှ who / that / where နဲ့ နောက်ကဖော်ပြပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Description + တဲ့", "textMm": "ငါတို့ မနက်တိုင်းကော်ဖီသောက်တဲ့", "role": "other" },
+        { "label": "Noun (Place)", "textMm": "ကော်ဖီဆိုင်က", "role": "subject" },
+        { "label": "Result", "textMm": "ဒါပါပဲ", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Intro", "textEn": "This is", "role": "subject" },
+        { "label": "Noun (Place)", "textEn": "the cafe", "role": "object" },
+        { "label": "where + Clause", "textEn": "where we drink coffee every morning.", "role": "other" }
+      ],
+      "noteMm": "အင်္ဂလိပ်လို ဖော်ပြဝါကျရှည်တွေကို နာမ်ရှေ့မှာ မထည့်ပါနဲ့ — 'the cafe' ကို အရင်ပြောပြီးမှ 'where we drink coffee every morning' ကို နောက်ကတွဲရေးပါ။"
+    },
+    {
+      "id": "a2-u9-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Describing a Friend",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၁ — သူငယ်ချင်းတစ်ယောက် ဖော်ပြခြင်း",
+      "promptEn": "Arrange the words to describe a friend who loves photography.",
+      "promptMm": "ဓာတ်ပုံရိုက်တာကြိုက်တဲ့ သူငယ်ချင်းအကြောင်း ဝါကျစီပါ။",
+      "meaningMm": "ကိုလင်းက ဓာတ်ပုံရိုက်ရတာကြိုက်တဲ့ သူငယ်ချင်းပါ။",
+      "scrambledWords": ["friend", "loves", "who", "Ko Lin", "photography.", "is", "a"],
+      "correctOrder": ["Ko Lin", "is", "a", "friend", "who", "loves", "photography."],
+      "feedbackEn": "Clean noun-first order: Ko Lin is a friend + who loves photography.",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! 'a friend' ကို အရင်ထားပြီးမှ 'who loves photography' နောက်ကလိုက်ပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Combining Two Ideas",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၂ — အချက်နှစ်ခု ချိတ်ဆက်ခြင်း",
+      "promptEn": "Complete the neighborhood recommendation with the right relative pronouns.",
+      "promptMm": "ရပ်ကွက်အကြံပြုစာကို မှန်ကန်တဲ့ ချိတ်ဆက်စကားလုံးတွေနဲ့ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "There is a peaceful park ",
+        " I walk every evening, and a small bakery ",
+        " sells warm bread."
+      ],
+      "correctAnswers": ["where", "that"],
+      "wordBank": ["where", "who", "that", "when"],
+      "hintMm": "နေရာ (...မှာ လမ်းလျှောက်တဲ့ပန်းခြံ = where) + ဆိုင် (ပေါင်မုန့်ပူပူရောင်းတဲ့ဆိုင် = that)",
+      "feedbackEn": "Great! Notice 'bakery that sells' (the bakery is the subject of 'sells') vs 'park where I walk' (in the park).",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! 'park where I walk' (ပန်းခြံထဲမှာ) နဲ့ 'bakery that sells' (ရောင်းတဲ့မုန့်ဆိုင်) ပါ။"
+    },
+    {
+      "id": "a2-u9-l5-s5",
+      "type": "mcq",
+      "titleEn": "Guided Builder 3: Spot the Clean Relative Clause",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၃ — သဒ္ဒါမှန်ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence has NO grammar mistake?",
+      "promptMm": "သဒ္ဒါအမှား လုံးဝမပါတဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "That's the bookstore where sells English novels.", "textMm": "'sells' မှာ subject လိုလို့ that/which သုံးရမယ်" },
+        { "id": "b", "textEn": "That's the bookstore that sells English novels.", "textMm": "အဲဒါက အင်္ဂလိပ်ဝတ္ထုတွေရောင်းတဲ့ စာအုပ်ဆိုင်ပါ။" },
+        { "id": "c", "textEn": "That's the bookstore who sells English novels.", "textMm": "ဆိုင်အတွက် who မသုံးရ" },
+        { "id": "d", "textEn": "That's the bookstore that it sells English novels.", "textMm": "'it' နှစ်ထပ်ပါနေလို့ မှား" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Sharp eye! Use 'that/which' when a verb comes right after ('that sells'); use 'where' when a subject follows ('where I buy books').",
+      "feedbackMm": "မျက်စိအရမ်းလျင်ပါတယ်! ကြိယာတန်းလိုက်ရင် ('that sells') 'that/which' ကိုသုံးပြီး Subject + Verb လိုက်ရင် ('where I buy') 'where' ကို သုံးပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Mini Neighborhood Guide",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — ရပ်ကွက်အကြောင်း လမ်းညွှန်တို",
+      "promptEn": "Write 2–3 sentences describing one favorite place in your city/neighborhood (using 'where') and one helpful person or local dish/spot (using 'who' or 'that').",
+      "promptMm": "ကိုယ့်မြို့/ရပ်ကွက်ထဲက အကြိုက်ဆုံးနေရာ ၁ ခု ('where' သုံးပြီး) နဲ့ ကူညီတတ်တဲ့လူတစ်ယောက် သို့မဟုတ် အစားအစာ/ဆိုင်တစ်ခု ('who' သို့မဟုတ် 'that' သုံးပြီး) အကြောင်း စာကြောင်း ၂–၃ ကြောင်း ရေးပါ။",
+      "minWords": 15,
+      "placeholderEn": "My favorite spot is a cozy cafe where... There is also a friendly owner who...",
+      "requiredKeywords": ["where"],
+      "selfCheckItems": [
+        { "en": "Put the noun FIRST before 'where / who / that'", "mm": "နာမ်ကို အရင်ထားပြီးမှ 'where / who / that' ကို နောက်ကလိုက်ထားသလား" },
+        { "en": "Used 'where + Subject + Verb' for a place", "mm": "နေရာအတွက် 'where + Subject + Verb' မှန်ကန်စွာ သုံးထားသလား" },
+        { "en": "Avoided extra pronouns (e.g., 'who helps', NOT 'who he helps')", "mm": "who/that နောက်မှာ he/she/it ထပ်မထည့်မိအောင် ရှောင်ထားသလား" }
+      ],
+      "modelAnswerEn": "My favorite spot in Mandalay is a cozy cafe where I practice English every weekend. I also love a small tea shop near my house that serves crispy samosas, run by a generous auntie who always greets everyone with a smile.",
+      "modelAnswerMm": "မန္တလေးမှာ ကျွန်တော်အကြိုက်ဆုံးနေရာက စနေတနင်္ဂနွေတိုင်း အင်္ဂလိပ်စာလေ့ကျင့်တဲ့ သက်သောင့်သက်သာကော်ဖီဆိုင်လေးပါ။ အိမ်နားက ကြွပ်ရွတဲ့စမူဆာရောင်းတဲ့ လက်ဖက်ရည်ဆိုင်လေးကိုလည်း ကြိုက်တယ် — လူတိုင်းကို အမြဲပြုံးပြနှုတ်ဆက်တတ်တဲ့ သဘောကောင်းတဲ့အန်တီတစ်ယောက် ဖွင့်ထားတာပါ။",
+      "feedbackEn": "Vivid and natural! Compare your guide with the model answer above.",
+      "feedbackMm": "သက်ဝင်ပြီး သဘာဝကျပါတယ်! ကိုယ်ရေးထားတာကို အပေါ်က နမူနာအဖြေနဲ့ တိုက်ကြည့်လိုက်ပါ။"
+    },
+    {
+      "id": "a2-u9-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "Noun FIRST + who / which / that / where", "mm": "the cafe where we meet" },
+        { "en": "Place + where + Subject + Verb", "mm": "the park where I jog" },
+        { "en": "Place + that + Verb (no subject after 'that')", "mm": "the shop that sells tea" }
+      ],
+      "closingNoteEn": "Ready for the A2 Unit 9 Boss Quiz? Score 80%+ to master Describing People & Places!",
+      "closingNoteMm": "A2 အခန်း ၉ Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက်ရအောင် ဖြေပြီး ဒီအခန်းကို အောင်မြင်စွာ ပြီးဆုံးလိုက်ပါ!"
+    }
+  ]
+}

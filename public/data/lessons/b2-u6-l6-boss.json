@@ -1,0 +1,244 @@
+{
+  "lessonId": "b2-u6-l6",
+  "unitId": "b2-u6",
+  "level": "B2",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 6 Boss Quiz: Personal Finance, Markets & Economic Trends",
+  "titleMm": "Unit 6 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက် (B2)",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b2-u7-l1",
+  "slides": [
+    {
+      "id": "b2-u6-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Finance Vocabulary Precision",
+      "titleMm": "စိန်ခေါ်မှု (၁) — ဘဏ္ဍာရေးဝေါဟာရ တိကျမှန်ကန်မှု",
+      "promptEn": "Which noun refers to ongoing operating expenses such as rent, utilities, and monthly payroll?",
+      "promptMm": "ဆိုင်ခန်းခ၊ မီတာခနှင့် လစဉ်ဝန်ထမ်းလစာကဲ့သို့သော ပုံမှန်လုပ်ငန်းလည်ပတ်စရိတ်များကို မည်သည့်နာမ်ဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "liquidity",
+          "textMm": "ငွေသားအဆင်သင့်ရှိမှု"
+        },
+        {
+          "id": "b",
+          "textEn": "overhead",
+          "textMm": "လုပ်ငန်းလည်ပတ်စရိတ် (overhead)"
+        },
+        {
+          "id": "c",
+          "textEn": "diversification",
+          "textMm": "ခွဲဝေရင်းနှီးမှု"
+        },
+        {
+          "id": "d",
+          "textEn": "buffer",
+          "textMm": "အရန်ငွေ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Overhead' covers the recurring expenses required to keep a business running.",
+      "feedbackMm": "မှန်ပါတယ်။ ဆိုင်ခန်းခ၊ မီတာခ၊ လစာလို ပုံမှန်လည်ပတ်စရိတ်တွေကို 'overhead' လို့ ခေါ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Hedged Economic Projection",
+      "titleMm": "စိန်ခေါ်မှု (၂) — သတိထားခန့်မှန်းချက်",
+      "promptEn": "Type the two missing words to express a cautious Q3 inflation forecast.",
+      "promptMm": "သတိထားခန့်မှန်းသော Q3 ငွေကြေးဖောင်းပွမှု ခန့်မှန်းချက်ဖြစ်အောင် စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Inflation is ",
+        " ",
+        " remain elevated through the third quarter."
+      ],
+      "correctAnswers": [
+        "projected",
+        "to"
+      ],
+      "hintMm": "is + projected + to + V1 ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'Is projected to remain elevated' is textbook B2 financial journalism.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'is projected to remain elevated' က ပရော်ဖက်ရှင်နယ် ဘဏ္ဍာရေးအသုံးအနှုန်းပါ။"
+    },
+    {
+      "id": "b2-u6-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Double Comparative",
+      "titleMm": "စိန်ခေါ်မှု (၃) — Double Comparative ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to link inflation to the value of idle cash.",
+      "promptMm": "ငွေကြေးဖောင်းပွမှုနှင့် ငွေသားတန်ဖိုးကျဆင်းမှုကို အချိုးကျချိတ်ဆက်သည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ငွေကြေးဖောင်းပွမှု ပိုမြင့်တက်လာလေ၊ ဒီအတိုင်းသိမ်းထားသော ငွေသားတန်ဖိုး ပိုမြန်မြန်ကျဆင်းလေဖြစ်သည်။",
+      "scrambledWords": [
+        "the faster idle cash",
+        "inflation climbs,",
+        "The higher",
+        "loses value."
+      ],
+      "correctOrder": [
+        "The higher",
+        "inflation climbs,",
+        "the faster idle cash",
+        "loses value."
+      ],
+      "feedbackEn": "Clean and rhythmic! Double comparatives convey economic cause-and-effect with real clarity.",
+      "feedbackMm": "ဝါကျဖွဲ့စည်းပုံ သပ်ရပ်မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Cash Flow Principle",
+      "titleMm": "စိန်ခေါ်မှု (၄) — ငွေသားစီးဆင်းမှု မူဝါဒ",
+      "promptEn": "Decide whether the statement accurately reflects Unit 6's core lesson.",
+      "promptMm": "အောက်ပါဖော်ပြချက်သည် Unit 6 ၏ အဓိကသင်ခန်းစာနှင့် ကိုက်ညီမှု ရှိမရှိ မှန်/မှား ရွေးပါ။",
+      "statementEn": "A business that looks profitable on paper can still fail if late customer payments leave it without cash to cover rent and payroll.",
+      "statementMm": "စာရင်းပေါ်တွင် အမြတ်ထွက်နေသော်လည်း ဖောက်သည်ငွေပေးချေမှု နောက်ကျသဖြင့် ဆိုင်ခန်းခနှင့် လစာရှင်းရန် ငွေသားမရှိပါက လုပ်ငန်းတစ်ခု အခက်အခဲကြုံနိုင်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Immediate liquidity and steady cash flow keep operations alive day to day.",
+      "feedbackMm": "မှန်ပါတယ်။ လက်ငင်းငွေသားစီးဆင်းမှုကသာ လုပ်ငန်းနေ့စဉ်လည်ပတ်နိုင်အောင် ထိန်းပေးနိုင်တာပါ။"
+    },
+    {
+      "id": "b2-u6-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Finance & Market Match",
+      "titleMm": "စိန်ခေါ်မှု (၅) — ဘဏ္ဍာရေးဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each Unit 6 term to its exact meaning.",
+      "promptMm": "Unit 6 မှ ဝေါဟာရတစ်ခုစီကို မှန်ကန်သောအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "left": "fluctuate",
+          "right": "Rise and fall irregularly over time"
+        },
+        {
+          "id": "m2",
+          "left": "erode",
+          "right": "Gradually wear away value or purchasing power"
+        },
+        {
+          "id": "m3",
+          "left": "diversify",
+          "right": "Spread investments or suppliers to reduce risk"
+        },
+        {
+          "id": "m4",
+          "left": "hedge",
+          "right": "Protect against sudden financial losses or swings"
+        }
+      ],
+      "feedbackEn": "Four out of four! You've locked in Unit 6's core finance verbs.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ Unit 6 ရဲ့ အဓိကဘဏ္ဍာရေးကြိယာတွေကို ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "b2-u6-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Listening for Strategy",
+      "titleMm": "စိန်ခေါ်မှု (၆) — ဗျူဟာ နားထောင်စစ်ဆေးခြင်း",
+      "promptEn": "Listen to Ma Sandar. What concrete step does she recommend to reduce reliance on a single overseas supplier?",
+      "promptMm": "မစန္ဒာ၏ ပြောစကားကို နားထောင်ပါ။ ပြည်ပပေးသွင်းသူ တစ်ဦးတည်းအပေါ် မှီခိုမှုလျှော့ချရန် သူမ ဘာအကြံပြုသနည်း။",
+      "audioText": "The more volatile input costs become, the riskier it is to rely on a single overseas supplier. Sourcing forty percent of your blend from Shan State growers would diversify risk and stabilize pricing.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Stopping coffee sales during rainy season",
+          "textMm": "မိုးရာသီအတွင်း ကော်ဖီရောင်းချမှု ရပ်နားထားရန်"
+        },
+        {
+          "id": "b",
+          "textEn": "Sourcing 40% of the coffee blend from Shan State growers",
+          "textMm": "ကော်ဖီစေ့ ၄၀% ကို ရှမ်းပြည်နယ်စိုက်ပျိုးသူများထံမှ ဝယ်ယူရန်"
+        },
+        {
+          "id": "c",
+          "textEn": "Borrowing money to buy a shipping vessel",
+          "textMm": "သင်္ဘောဝယ်ရန် ငွေချေးရန်"
+        },
+        {
+          "id": "d",
+          "textEn": "Doubling menu prices overnight",
+          "textMm": "မီနူးဈေးနှုန်း ညတွင်းချင်း နှစ်ဆတင်ရန်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Sourcing 40% from Shan State growers diversifies supplier risk and stabilizes costs.",
+      "feedbackMm": "မှန်ပါတယ်။ ရှမ်းပြည်နယ်စိုက်ပျိုးသူတွေဆီက ၄၀% ဝယ်ယူခြင်းက အန္တရာယ်ကို ခွဲဝေပေးပြီး ဈေးနှုန်းတည်ငြိမ်စေပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Degree Adverb",
+      "titleMm": "စိန်ခေါ်မှု (၇) — ပြောင်းလဲမှုပြ ကြိယာဝိသေသန",
+      "promptEn": "Type the missing adverb meaning 'by a small, modest amount' (around 3–4%).",
+      "promptMm": "'အနည်းငယ်မျှသာ' (၃-၄% ခန့်) ဟု အဓိပ္ပာယ်ရသော ကြိယာဝိသေသနကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Rather than shocking loyal customers, we will adjust prices ",
+        " next month."
+      ],
+      "correctAnswers": [
+        "marginally"
+      ],
+      "hintMm": "m- ဖြင့်စသော ကြိယာဝိသေသန (marginally) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Adjust prices marginally' sounds calm, measured, and customer-conscious.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'marginally' ဆိုတာ အနည်းငယ်မျှသာ ညှိနှိုင်းတာကို ဖော်ပြတဲ့ B2 စကားလုံးပါ။"
+    },
+    {
+      "id": "b2-u6-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Evaluating Personal Finance Advice",
+      "titleMm": "စိန်ခေါ်မှု (၈) — ကိုယ်ပိုင်ငွေကြေးအကြံဉာဏ် ရွေးချယ်ခြင်း",
+      "promptEn": "Which advice best balances liquidity and risk for a friend holding emergency savings?",
+      "promptMm": "အရေးပေါ်စုငွေရှိသော မိတ်ဆွေတစ်ဦးအတွက် liquidity နှင့် အန္တရာယ်ကို အမျှတဆုံးချိန်ညှိပေးသော အကြံဉာဏ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Invest your entire emergency fund into one trending volatile token tonight.",
+          "textMm": "အရေးပေါ်စုငွေအားလုံးကို ဒီညပဲ အတက်အကျကြမ်းတဲ့ တိုကင်တစ်ခုထဲ အကုန်ထည့်လိုက်ပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "Keep a three-month cash buffer for liquidity, and diversify only spare funds you can afford to hold long term.",
+          "textMm": "ငွေသားအဆင်သင့်ရှိဖို့ သုံးလစာ အရန်ငွေချန်ထားပြီး ရေရှည်ထားနိုင်တဲ့ ပိုလျှံငွေကိုသာ ခွဲဝေရင်းနှီးပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Spend all your savings immediately because inflation exists.",
+          "textMm": "ငွေကြေးဖောင်းပွမှုရှိလို့ စုငွေအားလုံး အခုချက်ချင်း သုံးပစ်လိုက်ပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Borrow at high interest to chase quick market swings.",
+          "textMm": "အတိုးကြီးကြီးနဲ့ ငွေချေးပြီး ရေတိုအတက်အကျကို လိုက်ကစားပါ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Wise and grounded! Protecting your emergency liquidity first prevents panic selling during volatile swings.",
+      "feedbackMm": "လက်တွေ့ကျပြီး မှန်ကန်တဲ့အကြံဉာဏ်ပါ။ အရေးပေါ်ငွေသားအရန်ကို အရင်ကာကွယ်ထားမှ ဈေးကွက်အတက်အကျကြမ်းချိန်မှာ စိတ်အေးနိုင်မှာပါ။"
+    },
+    {
+      "id": "b2-u6-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Final Financial Principle",
+      "titleMm": "စိန်ခေါ်မှု (၉) — နောက်ဆုံး ဘဏ္ဍာရေးအနှစ်ချုပ်",
+      "promptEn": "Put the chunks in order to summarize the advantage of steady cash inflows.",
+      "promptMm": "တည်ငြိမ်သော ငွေသားအဝင်၏ အားသာချက်ကို အနှစ်ချုပ်ဖော်ပြသည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကုမ္ပဏီတစ်ခု၏ ငွေသားအဝင် ပိုမိုတည်ငြိမ်လေ၊ မသေချာသောသုံးလပတ်ကို ပိုမိုယုံကြည်မှုရှိရှိ ကျော်ဖြတ်နိုင်လေဖြစ်သည်။",
+      "scrambledWords": [
+        "the more confidently",
+        "a firm's cash inflows are,",
+        "it can weather uncertainty.",
+        "The steadier"
+      ],
+      "correctOrder": [
+        "The steadier",
+        "a firm's cash inflows are,",
+        "the more confidently",
+        "it can weather uncertainty."
+      ],
+      "feedbackEn": "Superb finish! You've mastered B2 financial vocabulary, Double Comparatives, and hedged economic forecasts.",
+      "feedbackMm": "အပိတ်လှပါတယ်! B2 အဆင့် ဘဏ္ဍာရေးဝေါဟာရတွေ၊ Double Comparatives နဲ့ သတိထားခန့်မှန်းဖော်ပြပုံတွေကို ကျွမ်းကျင်သွားပါပြီ။"
+    }
+  ]
+}

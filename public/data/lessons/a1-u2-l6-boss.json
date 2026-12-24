@@ -1,0 +1,232 @@
+{
+  "lessonId": "a1-u2-l6",
+  "unitId": "a1-u2",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Family & Friends: Unit Boss Quiz",
+  "titleMm": "မိသားစုနှင့် သူငယ်ချင်းများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u3-l1",
+  "slides": [
+    {
+      "id": "a1-u2-l6-s1",
+      "type": "mcq",
+      "promptEn": "Which word means 'both your mother and your father'?",
+      "promptMm": "'အမေနဲ့ အဖေ နှစ်ဦးစလုံး' ကို ရည်ညွှန်းတဲ့ စကားလုံးကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "cousins",
+          "textMm": "ဝမ်းကွဲမောင်နှမများ"
+        },
+        {
+          "id": "b",
+          "textEn": "parents",
+          "textMm": "မိဘနှစ်ပါး"
+        },
+        {
+          "id": "c",
+          "textEn": "friends",
+          "textMm": "သူငယ်ချင်းများ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Parents' means both mother and father.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'Parents' ဆိုတာ မိဘနှစ်ပါးကို ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l6-s2",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence with the correct verb.",
+      "promptMm": "မှန်ကန်သော ကြိယာကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "Ko Min ",
+        " a younger sister named May."
+      ],
+      "correctAnswers": [
+        "has"
+      ],
+      "wordBank": [
+        "has",
+        "have",
+        "am"
+      ],
+      "hintMm": "Ko Min က လူတစ်ယောက်တည်း (He) ဖြစ်ပါတယ်။",
+      "feedbackEn": "Spot on! Use 'has' with one person (he/she).",
+      "feedbackMm": "မှန်ပါတယ်။ တစ်ဦးတည်း (He/She) နဲ့ဆိုရင် 'has' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l6-s3",
+      "type": "mcq",
+      "promptEn": "Listen to the audio. What does Sarah's younger sister love doing?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး ဆာရာရဲ့ ညီမလေး ဘာလုပ်ရတာ ကြိုက်လဲ ရွေးပါ။",
+      "audioText": "I have one younger sister. She is very funny and loves cooking.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Singing",
+          "textMm": "သီချင်းဆိုခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Cooking",
+          "textMm": "ဟင်းချက်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Painting",
+          "textMm": "ပန်းချီဆွဲခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Great listening! She loves cooking.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ သူမက ဟင်းချက်ရတာ (cooking) ကြိုက်ပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l6-s4",
+      "type": "word_order",
+      "promptEn": "Put the words in the right English order.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ မှန်ကန်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်မမှာ ညီမလေးနှစ်ယောက် ရှိတယ်။",
+      "scrambledWords": [
+        "sisters.",
+        "younger",
+        "two",
+        "have",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "two",
+        "younger",
+        "sisters."
+      ],
+      "feedbackEn": "Perfect SVO word order!",
+      "feedbackMm": "ဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l6-s5",
+      "type": "match_pairs",
+      "promptEn": "Match each English word or phrase with its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးများကို မြန်မာအဓိပ္ပာယ်နှင့် မှန်အောင်တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "kind",
+          "rightText": "ကြင်နာတတ်သော",
+          "audioText": "kind"
+        },
+        {
+          "id": "b2",
+          "leftText": "funny",
+          "rightText": "ရယ်စရာကောင်းသော",
+          "audioText": "funny"
+        },
+        {
+          "id": "b3",
+          "leftText": "together",
+          "rightText": "အတူတူ",
+          "audioText": "together"
+        },
+        {
+          "id": "b4",
+          "leftText": "older brother",
+          "rightText": "အစ်ကို",
+          "audioText": "older brother"
+        }
+      ],
+      "feedbackEn": "All four pairs matched cleanly!",
+      "feedbackMm": "လေးတွဲလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l6-s6",
+      "type": "true_false",
+      "promptEn": "Read the excerpt and decide: True or False?",
+      "promptMm": "စာကြောင်းလေးကို ဖတ်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "excerptEn": "My parents live in Mandalay, and my older brother works in Yangon.",
+      "statementEn": "The whole family lives in Yangon.",
+      "statementMm": "တစ်မိသားစုလုံး ရန်ကုန်မှာ နေကြတယ်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The parents live in Mandalay; only the older brother works in Yangon.",
+      "feedbackMm": "မှားပါတယ်။ မိဘတွေက မန္တလေးမှာနေပြီး အစ်ကိုတစ်ယောက်ပဲ ရန်ကုန်မှာ အလုပ်လုပ်နေတာပါ။"
+    },
+    {
+      "id": "a1-u2-l6-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Choose the right possessive word for a female friend.",
+      "promptMm": "မိန်းကလေးသူငယ်ချင်းအတွက် မှန်ကန်သော ပိုင်ဆိုင်မှုပြစကားလုံးကို ရွေးပါ။",
+      "sentenceParts": [
+        "This is Su Su. ",
+        " parents are very kind."
+      ],
+      "correctAnswers": [
+        "Her"
+      ],
+      "wordBank": [
+        "Her",
+        "His",
+        "She"
+      ],
+      "hintMm": "မိန်းကလေးတစ်ယောက်ရဲ့ ပိုင်ဆိုင်မှုကို ပြောရင် 'Her' ကို သုံးပါတယ်။",
+      "feedbackEn": "Correct! 'Her parents' means Su Su's parents.",
+      "feedbackMm": "မှန်ပါတယ်။ စုစုရဲ့ မိဘများကို 'Her parents' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l6-s8",
+      "type": "word_order",
+      "promptEn": "Build this friendly question to ask about someone's siblings.",
+      "promptMm": "မောင်နှမ ရှိမရှိ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မင်းမှာ မောင်နှမတွေ ရှိလား။",
+      "scrambledWords": [
+        "sisters?",
+        "or",
+        "brothers",
+        "any",
+        "have",
+        "you",
+        "Do"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "have",
+        "any",
+        "brothers",
+        "or",
+        "sisters?"
+      ],
+      "feedbackEn": "Excellent! That's the most natural way to ask about siblings in English.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ မောင်နှမအကြောင်းမေးတဲ့အခါ အသုံးအများဆုံး ဝါကျပါ။"
+    },
+    {
+      "id": "a1-u2-l6-s9",
+      "type": "short_answer",
+      "promptEn": "Final Boss Challenge: Write 2 sentences introducing one family member and one friend.",
+      "promptMm": "နောက်ဆုံးစိန်ခေါ်မှု — မိသားစုဝင်တစ်ဦးနဲ့ သူငယ်ချင်းတစ်ဦးအကြောင်း ဝါကျ ၂ ကြောင်း ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Example: I have one older brother. My best friend is very funny...",
+      "requiredKeywords": [
+        "have",
+        "friend"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'have' or 'has' correctly",
+          "mm": "have သို့မဟုတ် has ကို မှန်ကန်စွာ သုံးထားတယ်"
+        },
+        {
+          "en": "Included both a family member and a friend",
+          "mm": "မိသားစုဝင်နဲ့ သူငယ်ချင်း နှစ်မျိုးလုံး ထည့်ရေးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "I have one younger sister, and she is a student. My best friend is Ko Min, and he is very kind.",
+      "modelAnswerMm": "ကျွန်တော့်မှာ ညီမလေးတစ်ယောက်ရှိပြီး သူက ကျောင်းသူပါ။ ကျွန်တော့်အချစ်ဆုံးသူငယ်ချင်းက ကိုမင်းဖြစ်ပြီး သူက အရမ်းစိတ်ထားကောင်းပါတယ်။",
+      "feedbackEn": "Unit 2 Boss Quiz complete! You can now talk and write confidently about your family and friends.",
+      "feedbackMm": "အခန်း (၂) Boss Quiz ပြီးဆုံးပါပြီ! မိသားစုနဲ့ သူငယ်ချင်းတွေအကြောင်း ယုံကြည်မှုရှိရှိ ပြောဆိုရေးသားနိုင်ပါပြီ။"
+    }
+  ]
+}

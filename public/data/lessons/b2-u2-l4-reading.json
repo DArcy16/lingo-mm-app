@@ -1,0 +1,183 @@
+{
+  "lessonId": "b2-u2-l4",
+  "unitId": "b2-u2",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "How Algorithms Amplify Outrage Faster Than Facts",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — အယ်လ်ဂိုရီသမ်များက အမှန်တရားထက် ဒေါသကို ဘာကြောင့် ပိုမြန်စွာ ပျံ့နှံ့စေသနည်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u2-l5",
+  "slides": [
+    {
+      "id": "b2-u2-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Media-Literacy Essay",
+      "titleMm": "မီဒီယာအသိပညာဆိုင်ရာ ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Why do false rumors rack up thousands of shares in minutes while careful corrections barely reach a fraction of that audience? Read this B2 editorial to unpack the mechanics behind viral feeds.",
+      "scenarioMm": "မှားယွင်းတဲ့ ကောလာဟလတွေက မိနစ်ပိုင်းအတွင်း ထောင်ချီပျံ့နှံ့သွားပြီး တိကျတဲ့ပြင်ဆင်ချက်တွေကတော့ လူအနည်းငယ်ဆီသာ ဘာကြောင့် ရောက်ရှိတာလဲ။ ဒီ B2 ဆောင်းပါးကို ဖတ်ပြီး အကြောင်းရင်းကို လေ့လာပါ။",
+      "goalEn": "Analyze cause-and-effect arguments, distinguish author claims from cited studies, and master 6 digital-media terms.",
+      "goalMm": "အကြောင်းနှင့်အကျိုး သုံးသပ်ချက်များကို ဖတ်ရှုနားလည်ပြီး ဒစ်ဂျစ်တယ်မီဒီယာ ဝေါဟာရ (၆) လုံးကို ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "b2-u2-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "How Algorithms Amplify Outrage Faster Than Facts",
+      "titleMm": "အယ်လ်ဂိုရီသမ်များက အမှန်တရားထက် ဒေါသကို ဘာကြောင့် ပိုမြန်စွာ ပျံ့နှံ့စေသနည်း",
+      "format": "article",
+      "senderOrAuthor": "Myanmar Digital Literacy Review",
+      "paragraphs": [
+        "Most social media platforms are not designed to reward accuracy; they are engineered to maximize attention. Whenever a user pauses on a post, leaves an angry comment, or hits share within seconds, the recommendation algorithm interprets that reaction as high engagement and pushes the content to thousands of new feeds.",
+        "Because strong emotions such as fear and outrage trigger faster clicks than calm analysis, clickbait headlines that sensationalize minor incidents consistently outperform nuanced reporting. Over time, users who interact with one-sided posts are nudged into an echo chamber where similar claims are repeated until they feel like undisputed truth.",
+        "Researchers have repeatedly observed that false stories travel significantly farther and faster than verified corrections. By the time independent journalists scrutinize the metadata and debunk a fabricated rumor, the original post has often already shaped public opinion—and the correction rarely receives the same algorithmic boost.",
+        "Building personal credibility online therefore requires a deliberate pause. Before amplifying breaking news, media-literate readers ask three simple questions: Who originally published this? What evidence corroborates it? And what emotion is this headline trying to trigger in me?"
+      ],
+      "glossary": [
+        {
+          "word": "algorithm",
+          "mm": "အသုံးပြုသူထံ မည်သည့်အကြောင်းအရာပြမည်ကို ဆုံးဖြတ်သော ကွန်ပျူတာစနစ်"
+        },
+        {
+          "word": "clickbait",
+          "mm": "နှိပ်ကြည့်ချင်အောင် ဆွဲဆောင်ဖန်တီးထားသော ခေါင်းစဉ်"
+        },
+        {
+          "word": "sensationalize",
+          "mm": "အာရုံစိုက်မှုရရန် ပုံကြီးချဲ့ဖော်ပြသည်"
+        },
+        {
+          "word": "echo chamber",
+          "mm": "မိမိအမြင်နှင့်တူသော သတင်းများကိုသာ ထပ်တလဲလဲမြင်နေရသည့် ပတ်ဝန်းကျင်"
+        },
+        {
+          "word": "debunk",
+          "mm": "မှားယွင်းကြောင်း အထောက်အထားဖြင့် ချေပဖော်ထုတ်သည်"
+        },
+        {
+          "word": "credibility",
+          "mm": "ယုံကြည်စိတ်ချရမှု"
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l4-s3",
+      "type": "mcq",
+      "titleEn": "Main Idea Check",
+      "titleMm": "ဆောင်းပါး၏ အဓိကဆိုလိုရင်းကို စစ်ဆေးပါ",
+      "promptEn": "According to the first paragraph, what are social media recommendation algorithms primarily designed to maximize?",
+      "promptMm": "ပထမစာပိုဒ်အရ ဆိုရှယ်မီဒီယာ အယ်လ်ဂိုရီသမ်များသည် အဓိကအားဖြင့် ဘာကို အမြင့်ဆုံးရရှိရန် ဖန်တီးထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Factual accuracy and balanced journalism",
+          "textMm": "အချက်အလက်မှန်ကန်မှုနှင့် မျှတသောသတင်းရေးသားမှု"
+        },
+        {
+          "id": "b",
+          "textEn": "User attention and rapid engagement",
+          "textMm": "အသုံးပြုသူ၏ အာရုံစိုက်မှုနှင့် လျင်မြန်သော တုံ့ပြန်ပါဝင်မှု"
+        },
+        {
+          "id": "c",
+          "textEn": "The visibility of independent fact-checkers",
+          "textMm": "သီးခြားအချက်အလက်စိစစ်သူများ၏ မြင်သာမှု"
+        },
+        {
+          "id": "d",
+          "textEn": "Long-form calm analytical essays",
+          "textMm": "တည်ငြိမ်သော သုံးသပ်ချက်ဆောင်းပါးရှည်များ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Platforms are engineered to maximize attention, treating angry comments and rapid shares as high engagement.",
+      "feedbackMm": "မှန်ပါတယ်။ ပလက်ဖောင်းတွေက အာရုံစိုက်မှုနဲ့ တုံ့ပြန်မှု (engagement) အများဆုံးရဖို့ ဖန်တီးထားတာဖြစ်ကြောင်း ပထမစာပိုဒ်မှာ ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Corrections vs. Rumors",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — ပြင်ဆင်ချက်နှင့် ကောလာဟလ",
+      "promptEn": "Read the excerpt and decide if the statement below is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "excerptEn": "By the time independent journalists scrutinize the metadata and debunk a fabricated rumor, the original post has often already shaped public opinion—and the correction rarely receives the same algorithmic boost.",
+      "statementEn": "Once journalists debunk a false rumor, algorithms usually promote the correction just as widely as the original post.",
+      "statementMm": "သတင်းထောက်များက သတင်းမှားကို ချေပဖော်ထုတ်ပြီးသည်နှင့် အယ်လ်ဂိုရီသမ်များက ပြင်ဆင်ချက်ကို မူလပို့စ်နည်းတူ ကျယ်ကျယ်ပြန့်ပြန့် ပျံ့နှံ့စေလေ့ရှိသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The article explicitly notes that the correction 'rarely receives the same algorithmic boost.'",
+      "feedbackMm": "မှားပါတယ်။ ပြင်ဆင်ချက်ဟာ မူလပို့စ်လိုမျိုး အယ်လ်ဂိုရီသမ်ရဲ့ တွန်းတင်ပေးမှုကို ရခဲတယ်လို့ ဆောင်းပါးမှာ အတိအလင်း ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l4-s5",
+      "type": "mcq",
+      "titleEn": "Vocabulary in Context",
+      "titleMm": "စာသားအတွင်းမှ ဝေါဟာရအဓိပ္ပာယ်",
+      "promptEn": "In paragraph 2, what happens when users enter an 'echo chamber'?",
+      "promptMm": "ဒုတိယစာပိုဒ်အရ အသုံးပြုသူများ 'echo chamber' ထဲ ရောက်သွားသောအခါ ဘာဖြစ်တတ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Their accounts are temporarily suspended for misinformation.",
+          "textMm": "သတင်းမှားကြောင့် အကောင့်များ ယာယီပိတ်သိမ်းခံရသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "They repeatedly see similar one-sided claims until they feel like undisputed truth.",
+          "textMm": "တစ်ဖက်သတ်ပြောဆိုချက်များကိုသာ ထပ်တလဲလဲမြင်ပြီး ငြင်းမရသောအမှန်တရားဟု ထင်မှတ်လာသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "They receive alerts from multiple opposing news outlets.",
+          "textMm": "အမြင်မတူသော သတင်းဌာနများစွာထံမှ အသိပေးချက်များ ရရှိသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Their posts lose audio quality when shared.",
+          "textMm": "မျှဝေလိုက်သော ပို့စ်များ၏ အသံအရည်အသွေး ကျဆင်းသွားသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! An echo chamber surrounds users with repetitive, one-sided viewpoints.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ Echo chamber ဆိုတာ မိမိအမြင်နဲ့တူတဲ့ တစ်ဖက်သတ်အချက်တွေကိုပဲ ထပ်ခါတလဲလဲ မြင်နေရတဲ့ အခြေအနေပါ။"
+    },
+    {
+      "id": "b2-u2-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Reader's Checklist",
+      "titleMm": "စာဖတ်သူ၏ စစ်ဆေးရန်အချက်ကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing verb from paragraph 3 that means 'to expose a false claim with evidence'.",
+      "promptMm": "တတိယစာပိုဒ်ထဲမှ 'သတင်းမှားဖြစ်ကြောင်း အထောက်အထားဖြင့် ချေပဖော်ထုတ်သည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Independent journalists scrutinize the metadata and ",
+        " fabricated rumors."
+      ],
+      "correctAnswers": [
+        "debunk"
+      ],
+      "hintMm": "d- ဖြင့်စသော ကြိယာ (စာလုံး ၆ လုံး) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Nailed it! 'Debunk' is one of the highest-value B2 verbs for digital literacy and journalism.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'debunk' ဆိုတာ သတင်းမှားကို အထောက်အထားနဲ့ ချေပဖော်ထုတ်တာကို ခေါ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "clickbait / sensationalize",
+          "mm": "နှိပ်ကြည့်အောင်ဆွဲဆောင်သော ခေါင်းစဉ် / ပုံကြီးချဲ့ဖော်ပြသည်"
+        },
+        {
+          "en": "echo chamber",
+          "mm": "တစ်ဖက်သတ်အမြင်တူများကိုသာ ထပ်တလဲလဲမြင်ရသော ပတ်ဝန်းကျင်"
+        },
+        {
+          "en": "debunk a fabricated rumor",
+          "mm": "လုပ်ကြံထားသော ကောလာဟလကို အထောက်အထားဖြင့် ချေပဖော်ထုတ်သည်"
+        }
+      ],
+      "closingNoteEn": "Next, put these structures to work by writing a calm, evidence-based fact-check brief.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ဒီဝေါဟာရနဲ့ သဒ္ဒါပုံစံတွေကို အသုံးချပြီး မျှတတိကျတဲ့ အချက်အလက်စိစစ်ချက် အကျဉ်းချုပ် ရေးသားကြပါမယ်။"
+    }
+  ]
+}

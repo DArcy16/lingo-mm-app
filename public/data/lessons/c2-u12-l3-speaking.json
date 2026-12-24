@@ -1,0 +1,199 @@
+{
+  "lessonId": "c2-u12-l3",
+  "unitId": "c2-u12",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Capstone Synthesis: Oratory, Thought Leadership & Mastery: Speaking & Shadowing",
+  "titleMm": "နိဂုံးချုပ်ပေါင်းစပ်မှု — မိန့်ခွန်းပြောကြားခြင်း၊ အတွေးအခေါ်ဦးဆောင်မှုနှင့် အဆင့်မြင့်ကျွမ်းကျင်မှု — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u12-l4",
+  "slides": [
+    {
+      "id": "c2-u12-l3-s1",
+      "type": "intro",
+      "titleEn": "Delivering Your Capstone Voice",
+      "titleMm": "နိဂုံးချုပ် ကိုယ်ပိုင်အသံဖြင့် ပြောဆိုခြင်း",
+      "scenarioEn": "When you close a keynote or answer a sharp Q&A question, calm pacing and clear conviction carry the room.",
+      "scenarioMm": "မိန့်ခွန်းပိတ်သိမ်းချိန် သို့မဟုတ် အမေးအဖြေကဏ္ဍတွင် ခက်ခဲသောမေးခွန်းများကို ဖြေကြားချိန်၌ တည်ငြိမ်သောလေသံနှင့် ရှင်းလင်းသောယုံကြည်ချက်က ပရိသတ်ကို လွှမ်းမိုးနိုင်ပါသည်။",
+      "goalEn": "Deliver composed keynote statements at 1.1x pace with strategic pauses.",
+      "goalMm": "1.1x အမြန်နှုန်းဖြင့် ခေတ္တရပ်သံများကို စနစ်တကျထိန်းကာ တည်ငြိမ်သော မိန့်ခွန်းဝါကျများကို ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u12-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Capstone Keynote Closing Line",
+      "titleMm": "စံပြ နိဂုံးချုပ်မိန့်ခွန်းဝါကျ",
+      "targetPhrase": "Rarely, if ever, does lasting eloquence depend on volume; it rests on synthesis, nuance, and perseverance.",
+      "syllables": "RARE-ly, if E-ver / does LAS-ting EL-o-quence / de-PEND on VOL-ume / it RESTS on SIN-thuh-sis / NU-ance / and per-suh-VEER-ence.",
+      "mmPhonetic": "ရဲလီ အစ်ဖ် အဲဗား / ဒတ်စ် လတ်စ်တင်း အယ်လိုကွန့်စ် / ဒီပင့် အွန် ဗောလ်ယွန်း / အစ် ရက်စ် အွန် ဆင်သဆစ် / နျူးအန့်စ် / အင်န် ပါဆဗီးရန့်စ်။",
+      "meaningMm": "ရေရှည်တည်တံ့သော နှုတ်မှုအတတ်သည် အသံကျယ်ခြင်းအပေါ် မူတည်လေ့မရှိပါ။ ပေါင်းစပ်သုံးသပ်မှု၊ သိမ်မွေ့သောအမြင်နှင့် ဇွဲလုံ့လတို့အပေါ် အခြေခံပါသည်။",
+      "usageTipMm": "'VOL-ume' နောက်တွင် တစ်စက္ကန့်နီးပါး ခေတ္တရပ်ပြီး နောက်ဆုံးစကားလုံး ၃ လုံးကို တစ်လုံးချင်း ပြတ်သားစွာ ပိတ်ပါ။"
+    },
+    {
+      "id": "c2-u12-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Speaking With Respect",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — လေးစားမှုဖြင့် ပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.1x speed with clean emphasis on 'clarity' and 'jargon'.",
+      "promptMm": "1.1x အမြန်နှုန်းဖြင့် 'clarity' နှင့် 'jargon' တို့ကို အလေးထားလိုက်ဆိုပါ။",
+      "targetText": "Whether we address specialists or citizens, clarity matters most, not least because jargon hides accountability.",
+      "mmPhonetic": "ဝဲသာ ဝီ အဒရက်စ် စပက်ရှယ်လစ်စ် အော် စစ်တီဇင်စ် / ကလဲရတီ မတ်တာစ် မို့စ် / နော့တ် လစ်စ် ဘီကော့စ် ဂျာဂွန် ဟိုက်စ် အကောင့်တာဘီလတီ။",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u12-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Preserving Local Perspective",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — ကိုယ်ပိုင်ရှုထောင့်ကို ထိန်းသိမ်းခြင်း",
+      "promptEn": "Match the calm cadence at 1.1x pace.",
+      "promptMm": "1.1x အမြန်နှုန်းဖြင့် တည်ငြိမ်သော စည်းချက်အတိုင်း လိုက်ဆိုပါ။",
+      "targetText": "Global fluency reaches its highest value when we articulate local nuance with quiet gravitas.",
+      "mmPhonetic": "ဂလိုဘယ် ဖလူးအင်စီ ရိချ်စ် အစ်စ် ဟိုင်းယက်စ် ဗဲလ်ယူး / ဝဲန် ဝီ အာတီကျူလိတ် လိုကယ် နျူးအန့်စ် ဝစ်သ် ကွိုင်းယက် ဂရဲဗီတတ်စ်။",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u12-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Balancing Concision and Nuance",
+      "titleMm": "ဇာတ်ရုပ်သရုပ်ဆောင် ၁ — အတိုချုပ်နှင့် သိမ်မွေ့မှုကို ချိန်ညှိခြင်း",
+      "partnerName": "U Thant Zin",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "In a five-minute briefing, shouldn't you cut all nuance and stick strictly to simple slogans?",
+      "partnerLineMm": "ငါးမိနစ်စာ အစီရင်ခံတင်ပြချက်မှာ သိမ်မွေ့တဲ့အသေးစိတ်တွေကို အကုန်ဖြတ်ပြီး ရိုးရှင်းတဲ့ဆောင်ပုဒ်တွေပဲ ပြောသင့်တာ မဟုတ်ဘူးလား။",
+      "userPromptEn": "Respond with calm authority using 'nuance', 'clarity', and 'not least because'.",
+      "userPromptMm": "'nuance'၊ 'clarity' နှင့် 'not least because' တို့ကို သုံးပြီး တည်ငြိမ်စွာ ပြန်လည်ဖြေကြားပါ။",
+      "expectedKeywords": [
+        "nuance",
+        "clarity",
+        "not least because"
+      ]
+    },
+    {
+      "id": "c2-u12-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Closing Summit Remarks",
+      "titleMm": "ဇာတ်ရုပ်သရုပ်ဆောင် ၂ — ညီလာခံပိတ်ပွဲ အမှာစကား",
+      "partnerName": "Daw May Myat",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "What single piece of advice would you leave with emerging multilingual leaders here today?",
+      "partnerLineMm": "ဒီနေ့တက်ရောက်လာတဲ့ ဘာသာစကားစုံတတ်ကျွမ်းတဲ့ လူငယ်ခေါင်းဆောင်တွေကို ဘယ်အကြံဉာဏ်တစ်ခု ပေးချင်ပါသလဲ။",
+      "userPromptEn": "Deliver a memorable closing using 'eloquence', 'perseverance', and 'synthesis'.",
+      "userPromptMm": "'eloquence'၊ 'perseverance' နှင့် 'synthesis' တို့ကို သုံးပြီး အမှတ်တရဖြစ်စေမည့် နိဂုံးချုပ်စကား ပြောကြားပါ။",
+      "expectedKeywords": [
+        "eloquence",
+        "perseverance",
+        "synthesis"
+      ]
+    },
+    {
+      "id": "c2-u12-l3-s7",
+      "type": "mcq",
+      "titleEn": "Register Check: Closing With Gravitas",
+      "titleMm": "အပြောအဆို အဆင့်အတန်း စစ်ဆေးချက်",
+      "promptEn": "Which closing line demonstrates genuine C2 restraint and gravitas?",
+      "promptMm": "မည်သည့်နိဂုံးချုပ်စကားက စစ်မှန်သော C2 ထိန်းချုပ်တည်ငြိမ်မှုနှင့် ဩဇာသဘာဝကို ပြသသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rarely, if ever, does durable leadership emerge from noise alone; it grows from clarity, nuance, and perseverance."
+        },
+        {
+          "id": "b",
+          "text": "Basically everything I said is 100% awesome and totally unbeatable."
+        },
+        {
+          "id": "c",
+          "text": "Long fancy words always impress people even when ideas are empty."
+        },
+        {
+          "id": "d",
+          "text": "Just memorize slogans and ignore every counterargument forever."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Composed, crisp, and unforgettable.",
+      "feedbackMm": "တည်ငြိမ်၊ ပြတ်သားပြီး အမှတ်ရစေမည့် နိဂုံးချုပ်စကား ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Capstone Terms",
+      "titleMm": "နိဂုံးချုပ်ဝေါဟာရများကို တွဲစပ်ပါ",
+      "promptEn": "Pair each English term with its Burmese equivalent.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "synthesis",
+          "rightMm": "ပေါင်းစပ်သုံးသပ်မှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "eloquence",
+          "rightMm": "နှုတ်မှုအတတ်"
+        },
+        {
+          "id": "p3",
+          "leftEn": "gravitas",
+          "rightMm": "တည်ငြိမ်လေးနက်သော ဩဇာသဘာဝ"
+        },
+        {
+          "id": "p4",
+          "leftEn": "perseverance",
+          "rightMm": "ဇွဲလုံ့လ"
+        }
+      ],
+      "feedbackEn": "All four matched accurately.",
+      "feedbackMm": "၄ ခုလုံး အတိအကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a Call to Action",
+      "titleMm": "လုပ်ဆောင်ရန် တိုက်တွန်းဝါကျ ပြန်စီပါ",
+      "promptEn": "Arrange the words into a sweeping capstone sentence.",
+      "promptMm": "နိဂုံးချုပ် တိုက်တွန်းဝါကျ ဖြစ်လာစေရန် စကားစုများကို စီပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့ ဆွေးနွေးသည်ဖြစ်စေ ရေးသားသည်ဖြစ်စေ ရှင်းလင်းပြတ်သားမှုကို ဦးစားပေးရန်မှာ ကျွန်ုပ်တို့၏ တာဝန်ဖြစ်သည်။",
+      "scrambledWords": [
+        "we speak or write,",
+        "clarity first.",
+        "it falls to us",
+        "to put",
+        "Whether"
+      ],
+      "correctOrder": [
+        "Whether",
+        "we speak or write,",
+        "it falls to us",
+        "to put",
+        "clarity first."
+      ],
+      "feedbackEn": "Clean and resonant.",
+      "feedbackMm": "ရှင်းလင်းပြီး အဓိပ္ပာယ်လေးနက်သော ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "quiet gravitas",
+          "mm": "တည်ငြိမ်လေးနက်သော ဩဇာသဘာဝ"
+        },
+        {
+          "en": "strategic half-second pause",
+          "mm": "အဓိကအချက်နောက်တွင် ခေတ္တရပ်တန့်ခြင်း"
+        },
+        {
+          "en": "articulate local nuance",
+          "mm": "ဒေသတွင်း သိမ်မွေ့သောအမြင်ကို ရှင်းလင်းစွာ ဖော်ပြခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, read the final capstone essay on clear conviction and rhetorical restraint.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် ရှင်းလင်းသောယုံကြည်ချက်နှင့် နှုတ်မှုထိန်းချုပ်မှုဆိုင်ရာ နိဂုံးချုပ်ဆောင်းပါးကို ဖတ်ရှုရပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "lessonId": "b2-u4-l2",
+  "unitId": "b2-u4",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "AI Rollout Town Hall",
+  "titleMm": "လုပ်ငန်းခွင် AI စနစ်စတင်အသုံးပြုခြင်း ဆွေးနွေးပွဲ",
+  "xpReward": 25,
+  "nextLessonId": "b2-u4-l3",
+  "slides": [
+    {
+      "id": "b2-u4-l2-s1",
+      "type": "intro",
+      "titleEn": "Navigating Workplace AI Concerns",
+      "titleMm": "လုပ်ငန်းခွင် AI အသုံးပြုမှုဆိုင်ရာ စိုးရိမ်ချက်များ ဆွေးနွေးခြင်း",
+      "scenarioEn": "Operations director Ko Zin, customer support lead Ma Hnin, and IT analyst Ko Phyo hold a town hall to explain a new AI ticket-drafting pilot and address staff worries about job security.",
+      "scenarioMm": "လုပ်ငန်းလည်ပတ်မှုဒါရိုက်တာ ကိုဇင်၊ ဖောက်သည်ဝန်ဆောင်မှုခေါင်းဆောင် မနှင်းနှင့် IT ခွဲခြမ်းစိတ်ဖြာသူ ကိုဖြိုးတို့ AI စမ်းသပ်စနစ်အသစ်အကြောင်း ရှင်းပြပြီး ဝန်ထမ်းများ၏ အလုပ်အကိုင်စိုးရိမ်မှုများကို ဖြေရှင်းနေကြပုံကို နားထောင်ပါ။",
+      "goalEn": "Follow balanced arguments, participle clauses, and policy safeguards spoken at natural 1.0x speed.",
+      "goalMm": "သဘာဝအမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုသော AI စနစ်၏ အားသာချက်၊ စိုးရိမ်ချက်နှင့် စည်းကမ်းထိန်းသိမ်းမှုများကို နားလည်ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u4-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Policy Safeguards",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိက စည်းကမ်းထိန်းသိမ်းချက်များကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for whether anyone is being laid off and what human safeguard stays in place.",
+      "contextHintMm": "ဝန်ထမ်းလျှော့ချမှု ရှိမရှိနှင့် မည်သည့်လူ့ကြီးကြပ်မှုစနစ်ကို ဆက်လက်ထားရှိမည်ကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ko Zin",
+          "gender": "male",
+          "en": "Driven by a sixty-percent jump in support tickets this year, we're piloting an AI drafting assistant next month—not to make anyone redundant, but to augment our current team.",
+          "mm": "ဒီနှစ် ဖောက်သည်မေးမြန်းချက် ၆၀% တိုးလာတာကြောင့် နောက်လမှာ AI စာမူကြမ်းကူရေးစနစ်ကို စမ်းသပ်အသုံးပြုပါမယ်—ဘယ်သူ့ကိုမှ အလုပ်လျှော့ဖို့မဟုတ်ဘဲ လက်ရှိအဖွဲ့ကို ပံ့ပိုးအားဖြည့်ဖို့ပါ။"
+        },
+        {
+          "speaker": "Ma Hnin",
+          "gender": "female",
+          "en": "That's reassuring, Ko Zin. Still, my agents are worried about accuracy—what happens if the tool invents a refund policy that doesn't exist?",
+          "mm": "အဲဒါကြားရတာ စိတ်အေးရပါတယ် ကိုဇင်။ ဒါပေမဲ့ ကျွန်မဝန်ထမ်းတွေက တိကျမှုကို စိုးရိမ်နေကြတယ်—တကယ်လို့ AI က မရှိတဲ့ငွေပြန်အမ်းမူဝါဒတစ်ခု လျှောက်ရေးမိရင် ဘယ်လိုလုပ်မလဲ။"
+        },
+        {
+          "speaker": "Ko Phyo",
+          "gender": "male",
+          "en": "Great question. Despite generating draft replies in seconds, the software cannot send a single message on its own. Every reply requires human oversight and manual approval.",
+          "mm": "မေးခွန်းကောင်းပါတယ်။ စက္ကန့်ပိုင်းအတွင်း စာမူကြမ်းရေးပေးနိုင်ပေမယ့် ဆော့ဖ်ဝဲက သူ့ဘာသာ မက်ဆေ့ချ်တစ်စောင်မှ ပို့လို့မရပါဘူး။ အကြောင်းပြန်စာတိုင်း လူကိုယ်တိုင် ကြီးကြပ်အတည်ပြုပေးရမှာပါ။"
+        },
+        {
+          "speaker": "Ma Hnin",
+          "gender": "female",
+          "en": "That makes sense. Whereas routine shipping questions eat up half our morning, having drafts ready will free us to handle complex billing disputes.",
+          "mm": "အဲဒါ သဘာဝကျပါတယ်။ ပုံမှန်ပို့ဆောင်ရေးမေးခွန်းတွေက မနက်ခင်းတစ်ဝက်လောက် အချိန်ကုန်နေတာမို့ စာမူကြမ်းအသင့်ရှိနေရင် ရှုပ်ထွေးတဲ့ငွေတောင်းခံလွှာပြဿနာတွေကို ပိုအာရုံစိုက်နိုင်မှာပါ။"
+        },
+        {
+          "speaker": "Ko Zin",
+          "gender": "male",
+          "en": "Exactly. Having reviewed the training budget, HR also approved a paid upskilling track so every support agent can learn workflow design and quality auditing.",
+          "mm": "ဟုတ်ပါတယ်။ သင်တန်းဘတ်ဂျက်ကို စိစစ်ပြီးနောက် HR ဘက်ကလည်း ဝန်ထမ်းတိုင်း လုပ်ငန်းစီးဆင်းပုံဒီဇိုင်းနဲ့ အရည်အသွေးစစ်ဆေးမှု သင်ယူနိုင်ဖို့ လစာပေးကျွမ်းကျင်မှုမြှင့်တင်ရေး အစီအစဉ်ကို အတည်ပြုပေးထားပါတယ်။"
+        },
+        {
+          "speaker": "Ko Phyo",
+          "gender": "male",
+          "en": "We'll start with a small four-week pilot and gather weekly feedback from the agents before rolling it out company-wide.",
+          "mm": "ကုမ္ပဏီတစ်ခုလုံး မဖြန့်ကျက်ခင် လေးပတ်စာ စမ်းသပ်ကာလအသေးစားနဲ့စပြီး ဝန်ထမ်းတွေဆီက အပတ်စဉ်အကြံပြုချက်တွေ ကောက်ခံသွားပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot the Participle Clauses",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — Participle Clauses များကို သတိပြုနားထောင်ပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice 'Driven by…', 'Despite generating…', 'Whereas…', and 'Having reviewed…'.",
+      "contextHintMm": "'Driven by…'၊ 'Despite generating…'၊ 'Whereas…' နှင့် 'Having reviewed…' တို့ကို ဘယ်လိုသုံးသွားလဲ သတိထားပါ။",
+      "transcript": [
+        {
+          "speaker": "Ko Zin",
+          "gender": "male",
+          "en": "Driven by a sixty-percent jump in support tickets this year, we're piloting an AI drafting assistant next month—not to make anyone redundant, but to augment our current team.",
+          "mm": "ဒီနှစ် ဖောက်သည်မေးမြန်းချက် ၆၀% တိုးလာတာကြောင့် နောက်လမှာ AI စာမူကြမ်းကူရေးစနစ်ကို စမ်းသပ်အသုံးပြုပါမယ်—ဘယ်သူ့ကိုမှ အလုပ်လျှော့ဖို့မဟုတ်ဘဲ လက်ရှိအဖွဲ့ကို ပံ့ပိုးအားဖြည့်ဖို့ပါ။"
+        },
+        {
+          "speaker": "Ma Hnin",
+          "gender": "female",
+          "en": "That's reassuring, Ko Zin. Still, my agents are worried about accuracy—what happens if the tool invents a refund policy that doesn't exist?",
+          "mm": "အဲဒါကြားရတာ စိတ်အေးရပါတယ် ကိုဇင်။ ဒါပေမဲ့ ကျွန်မဝန်ထမ်းတွေက တိကျမှုကို စိုးရိမ်နေကြတယ်—တကယ်လို့ AI က မရှိတဲ့ငွေပြန်အမ်းမူဝါဒတစ်ခု လျှောက်ရေးမိရင် ဘယ်လိုလုပ်မလဲ။"
+        },
+        {
+          "speaker": "Ko Phyo",
+          "gender": "male",
+          "en": "Great question. Despite generating draft replies in seconds, the software cannot send a single message on its own. Every reply requires human oversight and manual approval.",
+          "mm": "မေးခွန်းကောင်းပါတယ်။ စက္ကန့်ပိုင်းအတွင်း စာမူကြမ်းရေးပေးနိုင်ပေမယ့် ဆော့ဖ်ဝဲက သူ့ဘာသာ မက်ဆေ့ချ်တစ်စောင်မှ ပို့လို့မရပါဘူး။ အကြောင်းပြန်စာတိုင်း လူကိုယ်တိုင် ကြီးကြပ်အတည်ပြုပေးရမှာပါ။"
+        },
+        {
+          "speaker": "Ma Hnin",
+          "gender": "female",
+          "en": "That makes sense. Whereas routine shipping questions eat up half our morning, having drafts ready will free us to handle complex billing disputes.",
+          "mm": "အဲဒါ သဘာဝကျပါတယ်။ ပုံမှန်ပို့ဆောင်ရေးမေးခွန်းတွေက မနက်ခင်းတစ်ဝက်လောက် အချိန်ကုန်နေတာမို့ စာမူကြမ်းအသင့်ရှိနေရင် ရှုပ်ထွေးတဲ့ငွေတောင်းခံလွှာပြဿနာတွေကို ပိုအာရုံစိုက်နိုင်မှာပါ။"
+        },
+        {
+          "speaker": "Ko Zin",
+          "gender": "male",
+          "en": "Exactly. Having reviewed the training budget, HR also approved a paid upskilling track so every support agent can learn workflow design and quality auditing.",
+          "mm": "ဟုတ်ပါတယ်။ သင်တန်းဘတ်ဂျက်ကို စိစစ်ပြီးနောက် HR ဘက်ကလည်း ဝန်ထမ်းတိုင်း လုပ်ငန်းစီးဆင်းပုံဒီဇိုင်းနဲ့ အရည်အသွေးစစ်ဆေးမှု သင်ယူနိုင်ဖို့ လစာပေးကျွမ်းကျင်မှုမြှင့်တင်ရေး အစီအစဉ်ကို အတည်ပြုပေးထားပါတယ်။"
+        },
+        {
+          "speaker": "Ko Phyo",
+          "gender": "male",
+          "en": "We'll start with a small four-week pilot and gather weekly feedback from the agents before rolling it out company-wide.",
+          "mm": "ကုမ္ပဏီတစ်ခုလုံး မဖြန့်ကျက်ခင် လေးပတ်စာ စမ်းသပ်ကာလအသေးစားနဲ့စပြီး ဝန်ထမ်းတွေဆီက အပတ်စဉ်အကြံပြုချက်တွေ ကောက်ခံသွားပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Stress Shifts in Tech & Workplace Vocabulary",
+      "titleMm": "အသံထွက်လေ့ကျင့်ချက် — နည်းပညာဝေါဟာရများတွင် အလေးသံပြောင်းလဲပုံ",
+      "focusSound": "AU-to-mate vs. au-to-MA-tion & verb stress on aug-MENT",
+      "tipEn": "Watch how stress shifts when '-tion' is added: 'AU-to-mate' stresses the first syllable, while 'au-to-MA-tion' shifts stress right before '-tion'. Also stress the second syllable in the verb 'aug-MENT'.",
+      "tipMm": "'-tion' ထပ်ထည့်လိုက်တဲ့အခါ အလေးသံပြောင်းသွားတာကို သတိထားပါ—'AU-to-mate' မှာ ပထမအသံကိုဖိပြီး 'au-to-MA-tion' မှာ '-tion' မတိုင်ခင်အသံကို ဖိထွက်ရပါတယ်။ 'aug-MENT' ကြိယာမှာတော့ ဒုတိယအသံကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "en": "AU-to-mate (/ˈɔː.tə.meɪt/) → au-to-MA-tion (/ˌɔː.təˈmeɪ.ʃən/)",
+          "mm": "အော-တို-မိတ် → အော-တို-မေး-ရှင်း"
+        },
+        {
+          "en": "aug-MENT (/ɔːɡˈment/)",
+          "mm": "အော့ဂ်-မန့်တ် (MENT ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "re-DUN-dant (/rɪˈdʌn.dənt/)",
+          "mm": "ရီ-ဒန်း-ဒန့်တ် (DUN ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "b2-u4-l2-s5",
+      "type": "mcq",
+      "titleEn": "Safeguard Check",
+      "titleMm": "စည်းကမ်းထိန်းသိမ်းမှု စစ်ဆေးခြင်း",
+      "promptEn": "How does Ko Phyo ensure the AI tool will not send an inaccurate refund policy to customers?",
+      "promptMm": "AI ကိရိယာက မှားယွင်းသော ငွေပြန်အမ်းမူဝါဒကို ဖောက်သည်ထံ မပို့မိစေရန် ကိုဖြိုးက မည်သို့အာမခံထားသနည်း။",
+      "audioText": "Despite generating draft replies in seconds, the software cannot send a single message on its own. Every reply requires human oversight and manual approval.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It only replies to VIP customers after midnight.",
+          "textMm": "ညသန်းခေါင်နောက်ပိုင်း VIP ဖောက်သည်များကိုသာ ပြန်ဖြေသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Every AI draft requires human oversight and manual approval before sending.",
+          "textMm": "မပို့မီ AI စာမူကြမ်းတိုင်းကို လူကိုယ်တိုင် ကြီးကြပ်အတည်ပြုရသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "It automatically deletes any message mentioning refunds.",
+          "textMm": "ငွေပြန်အမ်းခြင်းပါသော မက်ဆေ့ချ်တိုင်းကို အလိုအလျောက်ဖျက်ပစ်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Customers must opt in before receiving replies.",
+          "textMm": "ဖောက်သည်များ ကြိုတင်ခွင့်ပြုချက်ပေးရသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! The software only drafts replies; a human agent must review and approve every single one.",
+      "feedbackMm": "မှန်ပါတယ်။ ဆော့ဖ်ဝဲက စာမူကြမ်းပဲရေးပေးနိုင်ပြီး ပို့ဖို့အတွက် လူကိုယ်တိုင် ကြီးကြပ်အတည်ပြုရမှာပါ။"
+    },
+    {
+      "id": "b2-u4-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Staff Training",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — ဝန်ထမ်းသင်တန်း",
+      "promptEn": "Listen to Ko Zin's update and decide whether the statement is true or false.",
+      "promptMm": "ကိုဇင်၏ ပြောစကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "audioText": "Having reviewed the training budget, HR also approved a paid upskilling track so every support agent can learn workflow design and quality auditing.",
+      "statementEn": "Support agents have to pay out of pocket if they want to join the upskilling program.",
+      "statementMm": "ကျွမ်းကျင်မှုမြှင့်တင်ရေး အစီအစဉ်တက်ရောက်လိုပါက ဝန်ထမ်းများ ကိုယ်ပိုင်ငွေဖြင့် ကျခံရမည်ဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! HR approved a paid upskilling track funded by the company's training budget.",
+      "feedbackMm": "မှားပါတယ်။ ကုမ္ပဏီ၏ သင်တန်းဘတ်ဂျက်ဖြင့် လစာပေးကျွမ်းကျင်မှုမြှင့်တင်ရေး အစီအစဉ်ကို HR က အတည်ပြုပေးထားတာပါ။"
+    },
+    {
+      "id": "b2-u4-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Exact Word Recall",
+      "titleMm": "ကြားလိုက်ရသော စကားလုံးကို ပြန်လည်ဖြည့်စွက်ပါ",
+      "promptEn": "Listen and type the exact word Ko Zin uses to reassure staff about job security.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး မည်သူ့ကိုမျှ အလုပ်လျှော့မည်မဟုတ်ကြောင်း ကိုဇင်သုံးလိုက်သော စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "Driven by a sixty-percent jump in support tickets this year, we're piloting an AI drafting assistant next month—not to make anyone redundant, but to augment our current team.",
+      "mode": "type",
+      "sentenceParts": [
+        "We're piloting an AI drafting assistant—not to make anyone ",
+        ", but to augment our current team."
+      ],
+      "correctAnswers": [
+        "redundant"
+      ],
+      "hintMm": "r- ဖြင့်စသော နာမဝိသေသန (redundant) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact match! 'Make someone redundant' is the standard B2 workplace collocation for cutting a job role.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'make someone redundant' ဆိုတာ အလုပ်နေရာဖျက်သိမ်းလျှော့ချတာကို ဖော်ပြတဲ့ လုပ်ငန်းခွင်အသုံးအနှုန်းပါ။"
+    },
+    {
+      "id": "b2-u4-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "not to make anyone redundant, but to augment…",
+          "mm": "ဘယ်သူ့ကိုမှ အလုပ်လျှော့ဖို့မဟုတ်ဘဲ ပံ့ပိုးအားဖြည့်ဖို့…"
+        },
+        {
+          "en": "requires human oversight and manual approval",
+          "mm": "လူကိုယ်တိုင် ကြီးကြပ်အတည်ပြုမှု လိုအပ်သည်"
+        },
+        {
+          "en": "paid upskilling track",
+          "mm": "လစာပေး ကျွမ်းကျင်မှုမြှင့်တင်ရေး အစီအစဉ်"
+        }
+      ],
+      "closingNoteEn": "Now let's practice expressing balanced views on technology and AI out loud.",
+      "closingNoteMm": "အခုတော့ နည်းပညာနဲ့ AI အပေါ် မျှတတဲ့အမြင်တွေကို ကိုယ်တိုင်ပြောဆိုလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

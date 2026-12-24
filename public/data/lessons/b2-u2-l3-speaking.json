@@ -1,0 +1,210 @@
+{
+  "lessonId": "b2-u2-l3",
+  "unitId": "b2-u2",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Questioning Claims Tactfully",
+  "titleMm": "မသေချာသောသတင်းများကို ယဉ်ကျေးစွာ မေးခွန်းထုတ်စိစစ်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u2-l4",
+  "slides": [
+    {
+      "id": "b2-u2-l3-s1",
+      "type": "intro",
+      "titleEn": "Challenging Rumors Without Starting an Argument",
+      "titleMm": "အငြင်းပွားမှုမဖြစ်ဘဲ ကောလာဟလများကို ထောက်ပြပြောဆိုခြင်း",
+      "scenarioEn": "When a friend or colleague shares an alarming post, blunt replies like 'That's fake!' often make people defensive. At B2, you use calm, diplomatic questions and distancing language to invite verification.",
+      "scenarioMm": "မိတ်ဆွေ သို့မဟုတ် လုပ်ဖော်ကိုင်ဖက်တစ်ဦးက စိုးရိမ်စရာသတင်းတစ်ခု မျှဝေလာတဲ့အခါ 'အဲဒါ သတင်းအတုကြီး!' လို့ တိုက်ရိုက်ပြောလိုက်ရင် စိတ်ခုသွားတတ်ပါတယ်။ B2 အဆင့်မှာ တည်ငြိမ်ယဉ်ကျေးတဲ့ မေးခွန်းတွေနဲ့ စိစစ်ဖို့ ဖိတ်ခေါ်ပြောဆိုတတ်ဖို့ အရေးကြီးပါတယ်။",
+      "goalEn": "Practice tactful verification phrases, natural shadowing rhythm, and two real-world workplace/group-chat roleplays.",
+      "goalMm": "ယဉ်ကျေးစွာ စိစစ်မေးမြန်းသော စကားစုများ၊ အသံတုလေ့ကျင့်ခန်းနှင့် လက်တွေ့စကားပြော Roleplay (၂) ခုကို လေ့ကျင့်ရန်။"
+    },
+    {
+      "id": "b2-u2-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Diplomatic Verification Model",
+      "titleMm": "ယဉ်ကျေးစွာ စိစစ်မေးမြန်းပုံ စံပြဝါကျ",
+      "targetPhrase": "Before we share this, has anyone verified the original source?",
+      "syllables": [
+        "Be-FORE",
+        "we SHARE this,",
+        "has AN-y-one",
+        "VER-i-fied",
+        "the o-RIG-i-nal",
+        "SOURCE?"
+      ],
+      "mmPhonetic": "ဘီ-ဖော ဝီ ရှဲ ဒစ်စ်၊ ဟက်စ် အန်-နီ-ဝမ်း ဗဲ-ရီ-ဖိုက်ဒ် ဒီ အို-ရစ်ဂျ်-နယ်လ် ဆော့စ်?",
+      "meaningMm": "ဒါကို မမျှဝေခင် မူရင်းသတင်းရင်းမြစ်ကို တစ်ယောက်ယောက် အတည်ပြုပြီးပြီလား။",
+      "usageTipMm": "'Before we share this' ဟု 'we' ကိုသုံးခြင်းဖြင့် တစ်ဖက်လူကို အပြစ်တင်သလိုမဖြစ်ဘဲ အတူတကွ စစ်ဆေးကြမည့်သဘော သက်ရောက်စေပါသည်။"
+    },
+    {
+      "id": "b2-u2-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Inviting a Source Check",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — သတင်းရင်းမြစ်စစ်ဆေးရန် ဖိတ်ခေါ်ခြင်း",
+      "promptEn": "Listen to the calm, inquisitive tone and shadow the sentence at 1.0x speed.",
+      "promptMm": "တည်ငြိမ်ပြီး စူးစမ်းလိုသော လေသံကို နားထောင်ပြီး 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "That headline sounds alarming, so it might be worth checking whether a reliable outlet has corroborated it.",
+      "mmPhonetic": "ဒက် ဟက်ဒ်-လိုင်း ဆောင်းဒ်စ် အ-လား-မင်း၊ ဆို အစ် မိုက် ဘီ ဝပ်သ် ချက်-ကင်း ဝက်-သာ အ ရီ-လိုင်း-ယ-ဘယ်လ် အောက်တ်-လက် ဟက်စ် ခ-ရော့-ဘ-ရိတ်-တက်ဒ် အစ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u2-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Explaining Why a Clip Is Misleading",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ဗီဒီယိုတစ်ခု ဘာကြောင့် အထင်မှားစေနိုင်ကြောင်း ရှင်းပြခြင်း",
+      "promptEn": "Focus on linking 'appears to have been' smoothly without pausing awkwardly.",
+      "promptMm": "'appears to have been' ကို တွဲဖက်ပြီး သွက်လက်ညီညာစွာ ထွက်ဆိုနိုင်အောင် လေ့ကျင့်ပါ။",
+      "targetText": "From what I saw, the clip appears to have been taken out of context from an older broadcast.",
+      "mmPhonetic": "ဖရွမ် ဝပ် အိုင် ဆော၊ ဒီ ကလစ်ပ် အ-ပီး-ယားစ် တူ ဟက်ဖ် ဘင်း တိတ်-ကန် အောက်တ် အော့ဖ် ကွန်-တက်စ်တ် ဖရွမ် အန် အိုးလ်-ဒါ ဘရော့ဒ်-ကတ်စ်တ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u2-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Office Group Chat Rumor",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၁) — ရုံးအဖွဲ့ချက်ထဲက ကောလာဟလ",
+      "partnerName": "Ko Zaw",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Hey, did you see that viral post saying all mobile banking transfers will be paused tonight? Should I forward it to our client group?",
+      "partnerLineMm": "ဟေး၊ ဒီည မိုဘိုင်းဘဏ်ငွေလွှဲမှုတွေအားလုံး ရပ်ထားမယ်ဆိုတဲ့ ပျံ့နေတဲ့ပို့စ် တွေ့ပြီးပြီလား။ ကျွန်တော်တို့ ဖောက်သည်အဖွဲ့ထဲ ဆက်ပို့လိုက်ရမလား။",
+      "userPromptEn": "Advise Ko Zaw to hold off until you verify the claim against an official bank statement.",
+      "userPromptMm": "ဘဏ်၏ တရားဝင်ထုတ်ပြန်ချက်ဖြင့် မစစ်ဆေးရသေးမီ ခဏစောင့်ရန် ကိုဇော်ကို ယဉ်ကျေးစွာ အကြံပြုပါ။",
+      "expectedKeywords": [
+        "hold off",
+        "verify",
+        "official",
+        "source"
+      ]
+    },
+    {
+      "id": "b2-u2-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Explaining Distancing to a Colleague",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၂) — အတည်မပြုရသေးသော သတင်းကို ရှင်းပြခြင်း",
+      "partnerName": "Ma Su",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Wait, why did you rewrite my social media update? Everyone is already saying the new policy starts Monday.",
+      "partnerLineMm": "နေပါဦး၊ ကျွန်မရေးထားတဲ့ ဆိုရှယ်မီဒီယာပို့စ်ကို ဘာလို့ ပြန်ပြင်လိုက်တာလဲ။ တနင်္လာနေ့မှာ မူဝါဒအသစ်စမယ်လို့ လူတိုင်းပြောနေကြပြီလေ။",
+      "userPromptEn": "Explain tactfully that until it is corroborated, it is safer to say the policy 'is reported to' start Monday.",
+      "userPromptMm": "တရားဝင်အတည်မပြုရသေးခင် 'is reported to' ကဲ့သို့သော ခွာဖော်ပြပုံကို သုံးတာ ပိုဘေးကင်းကြောင်း ယဉ်ကျေးစွာ ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "corroborated",
+        "reported",
+        "unverified",
+        "safer"
+      ]
+    },
+    {
+      "id": "b2-u2-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Most Diplomatic Pushback",
+      "titleMm": "အယဉ်ကျေးဆုံး ထောက်ပြပြောဆိုပုံကို ရွေးပါ",
+      "promptEn": "A senior colleague shares a questionable chart in a meeting. Which response is most professional?",
+      "promptMm": "အစည်းအဝေးတွင် အကြီးတန်းလုပ်ဖော်ကိုင်ဖက်တစ်ဦးက သံသယဖြစ်ဖွယ် ဇယားတစ်ခု ပြသလာပါသည်။ မည်သည့်တုံ့ပြန်မှုက ပရော်ဖက်ရှင်နယ် အကျဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "This chart is completely fabricated—you shouldn't trust random blogs.",
+          "textMm": "ဒီဇယားက လုံးဝလုပ်ကြံထားတာ—တွေ့ကရာဘလော့ဂ်တွေ မယုံသင့်ဘူး။"
+        },
+        {
+          "id": "b",
+          "textEn": "Those numbers look striking—could we check the original dataset to be sure?",
+          "textMm": "ဒီကိန်းဂဏန်းတွေက တော်တော်ထူးခြားနေတယ်—သေချာအောင် မူရင်းဒေတာကို စစ်ကြည့်လို့ရမလား။"
+        },
+        {
+          "id": "c",
+          "textEn": "Nobody believes statistics on social media anymore.",
+          "textMm": "ဆိုရှယ်မီဒီယာပေါ်က ကိန်းဂဏန်းတွေကို ဘယ်သူမှ မယုံတော့ပါဘူး။"
+        },
+        {
+          "id": "d",
+          "textEn": "Why didn't you fact-check this before coming to the meeting?",
+          "textMm": "အစည်းအဝေးမလာခင် ဒါကို ဘာလို့ အချက်အလက်မစိစစ်ခဲ့တာလဲ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Well chosen! Acknowledging the chart neutrally ('look striking') and using 'could we check…' keeps the conversation collaborative.",
+      "feedbackMm": "ရွေးချယ်မှု မှန်ကန်ပါတယ်။ ဇယားကို ပုံမှန်အတိုင်း အသိအမှတ်ပြုပြီး 'could we check…' လို့ မေးတာက ပူးပေါင်းဆောင်ရွက်လိုတဲ့ လေသံကို ပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Spoken Hedges to Their Purpose",
+      "titleMm": "စကားပြောခွာသုံးနှုန်းပုံများနှင့် ၎င်းတို့၏ ရည်ရွယ်ချက်ကို တွဲပါ",
+      "promptEn": "Pair each diplomatic phrase with what it accomplishes in conversation.",
+      "promptMm": "ယဉ်ကျေးသော စကားစုတစ်ခုစီကို ၎င်း၏ စကားပြောရည်ရွယ်ချက်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Has anyone corroborated this?",
+          "right": "Ask for a second independent source"
+        },
+        {
+          "id": "p2",
+          "left": "It might be taken out of context.",
+          "right": "Suggest an old clip is being misused"
+        },
+        {
+          "id": "p3",
+          "left": "Let's hold off before forwarding.",
+          "right": "Pause viral sharing gently"
+        },
+        {
+          "id": "p4",
+          "left": "It is reportedly under review.",
+          "right": "Signal an unconfirmed status"
+        }
+      ],
+      "feedbackEn": "Great matching! These four phrases cover almost any everyday fact-checking conversation.",
+      "feedbackMm": "အတွဲအဖက် အားလုံးမှန်ပါတယ်။ ဒီစကားစု (၄) ခုက နေ့စဉ် အချက်အလက်စိစစ်တဲ့ စကားဝိုင်းတိုင်းမှာ အသုံးဝင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l3-s9",
+      "type": "word_order",
+      "titleEn": "Assemble a Tactful Spoken Warning",
+      "titleMm": "ယဉ်ကျေးသော သတိပေးစကား တည်ဆောက်ပါ",
+      "promptEn": "Put the chunks in order to gently caution someone against sharing a rumor.",
+      "promptMm": "ကောလာဟလတစ်ခုကို မမျှဝေမိစေရန် ယဉ်ကျေးစွာ သတိပေးသည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "တရားဝင်ထုတ်ပြန်ချက်တစ်ခုခု မတွေ့မချင်း ဒီပို့စ်ကို မမျှဝေဘဲ ခဏစောင့်တာ ပိုကောင်းမယ်ထင်တယ်။",
+      "scrambledWords": [
+        "until we see",
+        "It might be",
+        "safer to wait",
+        "an official statement."
+      ],
+      "correctOrder": [
+        "It might be",
+        "safer to wait",
+        "until we see",
+        "an official statement."
+      ],
+      "feedbackEn": "Smooth and polite! 'It might be safer to wait…' softens advice without sounding bossy.",
+      "feedbackMm": "ချောမွေ့ပြီး ယဉ်ကျေးပါတယ်။ 'It might be safer to wait…' ကိုသုံးတာက အမိန့်ပေးသလိုမဖြစ်ဘဲ အကြံပြုရာရောက်ပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Before we share this, has anyone verified…?",
+          "mm": "ဒါကို မမျှဝေခင် တစ်ယောက်ယောက် အတည်ပြုပြီးပြီလား?"
+        },
+        {
+          "en": "taken out of context",
+          "mm": "မူလအခြေအနေနှင့် လွဲမှားစွာ ဖြတ်ညှပ်ကပ် ဖော်ပြခံရသော"
+        },
+        {
+          "en": "It might be safer to wait until…",
+          "mm": "…မတိုင်ခင် ခဏစောင့်တာ ပိုဘေးကင်းမယ်ထင်တယ်"
+        }
+      ],
+      "closingNoteEn": "Next, read an analytical essay on why social media algorithms spread outrage faster than corrections.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ဆိုရှယ်မီဒီယာ အယ်လ်ဂိုရီသမ်တွေက အမှန်တရားထက် ဒေါသကို ဘာကြောင့် ပိုမြန်စွာ ပျံ့နှံ့စေလဲဆိုတဲ့ ဆောင်းပါးကို ဖတ်ရှုကြပါမယ်။"
+    }
+  ]
+}

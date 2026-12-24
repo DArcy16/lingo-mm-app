@@ -1,0 +1,203 @@
+{
+  "lessonId": "c2-u8-l3",
+  "unitId": "c2-u8",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Economic Strategy, Institutions & Long-Run Growth: Speaking & Shadowing",
+  "titleMm": "စီးပွားရေးမဟာဗျူဟာ၊ အဖွဲ့အစည်းများနှင့် ရေရှည်ဖွံ့ဖြိုးတိုးတက်မှု — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u8-l4",
+  "slides": [
+    {
+      "id": "c2-u8-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking Like a Senior Economic Strategist",
+      "titleMm": "အဆင့်မြင့် စီးပွားရေးမဟာဗျူဟာပညာရှင်ဟန်ဖြင့် ပြောဆိုခြင်း",
+      "scenarioEn": "In cabinet briefings and investor summits, persuasive strategists move smoothly from immediate symptoms to structural institutional drivers.",
+      "scenarioMm": "ဝန်ကြီးအဖွဲ့ရှင်းလင်းပွဲများနှင့် ရင်းနှီးမြှုပ်နှံသူထိပ်သီးအစည်းအဝေးများတွင် ထက်မြက်သော ပညာရှင်များသည် ရေတိုလက္ခဏာများမှ ရေရှည်အဖွဲ့အစည်းဆိုင်ရာ အရင်းအမြစ်များသို့ ချောမွေ့စွာ ချိတ်ဆက်ပြောဆိုကြသည်။",
+      "goalEn": "Deliver 'In light of', 'At the risk of', and 'No amount of' diagnoses fluently at 1.1x pace.",
+      "goalMm": "1.1x မြန်နှုန်းဖြင့် 'In light of'၊ 'At the risk of' နှင့် 'No amount of' သုံးသပ်ချက်များကို သဘာဝကျစွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "c2-u8-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C2 Economic Strategy Model",
+      "titleMm": "C2 စီးပွားရေးမဟာဗျူဟာ စံပြဝါကျ",
+      "targetPhrase": "No amount of short-term stimulus can substitute for regulatory credibility, endogenous innovation, and efficient capital allocation.",
+      "syllables": "No a-MOUNT of short-term STIM-u-lus | can SUB-sti-tute for reg-u-LA-to-ry cred-i-BIL-i-ty, | en-DOG-e-nous in-no-VA-tion, | and ef-FI-cient cap-i-tal al-lo-CA-tion.",
+      "mmPhonetic": "နိုး အ-မောင့်တ် အော့ဖ် ရှော့တ်-ထမ်း စတင်း-မျူ-လပ်စ် | ကန် ဆပ်-စတီ-ကျု ဖော ရက်ဂ်-ဂျူ-လေ-တို-ရီ ခရက်-ဒီ-ဘီး-လ-တီ | အင်-ဒေါ့ဂျ်-ဂျ-နပ်စ် အင်-နို-ဗေး-ရှင်း | အန် အက်ဖ်-ဖစ်-ရှန့် ကက်ပ်-ပီ-တယ်လ် အဲလ်-လို-ကေး-ရှင်း",
+      "meaningMm": "မည်သည့်ရေတိုလှုံ့ဆော်မှုပမာဏကမျှ စည်းမျဉ်းဆိုင်ရာ ယုံကြည်စိတ်ချမှု၊ စနစ်အတွင်းပိုင်း ဆန်းသစ်တီထွင်မှုနှင့် ထိရောက်သော အရင်းအနှီးခွဲဝေမှုကို အစားမထိုးနိုင်ပါ။",
+      "usageTipMm": "'stimulus' အပြီးတွင် ခဏရပ်ပြီး သုံးချက်စလုံးကို စည်းချက်ညီညီ ရွတ်ဆိုခြင်းဖြင့် ဩဇာရှိသော လေသံရရှိစေပါ။"
+    },
+    {
+      "id": "c2-u8-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 1: Candid Institutional Warning",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — အဖွဲ့အစည်းဆိုင်ရာ ပွင့်လင်းသတိပေးချက်",
+      "promptEn": "Keep a composed, collegial pitch as you land on 'perverse incentives'.",
+      "promptMm": "တည်ငြိမ်သော လေသံဖြင့် 'perverse incentives' တွင် ပြတ်သားစွာ ပိတ်သိမ်းလိုက်ဆိုပါ။",
+      "targetText": "At the risk of sounding blunt, untargeted subsidies routinely distort allocation and breed perverse incentives.",
+      "mmPhonetic": "အက်တ် သ ရစ်ခ်စ် အော့ဖ် ဆောင်း-ဒင်း ဘလန့် | အန်-တာ-ဂက်-တက်ဒ် ဆပ်-စီ-ဒီးစ် ရူ-တင်း-လီ ဒစ်-စတော့တ် အဲလ်-လို-ကေး-ရှင်း အန် ဘရိဒ် ပါ-ဗတ်စ် အင်-ဆန်း-တစ်ဗ်စ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u8-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 2: Grounding Reform Priorities",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — ပြုပြင်ပြောင်းလဲရေး ဦးစားပေးချက်",
+      "promptEn": "Stress 'bot-tle-necks' and 'ex-ter-NAL-i-ties' cleanly.",
+      "promptMm": "'bottlenecks' နှင့် 'externalities' တို့ကို ကြည်လင်စွာ ဖိထွက်လိုက်ဆိုပါ။",
+      "targetText": "In light of chronic power bottlenecks, strategy must prioritize grid reliability and pricing environmental externalities.",
+      "mmPhonetic": "အင် လိုက်တ် အော့ဖ် ခရော-နစ်ခ် ပါဝါ ဘော့-တယ်လ်-နက်ခ်စ် | စထရက်-တ-ဂျီ မတ်စ် ပရိုင်း-ယော-ရီ-တိုက်စ် ဂရစ်ဒ် ရီ-လိုင်း-အ-ဘီ-လ-တီ အန် ပရိုင်း-ဆင်း အင်-ဗိုင်း-ရွန်-မန်-တယ်လ် အက်ခ်-စတာ-နယ်လ်-လ-တစ်စ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u8-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Advising Against Blanket Tax Holidays",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ — အခွန်ကင်းလွတ်ခွင့်အစား ပြုပြင်ပြောင်းလဲမှု အကြံပြုခြင်း",
+      "partnerName": "U Myo Kyaw",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Foreign investment dipped last quarter. Why not double our tax-holiday duration from five years to ten?",
+      "partnerLineMm": "ပြီးခဲ့တဲ့သုံးလပတ်မှာ နိုင်ငံခြားရင်းနှီးမြှုပ်နှံမှု ကျဆင်းသွားတယ်။ အခွန်ကင်းလွတ်ခွင့်ကာလကို ၅ နှစ်ကနေ ၁၀ နှစ်အထိ နှစ်ဆတိုးလိုက်ရင် မကောင်းဘူးလား။",
+      "userPromptEn": "Use 'At the risk of...' and 'No amount of...' to redirect focus toward regulatory credibility and port/power bottlenecks.",
+      "userPromptMm": "'At the risk of...' နှင့် 'No amount of...' တို့ကိုသုံး၍ စည်းမျဉ်းယုံကြည်မှုနှင့် အခြေခံအဆောက်အဦ အဟန့်အတားများဘက်သို့ အာရုံပြောင်းတင်ပြပါ။",
+      "expectedKeywords": [
+        "at the risk of",
+        "no amount of",
+        "credibility",
+        "bottleneck"
+      ]
+    },
+    {
+      "id": "c2-u8-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Pricing Environmental Trade-Offs",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ — သဘာဝပတ်ဝန်းကျင် ပြင်ပဆိုးကျိုးကို ရှင်းပြခြင်း",
+      "partnerName": "Daw Kyi Phyu",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Industry leaders warn that charging for emissions will dampen short-term profits. How do you defend the reform?",
+      "partnerLineMm": "စက်မှုလုပ်ငန်းရှင်တွေက ကာဗွန်ထုတ်လွှတ်ခကောက်ခံရင် ရေတိုအမြတ်လျော့ကျမယ်လို့ သတိပေးနေကြတယ်။ ပြုပြင်ပြောင်းလဲမှုကို ဘယ်လိုကာကွယ်ပြောဆိုမလဲ။",
+      "userPromptEn": "Use 'In light of...' and 'externalities' / 'endogenous' to frame honest pricing as a condition for sustainable long-run growth.",
+      "userPromptMm": "'In light of...' နှင့် 'externalities' တို့ကိုသုံး၍ ရိုးသားသောတန်ဖိုးသတ်မှတ်မှုက ရေရှည်ဖွံ့ဖြိုးမှုအတွက် အဘယ်ကြောင့် လိုအပ်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "in light of",
+        "externalities",
+        "endogenous",
+        "incentive"
+      ]
+    },
+    {
+      "id": "c2-u8-l3-s7",
+      "type": "mcq",
+      "titleEn": "Executive Strategy Register Check",
+      "titleMm": "အမှုဆောင်မဟာဗျူဟာ လေသံစစ်ဆေးခြင်း",
+      "promptEn": "Which spoken statement best delivers candid advice to a policy committee?",
+      "promptMm": "မူဝါဒကော်မတီသို့ ပွင့်လင်းတိကျသော အကြံဉာဏ်ကို အကောင်းဆုံးတင်ပြသည့် စကားရပ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Your tax holiday idea is totally foolish and will ruin the economy overnight.",
+          "textMm": "ခင်ဗျားတို့ အခွန်ကင်းလွတ်ခွင့်အကြံက လုံးဝမိုက်မဲပြီး စီးပွားရေးကို ချက်ချင်းပျက်စီးစေလိမ့်မယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "At the risk of sounding cautious, no amount of tax relief can substitute for credible licensing and reliable grid capacity.",
+          "textMm": "သတိကြီးသလို ဖြစ်နိုင်ပေမဲ့ မည်သည့်အခွန်လျှော့ပေါ့မှုပမာဏကမျှ ယုံကြည်စိတ်ချရသော လိုင်စင်စနစ်နှင့် တည်ငြိမ်သောလျှပ်စစ်ဓာတ်အားကို အစားမထိုးနိုင်ပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Just hand out free money to whoever asks loudest.",
+          "textMm": "အကျယ်ဆုံးတောင်းတဲ့သူကိုသာ ပိုက်ဆံအလကားဝေပေးလိုက်ပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Bottlenecks do not matter if the headline slogan sounds inspiring.",
+          "textMm": "ခေါင်းစီးဆောင်ပုဒ်ကောင်းနေရင် အဟန့်အတားတွေက အရေးမကြီးပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Measured, authoritative, and anchored in institutional reality.",
+      "feedbackMm": "တည်ငြိမ်ဩဇာရှိပြီး အဖွဲ့အစည်းဆိုင်ရာ လက်တွေ့အခြေအနေအပေါ် အခြေခံထားသည်။"
+    },
+    {
+      "id": "c2-u8-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Economics Terms to Meaning",
+      "titleMm": "စီးပွားရေးဝေါဟာရများနှင့် အနက် တွဲစပ်ခြင်း",
+      "promptEn": "Match each C2 economics term to its accurate Myanmar explanation.",
+      "promptMm": "C2 စီးပွားရေးဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာရှင်းလင်းချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "endogenous growth",
+          "rightMm": "စနစ်အတွင်းပိုင်း အင်အားများမှ ဖြစ်ပေါ်သော ဖွံ့ဖြိုးမှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "negative externalities",
+          "rightMm": "ဈေးနှုန်းထဲမပါဘဲ ပြင်ပလူ့အဖွဲ့အစည်းခံရသော ဆိုးကျိုးများ"
+        },
+        {
+          "id": "p3",
+          "leftEn": "structural bottleneck",
+          "rightMm": "တစ်ခုလုံး၏ တိုးတက်မှုကို ပိတ်ဆို့ဟန့်တားနေသော အဆင့်"
+        },
+        {
+          "id": "p4",
+          "leftEn": "perverse incentive",
+          "rightMm": "မလိုလားအပ်သောအပြုအမူကို တွန်းအားပေးမိသည့် မက်လုံး"
+        }
+      ],
+      "feedbackEn": "All four strategic-economics concepts accurately mapped.",
+      "feedbackMm": "စီးပွားရေးသဘောတရား ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u8-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build an 'In light of' Policy Pivot",
+      "titleMm": "'In light of' မူဝါဒအကြံပြုဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the segments to state an evidence-backed economic shift.",
+      "promptMm": "အချက်အလက်အခြေပြု စီးပွားရေးမူဝါဒအပြောင်းအလဲ ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "မြင့်တက်လာသော အခြေခံအဆောက်အဦ အဟန့်အတားများအရ အစိုးရရင်းနှီးမြှုပ်နှံမှုသည် လျှပ်စစ်နှင့် ဆိပ်ကမ်းများကို ဦးစားပေးရမည်။",
+      "scrambledWords": [
+        "must prioritize power and ports.",
+        "infrastructure bottlenecks,",
+        "In light of rising",
+        "public investment"
+      ],
+      "correctOrder": [
+        "In light of rising",
+        "infrastructure bottlenecks,",
+        "public investment",
+        "must prioritize power and ports."
+      ],
+      "feedbackEn": "Crisp strategic framing linking diagnosis directly to action.",
+      "feedbackMm": "ပြဿနာသုံးသပ်ချက်နှင့် လက်တွေ့လုပ်ဆောင်ချက်ကို တိုက်ရိုက်ချိတ်ဆက်ထားသော ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "No amount of stimulus can substitute for…",
+          "mm": "မည်သည့်လှုံ့ဆော်မှုကမျှ ...ကို အစားမထိုးနိုင်"
+        },
+        {
+          "en": "At the risk of sounding blunt, …",
+          "mm": "ပွင့်လင်းလွန်းသလို ဖြစ်နိုင်သော်လည်း…"
+        },
+        {
+          "en": "In light of chronic bottlenecks, …",
+          "mm": "နာတာရှည် အဟန့်အတားများအရ…"
+        }
+      ],
+      "closingNoteEn": "Next, you will read an economic essay on comparative advantage, rent-seeking, and institutional trust.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် နှိုင်းယှဉ်အားသာချက်၊ rent-seeking နှင့် အဖွဲ့အစည်းယုံကြည်မှုဆိုင်ရာ ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

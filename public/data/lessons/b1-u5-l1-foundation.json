@@ -1,0 +1,192 @@
+{
+  "lessonId": "b1-u5-l1",
+  "unitId": "b1-u5",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "News, Processes & Passive Voice: Foundation & Core Vocab",
+  "titleMm": "သတင်းများ၊ လုပ်ငန်းစဉ်များနှင့် Passive Voice — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u5-l2",
+  "slides": [
+    {
+      "id": "b1-u5-l1-s1",
+      "type": "intro",
+      "titleEn": "Focusing on Results, Not Just Who Did It",
+      "titleMm": "လုပ်ဆောင်သူထက် ရလဒ်နှင့် လုပ်ငန်းစဉ်ကို အဓိကထားပြောခြင်း",
+      "scenarioEn": "In English news, product descriptions, and formal work updates, we often care more about WHAT happened than WHO did it. That's where the Passive Voice ('be + V3') shines.",
+      "scenarioMm": "အင်္ဂလိပ်သတင်းတွေ၊ ထုတ်ကုန်ဖော်ပြချက်တွေနဲ့ ရုံးအစီရင်ခံစာတွေမှာ ဘယ်သူလုပ်သလဲထက် ဘာဖြစ်သွားသလဲဆိုတာက ပိုအရေးကြီးတဲ့အခါ Passive Voice ('be + V3') ကို သုံးကြပါတယ်။",
+      "goalEn": "Learn 6 news/process verbs and master Passive Voice across Present, Past, Perfect, and Future.",
+      "goalMm": "သတင်းနှင့် လုပ်ငန်းစဉ်သုံး ဝေါဟာရ (၆) လုံးနှင့် ကာလ (၄) မျိုးလုံး၏ Passive Voice ပုံစံကို ကျွမ်းကျင်မည်။",
+      "previewWords": [
+        { "word": "announce", "mm": "ကြေညာသည်", "phonetic": "/əˈnaʊns/" },
+        { "word": "export", "mm": "ပြည်ပသို့တင်ပို့သည်", "phonetic": "/ɪkˈspɔːt/" },
+        { "word": "approve", "mm": "အတည်ပြုခွင့်ပြုသည်", "phonetic": "/əˈpruːv/" }
+      ]
+    },
+    {
+      "id": "b1-u5-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core News & Process Verbs",
+      "titleMm": "သတင်းနှင့် လုပ်ငန်းစဉ်ဆိုင်ရာ အဓိကကြိယာများ",
+      "cards": [
+        {
+          "id": "v-announce",
+          "word": "announce",
+          "partOfSpeech": "verb",
+          "phonetic": "/əˈnaʊns/",
+          "mm": "တရားဝင် ကြေညာသည်",
+          "exampleEn": "A new train timetable was announced yesterday morning.",
+          "exampleMm": "မနေ့မနက်က ရထားအချိန်ဇယားအသစ်ကို တရားဝင်ကြေညာခဲ့တယ်။"
+        },
+        {
+          "id": "v-construct",
+          "word": "construct",
+          "partOfSpeech": "verb",
+          "phonetic": "/kənˈstrʌkt/",
+          "mm": "တည်ဆောက်သည်",
+          "exampleEn": "Two new solar power stations are being constructed in the region.",
+          "exampleMm": "ဒေသအတွင်း ဆိုလာဓာတ်အားပေးစက်ရုံအသစ် နှစ်ခု တည်ဆောက်နေပါတယ်။"
+        },
+        {
+          "id": "v-export",
+          "word": "export",
+          "partOfSpeech": "verb",
+          "phonetic": "/ɪkˈspɔːt/",
+          "mm": "ပြည်ပသို့ တင်ပို့ရောင်းချသည်",
+          "exampleEn": "High-grade Shan coffee is exported to Japan and Europe.",
+          "exampleMm": "အရည်အသွေးမြင့် ရှမ်းကော်ဖီတွေကို ဂျပန်နဲ့ ဥရောပဆီ တင်ပို့ရောင်းချကြတယ်။"
+        },
+        {
+          "id": "v-deliver",
+          "word": "deliver",
+          "partOfSpeech": "verb",
+          "phonetic": "/dɪˈlɪv.ər/",
+          "mm": "ပို့ဆောင်ပေးသည်",
+          "exampleEn": "Your online order will be delivered within 48 hours.",
+          "exampleMm": "မင်းရဲ့အွန်လိုင်းအော်ဒါကို ၄၈ နာရီအတွင်း ပို့ဆောင်ပေးပါမယ်။"
+        },
+        {
+          "id": "v-approve",
+          "word": "approve",
+          "partOfSpeech": "verb",
+          "phonetic": "/əˈpruːv/",
+          "mm": "အတည်ပြု ခွင့်ပြုသည်",
+          "exampleEn": "The Q4 marketing budget has already been approved.",
+          "exampleMm": "Q4 marketing ဘတ်ဂျက်ကို အတည်ပြုခွင့်ပြုပြီးပါပြီ။"
+        },
+        {
+          "id": "v-manufacture",
+          "word": "manufacture",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌmæn.jəˈfæk.tʃər/",
+          "mm": "စက်ရုံဖြင့် ထုတ်လုပ်သည်",
+          "exampleEn": "These electric scooters are manufactured locally.",
+          "exampleMm": "ဒီလျှပ်စစ်စကူတာတွေကို ပြည်တွင်းမှာပဲ ထုတ်လုပ်ထားတာပါ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Passive Voice Formula: be + Past Participle (V3)",
+      "titleMm": "Passive Voice ဖွဲ့စည်းပုံ — be + V3",
+      "ruleTitleEn": "Change 'be' for Tense, Keep V3 Always!",
+      "ruleTitleMm": "ကာလအလိုက် 'be' ကိုသာပြောင်းပြီး V3 ကို အမြဲထားပါ",
+      "explanationEn": "Every passive verb has two parts: the verb 'be' (showing the tense) + the past participle (V3). Use 'by + person/organization' ONLY when the doer is important or surprising.",
+      "explanationMm": "Passive Voice တိုင်းမှာ 'be' (ကာလပြ) နဲ့ V3 (Past Participle) နှစ်ပိုင်းပါပါတယ်။ လုပ်ဆောင်သူကို အထူးဖော်ပြဖို့လိုမှသာ 'by + လုပ်ဆောင်သူ' ကို ထည့်ရေးပါ။",
+      "formula": "Present: is/are + V3 | Past: was/were + V3 | Perfect: has/have been + V3 | Future: will be + V3",
+      "examples": [
+        {
+          "en": "Tea leaves are picked by hand in the hills. (Present Simple)",
+          "mm": "လက်ဖက်ရွက်တွေကို တောင်ပေါ်မှာ လက်နဲ့ခူးကြတယ်။",
+          "highlight": "are picked"
+        },
+        {
+          "en": "The old library was renovated last year. (Past Simple)",
+          "mm": "စာကြည့်တိုက်ဟောင်းကို မနှစ်က ပြန်လည်ပြုပြင်ခဲ့တယ်။",
+          "highlight": "was renovated"
+        },
+        {
+          "en": "The contract has been signed and will be sent today. (Perfect & Future)",
+          "mm": "စာချုပ်ကို လက်မှတ်ထိုးပြီးဖြစ်ကာ ဒီနေ့ပေးပို့သွားပါမယ်။",
+          "highlight": "has been signed / will be sent"
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Correct Passive Form",
+      "titleMm": "မှန်ကန်သော Passive Voice ပုံစံကို ရွေးပါ",
+      "promptEn": "Which sentence correctly uses Present Perfect Passive to report that a plan is finished?",
+      "promptMm": "အစီအစဉ်တစ်ခုကို အတည်ပြုပြီးကြောင်း Present Perfect Passive ဖြင့် မှန်ကန်စွာ ဖော်ပြထားတဲ့ဝါကျက ဘယ်ဟာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "The new design has approved by the client." },
+        { "id": "b", "textEn": "The new design has been approved by the client." },
+        { "id": "c", "textEn": "The new design was been approved by the client." },
+        { "id": "d", "textEn": "The new design is been approved by the client." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Present Perfect Passive always needs 'has/have + been + V3'.",
+      "feedbackMm": "မှန်ပါတယ်။ Present Perfect Passive မှာ 'has/have + been + V3' အပြည့်အစုံ ပါရပါတယ်။",
+      "srsSeed": {
+        "term": "has/have been + V3",
+        "meaningMm": "...ပြီးဖြစ်သည် (Present Perfect Passive)",
+        "exampleEn": "The new design has been approved by the client."
+      }
+    },
+    {
+      "id": "b1-u5-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Passive Sentence (Typed)",
+      "titleMm": "Passive ဝါကျကို ရိုက်ထည့်ဖြည့်ပါ",
+      "promptEn": "Type the two missing words (Future Passive of 'deliver').",
+      "promptMm": "'deliver' ၏ Future Passive ပုံစံအတွက် လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "All equipment will ",
+        " ",
+        " to the Mandalay branch tomorrow."
+      ],
+      "correctAnswers": ["be", "delivered"],
+      "hintMm": "Future Passive ပုံစံ 'will + be + V3' (be delivered) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Correct! Future Passive is always 'will + be + V3'.",
+      "feedbackMm": "မှန်ပါတယ်။ Future Passive မှာ 'will be delivered' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a News Headline Sentence",
+      "titleMm": "သတင်းဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to build a Past Simple Passive news sentence.",
+      "promptMm": "Past Simple Passive ကိုသုံးပြီး သတင်းဝါကျ စီပါ။",
+      "meaningMm": "မြို့တော်စာကြည့်တိုက်အသစ်ကို မနှစ်က ဆောက်လုပ်ပြီးစီးခဲ့သည်။",
+      "scrambledWords": ["last", "was", "new", "library", "The", "constructed", "city", "year."],
+      "correctOrder": ["The", "new", "city", "library", "was", "constructed", "last", "year."],
+      "feedbackEn": "Clean Passive structure! Subject ('The new city library') + 'was constructed' + time.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ Past Simple Passive ဝါကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Present Passive: is/are + V3 (e.g., is exported)",
+          "mm": "လုပ်ငန်းစဉ်နှင့် ပုံမှန်အချက်အလက်များ"
+        },
+        {
+          "en": "Past Passive: was/were + V3 (e.g., was announced)",
+          "mm": "ပြီးစီးခဲ့သော သတင်းနှင့် ဖြစ်ရပ်များ"
+        },
+        {
+          "en": "Perfect & Future: has/have been + V3 | will be + V3",
+          "mm": "ပြီးစီးပြီးသားအခြေအနေနှင့် အနာဂတ်အစီအစဉ်များ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a normal-speed (1.0x) local news briefing featuring Passive Voice in action.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ Passive Voice တွေအသုံးပြုထားတဲ့ ပုံမှန်နှုန်း (1.0x) သတင်းတင်ဆက်မှုတစ်ခုကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

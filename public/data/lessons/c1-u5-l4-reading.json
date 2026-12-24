@@ -1,0 +1,179 @@
+{
+  "lessonId": "c1-u5-l4",
+  "unitId": "c1-u5",
+  "level": "C1",
+  "skill": "reading",
+  "titleEn": "From Just-in-Time to Just-in-Case Trade",
+  "titleMm": "'လိုမှမှာ' စနစ်မှ 'ကြိုတင်အရန်ထား' ကုန်သွယ်ရေးဆီသို့",
+  "xpReward": 25,
+  "nextLessonId": "c1-u5-l5",
+  "slides": [
+    {
+      "id": "c1-u5-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Global Trade Analysis",
+      "titleMm": "ကမ္ဘာ့ကုန်သွယ်ရေး သုံးသပ်ချက်ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read an essay by regional trade analyst U Aung Thu examining how maritime chokepoints, protectionism, and nearshoring are redrawing Southeast Asia's supply-chain map.",
+      "scenarioMm": "ရေကြောင်းပိတ်ဆို့နေရာများ၊ ကိုယ်ကျိုးစီးပွားကာကွယ်ရေးဝါဒနှင့် အနီးဝန်းကျင်သို့ကုန်ထုတ်လုပ်မှုရွှေ့ပြောင်းခြင်းတို့က အရှေ့တောင်အာရှ ထောက်ပံ့ရေးကွင်းဆက်ကို ဘယ်လိုပြန်လည်ပုံဖော်နေသလဲဆိုသည်ကို ဦးအောင်သူ၏ ဆောင်းပါးတွင် ဖတ်ရှုပါ။",
+      "goalEn": "Synthesize complex trade shifts and master 6 C1 geopolitical-economics terms in context.",
+      "goalMm": "ရှုပ်ထွေးသောကုန်သွယ်ရေးအပြောင်းအလဲများကို ခြုံငုံနားလည်ပြီး C1 ပထဝီစီးပွားရေးဝေါဟာရ ၆ လုံးကို ဝါကျအတွင်း ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "c1-u5-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "From Just-in-Time to Just-in-Case: The New Map of Global Trade",
+      "titleMm": "လိုမှမှာစနစ်မှ ကြိုတင်အရန်ထားစနစ်သို့ - ကမ္ဘာ့ကုန်သွယ်ရေးမြေပုံသစ်",
+      "format": "article",
+      "senderOrAuthor": "U Aung Thu — Regional Trade Analyst",
+      "paragraphs": [
+        "For thirty years, multinational corporations prized ultra-lean 'just-in-time' logistics, trimming warehouse stock to the bone to chase the lowest possible unit cost. Yet with critical maritime chokepoints repeatedly disrupted and geopolitical tensions flaring, hyper-efficiency has revealed a fragile underside: a single blocked canal or export sanction can halt assembly lines half a world away.",
+        "In response, corporate boards are shifting toward 'just-in-case' resilience. Rather than abandoning global interdependence entirely—which would be economically prohibitive—firms are pursuing nearshoring and regional diversification. By qualifying secondary suppliers across neighboring ASEAN economies, manufacturers build deliberate redundancy into their procurement networks.",
+        "At the policy level, rising protectionism and abrupt tariff barriers have complicated multilateral talks. Consequently, many governments now rely on agile bilateral trade agreements that safeguard strategic sovereignty in energy and food while keeping industrial components flowing across borders.",
+        "Notwithstanding slightly higher baseline operating expenses, this recalibration is unlikely to reverse. Coupled with digital customs tracking and diversified shipping lanes, measured redundancy has become the price of staying competitive in a volatile decade."
+      ],
+      "glossary": [
+        {
+          "word": "chokepoint",
+          "mm": "ပိတ်ဆို့သွားပါက ကုန်သွယ်ရေးတစ်ခုလုံးရပ်တန့်စေနိုင်သော အဓိကလမ်းကျဉ်းနေရာ"
+        },
+        {
+          "word": "sanction",
+          "mm": "နိုင်ငံရေး/စီးပွားရေးအရ ပိတ်ဆို့အရေးယူမှု"
+        },
+        {
+          "word": "nearshoring",
+          "mm": "ကုန်ထုတ်လုပ်မှုကို အဝေးနိုင်ငံမှ အနီးဝန်းကျင်နိုင်ငံသို့ ရွှေ့ပြောင်းခြင်း"
+        },
+        {
+          "word": "redundancy",
+          "mm": "အရေးပေါ်အတွက် တမင်ထည့်သွင်းထားသော အရန်စနစ်/အရန်ပေးသွင်းသူ"
+        },
+        {
+          "word": "protectionism",
+          "mm": "ပြည်တွင်းလုပ်ငန်းကာကွယ်ရန် သွင်းကုန်အကောက်ခွန်တင်းကျပ်သောမူဝါဒ"
+        },
+        {
+          "word": "bilateral",
+          "mm": "နှစ်နိုင်ငံကြား သီးသန့်ချုပ်ဆိုသော"
+        }
+      ]
+    },
+    {
+      "id": "c1-u5-l4-s3",
+      "type": "mcq",
+      "titleEn": "Understanding the Strategic Shift",
+      "titleMm": "မဟာဗျူဟာအပြောင်းအလဲ နားလည်မှုစစ်ဆေးခြင်း",
+      "promptEn": "What is the key difference between 'just-in-time' and 'just-in-case' supply chains as described in the essay?",
+      "promptMm": "ဆောင်းပါးတွင်ဖော်ပြထားသော 'just-in-time' နှင့် 'just-in-case' ထောက်ပံ့ရေးကွင်းဆက်နှစ်ခု၏ အဓိကကွာခြားချက်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "'Just-in-time' prioritizes minimal inventory and lowest cost, whereas 'just-in-case' builds deliberate redundancy to survive disruptions.",
+          "textMm": "'Just-in-time' က ကုန်လက်ကျန်အနည်းဆုံးနှင့် အသက်သာဆုံးကုန်ကျစရိတ်ကို ဦးစားပေးပြီး 'just-in-case' က အနှောင့်အယှက်ခံနိုင်ရန် အရန်စနစ်များတည်ဆောက်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "'Just-in-case' eliminates all international trade completely.",
+          "textMm": "'Just-in-case' က နိုင်ငံတကာကုန်သွယ်ရေးအားလုံးကို လုံးဝဖျက်သိမ်းသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "'Just-in-time' requires holding two years of buffer stock in every port.",
+          "textMm": "'Just-in-time' က ဆိပ်ကမ်းတိုင်းတွင် နှစ်နှစ်စာအရန်ကုန်လက်ကျန်ထားရန် လိုအပ်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "'Just-in-case' is always cheaper than 'just-in-time' in the short term.",
+          "textMm": "'Just-in-case' က ရေတိုတွင် အမြဲတမ်းပိုသက်သာသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'Just-in-case' trades a slightly higher baseline cost for deliberate redundancy and shock resilience.",
+      "feedbackMm": "မှန်ပါတယ်။ ရေတိုကုန်ကျစရိတ် အနည်းငယ်ပိုပေးပြီး အရန်ပေးသွင်းသူနှင့် ကြံ့ကြံ့ခံနိုင်စွမ်းတည်ဆောက်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u5-l4-s4",
+      "type": "true_false",
+      "titleEn": "Evaluating the Author's Nuance",
+      "titleMm": "စာရေးသူ၏ အနုစိတ်အမြင် စစ်ဆေးခြင်း",
+      "promptEn": "Check the excerpt and decide if the statement is True or False.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "excerptEn": "Rather than abandoning global interdependence entirely—which would be economically prohibitive—firms are pursuing nearshoring and regional diversification.",
+      "statementEn": "U Aung Thu argues that companies are ending global interdependence altogether because it is no longer affordable.",
+      "statementMm": "ဦးအောင်သူက ကုမ္ပဏီများသည် ကမ္ဘာလုံးဆိုင်ရာ အပြန်အလှန်မှီခိုဆက်စပ်မှုကို လုံးဝစွန့်လွှတ်နေကြပြီဟု ဆိုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He states that abandoning interdependence entirely would be economically prohibitive—firms are diversifying regionally instead.",
+      "feedbackMm": "မှားပါတယ်။ အပြန်အလှန်မှီခိုမှုကို လုံးဝစွန့်လွှတ်ရန်မှာ စီးပွားရေးအရမဖြစ်နိုင်သဖြင့် ဒေသတွင်းဖြန့်ကြက်မှုကိုသာ လုပ်ဆောင်နေကြကြောင်း ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u5-l4-s5",
+      "type": "mcq",
+      "titleEn": "C1 Vocabulary in Context",
+      "titleMm": "ဝါကျအတွင်း C1 ဝေါဟာရနားလည်မှု",
+      "promptEn": "In paragraph 2, why does 'deliberate redundancy' have a positive meaning in supply-chain design?",
+      "promptMm": "စာပိုဒ် ၂ ပါ 'deliberate redundancy' သည် ထောက်ပံ့ရေးကွင်းဆက်ဒီဇိုင်းတွင် ဘာကြောင့် အပြုသဘောအဓိပ္ပာယ်ဆောင်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It means laying off extra warehouse employees.",
+          "textMm": "ဂိုဒေါင်ဝန်ထမ်းအပိုများကို အလုပ်ထုတ်ခြင်းကို ဆိုလိုသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "It means intentionally maintaining backup suppliers and routes so one failure doesn't stop production.",
+          "textMm": "လမ်းကြောင်းတစ်ခုပျက်ရုံဖြင့် ထုတ်လုပ်မှုမရပ်တန့်စေရန် အရန်ပေးသွင်းသူနှင့်လမ်းကြောင်းများ တမင်ထားရှိခြင်းကို ဆိုလိုသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "It means repeating the same customs paperwork twice.",
+          "textMm": "အကောက်ခွန်စာရွက်စာတမ်းကို နှစ်ခါထပ်ဖြည့်ခြင်းကို ဆိုလိုသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "It means raising tariffs on neighboring countries.",
+          "textMm": "အိမ်နီးချင်းနိုင်ငံများအပေါ် အကောက်ခွန်တိုးကောက်ခြင်းကို ဆိုလိုသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! In engineering and logistics, 'redundancy' means intentional backup capacity—not waste.",
+      "feedbackMm": "မှန်ပါတယ်။ အင်ဂျင်နီယာနှင့် ထောက်ပံ့ပို့ဆောင်ရေးတွင် 'redundancy' ဆိုသည်မှာ အရေးပေါ်အရန်စနစ်ထားရှိခြင်းကို ဆိုလိုသည်။"
+    },
+    {
+      "id": "c1-u5-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Geopolitical Trend",
+      "titleMm": "ပထဝီစီးပွားရေးလားရာကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type one glossary noun meaning 'relocating production closer to home or neighboring regional markets'.",
+      "promptMm": "'ကုန်ထုတ်လုပ်မှုကို အနီးဝန်းကျင်နိုင်ငံသို့ ရွှေ့ပြောင်းခြင်း' ဟု အဓိပ္ပာယ်ရသော ဝေါဟာရကို ဆောင်းပါးထဲမှ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Many manufacturers are combining regional diversification with ",
+        " to shorten shipping lanes."
+      ],
+      "correctAnswers": [
+        "nearshoring"
+      ],
+      "hintMm": "near + shoring (n... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Nearshoring' is one of the defining trade concepts of the 2020s.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "စာဖတ်သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "chokepoint / sanction / protectionism",
+          "mm": "အဓိကလမ်းကျဉ်းပိတ်ဆို့နေရာ / ပိတ်ဆို့အရေးယူမှု / ကိုယ်ကျိုးစီးပွားကာကွယ်ရေးမူဝါဒ"
+        },
+        {
+          "en": "nearshoring / redundancy / bilateral",
+          "mm": "အနီးဝန်းကျင်သို့ရွှေ့ပြောင်းထုတ်လုပ်ခြင်း / အရန်စနစ် / နှစ်နိုင်ငံကြားသီးသန့်"
+        }
+      ],
+      "closingNoteEn": "Next, draft a concise C1 Supply-Chain Risk Brief for an executive board in Lesson 5.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ တွင် အမှုဆောင်ဘုတ်အဖွဲ့အတွက် C1 ထောက်ပံ့ရေးကွင်းဆက် အန္တရာယ်အစီရင်ခံစာတိုတစ်စောင် ရေးသားပါမည်။"
+    }
+  ]
+}

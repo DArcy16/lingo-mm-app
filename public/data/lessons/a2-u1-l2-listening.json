@@ -1,0 +1,216 @@
+{
+  "lessonId": "a2-u1-l2",
+  "unitId": "a2-u1",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Past Stories & Memories: Listening Practice",
+  "titleMm": "အတိတ်က အဖြစ်အပျက်နှင့် အမှတ်တရများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u1-l3",
+  "slides": [
+    {
+      "id": "a2-u1-l2-s1",
+      "type": "intro",
+      "titleEn": "Sharing Travel Memories",
+      "titleMm": "ခရီးသွားအမှတ်တရများ ပြန်ပြောင်းပြောဆိုခြင်း",
+      "scenarioEn": "Lin Htet, Eaint, and Grace are drinking tea together and remembering their favorite trips in Myanmar. Listen to the past-tense verbs they use.",
+      "scenarioMm": "လင်းထက်၊ အိမ့် နဲ့ Grace တို့ လက်ဖက်ရည်သောက်ရင်း မြန်မာပြည်တွင်း ခရီးသွားအမှတ်တရတွေကို ပြန်ပြောနေကြပါတယ်။ သူတို့သုံးတဲ့ အတိတ်ကြိယာတွေကို သေချာနားထောင်ကြည့်ရအောင်။",
+      "goalEn": "Follow a past-tense conversation and distinguish '-ed' endings accurately.",
+      "goalMm": "အတိတ်အကြောင်းပြောဆိုတဲ့ စကားဝိုင်းကို နားလည်ပြီး '-ed' အသံထွက်တွေကို ခွဲခြားနားထောင်နိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "boat ride", "mm": "လှေစီးခြင်း", "phonetic": "ဘုတ် ရိုက်ဒ်" },
+        { "word": "traditional", "mm": "ရိုးရာ", "phonetic": "ထရာဒစ်ရှင်နယ်လ်" },
+        { "word": "laughed", "mm": "ရယ်မောခဲ့သည်", "phonetic": "လာ့ဖ်တ်" }
+      ]
+    },
+    {
+      "id": "a2-u1-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Favorite Trip Memories",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen for where Eaint went, what Grace ate, and what Lin Htet forgot.",
+      "contextHintMm": "အိမ့် ဘယ်သွားခဲ့လဲ၊ Grace ဘာစားခဲ့လဲ၊ လင်းထက် ဘာမေ့ကျန်ခဲ့လဲ အဓိကနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Grace",
+          "gender": "female",
+          "en": "Hey, what is your favorite travel memory in Myanmar?",
+          "mm": "ဟေး၊ မြန်မာပြည်ထဲမှာ မင်းတို့အကြိုက်ဆုံး ခရီးသွားအမှတ်တရက ဘာလဲ?"
+        },
+        {
+          "speaker": "Eaint",
+          "gender": "female",
+          "en": "Two years ago, my family went to Inle Lake. We took a long boat ride early in the morning.",
+          "mm": "လွန်ခဲ့တဲ့နှစ်နှစ်က ငါ့မိသားစု အင်းလေးကန်ကို သွားခဲ့တယ်။ မနက်အစောကြီး စက်လှေအကြာကြီး စီးခဲ့ကြတယ်။"
+        },
+        {
+          "speaker": "Grace",
+          "gender": "female",
+          "en": "Oh, I visited Inle Lake last November too! We ate traditional Shan noodles by the lake.",
+          "mm": "အိုး၊ ပြီးခဲ့တဲ့နိုဝင်ဘာက ငါလည်း အင်းလေးကန်ကို သွားလည်ခဲ့သေးတယ်! ကန်ဘေးမှာ ရိုးရာရှမ်းခေါက်ဆွဲ စားခဲ့ကြတယ်။"
+        },
+        {
+          "speaker": "Lin Htet",
+          "gender": "male",
+          "en": "Sounds delicious! My funniest memory was in Bagan last year. I forgot my camera at the hotel!",
+          "mm": "စားချင်စရာကြီး! ငါ့ရဲ့ အရယ်ရဆုံးအမှတ်တရက မနှစ်က ပုဂံမှာပဲ။ ဟိုတယ်မှာ ကင်မရာမေ့ကျန်ခဲ့တာ!"
+        },
+        {
+          "speaker": "Eaint",
+          "gender": "female",
+          "en": "No way! What did you do then?",
+          "mm": "တကယ်ကြီးလား! အဲဒါနဲ့ မင်းဘယ်လိုလုပ်လိုက်လဲ?"
+        },
+        {
+          "speaker": "Lin Htet",
+          "gender": "male",
+          "en": "I just put my phone away, watched the sunset with my friends, and we laughed all evening.",
+          "mm": "ဖုန်းကိုပါ သိမ်းထားလိုက်ပြီး သူငယ်ချင်းတွေနဲ့ နေဝင်ချိန်ကြည့်ရင်း တစ်ညနေလုံး ရယ်မောခဲ့ကြတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "စာသားကြည့်ပြီး ပြန်နားထောင်ခြင်း",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Tap any line to replay. Notice the mix of regular ('visited', 'watched', 'laughed') and irregular ('went', 'took', 'ate', 'forgot') verbs.",
+      "contextHintMm": "ကြိုက်တဲ့စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်ပါ။ ပုံမှန်ကြိယာ ('visited', 'watched', 'laughed') နဲ့ ပုံမမှန်ကြိယာ ('went', 'took', 'ate', 'forgot') တွေ တွဲသုံးထားတာကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Grace",
+          "gender": "female",
+          "en": "Hey, what is your favorite travel memory in Myanmar?",
+          "mm": "ဟေး၊ မြန်မာပြည်ထဲမှာ မင်းတို့အကြိုက်ဆုံး ခရီးသွားအမှတ်တရက ဘာလဲ?"
+        },
+        {
+          "speaker": "Eaint",
+          "gender": "female",
+          "en": "Two years ago, my family went to Inle Lake. We took a long boat ride early in the morning.",
+          "mm": "လွန်ခဲ့တဲ့နှစ်နှစ်က ငါ့မိသားစု အင်းလေးကန်ကို သွားခဲ့တယ်။ မနက်အစောကြီး စက်လှေအကြာကြီး စီးခဲ့ကြတယ်။"
+        },
+        {
+          "speaker": "Grace",
+          "gender": "female",
+          "en": "Oh, I visited Inle Lake last November too! We ate traditional Shan noodles by the lake.",
+          "mm": "အိုး၊ ပြီးခဲ့တဲ့နိုဝင်ဘာက ငါလည်း အင်းလေးကန်ကို သွားလည်ခဲ့သေးတယ်! ကန်ဘေးမှာ ရိုးရာရှမ်းခေါက်ဆွဲ စားခဲ့ကြတယ်။"
+        },
+        {
+          "speaker": "Lin Htet",
+          "gender": "male",
+          "en": "Sounds delicious! My funniest memory was in Bagan last year. I forgot my camera at the hotel!",
+          "mm": "စားချင်စရာကြီး! ငါ့ရဲ့ အရယ်ရဆုံးအမှတ်တရက မနှစ်က ပုဂံမှာပဲ။ ဟိုတယ်မှာ ကင်မရာမေ့ကျန်ခဲ့တာ!"
+        },
+        {
+          "speaker": "Eaint",
+          "gender": "female",
+          "en": "No way! What did you do then?",
+          "mm": "တကယ်ကြီးလား! အဲဒါနဲ့ မင်းဘယ်လိုလုပ်လိုက်လဲ?"
+        },
+        {
+          "speaker": "Lin Htet",
+          "gender": "male",
+          "en": "I just put my phone away, watched the sunset with my friends, and we laughed all evening.",
+          "mm": "ဖုန်းကိုပါ သိမ်းထားလိုက်ပြီး သူငယ်ချင်းတွေနဲ့ နေဝင်ချိန်ကြည့်ရင်း တစ်ညနေလုံး ရယ်မောခဲ့ကြတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Three Sounds of '-ed'",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် '-ed' အသံထွက် (၃) မျိုး",
+      "focusSound": "Past '-ed': /t/, /d/, and /ɪd/",
+      "tipEn": "Do NOT pronounce '-ed' as a separate syllable on every verb! Only verbs ending in 't' or 'd' (visited, wanted) add an extra '-id' syllable. 'Watched' and 'laughed' stay ONE syllable with a crisp '/t/'!",
+      "tipMm": "'-ed' ပါတိုင်း 'အက်ဒ်' လို့ အသံတစ်သံပိုမထွက်ပါနဲ့! 't' သို့မဟုတ် 'd' နဲ့ဆုံးတဲ့ ကြိယာ (visited, wanted) မှာပဲ '-တစ်ဒ်/-ဒစ်ဒ်' လို့ အသံပိုထွက်ပြီး 'watched', 'laughed' တို့မှာတော့ တစ်သံတည်းနဲ့ 'တ်' အသံဖွဖွလေး အဆုံးသတ်ပါ။",
+      "examples": [
+        {
+          "text": "watched",
+          "mmPhonetic": "ဝေါ့ချ်တ် (၁ သံတည်း)",
+          "noteMm": "'ဝေါ့ချက်ဒ်' လို့ ၂ သံ မထွက်ပါနဲ့"
+        },
+        {
+          "text": "played",
+          "mmPhonetic": "ပလေးဒ် (၁ သံတည်း)",
+          "noteMm": "'ပလေးယက်ဒ်' မဟုတ်ဘဲ 'ပလေးဒ်' လို့ ထွက်ပါ"
+        },
+        {
+          "text": "visited",
+          "mmPhonetic": "ဗစ်-ဇစ်-တစ်ဒ် (၃ သံ)",
+          "noteMm": "'t' နဲ့ဆုံးလို့ '-တစ်ဒ်' အသံတစ်သံ ပိုထွက်ရပါတယ်"
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What did Eaint and her family do early in the morning at Inle Lake?",
+      "promptMm": "အိမ့်နဲ့ သူ့မိသားစုက အင်းလေးကန်မှာ မနက်အစောကြီး ဘာလုပ်ခဲ့ကြသလဲ?",
+      "audioText": "Two years ago, my family went to Inle Lake. We took a long boat ride early in the morning.",
+      "options": [
+        { "id": "a", "textEn": "They took a long boat ride.", "textMm": "စက်လှေအကြာကြီး စီးခဲ့ကြတယ်။" },
+        { "id": "b", "textEn": "They went shopping at a mall.", "textMm": "စျေးဝယ်စင်တာမှာ ဈေးဝယ်ခဲ့ကြတယ်။" },
+        { "id": "c", "textEn": "They stayed inside the hotel.", "textMm": "ဟိုတယ်ထဲမှာပဲ နေခဲ့ကြတယ်။" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Eaint said, 'We took a long boat ride early in the morning.'",
+      "feedbackMm": "မှန်ပါတယ်! အိမ့်က မနက်အစောကြီး စက်လှေအကြာကြီး စီးခဲ့ကြတယ်လို့ ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a2-u1-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Lin Htet and decide if the statement is True or False.",
+      "promptMm": "လင်းထက်ပြောတာကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "My funniest memory was in Bagan last year. I forgot my camera at the hotel!",
+      "statementEn": "Lin Htet forgot his umbrella at the hotel in Bagan.",
+      "statementMm": "လင်းထက်က ပုဂံကဟိုတယ်မှာ သူ့ထီးမေ့ကျန်ခဲ့တယ်။",
+      "excerptEn": "My funniest memory was in Bagan last year. I forgot my camera at the hotel!",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—he forgot his camera, not his umbrella.",
+      "feedbackMm": "မှန်ပါတယ်! သူမေ့ကျန်ခဲ့တာ ထီးမဟုတ်ဘဲ ကင်မရာ (camera) ပါ။"
+    },
+    {
+      "id": "a2-u1-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃)",
+      "mode": "wordbank",
+      "promptEn": "Listen to Grace and fill in the missing past verb.",
+      "promptMm": "Grace ပြောတာကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "We ate traditional Shan noodles by the lake.",
+      "sentenceParts": ["We ", " traditional Shan noodles by the lake."],
+      "correctAnswers": ["ate"],
+      "wordBank": ["ate", "eat", "eaten"],
+      "hintMm": "'eat' ရဲ့ အတိတ်ပုံစံကို ဖြည့်ပါ။",
+      "feedbackEn": "Great listening! Grace says, 'We ate traditional Shan noodles by the lake.'",
+      "feedbackMm": "နားထောင်မှုကောင်းတယ်! Grace က 'ate' (စားခဲ့တယ်) လို့ ပြောသွားပါတယ်။",
+      "srsSeed": {
+        "term": "took a boat ride",
+        "meaningMm": "လှေစီးခဲ့သည်",
+        "exampleEn": "We took a long boat ride early in the morning."
+      }
+    },
+    {
+      "id": "a2-u1-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "Two years ago, we went to Inle Lake.", "mm": "လွန်ခဲ့တဲ့နှစ်နှစ်က အင်းလေးကန်ကို သွားခဲ့တယ်။" },
+        { "en": "We took a long boat ride.", "mm": "စက်လှေအကြာကြီး စီးခဲ့ကြတယ်။" },
+        { "en": "I forgot my camera at the hotel.", "mm": "ဟိုတယ်မှာ ကင်မရာမေ့ကျန်ခဲ့တယ်။" },
+        { "en": "watched (/t/) vs. visited (/ɪd/)", "mm": "'-ed' အသံထွက် ကွာခြားချက်" }
+      ],
+      "closingNoteEn": "Great listening! Next, practice telling your own weekend stories aloud.",
+      "closingNoteMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်ရဲ့ ပိတ်ရက်အမှတ်တရတွေကို ကိုယ်တိုင်ပြောကြည့်ကြမယ်။"
+    }
+  ]
+}

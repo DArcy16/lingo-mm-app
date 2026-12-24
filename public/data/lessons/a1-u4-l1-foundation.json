@@ -1,0 +1,247 @@
+{
+  "lessonId": "a1-u4-l1",
+  "unitId": "a1-u4",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Food & Tea Shop English: Foundation & Core Vocab",
+  "titleMm": "အစားအစာနှင့် လက်ဖက်ရည်ဆိုင် အင်္ဂလိပ်စာ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u4-l2",
+  "slides": [
+    {
+      "id": "a1-u4-l1-s1",
+      "type": "intro",
+      "titleEn": "Order Food & Drinks Politely",
+      "titleMm": "အစားအစာနှင့် လက်ဖက်ရည် ယဉ်ကျေးစွာ မှာယူခြင်း",
+      "scenarioEn": "Learn essential tea shop and café words so you can order drinks, customize sweetness, and ask for the bill with confidence.",
+      "scenarioMm": "လက်ဖက်ရည်ဆိုင်နဲ့ ကော်ဖီဆိုင်တွေမှာ အစားအသောက်မှာတာ၊ အချိုလျှော့ခိုင်းတာနဲ့ ငွေရှင်းဖို့ ဘေလ်တောင်းတာတွေကို ယုံကြည်မှုရှိရှိ ပြောတတ်အောင် လေ့လာပါမယ်။",
+      "goalEn": "Master 6 food & tea shop phrases plus polite ordering with 'I would like...' and 'Can I have...?'.",
+      "goalMm": "အစားအသောက်ဝေါဟာရ ၆ ခုနဲ့ 'I would like...', 'Can I have...?' သုံးပြီး ယဉ်ကျေးစွာ မှာယူနည်းကို ကျွမ်းကျင်စွာ သုံးနိုင်မည်။",
+      "previewWords": [
+        {
+          "word": "milk tea",
+          "mm": "လက်ဖက်ရည်",
+          "phonetic": "/mɪlk tiː/"
+        },
+        {
+          "word": "noodle soup",
+          "mm": "ခေါက်ဆွဲပြုတ် / မုန့်ဟင်းခါး",
+          "phonetic": "/ˈnuː.dəl suːp/"
+        },
+        {
+          "word": "less sugar",
+          "mm": "အချိုလျှော့",
+          "phonetic": "/les ˈʃʊɡ.ər/"
+        },
+        {
+          "word": "the bill",
+          "mm": "ငွေရှင်းဘေလ်",
+          "phonetic": "/ðə bɪl/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Tea Shop & Food Cards",
+      "titleMm": "လက်ဖက်ရည်ဆိုင်နှင့် အစားအစာ ဝေါဟာရကတ်များ",
+      "cards": [
+        {
+          "id": "v-milk-tea",
+          "word": "milk tea",
+          "partOfSpeech": "noun phrase",
+          "phonetic": "/mɪlk tiː/",
+          "mm": "လက်ဖက်ရည် (နို့ဆီ/နို့စိမ်းပါ)",
+          "exampleEn": "I would like a cup of hot milk tea, please.",
+          "exampleMm": "လက်ဖက်ရည်ပူပူတစ်ခွက် မှာချင်ပါတယ်။"
+        },
+        {
+          "id": "v-noodle-soup",
+          "word": "noodle soup",
+          "partOfSpeech": "noun phrase",
+          "phonetic": "/ˈnuː.dəl suːp/",
+          "mm": "ခေါက်ဆွဲပြုတ် / ဟင်းရည်ခေါက်ဆွဲ",
+          "exampleEn": "This noodle soup is hot and delicious.",
+          "exampleMm": "ဒီခေါက်ဆွဲပြုတ်က ပူပူနွေးနွေးနဲ့ အရမ်းအရသာရှိတယ်။"
+        },
+        {
+          "id": "v-fried-rice",
+          "word": "fried rice",
+          "partOfSpeech": "noun phrase",
+          "phonetic": "/fraɪd raɪs/",
+          "mm": "ထမင်းကြော်",
+          "exampleEn": "Can I have one plate of chicken fried rice?",
+          "exampleMm": "ကြက်သားထမင်းကြော်တစ်ပွဲ ရနိုင်မလားခင်ဗျာ။"
+        },
+        {
+          "id": "v-less-sugar",
+          "word": "less sugar",
+          "partOfSpeech": "phrase",
+          "phonetic": "/les ˈʃʊɡ.ər/",
+          "mm": "အချိုလျှော့ / ပေါ့ဆိမ့်",
+          "exampleEn": "One iced coffee with less sugar, please.",
+          "exampleMm": "ကော်ဖီအေး အချိုလျှော့တစ်ခွက် ပေးပါ။"
+        },
+        {
+          "id": "v-spicy",
+          "word": "spicy",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈspaɪ.si/",
+          "mm": "စပ်သော",
+          "exampleEn": "Is this salad very spicy?",
+          "exampleMm": "ဒီအသုပ်က အရမ်းစပ်လား။"
+        },
+        {
+          "id": "v-the-bill",
+          "word": "the bill",
+          "partOfSpeech": "noun phrase",
+          "phonetic": "/ðə bɪl/",
+          "mm": "ငွေရှင်းဘေလ်",
+          "exampleEn": "Excuse me, can we have the bill, please?",
+          "exampleMm": "တစ်ဆိတ်လောက် ငွေရှင်းဘေလ် ပေးလို့ရမလားခင်ဗျာ။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Polite Ordering: 'I would like...' & 'Can I have...?'",
+      "titleMm": "ယဉ်ကျေးစွာ မှာယူနည်း — 'I would like...' နှင့် 'Can I have...?'",
+      "ruleTitleEn": "Use 'I would like...' or 'Can I have...?' (not 'Give me...')",
+      "ruleTitleMm": "'Give me' အစား 'I would like...' သို့မဟုတ် 'Can I have...?' ကို သုံးပါ",
+      "explanationEn": "Saying 'Give me tea' sounds too direct in English. Use 'I would like a cup of...' or 'Can I have...?' and add 'please' at the end. Use containers like 'a cup of' (tea/coffee) and 'a bowl of' (soup/noodles).",
+      "explanationMm": "အင်္ဂလိပ်လိုမှာ 'Give me tea' လို့ တိုက်ရိုက်ပြောရင် ရိုင်းသလို ဖြစ်တတ်ပါတယ်။ 'I would like...' ဒါမှမဟုတ် 'Can I have...?' နဲ့ မှာပြီး နောက်ဆုံးမှာ 'please' ထည့်ပြောရင် အရမ်းယဉ်ကျေးပါတယ်။",
+      "formula": "I would like / Can I have + [a cup/bowl of] + [food], please.",
+      "examples": [
+        {
+          "en": "I would like a cup of milk tea, please.",
+          "mm": "လက်ဖက်ရည်တစ်ခွက် မှာချင်ပါတယ်။",
+          "highlight": "would like"
+        },
+        {
+          "en": "Can I have a bowl of noodle soup, please?",
+          "mm": "ခေါက်ဆွဲပြုတ်တစ်ပွဲ ရနိုင်မလားခင်ဗျာ။",
+          "highlight": "Can I have"
+        },
+        {
+          "en": "I would like some cold water, please.",
+          "mm": "ရေအေးလေး နည်းနည်းပေးပါ။",
+          "highlight": "some"
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l1-s4",
+      "type": "match_pairs",
+      "promptEn": "Match each English tea shop phrase with its Myanmar meaning.",
+      "promptMm": "လက်ဖက်ရည်ဆိုင်သုံး အင်္ဂလိပ်စကားစုများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "milk tea",
+          "rightText": "လက်ဖက်ရည်",
+          "audioText": "milk tea"
+        },
+        {
+          "id": "p2",
+          "leftText": "less sugar",
+          "rightText": "အချိုလျှော့",
+          "audioText": "less sugar"
+        },
+        {
+          "id": "p3",
+          "leftText": "spicy",
+          "rightText": "စပ်သော",
+          "audioText": "spicy"
+        },
+        {
+          "id": "p4",
+          "leftText": "the bill",
+          "rightText": "ငွေရှင်းဘေလ်",
+          "audioText": "the bill"
+        }
+      ],
+      "feedbackEn": "Great match! You're ready to order smoothly at any café or tea shop.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဘယ်ကော်ဖီဆိုင်၊ လက်ဖက်ရည်ဆိုင်မှာမဆို အဆင်ပြေပြေ မှာနိုင်ပါပြီ။",
+      "srsSeed": {
+        "term": "less sugar",
+        "meaningMm": "အချိုလျှော့",
+        "exampleEn": "Can I have milk tea with less sugar, please?"
+      }
+    },
+    {
+      "id": "a1-u4-l1-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete this polite café order.",
+      "promptMm": "ယဉ်ကျေးစွာ အစားအသောက်မှာတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "I ",
+        " like a cup of hot milk tea, please."
+      ],
+      "correctAnswers": [
+        "would"
+      ],
+      "wordBank": [
+        "would",
+        "am",
+        "has"
+      ],
+      "hintMm": "ယဉ်ကျေးစွာ မှာတဲ့အခါ 'I would like...' လို့ သုံးပါတယ်။",
+      "feedbackEn": "Spot on! 'I would like...' (or 'I'd like...') is polite and natural.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'I would like...' က ယဉ်ကျေးပြီး သဘာဝကျတဲ့ မှာယူနည်းပါ။"
+    },
+    {
+      "id": "a1-u4-l1-s6",
+      "type": "mcq",
+      "promptEn": "Which way of ordering noodle soup is the most polite?",
+      "promptMm": "ခေါက်ဆွဲပြုတ်မှာတဲ့အခါ ဘယ်စာကြောင်းက အယဉ်ကျေးဆုံးလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Give me noodle soup now.",
+          "textMm": "Give me noodle soup now."
+        },
+        {
+          "id": "b",
+          "textEn": "Can I have a bowl of noodle soup, please?",
+          "textMm": "Can I have a bowl of noodle soup, please?"
+        },
+        {
+          "id": "c",
+          "textEn": "Noodle soup I want.",
+          "textMm": "Noodle soup I want."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Yes! 'Can I have a bowl of noodle soup, please?' sounds warm and polite.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Can I have ..., please?' လို့ မေးပြီးမှာတာက အယဉ်ကျေးဆုံးနဲ့ အသဘာဝအကျဆုံးပါ။"
+    },
+    {
+      "id": "a1-u4-l1-s7",
+      "type": "recap",
+      "titleEn": "Tea Shop Basics Unlocked!",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "I would like a cup of milk tea, please.",
+          "mm": "လက်ဖက်ရည်တစ်ခွက် မှာချင်ပါတယ်။"
+        },
+        {
+          "en": "Can I have iced coffee with less sugar?",
+          "mm": "ကော်ဖီအေး အချိုလျှော့တစ်ခွက် ရနိုင်မလား။"
+        },
+        {
+          "en": "Is this dish spicy?",
+          "mm": "ဒီဟင်းက စပ်လား။"
+        },
+        {
+          "en": "Can we have the bill, please?",
+          "mm": "ငွေရှင်းဘေလ် ပေးလို့ရမလားခင်ဗျာ။"
+        }
+      ],
+      "closingNoteEn": "Next up: listen to friends ordering breakfast at a bustling Yangon tea shop!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လက်ဖက်ရည်ဆိုင်မှာ မနက်စာမှာနေကြတဲ့ စကားဝိုင်းကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

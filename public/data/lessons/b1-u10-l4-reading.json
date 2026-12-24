@@ -1,0 +1,160 @@
+{
+  "lessonId": "b1-u10-l4",
+  "unitId": "b1-u10",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "How a 30-Minute Digital Detox Changed My Mornings",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — မနက်ခင်း မိနစ် ၃၀ ဖုန်းမသုံးဘဲ နေခြင်း၏ အကျိုးကျေးဇူး",
+  "xpReward": 25,
+  "nextLessonId": "b1-u10-l5",
+  "slides": [
+    {
+      "id": "b1-u10-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Habit & Productivity Articles",
+      "titleMm": "အလေ့အထနှင့် စွမ်းဆောင်ရည်တိုးတက်ရေး ဆောင်းပါးဖတ်ရှုခြင်း",
+      "scenarioEn": "Personal essays and productivity guides are full of gerunds and infinitives. Read how Ma Kay Thi in Mandalay redesigned her mornings with one small change.",
+      "scenarioMm": "ကိုယ်တွေ့ဆောင်းပါးတွေနဲ့ စွမ်းဆောင်ရည်တိုးတက်ရေး လမ်းညွှန်တွေမှာ Gerund နဲ့ Infinitive တွေ အများကြီးပါဝင်ပါတယ်။ မန္တလေးက မကေသီ သူမရဲ့ မနက်ခင်းကို ဘယ်လိုပြောင်းလဲခဲ့လဲ ဖတ်ကြည့်ပါ။",
+      "goalEn": "Understand nuance in verb patterns ('stop doing' vs 'stop to do', 'try doing') inside a real article.",
+      "goalMm": "ဆောင်းပါးထဲက ကြိယာပုံစံတွေရဲ့ အနက်အဓိပ္ပာယ်ကွာခြားချက်ကို တိတိကျကျ နားလည်ဖတ်ရှုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u10-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "How a 30-Minute Digital Detox Changed My Mornings",
+      "titleMm": "မနက်ခင်း မိနစ် ၃၀ Digital Detox က ကျွန်မရဲ့ မနက်ခင်းကို ဘယ်လိုပြောင်းလဲပေးခဲ့သလဲ",
+      "format": "article",
+      "senderOrAuthor": "Ma Kay Thi — Mandalay Lifestyle Journal",
+      "paragraphs": [
+        "For years, my first habit after waking up was grabbing my phone to scroll through news feeds and work chats. I kept feeling stressed before I even finished brushing my teeth, so last month I decided to try a simple 30-minute morning digital detox.",
+        "Instead of checking messages right away, I now avoid touching my phone until I have made tea and written three priorities in a paper notebook. During the first week, I had to remember to use an old alarm clock so I wouldn't be tempted to unlock my screen.",
+        "Within two weeks, I managed to start work feeling calm and focused, and my mornings became far more productive. Now I genuinely look forward to having that quiet half hour to recharge—and I strongly suggest trying it for seven days."
+      ],
+      "glossary": [
+        {
+          "word": "detox",
+          "partOfSpeech": "noun",
+          "mm": "ခေတ္တဖြတ်တောက်အနားယူခြင်း (ဥပမာ - ဖုန်း/ဆိုရှယ်မီဒီယာ)",
+          "phonetic": "/ˈdiː.tɒks/"
+        },
+        {
+          "word": "scroll",
+          "partOfSpeech": "verb",
+          "mm": "ဖုန်းမျက်နှာပြင်ကို ပွတ်ဆွဲကြည့်သည်",
+          "phonetic": "/skrəʊl/"
+        },
+        {
+          "word": "habit",
+          "partOfSpeech": "noun",
+          "mm": "အလေ့အထ",
+          "phonetic": "/ˈhæb.ɪt/"
+        },
+        {
+          "word": "focused",
+          "partOfSpeech": "adjective",
+          "mm": "အာရုံစူးစိုက်နိုင်သော",
+          "phonetic": "/ˈfəʊ.kəst/"
+        },
+        {
+          "word": "productive",
+          "partOfSpeech": "adjective",
+          "mm": "အလုပ်တွင်ကျယ်သော / အကျိုးရှိသော",
+          "phonetic": "/prəˈdʌk.tɪv/"
+        },
+        {
+          "word": "recharge",
+          "partOfSpeech": "verb",
+          "mm": "အားအင်ပြန်ဖြည့်သည်",
+          "phonetic": "/ˌriːˈtʃɑːdʒ/"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check: New Morning Routine",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — မနက်ခင်းအစီအစဉ်အသစ်",
+      "promptEn": "What does Ma Kay Thi do BEFORE touching her phone in the morning now?",
+      "promptMm": "အခု မကေသီက မနက်ခင်းမှာ ဖုန်းမကိုင်ခင် ဘာလုပ်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "She answers urgent client emails on her laptop." },
+        { "id": "b", "textEn": "She makes tea and writes three priorities in a paper notebook." },
+        { "id": "c", "textEn": "She reads the news on a tablet." },
+        { "id": "d", "textEn": "She goes to a café for thirty minutes." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She avoids touching her phone until she has made tea and written three priorities on paper.",
+      "feedbackMm": "မှန်ပါတယ်။ လက်ဖက်ရည်ဖျော်ပြီး စာအုပ်ထဲမှာ ဦးစားပေးအလုပ် ၃ ခု ချရေးပြီးမှ ဖုန်းကိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Alarm Clock Strategy",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — နှိုးစက်နာရီနည်းလမ်း",
+      "promptEn": "Check the excerpt and decide if the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "excerptEn": "During the first week, I had to remember to use an old alarm clock so I wouldn't be tempted to unlock my screen.",
+      "statementEn": "She switched to an old alarm clock to avoid the temptation of unlocking her phone.",
+      "statementMm": "ဖုန်းဖွင့်ကြည့်ချင်စိတ်မဖြစ်အောင် နှိုးစက်နာရီအဟောင်းကို ပြောင်းသုံးခဲ့သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Using an old alarm clock kept her from unlocking her phone screen right after waking up.",
+      "feedbackMm": "မှန်ပါတယ်။ ဖုန်းမျက်နှာပြင်ဖွင့်ကြည့်ချင်စိတ် မဖြစ်အောင် နှိုးစက်နာရီအဟောင်းကို သုံးခဲ့တာပါ။"
+    },
+    {
+      "id": "b1-u10-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check: Author's Recommendation",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — စာရေးသူ၏ အကြံပြုချက်",
+      "promptEn": "How long does Ma Kay Thi suggest readers try the morning digital detox?",
+      "promptMm": "စာဖတ်သူတွေကို မနက်ခင်း digital detox ဘယ်လောက်ကြာအောင် စမ်းကြည့်ဖို့ မကေသီ အကြံပြုထားသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "For one day" },
+        { "id": "b", "textEn": "For seven days" },
+        { "id": "c", "textEn": "For thirty days" },
+        { "id": "d", "textEn": "For six months" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Right! She writes: 'I strongly suggest trying it for seven days.'",
+      "feedbackMm": "မှန်ပါတယ်။ 'I strongly suggest trying it for seven days.' (၇ ရက်ကြာ စမ်းကြည့်ဖို့) အကြံပြုထားပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Recall the Verb Pattern",
+      "titleMm": "ကြိယာပုံစံ ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Type the exact V-ing word used after 'look forward to' in the final paragraph.",
+      "promptMm": "နောက်ဆုံးစာပိုဒ်ထဲက 'look forward to' နောက်မှာ သုံးထားတဲ့ V-ing စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Now I genuinely look forward to ",
+        " that quiet half hour to recharge."
+      ],
+      "correctAnswers": ["having"],
+      "hintMm": "'have' ရဲ့ V-ing ပုံစံပါ။",
+      "feedbackEn": "Exact! 'look forward to having' follows the preposition 'to' with a gerund.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'look forward to having' လို့ V-ing နဲ့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Notice how natural essays mix gerunds ('avoid touching', 'finished brushing', 'suggest trying') and infinitives ('decided to try', 'managed to start').",
+          "mm": "ဆောင်းပါးတွေမှာ Gerund နဲ့ Infinitive တွေကို တွဲဖက်သုံးထားပုံကို လေ့လာမှတ်သားပါ။"
+        },
+        {
+          "en": "After prepositions like 'instead of', 'before', and 'after', always use V-ing ('Instead of checking...').",
+          "mm": "'instead of', 'before', 'after' စတဲ့ ဝိဘတ်တွေနောက်မှာ အမြဲတမ်း V-ing လိုက်ပါတယ်။"
+        },
+        {
+          "en": "Key vocabulary: detox, scroll, habit, focused, productive, recharge.",
+          "mm": "အဓိကဝေါဟာရများ — detox, scroll, habit, focused, productive, recharge"
+        }
+      ],
+      "closingNoteEn": "Next, you'll write a paragraph about your own habits and goals in Lesson 5!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ မှာ သင့်ရဲ့ နေ့စဉ်အလေ့အထနဲ့ ရည်မှန်းချက်တွေအကြောင်း စာပိုဒ်တို ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

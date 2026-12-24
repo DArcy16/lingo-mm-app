@@ -1,0 +1,180 @@
+{
+  "lessonId": "c2-u11-l4",
+  "unitId": "c2-u11",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "AI Governance, Algorithmic Accountability & Technological Futures: Reading Comprehension",
+  "titleMm": "AI အုပ်ချုပ်မှု၊ အယ်လ်ဂိုရီသမ် တာဝန်ခံမှုနှင့် နည်းပညာအနာဂတ် — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u11-l5",
+  "slides": [
+    {
+      "id": "c2-u11-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading AI Governance Analysis",
+      "titleMm": "AI အုပ်ချုပ်မှု သုံးသပ်ချက်ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read Dr. Zin Mar's argument that responsible deployment depends on red-teaming, human-in-the-loop review, and clear liability.",
+      "scenarioMm": "တာဝန်ယူမှုရှိသော AI အသုံးချမှုသည် ကြိုတင်ထိုးဖောက်စမ်းသပ်ခြင်း၊ လူသားပါဝင်စစ်ဆေးခြင်းနှင့် တိကျသော တာဝန်ယူမှုတို့အပေါ် မူတည်ကြောင်း ဒေါက်တာဇင်မာ၏ ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Extract technical governance mechanisms and 6 specialized glossary terms.",
+      "goalMm": "နည်းပညာအုပ်ချုပ်မှု ယန္တရားများနှင့် အထူးပြုဝေါဟာရ ၆ လုံးကို နားလည်စေရန်။"
+    },
+    {
+      "id": "c2-u11-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Accountable Code: Governing High-Stakes Automation",
+      "titleMm": "တာဝန်ခံမှုရှိသော ကုဒ် — အရေးကြီးအလိုအလျောက်စနစ်များကို စီမံအုပ်ချုပ်ခြင်း",
+      "format": "essay",
+      "senderOrAuthor": "Dr. Zin Mar, Digital Policy Research Group",
+      "paragraphs": [
+        "Far from acting as neutral calculators, statistical models inherit the gaps and skews embedded in historical records. Left unchecked, algorithmic bias can quietly amplify inequality inside an opaque black box while obscuring who bears legal liability for harm.",
+        "To the extent that deployment touches healthcare, credit, or justice, pre-release red-teaming and meaningful human-in-the-loop oversight should be mandatory rather than aspirational.",
+        "No sooner do voluntary pledges collide with quarterly growth targets than internal safety teams lose leverage. Durable trust therefore rests on enforceable standards backed by independent auditability."
+      ],
+      "glossary": [
+        {
+          "word": "black box",
+          "mm": "အတွင်းပိုင်းလုပ်ဆောင်ပုံ နားလည်ရခက်သော စနစ်"
+        },
+        {
+          "word": "algorithmic bias",
+          "mm": "အယ်လ်ဂိုရီသမ် ဘက်လိုက်မှု"
+        },
+        {
+          "word": "human-in-the-loop",
+          "mm": "ဆုံးဖြတ်ချက်ဖြစ်စဉ်တွင် လူသားပါဝင်ကြီးကြပ်ခြင်း"
+        },
+        {
+          "word": "red-teaming",
+          "mm": "အားနည်းချက်ရှာရန် ကြိုတင်ထိုးဖောက်စမ်းသပ်ခြင်း"
+        },
+        {
+          "word": "liability",
+          "mm": "ဥပဒေအရ တာဝန်ယူမှု"
+        },
+        {
+          "word": "deployment",
+          "mm": "စနစ်ကို လက်တွေ့ဖြန့်ချိအသုံးပြုခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "c2-u11-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: Neutrality Myth",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၁ — ကြားနေဖြစ်မှု ယူဆချက်",
+      "promptEn": "Why does Dr. Zin Mar reject calling statistical models 'neutral calculators'?",
+      "promptMm": "စာရင်းအင်းမော်ဒယ်များကို 'ကြားနေတွက်ချက်စက်များ' ဟု ခေါ်ဆိုခြင်းကို ဒေါက်တာဇင်မာက အဘယ်ကြောင့် လက်မခံသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "They inherit gaps and skews embedded in historical data."
+        },
+        {
+          "id": "b",
+          "text": "They refuse to process numerical values."
+        },
+        {
+          "id": "c",
+          "text": "They operate too slowly for modern markets."
+        },
+        {
+          "id": "d",
+          "text": "They require zero training records."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact. Historical skews enter the model and amplify inequality when unchecked.",
+      "feedbackMm": "မှန်ပါတယ်။ သမိုင်းဝင်အချက်အလက်များထဲမှ ဟာကွက်နှင့် ဘက်လိုက်မှုများကို မော်ဒယ်က အမွေဆက်ခံယူသောကြောင့် ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u11-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Voluntary Pledges",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၂ — ဆန္ဒအလျောက် ကတိကဝတ်များ",
+      "promptEn": "Check the statement against Paragraph 3.",
+      "promptMm": "စာပိုဒ် ၃ နှင့် တိုက်ဆိုင်စစ်ဆေးပါ။",
+      "excerptEn": "No sooner do voluntary pledges collide with quarterly growth targets than internal safety teams lose leverage.",
+      "statementEn": "Voluntary corporate pledges alone consistently survive pressure from quarterly growth targets.",
+      "statementMm": "ကုမ္ပဏီများ၏ ဆန္ဒအလျောက် ကတိကဝတ်များသည် သုံးလပတ်တိုးတက်မှုရည်မှန်းချက် ဖိအားများအောက်တွင် အမြဲတမ်း ခိုင်မြဲနေလေ့ရှိသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Paragraph 3 argues internal safety teams lose leverage as soon as pledges collide with growth targets.",
+      "feedbackMm": "မှားပါတယ်။ တိုးတက်မှုရည်မှန်းချက်နှင့် ထိပ်တိုက်တွေ့သည်နှင့် အတွင်းပိုင်းဘေးကင်းရေးအဖွဲ့များ သြဇာလျော့ကျသွားကြောင်း ဖော်ပြထားပါသည်။"
+    },
+    {
+      "id": "c2-u11-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Meaning of 'red-teaming'",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၃ — 'red-teaming' ၏ အဓိပ္ပာယ်",
+      "promptEn": "In AI governance, 'red-teaming' refers to:",
+      "promptMm": "AI အုပ်ချုပ်မှုတွင် 'red-teaming' ဆိုသည်မှာ မည်သည့်လုပ်ဆောင်ချက်ကို ဆိုလိုသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "adversarial pre-release testing to uncover flaws and failure modes"
+        },
+        {
+          "id": "b",
+          "text": "outsourcing customer support to marketing teams"
+        },
+        {
+          "id": "c",
+          "text": "deleting audit logs after deployment"
+        },
+        {
+          "id": "d",
+          "text": "removing human oversight from decisions"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Red-teaming stress-tests systems before real users are exposed to risk.",
+      "feedbackMm": "မှန်ပါတယ်။ စနစ်မဖြန့်ချိမီ အားနည်းချက်များကို ကြိုတင်ရှာဖွေစမ်းသပ်ခြင်း ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u11-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Safeguard Terms",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၄ — အကာအကွယ်ဝေါဟာရ ဖြည့်ပါ",
+      "promptEn": "Complete the summary from Paragraph 3.",
+      "promptMm": "စာပိုဒ် ၃ ၏ အနှစ်ချုပ်ဝါကျကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Durable trust rests on enforceable standards backed by independent ",
+        " and clear ",
+        "."
+      ],
+      "correctAnswers": [
+        "auditability",
+        "liability"
+      ],
+      "hintMm": "စာပိုဒ်ထဲမှ 'auditability' နှင့် 'liability' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Exact pairing of technical inspection and legal responsibility.",
+      "feedbackMm": "နည်းပညာစစ်ဆေးမှုနှင့် ဥပဒေတာဝန်ယူမှု နှစ်ခုလုံးကို တိကျစွာ ဖြေဆိုနိုင်ခဲ့ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "algorithmic bias",
+          "mm": "အယ်လ်ဂိုရီသမ် ဘက်လိုက်မှု"
+        },
+        {
+          "en": "red-teaming",
+          "mm": "ကြိုတင်ထိုးဖောက်စမ်းသပ်ခြင်း"
+        },
+        {
+          "en": "human-in-the-loop",
+          "mm": "လူသားပါဝင်ကြီးကြပ်ခြင်း"
+        },
+        {
+          "en": "liability",
+          "mm": "ဥပဒေအရ တာဝန်ယူမှု"
+        }
+      ],
+      "closingNoteEn": "Next, write a 60+ word AI governance recommendation memo.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် စကားလုံး ၆၀ ကျော်ပါသော AI အုပ်ချုပ်မှု အကြံပြုမှတ်စု ရေးသားရပါမည်။"
+    }
+  ]
+}

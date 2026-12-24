@@ -1,0 +1,142 @@
+{
+  "lessonId": "b1-u7-l5",
+  "unitId": "b1-u7",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Writing Clear Recommendations",
+  "titleMm": "တိကျရှင်းလင်းသော ညွှန်းဆိုချက်များ ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u7-l6",
+  "slides": [
+    {
+      "id": "b1-u7-l5-s1",
+      "type": "intro",
+      "titleEn": "Flipping Modifier Order in Writing",
+      "titleMm": "ဖော်ပြချက်အစီအစဉ်ကို အင်္ဂလိပ်ပုံစံပြောင်း၍ ရေးသားခြင်း",
+      "scenarioEn": "In Burmese, we put the whole description BEFORE the noun ('မနေ့က ဝယ်ခဲ့တဲ့ ဖုန်း'). In English, the noun comes FIRST, and the relative clause follows right after it.",
+      "scenarioMm": "မြန်မာစာမှာ ဖော်ပြချက်တစ်ခုလုံးကို နာမ်ရဲ့ ရှေ့မှာ ထားရေးပါတယ် ('မနေ့က ဝယ်ခဲ့တဲ့ ဖုန်း')။ အင်္ဂလိပ်စာမှာတော့ နာမ်ကို အရင်ရေးပြီး Relative Clause ကို နောက်က ကပ်ရေးရပါတယ်။",
+      "goalEn": "Write a concise, natural recommendation paragraph using both defining and non-defining relative clauses.",
+      "goalMm": "Defining နှင့် Non-Defining Relative Clauses နှစ်မျိုးလုံးကို အသုံးပြုပြီး သဘာဝကျတဲ့ ညွှန်းဆိုချက် စာပိုဒ်တိုတစ်ပိုဒ် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u7-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English Description Order",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် ဖော်ပြချက် ဝါကျအစီအစဉ် နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "Noun First, Relative Clause Second",
+      "patternTitleMm": "နာမ်ကို အရင်ထား၊ Relative Clause ကို နောက်မှလိုက်",
+      "burmeseOrderBlocks": [
+        "[ကျွန်တော် မနေ့က ဝယ်ခဲ့တဲ့]",
+        "[နားကြပ်က]",
+        "[အသံအရမ်းကောင်းတယ်။]"
+      ],
+      "englishOrderBlocks": [
+        "[The headphones]",
+        "[that I bought yesterday]",
+        "[have amazing sound.]"
+      ],
+      "noteMm": "သတိပြုရန် — အင်္ဂလိပ်စာမှာ 'The headphones that I bought them yesterday' လို့ 'them' ကို ထပ်မထည့်ရပါ။ 'that' က object နေရာကို ယူပြီးသား ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Flip the Order",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၁ — အစီအစဉ်ပြောင်းရေးခြင်း",
+      "promptEn": "Put the words in the correct English order.",
+      "promptMm": "မှန်ကန်သော အင်္ဂလိပ်ဝါကျအစီအစဉ်အတိုင်း စီပါ။",
+      "meaningMm": "ကျွန်မတို့အဖွဲ့ကို ကူညီပေးတဲ့ အကြံပေးပုဂ္ဂိုလ်က စင်ကာပူမှာ အခြေစိုက်ပါတယ်။",
+      "scrambledWords": ["is", "who", "The", "Singapore.", "consultant", "team", "in", "our", "advises", "based"],
+      "correctOrder": ["The", "consultant", "who", "advises", "our", "team", "is", "based", "in", "Singapore."],
+      "feedbackEn": "Clean structure! Subject ('The consultant') + relative clause ('who advises our team') + main verb ('is based in Singapore.').",
+      "feedbackMm": "ဖွဲ့စည်းပုံ အရမ်းသပ်ရပ်ပါတယ်။ Subject + Relative Clause + Main Verb အစီအစဉ်အတိုင်း မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Choose Connectors",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၂ — စကားဆက်ရွေးခြင်း",
+      "promptEn": "Tap the right relative pronouns to complete this product review.",
+      "promptMm": "ထုတ်ကုန်သုံးသပ်ချက်ဝါကျကို ပြည့်စုံအောင် မှန်ကန်သော Relative Pronoun များ ရွေးထည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "This standing desk, ",
+        " takes ten minutes to assemble, is ideal for freelancers ",
+        " work long hours at home."
+      ],
+      "correctAnswers": ["which", "who"],
+      "wordBank": ["which", "who", "that", "where", "whose"],
+      "hintMm": "ပထမကွက်လပ်က ကော်မာကြား ပစ္စည်းအပိုအချက်အလက် ('which') ဖြစ်ပြီး ဒုတိယကွက်လပ်က လူ ('freelancers') ကို ညွှန်းပါတယ်။",
+      "feedbackEn": "Perfect! ', which ... ,' for the non-defining extra fact, and 'who' for 'freelancers'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ကော်မာကြား အပိုအချက်အလက်အတွက် 'which' နဲ့ လူ ('freelancers') အတွက် 'who' ကို မှန်ကန်စွာ ရွေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Possession & Place",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၃ — ပိုင်ဆိုင်မှုနှင့် နေရာ",
+      "promptEn": "Type the two missing relative words.",
+      "promptMm": "လွတ်နေသော Relative စကားလုံး နှစ်လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "I always go to the clinic ",
+        " my cousin works, especially Dr. Min, ",
+        " advice is always clear."
+      ],
+      "correctAnswers": ["where", "whose"],
+      "hintMm": "ပထမကွက်လပ်က နေရာ (clinic)၊ ဒုတိယကွက်လပ်က ပိုင်ဆိုင်မှု (Dr. Min ၏ အကြံဉာဏ်) ဖြစ်ပါတယ်။",
+      "feedbackEn": "Spot on! 'where' for the clinic and 'whose' for Dr. Min's advice.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ ဆေးခန်းနေရာအတွက် 'where' နဲ့ ဒေါက်တာမင်းရဲ့ အကြံဉာဏ်အတွက် 'whose' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Recommend a Place or Product",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — နေရာ သို့မဟုတ် ထုတ်ကုန်တစ်ခု ညွှန်းဆိုပါ",
+      "promptEn": "Write a short recommendation (30+ words) for a café, app, or gadget you like. Include at least two defining relative clauses (who/which/that/where) and one non-defining clause between commas (, which ... ,).",
+      "promptMm": "သင်ကြိုက်နှစ်သက်တဲ့ ကော်ဖီဆိုင်၊ အက်ပ် ဒါမှမဟုတ် ပစ္စည်းတစ်ခုအကြောင်း အနည်းဆုံး စကားလုံး ၃၀ ဖြင့် ညွှန်းဆိုချက်တစ်ပိုဒ် ရေးပါ။ Defining Clause ၂ ခုနဲ့ ကော်မာပါ Non-Defining Clause ၁ ခု အနည်းဆုံး ပါဝင်ပါစေ။",
+      "minWords": 30,
+      "placeholderEn": "I strongly recommend a quiet café in Yangon where I often study...",
+      "requiredKeywords": ["which", "where"],
+      "selfCheckItems": [
+        {
+          "en": "I put the noun BEFORE its relative clause (no extra repeated pronoun like 'it/them').",
+          "mm": "နာမ်ကို အရင်ထားပြီး Relative Clause ကို နောက်မှရေးထားသည် ('it/them' ထပ်မထည့်ထား)။"
+        },
+        {
+          "en": "I included at least two defining clauses (who / which / that / where / whose).",
+          "mm": "Defining Clause အနည်းဆုံး ၂ ခု ထည့်ရေးထားသည်။"
+        },
+        {
+          "en": "I added one non-defining clause between commas using 'which' or 'who' (NOT 'that').",
+          "mm": "ကော်မာနှစ်ခုကြားတွင် 'which' သို့မဟုတ် 'who' ('that' မဟုတ်) ဖြင့် အပိုအချက်အလက် ၁ ခု ထည့်ထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "I strongly recommend a cozy café in Sanchaung where I often work on weekends. Its owner, who trained as a barista in Chiang Mai, serves freshly roasted beans that smell incredible. The upstairs corner, which has fast Wi-Fi and plenty of power outlets, is ideal for anyone who needs a quiet space to focus.",
+      "modelAnswerMm": "စနေ၊ တနင်္ဂနွေတွေမှာ ကျွန်တော် အလုပ်လုပ်လေ့ရှိတဲ့ စမ်းချောင်းက သက်တောင့်သက်သာရှိတဲ့ ကော်ဖီဆိုင်လေးကို အထူးညွှန်းချင်ပါတယ်။ ချင်းမိုင်မှာ ဘာရီစတာသင်တန်းတက်ခဲ့တဲ့ ဆိုင်ရှင်က အနံ့အရမ်းမွှေးတဲ့ လတ်လတ်ဆတ်ဆတ်လှော်ထားတဲ့ ကော်ဖီစေ့တွေနဲ့ ဖျော်ပေးပါတယ်။ Wi-Fi မြန်ပြီး ပလပ်ပေါက်အများကြီးရှိတဲ့ အပေါ်ထပ်ထောင့်လေးက အာရုံစိုက်ဖို့ တိတ်ဆိတ်တဲ့နေရာလိုတဲ့ ဘယ်သူ့အတွက်မဆို အရမ်းသင့်တော်ပါတယ်။",
+      "feedbackEn": "Strong work! Compare your paragraph with the model answer and check your commas around non-defining clauses.",
+      "feedbackMm": "ကြိုးစားမှုကောင်းပါတယ်။ နမူနာအဖြေနဲ့ တိုက်စစ်ပြီး ကော်မာပါ Non-Defining Clause တွေ မှန်မမှန် စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u7-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Flip Burmese order: Noun FIRST, relative clause SECOND.",
+          "mm": "မြန်မာအစီအစဉ်ကို ပြောင်းပြန်လှန်ပါ — နာမ်အရင်၊ Relative Clause နောက်မှ။"
+        },
+        {
+          "en": "Avoid double pronouns: 'the phone that I bought' (NOT 'that I bought it').",
+          "mm": "နာမ်စားနှစ်ထပ် မသုံးပါနဲ့ ('that I bought it' မဟုတ်၊ 'that I bought' ပါ)။"
+        },
+        {
+          "en": "Use commas around non-defining clauses and stick to 'who' or 'which'.",
+          "mm": "အပိုအချက်အလက်ကို ကော်မာခံပြီး 'who' သို့မဟုတ် 'which' ကိုသာ သုံးပါ။"
+        }
+      ],
+      "closingNoteEn": "You're ready for the B1 Unit 7 Boss Quiz! Score 80%+ to unlock the next unit.",
+      "closingNoteMm": "B1 Unit 7 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ နောက် Unit ဖွင့်ဖို့ ၈၀% နဲ့အထက် ရအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

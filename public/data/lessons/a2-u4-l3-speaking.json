@@ -1,0 +1,153 @@
+{
+  "lessonId": "a2-u4-l3",
+  "unitId": "a2-u4",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Health, Clinic & Advice: Speaking & Shadowing",
+  "titleMm": "ကျန်းမာရေး၊ ဆေးခန်းနှင့် အကြံပေးခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u4-l4",
+  "slides": [
+    {
+      "id": "a2-u4-l3-s1",
+      "type": "intro",
+      "titleEn": "Speak Clearly at the Clinic",
+      "titleMm": "ဆေးခန်းမှာ ရှင်းရှင်းလင်းလင်း ပြောဆိုခြင်း",
+      "scenarioEn": "Whether you are describing your symptoms to a doctor or asking a pharmacist how to take your medicine, clear stress and polite phrasing make communication smooth.",
+      "scenarioMm": "ဆရာဝန်ကို ရောဂါလက္ခဏာ ပြောပြတဲ့အခါဖြစ်ဖြစ်၊ ဆေးဆိုင်မှာ ဆေးသောက်နည်း မေးတဲ့အခါဖြစ်ဖြစ် အသံအဖိအဖော့မှန်မှန်နဲ့ ယဉ်ကျေးစွာ ပြောနိုင်ဖို့ လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Master sentence stress for giving advice, shadow two clinic sentences, and complete two roleplay turns.",
+      "goalMm": "အကြံပေးဝါကျတွေရဲ့ အသံအဖိအဖော့ကို လေ့ကျင့်ပြီး ဆေးခန်းစကားပြော ၂ ခုနဲ့ roleplay ၂ ခုကို လက်တွေ့ပြောကြည့်ပါမယ်။"
+    },
+    {
+      "id": "a2-u4-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံအဖိအဖော့ ပုံစံ",
+      "targetPhrase": "You should take this medicine after meals.",
+      "syllables": [
+        { "text": "You", "stressed": false },
+        { "text": "should", "stressed": false },
+        { "text": "TAKE", "stressed": true },
+        { "text": "this", "stressed": false },
+        { "text": "MED-", "stressed": true },
+        { "text": "i-cine", "stressed": false },
+        { "text": "AF-", "stressed": true },
+        { "text": "ter", "stressed": false },
+        { "text": "MEALS.", "stressed": true }
+      ],
+      "mmPhonetic": "ယူ ရှုဒ် တိတ်ခ် ဒစ်စ် မက်-ဒီ-စင် အက်ဖ်-တာ မီးလ်စ်",
+      "meaningMm": "ဒီဆေးကို အစာစားပြီးမှ သောက်သင့်ပါတယ်။",
+      "usageTipMm": "'should' ကို ခပ်ဖွဖွပဲထွက်ပြီး အဓိကစကားလုံးတွေဖြစ်တဲ့ TAKE, MED, AF, MEALS ကို ပိုဖိပြီး ပြောရင် သဘာဝကျပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Explaining Symptoms",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — ရောဂါလက္ခဏာ ပြောပြခြင်း",
+      "promptEn": "Listen carefully, then repeat at the same clear pace.",
+      "promptMm": "သေချာနားထောင်ပြီး အသံအရှိန်အတိုင်း လိုက်ပြောကြည့်ပါ။",
+      "targetText": "I have had a sore throat and a mild fever for two days.",
+      "mmPhonetic": "အိုင် ဟက်ဗ် ဟက်ဒ် အ ဆော သရုတ် အန် အ မိုင်းလ်ဒ် ဖီ-ဗာ ဖော် တူး ဒေးစ်",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u4-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Asking at the Pharmacy",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — ဆေးဆိုင်မှာ မေးမြန်းခြင်း",
+      "promptEn": "Practice asking politely how often you have to take your medicine.",
+      "promptMm": "ဆေးကို ဘယ်နှကြိမ်သောက်ရမလဲလို့ ယဉ်ကျေးစွာ မေးတဲ့ဝါကျကို လိုက်ပြောပါ။",
+      "targetText": "How many times a day do I have to take this prescription?",
+      "mmPhonetic": "ဟောင်း မန်-နီ တိုင်းမ်စ် အ ဒေး ဒူး အိုင် ဟက်ဗ် တူ တိတ်ခ် ဒစ်စ် ပရီ-စခရစ်ပ်-ရှင်",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u4-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: With Dr. Nandar",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — ဒေါက်တာနန္ဒာနှင့်",
+      "partnerName": "Dr. Nandar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hello! Tell me what symptoms you have today and when they started.",
+      "partnerLineMm": "မင်္ဂလာပါ! ဒီနေ့ ဘယ်လိုရောဂါလက္ခဏာတွေ ဖြစ်နေလဲ၊ ဘယ်တုန်းက စဖြစ်တာလဲ ပြောပြပါဦး။",
+      "userPromptEn": "I have a bad cough and a headache. They started two days ago.",
+      "userPromptMm": "ကျွန်တော် ချောင်းအရမ်းဆိုးပြီး ခေါင်းကိုက်နေပါတယ်။ လွန်ခဲ့တဲ့ ၂ ရက်က စဖြစ်တာပါ။",
+      "expectedKeywords": ["cough", "headache", "two days"]
+    },
+    {
+      "id": "a2-u4-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: At the Pharmacy Counter",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — ဆေးဆိုင်ကောင်တာမှာ",
+      "partnerName": "Pharmacist Ko Htet",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Here is your medicine. Please remember to take one tablet after dinner.",
+      "partnerLineMm": "ဒီမှာ ဆေးပါခင်ဗျ။ ညစာစားပြီး တစ်လုံးသောက်ဖို့ မမေ့နဲ့နော်။",
+      "userPromptEn": "Thank you. Should I avoid coffee or cold drinks while taking this?",
+      "userPromptMm": "ကျေးဇူးတင်ပါတယ်။ ဒီဆေးသောက်နေတုန်း ကော်ဖီ ဒါမှမဟုတ် အအေးတွေ ရှောင်သင့်ပါသလား။",
+      "expectedKeywords": ["should", "avoid", "cold drinks"]
+    },
+    {
+      "id": "a2-u4-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Polite Pharmacy Question",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၁ — ဆေးဆိုင်မှာ ယဉ်ကျေးစွာ မေးခြင်း",
+      "promptEn": "You want to know if you must take a tablet before breakfast. Which question is clearest?",
+      "promptMm": "မနက်စာမစားခင် ဆေးသောက်ရမလားလို့ မေးချင်တဲ့အခါ ဘယ်မေးခွန်းက အရှင်းလင်းဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Do I have to take this before breakfast?", "textMm": "ဒီဆေးကို မနက်စာမစားခင် သောက်ရမှာလား။" },
+        { "id": "b", "textEn": "Have I taking this before breakfast?", "textMm": "သဒ္ဒါမှား" },
+        { "id": "c", "textEn": "I don't have take before breakfast?", "textMm": "သဒ္ဒါမှား" },
+        { "id": "d", "textEn": "Should I to take this breakfast?", "textMm": "သဒ္ဒါမှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exactly right! Use 'Do I have to + base verb...?' to ask about rules or instructions.",
+      "feedbackMm": "မှန်ပါတယ်! လုပ်ရမလားလို့ မေးချင်ရင် 'Do I have to + ကြိယာမူရင်း...?' ကို သုံးပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l3-s8",
+      "type": "word_order",
+      "titleEn": "Speaking Check 2: Giving Advice to a Friend",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၂ — သူငယ်ချင်းကို အကြံပေးခြင်း",
+      "promptEn": "Put the words in order to suggest seeing a doctor.",
+      "promptMm": "ဆရာဝန်သွားပြသင့်တယ်လို့ အကြံပေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "အဖျားက ၃ ရက်ကျော်နေရင် ဆရာဝန်သွားပြသင့်တယ်။",
+      "scrambledWords": ["see", "a", "doctor", "should", "You", "today."],
+      "correctOrder": ["You", "should", "see", "a", "doctor", "today."],
+      "feedbackEn": "Great job! 'You should see a doctor today.' is natural and caring.",
+      "feedbackMm": "ကောင်းပါတယ်! 'You should see a doctor today.' က သဘာဝကျပြီး ဂရုစိုက်ရာရောက်တဲ့ အကြံပေးစကားပါ။"
+    },
+    {
+      "id": "a2-u4-l3-s9",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 3: Match Symptom to Advice",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၃ — လက္ခဏာနှင့် အကြံပေးချက် တွဲပါ",
+      "promptEn": "Match each health problem with the most helpful advice.",
+      "promptMm": "ကျန်းမာရေးပြဿနာတစ်ခုချင်းစီကို အသင့်တော်ဆုံး အကြံပေးချက်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "Sore throat", "rightText": "Drink warm honey lemon water" },
+        { "id": "p2", "leftText": "High fever", "rightText": "Book a clinic appointment" },
+        { "id": "p3", "leftText": "Medicine allergy", "rightText": "Tell the doctor immediately" },
+        { "id": "p4", "leftText": "Feeling exhausted", "rightText": "Get plenty of sleep" }
+      ],
+      "feedbackEn": "Awesome matching! You can now react quickly to common health situations.",
+      "feedbackMm": "အကုန်မှန်ပါတယ်! နေ့စဉ်ကျန်းမာရေး အခြေအနေတွေမှာ မြန်မြန်ဆန်ဆန် တုံ့ပြန်ပြောဆိုနိုင်ပါပြီ။"
+    },
+    {
+      "id": "a2-u4-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "You should TAKE this MED-i-cine AF-ter MEALS.", "mm": "အဓိကစကားလုံးတွေကို ဖိပြီး ပြောပါ။" },
+        { "en": "I've had a cough for two days.", "mm": "ချောင်းဆိုးနေတာ ၂ ရက်ရှိပါပြီ။" },
+        { "en": "Do I have to take this before meals?", "mm": "ဒီဆေးကို အစာမစားခင် သောက်ရမှာလား။" },
+        { "en": "Should I avoid cold drinks?", "mm": "အအေးတွေ ရှောင်သင့်ပါသလား။" }
+      ],
+      "closingNoteEn": "Great speaking practice! Next, read a real clinic appointment reminder email in Lesson 4.",
+      "closingNoteMm": "ပြောဆိုမှုလေ့ကျင့်ခန်း အရမ်းကောင်းပါတယ်! သင်ခန်းစာ ၄ မှာ ဆေးခန်းရက်ချိန်း အီးမေးလ်တစ်စောင်ကို ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

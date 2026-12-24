@@ -1,0 +1,164 @@
+{
+  "lessonId": "c1-u12-l5",
+  "unitId": "c1-u12",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "C1 Capstone: Executive Foresight Statement",
+  "titleMm": "C1 အထွတ်အထိပ် - အမှုဆောင် ကြိုတင်မျှော်မှန်းချက်စာတမ်း ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u12-l6",
+  "slides": [
+    {
+      "id": "c1-u12-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing a Synthesis-Level Executive Memo",
+      "titleMm": "နယ်ပယ်စုံပေါင်းစပ် အမှုဆောင်စာတမ်း ရေးသားခြင်း",
+      "scenarioEn": "For your C1 capstone writing task, draft a concise executive foresight statement urging your organization's board to invest in interdisciplinary stress tests and regional contingency buffers.",
+      "scenarioMm": "သင်၏ C1 အထွတ်အထိပ် အရေးလေ့ကျင့်ခန်းအဖြစ် နယ်ပယ်စုံစမ်းသပ်စစ်ဆေးမှုများနှင့် ဒေသတွင်းအရေးပေါ်အရန်အစီအစဉ်များတွင် ရင်းနှီးမြှုပ်နှံရန် ဘုတ်အဖွဲ့အား တိုက်တွန်းသည့် အမှုဆောင်ကြိုတင်မျှော်မှန်းချက်စာတမ်းတစ်စောင် ရေးသားပါ။",
+      "goalEn": "Write a 50+ word C1 capstone statement combining 'Little did…', 'Having + V3 …, thereby + V-ing', and 'Were it not for…'.",
+      "goalMm": "'Little did…'၊ 'Having + V3 …, thereby + V-ing' နှင့် 'Were it not for…' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၅၀ နှင့်အထက်ပါဝင်သော C1 အထွတ်အထိပ်စာတမ်းတစ်စောင် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u12-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C1 Capstone Foresight Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ C1 အထွတ်အထိပ် ကြိုတင်မျှော်မှန်းချက်ပုံစံ",
+      "patternTitleEn": "Expose Blind Spot (Little did…) → Synthesize Action (Having + V3 …, thereby + V-ing) → Anchor Counterfactual (Were it not for…)",
+      "patternTitleMm": "အားနည်းချက်ဖော်ထုတ် (Little did…) → လုပ်ဆောင်ချက်နှင့်အကျိုးဆက်ပေါင်းစပ် (Having + V3 …, thereby + V-ing) → Counterfactual ဖြင့်ခိုင်မာစေ (Were it not for…)",
+      "burmeseOrderBlocks": [
+        "၁။ 'Little did… anticipate' ဖြင့် ဘက်စုံအကျပ်အတည်းများ မည်မျှလျင်မြန်စွာ ပေါင်းဆုံလာမည်ကို ယခင်က မမျှော်လင့်ခဲ့ကြပုံကို အစပျိုးပါ",
+        "၂။ 'Having + V3 …, thereby + V-ing' သုံး၍ စမ်းသပ်စစ်ဆေးမှုနှင့် အရေးပေါ်အရန်အစီအစဉ် တည်ဆောက်ခြင်း၏ တိုက်ရိုက်အကျိုးဆက်ကို ဖော်ပြပါ",
+        "၃။ 'Were it not for…' ဖြင့် မဟာဗျူဟာကြိုတင်မျှော်မှန်းမှုသာ မရှိခဲ့လျှင် ဆင့်ကဲပြိုလဲမှုများ ဖြစ်ပေါ်နိုင်ကြောင်း အဆုံးသတ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Little did traditional planners anticipate how rapidly [climate, trade & digital shocks] would converge.",
+        "2. Having stress-tested cascading scenarios, [the board] expanded regional contingencies, thereby [cutting recovery time / insulating operations].",
+        "3. Were it not for this paradigm shift toward systemic foresight, [an unplanned shock] would erase years of growth."
+      ],
+      "noteMm": "C1 အထွတ်အထိပ်အဆင့်တွင် ဝါကျတစ်ကြောင်းချင်းစီသည် အကြောင်းနှင့်အကျိုးကို ကျစ်လျစ်စွာ ချိတ်ဆက်ထားပြီး စကားလုံးဖောင်းပွမှုမရှိဘဲ ခံ့ညားတိကျရပါမည်။"
+    },
+    {
+      "id": "c1-u12-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Opening Blind-Spot Inversion",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၁ - အဖွင့်ပြောင်းပြန်ဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Assemble the opening sentence highlighting the arrival of converging shocks.",
+      "promptMm": "ပေါင်းဆုံလာသော အကျပ်အတည်းများကို မီးမောင်းထိုးပြသည့် အဖွင့်ဝါကျကို စီပါ။",
+      "meaningMm": "ရာသီဥတုနှင့် ထောက်ပံ့ရေးရိုက်ခတ်မှုများ မည်မျှလျင်မြန်စွာ ပေါင်းဆုံလာမည်ကို သမားရိုးကျစီမံကိန်းရေးဆွဲသူများ လုံးဝမမျှော်လင့်ခဲ့ကြပါ။",
+      "scrambledWords": [
+        "did traditional planners anticipate",
+        "how swiftly",
+        "Little",
+        "systemic shocks would converge."
+      ],
+      "correctOrder": [
+        "Little",
+        "did traditional planners anticipate",
+        "how swiftly",
+        "systemic shocks would converge."
+      ],
+      "feedbackEn": "Commanding C1 opening!",
+      "feedbackMm": "C1 အဖွင့်ဝါကျ အလွန်ခံ့ညားထိမိပါသည်။"
+    },
+    {
+      "id": "c1-u12-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Linking Stress Tests to Results",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၂ - စမ်းသပ်စစ်ဆေးမှုနှင့် ရလဒ်ကို ချိတ်ဆက်ခြင်း",
+      "promptEn": "Select the exact words from the bank to synthesize action and payoff.",
+      "promptMm": "လုပ်ဆောင်ချက်နှင့် ရလဒ်ကို ပေါင်းစပ်ဖော်ပြရန် စကားလုံးများကို ရွေးဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "",
+        " mapped hidden vulnerabilities, our leadership expanded regional ",
+        " buffers, ",
+        " cutting recovery time in half."
+      ],
+      "correctAnswers": [
+        "Having",
+        "contingency",
+        "thereby"
+      ],
+      "wordBank": [
+        "Having",
+        "contingency",
+        "thereby",
+        "Were",
+        "paradigm"
+      ],
+      "hintMm": "ပြီးမြောက်ပြီးလုပ်ဆောင်ချက် (Having)၊ အရေးပေါ်အရန် (contingency) နှင့် ထိုမှတစ်ဆင့် (thereby) တို့ကို အစဉ်လိုက် ရွေးပါ။",
+      "feedbackEn": "Seamless executive synthesis!",
+      "feedbackMm": "အမှုဆောင်အဆင့် ပေါင်းစပ်ဝါကျ အလွန်ချောမွေ့သပ်ရပ်ပါသည်။"
+    },
+    {
+      "id": "c1-u12-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Anchoring the Counterfactual Proof",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၃ - Counterfactual သက်သေဖြင့် ခိုင်မာစေခြင်း",
+      "promptEn": "Type the two missing words to complete the counterfactual closing.",
+      "promptMm": "Counterfactual အဆုံးသတ်ဝါကျ ပြည့်စုံစေရန် စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " it not for this ",
+        " shift toward foresight, a single cascading disruption would paralyze operations."
+      ],
+      "correctAnswers": [
+        "Were",
+        "paradigm"
+      ],
+      "hintMm": "'...သာမရှိခဲ့လျှင်' (W... စာလုံးကြီးဖြင့်) နှင့် 'အခြေခံအတွေးအခေါ်ပုံစံ' (p...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Polished and persuasive! Ready for your C1 Capstone free write.",
+      "feedbackMm": "သပ်ရပ်ပြီး စည်းရုံးအားကောင်းပါသည်။ C1 အထွတ်အထိပ် လွတ်လပ်စွာရေးသားမှုအတွက် အဆင်သင့်ဖြစ်ပါပြီ။"
+    },
+    {
+      "id": "c1-u12-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: C1 Capstone Foresight Statement (50+ Words)",
+      "titleMm": "လွတ်လပ်စွာရေးသားခြင်း - C1 အထွတ်အထိပ် ကြိုတင်မျှော်မှန်းချက်စာတမ်း (စကားလုံး ၅၀+)",
+      "promptEn": "Write a 50+ word executive foresight statement persuading a board to fund interdisciplinary stress tests and regional contingencies. Use 'Little did…', 'Having + V3 …, thereby + V-ing', and 'Were it not for…'.",
+      "promptMm": "နယ်ပယ်စုံစမ်းသပ်စစ်ဆေးမှုများနှင့် ဒေသတွင်းအရေးပေါ်အရန်အစီအစဉ်များအတွက် ဘတ်ဂျက်ချပေးရန် ဘုတ်အဖွဲ့အား စည်းရုံးသည့် စကားလုံး ၅၀ နှင့်အထက် အမှုဆောင်ကြိုတင်မျှော်မှန်းချက်စာတမ်းတစ်စောင် ရေးပါ။ 'Little did…'၊ 'Having + V3 …, thereby + V-ing' နှင့် 'Were it not for…' တို့ကို ထည့်သွင်းအသုံးပြုပါ။",
+      "minWords": 50,
+      "placeholderEn": "Little did legacy planners anticipate how rapidly climate, trade, and digital shocks would converge...",
+      "requiredKeywords": [
+        "little did",
+        "having",
+        "thereby",
+        "were it not for",
+        "contingency"
+      ],
+      "selfCheckItems": [
+        "Opened with accurate 'Little did + S + V1' inversion exposing a systemic blind spot",
+        "Combined a completed action and consequence cleanly with 'Having + V3 …, thereby + V-ing'",
+        "Anchored the business case with a formal counterfactual ('Were it not for…')",
+        "Integrated C1 systems-thinking lexicon (systemic, cascading, paradigm, foresight, contingency) in 50+ words"
+      ],
+      "modelAnswerEn": "Little did legacy planners anticipate how rapidly climate volatility, trade bottlenecks, and digital disinformation would converge into a modern polycrisis. Having conducted interdisciplinary stress tests across energy, logistics, and finance, forward-looking organizations are expanding modular contingency reserves, thereby cutting crisis recovery times in half. Were it not for this paradigm shift toward proactive systemic foresight, a single cascading shutdown would erase years of quarterly margin gains and erode institutional trust.",
+      "modelAnswerMm": "သမားရိုးကျ စီမံကိန်းရေးဆွဲသူများသည် ရာသီဥတုမတည်ငြိမ်မှု၊ ကုန်သွယ်ရေးပိတ်ဆို့မှုများနှင့် ဒစ်ဂျစ်တယ်သတင်းမှားများ မည်မျှလျင်မြန်စွာ ပေါင်းဆုံ၍ ခေတ်သစ်ဘက်စုံအကျပ်အတည်း (polycrisis) ဖြစ်လာမည်ကို လုံးဝမမျှော်လင့်ခဲ့ကြပါ။ စွမ်းအင်၊ ထောက်ပံ့ပို့ဆောင်ရေးနှင့် ဘဏ္ဍာရေးကဏ္ဍများတစ်လျှောက် နယ်ပယ်စုံစမ်းသပ်စစ်ဆေးမှုများ ပြုလုပ်ပြီးနောက် အနာဂတ်ကိုမျှော်မြင်သော အဖွဲ့အစည်းများသည် အရေးပေါ်အရန်အစီအစဉ်များကို တိုးချဲ့နေကြပြီး ထိုမှတစ်ဆင့် အကျပ်အတည်းမှ ပြန်လည်နာလန်ထူချိန်ကို ထက်ဝက်လျှော့ချနိုင်ခဲ့ကြသည်။ ကြိုတင်ကာကွယ်သော စနစ်တကျမျှော်မှန်းမှုဘက်သို့ အခြေခံအတွေးအခေါ်ပုံစံ (paradigm) ပြောင်းလဲခြင်းသာ မရှိခဲ့လျှင် ဆင့်ကဲရိုက်ခတ်သော လုပ်ငန်းရပ်ဆိုင်းမှုတစ်ခုတည်းက နှစ်ပေါင်းများစွာရှာထားသော အမြတ်အစွန်းများကို ဖျက်ဆီးပြီး အဖွဲ့အစည်းအပေါ် ယုံကြည်မှုကို ပျက်ပြားစေမည်ဖြစ်သည်။",
+      "feedbackEn": "Outstanding C1 Capstone writing! Compare your statement against the model answer to check inversion accuracy and executive conciseness.",
+      "feedbackMm": "C1 အထွတ်အထိပ် အရေးအသား အလွန်ထူးချွန်ပါသည်။ ပြောင်းပြန်ဝါကျတိကျမှုနှင့် အမှုဆောင်အဆင့် ကျစ်လျစ်မှုကို စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "c1-u12-l5-s7",
+      "type": "recap",
+      "titleEn": "C1 Capstone Writing Complete",
+      "titleMm": "C1 အထွတ်အထိပ် အရေးသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Little did planners anticipate… (blind spot)",
+          "mm": "အဆင့် ၁ - မမျှော်လင့်ခဲ့သော စနစ်အားနည်းချက်ကို ပြောင်းပြန်ဝါကျဖြင့်ဖော်ထုတ်"
+        },
+        {
+          "en": "Move 2: Having stress-tested…, thereby cutting… (payoff)",
+          "mm": "အဆင့် ၂ - လုပ်ဆောင်ချက်နှင့် တိုက်ရိုက်အကျိုးဆက်ကို ပေါင်းစပ်"
+        },
+        {
+          "en": "Move 3: Were it not for this paradigm shift… (proof)",
+          "mm": "အဆင့် ၃ - Counterfactual ဖြင့် မဟာဗျူဟာတန်ဖိုးကို ခိုင်မာစေ"
+        }
+      ],
+      "closingNoteEn": "You are ready for the Final C1 Boss Quiz! Score 80%+ across 9 capstone challenges to complete CEFR C1 and unlock C2!",
+      "closingNoteMm": "နောက်ဆုံး C1 Boss Quiz အတွက် အဆင်သင့်ဖြစ်ပါပြီ။ အထွတ်အထိပ်စိန်ခေါ်မှု ၉ ခုတွင် ၈၀% နှင့်အထက် ရရှိအောင် ဖြေဆိုပြီး CEFR C1 ကို အောင်မြင်စွာ ပြီးဆုံး၍ C2 သို့ တက်လှမ်းလိုက်ပါ။"
+    }
+  ]
+}

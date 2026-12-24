@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u3-l4",
+  "unitId": "b1-u3",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Career Goals & Job Interviews: Reading Comprehension",
+  "titleMm": "အလုပ်အကိုင်ရည်မှန်းချက်များနှင့် အင်တာဗျူးဖြေဆိုခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "b1-u3-l5",
+  "slides": [
+    {
+      "id": "b1-u3-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Job Application Cover Note",
+      "titleMm": "အလုပ်လျှောက်လွှာ Cover Note ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a concise cover email from Thiri Aung applying for a Junior Operations Lead role at Shwe Tech Yangon. Tap highlighted words to review key career vocabulary.",
+      "scenarioMm": "Shwe Tech Yangon ရဲ့ Junior Operations Lead ရာထူးအတွက် သီရိအောင် ပေးပို့ထားတဲ့ cover email ကို ဖတ်ပါ။ အရောင်ခြယ်ထားတဲ့ စကားလုံးတွေကို နှိပ်ကြည့်နိုင်ပါတယ်။",
+      "goalEn": "Extract qualifications, ongoing experience, and motivations from a real application email.",
+      "goalMm": "အလုပ်လျှောက်လွှာအီးမေးလ်ထဲမှ အရည်အချင်း၊ လုပ်ငန်းအတွေ့အကြုံနှင့် ရည်မှန်းချက်များကို ဖမ်းယူနားလည်မည်။"
+    },
+    {
+      "id": "b1-u3-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Application: Junior Operations Lead",
+      "titleMm": "အလုပ်လျှောက်လွှာ — Junior Operations Lead",
+      "format": "email",
+      "senderOrAuthor": "From: Thiri Aung <thiri.aung@mail.com> • To: Hiring Team, Shwe Tech Yangon",
+      "paragraphs": [
+        {
+          "en": "Dear Hiring Team, I am writing to apply for the Junior Operations Lead position advertised on your website. I have been following Shwe Tech's growth since 2023 and admire how your apps simplify everyday banking in Myanmar.",
+          "mm": "လေးစားရပါသော Hiring Team — ဝက်ဘ်ဆိုက်တွင် ကြော်ငြာထားသော Junior Operations Lead ရာထူးအတွက် လျှောက်ထားလိုပါသည်။ ၂၀၂၃ ခုနှစ်ကတည်းက Shwe Tech ၏ တိုးတက်မှုကို စောင့်ကြည့်နေခဲ့ပြီး မြန်မာနိုင်ငံ၏ နေ့စဉ်ဘဏ်လုပ်ငန်းကို လွယ်ကူစေသော App များကို လေးစားမိပါသည်။"
+        },
+        {
+          "en": "For the past three years, I have been working as an operations coordinator at a logistics startup in Mandalay. My main responsibilities include training new drivers and building more efficient delivery routes, which reduced late orders by 25 percent last year.",
+          "mm": "လွန်ခဲ့သော သုံးနှစ်အတွင်း မန္တလေးရှိ logistics startup တစ်ခုတွင် operations coordinator အဖြစ် လုပ်ကိုင်နေပါသည်။ အဓိကတာဝန်များတွင် ယာဉ်မောင်းအသစ်များ သင်တန်းပေးခြင်းနှင့် ပိုမိုထိရောက်သော ပို့ဆောင်ရေးလမ်းကြောင်းများ စီစဉ်ခြင်းတို့ ပါဝင်ပြီး မနှစ်က နောက်ကျအော်ဒါများကို ၂၅ ရာခိုင်နှုန်း လျှော့ချနိုင်ခဲ့ပါသည်။"
+        },
+        {
+          "en": "In addition to my operations qualification, I am fluent in Burmese and have been improving my business English for two years so I can coordinate smoothly with regional partners. Colleagues describe me as calm, organized, and adaptable when schedules change suddenly.",
+          "mm": "Operations ဆိုင်ရာ အရည်အချင်းအပြင် မြန်မာဘာသာစကား ကျွမ်းကျင်ပြီး ဒေသတွင်းမိတ်ဖက်များနှင့် ချောမွေ့စွာ ညှိနှိုင်းနိုင်ရန် လုပ်ငန်းသုံးအင်္ဂလိပ်စာကို နှစ်နှစ်ကြာ တိုးတက်အောင် လေ့ကျင့်နေပါသည်။ အချိန်ဇယား ရုတ်တရက်ပြောင်းလဲသည့်အခါ တည်ငြိမ်ပြီး စနစ်တကျ အလိုက်သင့်ပြောင်းလဲနိုင်သူဟု လုပ်ဖော်ကိုင်ဖက်များက မှတ်ချက်ပေးကြပါသည်။"
+        },
+        {
+          "en": "I have attached my resume for your review. Thank you for considering my application, and I would welcome the opportunity to discuss how I can contribute to your team. Best regards, Thiri Aung",
+          "mm": "စစ်ဆေးနိုင်ရန် ကျွန်မ၏ CV ကို ပူးတွဲပေးပို့ထားပါသည်။ လျှောက်လွှာကို ထည့်သွင်းစဉ်းစားပေးသည့်အတွက် ကျေးဇူးတင်ရှိပြီး အဖွဲ့အတွက် မည်သို့ပါဝင်ကူညီနိုင်မည်ကို ဆွေးနွေးခွင့်ရရန် မျှော်လင့်ပါသည်။ လေးစားစွာဖြင့် — သီရိအောင်"
+        }
+      ],
+      "glossary": [
+        { "word": "qualification", "partOfSpeech": "noun", "mm": "အရည်အချင်း / အောင်လက်မှတ်", "phonetic": "/ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/" },
+        { "word": "fluent", "partOfSpeech": "adjective", "mm": "သွက်လက်ကျွမ်းကျင်သော", "phonetic": "/ˈfluː.ənt/" },
+        { "word": "coordinate", "partOfSpeech": "verb", "mm": "ညှိနှိုင်းပူးပေါင်းဆောင်ရွက်သည်", "phonetic": "/kəʊˈɔː.dɪ.neɪt/" },
+        { "word": "efficient", "partOfSpeech": "adjective", "mm": "ထိရောက်မြန်ဆန်သော", "phonetic": "/ɪˈfɪʃ.ənt/" },
+        { "word": "adaptable", "partOfSpeech": "adjective", "mm": "အခြေအနေအလိုက် ပြောင်းလဲနိုင်သော", "phonetic": "/əˈdæp.tə.bəl/" },
+        { "word": "opportunity", "partOfSpeech": "noun", "mm": "အခွင့်အလမ်း", "phonetic": "/ˌɒp.əˈtʃuː.nə.ti/" }
+      ]
+    },
+    {
+      "id": "b1-u3-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Measurable Achievement",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What measurable result did Thiri achieve at her current job last year?",
+      "promptMm": "သီရိက မနှစ်က သူ့လက်ရှိအလုပ်မှာ ဘယ်လိုတိုင်းတာနိုင်တဲ့ ရလဒ်တစ်ခု ရရှိခဲ့သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "She hired 25 new software engineers." },
+        { "id": "b", "textEn": "She reduced late orders by 25 percent." },
+        { "id": "c", "textEn": "She opened a new branch in Yangon." },
+        { "id": "d", "textEn": "She launched a new banking app." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Including a concrete number ('reduced late orders by 25 percent') makes a cover letter stand out.",
+      "feedbackMm": "မှန်ပါတယ်။ နောက်ကျအော်ဒါတွေကို ၂၅ ရာခိုင်နှုန်း လျှော့ချနိုင်ခဲ့ကြောင်း ကိန်းဂဏန်းအတိအကျ ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Ongoing Study",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Read Paragraph 3 and decide if the statement is True or False.",
+      "promptMm": "စာပိုဒ် (၃) ကို ဖတ်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "excerptEn": "I have been improving my business English for two years so I can coordinate smoothly with regional partners.",
+      "statementEn": "Thiri stopped studying business English two years ago.",
+      "statementMm": "သီရိက လွန်ခဲ့တဲ့နှစ်နှစ်ကတည်းက လုပ်ငန်းသုံးအင်္ဂလိပ်စာ လေ့လာတာ ရပ်လိုက်ပြီ။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'have been improving ... for two years' means she started two years ago and is STILL improving it now.",
+      "feedbackMm": "မှားပါတယ်။ 'have been improving ... for two years' ဆိုတာ လွန်ခဲ့တဲ့နှစ်နှစ်ကစပြီး အခုထိဆက်လက်တိုးတက်အောင် လေ့ကျင့်နေတုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Vocabulary in Context",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၃)",
+      "promptEn": "What does 'adaptable' mean in Paragraph 3?",
+      "promptMm": "စာပိုဒ် (၃) ထဲက 'adaptable' ဆိုတာ ဘာကိုဆိုလိုသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Refusing to change your routine" },
+        { "id": "b", "textEn": "Able to adjust easily when plans or situations change" },
+        { "id": "c", "textEn": "Always arriving late to meetings" },
+        { "id": "d", "textEn": "Preferring to work completely alone" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'Adaptable' describes someone who handles sudden changes smoothly.",
+      "feedbackMm": "မှန်ပါတယ်။ အခြေအနေအပြောင်းအလဲအလိုက် လွယ်ကူစွာ လိုက်လျောညီထွေ ပြောင်းလဲနိုင်သူကို ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4 (Typed)",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၄ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Type two words from the cover email to complete the summary.",
+      "promptMm": "Cover email ထဲက စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပြီး အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Thiri built more ",
+        " delivery routes and welcomed the ",
+        " to contribute to the team."
+      ],
+      "correctAnswers": ["efficient", "opportunity"],
+      "hintMm": "'ထိရောက်မြန်ဆန်သော' (e နဲ့စ) နဲ့ 'အခွင့်အလမ်း' (o နဲ့စ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great reading! 'efficient' and 'opportunity' are essential B1 career words.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'efficient' နဲ့ 'opportunity' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I am writing to apply for the [Role] position...",
+          "mm": "[ရာထူး] အတွက် လျှောက်ထားလိုပါသည်။"
+        },
+        {
+          "en": "For the past three years, I have been working as...",
+          "mm": "လွန်ခဲ့သော သုံးနှစ်အတွင်း ... အဖြစ် လုပ်ကိုင်နေပါသည်။"
+        },
+        {
+          "en": "I would welcome the opportunity to contribute to your team.",
+          "mm": "အဖွဲ့အတွက် ပါဝင်ကူညီခွင့်ရရန် မျှော်လင့်ပါသည်။"
+        }
+      ],
+      "closingNoteEn": "Now write your own concise interview self-introduction!",
+      "closingNoteMm": "အခု ကိုယ်တိုင် အင်တာဗျူးမိတ်ဆက်စာပိုဒ်တိုတစ်ခု ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

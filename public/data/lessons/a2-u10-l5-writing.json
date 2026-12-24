@@ -1,0 +1,125 @@
+{
+  "lessonId": "a2-u10-l5",
+  "unitId": "a2-u10",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Stories & Interrupted Moments: Sentence Writing",
+  "titleMm": "အဖြစ်အပျက်များနှင့် ဇာတ်လမ်းပြန်ပြောပြခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u10-l6",
+  "slides": [
+    {
+      "id": "a2-u10-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing a Short Story",
+      "titleMm": "အဖြစ်အပျက် ဇာတ်လမ်းတို ရေးသားခြင်း",
+      "scenarioEn": "Good stories connect a background scene ('...နေတုန်း') with a sudden turning point ('...ဖြစ်သွားတယ်'). Let's practice writing clean Past Continuous + Past Simple sentences.",
+      "scenarioMm": "ကောင်းမွန်တဲ့ဇာတ်လမ်းတိုတွေမှာ ဖြစ်နေဆဲနောက်ခံအခြေအနေ ('...နေတုန်း') နဲ့ ရုတ်တရက်ပြောင်းလဲသွားတဲ့အချက် ('...ဖြစ်သွားတယ်') ကို ချိတ်ဆက်ရေးသားရပါတယ်။",
+      "goalEn": "Contrast Burmese '...နေတုန်း' with English 'was/were + V-ing + when + V2', complete 3 builders, and write a mini story.",
+      "goalMm": "မြန်မာ '...နေတုန်း' နဲ့ အင်္ဂလိပ် 'was/were + V-ing + when + V2' စီစဉ်ပုံကို နှိုင်းယှဉ်ပြီး ဝါကျ ၃ ကြောင်း တည်ဆောက်ကာ ဇာတ်လမ်းတိုတစ်ပုဒ် ကိုယ်တိုင်ရေးပါမယ်။"
+    },
+    {
+      "id": "a2-u10-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese '...နေတုန်း ...သွားတယ်' vs English 'was/were V-ing when V2'",
+      "titleMm": "မြန်မာ '...နေတုန်း' နှင့် အင်္ဂလိပ် 'was/were V-ing when V2'",
+      "patternTitleEn": "Background (was/were + V-ing) FIRST, then 'when' + sudden event (V2)",
+      "patternTitleMm": "ဖြစ်နေဆဲ (was/were + V-ing) ကို အရင်ရေးပြီးမှ 'when' + ရုတ်တရက်ဖြစ်ရပ် (V2) ကို နောက်ကလိုက်ပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ငါတို့", "role": "subject" },
+        { "label": "Object", "textMm": "ညစာ", "role": "object" },
+        { "label": "Ongoing + တုန်း", "textMm": "စားနေတုန်း", "role": "verb" },
+        { "label": "Sudden Event", "textMm": "မီးပျက်သွားတယ်", "role": "other" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "We", "role": "subject" },
+        { "label": "were + V-ing", "textEn": "were eating", "role": "verb" },
+        { "label": "Object", "textEn": "dinner", "role": "object" },
+        { "label": "when + V2", "textEn": "when the power went out.", "role": "other" }
+      ],
+      "noteMm": "မြန်မာလို 'စားနေတုန်း' က အလယ်မှာနေပေမယ့် အင်္ဂလိပ်မှာ Subject + was/were + V-ing ကို အရင်ရေးပြီးမှ 'when' နဲ့ ရုတ်တရက်ဖြစ်သွားတဲ့ V2 ကို ဆက်ရေးပါ။"
+    },
+    {
+      "id": "a2-u10-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Interrupted Study Session",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၁ — စာလေ့လာနေတုန်း ကြားဖြတ်ဖြစ်ရပ်",
+      "promptEn": "Arrange the words to describe an interruption while studying.",
+      "promptMm": "သူမစာလေ့လာနေတုန်း သူငယ်ချင်းက ဖုန်းဆက်လာတယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "သူမ စာလေ့လာနေတုန်း သူငယ်ချင်းက ဖုန်းဆက်လာတယ်။",
+      "scrambledWords": ["called.", "was", "her", "She", "when", "friend", "studying"],
+      "correctOrder": ["She", "was", "studying", "when", "her", "friend", "called."],
+      "feedbackEn": "Clean order: She was studying + when her friend called.",
+      "feedbackMm": "ဝါကျစီစဉ်ပုံ အရမ်းမှန်ပါတယ်! She was studying when her friend called."
+    },
+    {
+      "id": "a2-u10-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: 'While' + Past Continuous",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၂ — While နှင့် Past Continuous",
+      "promptEn": "Complete the two-part story sentence with the right verbs.",
+      "promptMm": "ဇာတ်လမ်းဝါကျကို မှန်ကန်တဲ့ ကြိယာပုံစံတွေနဲ့ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "While we ",
+        " for the bus, a friendly neighbor ",
+        " to give us a ride."
+      ],
+      "correctAnswers": ["were waiting", "stopped"],
+      "wordBank": ["were waiting", "was waiting", "stopped", "stopping"],
+      "hintMm": "we + were waiting (စောင့်နေတုန်း) + Past Simple (stopped)",
+      "feedbackEn": "Spot on! 'we' takes 'were waiting', and 'stopped' is the sudden helpful action.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'we' နဲ့ 'were waiting'၊ ရုတ်တရက်ရပ်ပေးလိုက်တာက Past Simple 'stopped' ပါ။"
+    },
+    {
+      "id": "a2-u10-l5-s5",
+      "type": "mcq",
+      "titleEn": "Guided Builder 3: Spot the Correct Story Sentence",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၃ — သဒ္ဒါမှန်ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence has NO grammar mistake?",
+      "promptMm": "သဒ္ဒါအမှား လုံးဝမပါတဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "While I was walking to work, I met my old teacher.", "textMm": "အလုပ်သွားဖို့ လမ်းလျှောက်နေတုန်း ငယ်ငယ်ကဆရာမနဲ့ ဆုံခဲ့တယ်။" },
+        { "id": "b", "textEn": "While I walking to work, I met my old teacher.", "textMm": "'was' ပျောက်နေလို့ မှား" },
+        { "id": "c", "textEn": "While I was walk to work, I met my old teacher.", "textMm": "was + V-ing ဖြစ်ရမယ်" },
+        { "id": "d", "textEn": "While I were walking to work, I meet my teacher.", "textMm": "I + were မှားပြီး meet tense မှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'While I was walking' (Past Continuous) + 'I met' (Past Simple).",
+      "feedbackMm": "မှန်ပါတယ်! 'While I was walking' နဲ့ 'I met' ပါ။"
+    },
+    {
+      "id": "a2-u10-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: A Surprising Moment",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — အံ့ဩစရာ/ရယ်စရာ အဖြစ်အပျက်တို",
+      "promptEn": "Write 2–3 sentences about a sudden moment (a rainstorm, a blackout, meeting an old friend, or losing your keys). Use Past Continuous ('was / were + V-ing') and Past Simple ('when...').",
+      "promptMm": "ရုတ်တရက်ကြုံခဲ့ရတဲ့ အဖြစ်အပျက်တစ်ခု (မိုးသည်းတာ၊ မီးပျက်တာ၊ သူငယ်ချင်းဟောင်းနဲ့ဆုံတာ၊ သော့ပျောက်တာ စသဖြင့်) အကြောင်း Past Continuous ('was/were + V-ing') နဲ့ 'when' ပါအောင် စာကြောင်း ၂–၃ ကြောင်း ရေးပါ။",
+      "minWords": 15,
+      "placeholderEn": "Last week, I was ... when suddenly...",
+      "requiredKeywords": ["was", "when"],
+      "selfCheckItems": [
+        { "en": "Used 'was / were + V-ing' for the background action", "mm": "ဖြစ်နေဆဲလုပ်ရပ်အတွက် 'was / were + V-ing' သုံးထားသလား" },
+        { "en": "Used Past Simple (V2) after 'when' for the sudden event", "mm": "'when' နောက်မှာ ရုတ်တရက်ဖြစ်ရပ်အတွက် Past Simple (V2) သုံးထားသလား" },
+        { "en": "Added a clear ending or feeling (e.g., What a relief! / We laughed.)", "mm": "အဆုံးသတ် သို့မဟုတ် ခံစားချက်လေး ထည့်ရေးထားသလား" }
+      ],
+      "modelAnswerEn": "Last Sunday, I was walking home from the tea shop when it suddenly started to pour. While I was waiting under a bakery awning, I met my high school friend after five years! We shared warm coffee and laughed about old memories.",
+      "modelAnswerMm": "ပြီးခဲ့တဲ့ တနင်္ဂနွေနေ့က လက်ဖက်ရည်ဆိုင်ကနေ အိမ်ပြန်လမ်းလျှောက်နေတုန်း ရုတ်တရက် မိုးသည်းချလာတယ်။ မုန့်ဆိုင်အမိုးအောက်မှာ မိုးခိုစောင့်နေတုန်း ၅ နှစ်ကြာမတွေ့ဖြစ်တဲ့ အထက်တန်းကျောင်းသူငယ်ချင်းနဲ့ ပြန်ဆုံခဲ့တယ်! ကော်ဖီပူပူအတူသောက်ရင်း အမှတ်တရဟောင်းတွေပြောပြီး ရယ်မောဖြစ်ခဲ့ကြတယ်။",
+      "feedbackEn": "Great storytelling! Compare your mini story with the model answer above.",
+      "feedbackMm": "ဇာတ်လမ်းရေးပုံ အရမ်းအသက်ဝင်ပါတယ်! ကိုယ်ရေးထားတာကို အပေါ်က နမူနာအဖြေနဲ့ တိုက်ကြည့်လိုက်ပါ။"
+    },
+    {
+      "id": "a2-u10-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "Always include 'was / were' before V-ing", "mm": "I was walking (NOT I walking)" },
+        { "en": "I/He/She/It → was  |  You/We/They → were", "mm": "Subject နဲ့ was/were ကိုက်ညီပါစေ" },
+        { "en": "While + V-ing, ... V2  |  ... V-ing when + V2", "mm": "ဖြစ်နေဆဲနဲ့ ကြားဖြတ်ဖြစ်ရပ် တွဲသုံးနည်း" }
+      ],
+      "closingNoteEn": "Ready for the A2 Unit 10 Boss Quiz? Score 80%+ to master Past Continuous & Storytelling!",
+      "closingNoteMm": "A2 အခန်း ၁၀ Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက်ရအောင် ဖြေပြီး ဒီအခန်းကို အောင်မြင်စွာ ပြီးဆုံးလိုက်ပါ!"
+    }
+  ]
+}

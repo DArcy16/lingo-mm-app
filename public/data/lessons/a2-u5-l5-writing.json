@@ -1,0 +1,123 @@
+{
+  "lessonId": "a2-u5-l5",
+  "unitId": "a2-u5",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Technology & Comparisons: Sentence Writing",
+  "titleMm": "နည်းပညာနှင့် နှိုင်းယှဉ်ပြောဆိုခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u5-l6",
+  "slides": [
+    {
+      "id": "a2-u5-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Clear Tech Comparisons",
+      "titleMm": "နည်းပညာ နှိုင်းယှဉ်ချက်များ ရှင်းလင်းစွာ ရေးသားခြင်း",
+      "scenarioEn": "Your friend asks whether to buy a tablet or a laptop for English classes. Write clear comparison sentences to help them choose.",
+      "scenarioMm": "သူငယ်ချင်းတစ်ယောက်က အင်္ဂလိပ်စာအတန်းတက်ဖို့ တက်ဘလက်ဝယ်ရမလား၊ လက်ပ်တော့ဝယ်ရမလား မေးလာပါတယ်။ သူရွေးချယ်ရလွယ်အောင် နှိုင်းယှဉ်စာကြောင်းတွေ ရေးပေးပါမယ်။",
+      "goalEn": "Contrast Burmese 'ထက် ပို...' with English '...er than ...', build 3 accurate sentences, and write a short tech recommendation.",
+      "goalMm": "မြန်မာ 'ထက် ပို...' နဲ့ အင်္ဂလိပ် '...er than ...' စီစဉ်ပုံကို နှိုင်းယှဉ်ပြီး ဝါကျ ၃ ကြောင်း တည်ဆောက်ကာ အကြံပေးစာတိုတစ်စောင် ကိုယ်တိုင်ရေးပါမယ်။"
+    },
+    {
+      "id": "a2-u5-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese 'ထက် ပို...' vs English '... than ...'",
+      "titleMm": "မြန်မာ 'ထက် ပို...' နှင့် အင်္ဂလိပ် '... than ...' ဝါကျစီစဉ်ပုံ",
+      "patternTitleEn": "Put the comparative BEFORE 'than + second item'",
+      "patternTitleMm": "အင်္ဂလိပ်မှာ နှိုင်းယှဉ်စကားလုံးကို အရင်ထားပြီးမှ 'than + ဒုတိယအရာ' ကို နောက်ကလိုက်ပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Item A", "textMm": "ဒီဖုန်းက", "role": "subject" },
+        { "label": "Item B + ထက်", "textMm": "ဟိုဖုန်းထက်", "role": "object" },
+        { "label": "Comparative", "textMm": "ပိုမြန်တယ်", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Item A", "textEn": "This phone", "role": "subject" },
+        { "label": "is + Comparative", "textEn": "is faster", "role": "verb" },
+        { "label": "than + Item B", "textEn": "than that phone.", "role": "object" }
+      ],
+      "noteMm": "မြန်မာလို 'ဟိုဖုန်းထက်' ကို အလယ်မှာထားပြီး 'ပိုမြန်တယ်' ကို အဆုံးမှာထားပေမယ့်၊ အင်္ဂလိပ်မှာ 'is faster' ကို အရင်ပြောပြီးမှ 'than that phone' ကို နောက်ကလိုက်ရပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Tablet vs Laptop",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၁ — တက်ဘလက်နှင့် လက်ပ်တော့",
+      "promptEn": "Arrange the words to compare typing on a laptop vs a tablet.",
+      "promptMm": "လက်ပ်တော့က တက်ဘလက်ထက် စာရိုက်ရတာ ပိုကောင်းတယ်ဆိုတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "လက်ပ်တော့က တက်ဘလက်ထက် စာရေးဖို့ ပိုကောင်းတယ်။",
+      "scrambledWords": ["better", "is", "than", "A", "laptop", "for", "a", "writing", "tablet."],
+      "correctOrder": ["A", "laptop", "is", "better", "for", "writing", "than", "a", "tablet."],
+      "feedbackEn": "Great flow! 'A laptop is better for writing than a tablet.'",
+      "feedbackMm": "ဝါကျစီးဆင်းမှု အရမ်းကောင်းပါတယ်! A laptop is better for writing than a tablet."
+    },
+    {
+      "id": "a2-u5-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Superlative & Comparative",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၂ — နှိုင်းယှဉ်ပုံစံ ဖြည့်ပါ",
+      "promptEn": "Complete the tech advice using the right comparison words.",
+      "promptMm": "မှန်ကန်တဲ့ နှိုင်းယှဉ်စကားလုံးတွေနဲ့ အကြံပေးစာကြောင်းကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "A tablet is ",
+        " to carry, but a laptop is ",
+        " useful for writing long essays."
+      ],
+      "correctAnswers": ["easier", "more"],
+      "wordBank": ["easier", "easiest", "more", "most"],
+      "hintMm": "သယ်ရတာ ပိုလွယ်တယ် (easier) + ပိုအသုံးဝင်တယ် (more useful)",
+      "feedbackEn": "Spot on! 'easier' (2-syllable -y word) and 'more useful' (2-syllable comparative).",
+      "feedbackMm": "မှန်ပါတယ်! 'easier' (ပိုလွယ်သော) နဲ့ 'more useful' (ပိုအသုံးဝင်သော) ပါ။"
+    },
+    {
+      "id": "a2-u5-l5-s5",
+      "type": "mcq",
+      "titleEn": "Guided Builder 3: Spot the Correct Sentence",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၃ — သဒ္ဒါမှန်ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence uses comparatives and superlatives WITHOUT any error?",
+      "promptMm": "သဒ္ဒါအမှား လုံးဝမပါတဲ့ နှိုင်းယှဉ်ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "This Wi-Fi plan is more cheaper than my old one.", "textMm": "more နဲ့ -er နှစ်ထပ်သုံးထားလို့ မှား" },
+        { "id": "b", "textEn": "This Wi-Fi plan is cheaper than my old one.", "textMm": "ဒီ Wi-Fi ပလန်က ကျွန်တော့်အဟောင်းထက် ဈေးပိုသက်သာတယ်။" },
+        { "id": "c", "textEn": "This Wi-Fi plan is cheapest than my old one.", "textMm": "cheapest နဲ့ than မတွဲရ" },
+        { "id": "d", "textEn": "This Wi-Fi plan is cheap than my old one.", "textMm": "-er ပျောက်နေလို့ မှား" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Never combine 'more' + '-er' ('more cheaper' is a classic trap).",
+      "feedbackMm": "မှန်ပါတယ်! 'more' နဲ့ '-er' ကို ဘယ်တော့မှ နှစ်ထပ်မသုံးရပါဘူး ('more cheaper' မဟုတ်၊ 'cheaper' ပဲသုံးပါ)။"
+    },
+    {
+      "id": "a2-u5-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Tech Recommendation",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — နည်းပညာ အကြံပေးစာ",
+      "promptEn": "A friend asks: 'Should I study English on a phone or a laptop?' Write 2–3 sentences comparing them and saying which one is the best for studying.",
+      "promptMm": "သူငယ်ချင်းက 'အင်္ဂလိပ်စာလေ့လာဖို့ ဖုန်းနဲ့ကောင်းမလား၊ လက်ပ်တော့နဲ့ကောင်းမလား' မေးလာပါတယ်။ နှစ်ခုကို နှိုင်းယှဉ်ပြီး ဘယ်ဟာက အကောင်းဆုံးလဲဆိုတာ စာကြောင်း ၂–၃ ကြောင်း ရေးပြပါ။",
+      "minWords": 15,
+      "placeholderEn": "A phone is lighter than a laptop, but...",
+      "requiredKeywords": ["than", "best"],
+      "selfCheckItems": [
+        { "en": "Used at least one comparative with 'than' (e.g., lighter than, easier than)", "mm": "'than' ပါတဲ့ နှိုင်းယှဉ်ပုံစံ အနည်းဆုံး ၁ ခု သုံးထားသလား" },
+        { "en": "Used a superlative (e.g., the best, the most convenient)", "mm": "အသာလွန်ဆုံးပုံစံ (the best / the most ...) သုံးထားသလား" },
+        { "en": "Avoided double comparatives like 'more faster'", "mm": "'more faster' လို နှစ်ထပ်အမှား မပါအောင် ရှောင်ထားသလား" }
+      ],
+      "modelAnswerEn": "A phone is lighter and more convenient than a laptop for quick daily practice on the bus. However, a laptop has a bigger screen and is better for writing. Overall, I think using both is the best way to study!",
+      "modelAnswerMm": "ဘတ်စ်ကားပေါ်မှာ နေ့စဉ်အမြန်လေ့ကျင့်ဖို့ဆို ဖုန်းက လက်ပ်တော့ထက် ပိုပေါ့ပြီး ပိုအဆင်ပြေပါတယ်။ ဒါပေမဲ့ လက်ပ်တော့က မျက်နှာပြင်ပိုကြီးပြီး စာရေးလေ့ကျင့်ဖို့ ပိုကောင်းပါတယ်။ ခြုံပြောရရင် နှစ်ခုလုံးတွဲသုံးတာက စာလေ့လာဖို့ အကောင်းဆုံးနည်းလမ်းလို့ ထင်ပါတယ်!",
+      "feedbackEn": "Great comparison! Check your sentences against the model answer.",
+      "feedbackMm": "နှိုင်းယှဉ်ရေးသားပုံ အရမ်းကောင်းပါတယ်! ကိုယ်ရေးထားတာကို နမူနာအဖြေနဲ့ တိုက်ကြည့်လိုက်ပါ။"
+    },
+    {
+      "id": "a2-u5-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "A is + comparative + than + B", "mm": "This phone is faster than that phone." },
+        { "en": "Never mix 'more' + '-er'", "mm": "cheaper (NOT more cheaper)" },
+        { "en": "Use 'than' (comparison), not 'then' (time)", "mm": "နှိုင်းယှဉ်ရင် 'than' ကိုပဲ သုံးပါ။" }
+      ],
+      "closingNoteEn": "Time for the A2 Unit 5 Boss Quiz! Score 80%+ to master Technology & Comparisons.",
+      "closingNoteMm": "A2 အခန်း ၅ Boss Quiz ဖြေဖို့ အချိန်ရောက်ပါပြီ! ၈၀% နှင့်အထက်ရအောင် ဖြေပြီး အခန်း ၅ ကို အောင်မြင်လိုက်ပါ။"
+    }
+  ]
+}

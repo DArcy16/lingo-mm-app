@@ -1,0 +1,229 @@
+{
+  "lessonId": "a1-u7-l2",
+  "unitId": "a1-u7",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Weather & Seasons: Listening Practice",
+  "titleMm": "ရာသီဥတုနှင့် ဥတုများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u7-l3",
+  "slides": [
+    {
+      "id": "a1-u7-l2-s1",
+      "type": "intro",
+      "titleEn": "Planning a Trip Around the Seasons",
+      "titleMm": "ရာသီဥတုအလိုက် ခရီးစဉ်စီစဉ်ခြင်း",
+      "scenarioEn": "Phyu, Ko Lin, and Hannah look at the rainy sky and talk about the best season to visit Bagan and Kalaw.",
+      "scenarioMm": "ဖြူ၊ ကိုလင်းနဲ့ ဟန်နာတို့ မိုးအုံ့နေတဲ့ရာသီဥတုကိုကြည့်ရင်း ပုဂံနဲ့ ကလောသွားဖို့ အကောင်းဆုံးရာသီအကြောင်း ပြောနေကြတာကို နားထောင်ပါမယ်။",
+      "goalEn": "Catch weather words, months, and travel tips in a clear 3-speaker dialogue.",
+      "goalMm": "လူသုံးယောက် စကားဝိုင်းထဲက ရာသီဥတုဝေါဟာရတွေ၊ လအမည်တွေနဲ့ ခရီးသွားအကြံပြုချက်တွေကို ဖမ်းနားထောင်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u7-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Big Picture",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အကြောင်းအရာအကျဉ်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen without looking at the text first. Which season do Phyu and Ko Lin recommend, and which month does Hannah choose?",
+      "contextHintMm": "စာသားမဖွင့်ဘဲ အရင်နားထောင်ကြည့်ပါ။ ဖြူနဲ့ ကိုလင်းတို့ ဘယ်ရာသီကို အကြံပေးလဲ၊ ဟန်နာက ဘယ်လကို ရွေးလိုက်လဲ မှတ်ထားပါ။",
+      "transcript": [
+        {
+          "speaker": "Phyu",
+          "gender": "female",
+          "en": "Oh no, look outside! It is cloudy and windy. I think it is going to rain.",
+          "mm": "အိုး အပြင်ကိုကြည့်ပါဦး! မိုးအုံ့ပြီး လေတွေတိုက်နေတယ်။ မိုးရွာတော့မယ် ထင်တယ်။"
+        },
+        {
+          "speaker": "Ko Lin",
+          "gender": "male",
+          "en": "Good thing I brought my umbrella! July is always very rainy in Yangon.",
+          "mm": "ငါထီးယူလာတာ တော်သေးတာပေါ့! ဇူလိုင်လဆို ရန်ကုန်မှာ အမြဲမိုးများတယ်။"
+        },
+        {
+          "speaker": "Hannah",
+          "gender": "female",
+          "en": "I want to visit Bagan and Kalaw this year. When is the best weather for traveling?",
+          "mm": "ဒီနှစ် ပုဂံနဲ့ ကလောကို သွားလည်ချင်တယ်။ ခရီးသွားဖို့ ဘယ်အချိန် ရာသီဥတုအကောင်းဆုံးလဲ။"
+        },
+        {
+          "speaker": "Phyu",
+          "gender": "female",
+          "en": "Definitely the cool season, from November to February! It is sunny during the day and cool at night.",
+          "mm": "နိုဝင်ဘာကနေ ဖေဖော်ဝါရီအထိ ဆောင်းရာသီက အကောင်းဆုံးပဲ! နေ့ဘက်နေသာပြီး ညဘက်ကျ အေးအေးလေးနဲ့ နေလို့ကောင်းတယ်။"
+        },
+        {
+          "speaker": "Ko Lin",
+          "gender": "male",
+          "en": "Yes, and bring a warm jacket for Kalaw! In April, it is way too hot for long walks.",
+          "mm": "ဟုတ်တယ်၊ ကလောအတွက် အနွေးထည်လေး ယူသွားနော်! ဧပြီလကျတော့ လမ်းလျှောက်ဖို့ အရမ်းပူလွန်းတယ်။"
+        },
+        {
+          "speaker": "Hannah",
+          "gender": "female",
+          "en": "Great advice! I will plan my trip for December then.",
+          "mm": "အကြံဉာဏ်ကောင်းပဲ! ဒါဆို ဒီဇင်ဘာလမှာ ခရီးထွက်ဖို့ စီစဉ်လိုက်မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u7-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Tap Any Line",
+      "titleMm": "စာသားနှင့်တွဲဖက် နားထောင်ခြင်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Follow the color-coded speakers and tap any line to replay weather words clearly.",
+      "contextHintMm": "အရောင်ခွဲပြထားတဲ့ စကားပြောသူတွေကို ကြည့်ပြီး လိုချင်တဲ့စာကြောင်းကို နှိပ်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Phyu",
+          "gender": "female",
+          "en": "Oh no, look outside! It is cloudy and windy. I think it is going to rain.",
+          "mm": "အိုး အပြင်ကိုကြည့်ပါဦး! မိုးအုံ့ပြီး လေတွေတိုက်နေတယ်။ မိုးရွာတော့မယ် ထင်တယ်။"
+        },
+        {
+          "speaker": "Ko Lin",
+          "gender": "male",
+          "en": "Good thing I brought my umbrella! July is always very rainy in Yangon.",
+          "mm": "ငါထီးယူလာတာ တော်သေးတာပေါ့! ဇူလိုင်လဆို ရန်ကုန်မှာ အမြဲမိုးများတယ်။"
+        },
+        {
+          "speaker": "Hannah",
+          "gender": "female",
+          "en": "I want to visit Bagan and Kalaw this year. When is the best weather for traveling?",
+          "mm": "ဒီနှစ် ပုဂံနဲ့ ကလောကို သွားလည်ချင်တယ်။ ခရီးသွားဖို့ ဘယ်အချိန် ရာသီဥတုအကောင်းဆုံးလဲ။"
+        },
+        {
+          "speaker": "Phyu",
+          "gender": "female",
+          "en": "Definitely the cool season, from November to February! It is sunny during the day and cool at night.",
+          "mm": "နိုဝင်ဘာကနေ ဖေဖော်ဝါရီအထိ ဆောင်းရာသီက အကောင်းဆုံးပဲ! နေ့ဘက်နေသာပြီး ညဘက်ကျ အေးအေးလေးနဲ့ နေလို့ကောင်းတယ်။"
+        },
+        {
+          "speaker": "Ko Lin",
+          "gender": "male",
+          "en": "Yes, and bring a warm jacket for Kalaw! In April, it is way too hot for long walks.",
+          "mm": "ဟုတ်တယ်၊ ကလောအတွက် အနွေးထည်လေး ယူသွားနော်! ဧပြီလကျတော့ လမ်းလျှောက်ဖို့ အရမ်းပူလွန်းတယ်။"
+        },
+        {
+          "speaker": "Hannah",
+          "gender": "female",
+          "en": "Great advice! I will plan my trip for December then.",
+          "mm": "အကြံဉာဏ်ကောင်းပဲ! ဒါဆို ဒီဇင်ဘာလမှာ ခရီးထွက်ဖို့ စီစဉ်လိုက်မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u7-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Round Your Lips for 'W'",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်အကြံပြုချက် — 'W' အသံ",
+      "focusSound": "Rounded /w/ in weather, windy, warm, wet",
+      "tipEn": "Weather has lots of 'W' words! To make a clean English 'W' sound, round your lips into a small 'oo' circle first (without touching your teeth to your bottom lip), then smoothly open into the vowel.",
+      "tipMm": "weather, windy, warm, wet တို့လို 'W' နဲ့စတဲ့စကားလုံးတွေ ပြောတဲ့အခါ အောက်နှုတ်ခမ်းကို သွားနဲ့မကိုက်ဘဲ နှုတ်ခမ်းကို 'အူ' ဆိုတဲ့ပုံစံ အဝိုင်းလေးစုပြီးမှ ဖွင့်ထွက်ပေးရင် အသံပိုပီသပါတယ်။",
+      "examples": [
+        {
+          "text": "weather",
+          "mmPhonetic": "ဝဲ-သား (နှုတ်ခမ်းဝိုင်း)",
+          "noteMm": "th ကို လျှာဖျားဖွဖွလေး ထွက်ပါ"
+        },
+        {
+          "text": "windy",
+          "mmPhonetic": "ဝင်းန်-ဒီ",
+          "noteMm": "နှုတ်ခမ်းကို ဝိုင်းပြီး 'ဝ' သံထွက်ပါ"
+        },
+        {
+          "text": "warm",
+          "mmPhonetic": "ဝမ်းမ်",
+          "noteMm": "နောက်ဆုံး m မှာ နှုတ်ခမ်းပိတ်ပေးပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u7-l2-s5",
+      "type": "mcq",
+      "promptEn": "Listen to Phyu. Which months are the cool season in Myanmar?",
+      "promptMm": "ဖြူပြောတာကို နားထောင်ပြီး ဆောင်းရာသီ (cool season) က ဘယ်လတွေလဲ ရွေးပါ။",
+      "audioText": "Definitely the cool season, from November to February! It is sunny during the day and cool at night.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "March to May",
+          "textMm": "မတ်လမှ မေလ"
+        },
+        {
+          "id": "b",
+          "textEn": "June to September",
+          "textMm": "ဇွန်လမှ စက်တင်ဘာလ"
+        },
+        {
+          "id": "c",
+          "textEn": "November to February",
+          "textMm": "နိုဝင်ဘာလမှ ဖေဖော်ဝါရီလ"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! Phyu recommends the cool season from November to February.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ နိုဝင်ဘာကနေ ဖေဖော်ဝါရီအထိ ဆောင်းရာသီကို အကြံပေးထားပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l2-s6",
+      "type": "true_false",
+      "promptEn": "Listen to Ko Lin's travel tip. True or False?",
+      "promptMm": "ကိုလင်းရဲ့ ခရီးသွားအကြံပြုချက်ကို နားထောင်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "audioText": "Yes, and bring a warm jacket for Kalaw! In April, it is way too hot for long walks.",
+      "statementEn": "Ko Lin says April is cool and great for long walks.",
+      "statementMm": "ကိုလင်းက ဧပြီလမှာ အေးမြပြီး လမ်းလျှောက်လို့ကောင်းတယ်လို့ ပြောတယ်။",
+      "excerptEn": "In April, it is way too hot for long walks.",
+      "correctAnswer": false,
+      "feedbackEn": "False! Ko Lin says April is way too hot for long walks.",
+      "feedbackMm": "မှားပါတယ်။ ဧပြီလက လမ်းလျှောက်ဖို့ အရမ်းပူလွန်းတယ်လို့ ပြောထားပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l2-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Listen to Hannah and fill in the month she chooses for her trip.",
+      "promptMm": "ဟန်နာပြောတာကို နားထောင်ပြီး သူမခရီးထွက်ဖို့ ရွေးလိုက်တဲ့လကို ဖြည့်ပါ။",
+      "audioText": "Great advice! I will plan my trip for December then.",
+      "sentenceParts": [
+        "I will plan my trip for ",
+        " then."
+      ],
+      "correctAnswers": [
+        "December"
+      ],
+      "wordBank": [
+        "December",
+        "April",
+        "July"
+      ],
+      "hintMm": "ဒီဇင်ဘာလကို ရွေးပါ။",
+      "feedbackEn": "Nice listening! Hannah decides to visit in December.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ ဟန်နာက ဒီဇင်ဘာလ (December) မှာ သွားဖို့ ဆုံးဖြတ်လိုက်ပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l2-s8",
+      "type": "recap",
+      "titleEn": "Weather Listening Complete!",
+      "titleMm": "နားထောင်မှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "It is cloudy and windy today.",
+          "mm": "ဒီနေ့ မိုးအုံ့ပြီး လေတိုက်နေတယ်။"
+        },
+        {
+          "en": "Good thing I brought my umbrella!",
+          "mm": "ထီးယူလာတာ တော်သေးတာပေါ့!"
+        },
+        {
+          "en": "It is sunny during the day and cool at night.",
+          "mm": "နေ့ဘက်နေသာပြီး ညဘက်ကျ အေးအေးလေးပဲ။"
+        }
+      ],
+      "closingNoteEn": "Next: practice weather small talk aloud in Speaking & Shadowing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရာသီဥတုအကြောင်း နှုတ်ဆက်စကားပြောနည်းကို ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

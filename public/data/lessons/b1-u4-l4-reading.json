@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u4-l4",
+  "unitId": "b1-u4",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Imaginary Scenarios & Tough Choices: Reading Comprehension",
+  "titleMm": "စိတ်ကူးယဉ်အခြေအနေများနှင့် ခက်ခဲသောရွေးချယ်မှုများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "b1-u4-l5",
+  "slides": [
+    {
+      "id": "b1-u4-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading: Dear Mentor Advice Column",
+      "titleMm": "အဖတ်စွမ်းရည် — 'Dear Mentor' အလုပ်အကိုင် အကြံပေးကဏ္ဍ",
+      "scenarioEn": "Read a B1 career advice column replying to a reader who is torn between keeping a secure corporate job and joining a risky startup. Tap highlighted words to review key terms.",
+      "scenarioMm": "စိတ်ချရတဲ့ကုမ္ပဏီအလုပ်နဲ့ စွန့်စားရတဲ့ startup အလုပ်ကြား ဝေခွဲရခက်နေသူတစ်ဦးကို ပြန်ဖြေထားတဲ့ 'Dear Mentor' အကြံပေးကဏ္ဍကို ဖတ်ပါ။",
+      "goalEn": "Follow hypothetical advice, practical risk-checks, and long-term career vocabulary.",
+      "goalMm": "အကြံပေးဆောင်းပါးထဲမှ စိတ်ကူးယဉ်နှိုင်းယှဉ်ချက်များ၊ စွန့်စားမှုစစ်ဆေးချက်များနှင့် ဝေါဟာရများကို နားလည်မည်။"
+    },
+    {
+      "id": "b1-u4-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Dear Mentor: Stability or Startup?",
+      "titleMm": "Dear Mentor — တည်ငြိမ်မှုလား Startup လား",
+      "format": "article",
+      "senderOrAuthor": "By Daw Kyi Kyi • Career Mentor Column",
+      "paragraphs": [
+        {
+          "en": "Dear Conflicted Reader, Having two solid options is a good problem to have, even if it feels stressful right now. When people face a choice between a secure corporate job and an uncertain startup, they often think only about today's salary.",
+          "mm": "ချစ်ခင်ရပါသော စာဖတ်သူ — ရွေးချယ်စရာကောင်းနှစ်ခုရှိနေတာက အခုချိန်မှာ စိတ်ဖိစီးရပေမဲ့ တကယ်တော့ ကောင်းတဲ့ပြဿနာပါ။ စိတ်ချရတဲ့ကုမ္ပဏီအလုပ်နဲ့ မသေချာတဲ့ startup ကြား ရွေးရတဲ့အခါ လူအများစုက ဒီနေ့ရမယ့်လစာတစ်ခုတည်းကိုပဲ တွေးတတ်ကြပါတယ်။"
+        },
+        {
+          "en": "If I were you, I would start with a simple financial safety check. Ask yourself: if the startup closed after one year, would my emergency savings cover six months of living expenses? If the answer is yes, taking a smart risk becomes much less frightening.",
+          "mm": "ကျွန်မသာ မင်းနေရာမှာဆိုရင် ရိုးရှင်းတဲ့ ငွေကြေးလုံခြုံမှုစစ်ဆေးချက်ကနေ စပါမယ်။ ကိုယ့်ကိုယ်ကိုယ်မေးကြည့်ပါ—startup က တစ်နှစ်အကြာမှာ ပိတ်သွားခဲ့ရင် ငါ့အရေးပေါ်စုငွေက ခြောက်လစာ နေထိုင်စရိတ်ကို ကာမိမလား။ အဖြေက ဟုတ်တယ်ဆိုရင် စွန့်စားရတာ သိပ်မကြောက်စရာကောင်းတော့ပါဘူး။"
+        },
+        {
+          "en": "Next, look at who your manager and mentor would be. A great mentor at a small company can teach you more in twelve months than three quiet years in a slow department. Before signing anything, do not be afraid to negotiate—even a small housing bonus or training budget can protect your downside.",
+          "mm": "နောက်တစ်ဆင့်အနေနဲ့ ကိုယ့်မန်နေဂျာနဲ့ လမ်းညွှန်ပေးမယ့် mentor က ဘယ်သူဖြစ်မလဲ ကြည့်ပါ။ ကုမ္ပဏီငယ်တစ်ခုက တော်တဲ့ mentor တစ်ယောက်ဟာ နှေးကွေးတဲ့ဌာနတစ်ခုမှာ သုံးနှစ်နေတာထက် ၁၂ လအတွင်း ပိုသင်ပေးနိုင်ပါတယ်။ စာချုပ်မချုပ်ခင် ညှိနှိုင်းဖို့လည်း မကြောက်ပါနဲ့—အိမ်စရိတ်ထောက်ပံ့ကြေး ဒါမှမဟုတ် သင်တန်းစရိတ်နည်းနည်းလောက်ကတောင် စွန့်စားမှုကို လျှော့ချပေးနိုင်ပါတယ်။"
+        },
+        {
+          "en": "Finally, picture yourself five years from now. Which choice would make you prouder in the long-term, and which one might leave you wondering 'what if'? Trust your preparation, make the call, and commit fully.",
+          "mm": "နောက်ဆုံးအနေနဲ့ နောင်ငါးနှစ်အကြာက ကိုယ့်ကိုယ်ကိုယ် ပုံဖော်ကြည့်ပါ။ ဘယ်ရွေးချယ်မှုက ရေရှည်မှာ ပိုဂုဏ်ယူရစေမလဲ၊ ဘယ်တစ်ခုက 'တကယ်လို့များ' ဆိုပြီး နောင်တကျန်စေမလဲ။ ကိုယ့်ပြင်ဆင်မှုကို ယုံကြည်ပြီး ဆုံးဖြတ်ချက်ချကာ အပြည့်အဝကြိုးစားလိုက်ပါ။"
+        }
+      ],
+      "glossary": [
+        { "word": "secure", "partOfSpeech": "adjective", "mm": "လုံခြုံစိတ်ချရသော", "phonetic": "/sɪˈkjʊər/" },
+        { "word": "uncertain", "partOfSpeech": "adjective", "mm": "မသေချာမရေရာသော", "phonetic": "/ʌnˈsɜː.tən/" },
+        { "word": "savings", "partOfSpeech": "noun", "mm": "စုဆောင်းငွေ", "phonetic": "/ˈseɪ.vɪŋz/" },
+        { "word": "mentor", "partOfSpeech": "noun", "mm": "လမ်းညွှန်သင်ပြပေးသူ", "phonetic": "/ˈmen.tɔːr/" },
+        { "word": "negotiate", "partOfSpeech": "verb", "mm": "ညှိနှိုင်းဆွေးနွေးသည်", "phonetic": "/nəˈɡəʊ.ʃi.eɪt/" },
+        { "word": "long-term", "partOfSpeech": "adjective", "mm": "ရေရှည်ဖြစ်သော", "phonetic": "/ˌlɒŋˈtɜːm/" }
+      ]
+    },
+    {
+      "id": "b1-u4-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Financial Safety Check",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "According to Paragraph 2, how many months of living expenses should emergency savings cover before taking a startup risk?",
+      "promptMm": "စာပိုဒ် (၂) အရ startup စွန့်စားမှုမလုပ်ခင် အရေးပေါ်စုငွေက ဘယ်နှစ်လစာ နေထိုင်စရိတ်ကို ကာမိသင့်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "One month" },
+        { "id": "b", "textEn": "Three months" },
+        { "id": "c", "textEn": "Six months" },
+        { "id": "d", "textEn": "Twelve months" }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! Daw Kyi Kyi advises checking whether emergency savings would cover six months of living expenses.",
+      "feedbackMm": "မှန်ပါတယ်။ ခြောက်လစာ နေထိုင်စရိတ်ကို ကာမိမမိ အရင်စစ်ကြည့်ဖို့ အကြံပေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Negotiation Advice",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Read Paragraph 3 and decide if the statement is True or False.",
+      "promptMm": "စာပိုဒ် (၃) ကို ဖတ်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "excerptEn": "Before signing anything, do not be afraid to negotiate—even a small housing bonus or training budget can protect your downside.",
+      "statementEn": "The mentor advises readers never to negotiate a job offer before signing.",
+      "statementMm": "Mentor က စာချုပ်မချုပ်ခင် အလုပ်ကမ်းလှမ်းချက်ကို ဘယ်တော့မှ မညှိနှိုင်းဖို့ အကြံပေးသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She explicitly encourages readers NOT to be afraid to negotiate a housing bonus or training budget.",
+      "feedbackMm": "မှားပါတယ်။ စာချုပ်မချုပ်ခင် အိမ်စရိတ်ထောက်ပံ့ကြေး ဒါမှမဟုတ် သင်တန်းစရိတ် ညှိနှိုင်းဖို့ မကြောက်ပါနဲ့လို့ အားပေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Why Mentors Matter",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၃)",
+      "promptEn": "What does the mentor say about having a great mentor at a small company?",
+      "promptMm": "ကုမ္ပဏီငယ်တစ်ခုမှာ တော်တဲ့ mentor တစ်ယောက်ရှိခြင်းအကြောင်း ဘာပြောထားသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Small companies never have good mentors." },
+        { "id": "b", "textEn": "A great mentor can teach you more in 12 months than three quiet years in a slow department." },
+        { "id": "c", "textEn": "Mentors only matter after five years of work." },
+        { "id": "d", "textEn": "Salary is always more important than learning." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Fast learning under a strong mentor can outweigh slower corporate stability.",
+      "feedbackMm": "မှန်ပါတယ်။ တော်တဲ့ mentor တစ်ယောက်ဆီကနေ ၁၂ လအတွင်း အများကြီးပိုသင်ယူနိုင်ကြောင်း ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4 (Typed)",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၄ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Type two vocabulary words from the column to complete this summary.",
+      "promptMm": "ဆောင်းပါးထဲက ဝေါဟာရ (၂) လုံးကို ရိုက်ထည့်ပြီး အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Before leaving a ",
+        " job for a startup, check your emergency ",
+        "."
+      ],
+      "correctAnswers": ["secure", "savings"],
+      "hintMm": "'လုံခြုံစိတ်ချရသော' (s နဲ့စ) နဲ့ 'စုဆောင်းငွေ' (s နဲ့စ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great reading! Both 'secure' and 'savings' fit the summary accurately.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'secure' နဲ့ 'savings' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "If the startup closed after one year, would my savings cover six months?",
+          "mm": "တစ်နှစ်အကြာမှာ ပိတ်သွားခဲ့ရင် ငါ့စုငွေက ခြောက်လစာ ကာမိမလား။"
+        },
+        {
+          "en": "Do not be afraid to negotiate before signing.",
+          "mm": "စာချုပ်မချုပ်ခင် ညှိနှိုင်းဖို့ မကြောက်ပါနဲ့။"
+        },
+        {
+          "en": "Which choice would make you prouder in the long-term?",
+          "mm": "ဘယ်ရွေးချယ်မှုက ရေရှည်မှာ ပိုဂုဏ်ယူရစေမလဲ။"
+        }
+      ],
+      "closingNoteEn": "Now write your own empathetic advice message using the Second Conditional!",
+      "closingNoteMm": "အခု Second Conditional ကိုသုံးပြီး သူငယ်ချင်းတစ်ယောက်အတွက် အကြံဉာဏ်ပေးစာ ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

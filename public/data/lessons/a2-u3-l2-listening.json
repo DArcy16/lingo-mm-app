@@ -1,0 +1,216 @@
+{
+  "lessonId": "a2-u3-l2",
+  "unitId": "a2-u3",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Shopping & Services: Listening Practice",
+  "titleMm": "ဈေးဝယ်ခြင်းနှင့် ဝန်ဆောင်မှုများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u3-l3",
+  "slides": [
+    {
+      "id": "a2-u3-l2-s1",
+      "type": "intro",
+      "titleEn": "At the Clothing Store",
+      "titleMm": "အဝတ်အစားဆိုင်၌",
+      "scenarioEn": "Pyae Phyo and Yoon are shopping at a mall in Yangon. Listen as Pyae Phyo asks for a different size and Yoon checks the weekend discount and exchange policy.",
+      "scenarioMm": "ပြည့်ဖြိုးနဲ့ ယွန်းတို့ ရန်ကုန်က ရှော့ပင်းမောလ်တစ်ခုမှာ ဈေးဝယ်နေကြပါတယ်။ ပြည့်ဖြိုးက ဆိုက်ပြောင်းတောင်းတာနဲ့ ယွန်းက လျှော့ဈေးနဲ့ ပြန်လဲခွင့်မေးတာကို သေချာနားထောင်ကြည့်ရအောင်။",
+      "goalEn": "Understand size requests, discount offers, and store return/exchange policies.",
+      "goalMm": "ဆိုက်တောင်းဆိုမှု၊ လျှော့ဈေးအစီအစဉ်နဲ့ ပစ္စည်းပြန်လဲခွင့်စည်းကမ်းတွေကို နားထောင်ပြီး နားလည်နိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "cotton", "mm": "ချည်သား", "phonetic": "ကော့တန်" },
+        { "word": "in stock", "mm": "လက်ကျန်ရှိသော", "phonetic": "အင် စတော့ခ်" },
+        { "word": "within 7 days", "mm": "၇ ရက်အတွင်း", "phonetic": "ဝစ်သ်အင် ဆဲဗင်း ဒေး(စ်)" }
+      ]
+    },
+    {
+      "id": "a2-u3-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Trying On & Discounts",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen for why Pyae Phyo needs another size, the discount percentage, and the exchange window.",
+      "contextHintMm": "ပြည့်ဖြိုး ဘာလို့ဆိုက်ပြောင်းချင်တာလဲ၊ လျှော့ဈေးဘယ်နှရာခိုင်နှုန်းလဲနဲ့ ဘယ်နှရက်အတွင်း ပြန်လဲလို့ရလဲ အဓိကနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Salesperson",
+          "gender": "female",
+          "en": "Hello! How did that blue cotton shirt fit? Is the size okay?",
+          "mm": "မင်္ဂလာပါရှင့်! အပြာရောင်ချည်သားရှပ်အင်္ကျီ စမ်းဝတ်ကြည့်တာ အဆင်ပြေရဲ့လား? ဆိုက်တော်ရဲ့လားရှင့်?"
+        },
+        {
+          "speaker": "Pyae Phyo",
+          "gender": "male",
+          "en": "I love the color, but the small is too tight on my shoulders. Do you have a medium in stock?",
+          "mm": "အရောင်ကိုတော့ အရမ်းကြိုက်တယ်၊ ဒါပေမဲ့ S ဆိုက်က ပခုံးနားမှာ ကျပ်လွန်းနေတယ်။ M ဆိုက် လက်ကျန်ရှိမလားခင်ဗျ?"
+        },
+        {
+          "speaker": "Salesperson",
+          "gender": "female",
+          "en": "Let me check—yes, we have one medium left! Here you go.",
+          "mm": "ကြည့်ပေးမယ်နော် — ဟုတ်ကဲ့၊ M ဆိုက် တစ်ထည်ကျန်ပါသေးတယ်! ဒီမှာပါရှင့်။"
+        },
+        {
+          "speaker": "Yoon",
+          "gender": "female",
+          "en": "Excuse me, is this shirt on sale? I saw a discount sign near the door.",
+          "mm": "တစ်ဆိတ်လောက်ရှင့်၊ ဒီရှပ်အင်္ကျီက လျှော့ဈေးထဲပါလား? တံခါးနားမှာ လျှော့ဈေးဆိုင်းဘုတ်တွေ့လိုက်လို့ပါ။"
+        },
+        {
+          "speaker": "Salesperson",
+          "gender": "female",
+          "en": "Yes! All cotton shirts have a twenty percent discount this weekend.",
+          "mm": "ဟုတ်ကဲ့ပါ! ဒီပိတ်ရက်မှာ ချည်သားရှပ်အင်္ကျီအားလုံး ၂၀ ရာခိုင်နှုန်း လျှော့ဈေးရှိပါတယ်။"
+        },
+        {
+          "speaker": "Salesperson",
+          "gender": "female",
+          "en": "Just remember to keep your receipt—you can exchange any unworn item within seven days.",
+          "mm": "ပြေစာလေးတော့ သိမ်းထားပေးနော် — မဝတ်ရသေးတဲ့ပစ္စည်းဆိုရင် ၇ ရက်အတွင်း ပြန်လဲလို့ရပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "စာသားကြည့်ပြီး ပြန်နားထောင်ခြင်း",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Tap any line to replay. Notice phrases like 'too tight', 'in stock', 'on sale', and 'within seven days'.",
+      "contextHintMm": "ကြိုက်တဲ့စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်ပါ။ 'too tight'၊ 'in stock'၊ 'on sale' နဲ့ 'within seven days' တို့ကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Salesperson",
+          "gender": "female",
+          "en": "Hello! How did that blue cotton shirt fit? Is the size okay?",
+          "mm": "မင်္ဂလာပါရှင့်! အပြာရောင်ချည်သားရှပ်အင်္ကျီ စမ်းဝတ်ကြည့်တာ အဆင်ပြေရဲ့လား? ဆိုက်တော်ရဲ့လားရှင့်?"
+        },
+        {
+          "speaker": "Pyae Phyo",
+          "gender": "male",
+          "en": "I love the color, but the small is too tight on my shoulders. Do you have a medium in stock?",
+          "mm": "အရောင်ကိုတော့ အရမ်းကြိုက်တယ်၊ ဒါပေမဲ့ S ဆိုက်က ပခုံးနားမှာ ကျပ်လွန်းနေတယ်။ M ဆိုက် လက်ကျန်ရှိမလားခင်ဗျ?"
+        },
+        {
+          "speaker": "Salesperson",
+          "gender": "female",
+          "en": "Let me check—yes, we have one medium left! Here you go.",
+          "mm": "ကြည့်ပေးမယ်နော် — ဟုတ်ကဲ့၊ M ဆိုက် တစ်ထည်ကျန်ပါသေးတယ်! ဒီမှာပါရှင့်။"
+        },
+        {
+          "speaker": "Yoon",
+          "gender": "female",
+          "en": "Excuse me, is this shirt on sale? I saw a discount sign near the door.",
+          "mm": "တစ်ဆိတ်လောက်ရှင့်၊ ဒီရှပ်အင်္ကျီက လျှော့ဈေးထဲပါလား? တံခါးနားမှာ လျှော့ဈေးဆိုင်းဘုတ်တွေ့လိုက်လို့ပါ။"
+        },
+        {
+          "speaker": "Salesperson",
+          "gender": "female",
+          "en": "Yes! All cotton shirts have a twenty percent discount this weekend.",
+          "mm": "ဟုတ်ကဲ့ပါ! ဒီပိတ်ရက်မှာ ချည်သားရှပ်အင်္ကျီအားလုံး ၂၀ ရာခိုင်နှုန်း လျှော့ဈေးရှိပါတယ်။"
+        },
+        {
+          "speaker": "Salesperson",
+          "gender": "female",
+          "en": "Just remember to keep your receipt—you can exchange any unworn item within seven days.",
+          "mm": "ပြေစာလေးတော့ သိမ်းထားပေးနော် — မဝတ်ရသေးတဲ့ပစ္စည်းဆိုရင် ၇ ရက်အတွင်း ပြန်လဲလို့ရပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Stress in Shopping Words",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် ဈေးဝယ်ဝေါဟာရ အသံဖိအား",
+      "focusSound": "DIS-count / ex-CHANGE / RE-fund",
+      "tipEn": "Getting syllable stress right makes you instantly clear at any shop counter: stress the FIRST syllable in 'DIS-count' and 'RE-fund' (noun), and the SECOND syllable in 'ex-CHANGE'.",
+      "tipMm": "ဈေးဝယ်ကောင်တာတွေမှာ အသံဖိအားမှန်မှန်ပြောနိုင်ရင် တစ်ဖက်လူ ချက်ချင်းနားလည်ပါတယ် — 'DIS-count' နဲ့ 'RE-fund' (နာမ်) မှာ ပထမအသံကိုဖိပြီး 'ex-CHANGE' မှာတော့ ဒုတိယအသံကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "text": "DIS-count",
+          "mmPhonetic": "ဒစ်စ်-ကောင့်",
+          "noteMm": "ပထမအသံ 'ဒစ်စ်' ကို ဖိထွက်ပါ"
+        },
+        {
+          "text": "ex-CHANGE",
+          "mmPhonetic": "အစ်ခ်စ်-ချိန်းဂျ်",
+          "noteMm": "ဒုတိယအသံ 'ချိန်းဂျ်' ကို ဖိထွက်ပါ"
+        },
+        {
+          "text": "RE-fund",
+          "mmPhonetic": "ရီး-ဖန့်ဒ်",
+          "noteMm": "နာမ် (a refund) အနေနဲ့ ပထမအသံ 'ရီး' ကို ဖိထွက်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Why does Pyae Phyo ask for a medium shirt?",
+      "promptMm": "ပြည့်ဖြိုးက ဘာကြောင့် M ဆိုက်တောင်းတာလဲ?",
+      "audioText": "I love the color, but the small is too tight on my shoulders. Do you have a medium in stock?",
+      "options": [
+        { "id": "a", "textEn": "The small is too tight on his shoulders.", "textMm": "S ဆိုက်က ပခုံးနားမှာ ကျပ်လွန်းနေလို့ပါ။" },
+        { "id": "b", "textEn": "He does not like the blue color.", "textMm": "အပြာရောင်ကို မကြိုက်လို့ပါ။" },
+        { "id": "c", "textEn": "The shirt is too big.", "textMm": "အင်္ကျီက ကြီးလွန်းနေလို့ပါ။" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! He loves the color, but the small is too tight on his shoulders.",
+      "feedbackMm": "မှန်ပါတယ်! အရောင်ကိုကြိုက်ပေမဲ့ S ဆိုက်က ပခုံးနားမှာ ကျပ်လွန်းနေတာပါ။"
+    },
+    {
+      "id": "a2-u3-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to the salesperson and decide if the statement is True or False.",
+      "promptMm": "အရောင်းဝန်ထမ်းပြောတာကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Just remember to keep your receipt—you can exchange any unworn item within seven days.",
+      "statementEn": "Customers can exchange unworn items within 30 days.",
+      "statementMm": "မဝတ်ရသေးတဲ့ပစ္စည်းတွေကို ရက် ၃၀ အတွင်း ပြန်လဲလို့ရတယ်။",
+      "excerptEn": "Just remember to keep your receipt—you can exchange any unworn item within seven days.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—customers can exchange unworn items within 7 days, not 30 days.",
+      "feedbackMm": "မှန်ပါတယ်! ရက် ၃၀ မဟုတ်ဘဲ ၇ ရက်အတွင်း (within seven days) ပြန်လဲလို့ရတာပါ။"
+    },
+    {
+      "id": "a2-u3-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃)",
+      "mode": "wordbank",
+      "promptEn": "Listen and fill in the missing word about the weekend offer.",
+      "promptMm": "ပိတ်ရက်လျှော့ဈေးအကြောင်း နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "Yes! All cotton shirts have a twenty percent discount this weekend.",
+      "sentenceParts": ["All cotton shirts have a twenty percent ", " this weekend."],
+      "correctAnswers": ["discount"],
+      "wordBank": ["discount", "refund", "delivery"],
+      "hintMm": "၂၀ ရာခိုင်နှုန်း... (လျှော့ဈေး)",
+      "feedbackEn": "Correct! All cotton shirts have a twenty percent discount this weekend.",
+      "feedbackMm": "မှန်ပါတယ်! ချည်သားရှပ်အင်္ကျီအားလုံး ၂၀ ရာခိုင်နှုန်း လျှော့ဈေး (discount) ရှိပါတယ်။",
+      "srsSeed": {
+        "term": "twenty percent discount",
+        "meaningMm": "၂၀ ရာခိုင်နှုန်း လျှော့ဈေး",
+        "exampleEn": "All cotton shirts have a twenty percent discount."
+      }
+    },
+    {
+      "id": "a2-u3-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "Do you have a medium in stock?", "mm": "M ဆိုက် လက်ကျန်ရှိမလား?" },
+        { "en": "Is this shirt on sale?", "mm": "ဒီရှပ်အင်္ကျီ လျှော့ဈေးထဲပါလား?" },
+        { "en": "twenty percent discount", "mm": "၂၀ ရာခိုင်နှုန်း လျှော့ဈေး" },
+        { "en": "exchange within seven days with a receipt", "mm": "ပြေစာနဲ့ ၇ ရက်အတွင်း ပြန်လဲနိုင်သည်" }
+      ],
+      "closingNoteEn": "Great listening! Next, practice shopping conversations and polite exchanges aloud.",
+      "closingNoteMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ဈေးဝယ်စကားပြောနဲ့ ပစ္စည်းပြန်လဲပုံကို ကိုယ်တိုင်ပြောကြည့်ကြမယ်။"
+    }
+  ]
+}

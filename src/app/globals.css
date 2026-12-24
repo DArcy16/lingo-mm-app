@@ -1,0 +1,200 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  /* Lingo MM Core Brand Palette */
+  --brand-primary: #006d77;
+  --brand-accent: #00b4d8;
+  --brand-highlight: #00e5a3;
+  --brand-slate: #1a2e35;
+  --brand-cream: #f9f8f5;
+  --brand-gradient: linear-gradient(135deg, #006d77 0%, #00b4d8 62%, #00e5a3 100%);
+
+  /* Light mode surfaces & ink */
+  --surface: #f9f8f5;
+  --surface-elevated: rgba(255, 255, 255, 0.78);
+  --surface-muted: rgba(236, 244, 245, 0.78);
+  --border-subtle: rgba(26, 46, 53, 0.1);
+  --foreground: #1a2e35;
+  --foreground-muted: #466068;
+
+  /* Mesh gradient accents (Light - Lingo MM Teal / Turquoise / Mint) */
+  --mesh-1: rgba(0, 180, 216, 0.17);
+  --mesh-2: rgba(0, 229, 163, 0.15);
+  --mesh-3: rgba(0, 109, 119, 0.12);
+  --mesh-4: rgba(245, 158, 11, 0.1);
+
+  /* 6 Skill Accent Themes (Light) */
+  --skill-foundation: #d97706;
+  --skill-foundation-soft: rgba(245, 158, 11, 0.14);
+  --skill-foundation-border: rgba(245, 158, 11, 0.32);
+
+  --skill-listening: #0088b8;
+  --skill-listening-soft: rgba(0, 180, 216, 0.14);
+  --skill-listening-border: rgba(0, 180, 216, 0.32);
+
+  --skill-speaking: #ea580c;
+  --skill-speaking-soft: rgba(249, 115, 22, 0.14);
+  --skill-speaking-border: rgba(249, 115, 22, 0.3);
+
+  --skill-reading: #006d77;
+  --skill-reading-soft: rgba(0, 229, 163, 0.16);
+  --skill-reading-border: rgba(0, 109, 119, 0.3);
+
+  --skill-writing: #7c3aed;
+  --skill-writing-soft: rgba(139, 92, 246, 0.14);
+  --skill-writing-border: rgba(139, 92, 246, 0.3);
+
+  --skill-boss-quiz: #006d77;
+  --skill-boss-quiz-soft: rgba(0, 180, 216, 0.14);
+  --skill-boss-quiz-border: rgba(0, 180, 216, 0.34);
+  --skill-boss-quiz-gradient: linear-gradient(135deg, #006d77 0%, #00b4d8 60%, #00e5a3 100%);
+}
+
+.dark {
+  color-scheme: dark;
+  /* Lingo MM Core Brand Palette (Dark adjustments) */
+  --brand-primary: #0096a6;
+  --brand-accent: #00b4d8;
+  --brand-highlight: #00e5a3;
+  --brand-slate: #1a2e35;
+  --brand-cream: #f9f8f5;
+  --brand-gradient: linear-gradient(135deg, #006d77 0%, #00b4d8 58%, #00e5a3 100%);
+
+  /* Dark mode surfaces & ink */
+  --surface: #0b161a;
+  --surface-elevated: rgba(20, 38, 45, 0.74);
+  --surface-muted: rgba(26, 46, 53, 0.64);
+  --border-subtle: rgba(148, 210, 220, 0.15);
+  --foreground: #f4f7f7;
+  --foreground-muted: #98b4bc;
+
+  /* Mesh gradient accents (Dark) */
+  --mesh-1: rgba(0, 180, 216, 0.16);
+  --mesh-2: rgba(0, 229, 163, 0.12);
+  --mesh-3: rgba(0, 109, 119, 0.2);
+  --mesh-4: rgba(245, 158, 11, 0.08);
+
+  /* 6 Skill Accent Themes (Dark) */
+  --skill-foundation: #fbbf24;
+  --skill-foundation-soft: rgba(251, 191, 36, 0.14);
+  --skill-foundation-border: rgba(251, 191, 36, 0.3);
+
+  --skill-listening: #38d6f5;
+  --skill-listening-soft: rgba(0, 180, 216, 0.16);
+  --skill-listening-border: rgba(0, 180, 216, 0.32);
+
+  --skill-speaking: #fb923c;
+  --skill-speaking-soft: rgba(251, 146, 60, 0.14);
+  --skill-speaking-border: rgba(251, 146, 60, 0.3);
+
+  --skill-reading: #00e5a3;
+  --skill-reading-soft: rgba(0, 229, 163, 0.15);
+  --skill-reading-border: rgba(0, 229, 163, 0.32);
+
+  --skill-writing: #a78bfa;
+  --skill-writing-soft: rgba(167, 139, 250, 0.14);
+  --skill-writing-border: rgba(167, 139, 250, 0.3);
+
+  --skill-boss-quiz: #00e5a3;
+  --skill-boss-quiz-soft: rgba(0, 180, 216, 0.16);
+  --skill-boss-quiz-border: rgba(0, 229, 163, 0.32);
+  --skill-boss-quiz-gradient: linear-gradient(135deg, #007f8c 0%, #00b4d8 55%, #00e5a3 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface);
+  color: var(--foreground);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow-x: hidden;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Soft animated mesh background layer */
+.mesh-canvas {
+  background-image:
+    radial-gradient(at 8% 12%, var(--mesh-1) 0px, transparent 48%),
+    radial-gradient(at 92% 10%, var(--mesh-2) 0px, transparent 46%),
+    radial-gradient(at 80% 82%, var(--mesh-3) 0px, transparent 50%),
+    radial-gradient(at 14% 88%, var(--mesh-4) 0px, transparent 48%);
+  background-attachment: fixed;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -16px, 0) scale(1.04);
+  }
+}
+
+.mesh-orb {
+  animation: floatSlow 18s ease-in-out infinite;
+}
+
+.mesh-orb-delayed {
+  animation: floatSlow 22s ease-in-out infinite reverse;
+}
+
+/* Glassmorphism surfaces & Lingo MM brand utilities */
+@layer components {
+  .glass-nav {
+    background-color: var(--surface-elevated);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .glass-card {
+    background-color: var(--surface-elevated);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 8px 32px -12px rgba(26, 46, 53, 0.1);
+  }
+
+  .dark .glass-card {
+    box-shadow: 0 12px 36px -14px rgba(0, 0, 0, 0.55);
+  }
+
+  .glass-pill {
+    background-color: var(--surface-muted);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .text-mm {
+    font-family: var(--font-noto-myanmar), var(--font-plus-jakarta), sans-serif;
+    line-height: 1.75;
+  }
+
+  .brand-gradient-bg {
+    background: var(--brand-gradient);
+  }
+
+  .brand-gradient-text {
+    background: var(--brand-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .boss-gradient-text {
+    background: var(--skill-boss-quiz-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .boss-gradient-bg {
+    background: var(--skill-boss-quiz-gradient);
+  }
+}

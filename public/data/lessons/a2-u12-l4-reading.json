@@ -1,0 +1,150 @@
+{
+  "lessonId": "a2-u12-l4",
+  "unitId": "a2-u12",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Past Habits, Childhood & Life Changes: Reading Comprehension",
+  "titleMm": "ငယ်ဘဝအလေ့အထများနှင့် ဘဝအပြောင်းအလဲများ — အဖတ်စွမ်းရည် လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u12-l5",
+  "slides": [
+    {
+      "id": "a2-u12-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading: Fifteen Years of Change",
+      "titleMm": "အဖတ်စွမ်းရည် — ၁၅ နှစ်တာ အပြောင်းအလဲ",
+      "scenarioEn": "Read a personal blog post by Wai Yan about returning to his hometown of Mandalay and noticing how much has changed since his childhood. Tap any highlighted word for its meaning.",
+      "scenarioMm": "ဝေယံရေးထားတဲ့ သူ့ဇာတိမြို့ မန္တလေးကို ပြန်ရောက်တဲ့အခါ ငယ်ဘဝနဲ့ယှဉ်ပြီး ဘယ်လောက်ပြောင်းလဲသွားသလဲဆိုတဲ့ ဘလော့ဂ်ဆောင်းပါးကို ဖတ်ပါ။ အရောင်ခြယ်ထားတဲ့ စကားလုံးတွေကို နှိပ်ကြည့်နိုင်ပါတယ်။",
+      "goalEn": "Understand past-vs-present descriptions and feelings in a short personal article.",
+      "goalMm": "ကိုယ်ရေးအတွေးအမြင် ဆောင်းပါးတိုထဲက အတိတ်-ပစ္စုပ္ပန် ဖော်ပြချက်များနှင့် ခံစားချက်များကို နားလည်မည်။"
+    },
+    {
+      "id": "a2-u12-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "How My Hometown Has Changed",
+      "titleMm": "ကျွန်တော့်ဇာတိမြို့ ဘယ်လိုပြောင်းလဲသွားသလဲ",
+      "format": "article",
+      "senderOrAuthor": "By Wai Yan • Myanmar Life Blog",
+      "paragraphs": [
+        {
+          "en": "Last month, I visited my parents in Mandalay after living abroad for five years. Walking around my old neighborhood felt like stepping into a brand-new city.",
+          "mm": "ပြီးခဲ့တဲ့လက နိုင်ငံခြားမှာ ငါးနှစ်နေပြီး မန္တလေးက မိဘတွေဆီ ပြန်လည်ခဲ့တယ်။ ငယ်ငယ်ကနေခဲ့တဲ့ ရပ်ကွက်ထဲ လမ်းလျှောက်ကြည့်တော့ မြို့အသစ်တစ်မြို့ထဲ ရောက်သွားသလိုပဲ ခံစားရတယ်။"
+        },
+        {
+          "en": "Fifteen years ago, the mornings used to be slow and peaceful. Almost everyone rode a bicycle to school or work, and there didn't use to be heavy traffic on our street. My friends and I used to sit near the moat every evening to enjoy the cool breeze.",
+          "mm": "လွန်ခဲ့တဲ့ ၁၅ နှစ်တုန်းက မနက်ခင်းတွေဟာ အေးအေးဆေးဆေးနဲ့ ငြိမ်းချမ်းခဲ့တယ်။ လူတိုင်းလိုလို ကျောင်းသွားအလုပ်သွား စက်ဘီးစီးကြပြီး ကျွန်တော်တို့လမ်းမှာ ကားကျပ်တာမျိုး မရှိခဲ့ဘူး။ ညနေတိုင်း သူငယ်ချင်းတွေနဲ့ ကျုံးဘေးမှာထိုင်ပြီး လေညင်းခံလေ့ရှိခဲ့ကြတယ်။"
+        },
+        {
+          "en": "Today, the city is much more modern and crowded. Tall apartment buildings, bright cafes, and shopping centers have replaced many old wooden houses. People don't ride bicycles as much anymore—most commuters use motorbikes or cars.",
+          "mm": "ဒီနေ့ခေတ်မှာတော့ မြို့က အများကြီး ပိုခေတ်မီပြီး လူစည်ကားလာပြီ။ အထပ်မြင့်တိုက်ခန်းတွေ၊ လှပတဲ့ကော်ဖီဆိုင်တွေနဲ့ ဈေးဝယ်စင်တာတွေက အရင်က သစ်သားအိမ်ဟောင်းတွေနေရာမှာ အစားထိုးလာကြတယ်။ လူတွေ စက်ဘီးသိပ်မစီးကြတော့ဘဲ အများစုက ဆိုင်ကယ်နဲ့ ကားတွေပဲ သုံးကြတော့တယ်။"
+        },
+        {
+          "en": "Sometimes I miss the quiet afternoons of my childhood, when neighbors used to chat on their front porches. Still, I'm happy to see new opportunities and lively energy in the city I love.",
+          "mm": "တစ်ခါတလေ အိမ်နီးချင်းတွေ အိမ်ရှေ့ကွပ်ပျစ်မှာ စကားထိုင်ပြောလေ့ရှိခဲ့တဲ့ ငယ်ဘဝရဲ့ တိတ်ဆိတ်တဲ့ မွန်းလွဲခင်းလေးတွေကို လွမ်းမိတယ်။ ဒါပေမဲ့ ကျွန်တော်ချစ်တဲ့မြို့မှာ အခွင့်အလမ်းအသစ်တွေနဲ့ တက်ကြွတဲ့အငွေ့အသက်တွေ မြင်ရလို့ ဝမ်းသာမိပါတယ်။"
+        }
+      ],
+      "glossary": [
+        { "word": "peaceful", "partOfSpeech": "adjective", "mm": "ငြိမ်းချမ်းသော / အေးချမ်းသော", "phonetic": "/ˈpiːs.fəl/" },
+        { "word": "bicycle", "partOfSpeech": "noun", "mm": "စက်ဘီး", "phonetic": "/ˈbaɪ.sɪ.kəl/" },
+        { "word": "traffic", "partOfSpeech": "noun", "mm": "ယာဉ်ကြော / ကားအသွားအလာ", "phonetic": "/ˈtræf.ɪk/" },
+        { "word": "modern", "partOfSpeech": "adjective", "mm": "ခေတ်မီသော", "phonetic": "/ˈmɒd.ən/" },
+        { "word": "crowded", "partOfSpeech": "adjective", "mm": "လူစည်ကားသော / ကျပ်ညပ်သော", "phonetic": "/ˈkraʊ.dɪd/" },
+        { "word": "miss", "partOfSpeech": "verb", "mm": "လွမ်းဆွတ်သတိရသည်", "phonetic": "/mɪs/" }
+      ]
+    },
+    {
+      "id": "a2-u12-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Past Transport",
+      "titleMm": "အဖတ်စွမ်းရည် စစ်ဆေးချက် (၁)",
+      "promptEn": "How did almost everyone go to school or work fifteen years ago?",
+      "promptMm": "လွန်ခဲ့တဲ့ ၁၅ နှစ်က လူတိုင်းလိုလို ကျောင်းနဲ့အလုပ်ကို ဘာစီးသွားကြသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "By car" },
+        { "id": "b", "textEn": "By bicycle" },
+        { "id": "c", "textEn": "By train" },
+        { "id": "d", "textEn": "By taxi" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Fifteen years ago, almost everyone rode a bicycle to school or work.",
+      "feedbackMm": "မှန်ပါတယ်။ လွန်ခဲ့တဲ့ ၁၅ နှစ်တုန်းက လူတိုင်းလိုလို စက်ဘီးစီးသွားကြတာပါ။"
+    },
+    {
+      "id": "a2-u12-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Wai Yan's Feeling",
+      "titleMm": "အဖတ်စွမ်းရည် စစ်ဆေးချက် (၂)",
+      "promptEn": "Read the last paragraph and decide if the statement is True or False.",
+      "promptMm": "နောက်ဆုံးစာပိုဒ်ကို ဖတ်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "excerptEn": "Sometimes I miss the quiet afternoons of my childhood... Still, I'm happy to see new opportunities and lively energy in the city I love.",
+      "statementEn": "Wai Yan hates all the new changes in Mandalay.",
+      "statementMm": "ဝေယံက မန္တလေးမြို့ရဲ့ အပြောင်းအလဲအသစ်အားလုံးကို မုန်းတီးသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Although he misses the quiet afternoons, he is happy to see new opportunities and lively energy.",
+      "feedbackMm": "မှားပါတယ်။ ငယ်ဘဝရဲ့ တိတ်ဆိတ်တဲ့မွန်းလွဲခင်းတွေကို လွမ်းပေမဲ့ အခွင့်အလမ်းအသစ်တွေနဲ့ တက်ကြွမှုတွေ မြင်ရလို့ ဝမ်းသာတယ်လို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Evening Habit",
+      "titleMm": "အဖတ်စွမ်းရည် စစ်ဆေးချက် (၃)",
+      "promptEn": "What did Wai Yan and his friends use to do every evening?",
+      "promptMm": "ဝေယံနဲ့ သူငယ်ချင်းတွေ ညနေတိုင်း ဘာလုပ်လေ့ရှိခဲ့ကြသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Go to bright shopping centers" },
+        { "id": "b", "textEn": "Sit near the moat to enjoy the cool breeze" },
+        { "id": "c", "textEn": "Drink coffee in tall apartment buildings" },
+        { "id": "d", "textEn": "Drive motorbikes around the city" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! They used to sit near the moat every evening to enjoy the cool breeze.",
+      "feedbackMm": "မှန်ပါတယ်။ ညနေတိုင်း ကျုံးဘေးမှာထိုင်ပြီး လေညင်းခံလေ့ရှိခဲ့ကြတာပါ။"
+    },
+    {
+      "id": "a2-u12-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4: Vocabulary in Context",
+      "titleMm": "အဖတ်စွမ်းရည် စစ်ဆေးချက် (၄)",
+      "promptEn": "Complete the summary using vocabulary from the article.",
+      "promptMm": "ဆောင်းပါးထဲက ဝေါဟာရတွေကို သုံးပြီး အကျဉ်းချုပ်ဝါကျကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Mandalay used to be very ",
+        ", but today it is much more ",
+        " and crowded."
+      ],
+      "correctAnswers": ["peaceful", "modern"],
+      "wordBank": ["peaceful", "modern", "bicycle", "miss"],
+      "hintMm": "အရင်က 'ငြိမ်းချမ်းအေးချမ်းသော' (peaceful) နဲ့ အခု 'ခေတ်မီသော' (modern) ကို ရွေးပါ။",
+      "feedbackEn": "Great reading! 'peaceful' vs. 'modern and crowded' captures the whole contrast of the article.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'peaceful' နဲ့ 'modern and crowded' က ဆောင်းပါးရဲ့ အဓိကနှိုင်းယှဉ်ချက်ကို အတိအကျဖော်ပြပါတယ်။",
+      "srsSeed": {
+        "term": "peaceful",
+        "meaningMm": "ငြိမ်းချမ်းသော / အေးချမ်းသော",
+        "exampleEn": "The mornings used to be slow and peaceful."
+      }
+    },
+    {
+      "id": "a2-u12-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "အဖတ်စွမ်းရည် အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "The mornings used to be slow and peaceful.",
+          "mm": "မနက်ခင်းတွေဟာ အရင်က အေးအေးဆေးဆေးနဲ့ ငြိမ်းချမ်းခဲ့တယ်။"
+        },
+        {
+          "en": "People don't ride bicycles as much anymore.",
+          "mm": "လူတွေ အခု စက်ဘီးသိပ်မစီးကြတော့ဘူး။"
+        },
+        {
+          "en": "Sometimes I miss the quiet afternoons of my childhood.",
+          "mm": "တစ်ခါတလေ ငယ်ဘဝရဲ့ တိတ်ဆိတ်တဲ့ မွန်းလွဲခင်းလေးတွေကို လွမ်းမိတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, write your own short 'Then & Now' paragraph about how your life has changed!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ကိုယ့်ဘဝ ဘယ်လိုပြောင်းလဲသွားသလဲဆိုတဲ့ 'အရင်ကနဲ့ အခု' စာပိုဒ်တိုလေး ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

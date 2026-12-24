@@ -1,0 +1,196 @@
+{
+  "lessonId": "a2-u7-l1",
+  "unitId": "a2-u7",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Making Plans & Arrangements: Foundation & Core Vocab",
+  "titleMm": "အစီအစဉ်ဆွဲခြင်းနှင့် ချိန်းဆိုမှုများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u7-l2",
+  "slides": [
+    {
+      "id": "a2-u7-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to A2 Unit 7",
+      "titleMm": "A2 အခန်း ၇ မှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "In Burmese, one ending ('...မယ်') covers almost every future idea. In English, choosing between 'going to', 'will', and '-ing' shows whether a plan is already set or decided right now.",
+      "scenarioMm": "မြန်မာလို '...မယ်' တစ်လုံးတည်းနဲ့ အနာဂတ်အားလုံးကို ပြောလို့ရပေမယ့် အင်္ဂလိပ်မှာတော့ ကြိုစီစဉ်ထားတာလား၊ ချက်ချင်းဆုံးဖြတ်တာလားပေါ်မူတည်ပြီး 'going to'၊ 'will' နဲ့ '-ing' ကို ခွဲသုံးပါတယ်။",
+      "goalEn": "Learn 6 planning words and master 'be going to', 'will / won't', and Present Continuous for future arrangements.",
+      "goalMm": "အစီအစဉ်ဆွဲခြင်းသုံး ဝေါဟာရ ၆ လုံးနဲ့ အနာဂတ်သဒ္ဒါ ၃ မျိုး ('going to', 'will', '-ing') ကို မှန်ကန်စွာ ခွဲသုံးတတ်အောင် လေ့လာပါမယ်။",
+      "previewWords": [
+        { "word": "arrange", "mm": "စီစဉ်သည်", "phonetic": "/əˈreɪndʒ/" },
+        { "word": "confirm", "mm": "အတည်ပြုသည်", "phonetic": "/kənˈfɜːrm/" },
+        { "word": "available", "mm": "အားလပ်သော / ရနိုင်သော", "phonetic": "/əˈveɪ.lə.bəl/" },
+        { "word": "postpone", "mm": "ရွှေ့ဆိုင်းသည်", "phonetic": "/poʊstˈpoʊn/" }
+      ]
+    },
+    {
+      "id": "a2-u7-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Planning & Arrangement Vocabulary",
+      "titleMm": "အစီအစဉ်ဆွဲခြင်းနှင့် ချိန်းဆိုမှု ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "arrange",
+          "partOfSpeech": "verb",
+          "phonetic": "/əˈreɪndʒ/",
+          "mm": "စီစဉ်သည် / ချိန်းဆိုသည်",
+          "exampleEn": "Let's arrange a study session for Saturday afternoon.",
+          "exampleMm": "စနေနေ့နေ့လယ်အတွက် စာအတူလေ့လာဖို့ စီစဉ်ကြရအောင်။"
+        },
+        {
+          "id": "v2",
+          "word": "confirm",
+          "partOfSpeech": "verb",
+          "phonetic": "/kənˈfɜːrm/",
+          "mm": "အတည်ပြုသည်",
+          "exampleEn": "I'll text you tonight to confirm the exact time.",
+          "exampleMm": "အချိန်အတိအကျကို အတည်ပြုဖို့ ဒီည မက်ဆေ့ချ်ပို့လိုက်မယ်နော်။"
+        },
+        {
+          "id": "v3",
+          "word": "available",
+          "partOfSpeech": "adjective",
+          "phonetic": "/əˈveɪ.lə.bəl/",
+          "mm": "အားလပ်သော / အချိန်ရသော",
+          "exampleEn": "Are you available after 5 PM on Friday?",
+          "exampleMm": "သောကြာနေ့ ညနေ ၅ နာရီနောက်ပိုင်း အားလား။"
+        },
+        {
+          "id": "v4",
+          "word": "postpone",
+          "partOfSpeech": "verb",
+          "phonetic": "/poʊstˈpoʊn/",
+          "mm": "ရက်ရွှေ့ဆိုင်းသည်",
+          "exampleEn": "If it rains heavily, we'll postpone the picnic to Sunday.",
+          "exampleMm": "မိုးအရမ်းရွာရင် ပျော်ပွဲစားကို တနင်္ဂနွေနေ့ကို ရွှေ့လိုက်ကြမယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "venue",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈven.juː/",
+          "mm": "ပွဲကျင်းပမည့်နေရာ / တွေ့ဆုံမည့်နေရာ",
+          "exampleEn": "We booked a quiet cafe as our meeting venue.",
+          "exampleMm": "တွေ့ဆုံမယ့်နေရာအဖြစ် တိတ်ဆိတ်တဲ့ ကော်ဖီဆိုင်တစ်ဆိုင် ဘွတ်ကင်လုပ်ထားပါတယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "promise",
+          "partOfSpeech": "verb / noun",
+          "phonetic": "/ˈprɑː.mɪs/",
+          "mm": "ကတိပေးသည် / ကတိ",
+          "exampleEn": "I promise I won't be late this time!",
+          "exampleMm": "ဒီတစ်ခါ နောက်မကျစေရဘူးလို့ ကတိပေးပါတယ်!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u7-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "3 Ways to Talk About the Future",
+      "titleMm": "အနာဂတ်အကြောင်း ပြောနည်း ၃ မျိုး",
+      "ruleTitleEn": "be going to (plans)  |  will / won't (instant offers & promises)  |  am/is/are + -ing (fixed arrangements)",
+      "ruleTitleMm": "be going to (ကြိုစီစဉ်ချက်) | will / won't (ချက်ချင်းဆုံးဖြတ်/ကတိ) | -ing (အချိန်နေရာအတိအကျ ချိန်းပြီးသား)",
+      "explanationEn": "Use 'be going to + verb' for plans you already decided earlier. Use 'will / won't + verb' for quick decisions, offers, and promises made right now. Use 'am/is/are + verb-ing' when the time and place are already fixed with other people.",
+      "explanationMm": "အရင်ကတည်းက စိတ်ကူးစီစဉ်ထားတဲ့အစီအစဉ်အတွက် 'be going to + V1'၊ စကားပြောနေရင်း ချက်ချင်းဆုံးဖြတ်/ကူညီမယ်/ကတိပေးတဲ့အခါ 'will / won't + V1'၊ တခြားသူတွေနဲ့ အချိန်နေရာအတိအကျ ချိန်းပြီးသားအတွက် 'am/is/are + V-ing' ကို သုံးပါ။",
+      "formula": "going to + V1 (plan)   |   will / won't + V1 (offer/promise)   |   am/is/are + V-ing (fixed meetup)",
+      "examples": [
+        {
+          "en": "I'm going to start a new design course next month.",
+          "mm": "နောက်လကျရင် ဒီဇိုင်းသင်တန်းအသစ် တက်ဖို့ စီစဉ်ထားတယ်။",
+          "highlight": "'m going to start"
+        },
+        {
+          "en": "Don't worry—I'll bring extra snacks for everyone!",
+          "mm": "စိတ်မပူနဲ့ — အားလုံးအတွက် မုန့်အပို ငါဝယ်လာပေးမယ်!",
+          "highlight": "'ll bring"
+        },
+        {
+          "en": "We're meeting at Shwe Cafe at 6:00 PM tonight.",
+          "mm": "ဒီည ၆ နာရီ ရွှေကော်ဖီဆိုင်မှာ ဆုံဖို့ ချိန်းထားပါတယ်။",
+          "highlight": "'re meeting"
+        },
+        {
+          "en": "I promise I won't forget your charger.",
+          "mm": "မင်းရဲ့ အားသွင်းကြိုးကို မမေ့စေရဘူးလို့ ကတိပေးတယ်။",
+          "highlight": "won't forget"
+        }
+      ]
+    },
+    {
+      "id": "a2-u7-l1-s4",
+      "type": "mcq",
+      "titleEn": "Quick Check: Instant Offer",
+      "titleMm": "အမြန်စစ်ဆေးချက် — ချက်ချင်းကူညီရန် ကမ်းလှမ်းခြင်း",
+      "promptEn": "Your friend says, 'Oh no, I forgot to book a table!' You decide right now to call the restaurant. What do you say?",
+      "promptMm": "သူငယ်ချင်းက 'ဟာ စားပွဲဘွတ်ကင်လုပ်ဖို့ မေ့သွားပြီ!' လို့ပြောတဲ့အခါ ချက်ချင်းဖုန်းဆက်ပေးမယ်လို့ ဘယ်လိုပြောမလဲ။",
+      "options": [
+        { "id": "a", "textEn": "No problem, I'll call them right now.", "textMm": "ကိစ္စမရှိဘူး၊ ငါအခုချက်ချင်း ဖုန်းဆက်လိုက်မယ်။" },
+        { "id": "b", "textEn": "No problem, I called them tomorrow.", "textMm": "သဒ္ဒါမှား (Past + tomorrow)" },
+        { "id": "c", "textEn": "No problem, I will calling them now.", "textMm": "သဒ္ဒါမှား (will + -ing)" },
+        { "id": "d", "textEn": "No problem, I going to call them.", "textMm": "သဒ္ဒါမှား ('am' ပျောက်နေ)" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Use 'I'll + base verb' for instant decisions and helpful offers made in the moment.",
+      "feedbackMm": "မှန်ပါတယ်! ချက်ချင်းဆုံးဖြတ်ပြီး ကူညီမယ်လို့ပြောရင် 'I'll + ကြိယာမူရင်း' ကို သုံးပါတယ်။",
+      "srsSeed": {
+        "term": "I'll + base verb",
+        "meaningMm": "ချက်ချင်းလုပ်ပေးမယ် (ကမ်းလှမ်း/ဆုံးဖြတ်ချက်)",
+        "exampleEn": "No problem, I'll call them right now."
+      }
+    },
+    {
+      "id": "a2-u7-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Promise & Fixed Arrangement",
+      "titleMm": "ကတိပေးခြင်းနှင့် ချိန်းဆိုမှု",
+      "promptEn": "Fill in the blanks with the right future forms.",
+      "promptMm": "သင့်တော်တဲ့ အနာဂတ်ပုံစံတွေကို ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "We ",
+        " at 7:00 PM tonight, and I promise I ",
+        " be late!"
+      ],
+      "correctAnswers": ["are meeting", "won't"],
+      "wordBank": ["are meeting", "meet", "won't", "want"],
+      "hintMm": "အချိန်အတိအကျ ချိန်းထားပြီး (are meeting) + နောက်မကျစေရဘူး (won't)",
+      "feedbackEn": "Great! 'are meeting' shows a fixed arrangement, and 'won't' makes a clear promise.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! 'are meeting' က ချိန်းပြီးသားအစီအစဉ်ဖြစ်ပြီး 'won't' က ကတိပေးတာပါ။",
+      "srsSeed": {
+        "term": "won't",
+        "meaningMm": "မ...ဘူး (will not အတိုကောက်)",
+        "exampleEn": "I promise I won't be late!"
+      }
+    },
+    {
+      "id": "a2-u7-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a 'Going To' Plan",
+      "titleMm": "'Going To' အစီအစဉ်ဝါကျ စီပါ",
+      "promptEn": "Arrange the words to talk about a plan for next weekend.",
+      "promptMm": "နောက်အပတ်စနေတနင်္ဂနွေ အစီအစဉ်ဝါကျ မှန်ကန်အောင် စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ စနေနေ့မှာ ပျော်ပွဲစားထွက်ဖို့ စီစဉ်ထားတယ်။",
+      "scrambledWords": ["have", "to", "a", "are", "We", "going", "picnic", "Saturday.", "on"],
+      "correctOrder": ["We", "are", "going", "to", "have", "a", "picnic", "on", "Saturday."],
+      "feedbackEn": "Nice! Subject (We) + are going to + verb (have) + object + time.",
+      "feedbackMm": "တော်လိုက်တာ! We + are going to + have a picnic on Saturday."
+    },
+    {
+      "id": "a2-u7-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "I'm going to start a course next month.", "mm": "ကြိုစီစဉ်ထားတဲ့ အစီအစဉ် (be going to)" },
+        { "en": "I'll call them right now! / I won't be late.", "mm": "ချက်ချင်းဆုံးဖြတ်ချက် / ကတိ (will / won't)" },
+        { "en": "We're meeting at 6 PM tonight.", "mm": "အချိန်နေရာအတိအကျ ချိန်းပြီးသား (-ing)" },
+        { "en": "Are you available? / Let's confirm the venue.", "mm": "အားလား / တွေ့မယ့်နေရာ အတည်ပြုကြရအောင်" }
+      ],
+      "closingNoteEn": "Next in Lesson 2: Listen to three friends arranging a surprise birthday dinner!",
+      "closingNoteMm": "သင်ခန်းစာ ၂ မှာ သူငယ်ချင်း ၃ ယောက် မွေးနေ့ညစာစားပွဲ စီစဉ်နေတဲ့ စကားဝိုင်းကို နားထောင်ကြည့်ကြမယ်!"
+    }
+  ]
+}

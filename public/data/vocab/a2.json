@@ -1,0 +1,4402 @@
+[
+  {
+    "day": 51,
+    "level": "A2",
+    "themeEn": "Daily Routines & Plans",
+    "themeMm": "နေ့စဉ်လုပ်ငန်းဆောင်တာများနှင့် အစီအစဉ်များ",
+    "words": [
+      {
+        "id": "a2-d51-w1",
+        "word": "Schedule",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈskedʒ.uːl/",
+        "mmMeaning": "အချိန်ဇယား",
+        "exampleEn": "My work schedule is very busy this week.",
+        "exampleMm": "ဒီအပတ် ကျွန်တော့်အလုပ်အချိန်ဇယား အရမ်းကျပ်ပါတယ်။",
+        "usageTipMm": "အစီအစဉ်အတိုင်းဖြစ်သည်ကို 'on schedule' ဟု သုံးနိုင်ပါသည်။"
+      },
+      {
+        "id": "a2-d51-w2",
+        "word": "Commute",
+        "partOfSpeech": "verb",
+        "phonetic": "/kəˈmjuːt/",
+        "mmMeaning": "အလုပ်သွားအလုပ်ပြန် ခရီးသွားသည်",
+        "exampleEn": "She commutes to downtown Yangon by bus.",
+        "exampleMm": "သူမက ရန်ကုန်မြို့လယ်ကို ဘတ်စ်ကားနဲ့ အလုပ်သွားအလုပ်ပြန်လုပ်ပါတယ်။",
+        "usageTipMm": "အိမ်နှင့်အလုပ်ကြား နေ့စဉ်သွားလာခြင်းကိုသာ ဆိုလိုသည်။"
+      },
+      {
+        "id": "a2-d51-w3",
+        "word": "Appointment",
+        "partOfSpeech": "noun",
+        "phonetic": "/əˈpɔɪnt.mənt/",
+        "mmMeaning": "ချိန်းဆိုမှု",
+        "exampleEn": "I have a dental appointment at 3 p.m.",
+        "exampleMm": "ညနေ ၃ နာရီမှာ သွားဆရာဝန်နဲ့ ချိန်းထားပါတယ်။",
+        "usageTipMm": "ချိန်းဆိုသည်ကို 'make an appointment' ဟု တွဲသုံးပါသည်။"
+      },
+      {
+        "id": "a2-d51-w4",
+        "word": "Convenient",
+        "partOfSpeech": "adjective",
+        "phonetic": "/kənˈviː.ni.ənt/",
+        "mmMeaning": "အဆင်ပြေလွယ်ကူသော",
+        "exampleEn": "This grocery store is very convenient for us.",
+        "exampleMm": "ဒီကုန်စုံဆိုင်က ကျွန်တော်တို့အတွက် အရမ်းအဆင်ပြေပါတယ်။",
+        "usageTipMm": "ဒုတိယဝဏ္ဏ 'VEE' ကို အလေးထားရွတ်ပါ။"
+      },
+      {
+        "id": "a2-d51-w5",
+        "word": "Prepare",
+        "partOfSpeech": "verb",
+        "phonetic": "/prɪˈpeər/",
+        "mmMeaning": "ပြင်ဆင်သည်",
+        "exampleEn": "We need to prepare dinner before the guests arrive.",
+        "exampleMm": "ဧည့်သည်တွေမလာခင် ညစာပြင်ဆင်ဖို့ လိုပါတယ်။",
+        "usageTipMm": "စာမေးပွဲအတွက် ပြင်ဆင်သည်ကို 'prepare for an exam' ဟု သုံးပါ။"
+      },
+      {
+        "id": "a2-d51-w6",
+        "word": "Errand",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈer.ənd/",
+        "mmMeaning": "အပြင်ထွက်လုပ်ရသော ကိစ္စငယ်",
+        "exampleEn": "He went out to run a few quick errands.",
+        "exampleMm": "သူက အပြင်မှာ ကိစ္စလေးနည်းနည်းသွားလုပ်နေပါတယ်။",
+        "usageTipMm": "'run errands' ဟု ကြိယာ 'run' နှင့် တွဲသုံးလေ့ရှိသည်။"
+      },
+      {
+        "id": "a2-d51-w7",
+        "word": "Available",
+        "partOfSpeech": "adjective",
+        "phonetic": "/əˈveɪ.lə.bəl/",
+        "mmMeaning": "အားလပ်သော / ရရှိနိုင်သော",
+        "exampleEn": "Are you available for a short call tomorrow?",
+        "exampleMm": "မနက်ဖြန် ခဏဖုန်းပြောဖို့ အားပါသလား။",
+        "usageTipMm": "လူအားလပ်ခြင်းနှင့် ပစ္စည်းရရှိနိုင်ခြင်း နှစ်မျိုးလုံးတွင် သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d51-w8",
+        "word": "Cancel",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈkæn.səl/",
+        "mmMeaning": "ဖျက်သိမ်းသည်",
+        "exampleEn": "They had to cancel the picnic because of heavy rain.",
+        "exampleMm": "မိုးသည်းလို့ ပျော်ပွဲစားအစီအစဉ်ကို ဖျက်သိမ်းလိုက်ရတယ်။",
+        "usageTipMm": "ရက်ရွှေ့ခြင်း (postpone) နှင့် မတူဘဲ လုံးဝဖျက်သိမ်းခြင်းဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 52,
+    "level": "A2",
+    "themeEn": "Travel & Booking",
+    "themeMm": "ခရီးသွားခြင်းနှင့် ကြိုတင်ဘွတ်ကင်လုပ်ခြင်း",
+    "words": [
+      {
+        "id": "a2-d52-w1",
+        "word": "Luggage",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈlʌɡ.ɪdʒ/",
+        "mmMeaning": "ခရီးဆောင်အိတ်များ",
+        "exampleEn": "Please keep your luggage close at the station.",
+        "exampleMm": "ဘူတာရုံမှာ ခရီးဆောင်အိတ်တွေကို ကိုယ်နဲ့မကွာထားပါ။",
+        "usageTipMm": "ရေတွက်၍မရသောနာမ်ဖြစ်၍ 'luggages' ဟု မသုံးရပါ။"
+      },
+      {
+        "id": "a2-d52-w2",
+        "word": "Confirm",
+        "partOfSpeech": "verb",
+        "phonetic": "/kənˈfɜːm/",
+        "mmMeaning": "အတည်ပြုသည်",
+        "exampleEn": "I called the hotel to confirm our room booking.",
+        "exampleMm": "အခန်းဘွတ်ကင်ကို အတည်ပြုဖို့ ဟိုတယ်ကို ဖုန်းဆက်လိုက်တယ်။",
+        "usageTipMm": "ဒုတိယဝဏ္ဏ 'FIRM' ကို အလေးထားရွတ်ပါ။"
+      },
+      {
+        "id": "a2-d52-w3",
+        "word": "Delay",
+        "partOfSpeech": "noun",
+        "phonetic": "/dɪˈleɪ/",
+        "mmMeaning": "နှောင့်နှေးကြန့်ကြာမှု",
+        "exampleEn": "The flight had a thirty-minute delay.",
+        "exampleMm": "လေယာဉ်က မိနစ် ၃၀ ကြန့်ကြာသွားတယ်။",
+        "usageTipMm": "'a slight delay' ဟု တွဲသုံးလေ့ရှိသည်။"
+      },
+      {
+        "id": "a2-d52-w4",
+        "word": "Passenger",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpæs.ən.dʒər/",
+        "mmMeaning": "ခရီးသည်",
+        "exampleEn": "Every passenger must fasten their seat belt.",
+        "exampleMm": "ခရီးသည်တိုင်း ထိုင်ခုံခါးပတ် ပတ်ထားရမည်။",
+        "usageTipMm": "ယာဉ်စီးနင်းသူ ခရီးသည်ကို ဆိုလိုသည်။"
+      },
+      {
+        "id": "a2-d52-w5",
+        "word": "Receipt",
+        "partOfSpeech": "noun",
+        "phonetic": "/rɪˈsiːt/",
+        "mmMeaning": "ငွေလက်ခံဖြတ်ပိုင်း",
+        "exampleEn": "Keep the receipt in case you need a refund.",
+        "exampleMm": "ငွေပြန်အမ်းဖို့လိုရင် သုံးနိုင်အောင် ဖြတ်ပိုင်းသိမ်းထားပါ။",
+        "usageTipMm": "'p' အသံကို မထွက်ဘဲ 'ရီ-ဆိထ်' ဟု ရွတ်ပါ။"
+      },
+      {
+        "id": "a2-d52-w6",
+        "word": "Guidebook",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈɡaɪd.bʊk/",
+        "mmMeaning": "ခရီးသွားလမ်းညွှန်စာအုပ်",
+        "exampleEn": "The guidebook lists the best local tea shops.",
+        "exampleMm": "လမ်းညွှန်စာအုပ်ထဲမှာ အကောင်းဆုံးဒေသခံလက်ဖက်ရည်ဆိုင်တွေ ဖော်ပြထားတယ်။",
+        "usageTipMm": "ခရီးသွားလမ်းညွှန်သူကို 'tour guide' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d52-w7",
+        "word": "Explore",
+        "partOfSpeech": "verb",
+        "phonetic": "/ɪkˈsplɔːr/",
+        "mmMeaning": "စူးစမ်းလေ့လာသည်",
+        "exampleEn": "We spent the afternoon exploring old Bagan.",
+        "exampleMm": "နေ့လယ်ပိုင်းကို ပုဂံမြို့ဟောင်းတစ်ဝိုက် လှည့်ပတ်လေ့လာခဲ့ကြတယ်။",
+        "usageTipMm": "'explore a city / neighborhood' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d52-w8",
+        "word": "Smooth",
+        "partOfSpeech": "adjective",
+        "phonetic": "/smuːð/",
+        "mmMeaning": "ချောမွေ့သော",
+        "exampleEn": "We had a smooth and comfortable train ride.",
+        "exampleMm": "ရထားခရီးစဉ်က ချောမွေ့ပြီး သက်သောင့်သက်သာရှိခဲ့တယ်။",
+        "usageTipMm": "ခရီးစဉ်နှင့် အလုပ်အဆင်ပြေမှုအတွက် သုံးနိုင်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 53,
+    "level": "A2",
+    "themeEn": "Health & Habits",
+    "themeMm": "ကျန်းမာရေးနှင့် အလေ့အကျင့်ကောင်းများ",
+    "words": [
+      {
+        "id": "a2-d53-w1",
+        "word": "Habit",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈhæb.ɪt/",
+        "mmMeaning": "အလေ့အကျင့်",
+        "exampleEn": "Reading for ten minutes before bed is a great habit.",
+        "exampleMm": "အိပ်ရာမဝင်ခင် ၁၀ မိနစ်စာဖတ်တာက ကောင်းတဲ့အလေ့အကျင့်ပါ။",
+        "usageTipMm": "'build a good habit' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d53-w2",
+        "word": "Stretch",
+        "partOfSpeech": "verb",
+        "phonetic": "/stretʃ/",
+        "mmMeaning": "အကြောလျှော့သည်",
+        "exampleEn": "Remember to stretch your shoulders every hour.",
+        "exampleMm": "တစ်နာရီတစ်ခါ ပခုံးအကြောလျှော့ဖို့ သတိရပါ။",
+        "usageTipMm": "ကြွက်သားဆန့်တန်းခြင်းကို ဆိုလိုသည်။"
+      },
+      {
+        "id": "a2-d53-w3",
+        "word": "Balanced",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈbæl.ənst/",
+        "mmMeaning": "မျှတသော",
+        "exampleEn": "A balanced meal includes vegetables and protein.",
+        "exampleMm": "မျှတတဲ့အစားအစာမှာ ဟင်းသီးဟင်းရွက်နဲ့ ပရိုတင်း ပါဝင်ပါတယ်။",
+        "usageTipMm": "'balanced diet' ဟု အသုံးများသည်။"
+      },
+      {
+        "id": "a2-d53-w4",
+        "word": "Headache",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈhed.eɪk/",
+        "mmMeaning": "ခေါင်းကိုက်ခြင်း",
+        "exampleEn": "She rested for an hour because of a mild headache.",
+        "exampleMm": "ခေါင်းနည်းနည်းကိုက်လို့ သူမ တစ်နာရီလောက် နားလိုက်တယ်။",
+        "usageTipMm": "'have a headache' ဟု 'a' ထည့်သုံးပါ။"
+      },
+      {
+        "id": "a2-d53-w5",
+        "word": "Recover",
+        "partOfSpeech": "verb",
+        "phonetic": "/rɪˈkʌv.ər/",
+        "mmMeaning": "ပြန်လည်သက်သာလာသည်",
+        "exampleEn": "Plenty of rest helps you recover faster.",
+        "exampleMm": "အနားများများယူခြင်းက မြန်မြန်သက်သာစေပါတယ်။",
+        "usageTipMm": "'recover from [illness]' ဟု 'from' နှင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d53-w6",
+        "word": "Energy",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈen.ə.dʒi/",
+        "mmMeaning": "စွမ်းအင် / အားအင်",
+        "exampleEn": "A brisk walk gives me energy for the afternoon.",
+        "exampleMm": "ခပ်သွက်သွက်လမ်းလျှောက်လိုက်ရင် နေ့လယ်ပိုင်းအတွက် အားအင်ပြည့်လာတယ်။",
+        "usageTipMm": "'full of energy' ဟု တွဲသုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d53-w7",
+        "word": "Avoid",
+        "partOfSpeech": "verb",
+        "phonetic": "/əˈvɔɪd/",
+        "mmMeaning": "ရှောင်ကြဉ်သည်",
+        "exampleEn": "Try to avoid sugary drinks late at night.",
+        "exampleMm": "ညဉ့်နက်ချိန်မှာ အချိုရည်တွေကို ရှောင်ကြဉ်ကြည့်ပါ။",
+        "usageTipMm": "'avoid' နောက်တွင် ကြိယာလိုက်လျှင် V-ing သုံးပါ (avoid eating)။"
+      },
+      {
+        "id": "a2-d53-w8",
+        "word": "Routine",
+        "partOfSpeech": "noun",
+        "phonetic": "/ruːˈtiːn/",
+        "mmMeaning": "နေ့စဉ်ပုံမှန်အစီအစဉ်",
+        "exampleEn": "A steady morning routine reduces daily stress.",
+        "exampleMm": "မနက်ပိုင်းပုံမှန်အစီအစဉ်ရှိခြင်းက နေ့စဉ်စိတ်ဖိစီးမှုကို လျှော့ချပေးတယ်။",
+        "usageTipMm": "ဒုတိယဝဏ္ဏ 'TEEN' ကို အလေးထားရွတ်ပါ။"
+      }
+    ]
+  },
+  {
+    "day": 54,
+    "level": "A2",
+    "themeEn": "Shopping & Money",
+    "themeMm": "ဈေးဝယ်ခြင်းနှင့် ငွေကြေး",
+    "words": [
+      {
+        "id": "a2-d54-w1",
+        "word": "Discount",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈdɪs.kaʊnt/",
+        "mmMeaning": "လျှော့ဈေး",
+        "exampleEn": "Students get a ten percent discount at this store.",
+        "exampleMm": "ဒီဆိုင်မှာ ကျောင်းသားတွေ ၁၀ ရာခိုင်နှုန်း လျှော့ဈေးရပါတယ်။",
+        "usageTipMm": "'get a discount' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d54-w2",
+        "word": "Budget",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈbʌdʒ.ɪt/",
+        "mmMeaning": "ဘတ်ဂျက် / အသုံးစရိတ်ခန့်မှန်းချက်",
+        "exampleEn": "We planned a monthly budget for groceries.",
+        "exampleMm": "စားသောက်ကုန်အတွက် လစဉ်ဘတ်ဂျက် ဆွဲထားပါတယ်။",
+        "usageTipMm": "'on a tight budget' (အသုံးစရိတ်ချွေတာနေရသော) ဟု သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d54-w3",
+        "word": "Compare",
+        "partOfSpeech": "verb",
+        "phonetic": "/kəmˈpeər/",
+        "mmMeaning": "နှိုင်းယှဉ်သည်",
+        "exampleEn": "Always compare prices before buying electronics.",
+        "exampleMm": "အီလက်ထရွန်းနစ်ပစ္စည်းမဝယ်ခင် ဈေးနှုန်းတွေကို အမြဲနှိုင်းယှဉ်ပါ။",
+        "usageTipMm": "'compare A with B' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d54-w4",
+        "word": "Quality",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkwɒl.ə.ti/",
+        "mmMeaning": "အရည်အသွေး",
+        "exampleEn": "This cotton shirt has great quality for the price.",
+        "exampleMm": "ဒီချည်သားအင်္ကျီက ဈေးနှုန်းနဲ့တန်တဲ့ အရည်အသွေးကောင်းတယ်။",
+        "usageTipMm": "'high quality' ဟု တွဲသုံးလေ့ရှိသည်။"
+      },
+      {
+        "id": "a2-d54-w5",
+        "word": "Exchange",
+        "partOfSpeech": "verb",
+        "phonetic": "/ɪksˈtʃeɪndʒ/",
+        "mmMeaning": "လဲလှယ်သည်",
+        "exampleEn": "Can I exchange this jacket for a larger size?",
+        "exampleMm": "ဒီဂျာကင်ကို ပိုကြီးတဲ့ဆိုဒ်နဲ့ လဲလို့ရမလား။",
+        "usageTipMm": "'exchange A for B' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d54-w6",
+        "word": "Affordable",
+        "partOfSpeech": "adjective",
+        "phonetic": "/əˈfɔː.də.bəl/",
+        "mmMeaning": "တတ်နိုင်သော / ဈေးသင့်သော",
+        "exampleEn": "They found an affordable apartment near the park.",
+        "exampleMm": "ပန်းခြံအနီးမှာ ဈေးသင့်တဲ့တိုက်ခန်းတစ်ခန်း ရှာတွေ့ခဲ့ကြတယ်။",
+        "usageTipMm": "အရည်အသွေးမညံ့ဘဲ ဈေးသင့်တင့်ခြင်းကို ဖော်ပြသည်။"
+      },
+      {
+        "id": "a2-d54-w7",
+        "word": "Cashier",
+        "partOfSpeech": "noun",
+        "phonetic": "/kæʃˈɪər/",
+        "mmMeaning": "ငွေရှင်းကောင်တာဝန်ထမ်း",
+        "exampleEn": "Pay the cashier at the front counter.",
+        "exampleMm": "အရှေ့ကောင်တာက ငွေရှင်းဝန်ထမ်းဆီမှာ ငွေရှင်းပါ။",
+        "usageTipMm": "ဒုတိယဝဏ္ဏ 'SHEER' ကို အလေးထားရွတ်ပါ။"
+      },
+      {
+        "id": "a2-d54-w8",
+        "word": "Delivery",
+        "partOfSpeech": "noun",
+        "phonetic": "/dɪˈlɪv.ər.i/",
+        "mmMeaning": "ပစ္စည်းပို့ဆောင်မှု",
+        "exampleEn": "Free delivery is available for orders over 20,000 kyats.",
+        "exampleMm": "၂၀,၀၀၀ ကျပ်အထက် မှာယူပါက အခမဲ့ပို့ဆောင်ပေးပါသည်။",
+        "usageTipMm": "ဒုတိယဝဏ္ဏ 'LIV' ကို အလေးထားရွတ်ပါ။"
+      }
+    ]
+  },
+  {
+    "day": 55,
+    "level": "A2",
+    "themeEn": "Technology & Apps",
+    "themeMm": "နည်းပညာနှင့် အက်ပ်များ",
+    "words": [
+      {
+        "id": "a2-d55-w1",
+        "word": "Download",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌdaʊnˈləʊd/",
+        "mmMeaning": "ဒေါင်းလုဒ်ဆွဲသည်",
+        "exampleEn": "You can download the lesson for offline study.",
+        "exampleMm": "အော့ဖ်လိုင်းလေ့လာဖို့ သင်ခန်းစာကို ဒေါင်းလုဒ်ဆွဲထားနိုင်ပါတယ်။",
+        "usageTipMm": "ဆန့်ကျင်ဘက်မှာ 'upload' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d55-w2",
+        "word": "Password",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpɑːs.wɜːd/",
+        "mmMeaning": "စကားဝှက်",
+        "exampleEn": "Choose a strong password for your email account.",
+        "exampleMm": "သင့်အီးမေးလ်အတွက် လုံခြုံတဲ့စကားဝှက် ရွေးချယ်ပါ။",
+        "usageTipMm": "'reset a password' (စကားဝှက်ပြန်ပြောင်းသည်) ဟု သုံးသည်။"
+      },
+      {
+        "id": "a2-d55-w3",
+        "word": "Battery",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈbæt.ər.i/",
+        "mmMeaning": "ဘက်ထရီ",
+        "exampleEn": "My phone battery is almost empty.",
+        "exampleMm": "ကျွန်တော့်ဖုန်းဘက်ထရီ ကုန်ခါနီးနေပြီ။",
+        "usageTipMm": "'charge the battery' (အားသွင်းသည်) ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d55-w4",
+        "word": "Connect",
+        "partOfSpeech": "verb",
+        "phonetic": "/kəˈnekt/",
+        "mmMeaning": "ချိတ်ဆက်သည်",
+        "exampleEn": "Connect to Wi-Fi before updating your apps.",
+        "exampleMm": "အက်ပ်တွေမွမ်းမံမီ Wi-Fi အရင်ချိတ်ဆက်ပါ။",
+        "usageTipMm": "'connect to [network]' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d55-w5",
+        "word": "Message",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmes.ɪdʒ/",
+        "mmMeaning": "စာတို / မက်ဆေ့ချ်",
+        "exampleEn": "I left you a voice message this morning.",
+        "exampleMm": "ဒီမနက် အသံမက်ဆေ့ချ်တစ်ခု ပို့ထားခဲ့တယ်။",
+        "usageTipMm": "'send / leave a message' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d55-w6",
+        "word": "Screen",
+        "partOfSpeech": "noun",
+        "phonetic": "/skriːn/",
+        "mmMeaning": "ဖန်သားပြင်",
+        "exampleEn": "Lower your screen brightness at night.",
+        "exampleMm": "ညဘက်မှာ ဖန်သားပြင်အလင်းရောင်ကို လျှော့ထားပါ။",
+        "usageTipMm": "ဖုန်း၊ ကွန်ပျူတာ ဖန်သားပြင်အားလုံးအတွက် သုံးသည်။"
+      },
+      {
+        "id": "a2-d55-w7",
+        "word": "Search",
+        "partOfSpeech": "verb",
+        "phonetic": "/sɜːtʃ/",
+        "mmMeaning": "ရှာဖွေသည်",
+        "exampleEn": "Search for the word in the glossary.",
+        "exampleMm": "ဝေါဟာရစာရင်းထဲမှာ အဲဒီစကားလုံးကို ရှာကြည့်ပါ။",
+        "usageTipMm": "'search for [item]' ဟု 'for' နှင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d55-w8",
+        "word": "Offline",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌɒfˈlaɪn/",
+        "mmMeaning": "အင်တာနက်မလိုသော",
+        "exampleEn": "Lingo MM works smoothly even when you are offline.",
+        "exampleMm": "Lingo MM က အင်တာနက်မရှိချိန်မှာတောင် ချောမွေ့စွာ အလုပ်လုပ်ပါတယ်။",
+        "usageTipMm": "ကြိယာဝိသေသနအဖြစ်လည်း သုံးနိုင်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 56,
+    "level": "A2",
+    "themeEn": "Socializing & Invitations",
+    "themeMm": "လူမှုဆက်ဆံရေးနှင့် ဖိတ်ကြားမှုများ",
+    "words": [
+      {
+        "id": "a2-d56-w1",
+        "word": "Invite",
+        "partOfSpeech": "verb",
+        "phonetic": "/ɪnˈvaɪt/",
+        "mmMeaning": "ဖိတ်ကြားသည်",
+        "exampleEn": "We want to invite you to our housewarming dinner.",
+        "exampleMm": "အိမ်သစ်တက်ညစာစားပွဲကို မင်းကို ဖိတ်ချင်ပါတယ်။",
+        "usageTipMm": "'invite [someone] to [event]' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d56-w2",
+        "word": "Celebrate",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈsel.ə.breɪt/",
+        "mmMeaning": "ဂုဏ်ပြုဆင်နွှဲသည်",
+        "exampleEn": "Let us celebrate your new job this Saturday.",
+        "exampleMm": "ဒီစနေနေ့မှာ မင်းရဲ့အလုပ်သစ်အတွက် ဂုဏ်ပြုဆင်နွှဲကြရအောင်။",
+        "usageTipMm": "ပထမဝဏ္ဏ 'SEL' ကို အလေးထားရွတ်ပါ။"
+      },
+      {
+        "id": "a2-d56-w3",
+        "word": "Polite",
+        "partOfSpeech": "adjective",
+        "phonetic": "/pəˈlaɪt/",
+        "mmMeaning": "ယဉ်ကျေးသော",
+        "exampleEn": "Using 'could you' sounds polite and friendly.",
+        "exampleMm": "'Could you' လို့သုံးတာက ယဉ်ကျေးပြီး ဖော်ရွေတဲ့လေသံထွက်တယ်။",
+        "usageTipMm": "ဆန့်ကျင်ဘက်မှာ 'rude' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d56-w4",
+        "word": "Advice",
+        "partOfSpeech": "noun",
+        "phonetic": "/ədˈvaɪs/",
+        "mmMeaning": "အကြံဉာဏ်",
+        "exampleEn": "Thank you for your helpful advice.",
+        "exampleMm": "အသုံးဝင်တဲ့အကြံဉာဏ်အတွက် ကျေးဇူးတင်ပါတယ်။",
+        "usageTipMm": "ရေတွက်၍မရသောနာမ်ဖြစ်၍ 'a piece of advice' ဟု သုံးပါ။"
+      },
+      {
+        "id": "a2-d56-w5",
+        "word": "Introduce",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌɪn.trəˈdjuːs/",
+        "mmMeaning": "မိတ်ဆက်ပေးသည်",
+        "exampleEn": "Let me introduce you to my colleague, Ko Tun.",
+        "exampleMm": "ကျွန်တော့်လုပ်ဖော်ကိုင်ဖက် ကိုထွန်းနဲ့ မိတ်ဆက်ပေးပါရစေ။",
+        "usageTipMm": "'introduce A to B' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d56-w6",
+        "word": "Promise",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈprɒm.ɪs/",
+        "mmMeaning": "ကတိပေးသည်",
+        "exampleEn": "I promise to call you as soon as I arrive.",
+        "exampleMm": "ရောက်တာနဲ့ ချက်ချင်းဖုန်းဆက်မယ်လို့ ကတိပေးပါတယ်။",
+        "usageTipMm": "'promise to [verb]' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d56-w7",
+        "word": "Suggest",
+        "partOfSpeech": "verb",
+        "phonetic": "/səˈdʒest/",
+        "mmMeaning": "အကြံပြုသည်",
+        "exampleEn": "I suggest meeting at the tea shop at four.",
+        "exampleMm": "ညနေ ၄ နာရီ လက်ဖက်ရည်ဆိုင်မှာ ဆုံဖို့ အကြံပြုပါတယ်။",
+        "usageTipMm": "'suggest' နောက်တွင် V-ing သုံးပါ (suggest meeting)။"
+      },
+      {
+        "id": "a2-d56-w8",
+        "word": "Grateful",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈɡreɪt.fəl/",
+        "mmMeaning": "ကျေးဇူးတင်သော",
+        "exampleEn": "I am truly grateful for your support.",
+        "exampleMm": "မင်းရဲ့အားပေးကူညီမှုအတွက် တကယ်ကျေးဇူးတင်ပါတယ်။",
+        "usageTipMm": "'grateful for [something]' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 57,
+    "level": "A2",
+    "themeEn": "Goals & Progress",
+    "themeMm": "ရည်မှန်းချက်နှင့် တိုးတက်မှု",
+    "words": [
+      {
+        "id": "a2-d57-w1",
+        "word": "Goal",
+        "partOfSpeech": "noun",
+        "phonetic": "/ɡəʊl/",
+        "mmMeaning": "ရည်မှန်းချက်ပန်းတိုင်",
+        "exampleEn": "My main goal is to speak confidently at work.",
+        "exampleMm": "ကျွန်တော့်အဓိကရည်မှန်းချက်က အလုပ်မှာ ယုံကြည်မှုရှိရှိ ပြောနိုင်ဖို့ပါ။",
+        "usageTipMm": "'set a goal / reach a goal' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d57-w2",
+        "word": "Improve",
+        "partOfSpeech": "verb",
+        "phonetic": "/ɪmˈpruːv/",
+        "mmMeaning": "တိုးတက်ကောင်းမွန်လာသည်",
+        "exampleEn": "Daily listening practice helps improve pronunciation.",
+        "exampleMm": "နေ့စဉ်နားထောင်လေ့ကျင့်ခြင်းက အသံထွက်ကို တိုးတက်စေပါတယ်။",
+        "usageTipMm": "ဒုတိယဝဏ္ဏ 'PROVE' ကို အလေးထားရွတ်ပါ။"
+      },
+      {
+        "id": "a2-d57-w3",
+        "word": "Confidence",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkɒn.fɪ.dəns/",
+        "mmMeaning": "ယုံကြည်မှု",
+        "exampleEn": "Speaking aloud every day builds real confidence.",
+        "exampleMm": "နေ့တိုင်းအသံထွက်ပြောလေ့ကျင့်တာက စစ်မှန်တဲ့ယုံကြည်မှုကို တည်ဆောက်ပေးတယ်။",
+        "usageTipMm": "'build confidence' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d57-w4",
+        "word": "Challenge",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtʃæl.ɪndʒ/",
+        "mmMeaning": "စိန်ခေါ်မှု",
+        "exampleEn": "Learning a new skill is a rewarding challenge.",
+        "exampleMm": "ကျွမ်းကျင်မှုအသစ်တစ်ခုသင်ယူတာက အကျိုးရှိတဲ့ စိန်ခေါ်မှုတစ်ခုပါ။",
+        "usageTipMm": "'take on a challenge' ဟု တွဲသုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d57-w5",
+        "word": "Progress",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈprəʊ.ɡres/",
+        "mmMeaning": "တိုးတက်မှု",
+        "exampleEn": "Look how much progress you made this week!",
+        "exampleMm": "ဒီအပတ်ထဲမှာ မင်းဘယ်လောက်တိုးတက်လာလဲ ကြည့်လိုက်ပါဦး။",
+        "usageTipMm": "'make progress' ဟု တွဲသုံးပါ (a progress ဟု မသုံးရ)။"
+      },
+      {
+        "id": "a2-d57-w6",
+        "word": "Patient",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈpeɪ.ʃənt/",
+        "mmMeaning": "စိတ်ရှည်သော",
+        "exampleEn": "Be patient with yourself when learning grammar.",
+        "exampleMm": "သဒ္ဒါလေ့လာတဲ့အခါ ကိုယ့်ကိုယ်ကိုယ် စိတ်ရှည်ပါ။",
+        "usageTipMm": "'patient with [someone]' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d57-w7",
+        "word": "Review",
+        "partOfSpeech": "verb",
+        "phonetic": "/rɪˈvjuː/",
+        "mmMeaning": "ပြန်လည်လေ့လာသုံးသပ်သည်",
+        "exampleEn": "Review your saved cards before sleeping.",
+        "exampleMm": "မအိပ်ခင် သိမ်းထားတဲ့ကတ်တွေကို ပြန်လေ့ကျင့်ပါ။",
+        "usageTipMm": "အထပ်ထပ်ပြန်ကြည့်ခြင်းက မှတ်ဉာဏ်ခိုင်စေသည်။"
+      },
+      {
+        "id": "a2-d57-w8",
+        "word": "Achieve",
+        "partOfSpeech": "verb",
+        "phonetic": "/əˈtʃiːv/",
+        "mmMeaning": "အောင်မြင်ရရှိသည်",
+        "exampleEn": "Small daily steps help you achieve big dreams.",
+        "exampleMm": "နေ့စဉ်ခြေလှမ်းငယ်လေးတွေက ကြီးမားတဲ့အိပ်မက်တွေကို အောင်မြင်စေပါတယ်။",
+        "usageTipMm": "'achieve a goal' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 58,
+    "level": "A2",
+    "themeEn": "Cooking & Kitchen Skills",
+    "themeMm": "ချက်ပြုတ်ခြင်းနှင့် မီးဖိုချောင်",
+    "words": [
+      {
+        "id": "a2-d58-w1",
+        "word": "Ingredient",
+        "partOfSpeech": "noun",
+        "phonetic": "/ɪnˈɡriː.di.ənt/",
+        "mmMeaning": "ပါဝင်ပစ္စည်း",
+        "exampleEn": "Check that you have every ingredient before starting.",
+        "exampleMm": "မချက်ခင် ပါဝင်ပစ္စည်းအားလုံး စုံမစုံ စစ်ထားပါ။",
+        "usageTipMm": "'fresh ingredients' (လတ်ဆတ်သော ပါဝင်ပစ္စည်းများ) ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d58-w2",
+        "word": "Recipe",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈres.ɪ.pi/",
+        "mmMeaning": "ဟင်းချက်နည်း",
+        "exampleEn": "My grandmother shared her secret mohinga recipe.",
+        "exampleMm": "အဘွားက သူ့ရဲ့ လျှို့ဝှက်မုန့်ဟင်းခါးချက်နည်းကို မျှဝေပေးတယ်။",
+        "usageTipMm": "စာလုံးပေါင်း 'e' အဆုံးကို 'ရက်-စီ-ပီ' ဟု အသံထွက်ပါ။"
+      },
+      {
+        "id": "a2-d58-w3",
+        "word": "Chop",
+        "partOfSpeech": "verb",
+        "phonetic": "/tʃɒp/",
+        "mmMeaning": "နုပ်နုပ်စဉ်းသည် / လှီးဖြတ်သည်",
+        "exampleEn": "Chop the onions and garlic into small pieces.",
+        "exampleMm": "ကြက်သွန်နီနဲ့ ကြက်သွန်ဖြူကို အတုံးသေးသေးလေးတွေ လှီးပါ။",
+        "usageTipMm": "'chop up' (အပိုင်းပိုင်းလှီးသည်) ဟုလည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d58-w4",
+        "word": "Boil",
+        "partOfSpeech": "verb",
+        "phonetic": "/bɔɪl/",
+        "mmMeaning": "ဆူအောင်တည်သည် / ပြုတ်သည်",
+        "exampleEn": "Boil the water for three minutes before adding tea leaves.",
+        "exampleMm": "လက်ဖက်ခြောက်မခတ်ခင် ရေကို သုံးမိနစ်လောက် ဆူအောင်တည်ပါ။",
+        "usageTipMm": "'boiled egg' (ကြက်ဥပြုတ်) ဟု နာမဝိသေသနအဖြစ် သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d58-w5",
+        "word": "Fry",
+        "partOfSpeech": "verb",
+        "phonetic": "/fraɪ/",
+        "mmMeaning": "ကြော်သည်",
+        "exampleEn": "Fry the vegetables quickly on high heat.",
+        "exampleMm": "ဟင်းသီးဟင်းရွက်တွေကို မီးပြင်းပြင်းနဲ့ မြန်မြန်ကြော်ပါ။",
+        "usageTipMm": "'stir-fry' (မွှေကြော်သည်) ဟု တွဲသုံးလေ့ရှိသည်။"
+      },
+      {
+        "id": "a2-d58-w6",
+        "word": "Flavor",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈfleɪ.vər/",
+        "mmMeaning": "အရသာ / ရနံ့",
+        "exampleEn": "Fresh lime juice adds a bright flavor to the soup.",
+        "exampleMm": "သံပုရာရည်လတ်လတ်က ဟင်းရည်ကို လန်းဆန်းတဲ့အရသာ တိုးစေတယ်။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'flavour' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d58-w7",
+        "word": "Seasoning",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsiː.zən.ɪŋ/",
+        "mmMeaning": "ဟင်းခတ်အမွှေးအကြိုင်",
+        "exampleEn": "Taste the curry and adjust the seasoning if needed.",
+        "exampleMm": "ဟင်းကို မြည်းကြည့်ပြီး လိုအပ်ရင် အရသာထပ်ညှိပါ။",
+        "usageTipMm": "ဆား၊ ငရုတ်ကောင်း၊ ဟင်းခတ်မှုန့်အားလုံးကို ခြုံငုံခေါ်သည်။"
+      },
+      {
+        "id": "a2-d58-w8",
+        "word": "Leftover",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈleftˌəʊ.vər/",
+        "mmMeaning": "စားကြွင်းစားကျန် / ကျန်ဟင်း",
+        "exampleEn": "We packed the leftovers for tomorrow's lunch.",
+        "exampleMm": "မနက်ဖြန်နေ့လယ်စာအတွက် ကျန်တဲ့ဟင်းတွေကို ထည့်သိမ်းထားလိုက်တယ်။",
+        "usageTipMm": "အများကိန်း 'leftovers' အဖြစ် သုံးလေ့ရှိသည်။"
+      }
+    ]
+  },
+  {
+    "day": 59,
+    "level": "A2",
+    "themeEn": "Renting & Housing",
+    "themeMm": "အိမ်ငှားခြင်းနှင့် နေထိုင်ရာ",
+    "words": [
+      {
+        "id": "a2-d59-w1",
+        "word": "Apartment",
+        "partOfSpeech": "noun",
+        "phonetic": "/əˈpɑːt.mənt/",
+        "mmMeaning": "တိုက်ခန်း",
+        "exampleEn": "They rented a bright two-bedroom apartment near the market.",
+        "exampleMm": "သူတို့ ဈေးနားက အလင်းရောင်ကောင်းတဲ့ အိပ်ခန်းနှစ်ခန်းပါ တိုက်ခန်းငှားလိုက်တယ်။",
+        "usageTipMm": "ဗြိတိသျှအင်္ဂလိပ်တွင် 'flat' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d59-w2",
+        "word": "Landlord",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈlænd.lɔːd/",
+        "mmMeaning": "အိမ်ရှင်",
+        "exampleEn": "Tell the landlord right away if the tap leaks.",
+        "exampleMm": "ရေပိုက်ယိုရင် အိမ်ရှင်ကို ချက်ချင်းပြောပါ။",
+        "usageTipMm": "အမျိုးသမီးအိမ်ရှင်ကို 'landlady' ဟုလည်း ခေါ်နိုင်သည်။"
+      },
+      {
+        "id": "a2-d59-w3",
+        "word": "Deposit",
+        "partOfSpeech": "noun",
+        "phonetic": "/dɪˈpɒz.ɪt/",
+        "mmMeaning": "စပေါ်ငွေ / အာမခံငွေ",
+        "exampleEn": "You get your security deposit back when you move out.",
+        "exampleMm": "အိမ်ပြောင်းထွက်တဲ့အခါ စပေါ်ငွေ ပြန်ရပါတယ်။",
+        "usageTipMm": "'security deposit' (အာမခံစပေါ်ငွေ) ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d59-w4",
+        "word": "Neighborhood",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈneɪ.bə.hʊd/",
+        "mmMeaning": "ရပ်ကွက် / ပတ်ဝန်းကျင်",
+        "exampleEn": "This neighborhood is quiet and safe at night.",
+        "exampleMm": "ဒီရပ်ကွက်က ညဘက်ဆို တိတ်ဆိတ်ပြီး လုံခြုံတယ်။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'neighbourhood' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d59-w5",
+        "word": "Furniture",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈfɜː.nɪ.tʃər/",
+        "mmMeaning": "ပရိဘောဂ",
+        "exampleEn": "The room already includes basic furniture like a bed and desk.",
+        "exampleMm": "အခန်းထဲမှာ ကုတင်နဲ့ စားပွဲလို အခြေခံပရိဘောဂတွေ ပါပြီးသားပါ။",
+        "usageTipMm": "မရေတွက်နိုင်သောနာမ်ဖြစ်၍ 'furnitures' ဟု 's' မထည့်ပါနှင့်။"
+      },
+      {
+        "id": "a2-d59-w6",
+        "word": "Utility",
+        "partOfSpeech": "noun",
+        "phonetic": "/juːˈtɪl.ə.ti/",
+        "mmMeaning": "ရေမီးစသည့် အခြေခံဝန်ဆောင်မှု",
+        "exampleEn": "Does the monthly rent include utility bills?",
+        "exampleMm": "လစဉ်အိမ်လခထဲမှာ ရေဖိုးမီးဖိုးတွေ ပါပြီးသားလား။",
+        "usageTipMm": "'utility bills' (ရေဖိုး၊ မီးဖိုး၊ အင်တာနက်ဘေလ်) ဟု သုံးသည်။"
+      },
+      {
+        "id": "a2-d59-w7",
+        "word": "Repair",
+        "partOfSpeech": "verb",
+        "phonetic": "/rɪˈpeər/",
+        "mmMeaning": "ပြုပြင်သည်",
+        "exampleEn": "A technician came to repair the air conditioner.",
+        "exampleMm": "အဲကွန်းပြင်ဖို့ စက်ပြင်ဆရာ ရောက်လာတယ်။",
+        "usageTipMm": "'in need of repair' (ပြုပြင်ရန်လိုအပ်နေသော) ဟုလည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d59-w8",
+        "word": "Move",
+        "partOfSpeech": "verb",
+        "phonetic": "/muːv/",
+        "mmMeaning": "အိမ်ပြောင်းသည် / ရွှေ့သည်",
+        "exampleEn": "We plan to move into the new place next Saturday.",
+        "exampleMm": "နောက်စနေနေ့မှာ အိမ်သစ်ကို ပြောင်းဖို့ စီစဉ်ထားတယ်။",
+        "usageTipMm": "'move in' (ပြောင်းဝင်သည်) / 'move out' (ပြောင်းထွက်သည်)။"
+      }
+    ]
+  },
+  {
+    "day": 60,
+    "level": "A2",
+    "themeEn": "Sports & Fitness",
+    "themeMm": "အားကစားနှင့် ကိုယ်လက်လှုပ်ရှားမှု",
+    "words": [
+      {
+        "id": "a2-d60-w1",
+        "word": "Workout",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈwɜːk.aʊt/",
+        "mmMeaning": "လေ့ကျင့်ခန်း",
+        "exampleEn": "A twenty-minute morning workout wakes me up fast.",
+        "exampleMm": "မနက်ခင်း မိနစ်နှစ်ဆယ် လေ့ကျင့်ခန်းက ကျွန်တော့်ကို မြန်မြန်လန်းဆန်းစေတယ်။",
+        "usageTipMm": "'do a workout' (လေ့ကျင့်ခန်းလုပ်သည်) ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d60-w2",
+        "word": "Jog",
+        "partOfSpeech": "verb",
+        "phonetic": "/dʒɒɡ/",
+        "mmMeaning": "ဖြည်းဖြည်းပြေးသည်",
+        "exampleEn": "She jogs around the park three times a week.",
+        "exampleMm": "သူမ တစ်ပတ်သုံးကြိမ် ပန်းခြံပတ်ပြီး ဖြည်းဖြည်းပြေးတယ်။",
+        "usageTipMm": "'go jogging' (ပြေးလေ့ကျင့်ခန်းသွားလုပ်သည်) ဟု သုံးလေ့ရှိသည်။"
+      },
+      {
+        "id": "a2-d60-w3",
+        "word": "Coach",
+        "partOfSpeech": "noun",
+        "phonetic": "/kəʊtʃ/",
+        "mmMeaning": "နည်းပြ",
+        "exampleEn": "Our football coach focuses on teamwork and passing.",
+        "exampleMm": "ကျွန်တော်တို့ ဘောလုံးနည်းပြက အသင်းလိုက်ကစားတာနဲ့ ဘောလုံးပေးတာကို အဓိကထားတယ်။",
+        "usageTipMm": "အားကစားနည်းပြအပြင် ဘဝ/အလုပ်နည်းပြအတွက်လည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d60-w4",
+        "word": "Score",
+        "partOfSpeech": "verb",
+        "phonetic": "/skɔːr/",
+        "mmMeaning": "ဂိုးသွင်းသည် / အမှတ်ရသည်",
+        "exampleEn": "Their striker scored the winning goal in the last minute.",
+        "exampleMm": "သူတို့တိုက်စစ်မှူးက နောက်ဆုံးမိနစ်မှာ အနိုင်ဂိုး သွင်းသွားတယ်။",
+        "usageTipMm": "'keep score' (အမှတ်မှတ်ထားသည်) ဟုလည်း သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d60-w5",
+        "word": "Injury",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈɪn.dʒər.i/",
+        "mmMeaning": "ဒဏ်ရာ",
+        "exampleEn": "Warming up properly helps prevent knee injuries.",
+        "exampleMm": "သေချာသွေးပူလေ့ကျင့်ခန်းလုပ်တာက ဒူးဒဏ်ရာမရအောင် ကာကွယ်ပေးတယ်။",
+        "usageTipMm": "'recover from an injury' (ဒဏ်ရာမှ ပြန်လည်သက်သာသည်)။"
+      },
+      {
+        "id": "a2-d60-w6",
+        "word": "Stamina",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈstæm.ɪ.nə/",
+        "mmMeaning": "သက်လုံ / ခံနိုင်ရည်",
+        "exampleEn": "Swimming regularly builds great stamina.",
+        "exampleMm": "ပုံမှန်ရေကူးတာက သက်လုံအရမ်းကောင်းစေတယ်။",
+        "usageTipMm": "'build stamina' (သက်လုံတည်ဆောက်သည်) ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d60-w7",
+        "word": "Flexible",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈflek.sə.bəl/",
+        "mmMeaning": "ပျော့ပျောင်းသော",
+        "exampleEn": "Daily yoga makes your back and shoulders more flexible.",
+        "exampleMm": "နေ့တိုင်းယောဂလုပ်တာက ကျောနဲ့ ပခုံးတွေကို ပိုပျော့ပျောင်းစေတယ်။",
+        "usageTipMm": "ခန္ဓာကိုယ်သာမက အချိန်ဇယားအတွက်လည်း သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d60-w8",
+        "word": "Compete",
+        "partOfSpeech": "verb",
+        "phonetic": "/kəmˈpiːt/",
+        "mmMeaning": "ယှဉ်ပြိုင်သည်",
+        "exampleEn": "Teams from six cities will compete in the tournament.",
+        "exampleMm": "မြို့ခြောက်မြို့က အသင်းတွေ ပြိုင်ပွဲမှာ ယှဉ်ပြိုင်ကြမယ်။",
+        "usageTipMm": "'compete against' (တစ်ဦးနှင့်တစ်ဦး ယှဉ်ပြိုင်သည်) ဟု သုံးသည်။"
+      }
+    ]
+  },
+  {
+    "day": 61,
+    "level": "A2",
+    "themeEn": "Movies, Music & Entertainment",
+    "themeMm": "ရုပ်ရှင်၊ ဂီတနှင့် ဖျော်ဖြေရေး",
+    "words": [
+      {
+        "id": "a2-d61-w1",
+        "word": "Subtitle",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsʌbˌtaɪ.təl/",
+        "mmMeaning": "စာတန်းထိုး",
+        "exampleEn": "Watching shows with English subtitles improves listening.",
+        "exampleMm": "အင်္ဂလိပ်စာတန်းထိုးနဲ့ ဇာတ်လမ်းကြည့်တာက နားထောင်စွမ်းရည် တိုးတက်စေတယ်။",
+        "usageTipMm": "အများကိန်း 'subtitles' အဖြစ် သုံးလေ့ရှိသည်။"
+      },
+      {
+        "id": "a2-d61-w2",
+        "word": "Character",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkær.ək.tər/",
+        "mmMeaning": "ဇာတ်ကောင်",
+        "exampleEn": "The main character grows braver throughout the story.",
+        "exampleMm": "အဓိကဇာတ်ကောင်က ဇာတ်လမ်းတစ်လျှောက် ပိုရဲရင့်လာတယ်။",
+        "usageTipMm": "'main character' (အဓိကဇာတ်ကောင်) ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d61-w3",
+        "word": "Plot",
+        "partOfSpeech": "noun",
+        "phonetic": "/plɒt/",
+        "mmMeaning": "ဇာတ်ကြောင်း / ဇာတ်အိမ်",
+        "exampleEn": "Do not spoil the plot before I watch the film.",
+        "exampleMm": "ငါ ရုပ်ရှင်မကြည့်ရသေးခင် ဇာတ်ကြောင်း ကြိုမပြောနဲ့နော်။",
+        "usageTipMm": "'plot twist' (ဇာတ်လမ်းအလှည့်အပြောင်း) ဟု သုံးတတ်သည်။"
+      },
+      {
+        "id": "a2-d61-w4",
+        "word": "Concert",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkɒn.sət/",
+        "mmMeaning": "ဂီတဖျော်ဖြေပွဲ",
+        "exampleEn": "We bought tickets early for the outdoor concert.",
+        "exampleMm": "ကွင်းပြင်ဂီတဖျော်ဖြေပွဲအတွက် လက်မှတ်တွေ စောစောဝယ်ထားတယ်။",
+        "usageTipMm": "'go to a concert' (ဖျော်ဖြေပွဲသွားသည်) ဟု သုံးပါ။"
+      },
+      {
+        "id": "a2-d61-w5",
+        "word": "Episode",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈep.ɪ.səʊd/",
+        "mmMeaning": "ဇာတ်လမ်းအပိုင်း",
+        "exampleEn": "I only meant to watch one episode, not four.",
+        "exampleMm": "တစ်ပိုင်းပဲ ကြည့်မလို့ပါ၊ လေးပိုင်းဖြစ်သွားတယ်။",
+        "usageTipMm": "ဇာတ်လမ်းတွဲနှင့် Podcast အပိုင်းများအတွက် သုံးသည်။"
+      },
+      {
+        "id": "a2-d61-w6",
+        "word": "Playlist",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpleɪ.lɪst/",
+        "mmMeaning": "သီချင်းစာရင်း",
+        "exampleEn": "She made a calm acoustic playlist for studying.",
+        "exampleMm": "စာကျက်ဖို့အတွက် သူမ အေးအေးလေး သီချင်းစာရင်းတစ်ခု လုပ်ထားတယ်။",
+        "usageTipMm": "'create a playlist' (သီချင်းစာရင်းဖန်တီးသည်)။"
+      },
+      {
+        "id": "a2-d61-w7",
+        "word": "Soundtrack",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsaʊnd.træk/",
+        "mmMeaning": "ဇာတ်ဝင်တေးဂီတ",
+        "exampleEn": "The movie's soundtrack stayed in my head all week.",
+        "exampleMm": "အဲဒီရုပ်ရှင်ရဲ့ ဇာတ်ဝင်တေးက တစ်ပတ်လုံး နားထဲစွဲနေတယ်။",
+        "usageTipMm": "ရုပ်ရှင်၊ ဂိမ်းတို့၏ နောက်ခံဂီတအတွက် သုံးသည်။"
+      },
+      {
+        "id": "a2-d61-w8",
+        "word": "Recommend",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌrek.əˈmend/",
+        "mmMeaning": "အကြံပြုညွှန်းဆိုသည်",
+        "exampleEn": "Can you recommend a light comedy for tonight?",
+        "exampleMm": "ဒီညအတွက် ပေါ့ပေါ့ပါးပါး ဟာသကားတစ်ကားလောက် ညွှန်းပေးနိုင်မလား။",
+        "usageTipMm": "'recommend something to someone' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 62,
+    "level": "A2",
+    "themeEn": "Banking & Payments",
+    "themeMm": "ဘဏ်လုပ်ငန်းနှင့် ငွေပေးချေမှု",
+    "words": [
+      {
+        "id": "a2-d62-w1",
+        "word": "Account",
+        "partOfSpeech": "noun",
+        "phonetic": "/əˈkaʊnt/",
+        "mmMeaning": "ဘဏ်အကောင့်",
+        "exampleEn": "I opened a savings account at the local branch.",
+        "exampleMm": "နီးစပ်ရာဘဏ်ခွဲမှာ ငွေစုအကောင့်တစ်ခု ဖွင့်လိုက်တယ်။",
+        "usageTipMm": "'open / close an account' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d62-w2",
+        "word": "Transfer",
+        "partOfSpeech": "verb",
+        "phonetic": "/trænsˈfɜːr/",
+        "mmMeaning": "ငွေလွှဲသည်",
+        "exampleEn": "I will transfer the payment to your wallet app now.",
+        "exampleMm": "အခုပဲ သင့်ဖုန်းပိုက်ဆံအိတ်အက်ပ်ထဲ ငွေလွှဲပေးလိုက်မယ်။",
+        "usageTipMm": "'transfer money to' ဟု 'to' ဖြင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d62-w3",
+        "word": "Balance",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈbæl.əns/",
+        "mmMeaning": "လက်ကျန်ငွေ",
+        "exampleEn": "Always check your account balance before paying bills.",
+        "exampleMm": "ဘေလ်မဆောင်ခင် အကောင့်လက်ကျန်ငွေကို အမြဲစစ်ပါ။",
+        "usageTipMm": "'check your balance' (လက်ကျန်ငွေစစ်သည်)။"
+      },
+      {
+        "id": "a2-d62-w4",
+        "word": "Fee",
+        "partOfSpeech": "noun",
+        "phonetic": "/fiː/",
+        "mmMeaning": "ဝန်ဆောင်ခ / အခကြေးငွေ",
+        "exampleEn": "Is there any extra fee for withdrawing cash?",
+        "exampleMm": "ငွေသားထုတ်ရင် အပိုဝန်ဆောင်ခ ရှိလား။",
+        "usageTipMm": "'service fee' (ဝန်ဆောင်ခ) / 'no extra fee' (အပိုကြေးမရှိ)။"
+      },
+      {
+        "id": "a2-d62-w5",
+        "word": "Withdraw",
+        "partOfSpeech": "verb",
+        "phonetic": "/wɪðˈdrɔː/",
+        "mmMeaning": "ငွေထုတ်သည်",
+        "exampleEn": "I stopped at the ATM to withdraw some cash.",
+        "exampleMm": "ငွေသားနည်းနည်းထုတ်ဖို့ ATM စက်မှာ ခဏရပ်ခဲ့တယ်။",
+        "usageTipMm": "ငွေသွင်းသည်မှာ 'deposit' ဖြစ်ပြီး ငွေထုတ်သည်မှာ 'withdraw' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d62-w6",
+        "word": "Pin",
+        "partOfSpeech": "noun",
+        "phonetic": "/pɪn/",
+        "mmMeaning": "လျှို့ဝှက်နံပါတ် (PIN)",
+        "exampleEn": "Never share your banking PIN with anyone.",
+        "exampleMm": "ဘဏ်လျှို့ဝှက်နံပါတ်ကို ဘယ်သူ့ကိုမှ မပြောပြပါနဲ့။",
+        "usageTipMm": "Personal Identification Number ၏ အတိုကောက်ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d62-w7",
+        "word": "Currency",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkʌr.ən.si/",
+        "mmMeaning": "ငွေကြေး",
+        "exampleEn": "Exchange a small amount of local currency at the airport.",
+        "exampleMm": "လေဆိပ်မှာ ဒေသသုံးငွေကြေး နည်းနည်းလောက် လဲထားပါ။",
+        "usageTipMm": "'foreign currency' (နိုင်ငံခြားငွေကြေး) ဟု သုံးသည်။"
+      },
+      {
+        "id": "a2-d62-w8",
+        "word": "Statement",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsteɪt.mənt/",
+        "mmMeaning": "ဘဏ်စာရင်းရှင်းတမ်း",
+        "exampleEn": "Review your monthly bank statement to spot errors early.",
+        "exampleMm": "အမှားတွေ စောစောသိရအောင် လစဉ်ဘဏ်စာရင်းရှင်းတမ်းကို စစ်ဆေးပါ။",
+        "usageTipMm": "'bank statement' ဟု တွဲသုံးလေ့ရှိသည်။"
+      }
+    ]
+  },
+  {
+    "day": 63,
+    "level": "A2",
+    "themeEn": "Weather & Emergencies",
+    "themeMm": "ရာသီဥတုနှင့် အရေးပေါ်အခြေအနေ",
+    "words": [
+      {
+        "id": "a2-d63-w1",
+        "word": "Forecast",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈfɔː.kɑːst/",
+        "mmMeaning": "မိုးလေဝသခန့်မှန်းချက်",
+        "exampleEn": "The forecast says heavy rain will arrive tonight.",
+        "exampleMm": "မိုးလေဝသခန့်မှန်းချက်အရ ဒီည မိုးသည်းမယ်တဲ့။",
+        "usageTipMm": "'weather forecast' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d63-w2",
+        "word": "Storm",
+        "partOfSpeech": "noun",
+        "phonetic": "/stɔːm/",
+        "mmMeaning": "မုန်တိုင်း",
+        "exampleEn": "Stay indoors until the summer storm passes.",
+        "exampleMm": "နွေရာသီမုန်တိုင်း ငြိမ်သွားတဲ့အထိ အိမ်ထဲမှာပဲ နေပါ။",
+        "usageTipMm": "'thunderstorm' (မိုးကြိုးမုန်တိုင်း) ဟုလည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d63-w3",
+        "word": "Humid",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈhjuː.mɪd/",
+        "mmMeaning": "စိုထိုင်းသော",
+        "exampleEn": "The air feels very humid right before the rain.",
+        "exampleMm": "မိုးမရွာခင် လေထုက အရမ်းစိုထိုင်းနေသလို ခံစားရတယ်။",
+        "usageTipMm": "'hot and humid' (ပူအိုက်စိုထိုင်းသော) ဟု တွဲသုံးလေ့ရှိသည်။"
+      },
+      {
+        "id": "a2-d63-w4",
+        "word": "Emergency",
+        "partOfSpeech": "noun",
+        "phonetic": "/ɪˈmɜː.dʒən.si/",
+        "mmMeaning": "အရေးပေါ်အခြေအနေ",
+        "exampleEn": "Save the local emergency numbers on your phone.",
+        "exampleMm": "ဒေသခံအရေးပေါ်ဖုန်းနံပါတ်တွေကို ဖုန်းထဲ မှတ်ထားပါ။",
+        "usageTipMm": "'in case of emergency' (အရေးပေါ်ဖြစ်လာပါက)။"
+      },
+      {
+        "id": "a2-d63-w5",
+        "word": "Flashlight",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈflæʃ.laɪt/",
+        "mmMeaning": "ဓာတ်မီး",
+        "exampleEn": "Keep a charged flashlight ready during power cuts.",
+        "exampleMm": "မီးပျက်ချိန်အတွက် အားအပြည့်သွင်းထားတဲ့ ဓာတ်မီးတစ်လက် အသင့်ထားပါ။",
+        "usageTipMm": "ဗြိတိသျှအင်္ဂလိပ်တွင် 'torch' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d63-w6",
+        "word": "Power cut",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpaʊ.ə kʌt/",
+        "mmMeaning": "မီးပျက်ခြင်း",
+        "exampleEn": "We had a short power cut during the heavy wind.",
+        "exampleMm": "လေပြင်းတိုက်တုန်း ခဏလောက် မီးပျက်သွားတယ်။",
+        "usageTipMm": "အမေရိကန်အင်္ဂလိပ်တွင် 'power outage' ဟု သုံးသည်။"
+      },
+      {
+        "id": "a2-d63-w7",
+        "word": "Shelter",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈʃel.tər/",
+        "mmMeaning": "ခိုလှုံရာ / အမိုးအကာ",
+        "exampleEn": "We found shelter under a shop roof during the downpour.",
+        "exampleMm": "မိုးသည်းနေတုန်း ဆိုင်အမိုးအောက်မှာ ခိုလှုံခဲ့ကြတယ်။",
+        "usageTipMm": "'take shelter' (ခိုလှုံသည်) ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d63-w8",
+        "word": "Warning",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈwɔː.nɪŋ/",
+        "mmMeaning": "သတိပေးချက်",
+        "exampleEn": "Officials issued a flood warning for low areas.",
+        "exampleMm": "အနိမ့်ပိုင်းနေရာတွေအတွက် ရေကြီးမှုသတိပေးချက် ထုတ်ပြန်ထားတယ်။",
+        "usageTipMm": "'issue a warning' (သတိပေးချက်ထုတ်ပြန်သည်)။"
+      }
+    ]
+  },
+  {
+    "day": 64,
+    "level": "A2",
+    "themeEn": "Study Skills & Exams",
+    "themeMm": "လေ့လာမှုစွမ်းရည်နှင့် စာမေးပွဲ",
+    "words": [
+      {
+        "id": "a2-d64-w1",
+        "word": "Notebook",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈnəʊt.bʊk/",
+        "mmMeaning": "မှတ်စုစာအုပ်",
+        "exampleEn": "Write new vocabulary words in a small notebook.",
+        "exampleMm": "ဝေါဟာရအသစ်တွေကို မှတ်စုစာအုပ်သေးသေးလေးထဲ ချရေးထားပါ။",
+        "usageTipMm": "'take notes' (မှတ်စုရေးသည်) ဟု သုံးသည်။"
+      },
+      {
+        "id": "a2-d64-w2",
+        "word": "Practice",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈpræk.tɪs/",
+        "mmMeaning": "လေ့ကျင့်သည်",
+        "exampleEn": "Practice speaking aloud for ten minutes every day.",
+        "exampleMm": "နေ့တိုင်း ဆယ်မိနစ်လောက် အသံထွက်ပြောပြီး လေ့ကျင့်ပါ။",
+        "usageTipMm": "နောက်တွင် '-ing' ထည့်သုံးပါ (practice speaking)။"
+      },
+      {
+        "id": "a2-d64-w3",
+        "word": "Memorize",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈmem.ə.raɪz/",
+        "mmMeaning": "အလွတ်ကျက်မှတ်သည်",
+        "exampleEn": "Using words in sentences is better than just memorizing lists.",
+        "exampleMm": "စာရင်းအလွတ်ကျက်တာထက် ဝါကျထဲထည့်သုံးတာက ပိုကောင်းတယ်။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'memorise' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d64-w4",
+        "word": "Mistake",
+        "partOfSpeech": "noun",
+        "phonetic": "/mɪˈsteɪk/",
+        "mmMeaning": "အမှား",
+        "exampleEn": "Do not be afraid to make mistakes when learning.",
+        "exampleMm": "သင်ယူနေချိန်မှာ အမှားလုပ်မိမှာ မကြောက်ပါနဲ့။",
+        "usageTipMm": "'make a mistake' ဟု သုံးပါ ('do a mistake' မဟုတ်ပါ)။"
+      },
+      {
+        "id": "a2-d64-w5",
+        "word": "Focus",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈfəʊ.kəs/",
+        "mmMeaning": "အာရုံစိုက်သည်",
+        "exampleEn": "Turn off notifications so you can focus better.",
+        "exampleMm": "ပိုပြီးအာရုံစိုက်နိုင်အောင် ဖုန်းအသိပေးချက်တွေ ပိတ်ထားပါ။",
+        "usageTipMm": "'focus on' ဟု 'on' ဖြင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d64-w6",
+        "word": "Quiz",
+        "partOfSpeech": "noun",
+        "phonetic": "/kwɪz/",
+        "mmMeaning": "ဉာဏ်စမ်း / စမ်းသပ်စစ်ဆေးမှု",
+        "exampleEn": "A short quiz at the end helps check what you remember.",
+        "exampleMm": "အဆုံးမှာ ဉာဏ်စမ်းအတိုလေးဖြေတာက မှတ်မိမမိ စစ်ဆေးပေးတယ်။",
+        "usageTipMm": "အများကိန်းမှာ 'quizzes' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d64-w7",
+        "word": "Explain",
+        "partOfSpeech": "verb",
+        "phonetic": "/ɪkˈspleɪn/",
+        "mmMeaning": "ရှင်းပြသည်",
+        "exampleEn": "Could you explain this grammar rule one more time?",
+        "exampleMm": "ဒီသဒ္ဒါစည်းမျဉ်းကို နောက်တစ်ခေါက်လောက် ရှင်းပြပေးနိုင်မလား။",
+        "usageTipMm": "'explain something to someone' ဟု သုံးပါ ('explain me' မဟုတ်ပါ)။"
+      },
+      {
+        "id": "a2-d64-w8",
+        "word": "Result",
+        "partOfSpeech": "noun",
+        "phonetic": "/rɪˈzʌlt/",
+        "mmMeaning": "ရလဒ်",
+        "exampleEn": "She felt relieved when her exam results came out.",
+        "exampleMm": "စာမေးပွဲရလဒ်ထွက်လာတော့ သူမ စိတ်အေးသွားတယ်။",
+        "usageTipMm": "'exam results' / 'test results' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 65,
+    "level": "A2",
+    "themeEn": "Office & Coworkers",
+    "themeMm": "ရုံးခန်းနှင့် လုပ်ဖော်ကိုင်ဖက်များ",
+    "words": [
+      {
+        "id": "a2-d65-w1",
+        "word": "Colleague",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkɒl.iːɡ/",
+        "mmMeaning": "လုပ်ဖော်ကိုင်ဖက်",
+        "exampleEn": "My colleague helped me format the presentation slides.",
+        "exampleMm": "လုပ်ဖော်ကိုင်ဖက်က ကျွန်တော့်ဆလိုက်တွေကို ကူညီပြင်ဆင်ပေးခဲ့တယ်။",
+        "usageTipMm": "'coworker' နှင့် အဓိပ္ပာယ်တူပြီး ပိုယဉ်ကျေးတရားဝင်သည်။"
+      },
+      {
+        "id": "a2-d65-w2",
+        "word": "Meeting",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmiː.tɪŋ/",
+        "mmMeaning": "အစည်းအဝေး",
+        "exampleEn": "The weekly team meeting starts at ten.",
+        "exampleMm": "အပတ်စဉ်အဖွဲ့အစည်းအဝေးက ဆယ်နာရီမှာ စတယ်။",
+        "usageTipMm": "'attend / hold a meeting' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d65-w3",
+        "word": "Print",
+        "partOfSpeech": "verb",
+        "phonetic": "/prɪnt/",
+        "mmMeaning": "ပရင့်ထုတ်သည်",
+        "exampleEn": "Please print two copies of the signed form.",
+        "exampleMm": "လက်မှတ်ထိုးထားတဲ့ဖောင်ကို နှစ်စောင် ပရင့်ထုတ်ပေးပါ။",
+        "usageTipMm": "'print out' (စာရွက်ထုတ်သည်) ဟုလည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d65-w4",
+        "word": "Folder",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈfəʊl.dər/",
+        "mmMeaning": "ဖိုင်တွဲ",
+        "exampleEn": "Save all project photos in one shared folder.",
+        "exampleMm": "စီမံကိန်းဓာတ်ပုံအားလုံးကို မျှဝေထားတဲ့ဖိုင်တွဲတစ်ခုထဲ သိမ်းပါ။",
+        "usageTipMm": "ကွန်ပျူတာဖိုင်တွဲနှင့် စာရွက်ဖိုင်တွဲ နှစ်မျိုးလုံးအတွက် သုံးသည်။"
+      },
+      {
+        "id": "a2-d65-w5",
+        "word": "Shift",
+        "partOfSpeech": "noun",
+        "phonetic": "/ʃɪft/",
+        "mmMeaning": "အလုပ်ဆိုင်းချိန်",
+        "exampleEn": "She works the morning shift from seven to three.",
+        "exampleMm": "သူမ မနက်ခုနစ်နာရီကနေ နေ့လယ်သုံးနာရီ မနက်ဆိုင်းဆင်းတယ်။",
+        "usageTipMm": "'morning shift / night shift' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d65-w6",
+        "word": "Break",
+        "partOfSpeech": "noun",
+        "phonetic": "/breɪk/",
+        "mmMeaning": "နားချိန်",
+        "exampleEn": "Let us grab coffee during our fifteen-minute break.",
+        "exampleMm": "ဆယ့်ငါးမိနစ်နားချိန်မှာ ကော်ဖီသွားဝယ်သောက်ကြရအောင်။",
+        "usageTipMm": "'take a break' (ခဏအနားယူသည်)။"
+      },
+      {
+        "id": "a2-d65-w7",
+        "word": "Manager",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmæn.ɪ.dʒər/",
+        "mmMeaning": "မန်နေဂျာ / ကြီးကြပ်သူ",
+        "exampleEn": "Ask your manager before approving extra overtime.",
+        "exampleMm": "အချိန်ပိုအပိုခွင့်မပြုခင် မန်နေဂျာကို အရင်မေးပါ။",
+        "usageTipMm": "'line manager' (တိုက်ရိုက်ကြီးကြပ်သူ)။"
+      },
+      {
+        "id": "a2-d65-w8",
+        "word": "Salary",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsæl.ər.i/",
+        "mmMeaning": "လစာ",
+        "exampleEn": "Her monthly salary is transferred on the last Friday.",
+        "exampleMm": "သူမရဲ့လစာကို လကုန်သောကြာနေ့မှာ ဘဏ်ကနေ လွှဲပေးတယ်။",
+        "usageTipMm": "လစဉ်ပုံမှန်လစာကို 'salary' ဟု ခေါ်ပြီး နာရီ/နေ့စားခကို 'wage' ခေါ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 66,
+    "level": "A2",
+    "themeEn": "Weekend Trips & Sightseeing",
+    "themeMm": "စနေတနင်္ဂနွေခရီးနှင့် လည်ပတ်ခြင်း",
+    "words": [
+      {
+        "id": "a2-d66-w1",
+        "word": "Scenery",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsiː.nər.i/",
+        "mmMeaning": "သဘာဝရှုခင်း",
+        "exampleEn": "The mountain scenery along the train ride was breathtaking.",
+        "exampleMm": "ရထားလမ်းတစ်လျှောက် တောင်တန်းရှုခင်းတွေက ရင်သပ်ရှုမောစရာပါပဲ။",
+        "usageTipMm": "မရေတွက်နိုင်သောနာမ်ဖြစ်၍ 'sceneries' ဟု 's' မထည့်ပါနှင့်။"
+      },
+      {
+        "id": "a2-d66-w2",
+        "word": "Souvenir",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˌsuː.vənˈɪər/",
+        "mmMeaning": "အမှတ်တရလက်ဆောင်ပစ္စည်း",
+        "exampleEn": "I picked up handmade lacquer bowls as souvenirs.",
+        "exampleMm": "အမှတ်တရလက်ဆောင်အဖြစ် လက်လုပ်ယွန်းခွက်လေးတွေ ဝယ်ခဲ့တယ်။",
+        "usageTipMm": "'soo-vuh-NEER' ဟု အသံထွက်ပါ။"
+      },
+      {
+        "id": "a2-d66-w3",
+        "word": "Temple",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtem.pəl/",
+        "mmMeaning": "ဘုရားကျောင်း / စေတီပုထိုး",
+        "exampleEn": "We watched the sunrise near an ancient brick temple.",
+        "exampleMm": "ရှေးဟောင်းအုတ်စေတီနားမှာ နေထွက်ချိန်ကို ကြည့်ခဲ့ကြတယ်။",
+        "usageTipMm": "'visit a temple' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d66-w4",
+        "word": "Landmark",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈlænd.mɑːk/",
+        "mmMeaning": "ထင်ရှားသောအထိမ်းအမှတ်နေရာ",
+        "exampleEn": "The clock tower is the city's most recognizable landmark.",
+        "exampleMm": "နာရီစင်က မြို့ရဲ့ အထင်ရှားဆုံးအထိမ်းအမှတ်နေရာပါ။",
+        "usageTipMm": "လမ်းညွှန်ရာတွင် မှတ်သားစရာနေရာအဖြစ်လည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d66-w5",
+        "word": "Picnic",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpɪk.nɪk/",
+        "mmMeaning": "ပျော်ပွဲစားထွက်ခြင်း",
+        "exampleEn": "We packed sandwiches and fruit for a lakeside picnic.",
+        "exampleMm": "ကန်ဘေးပျော်ပွဲစားထွက်ဖို့ ဆင်းဒဝစ်ချ်နဲ့ သစ်သီးတွေ ထုပ်သွားခဲ့ကြတယ်။",
+        "usageTipMm": "'have / go on a picnic' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d66-w6",
+        "word": "Map",
+        "partOfSpeech": "noun",
+        "phonetic": "/mæp/",
+        "mmMeaning": "မြေပုံ",
+        "exampleEn": "Download an offline map before heading into the hills.",
+        "exampleMm": "တောင်ပေါ်မတက်ခင် အော့ဖ်လိုင်းမြေပုံ ဒေါင်းလုဒ်ဆွဲထားပါ။",
+        "usageTipMm": "'read a map' (မြေပုံကြည့်သည်)။"
+      },
+      {
+        "id": "a2-d66-w7",
+        "word": "Crowded",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈkraʊ.dɪd/",
+        "mmMeaning": "လူစည်ကားကျပ်သိပ်သော",
+        "exampleEn": "The night market gets crowded after seven.",
+        "exampleMm": "ညဈေးက ခုနစ်နာရီကျော်ရင် လူအရမ်းစည်ကားလာတယ်။",
+        "usageTipMm": "'crowded with' ဟု 'with' ဖြင့် တွဲသုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d66-w8",
+        "word": "Relaxing",
+        "partOfSpeech": "adjective",
+        "phonetic": "/rɪˈlæk.sɪŋ/",
+        "mmMeaning": "စိတ်အပန်းပြေစေသော",
+        "exampleEn": "A quiet boat trip at sunset felt wonderfully relaxing.",
+        "exampleMm": "နေဝင်ချိန် လှေအေးအေးလေးစီးရတာ အရမ်းစိတ်အပန်းပြေစေတယ်။",
+        "usageTipMm": "နေရာ/လှုပ်ရှားမှုအတွက် '-ing' (relaxing) နှင့် ခံစားချက်အတွက် '-ed' (relaxed) သုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 67,
+    "level": "A2",
+    "themeEn": "Cleaning & Home Care",
+    "themeMm": "သန့်ရှင်းရေးနှင့် အိမ်ထိန်းသိမ်းမှု",
+    "words": [
+      {
+        "id": "a2-d67-w1",
+        "word": "Sweep",
+        "partOfSpeech": "verb",
+        "phonetic": "/swiːp/",
+        "mmMeaning": "တံမြက်စည်းလှည်းသည်",
+        "exampleEn": "I sweep the front porch every morning before breakfast.",
+        "exampleMm": "မနက်စာမစားခင် မနက်တိုင်း အိမ်ရှေ့ဝရန်တာ တံမြက်စည်းလှည်းတယ်။",
+        "usageTipMm": "အတိတ်ကာလမှာ 'swept' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d67-w2",
+        "word": "Laundry",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈlɔːn.dri/",
+        "mmMeaning": "အဝတ်လျှော်ခြင်း / လျှော်ရမည့်အဝတ်များ",
+        "exampleEn": "Saturday morning is when I usually do the laundry.",
+        "exampleMm": "စနေမနက်ခင်းက ပုံမှန်အဝတ်လျှော်တဲ့အချိန်ပါ။",
+        "usageTipMm": "'do the laundry' (အဝတ်လျှော်သည်) ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d67-w3",
+        "word": "Tidy",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈtaɪ.di/",
+        "mmMeaning": "သပ်ရပ်သန့်ရှင်းသော",
+        "exampleEn": "Keeping the kitchen tidy makes cooking much faster.",
+        "exampleMm": "မီးဖိုချောင်သပ်ရပ်နေတာက ဟင်းချက်ရတာ ပိုမြန်စေတယ်။",
+        "usageTipMm": "ကြိယာအဖြစ် 'tidy up' (သိမ်းဆည်းသပ်ရပ်အောင်လုပ်သည်) ဟု သုံးသည်။"
+      },
+      {
+        "id": "a2-d67-w4",
+        "word": "Dust",
+        "partOfSpeech": "noun",
+        "phonetic": "/dʌst/",
+        "mmMeaning": "ဖုန်မှုန့်",
+        "exampleEn": "Wipe the dust off the bookshelf once a week.",
+        "exampleMm": "တစ်ပတ်တစ်ခါ စာအုပ်စင်ပေါ်က ဖုန်တွေ သုတ်ပါ။",
+        "usageTipMm": "ကြိယာအဖြစ် 'dust the shelves' (ဖုန်သုတ်သည်) ဟုလည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d67-w5",
+        "word": "Trash",
+        "partOfSpeech": "noun",
+        "phonetic": "/træʃ/",
+        "mmMeaning": "အမှိုက်",
+        "exampleEn": "Remember to take out the trash before the truck arrives.",
+        "exampleMm": "အမှိုက်ကားမလာခင် အမှိုက်ထုတ်ပစ်ဖို့ မမေ့နဲ့နော်။",
+        "usageTipMm": "ဗြိတိသျှအင်္ဂလိပ်တွင် 'rubbish' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d67-w6",
+        "word": "Sponge",
+        "partOfSpeech": "noun",
+        "phonetic": "/spʌndʒ/",
+        "mmMeaning": "ရေမြှုပ်",
+        "exampleEn": "Rinse the kitchen sponge thoroughly after washing dishes.",
+        "exampleMm": "ပန်းကန်ဆေးပြီးရင် မီးဖိုချောင်ရေမြှုပ်ကို သေချာရေဆေးထားပါ။",
+        "usageTipMm": "'spunj' ဟု အသံထွက်ပါ။"
+      },
+      {
+        "id": "a2-d67-w7",
+        "word": "Fold",
+        "partOfSpeech": "verb",
+        "phonetic": "/fəʊld/",
+        "mmMeaning": "ခေါက်သည်",
+        "exampleEn": "Fold the dry clothes right away so they do not wrinkle.",
+        "exampleMm": "မတွန့်သွားအောင် ခြောက်တဲ့အဝတ်တွေကို ချက်ချင်းခေါက်သိမ်းပါ။",
+        "usageTipMm": "'fold clothes' (အဝတ်ခေါက်သည်)။"
+      },
+      {
+        "id": "a2-d67-w8",
+        "word": "Organize",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈɔː.ɡən.aɪz/",
+        "mmMeaning": "စနစ်တကျစီစဉ်သိမ်းဆည်းသည်",
+        "exampleEn": "Small baskets help organize chargers and cables.",
+        "exampleMm": "ခြင်းတောင်းသေးသေးလေးတွေက အားသွင်းကြိုးတွေကို စနစ်တကျသိမ်းဖို့ ကူညီပေးတယ်။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'organise' ဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 68,
+    "level": "A2",
+    "themeEn": "Online Shopping & Reviews",
+    "themeMm": "အွန်လိုင်းဈေးဝယ်ခြင်းနှင့် သုံးသပ်ချက်",
+    "words": [
+      {
+        "id": "a2-d68-w1",
+        "word": "Cart",
+        "partOfSpeech": "noun",
+        "phonetic": "/kɑːt/",
+        "mmMeaning": "ဈေးဝယ်ခြင်းတောင်း",
+        "exampleEn": "Add the items to your cart to check the total shipping fee.",
+        "exampleMm": "စုစုပေါင်းပို့ခကြည့်ဖို့ ပစ္စည်းတွေကို ဈေးဝယ်ခြင်းတောင်းထဲ ထည့်ပါ။",
+        "usageTipMm": "'add to cart' (ခြင်းတောင်းထဲထည့်သည်)။"
+      },
+      {
+        "id": "a2-d68-w2",
+        "word": "Shipping",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈʃɪp.ɪŋ/",
+        "mmMeaning": "ပစ္စည်းပို့ဆောင်မှု",
+        "exampleEn": "Orders over thirty thousand kyats qualify for free shipping.",
+        "exampleMm": "ကျပ်သုံးသောင်းအထက် မှာယူမှုတွေအတွက် ပို့ဆောင်ခ အခမဲ့ဖြစ်ပါတယ်။",
+        "usageTipMm": "'free shipping' (ပို့ခအခမဲ့)။"
+      },
+      {
+        "id": "a2-d68-w3",
+        "word": "Track",
+        "partOfSpeech": "verb",
+        "phonetic": "/træk/",
+        "mmMeaning": "ခြေရာခံစစ်ဆေးသည်",
+        "exampleEn": "You can track your parcel using the code in your message.",
+        "exampleMm": "မက်ဆေ့ချ်ထဲက ကုဒ်နဲ့ သင့်ပါဆယ်ဘယ်ရောက်နေလဲ စစ်ဆေးနိုင်တယ်။",
+        "usageTipMm": "'track an order' (မှာထားသောပစ္စည်းကို ခြေရာခံစစ်ဆေးသည်)။"
+      },
+      {
+        "id": "a2-d68-w4",
+        "word": "Parcel",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpɑː.səl/",
+        "mmMeaning": "ပါဆယ်ထုပ်",
+        "exampleEn": "The courier left your parcel with the building guard.",
+        "exampleMm": "ပို့ဆောင်ရေးဝန်ထမ်းက ပါဆယ်ထုပ်ကို တိုက်လုံခြုံရေးဆီမှာ ထားခဲ့တယ်။",
+        "usageTipMm": "အမေရိကန်အင်္ဂလိပ်တွင် 'package' ဟု ပိုသုံးသည်။"
+      },
+      {
+        "id": "a2-d68-w5",
+        "word": "Rating",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈreɪ.tɪŋ/",
+        "mmMeaning": "အဆင့်သတ်မှတ်ချက်",
+        "exampleEn": "Check both the star rating and recent photo comments.",
+        "exampleMm": "ကြယ်ပွင့်အဆင့်သတ်မှတ်ချက်ရော လတ်တလောဓာတ်ပုံမှတ်ချက်တွေပါ ကြည့်ပါ။",
+        "usageTipMm": "'five-star rating' (ကြယ်ငါးပွင့်အဆင့်)။"
+      },
+      {
+        "id": "a2-d68-w6",
+        "word": "Seller",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsel.ər/",
+        "mmMeaning": "ရောင်းချသူ",
+        "exampleEn": "Message the seller to confirm the exact size chart.",
+        "exampleMm": "ဆိုဒ်ဇယားအတိအကျသေချာအောင် ရောင်းသူကို မက်ဆေ့ချ်ပို့မေးပါ။",
+        "usageTipMm": "'trusted seller' (ယုံကြည်စိတ်ချရသောရောင်းသူ)။"
+      },
+      {
+        "id": "a2-d68-w7",
+        "word": "Return",
+        "partOfSpeech": "verb",
+        "phonetic": "/rɪˈtɜːn/",
+        "mmMeaning": "ပြန်ပို့သည် / ပြန်အပ်သည်",
+        "exampleEn": "You have seven days to return unworn shoes.",
+        "exampleMm": "မစီးရသေးတဲ့ဖိနပ်တွေကို ခုနစ်ရက်အတွင်း ပြန်အပ်နိုင်ပါတယ်။",
+        "usageTipMm": "'return an item' (ပစ္စည်းပြန်အပ်သည်)။"
+      },
+      {
+        "id": "a2-d68-w8",
+        "word": "Voucher",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈvaʊ.tʃər/",
+        "mmMeaning": "လျှော့ဈေးဘောက်ချာ",
+        "exampleEn": "Apply the welcome voucher at checkout to save ten percent.",
+        "exampleMm": "ဆယ်ရာခိုင်နှုန်းသက်သာအောင် ငွေရှင်းချိန်မှာ ကြိုဆိုဘောက်ချာထည့်သုံးပါ။",
+        "usageTipMm": "'discount voucher' (လျှော့ဈေးဘောက်ချာ)။"
+      }
+    ]
+  },
+  {
+    "day": 69,
+    "level": "A2",
+    "themeEn": "Celebrations & Gift Giving",
+    "themeMm": "ပွဲတော်များနှင့် လက်ဆောင်ပေးခြင်း",
+    "words": [
+      {
+        "id": "a2-d69-w1",
+        "word": "Host",
+        "partOfSpeech": "noun",
+        "phonetic": "/həʊst/",
+        "mmMeaning": "အိမ်ရှင် / ပွဲစီစဉ်ဧည့်ခံသူ",
+        "exampleEn": "Bring a small box of fruit to thank the host.",
+        "exampleMm": "အိမ်ရှင်ကို ကျေးဇူးတင်တဲ့အနေနဲ့ သစ်သီးဘူးသေးသေးလေး ယူသွားပါ။",
+        "usageTipMm": "ကြိယာအဖြစ် 'host a dinner' (ညစာဧည့်ခံသည်) ဟု သုံးသည်။"
+      },
+      {
+        "id": "a2-d69-w2",
+        "word": "Guest",
+        "partOfSpeech": "noun",
+        "phonetic": "/ɡest/",
+        "mmMeaning": "ဧည့်သည်",
+        "exampleEn": "Every guest received a handwritten thank-you card.",
+        "exampleMm": "ဧည့်သည်တိုင်း လက်ရေးနဲ့ရေးထားတဲ့ ကျေးဇူးတင်ကတ်လေး ရခဲ့ကြတယ်။",
+        "usageTipMm": "'welcome guests' (ဧည့်သည်များကို ကြိုဆိုသည်)။"
+      },
+      {
+        "id": "a2-d69-w3",
+        "word": "Decoration",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˌdek.əˈreɪ.ʃən/",
+        "mmMeaning": "အလှဆင်ပစ္စည်း",
+        "exampleEn": "Paper lanterns made simple, warm decorations.",
+        "exampleMm": "စက္ကူမီးပုံးလေးတွေက ရိုးရှင်းပြီး နွေးထွေးတဲ့အလှဆင်မှု ဖြစ်စေတယ်။",
+        "usageTipMm": "'put up decorations' (အလှဆင်ပစ္စည်းများ ချိတ်ဆွဲသည်)။"
+      },
+      {
+        "id": "a2-d69-w4",
+        "word": "Toast",
+        "partOfSpeech": "noun",
+        "phonetic": "/təʊst/",
+        "mmMeaning": "ဆုတောင်းဂုဏ်ပြုခွက်မြှောက်ခြင်း",
+        "exampleEn": "Her father raised a short toast to the newlyweds.",
+        "exampleMm": "သူမအဖေက ကြင်စဦးဇနီးမောင်နှံအတွက် ဆုတောင်းခွက်မြှောက်ဂုဏ်ပြုခဲ့တယ်။",
+        "usageTipMm": "'make / raise a toast' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d69-w5",
+        "word": "Wrap",
+        "partOfSpeech": "verb",
+        "phonetic": "/ræp/",
+        "mmMeaning": "ထုပ်ပိုးသည်",
+        "exampleEn": "Can the shop wrap this scarf as a birthday gift?",
+        "exampleMm": "ဒီပဝါကို မွေးနေ့လက်ဆောင်အဖြစ် ဆိုင်က ထုပ်ပေးနိုင်မလား။",
+        "usageTipMm": "'w' အသံမထွက်ဘဲ 'ရက်ပ်' ဟု ရွတ်ပါ။"
+      },
+      {
+        "id": "a2-d69-w6",
+        "word": "Thoughtful",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈθɔːt.fəl/",
+        "mmMeaning": "အလိုက်သိသော / ဂရုတစိုက်ရွေးချယ်ထားသော",
+        "exampleEn": "A handwritten note makes even a small gift feel thoughtful.",
+        "exampleMm": "လက်ရေးမှတ်စုလေးတစ်ခုက လက်ဆောင်အသေးလေးကိုတောင် တန်ဖိုးရှိပြီး နွေးထွေးစေတယ်။",
+        "usageTipMm": "လူနှင့် လက်ဆောင်နှစ်မျိုးလုံးအတွက် သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d69-w7",
+        "word": "Tradition",
+        "partOfSpeech": "noun",
+        "phonetic": "/trəˈdɪʃ.ən/",
+        "mmMeaning": "ရိုးရာဓလေ့",
+        "exampleEn": "Eating together on New Year's Eve is our family tradition.",
+        "exampleMm": "နှစ်သစ်ကူးအကြိုညမှာ အတူစားသောက်တာက ကျွန်တော်တို့မိသားစုဓလေ့ပါ။",
+        "usageTipMm": "'family tradition' (မိသားစုဓလေ့)။"
+      },
+      {
+        "id": "a2-d69-w8",
+        "word": "Surprise",
+        "partOfSpeech": "noun",
+        "phonetic": "/səˈpraɪz/",
+        "mmMeaning": "အံ့ဩစရာအစီအစဉ်",
+        "exampleEn": "We kept the graduation dinner a complete surprise.",
+        "exampleMm": "ဘွဲ့ရဂုဏ်ပြုညစာစားပွဲကို လုံးဝအံ့ဩသွားအောင် လျှို့ဝှက်ထားခဲ့ကြတယ်။",
+        "usageTipMm": "'surprise party' (အံ့ဩစရာပါတီ)။"
+      }
+    ]
+  },
+  {
+    "day": 70,
+    "level": "A2",
+    "themeEn": "Driving & Road Safety",
+    "themeMm": "ကားမောင်းခြင်းနှင့် လမ်းအန္တရာယ်ကင်းရှင်းရေး",
+    "words": [
+      {
+        "id": "a2-d70-w1",
+        "word": "Helmet",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈhel.mət/",
+        "mmMeaning": "ဆိုင်ကယ်ဦးထုပ်",
+        "exampleEn": "Fasten your helmet strap properly before riding.",
+        "exampleMm": "ဆိုင်ကယ်မမောင်းခင် ဦးထုပ်ကြိုးကို သေချာချိတ်ပါ။",
+        "usageTipMm": "'wear a helmet' (ဦးထုပ်ဆောင်းသည်)။"
+      },
+      {
+        "id": "a2-d70-w2",
+        "word": "Seatbelt",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsiːt.belt/",
+        "mmMeaning": "ထိုင်ခုံခါးပတ်",
+        "exampleEn": "Everyone in the car should wear a seatbelt, even in the back.",
+        "exampleMm": "နောက်ခန်းမှာထိုင်ရင်တောင် ကားပေါ်ကလူတိုင်း ခါးပတ်ပတ်သင့်တယ်။",
+        "usageTipMm": "'fasten your seatbelt' (ခါးပတ်ပတ်သည်)။"
+      },
+      {
+        "id": "a2-d70-w3",
+        "word": "Intersection",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˌɪn.təˈsek.ʃən/",
+        "mmMeaning": "လမ်းဆုံ",
+        "exampleEn": "Slow down when approaching a busy intersection.",
+        "exampleMm": "လူရှုပ်တဲ့လမ်းဆုံနားရောက်ရင် အရှိန်လျှော့ပါ။",
+        "usageTipMm": "ဗြိတိသျှအင်္ဂလိပ်တွင် 'crossroads / junction' ဟုလည်း ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d70-w4",
+        "word": "Brake",
+        "partOfSpeech": "verb",
+        "phonetic": "/breɪk/",
+        "mmMeaning": "ဘရိတ်အုပ်သည်",
+        "exampleEn": "Keep enough space so you do not have to brake suddenly.",
+        "exampleMm": "ရုတ်တရက်ဘရိတ်မအုပ်ရအောင် ရှေ့ကားနဲ့ အကွာအဝေးလုံလောက်အောင် ချန်မောင်းပါ။",
+        "usageTipMm": "'break' (ချိုးသည်) နှင့် အသံတူသော်လည်း စာလုံးပေါင်းကွဲသည်။"
+      },
+      {
+        "id": "a2-d70-w5",
+        "word": "License",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈlaɪ.səns/",
+        "mmMeaning": "ယာဉ်မောင်းလိုင်စင်",
+        "exampleEn": "Carry your driver's license whenever you drive.",
+        "exampleMm": "ကားမောင်းတိုင်း ယာဉ်မောင်းလိုင်စင် အမြဲယူသွားပါ။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'driving licence' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d70-w6",
+        "word": "Fuel",
+        "partOfSpeech": "noun",
+        "phonetic": "/fjʊəl/",
+        "mmMeaning": "လောင်စာဆီ",
+        "exampleEn": "We stopped to fill up on fuel before leaving town.",
+        "exampleMm": "မြို့ကမထွက်ခင် ဆီအပြည့်ဖြည့်ဖို့ ခဏရပ်ခဲ့ကြတယ်။",
+        "usageTipMm": "ဓာတ်ဆီ၊ ဒီဇယ်အားလုံးကို ခြုံငုံခေါ်သည်။"
+      },
+      {
+        "id": "a2-d70-w7",
+        "word": "Traffic jam",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtræf.ɪk dʒæm/",
+        "mmMeaning": "ယာဉ်ကြောပိတ်ဆို့မှု",
+        "exampleEn": "Leave fifteen minutes early to avoid the morning traffic jam.",
+        "exampleMm": "မနက်ပိုင်းကားပိတ်တာရှောင်ဖို့ ဆယ့်ငါးမိနစ်စောထွက်ပါ။",
+        "usageTipMm": "'stuck in a traffic jam' (ကားပိတ်မိနေသည်)။"
+      },
+      {
+        "id": "a2-d70-w8",
+        "word": "Parking",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpɑː.kɪŋ/",
+        "mmMeaning": "ကားရပ်နားရာနေရာ",
+        "exampleEn": "Free parking is available behind the café.",
+        "exampleMm": "ကော်ဖီဆိုင်အနောက်ဘက်မှာ အခမဲ့ကားရပ်နားရာ ရှိပါတယ်။",
+        "usageTipMm": "'find parking' (ကားပါကင်နေရာရှာသည်)။"
+      }
+    ]
+  },
+  {
+    "day": 71,
+    "level": "A2",
+    "themeEn": "Feelings & Empathy",
+    "themeMm": "ခံစားချက်များနှင့် စာနာနားလည်မှု",
+    "words": [
+      {
+        "id": "a2-d71-w1",
+        "word": "Relieved",
+        "partOfSpeech": "adjective",
+        "phonetic": "/rɪˈliːvd/",
+        "mmMeaning": "စိတ်အေးသွားသော / သက်ပြင်းချနိုင်သော",
+        "exampleEn": "I felt so relieved when I found my lost wallet.",
+        "exampleMm": "ပျောက်သွားတဲ့ပိုက်ဆံအိတ် ပြန်တွေ့တော့ အရမ်းစိတ်အေးသွားတယ်။",
+        "usageTipMm": "'feel relieved' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d71-w2",
+        "word": "Nervous",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈnɜː.vəs/",
+        "mmMeaning": "စိတ်လှုပ်ရှားစိုးရိမ်သော",
+        "exampleEn": "It is completely normal to feel nervous before an interview.",
+        "exampleMm": "အင်တာဗျူးမတိုင်ခင် စိတ်လှုပ်ရှားတာက လုံးဝပုံမှန်ပါပဲ။",
+        "usageTipMm": "'nervous about' ဟု 'about' ဖြင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d71-w3",
+        "word": "Disappointed",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌdɪs.əˈpɔɪn.tɪd/",
+        "mmMeaning": "စိတ်ပျက်မိသော",
+        "exampleEn": "He was disappointed that the outdoor match was rained out.",
+        "exampleMm": "မိုးရွာလို့ ကွင်းပြင်ပွဲပျက်သွားတဲ့အတွက် သူ စိတ်ပျက်သွားတယ်။",
+        "usageTipMm": "'disappointed with / in / that' ဟု တွဲသုံးသည်။"
+      },
+      {
+        "id": "a2-d71-w4",
+        "word": "Encourage",
+        "partOfSpeech": "verb",
+        "phonetic": "/ɪnˈkʌr.ɪdʒ/",
+        "mmMeaning": "အားပေးတိုက်တွန်းသည်",
+        "exampleEn": "Good friends encourage you when progress feels slow.",
+        "exampleMm": "တိုးတက်မှုနှေးနေသလိုခံစားရချိန်မှာ သူငယ်ချင်းကောင်းတွေက အားပေးတတ်တယ်။",
+        "usageTipMm": "'encourage someone to do' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d71-w5",
+        "word": "Curious",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈkjʊə.ri.əs/",
+        "mmMeaning": "စပ်စုသိချင်စိတ်ရှိသော / စိတ်ဝင်စားသော",
+        "exampleEn": "Stay curious and ask questions whenever something is unclear.",
+        "exampleMm": "သိချင်စိတ်အမြဲရှိပြီး မရှင်းတာရှိရင် မေးခွန်းမေးပါ။",
+        "usageTipMm": "'curious about' ဟု 'about' ဖြင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d71-w6",
+        "word": "Lonely",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈləʊn.li/",
+        "mmMeaning": "အထီးကျန်သော",
+        "exampleEn": "Moving to a new city can feel lonely at first.",
+        "exampleMm": "မြို့သစ်တစ်ခုကို ပြောင်းခါစမှာ အထီးကျန်သလို ခံစားရနိုင်တယ်။",
+        "usageTipMm": "'alone' က တစ်ယောက်တည်းရှိခြင်း၊ 'lonely' က အထီးကျန်ခံစားရခြင်း ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d71-w7",
+        "word": "Cheerful",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈtʃɪə.fəl/",
+        "mmMeaning": "ရွှင်လန်းတက်ကြွသော",
+        "exampleEn": "Her cheerful greeting brightened the whole office.",
+        "exampleMm": "သူမရဲ့ ရွှင်လန်းတဲ့နှုတ်ဆက်စကားက ရုံးတစ်ခုလုံးကို လန်းဆန်းသွားစေတယ်။",
+        "usageTipMm": "အပြုသဘောဆောင်သော ခံစားချက်/အမူအရာဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d71-w8",
+        "word": "Comfort",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈkʌm.fət/",
+        "mmMeaning": "နှစ်သိမ့်ပေးသည်",
+        "exampleEn": "She sat quietly to comfort her friend after the bad news.",
+        "exampleMm": "သတင်းဆိုးကြားပြီးနောက် သူငယ်ချင်းကို နှစ်သိမ့်ဖို့ သူမ တိတ်တဆိတ်ဘေးနားထိုင်ပေးခဲ့တယ်။",
+        "usageTipMm": "နာမ်အဖြစ် 'သက်သောင့်သက်သာရှိမှု' ဟုလည်း သုံးသည်။"
+      }
+    ]
+  },
+  {
+    "day": 72,
+    "level": "A2",
+    "themeEn": "Haircut, Salon & Self-Care",
+    "themeMm": "ဆံပင်ညှပ်ခြင်းနှင့် ကိုယ်ပိုင်ထိန်းသိမ်းမှု",
+    "words": [
+      {
+        "id": "a2-d72-w1",
+        "word": "Trim",
+        "partOfSpeech": "verb",
+        "phonetic": "/trɪm/",
+        "mmMeaning": "အဖျားညှပ်သည် / သပ်ရပ်အောင်ညှပ်သည်",
+        "exampleEn": "Just trim the ends by two centimeters, please.",
+        "exampleMm": "အဖျားလေး နှစ်စင်တီမီတာလောက်ပဲ ညှပ်ပေးပါ။",
+        "usageTipMm": "ဆံပင်အများကြီးမဖြတ်ဘဲ အနည်းငယ်သာညှပ်ခြင်း ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d72-w2",
+        "word": "Barber",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈbɑː.bər/",
+        "mmMeaning": "အမျိုးသားဆံပင်ညှပ်ဆရာ",
+        "exampleEn": "My neighborhood barber always remembers my favorite style.",
+        "exampleMm": "ရပ်ကွက်ထဲက ဆံပင်ညှပ်ဆရာက ကျွန်တော်ကြိုက်တဲ့ပုံစံကို အမြဲမှတ်မိတယ်။",
+        "usageTipMm": "'barbershop' (ဆံပင်ညှပ်ဆိုင်)။"
+      },
+      {
+        "id": "a2-d72-w3",
+        "word": "Shampoo",
+        "partOfSpeech": "noun",
+        "phonetic": "/ʃæmˈpuː/",
+        "mmMeaning": "ခေါင်းလျှော်ရည်",
+        "exampleEn": "Switch to a mild shampoo if your scalp feels dry.",
+        "exampleMm": "ဦးရေပြားခြောက်ရင် ပျော့ပျောင်းတဲ့ခေါင်းလျှော်ရည် ပြောင်းသုံးပါ။",
+        "usageTipMm": "ကြိယာအဖြစ်လည်း သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d72-w4",
+        "word": "Sunscreen",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsʌn.skriːn/",
+        "mmMeaning": "နေလောင်ကာခရင်မ်",
+        "exampleEn": "Apply sunscreen fifteen minutes before stepping outside.",
+        "exampleMm": "အပြင်မထွက်ခင် ဆယ့်ငါးမိနစ်အလိုမှာ နေလောင်ကာခရင်မ် လိမ်းပါ။",
+        "usageTipMm": "'wear / apply sunscreen' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d72-w5",
+        "word": "Moisturizer",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmɔɪs.tʃə.raɪ.zər/",
+        "mmMeaning": "အစိုဓာတ်ထိန်းခရင်မ်",
+        "exampleEn": "A light moisturizer keeps skin comfortable in dry air.",
+        "exampleMm": "ပေါ့ပါးတဲ့အစိုဓာတ်ထိန်းခရင်မ်က လေခြောက်တဲ့ရာသီမှာ အသားအရေကို သက်သောင့်သက်သာဖြစ်စေတယ်။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'moisturiser' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d72-w6",
+        "word": "Comb",
+        "partOfSpeech": "noun",
+        "phonetic": "/kəʊm/",
+        "mmMeaning": "ဘီး",
+        "exampleEn": "Keep a pocket comb in your travel pouch.",
+        "exampleMm": "ခရီးသွားအိတ်ထဲမှာ အိတ်ဆောင်ဘီးလေးတစ်ချောင်း ထည့်ထားပါ။",
+        "usageTipMm": "'b' အသံမထွက်ဘဲ 'ကိုမ်း' ဟု ရွတ်ပါ။"
+      },
+      {
+        "id": "a2-d72-w7",
+        "word": "Massage",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmæs.ɑːʒ/",
+        "mmMeaning": "အနှိပ်ခံခြင်း",
+        "exampleEn": "A quick shoulder massage eases tension after desk work.",
+        "exampleMm": "စားပွဲမှာအလုပ်လုပ်ပြီးရင် ပခုံးခဏနှိပ်ပေးတာက ညောင်းညာမှုပြေစေတယ်။",
+        "usageTipMm": "'message' (မက်ဆေ့ချ်) နှင့် အသံထွက်မမှားပါနှင့်။"
+      },
+      {
+        "id": "a2-d72-w8",
+        "word": "Refresh",
+        "partOfSpeech": "verb",
+        "phonetic": "/rɪˈfreʃ/",
+        "mmMeaning": "လန်းဆန်းစေသည်",
+        "exampleEn": "Splashing cool water on your face will refresh you instantly.",
+        "exampleMm": "မျက်နှာကို ရေအေးလေးနဲ့ဆေးလိုက်ရင် ချက်ချင်းလန်းဆန်းသွားလိမ့်မယ်။",
+        "usageTipMm": "'feel refreshed' (လန်းဆန်းသွားသည်)။"
+      }
+    ]
+  },
+  {
+    "day": 73,
+    "level": "A2",
+    "themeEn": "Pets & Animal Care",
+    "themeMm": "အိမ်မွေးတိရစ္ဆာန် စောင့်ရှောက်မှု",
+    "words": [
+      {
+        "id": "a2-d73-w1",
+        "word": "Vet",
+        "partOfSpeech": "noun",
+        "phonetic": "/vet/",
+        "mmMeaning": "တိရစ္ဆာန်ဆေးကုဆရာဝန်",
+        "exampleEn": "Take the puppy to the vet for its annual vaccine.",
+        "exampleMm": "ခွေးပေါက်လေးကို နှစ်စဉ်ကာကွယ်ဆေးထိုးဖို့ တိရစ္ဆာန်ဆေးခန်း ခေါ်သွားပါ။",
+        "usageTipMm": "veterinarian ၏ အတိုကောက်ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d73-w2",
+        "word": "Leash",
+        "partOfSpeech": "noun",
+        "phonetic": "/liːʃ/",
+        "mmMeaning": "ခွေးလည်ပတ်ကြိုး",
+        "exampleEn": "Keep your dog on a leash near busy roads.",
+        "exampleMm": "ကားရှုပ်တဲ့လမ်းနားမှာ ခွေးကို ကြိုးချည်ပြီးခေါ်သွားပါ။",
+        "usageTipMm": "'on a leash' (ကြိုးချည်ထားသော)။"
+      },
+      {
+        "id": "a2-d73-w3",
+        "word": "Adopt",
+        "partOfSpeech": "verb",
+        "phonetic": "/əˈdɒpt/",
+        "mmMeaning": "မွေးစားသည်",
+        "exampleEn": "They decided to adopt a rescue kitten from the shelter.",
+        "exampleMm": "သူတို့ ဂေဟာကနေ ကြောင်ပေါက်လေးတစ်ကောင် မွေးစားဖို့ ဆုံးဖြတ်လိုက်တယ်။",
+        "usageTipMm": "'adopt a pet' (အိမ်မွေးတိရစ္ဆာန်မွေးစားသည်)။"
+      },
+      {
+        "id": "a2-d73-w4",
+        "word": "Feed",
+        "partOfSpeech": "verb",
+        "phonetic": "/fiːd/",
+        "mmMeaning": "အစာကျွေးသည်",
+        "exampleEn": "Could you feed my fish while I am away this weekend?",
+        "exampleMm": "ဒီစနေတနင်္ဂနွေ ငါခရီးသွားတုန်း ငါးလေးတွေကို အစာကူကျွေးပေးနိုင်မလား။",
+        "usageTipMm": "အတိတ်ကာလမှာ 'fed' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d73-w5",
+        "word": "Collar",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkɒl.ər/",
+        "mmMeaning": "လည်ပတ်",
+        "exampleEn": "Put a contact tag on your pet's collar just in case.",
+        "exampleMm": "တစ်ခုခုဖြစ်ရင် ဆက်သွယ်လို့ရအောင် တိရစ္ဆာန်လည်ပတ်မှာ ဖုန်းနံပါတ်တံဆိပ် ချိတ်ထားပါ။",
+        "usageTipMm": "အင်္ကျီကော်လာကိုလည်း 'collar' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d73-w6",
+        "word": "Groom",
+        "partOfSpeech": "verb",
+        "phonetic": "/ɡruːm/",
+        "mmMeaning": "အမွှေးဖြီးသန့်ရှင်းပေးသည်",
+        "exampleEn": "Brushing twice a week helps groom long-haired cats.",
+        "exampleMm": "တစ်ပတ်နှစ်ကြိမ် ဘီးဖြီးပေးတာက အမွှေးရှည်ကြောင်တွေကို သပ်ရပ်စေတယ်။",
+        "usageTipMm": "'pet grooming' (အိမ်မွေးတိရစ္ဆာန် အလှပြင်သန့်ရှင်းရေး)။"
+      },
+      {
+        "id": "a2-d73-w7",
+        "word": "Gentle",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈdʒen.təl/",
+        "mmMeaning": "နူးညံ့သိမ်မွေ့သော",
+        "exampleEn": "Our old dog is very gentle with small children.",
+        "exampleMm": "ကျွန်တော်တို့ရဲ့ ခွေးကြီးက ကလေးငယ်လေးတွေနဲ့ဆို အရမ်းနူးညံ့တယ်။",
+        "usageTipMm": "'be gentle with' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d73-w8",
+        "word": "Playful",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈpleɪ.fəl/",
+        "mmMeaning": "ဆော့ကစားတတ်သော",
+        "exampleEn": "The playful puppy chased leaves across the yard.",
+        "exampleMm": "အဆော့သန်တဲ့ခွေးပေါက်လေးက ခြံထဲမှာ သစ်ရွက်တွေလိုက်ဖမ်းနေတယ်။",
+        "usageTipMm": "ပျော်တတ်ဆော့တတ်သော အမူအရာကို ဖော်ပြသည်။"
+      }
+    ]
+  },
+  {
+    "day": 74,
+    "level": "A2",
+    "themeEn": "Books, Libraries & Reading",
+    "themeMm": "စာအုပ်၊ စာကြည့်တိုက်နှင့် စာဖတ်ခြင်း",
+    "words": [
+      {
+        "id": "a2-d74-w1",
+        "word": "Borrow",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈbɒr.əʊ/",
+        "mmMeaning": "ငှားယူသည်",
+        "exampleEn": "You can borrow up to four books with a library card.",
+        "exampleMm": "စာကြည့်တိုက်ကတ်နဲ့ စာအုပ်လေးအုပ်အထိ ငှားယူနိုင်ပါတယ်။",
+        "usageTipMm": "'borrow from' (ငှားယူသည်) vs. 'lend to' (ငှားပေးသည်)။"
+      },
+      {
+        "id": "a2-d74-w2",
+        "word": "Chapter",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtʃæp.tər/",
+        "mmMeaning": "စာအုပ်အခန်း",
+        "exampleEn": "I read one chapter before turning off the light.",
+        "exampleMm": "မီးမပိတ်ခင် စာအုပ်တစ်ခန်း ဖတ်လေ့ရှိတယ်။",
+        "usageTipMm": "'first chapter' (ပထမအခန်း)။"
+      },
+      {
+        "id": "a2-d74-w3",
+        "word": "Author",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈɔː.θər/",
+        "mmMeaning": "စာရေးဆရာ",
+        "exampleEn": "Who is your favorite Myanmar short-story author?",
+        "exampleMm": "သင်အကြိုက်ဆုံး မြန်မာဝတ္ထုတိုစာရေးဆရာက ဘယ်သူလဲ။",
+        "usageTipMm": "စာအုပ်၊ ဆောင်းပါးရေးသားသူကို ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d74-w4",
+        "word": "Bookmark",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈbʊk.mɑːk/",
+        "mmMeaning": "စာမျက်နှာမှတ်ကတ်",
+        "exampleEn": "Use a bookmark instead of folding the page corners.",
+        "exampleMm": "စာရွက်ထောင့်ခေါက်မယ့်အစား စာမျက်နှာမှတ်ကတ်လေး သုံးပါ။",
+        "usageTipMm": "ဘရောက်ဇာတွင် ဝက်ဘ်ဆိုက်မှတ်ထားခြင်းကိုလည်း ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d74-w5",
+        "word": "Novel",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈnɒv.əl/",
+        "mmMeaning": "ဝတ္ထုရှည်",
+        "exampleEn": "She finished a gripping mystery novel over the weekend.",
+        "exampleMm": "စနေတနင်္ဂနွေအတွင်းမှာ သူမ စိတ်ဝင်စားစရာလျှို့ဝှက်ဝတ္ထုရှည်တစ်အုပ် ဖတ်ပြီးသွားတယ်။",
+        "usageTipMm": "'read a novel' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d74-w6",
+        "word": "Shelf",
+        "partOfSpeech": "noun",
+        "phonetic": "/ʃelf/",
+        "mmMeaning": "စာအုပ်စင်",
+        "exampleEn": "History books are on the top shelf by the window.",
+        "exampleMm": "သမိုင်းစာအုပ်တွေက ပြတင်းပေါက်နားက အပေါ်ဆုံးစင်မှာ ရှိတယ်။",
+        "usageTipMm": "အများကိန်းမှာ 'shelves' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d74-w7",
+        "word": "Magazine",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˌmæɡ.əˈziːn/",
+        "mmMeaning": "မဂ္ဂဇင်း",
+        "exampleEn": "I flipped through a travel magazine while waiting.",
+        "exampleMm": "စောင့်နေတုန်း ခရီးသွားမဂ္ဂဇင်းတစ်အုပ် လှန်ကြည့်နေခဲ့တယ်။",
+        "usageTipMm": "'mag-uh-ZEEN' ဟု အသံထွက်ပါ။"
+      },
+      {
+        "id": "a2-d74-w8",
+        "word": "Summary",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsʌm.ər.i/",
+        "mmMeaning": "အကျဉ်းချုပ်",
+        "exampleEn": "Read the back-cover summary to see if the book interests you.",
+        "exampleMm": "စာအုပ်စိတ်ဝင်စားဖို့ကောင်းမကောင်း ကျောဖုံးအကျဉ်းချုပ်ကို ဖတ်ကြည့်ပါ။",
+        "usageTipMm": "'in summary' (အကျဉ်းချုပ်အားဖြင့်)။"
+      }
+    ]
+  },
+  {
+    "day": 75,
+    "level": "A2",
+    "themeEn": "Café & Restaurant Requests",
+    "themeMm": "ကော်ဖီဆိုင်နှင့် စားသောက်ဆိုင်မှာယူမှု",
+    "words": [
+      {
+        "id": "a2-d75-w1",
+        "word": "Reservation",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˌrez.əˈveɪ.ʃən/",
+        "mmMeaning": "ကြိုတင်စားပွဲမှာယူမှု",
+        "exampleEn": "We made a dinner reservation for six people at seven.",
+        "exampleMm": "ခုနစ်နာရီအတွက် လူခြောက်ယောက်စာ ညစာစားပွဲ ကြိုမှာထားတယ်။",
+        "usageTipMm": "'make a reservation' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d75-w2",
+        "word": "Allergy",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈæl.ə.dʒi/",
+        "mmMeaning": "ဓာတ်မတည့်ခြင်း",
+        "exampleEn": "Please tell the waiter if you have a peanut allergy.",
+        "exampleMm": "မြေပဲနဲ့ဓာတ်မတည့်ရင် စားပွဲထိုးကို ကြိုပြောထားပါ။",
+        "usageTipMm": "'allergic to' (ဓာတ်မတည့်သော)။"
+      },
+      {
+        "id": "a2-d75-w3",
+        "word": "Vegetarian",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌvedʒ.ɪˈteə.ri.ən/",
+        "mmMeaning": "သက်သတ်လွတ်ဖြစ်သော",
+        "exampleEn": "Could you recommend two popular vegetarian dishes?",
+        "exampleMm": "လူကြိုက်များတဲ့ သက်သတ်လွတ်ဟင်းနှစ်မျိုးလောက် ညွှန်းပေးနိုင်မလား။",
+        "usageTipMm": "နာမ်အဖြစ်လည်း သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d75-w4",
+        "word": "Takeout",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈteɪk.aʊt/",
+        "mmMeaning": "ပါဆယ်ယူသွားခြင်း",
+        "exampleEn": "Let us grab noodle takeout and eat at home.",
+        "exampleMm": "ခေါက်ဆွဲပါဆယ်ဝယ်ပြီး အိမ်မှာပဲ စားကြရအောင်။",
+        "usageTipMm": "ဗြိတိသျှအင်္ဂလိပ်တွင် 'takeaway' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d75-w5",
+        "word": "Bill",
+        "partOfSpeech": "noun",
+        "phonetic": "/bɪl/",
+        "mmMeaning": "ငွေရှင်းဘောက်ချာ",
+        "exampleEn": "Excuse me, could we have the bill, please?",
+        "exampleMm": "ခွင့်ပြုပါ၊ ငွေရှင်းဘောက်ချာလေး ပေးပါဦး။",
+        "usageTipMm": "အမေရိကန်အင်္ဂလိပ်တွင် 'check' ဟုလည်း ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d75-w6",
+        "word": "Tip",
+        "partOfSpeech": "noun",
+        "phonetic": "/tɪp/",
+        "mmMeaning": "ဘောက်ဆူး / အကြံပြုချက်",
+        "exampleEn": "We left a small tip for the friendly server.",
+        "exampleMm": "ဖော်ရွေတဲ့စားပွဲထိုးအတွက် ဘောက်ဆူးနည်းနည်း ထားခဲ့တယ်။",
+        "usageTipMm": "'leave a tip' (ဘောက်ဆူးပေးသည်)။"
+      },
+      {
+        "id": "a2-d75-w7",
+        "word": "Refill",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈriː.fɪl/",
+        "mmMeaning": "ထပ်ဖြည့်ပေးခြင်း",
+        "exampleEn": "Does this tea pot come with a free hot-water refill?",
+        "exampleMm": "ဒီလက်ဖက်ရည်အိုးက ရေနွေးအခမဲ့ထပ်ဖြည့်ပေးလား။",
+        "usageTipMm": "ကြိယာအဖြစ် 'refill my glass' ဟုလည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d75-w8",
+        "word": "Special",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈspeʃ.əl/",
+        "mmMeaning": "ယနေ့အထူးဟင်းလျာ",
+        "exampleEn": "What is today's chef special?",
+        "exampleMm": "ဒီနေ့ စားဖိုမှူးရဲ့အထူးဟင်းလျာက ဘာလဲ။",
+        "usageTipMm": "'daily special' (နေ့စဉ်အထူးဟင်းလျာ)။"
+      }
+    ]
+  },
+  {
+    "day": 76,
+    "level": "A2",
+    "themeEn": "DIY & Basic Repairs",
+    "themeMm": "ကိုယ်တိုင်ပြုပြင်ထိန်းသိမ်းခြင်း",
+    "words": [
+      {
+        "id": "a2-d76-w1",
+        "word": "Tool",
+        "partOfSpeech": "noun",
+        "phonetic": "/tuːl/",
+        "mmMeaning": "ကိရိယာတန်ဆာပလာ",
+        "exampleEn": "Keep basic household tools in one small toolbox.",
+        "exampleMm": "အိမ်သုံးအခြေခံကိရိယာတွေကို သေတ္တာသေးသေးတစ်ခုထဲ စုထားပါ။",
+        "usageTipMm": "'toolbox' (ကိရိယာသေတ္တာ)။"
+      },
+      {
+        "id": "a2-d76-w2",
+        "word": "Screwdriver",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈskruːˌdraɪ.vər/",
+        "mmMeaning": "ဝက်အူလှည့်",
+        "exampleEn": "Use a screwdriver to tighten the loose cabinet handle.",
+        "exampleMm": "ချောင်နေတဲ့ဗီရိုလက်ကိုင်ကို ဝက်အူလှည့်နဲ့ ပြန်ကျပ်ပါ။",
+        "usageTipMm": "'tighten' (ကျပ်သည်) / 'loosen' (လျှော့သည်)။"
+      },
+      {
+        "id": "a2-d76-w3",
+        "word": "Tape",
+        "partOfSpeech": "noun",
+        "phonetic": "/teɪp/",
+        "mmMeaning": "တိပ်",
+        "exampleEn": "Seal the moving boxes securely with strong packing tape.",
+        "exampleMm": "အိမ်ပြောင်းပုံးတွေကို ခိုင်မာတဲ့ထုပ်ပိုးတိပ်နဲ့ သေချာကပ်ပိတ်ပါ။",
+        "usageTipMm": "'duct tape / masking tape' ဟု အမျိုးအစားခွဲခေါ်သည်။"
+      },
+      {
+        "id": "a2-d76-w4",
+        "word": "Bulb",
+        "partOfSpeech": "noun",
+        "phonetic": "/bʌlb/",
+        "mmMeaning": "မီးလုံး",
+        "exampleEn": "Switch off the power before changing a ceiling bulb.",
+        "exampleMm": "မျက်နှာကြက်မီးလုံးမလဲခင် မီးခလုတ်အရင်ပိတ်ပါ။",
+        "usageTipMm": "'light bulb' (မီးလုံး)။"
+      },
+      {
+        "id": "a2-d76-w5",
+        "word": "Leak",
+        "partOfSpeech": "verb",
+        "phonetic": "/liːk/",
+        "mmMeaning": "ယိုစိမ့်သည်",
+        "exampleEn": "The kitchen pipe began to leak under the sink.",
+        "exampleMm": "ဘေစင်အောက်က မီးဖိုချောင်ရေပိုက် စယိုလာတယ်။",
+        "usageTipMm": "နာမ်အဖြစ် 'fix a leak' (ယိုစိမ့်မှုပြင်သည်)။"
+      },
+      {
+        "id": "a2-d76-w6",
+        "word": "Measure",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈmeʒ.ər/",
+        "mmMeaning": "တိုင်းတာသည်",
+        "exampleEn": "Measure the doorway twice before buying a new sofa.",
+        "exampleMm": "ဆိုဖာအသစ်မဝယ်ခင် တံခါးပေါက်အကျယ်ကို နှစ်ခါသေချာတိုင်းပါ။",
+        "usageTipMm": "'tape measure' (ပေကြိုး)။"
+      },
+      {
+        "id": "a2-d76-w7",
+        "word": "Paint",
+        "partOfSpeech": "verb",
+        "phonetic": "/peɪnt/",
+        "mmMeaning": "ဆေးသုတ်သည်",
+        "exampleEn": "We plan to paint the study wall a soft cream color.",
+        "exampleMm": "စာဖတ်ခန်းနံရံကို ခရင်မ်ရောင်ဖျော့ဖျော့ ဆေးသုတ်ဖို့ စီစဉ်ထားတယ်။",
+        "usageTipMm": "'fresh paint' (ဆေးအသစ်)။"
+      },
+      {
+        "id": "a2-d76-w8",
+        "word": "Sturdy",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈstɜː.di/",
+        "mmMeaning": "ခိုင်ခံ့တောင့်တင်းသော",
+        "exampleEn": "Choose a sturdy ladder when reaching high shelves.",
+        "exampleMm": "မြင့်တဲ့စင်တွေပေါ်တက်ရင် ခိုင်ခံ့တဲ့လှေကားကို ရွေးသုံးပါ။",
+        "usageTipMm": "ပရိဘောဂနှင့် ကိရိယာများခိုင်ခံ့မှုအတွက် သုံးသည်။"
+      }
+    ]
+  },
+  {
+    "day": 77,
+    "level": "A2",
+    "themeEn": "Gardening & Indoor Plants",
+    "themeMm": "ဥယျာဉ်စိုက်ပျိုးခြင်းနှင့် အိမ်တွင်းအပင်များ",
+    "words": [
+      {
+        "id": "a2-d77-w1",
+        "word": "Seed",
+        "partOfSpeech": "noun",
+        "phonetic": "/siːd/",
+        "mmMeaning": "မျိုးစေ့",
+        "exampleEn": "Plant the basil seeds in small pots on the balcony.",
+        "exampleMm": "ပင်စိမ်းမျိုးစေ့တွေကို ဝရန်တာက အိုးသေးသေးလေးတွေထဲ စိုက်ပါ။",
+        "usageTipMm": "'plant seeds' (မျိုးစေ့စိုက်သည်)။"
+      },
+      {
+        "id": "a2-d77-w2",
+        "word": "Pot",
+        "partOfSpeech": "noun",
+        "phonetic": "/pɒt/",
+        "mmMeaning": "ပန်းအိုး",
+        "exampleEn": "Make sure every flower pot has a drainage hole.",
+        "exampleMm": "ပန်းအိုးတိုင်းမှာ ရေထွက်ပေါက်ပါမပါ သေချာစစ်ပါ။",
+        "usageTipMm": "'flower pot' (ပန်းအိုး)။"
+      },
+      {
+        "id": "a2-d77-w3",
+        "word": "Sunlight",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsʌn.laɪt/",
+        "mmMeaning": "နေရောင်ခြည်",
+        "exampleEn": "Most herbs need at least four hours of morning sunlight.",
+        "exampleMm": "ဟင်းခတ်အပင်အများစုက မနက်နေရောင်ခြည် အနည်းဆုံးလေးနာရီ လိုအပ်တယ်။",
+        "usageTipMm": "'direct sunlight' (တိုက်ရိုက်နေရောင်ခြည်)။"
+      },
+      {
+        "id": "a2-d77-w4",
+        "word": "Leaf",
+        "partOfSpeech": "noun",
+        "phonetic": "/liːf/",
+        "mmMeaning": "သစ်ရွက်",
+        "exampleEn": "Wipe dust off indoor plant leaves with a damp cloth.",
+        "exampleMm": "အိမ်တွင်းအပင်အရွက်တွေပေါ်က ဖုန်တွေကို အဝတ်စိုလေးနဲ့ သုတ်ပေးပါ။",
+        "usageTipMm": "အများကိန်းမှာ 'leaves' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d77-w5",
+        "word": "Bloom",
+        "partOfSpeech": "verb",
+        "phonetic": "/bluːm/",
+        "mmMeaning": "ပန်းပွင့်သည်",
+        "exampleEn": "The jasmine bushes bloom brightly after the first rain.",
+        "exampleMm": "မိုးဦးကျပြီးရင် စံပယ်ပင်တွေ ဝေဝေဆာဆာ ပွင့်လာကြတယ်။",
+        "usageTipMm": "'in full bloom' (အစွမ်းကုန်ပွင့်ဖူးနေသော)။"
+      },
+      {
+        "id": "a2-d77-w6",
+        "word": "Root",
+        "partOfSpeech": "noun",
+        "phonetic": "/ruːt/",
+        "mmMeaning": "အမြစ်",
+        "exampleEn": "Healthy white roots mean the plant is growing well.",
+        "exampleMm": "အမြစ်ဖြူဖြူကျန်းမာနေတာက အပင်ကောင်းကောင်းကြီးထွားနေတဲ့ လက္ခဏာပါ။",
+        "usageTipMm": "ပြဿနာ၏ဇာစ်မြစ်ကို 'root cause' ဟုလည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d77-w7",
+        "word": "Shade",
+        "partOfSpeech": "noun",
+        "phonetic": "/ʃeɪd/",
+        "mmMeaning": "အရိပ်",
+        "exampleEn": "Ferns prefer cool shade rather than harsh noon heat.",
+        "exampleMm": "ဖန်းပင်တွေက နေ့လယ်နေပူပြင်းပြင်းထက် အေးမြတဲ့အရိပ်ကို ပိုကြိုက်တယ်။",
+        "usageTipMm": "'in the shade' (အရိပ်ထဲတွင်)။"
+      },
+      {
+        "id": "a2-d77-w8",
+        "word": "Water",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈwɔː.tər/",
+        "mmMeaning": "ရေလောင်းသည်",
+        "exampleEn": "Water the balcony plants early in the morning.",
+        "exampleMm": "ဝရန်တာကအပင်တွေကို မနက်စောစော ရေလောင်းပါ။",
+        "usageTipMm": "A2 အဆင့်တွင် ကြိယာအဖြစ် 'water the plants' ဟု သုံးတတ်ရန် အရေးကြီးသည်။"
+      }
+    ]
+  },
+  {
+    "day": 78,
+    "level": "A2",
+    "themeEn": "Photography & Social Posts",
+    "themeMm": "ဓာတ်ပုံရိုက်ခြင်းနှင့် လူမှုကွန်ရက်ပို့စ်",
+    "words": [
+      {
+        "id": "a2-d78-w1",
+        "word": "Angle",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈæŋ.ɡəl/",
+        "mmMeaning": "ရိုက်ကူးမှုထောင့်",
+        "exampleEn": "Try shooting from a lower angle to capture the temple roof.",
+        "exampleMm": "စေတီခေါင်မိုးပါအောင် အောက်ဘက်ထောင့်နိမ့်နိမ့်ကနေ ရိုက်ကြည့်ပါ။",
+        "usageTipMm": "'camera angle' (ကင်မရာထောင့်)။"
+      },
+      {
+        "id": "a2-d78-w2",
+        "word": "Caption",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkæp.ʃən/",
+        "mmMeaning": "ဓာတ်ပုံစာသား / ခေါင်းစဉ်တို",
+        "exampleEn": "Write a short, friendly caption before posting your photo.",
+        "exampleMm": "ဓာတ်ပုံမတင်ခင် တိုတိုနဲ့ဖော်ရွေတဲ့စာသားလေး ရေးပါ။",
+        "usageTipMm": "လူမှုကွန်ရက်ပို့စ်စာသားကို ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d78-w3",
+        "word": "Filter",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈfɪl.tər/",
+        "mmMeaning": "ဓာတ်ပုံအရောင်ချိန်ညှိစနစ်",
+        "exampleEn": "Natural morning light looks better than any heavy filter.",
+        "exampleMm": "မနက်ခင်းသဘာဝအလင်းရောင်က ဘယ် filter အပြင်းစားထက်မဆို ပိုလှတယ်။",
+        "usageTipMm": "'apply a filter' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d78-w4",
+        "word": "Blurry",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈblɜː.ri/",
+        "mmMeaning": "ဝေဝါးနေသော",
+        "exampleEn": "Hold the phone steady so the night photo is not blurry.",
+        "exampleMm": "ညဘက်ဓာတ်ပုံမဝါးအောင် ဖုန်းကို ငြိမ်ငြိမ်ကိုင်ထားပါ။",
+        "usageTipMm": "ဆန့်ကျင်ဘက်မှာ 'sharp / clear' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d78-w5",
+        "word": "Crop",
+        "partOfSpeech": "verb",
+        "phonetic": "/krɒp/",
+        "mmMeaning": "ပုံဘောင်ဖြတ်ညှိသည်",
+        "exampleEn": "Crop out the empty space on the left side.",
+        "exampleMm": "ဘယ်ဘက်က နေရာလွတ်တွေကို ပုံဘောင်ဖြတ်ထုတ်လိုက်ပါ။",
+        "usageTipMm": "ဓာတ်ပုံတည်းဖြတ်ရာတွင် အသုံးများသည်။"
+      },
+      {
+        "id": "a2-d78-w6",
+        "word": "Portrait",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpɔː.trət/",
+        "mmMeaning": "လူပုံတူဓာတ်ပုံ",
+        "exampleEn": "Portrait mode softly blurs the busy background.",
+        "exampleMm": "Portrait mode က ရှုပ်နေတဲ့နောက်ခံကို ညင်ညင်သာသာ ဝါးပေးတယ်။",
+        "usageTipMm": "'landscape' (အလျားလိုက်) နှင့် ယှဉ်မှတ်ပါ။"
+      },
+      {
+        "id": "a2-d78-w7",
+        "word": "Share",
+        "partOfSpeech": "verb",
+        "phonetic": "/ʃeər/",
+        "mmMeaning": "မျှဝေတင်သည်",
+        "exampleEn": "Ask your friends before sharing their photos online.",
+        "exampleMm": "သူငယ်ချင်းတွေရဲ့ဓာတ်ပုံကို အွန်လိုင်းမတင်ခင် ခွင့်တောင်းပါ။",
+        "usageTipMm": "'share a post' (ပို့စ်မျှဝေသည်)။"
+      },
+      {
+        "id": "a2-d78-w8",
+        "word": "Album",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈæl.bəm/",
+        "mmMeaning": "ဓာတ်ပုံအယ်လ်ဘမ်",
+        "exampleEn": "I organized all our Bagan pictures into one digital album.",
+        "exampleMm": "ပုဂံခရီးဓာတ်ပုံအားလုံးကို ဒစ်ဂျစ်တယ်အယ်လ်ဘမ်တစ်ခုထဲ စုသိမ်းထားတယ်။",
+        "usageTipMm": "'photo album' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 79,
+    "level": "A2",
+    "themeEn": "Volunteering & Helping Neighbors",
+    "themeMm": "စေတနာ့ဝန်ထမ်းနှင့် အိမ်နီးချင်းကူညီမှု",
+    "words": [
+      {
+        "id": "a2-d79-w1",
+        "word": "Neighbor",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈneɪ.bər/",
+        "mmMeaning": "အိမ်နီးချင်း",
+        "exampleEn": "Our neighbor shared fresh mangosteens from her garden.",
+        "exampleMm": "အိမ်နီးချင်းက သူ့ခြံထွက်မင်းဂွတ်သီးလတ်လတ်တွေ လာပေးတယ်။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'neighbour' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d79-w2",
+        "word": "Lend",
+        "partOfSpeech": "verb",
+        "phonetic": "/lend/",
+        "mmMeaning": "ငှားပေးသည်",
+        "exampleEn": "Could you lend me a spare umbrella until tomorrow?",
+        "exampleMm": "မနက်ဖြန်အထိ အပိုထီးတစ်ချောင်းလောက် ငှားပေးနိုင်မလား။",
+        "usageTipMm": "အတိတ်ကာလမှာ 'lent' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d79-w3",
+        "word": "Favor",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈfeɪ.vər/",
+        "mmMeaning": "အကူအညီတစ်ခု",
+        "exampleEn": "Could I ask you a quick favor this afternoon?",
+        "exampleMm": "ဒီနေ့လယ် အကူအညီလေးတစ်ခု တောင်းလို့ရမလား။",
+        "usageTipMm": "'do someone a favor' (အကူအညီပေးသည်)။"
+      },
+      {
+        "id": "a2-d79-w4",
+        "word": "Kindness",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkaɪnd.nəs/",
+        "mmMeaning": "ကြင်နာမှု",
+        "exampleEn": "Small acts of kindness make a street feel like home.",
+        "exampleMm": "ကြင်နာမှုအသေးလေးတွေက လမ်းတစ်လမ်းလုံးကို အိမ်လိုနွေးထွေးစေတယ်။",
+        "usageTipMm": "'act of kindness' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d79-w5",
+        "word": "Charity",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtʃær.ə.ti/",
+        "mmMeaning": "ပရဟိတအဖွဲ့အစည်း",
+        "exampleEn": "We gave our old textbooks to a local student charity.",
+        "exampleMm": "ကျွန်တော်တို့ ဖတ်စာအုပ်ဟောင်းတွေကို ဒေသခံကျောင်းသားပရဟိတအဖွဲ့ဆီ လှူလိုက်တယ်။",
+        "usageTipMm": "'donate to charity' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d79-w6",
+        "word": "Cleanup",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkliːn.ʌp/",
+        "mmMeaning": "စုပေါင်းသန့်ရှင်းရေး",
+        "exampleEn": "Twenty residents joined Sunday's park cleanup.",
+        "exampleMm": "တနင်္ဂနွေ ပန်းခြံစုပေါင်းသန့်ရှင်းရေးမှာ ရပ်ကွက်နေသူ နှစ်ဆယ်ပါဝင်ခဲ့ကြတယ်။",
+        "usageTipMm": "'community cleanup' ဟု တွဲသုံးသည်။"
+      },
+      {
+        "id": "a2-d79-w7",
+        "word": "Offer",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈɒf.ər/",
+        "mmMeaning": "ကမ်းလှမ်းကူညီသည်",
+        "exampleEn": "He offered to drive his elderly aunt to the clinic.",
+        "exampleMm": "သူ အသက်ကြီးတဲ့အဒေါ်ကို ဆေးခန်းလိုက်ပို့ပေးဖို့ ကမ်းလှမ်းခဲ့တယ်။",
+        "usageTipMm": "'offer to do something' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d79-w8",
+        "word": "Appreciate",
+        "partOfSpeech": "verb",
+        "phonetic": "/əˈpriː.ʃi.eɪt/",
+        "mmMeaning": "တန်ဖိုးထားကျေးဇူးတင်သည်",
+        "exampleEn": "I really appreciate you watching my bag for a minute.",
+        "exampleMm": "ခဏလောက် အိတ်ကူကြည့်ပေးတာ တကယ်ကျေးဇူးတင်ပါတယ်။",
+        "usageTipMm": "'really appreciate it' ဟု ယဉ်ကျေးစွာသုံးနိုင်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 80,
+    "level": "A2",
+    "themeEn": "Reflecting on a Month",
+    "themeMm": "တစ်လတာလေ့လာမှု ပြန်လည်သုံးသပ်ခြင်း",
+    "words": [
+      {
+        "id": "a2-d80-w1",
+        "word": "Streak",
+        "partOfSpeech": "noun",
+        "phonetic": "/striːk/",
+        "mmMeaning": "ဆက်တိုက်လုပ်ဆောင်မှုမှတ်တမ်း",
+        "exampleEn": "Keeping a thirty-day study streak feels deeply rewarding.",
+        "exampleMm": "ရက်သုံးဆယ်ဆက်တိုက် လေ့လာမှုမှတ်တမ်းထိန်းနိုင်တာ အရမ်းအားရစရာကောင်းတယ်။",
+        "usageTipMm": "'learning streak' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d80-w2",
+        "word": "Consistent",
+        "partOfSpeech": "adjective",
+        "phonetic": "/kənˈsɪs.tənt/",
+        "mmMeaning": "တစ်သမတ်တည်းမှန်မှန်လုပ်သော",
+        "exampleEn": "Consistent ten-minute sessions beat occasional cramming.",
+        "exampleMm": "တစ်ခါတစ်ရံ အများကြီးကျက်တာထက် နေ့တိုင်းဆယ်မိနစ် မှန်မှန်လေ့လာတာက ပိုထိရောက်တယ်။",
+        "usageTipMm": "'stay consistent' (မှန်မှန်ဆက်လုပ်သည်)။"
+      },
+      {
+        "id": "a2-d80-w3",
+        "word": "Fluent",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈfluː.ənt/",
+        "mmMeaning": "သွက်လက်ချောမွေ့သော",
+        "exampleEn": "You grow more fluent every time you speak out loud.",
+        "exampleMm": "အသံထွက်ပြောလေ့ကျင့်တိုင်း ပိုပြီးသွက်လက်ချောမွေ့လာတယ်။",
+        "usageTipMm": "'fluent in English' ဟု 'in' ဖြင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d80-w4",
+        "word": "Vocabulary",
+        "partOfSpeech": "noun",
+        "phonetic": "/vəˈkæb.jə.lər.i/",
+        "mmMeaning": "ဝေါဟာရစုစည်းမှု",
+        "exampleEn": "Your active vocabulary has grown by hundreds of words.",
+        "exampleMm": "သင့်လက်တွေ့သုံးဝေါဟာရက စကားလုံးရာနဲ့ချီ တိုးပွားလာပြီ။",
+        "usageTipMm": "အတိုကောက် 'vocab' ဟုလည်း ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d80-w5",
+        "word": "Milestone",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmaɪl.stəʊn/",
+        "mmMeaning": "မှတ်တိုင်",
+        "exampleEn": "Completing one full month is a milestone worth celebrating.",
+        "exampleMm": "တစ်လပြည့်အောင် ပြီးမြောက်တာက ဂုဏ်ပြုထိုက်တဲ့ မှတ်တိုင်တစ်ခုပါ။",
+        "usageTipMm": "'celebrate a milestone' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d80-w6",
+        "word": "Motivated",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈməʊ.tɪ.veɪ.tɪd/",
+        "mmMeaning": "စိတ်အားထက်သန်တက်ကြွသော",
+        "exampleEn": "Seeing clear progress keeps me motivated every morning.",
+        "exampleMm": "တိုးတက်မှုကို ရှင်းရှင်းလင်းလင်းမြင်ရတာက မနက်တိုင်း စိတ်အားတက်ကြွစေတယ်။",
+        "usageTipMm": "'stay motivated' (စိတ်အားတက်ကြွနေအောင်ထိန်းသည်)။"
+      },
+      {
+        "id": "a2-d80-w7",
+        "word": "Natural",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈnætʃ.ər.əl/",
+        "mmMeaning": "သဘာဝကျသော",
+        "exampleEn": "Everyday phrases start to sound completely natural with repetition.",
+        "exampleMm": "ထပ်ခါတလဲလဲလေ့ကျင့်ရင် နေ့စဉ်စကားစုတွေက လုံးဝသဘာဝကျလာတယ်။",
+        "usageTipMm": "'sound natural' (သဘာဝကျသောအသံထွက်/အသုံး)။"
+      },
+      {
+        "id": "a2-d80-w8",
+        "word": "Ready",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈred.i/",
+        "mmMeaning": "အဆင်သင့်ဖြစ်သော",
+        "exampleEn": "You are ready to take on longer conversations now.",
+        "exampleMm": "အခုဆို ပိုရှည်တဲ့စကားဝိုင်းတွေ ပြောဖို့ အဆင်သင့်ဖြစ်နေပြီ။",
+        "usageTipMm": "'ready for' / 'ready to' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 81,
+    "level": "A2",
+    "themeEn": "Dental & Clinic Visits",
+    "themeMm": "သွားဆေးခန်းနှင့် ဆေးခန်းပြသခြင်း",
+    "words": [
+      {
+        "id": "a2-d81-w1",
+        "word": "Dentist",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈden.tɪst/",
+        "mmMeaning": "သွားဆရာဝန်",
+        "exampleEn": "Book a checkup with the dentist every six months.",
+        "exampleMm": "ခြောက်လတစ်ခါ သွားဆရာဝန်နဲ့ စစ်ဆေးဖို့ ချိန်းဆိုပါ။",
+        "usageTipMm": "'see the dentist' (သွားဆရာဝန်ပြသည်)။"
+      },
+      {
+        "id": "a2-d81-w2",
+        "word": "Checkup",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtʃek.ʌp/",
+        "mmMeaning": "ကျန်းမာရေးပုံမှန်စစ်ဆေးမှု",
+        "exampleEn": "My annual health checkup took less than an hour.",
+        "exampleMm": "ကျွန်တော့်နှစ်စဉ်ကျန်းမာရေးစစ်ဆေးမှုက တစ်နာရီတောင် မကြာခဲ့ဘူး။",
+        "usageTipMm": "'routine checkup' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d81-w3",
+        "word": "Prescription",
+        "partOfSpeech": "noun",
+        "phonetic": "/prɪˈskrɪp.ʃən/",
+        "mmMeaning": "ဆရာဝန်ဆေးညွှန်းစာ",
+        "exampleEn": "Take this prescription to the pharmacy downstairs.",
+        "exampleMm": "ဒီဆေးညွှန်းစာကို အောက်ထပ်ဆေးဆိုင်မှာ သွားဝယ်ပါ။",
+        "usageTipMm": "'fill a prescription' (ဆေးညွှန်းအတိုင်း ဆေးဝယ်သည်)။"
+      },
+      {
+        "id": "a2-d81-w4",
+        "word": "Symptom",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsɪmp.təm/",
+        "mmMeaning": "ရောဂါလက္ခဏာ",
+        "exampleEn": "Write down your symptoms before seeing the doctor.",
+        "exampleMm": "ဆရာဝန်မပြခင် ခံစားရတဲ့လက္ခဏာတွေ ချရေးထားပါ။",
+        "usageTipMm": "'mild symptoms' (အပျော့စားလက္ခဏာများ)။"
+      },
+      {
+        "id": "a2-d81-w5",
+        "word": "Fever",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈfiː.vər/",
+        "mmMeaning": "အဖျား",
+        "exampleEn": "Drink plenty of fluids while recovering from a fever.",
+        "exampleMm": "အဖျားသက်သာလာချိန်မှာ အရည်များများသောက်ပါ။",
+        "usageTipMm": "'have a fever' (ဖျားနေသည်)။"
+      },
+      {
+        "id": "a2-d81-w6",
+        "word": "Cough",
+        "partOfSpeech": "noun",
+        "phonetic": "/kɒf/",
+        "mmMeaning": "ချောင်းဆိုးခြင်း",
+        "exampleEn": "Warm honey and lemon soothe a dry cough.",
+        "exampleMm": "ပျားရည်နဲ့သံပုရာရည်နွေးနွေးက ချောင်းခြောက်ဆိုးတာ သက်သာစေတယ်။",
+        "usageTipMm": "'gh' ကို 'f' သံဖြင့် 'ကော့ဖ်' ဟု ထွက်ပါ။"
+      },
+      {
+        "id": "a2-d81-w7",
+        "word": "Bandage",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈbæn.dɪdʒ/",
+        "mmMeaning": "ပတ်တီး / ပလာစတာ",
+        "exampleEn": "Clean the small cut first, then put on a bandage.",
+        "exampleMm": "ဒဏ်ရာသေးသေးလေးကို အရင်ဆေးကြောပြီးမှ ပတ်တီးကပ်ပါ။",
+        "usageTipMm": "'put on a bandage' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d81-w8",
+        "word": "Clinic",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈklɪn.ɪk/",
+        "mmMeaning": "ဆေးခန်း",
+        "exampleEn": "The neighborhood clinic opens at eight every morning.",
+        "exampleMm": "ရပ်ကွက်ဆေးခန်းက မနက်တိုင်း ရှစ်နာရီမှာ ဖွင့်တယ်။",
+        "usageTipMm": "ဆေးရုံကြီးကို 'hospital'၊ ဆေးခန်းငယ်ကို 'clinic' ခေါ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 82,
+    "level": "A2",
+    "themeEn": "Packing & Airport Security",
+    "themeMm": "ခရီးဆောင်အိတ်ထုပ်ပိုးမှုနှင့် လေဆိပ်လုံခြုံရေး",
+    "words": [
+      {
+        "id": "a2-d82-w1",
+        "word": "Suitcase",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsuːt.keɪs/",
+        "mmMeaning": "ခရီးဆောင်သေတ္တာအိတ်",
+        "exampleEn": "Pack light so your suitcase is easy to lift.",
+        "exampleMm": "အလွယ်တကူမနိုင်အောင် ခရီးဆောင်အိတ်ကို ပေါ့ပေါ့ပါးပါးပဲ ထုပ်ပါ။",
+        "usageTipMm": "'pack a suitcase' (အိတ်ထုပ်ပိုးသည်)။"
+      },
+      {
+        "id": "a2-d82-w2",
+        "word": "Boarding pass",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈbɔː.dɪŋ pɑːs/",
+        "mmMeaning": "လေယာဉ်တက်ခွင့်လက်မှတ်",
+        "exampleEn": "Keep your boarding pass ready on your phone screen.",
+        "exampleMm": "လေယာဉ်တက်ခွင့်လက်မှတ်ကို ဖုန်းမျက်နှာပြင်မှာ အသင့်ဖွင့်ထားပါ။",
+        "usageTipMm": "'show your boarding pass' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d82-w3",
+        "word": "Gate",
+        "partOfSpeech": "noun",
+        "phonetic": "/ɡeɪt/",
+        "mmMeaning": "လေယာဉ်ထွက်ခွာရာဂိတ်ပေါက်",
+        "exampleEn": "Check the departures board—our gate moved to B4.",
+        "exampleMm": "ထွက်ခွာဇယားပြန်စစ်ပါ—ငါတို့ဂိတ်ပေါက် B4 ကို ပြောင်းသွားပြီ။",
+        "usageTipMm": "'boarding gate' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d82-w4",
+        "word": "Carry-on",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkær.i.ɒn/",
+        "mmMeaning": "လေယာဉ်ပေါ်လက်ဆွဲယူခွင့်အိတ်",
+        "exampleEn": "Put chargers and medicine inside your carry-on bag.",
+        "exampleMm": "အားသွင်းကြိုးနဲ့ ဆေးဝါးတွေကို လက်ဆွဲအိတ်ထဲ ထည့်သွားပါ။",
+        "usageTipMm": "စစ်ဆေးအပ်နှံအိတ်ကို 'checked baggage' ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d82-w5",
+        "word": "Liquid",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈlɪk.wɪd/",
+        "mmMeaning": "အရည်ပစ္စည်း",
+        "exampleEn": "Airport rules limit carry-on liquids to small bottles.",
+        "exampleMm": "လေဆိပ်စည်းမျဉ်းအရ လက်ဆွဲအိတ်ထဲက အရည်တွေကို ဘူးသေးလေးတွေပဲ ကန့်သတ်ထားတယ်။",
+        "usageTipMm": "'liquid soap / liquids' ဟု သုံးသည်။"
+      },
+      {
+        "id": "a2-d82-w6",
+        "word": "Security",
+        "partOfSpeech": "noun",
+        "phonetic": "/sɪˈkjʊə.rə.ti/",
+        "mmMeaning": "လေဆိပ်လုံခြုံရေးစစ်ဆေးဂိတ်",
+        "exampleEn": "Take laptops out of your bag at airport security.",
+        "exampleMm": "လေဆိပ်လုံခြုံရေးဂိတ်မှာ လက်ပ်တော့ကို အိတ်ထဲက ထုတ်ပြပါ။",
+        "usageTipMm": "'go through security' (လုံခြုံရေးစစ်ဆေးမှုဖြတ်သည်)။"
+      },
+      {
+        "id": "a2-d82-w7",
+        "word": "Weigh",
+        "partOfSpeech": "verb",
+        "phonetic": "/weɪ/",
+        "mmMeaning": "အလေးချိန်ချိန်သည်",
+        "exampleEn": "Weigh your checked bag at home to avoid extra fees.",
+        "exampleMm": "အပိုကြေးမပေးရအောင် အပ်နှံအိတ်ကို အိမ်မှာကတည်းက ချိန်ထားပါ။",
+        "usageTipMm": "'way' နှင့် အသံထွက်တူသည်။"
+      },
+      {
+        "id": "a2-d82-w8",
+        "word": "Departure",
+        "partOfSpeech": "noun",
+        "phonetic": "/dɪˈpɑː.tʃər/",
+        "mmMeaning": "ထွက်ခွာခြင်း",
+        "exampleEn": "Our flight's departure time is six fifteen in the morning.",
+        "exampleMm": "ကျွန်တော်တို့လေယာဉ်ထွက်ချိန်က မနက်ခြောက်နာရီဆယ့်ငါးမိနစ်ပါ။",
+        "usageTipMm": "ဆန့်ကျင်ဘက်မှာ 'arrival' (ဆိုက်ရောက်ခြင်း) ဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 83,
+    "level": "A2",
+    "themeEn": "Movies & Theater",
+    "themeMm": "ရုပ်ရှင်ရုံနှင့် ပြဇာတ်",
+    "words": [
+      {
+        "id": "a2-d83-w1",
+        "word": "Cinema",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsɪn.ə.mə/",
+        "mmMeaning": "ရုပ်ရှင်ရုံ",
+        "exampleEn": "Let us grab popcorn before entering the cinema.",
+        "exampleMm": "ရုပ်ရှင်ရုံထဲမဝင်ခင် ပြောင်းဖူးပေါက်ပေါက် ဝယ်သွားကြရအောင်။",
+        "usageTipMm": "အမေရိကန်အင်္ဂလိပ်တွင် 'movie theater' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d83-w2",
+        "word": "Seat",
+        "partOfSpeech": "noun",
+        "phonetic": "/siːt/",
+        "mmMeaning": "ထိုင်ခုံ",
+        "exampleEn": "Middle-row seats give the best view of the big screen.",
+        "exampleMm": "အလယ်တန်းထိုင်ခုံတွေက ပိတ်ကားကြီးကို ကြည့်လို့အကောင်းဆုံးပါ။",
+        "usageTipMm": "'book a seat' (ထိုင်ခုံကြိုမှာသည်)။"
+      },
+      {
+        "id": "a2-d83-w3",
+        "word": "Actor",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈæk.tər/",
+        "mmMeaning": "သရုပ်ဆောင်",
+        "exampleEn": "The young actor gave a deeply moving performance.",
+        "exampleMm": "လူငယ်သရုပ်ဆောင်က အရမ်းထိမိတဲ့ သရုပ်ဆောင်မှု ပြသခဲ့တယ်။",
+        "usageTipMm": "အမျိုးသမီးသရုပ်ဆောင်ကို 'actress' သို့မဟုတ် 'actor' ခေါ်နိုင်သည်။"
+      },
+      {
+        "id": "a2-d83-w4",
+        "word": "Comedy",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkɒm.ə.di/",
+        "mmMeaning": "ဟာသရုပ်ရှင်/ပြဇာတ်",
+        "exampleEn": "After a long week, I always prefer a light comedy.",
+        "exampleMm": "တစ်ပတ်လုံးပင်ပန်းပြီးရင် ပေါ့ပေါ့ပါးပါးဟာသကားပဲ အမြဲပိုကြိုက်တယ်။",
+        "usageTipMm": "'romantic comedy' (အချစ်ဟာသကား)။"
+      },
+      {
+        "id": "a2-d83-w5",
+        "word": "Trailer",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtreɪ.lər/",
+        "mmMeaning": "ရုပ်ရှင်နမူနာဗီဒီယို",
+        "exampleEn": "The short trailer made everyone excited for next month's release.",
+        "exampleMm": "နမူနာဗီဒီယိုအတိုလေးက နောက်လထွက်မယ့်ကားအတွက် လူတိုင်းကို စိတ်လှုပ်ရှားစေခဲ့တယ်။",
+        "usageTipMm": "'watch the trailer' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d83-w6",
+        "word": "Stage",
+        "partOfSpeech": "noun",
+        "phonetic": "/steɪdʒ/",
+        "mmMeaning": "စင်မြင့်",
+        "exampleEn": "Traditional musicians stepped onto the stage to loud applause.",
+        "exampleMm": "ရိုးရာဂီတပညာရှင်တွေ လက်ခုပ်သံတွေကြားထဲ စင်ပေါ်တက်လာကြတယ်။",
+        "usageTipMm": "'on stage' (စင်ပေါ်တွင်)။"
+      },
+      {
+        "id": "a2-d83-w7",
+        "word": "Applause",
+        "partOfSpeech": "noun",
+        "phonetic": "/əˈplɔːz/",
+        "mmMeaning": "လက်ခုပ်ဩဘာသံ",
+        "exampleEn": "The final song earned a warm round of applause.",
+        "exampleMm": "နောက်ဆုံးသီချင်းက နွေးထွေးတဲ့လက်ခုပ်ဩဘာသံတွေ ရရှိခဲ့တယ်။",
+        "usageTipMm": "မရေတွက်နိုင်သောနာမ်ဖြစ်၍ 'a round of applause' ဟု သုံးပါ။"
+      },
+      {
+        "id": "a2-d83-w8",
+        "word": "Scene",
+        "partOfSpeech": "noun",
+        "phonetic": "/siːn/",
+        "mmMeaning": "ဇာတ်ဝင်ခန်း",
+        "exampleEn": "My favorite scene was filmed at sunrise by the river.",
+        "exampleMm": "ကျွန်တော်အကြိုက်ဆုံးဇာတ်ဝင်ခန်းကို မြစ်ကမ်းဘေးနေထွက်ချိန်မှာ ရိုက်ထားတာပါ။",
+        "usageTipMm": "'seen' နှင့် အသံထွက်တူသည်။"
+      }
+    ]
+  },
+  {
+    "day": 84,
+    "level": "A2",
+    "themeEn": "Social Media & Chatting",
+    "themeMm": "လူမှုကွန်ရက်နှင့် စကားပြောခြင်း",
+    "words": [
+      {
+        "id": "a2-d84-w1",
+        "word": "Reply",
+        "partOfSpeech": "verb",
+        "phonetic": "/rɪˈplaɪ/",
+        "mmMeaning": "စာပြန်သည်",
+        "exampleEn": "Sorry I took a while to reply to your text.",
+        "exampleMm": "မက်ဆေ့ချ်စာပြန်တာ နည်းနည်းကြာသွားလို့ တောင်းပန်ပါတယ်။",
+        "usageTipMm": "'reply to' ဟု 'to' ဖြင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d84-w2",
+        "word": "Group chat",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈɡruːp tʃæt/",
+        "mmMeaning": "အဖွဲ့လိုက်စကားပြောခန်း",
+        "exampleEn": "Check the family group chat for Sunday's dinner location.",
+        "exampleMm": "တနင်္ဂနွေညစာစားမယ့်နေရာကို မိသားစု group chat မှာ ကြည့်ပါ။",
+        "usageTipMm": "မိသားစု/အလုပ် ချက်ခန်းများကို ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d84-w3",
+        "word": "Sticker",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈstɪk.ər/",
+        "mmMeaning": "စတစ်ကာပုံလေး",
+        "exampleEn": "She sent a cute waving cat sticker to say good morning.",
+        "exampleMm": "မနက်ခင်းနှုတ်ဆက်ဖို့ သူမ ချစ်စရာကြောင်လက်ပြစတစ်ကာလေး ပို့လိုက်တယ်။",
+        "usageTipMm": "'send a sticker' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d84-w4",
+        "word": "Profile",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈprəʊ.faɪl/",
+        "mmMeaning": "ကိုယ်ရေးပရိုဖိုင်",
+        "exampleEn": "Keep your personal profile private to friends and family.",
+        "exampleMm": "ကိုယ်ရေးပရိုဖိုင်ကို သူငယ်ချင်းနဲ့မိသားစုပဲမြင်ရအောင် ထားပါ။",
+        "usageTipMm": "'profile picture' (ပရိုဖိုင်ပုံ)။"
+      },
+      {
+        "id": "a2-d84-w5",
+        "word": "Comment",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkɒm.ent/",
+        "mmMeaning": "မှတ်ချက်",
+        "exampleEn": "Thank you for leaving such a kind comment on my video.",
+        "exampleMm": "ကျွန်တော့်ဗီဒီယိုမှာ ကြင်နာတဲ့မှတ်ချက်လေး ရေးပေးလို့ ကျေးဇူးပါ။",
+        "usageTipMm": "'leave a comment' (မှတ်ချက်ရေးသည်)။"
+      },
+      {
+        "id": "a2-d84-w6",
+        "word": "Follow",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈfɒl.əʊ/",
+        "mmMeaning": "ဖောလိုးလုပ်သည် / စောင့်ကြည့်သည်",
+        "exampleEn": "I follow three English pronunciation channels for daily tips.",
+        "exampleMm": "နေ့စဉ်အကြံပြုချက်တွေအတွက် အင်္ဂလိပ်အသံထွက်ချန်နယ်သုံးခုကို ဖောလိုးလုပ်ထားတယ်။",
+        "usageTipMm": "'follower' (နောက်လိုက်/အားပေးသူ)။"
+      },
+      {
+        "id": "a2-d84-w7",
+        "word": "Notification",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˌnəʊ.tɪ.fɪˈkeɪ.ʃən/",
+        "mmMeaning": "ဖုန်းအသိပေးချက်",
+        "exampleEn": "Silence non-urgent notifications while studying.",
+        "exampleMm": "စာလေ့လာနေချိန်မှာ အရေးမကြီးတဲ့အသိပေးချက်တွေ အသံပိတ်ထားပါ။",
+        "usageTipMm": "'turn off notifications' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d84-w8",
+        "word": "Voice note",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈvɔɪs nəʊt/",
+        "mmMeaning": "အသံမက်ဆေ့ချ်",
+        "exampleEn": "Sending a quick voice note is faster than typing while walking.",
+        "exampleMm": "လမ်းလျှောက်နေတုန်း စာရိုက်တာထက် အသံမက်ဆေ့ချ်ပို့တာက ပိုမြန်တယ်။",
+        "usageTipMm": "'voice message' ဟုလည်း ခေါ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 85,
+    "level": "A2",
+    "themeEn": "Snacks & Street Food",
+    "themeMm": "လမ်းဘေးအစားအစာနှင့် မုန့်များ",
+    "words": [
+      {
+        "id": "a2-d85-w1",
+        "word": "Crispy",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈkrɪs.pi/",
+        "mmMeaning": "ကြွပ်ရွသော",
+        "exampleEn": "Hot crispy fritters taste amazing with tamarind sauce.",
+        "exampleMm": "အကြော်ပူပူကြွပ်ကြွပ်လေးတွေက မန်ကျည်းချဉ်ရည်နဲ့ အရမ်းလိုက်ဖက်တယ်။",
+        "usageTipMm": "ကြော်ထားသောမုန့်များ၏ ကြွပ်ရွမှုကို ဖော်ပြသည်။"
+      },
+      {
+        "id": "a2-d85-w2",
+        "word": "Sour",
+        "partOfSpeech": "adjective",
+        "phonetic": "/saʊər/",
+        "mmMeaning": "ချဉ်သော",
+        "exampleEn": "Green mango salad is bright, spicy, and wonderfully sour.",
+        "exampleMm": "သရက်သီးစိမ်းသုပ်က စပ်စပ်ချဉ်ချဉ်နဲ့ အရမ်းစားကောင်းတယ်။",
+        "usageTipMm": "'sweet and sour' (ချိုချဉ်အရသာ)။"
+      },
+      {
+        "id": "a2-d85-w3",
+        "word": "Savory",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈseɪ.vər.i/",
+        "mmMeaning": "ငန်ဆိမ့်အရသာရှိသော (အချိုမဟုတ်သော)",
+        "exampleEn": "Do you prefer sweet snacks or savory noodles in the afternoon?",
+        "exampleMm": "နေ့လယ်ခင်းမှာ အချိုမုန့်ကြိုက်လား၊ ငန်ဆိမ့်ခေါက်ဆွဲကြိုက်လား။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'savoury' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d85-w4",
+        "word": "Stall",
+        "partOfSpeech": "noun",
+        "phonetic": "/stɔːl/",
+        "mmMeaning": "လမ်းဘေးဆိုင်ခန်းလေး",
+        "exampleEn": "That corner food stall has served mohinga for thirty years.",
+        "exampleMm": "အဲဒီလမ်းထောင့်ဆိုင်ခန်းလေးက မုန့်ဟင်းခါးရောင်းလာတာ အနှစ်သုံးဆယ်ရှိပြီ။",
+        "usageTipMm": "'street food stall' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d85-w5",
+        "word": "Noodle",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈnuː.dəl/",
+        "mmMeaning": "ခေါက်ဆွဲ",
+        "exampleEn": "Shan noodles with crushed peanuts are a comforting classic.",
+        "exampleMm": "မြေပဲထောင်းပါတဲ့ ရှမ်းခေါက်ဆွဲက စားလို့အရမ်းကောင်းတဲ့ ရိုးရာအစားအစာပါ။",
+        "usageTipMm": "အများကိန်း 'noodles' အဖြစ် သုံးလေ့ရှိသည်။"
+      },
+      {
+        "id": "a2-d85-w6",
+        "word": "Snack",
+        "partOfSpeech": "noun",
+        "phonetic": "/snæk/",
+        "mmMeaning": "အဆာပြေမုန့်",
+        "exampleEn": "Roasted sunflower seeds are a popular movie snack.",
+        "exampleMm": "နေကြာစေ့လှော်က ရုပ်ရှင်ကြည့်ရင်းစားတဲ့ လူကြိုက်များအဆာပြေမုန့်ပါ။",
+        "usageTipMm": "'have a snack' (အဆာပြေစားသည်)။"
+      },
+      {
+        "id": "a2-d85-w7",
+        "word": "Vendor",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈven.dər/",
+        "mmMeaning": "လမ်းဘေးဈေးသည်",
+        "exampleEn": "The fruit vendor peeled the pineapple cleanly in seconds.",
+        "exampleMm": "သစ်သီးဈေးသည်က နာနတ်သီးကို စက္ကန့်ပိုင်းအတွင်း သပ်သပ်ရပ်ရပ်အခွံနွှာပေးတယ်။",
+        "usageTipMm": "'street vendor' (လမ်းဘေးဈေးသည်)။"
+      },
+      {
+        "id": "a2-d85-w8",
+        "word": "Tasty",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈteɪ.sti/",
+        "mmMeaning": "အရသာရှိသော",
+        "exampleEn": "Simple home-cooked meals are often the tastiest.",
+        "exampleMm": "ရိုးရှင်းတဲ့အိမ်ချက်ထမင်းဟင်းတွေက မကြာခဏ အရသာအရှိဆုံးဖြစ်တတ်တယ်။",
+        "usageTipMm": "'delicious' နှင့် အဓိပ္ပာယ်တူ နေ့စဉ်သုံးစကားဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 86,
+    "level": "A2",
+    "themeEn": "School Clubs & Sports",
+    "themeMm": "ကျောင်းအသင်းအဖွဲ့နှင့် အားကစား",
+    "words": [
+      {
+        "id": "a2-d86-w1",
+        "word": "Club",
+        "partOfSpeech": "noun",
+        "phonetic": "/klʌb/",
+        "mmMeaning": "ကလပ် / အသင်းအဖွဲ့",
+        "exampleEn": "She joined the school English debate club this term.",
+        "exampleMm": "ဒီစာသင်နှစ်မှာ သူမ ကျောင်းအင်္ဂလိပ်စကားရည်လုအသင်းထဲ ဝင်လိုက်တယ်။",
+        "usageTipMm": "'join a club' (အသင်းဝင်သည်)။"
+      },
+      {
+        "id": "a2-d86-w2",
+        "word": "Member",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmem.bər/",
+        "mmMeaning": "အဖွဲ့ဝင်",
+        "exampleEn": "Every club member gets a turn to lead Friday practice.",
+        "exampleMm": "အသင်းဝင်တိုင်း သောကြာနေ့လေ့ကျင့်မှုကို အလှည့်ကျဦးဆောင်ခွင့်ရတယ်။",
+        "usageTipMm": "'become a member' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d86-w3",
+        "word": "Tournament",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtʊə.nə.mənt/",
+        "mmMeaning": "အားကစားပြိုင်ပွဲစဉ်",
+        "exampleEn": "Eight local high schools entered the basketball tournament.",
+        "exampleMm": "ဒေသခံအထက်တန်းကျောင်းရှစ်ကျောင်း ဘတ်စကက်ဘောပြိုင်ပွဲမှာ ပါဝင်ယှဉ်ပြိုင်ခဲ့ကြတယ်။",
+        "usageTipMm": "'enter / win a tournament' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d86-w4",
+        "word": "Trophy",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtrəʊ.fi/",
+        "mmMeaning": "ဆုဖလား",
+        "exampleEn": "The team proudly displayed their silver trophy in the library.",
+        "exampleMm": "အသင်းက သူတို့ရဲ့ငွေဆုဖလားကို စာကြည့်တိုက်မှာ ဂုဏ်ယူစွာတင်ပြထားတယ်။",
+        "usageTipMm": "'win a trophy' (ဆုဖလားရရှိသည်)။"
+      },
+      {
+        "id": "a2-d86-w5",
+        "word": "Cheer",
+        "partOfSpeech": "verb",
+        "phonetic": "/tʃɪər/",
+        "mmMeaning": "အားပေးအော်ဟစ်သည်",
+        "exampleEn": "Students gathered along the track to cheer for their classmates.",
+        "exampleMm": "ကျောင်းသားတွေ အတန်းဖော်တွေကိုအားပေးဖို့ ပြေးလမ်းဘေးမှာ စုဝေးနေကြတယ်။",
+        "usageTipMm": "'cheer for someone' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d86-w6",
+        "word": "Uniform",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈjuː.nɪ.fɔːm/",
+        "mmMeaning": "ဝတ်စုံ / အားကစားဂျာစီ",
+        "exampleEn": "Our badminton team ordered bright blue uniforms.",
+        "exampleMm": "ကျွန်တော်တို့ကြက်တောင်အသင်းက အပြာရောင်တောက်တောက်ဝတ်စုံတွေ မှာထားတယ်။",
+        "usageTipMm": "'wear a uniform' (ဝတ်စုံဝတ်သည်)။"
+      },
+      {
+        "id": "a2-d86-w7",
+        "word": "Captain",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkæp.tɪn/",
+        "mmMeaning": "အသင်းခေါင်းဆောင်",
+        "exampleEn": "The team captain shook hands with the other side before kickoff.",
+        "exampleMm": "ပွဲမစခင် အသင်းခေါင်းဆောင်က တစ်ဖက်အသင်းနဲ့ လက်ဆွဲနှုတ်ဆက်ခဲ့တယ်။",
+        "usageTipMm": "'team captain' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d86-w8",
+        "word": "Skill",
+        "partOfSpeech": "noun",
+        "phonetic": "/skɪl/",
+        "mmMeaning": "ကျွမ်းကျင်မှုစွမ်းရည်",
+        "exampleEn": "Chess club builds patience and problem-solving skills.",
+        "exampleMm": "စစ်တုရင်အသင်းက စိတ်ရှည်မှုနဲ့ ပြဿနာဖြေရှင်းနိုင်စွမ်းကို တည်ဆောက်ပေးတယ်။",
+        "usageTipMm": "'learn a new skill' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 87,
+    "level": "A2",
+    "themeEn": "Post Office & Couriers",
+    "themeMm": "စာတိုက်နှင့် ပါဆယ်ပို့ဆောင်ရေး",
+    "words": [
+      {
+        "id": "a2-d87-w1",
+        "word": "Envelope",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈen.və.ləʊp/",
+        "mmMeaning": "စာအိတ်",
+        "exampleEn": "Write the recipient's phone number clearly on the envelope.",
+        "exampleMm": "စာအိတ်ပေါ်မှာ လက်ခံသူရဲ့ဖုန်းနံပါတ်ကို ရှင်းရှင်းလင်းလင်း ရေးပါ။",
+        "usageTipMm": "'seal an envelope' (စာအိတ်ကပ်ပိတ်သည်)။"
+      },
+      {
+        "id": "a2-d87-w2",
+        "word": "Stamp",
+        "partOfSpeech": "noun",
+        "phonetic": "/stæmp/",
+        "mmMeaning": "တံဆိပ်ခေါင်း",
+        "exampleEn": "Stick a postage stamp in the top right corner.",
+        "exampleMm": "ညာဘက်အပေါ်ထောင့်မှာ စာတိုက်တံဆိပ်ခေါင်း ကပ်ပါ။",
+        "usageTipMm": "'postage stamp' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d87-w3",
+        "word": "Address",
+        "partOfSpeech": "noun",
+        "phonetic": "/əˈdres/",
+        "mmMeaning": "လိပ်စာ",
+        "exampleEn": "Double-check the street address before confirming delivery.",
+        "exampleMm": "ပို့ဆောင်မှုအတည်မပြုခင် လမ်းလိပ်စာကို နှစ်ခါသေချာစစ်ပါ။",
+        "usageTipMm": "'home address / email address' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d87-w4",
+        "word": "Courier",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkʊr.i.ər/",
+        "mmMeaning": "ပါဆယ်ပို့ဆောင်ရေးဝန်ထမ်း",
+        "exampleEn": "The courier called ten minutes before arriving at our gate.",
+        "exampleMm": "ပို့ဆောင်ရေးဝန်ထမ်းက ခြံဝမရောက်ခင် ဆယ်မိနစ်အလိုမှာ ဖုန်းကြိုဆက်တယ်။",
+        "usageTipMm": "'KOO-ree-er' ဟု အသံထွက်ပါ။"
+      },
+      {
+        "id": "a2-d87-w5",
+        "word": "Fragile",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈfrædʒ.aɪl/",
+        "mmMeaning": "ကွဲလွယ်ပျက်စီးလွယ်သော",
+        "exampleEn": "Put a red 'Fragile' sticker on the box of ceramic mugs.",
+        "exampleMm": "ကြွေခွက်ပုံးပေါ်မှာ အနီရောင် 'Fragile' စတစ်ကာ ကပ်ထားပါ။",
+        "usageTipMm": "ပါဆယ်ပို့ရာတွင် အလွန်အသုံးဝင်သောစကားလုံးဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d87-w6",
+        "word": "Signature",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsɪɡ.nə.tʃər/",
+        "mmMeaning": "လက်မှတ်",
+        "exampleEn": "Registered parcels require a signature on delivery.",
+        "exampleMm": "မှတ်ပုံတင်ပါဆယ်တွေက လက်ခံချိန်မှာ လက်မှတ်ထိုးဖို့လိုတယ်။",
+        "usageTipMm": "'sign' (ကြိယာ) vs. 'signature' (နာမ်)။"
+      },
+      {
+        "id": "a2-d87-w7",
+        "word": "Postcard",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpəʊst.kɑːd/",
+        "mmMeaning": "ပို့စကတ်",
+        "exampleEn": "I sent my sister a postcard from Inle Lake.",
+        "exampleMm": "အင်းလေးကန်ကနေ ညီမလေးဆီ ပို့စကတ်တစ်စောင် ပို့လိုက်တယ်။",
+        "usageTipMm": "'send a postcard' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d87-w8",
+        "word": "Deliver",
+        "partOfSpeech": "verb",
+        "phonetic": "/dɪˈlɪv.ər/",
+        "mmMeaning": "အိမ်တိုင်ရာရောက်ပို့ဆောင်သည်",
+        "exampleEn": "The local express service can deliver to Yangon overnight.",
+        "exampleMm": "ဒေသခံအမြန်ချောပို့က ရန်ကုန်ကို တစ်ညအတွင်း အရောက်ပို့ပေးနိုင်တယ်။",
+        "usageTipMm": "'delivery' (ပို့ဆောင်မှု) သည် နာမ်ဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 88,
+    "level": "A2",
+    "themeEn": "Home Safety & Locks",
+    "themeMm": "အိမ်လုံခြုံရေးနှင့် သော့ခတ်ခြင်း",
+    "words": [
+      {
+        "id": "a2-d88-w1",
+        "word": "Lock",
+        "partOfSpeech": "verb",
+        "phonetic": "/lɒk/",
+        "mmMeaning": "သော့ခတ်သည်",
+        "exampleEn": "Always lock the side gate before heading out.",
+        "exampleMm": "အပြင်မထွက်ခင် ဘေးတံခါးကို အမြဲသော့ခတ်ထားပါ။",
+        "usageTipMm": "'unlock' (သော့ဖွင့်သည်) သည် ဆန့်ကျင်ဘက်ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d88-w2",
+        "word": "Spare",
+        "partOfSpeech": "adjective",
+        "phonetic": "/speər/",
+        "mmMeaning": "အပိုဖြစ်သော",
+        "exampleEn": "Leave a spare house key with a trusted relative.",
+        "exampleMm": "ယုံကြည်စိတ်ချရတဲ့ဆွေမျိုးဆီမှာ အိမ်သော့အပိုတစ်ချောင်း အပ်ထားပါ။",
+        "usageTipMm": "'spare key / spare tire' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d88-w3",
+        "word": "Alarm",
+        "partOfSpeech": "noun",
+        "phonetic": "/əˈlɑːm/",
+        "mmMeaning": "အချက်ပေးခေါင်းလောင်း / နှိုးစက်",
+        "exampleEn": "Test the kitchen smoke alarm twice a year.",
+        "exampleMm": "မီးဖိုချောင်မီးခိုးအချက်ပေးစက်ကို တစ်နှစ်နှစ်ကြိမ် စမ်းသပ်စစ်ဆေးပါ။",
+        "usageTipMm": "'smoke alarm / alarm clock' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d88-w4",
+        "word": "Unplug",
+        "partOfSpeech": "verb",
+        "phonetic": "/ʌnˈplʌɡ/",
+        "mmMeaning": "ပလပ်ဖြုတ်သည်",
+        "exampleEn": "Unplug the electric iron right after finishing.",
+        "exampleMm": "မီးပူတိုက်ပြီးတာနဲ့ ပလပ်ကို ချက်ချင်းဖြုတ်ပါ။",
+        "usageTipMm": "'plug in' (ပလပ်ထိုးသည်) ၏ ဆန့်ကျင်ဘက်ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d88-w5",
+        "word": "Safe",
+        "partOfSpeech": "adjective",
+        "phonetic": "/seɪf/",
+        "mmMeaning": "ဘေးကင်းလုံခြုံသော",
+        "exampleEn": "Store cleaning liquids on a high shelf to keep children safe.",
+        "exampleMm": "ကလေးတွေဘေးကင်းဖို့ သန့်ရှင်းရေးဆေးရည်တွေကို အမြင့်စင်မှာ သိမ်းပါ။",
+        "usageTipMm": "'stay safe' (ဘေးကင်းလုံခြုံပါစေ)။"
+      },
+      {
+        "id": "a2-d88-w6",
+        "word": "Smoke",
+        "partOfSpeech": "noun",
+        "phonetic": "/sməʊk/",
+        "mmMeaning": "မီးခိုး",
+        "exampleEn": "Open the kitchen window quickly if cooking oil makes smoke.",
+        "exampleMm": "ဆီချက်ရင်းမီးခိုးထွက်လာရင် မီးဖိုချောင်ပြတင်းပေါက် မြန်မြန်ဖွင့်ပါ။",
+        "usageTipMm": "'no smoking' (ဆေးလိပ်မသောက်ရ)။"
+      },
+      {
+        "id": "a2-d88-w7",
+        "word": "First aid",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˌfɜːst ˈeɪd/",
+        "mmMeaning": "ရှေးဦးသူနာပြုစုခြင်း",
+        "exampleEn": "Keep a small first-aid kit in the hallway drawer.",
+        "exampleMm": "စင်္ကြံအံဆွဲထဲမှာ ရှေးဦးသူနာပြုဆေးသေတ္တာငယ်တစ်ခု ထားထားပါ။",
+        "usageTipMm": "'first-aid kit' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d88-w8",
+        "word": "Careful",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈkeə.fəl/",
+        "mmMeaning": "သတိထားဂရုစိုက်သော",
+        "exampleEn": "Be careful with hot kettles near table edges.",
+        "exampleMm": "စားပွဲအစွန်းနားမှာ ရေနွေးအိုးပူပူတွေကို သတိထားပါ။",
+        "usageTipMm": "'be careful with' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 89,
+    "level": "A2",
+    "themeEn": "Making Plans with Friends",
+    "themeMm": "သူငယ်ချင်းများနှင့် ချိန်းဆိုခြင်း",
+    "words": [
+      {
+        "id": "a2-d89-w1",
+        "word": "Free",
+        "partOfSpeech": "adjective",
+        "phonetic": "/friː/",
+        "mmMeaning": "အချိန်အားလပ်သော",
+        "exampleEn": "Are you free for tea around four on Saturday?",
+        "exampleMm": "စနေနေ့ ညနေလေးနာရီလောက် လက်ဖက်ရည်သောက်ဖို့ အားလား။",
+        "usageTipMm": "'free time' (အားလပ်ချိန်)။"
+      },
+      {
+        "id": "a2-d89-w2",
+        "word": "Reschedule",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌriːˈʃedʒ.uːl/",
+        "mmMeaning": "အချိန်ပြန်လည်ရွှေ့ဆိုင်းချိန်းဆိုသည်",
+        "exampleEn": "Could we reschedule our coffee meetup to Sunday morning?",
+        "exampleMm": "ကော်ဖီသောက်ချိန်းထားတာကို တနင်္ဂနွေမနက် ရွှေ့လို့ရမလား။",
+        "usageTipMm": "'re-' (ပြန်လည်) + 'schedule' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d89-w3",
+        "word": "Catch up",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌkætʃ ˈʌp/",
+        "mmMeaning": "မတွေ့တာကြာ၍ အကြောင်းစုံပြန်လည်စကားပြောသည်",
+        "exampleEn": "It has been months—let us meet soon to catch up!",
+        "exampleMm": "လတွေကြာသွားပြီ—မကြာခင်တွေ့ပြီး စကားတွေအများကြီးပြောကြရအောင်။",
+        "usageTipMm": "'catch up with a friend' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d89-w4",
+        "word": "Pick up",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌpɪk ˈʌp/",
+        "mmMeaning": "လမ်းကြုံဝင်ခေါ်သည် / ပစ္စည်းဝင်ယူသည်",
+        "exampleEn": "I can pick you up at the bus stop at six.",
+        "exampleMm": "ခြောက်နာရီမှာ ဘတ်စ်ကားမှတ်တိုင်ကနေ ဝင်ခေါ်ပေးနိုင်တယ်။",
+        "usageTipMm": "နေ့စဉ်သုံး phrasal verb ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d89-w5",
+        "word": "Text",
+        "partOfSpeech": "verb",
+        "phonetic": "/tekst/",
+        "mmMeaning": "မက်ဆေ့ချ်ပို့သည်",
+        "exampleEn": "Text me when you leave home so I know when to order.",
+        "exampleMm": "ဘယ်အချိန်မှာရမလဲသိအောင် အိမ်ကထွက်တာနဲ့ မက်ဆေ့ချ်ပို့လိုက်နော်။",
+        "usageTipMm": "ကြိယာအဖြစ် 'text someone' ဟု တိုက်ရိုက်သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d89-w6",
+        "word": "Drop by",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌdrɒp ˈbaɪ/",
+        "mmMeaning": "ခဏဝင်လည်သည်",
+        "exampleEn": "Feel free to drop by my shop anytime you are nearby.",
+        "exampleMm": "ဒီနားရောက်တဲ့အခါတိုင်း ငါ့ဆိုင်ကို ခဏဝင်လည်လို့ရတယ်နော်။",
+        "usageTipMm": "ဖိတ်ခေါ်ရာတွင် အလွန်သဘာဝကျသော phrasal verb ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d89-w7",
+        "word": "Split",
+        "partOfSpeech": "verb",
+        "phonetic": "/splɪt/",
+        "mmMeaning": "ကုန်ကျစရိတ်အညီအမျှခွဲခံသည်",
+        "exampleEn": "Let us split the dinner bill evenly between the four of us.",
+        "exampleMm": "ညစာဘေလ်ကို ငါတို့လေးယောက် အညီအမျှခွဲရှင်းကြရအောင်။",
+        "usageTipMm": "'split the bill' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d89-w8",
+        "word": "Look forward",
+        "partOfSpeech": "verb",
+        "phonetic": "/lʊk ˈfɔː.wəd/",
+        "mmMeaning": "ဝမ်းမြောက်စွာမျှော်လင့်စောင့်စားသည်",
+        "exampleEn": "I really look forward to seeing everyone next weekend.",
+        "exampleMm": "နောက်စနေတနင်္ဂနွေ လူတိုင်းနဲ့တွေ့ရဖို့ အရမ်းမျှော်လင့်နေတယ်။",
+        "usageTipMm": "'look forward to + -ing' ဟု '-ing' ထည့်သုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 90,
+    "level": "A2",
+    "themeEn": "Growing Independence",
+    "themeMm": "ကိုယ်တိုင်ရပ်တည်နိုင်မှု တိုးတက်လာခြင်း",
+    "words": [
+      {
+        "id": "a2-d90-w1",
+        "word": "Independent",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌɪn.dɪˈpen.dənt/",
+        "mmMeaning": "ကိုယ်တိုင်ရပ်တည်လုပ်ကိုင်နိုင်သော",
+        "exampleEn": "Living on your own teaches you to be more independent.",
+        "exampleMm": "တစ်ယောက်တည်းနေထိုင်ခြင်းက ကိုယ်တိုင်ရပ်တည်တတ်အောင် သင်ပေးတယ်။",
+        "usageTipMm": "'financial independence' (ငွေကြေးကိုယ်တိုင်ရပ်တည်နိုင်မှု)။"
+      },
+      {
+        "id": "a2-d90-w2",
+        "word": "Responsible",
+        "partOfSpeech": "adjective",
+        "phonetic": "/rɪˈspɒn.sə.bəl/",
+        "mmMeaning": "တာဝန်ယူတတ်သော",
+        "exampleEn": "Paying rent on time is part of being a responsible tenant.",
+        "exampleMm": "အိမ်လခအချိန်မှန်ပေးတာက တာဝန်သိတဲ့အိမ်ငှားတစ်ဦးရဲ့ အစိတ်အပိုင်းပါ။",
+        "usageTipMm": "'responsible for' ဟု 'for' ဖြင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d90-w3",
+        "word": "Decide",
+        "partOfSpeech": "verb",
+        "phonetic": "/dɪˈsaɪd/",
+        "mmMeaning": "ဆုံးဖြတ်သည်",
+        "exampleEn": "Take a quiet evening to decide which course fits your goals.",
+        "exampleMm": "သင့်ပန်းတိုင်နဲ့ဘယ်သင်တန်းကိုက်ညီလဲ ဆုံးဖြတ်ဖို့ အေးအေးဆေးဆေးအချိန်ယူပါ။",
+        "usageTipMm": "'decide to do' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d90-w4",
+        "word": "Manage",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈmæn.ɪdʒ/",
+        "mmMeaning": "စီမံခန့်ခွဲသည်",
+        "exampleEn": "A simple notebook helps me manage both work and evening study.",
+        "exampleMm": "မှတ်စုစာအုပ်ရိုးရိုးလေးက အလုပ်နဲ့ညနေစာလေ့လာမှုနှစ်ခုလုံးကို စီမံခန့်ခွဲပေးတယ်။",
+        "usageTipMm": "'manage time / money' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d90-w5",
+        "word": "Solve",
+        "partOfSpeech": "verb",
+        "phonetic": "/sɒlv/",
+        "mmMeaning": "ဖြေရှင်းသည်",
+        "exampleEn": "Calm thinking helps you solve everyday problems faster.",
+        "exampleMm": "တည်ငြိမ်စွာတွေးခေါ်ခြင်းက နေ့စဉ်ပြဿနာတွေကို ပိုမြန်မြန်ဖြေရှင်းနိုင်စေတယ်။",
+        "usageTipMm": "'solve a problem' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d90-w6",
+        "word": "Proud",
+        "partOfSpeech": "adjective",
+        "phonetic": "/praʊd/",
+        "mmMeaning": "ဂုဏ်ယူသော",
+        "exampleEn": "You should feel proud of finishing forty days of A2 vocabulary.",
+        "exampleMm": "A2 ဝေါဟာရ ရက်လေးဆယ်ပြီးမြောက်တဲ့အတွက် ဂုဏ်ယူသင့်ပါတယ်။",
+        "usageTipMm": "'proud of' ဟု 'of' ဖြင့် တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d90-w7",
+        "word": "Capable",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈkeɪ.pə.bəl/",
+        "mmMeaning": "စွမ်းဆောင်နိုင်စွမ်းရှိသော",
+        "exampleEn": "You are far more capable in English than you realize.",
+        "exampleMm": "သင်ထင်ထားတာထက် အင်္ဂလိပ်စာမှာ အများကြီးပိုစွမ်းဆောင်နိုင်ပါတယ်။",
+        "usageTipMm": "'capable of + -ing' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d90-w8",
+        "word": "Forward",
+        "partOfSpeech": "adverb",
+        "phonetic": "/ˈfɔː.wəd/",
+        "mmMeaning": "ရှေ့သို့",
+        "exampleEn": "Small daily steps keep you moving steadily forward.",
+        "exampleMm": "နေ့စဉ်ခြေလှမ်းသေးသေးလေးတွေက သင့်ကို ရှေ့သို့မှန်မှန်တိုးစေတယ်။",
+        "usageTipMm": "'move forward' (ရှေ့ဆက်တိုးသည်)။"
+      }
+    ]
+  },
+  {
+    "day": 91,
+    "level": "A2",
+    "themeEn": "Household Chores & Maintenance",
+    "themeMm": "အိမ်မှုကိစ္စနှင့် ထိန်းသိမ်းသန့်ရှင်းရေး",
+    "words": [
+      {
+        "id": "a2-d91-w1",
+        "word": "Mop",
+        "partOfSpeech": "verb",
+        "phonetic": "/mɒp/",
+        "mmMeaning": "ကြမ်းတိုက်သည်",
+        "exampleEn": "I usually mop the tile floor every Saturday morning.",
+        "exampleMm": "ကျွန်တော် စနေနေ့မနက်တိုင်း ကြွေပြားကြမ်းခင်းကို တိုက်လေ့ရှိတယ်။",
+        "usageTipMm": "နာမ်အဖြစ် ကြမ်းတိုက်တံကိုလည်း 'mop' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d91-w2",
+        "word": "Iron",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈaɪ.ən/",
+        "mmMeaning": "မီးပူတိုက်သည်",
+        "exampleEn": "Iron your white shirt tonight so you don't rush tomorrow.",
+        "exampleMm": "မနက်ဖြန်မလောရအောင် ဒီညပဲ ရှပ်အင်္ကျီအဖြူကို မီးပူတိုက်ထားပါ။",
+        "usageTipMm": "အသံထွက်တွင် 'r' အသံမထွက်ပါ (/ˈaɪ.ən/)။"
+      },
+      {
+        "id": "a2-d91-w3",
+        "word": "Vacuum",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈvæk.juːm/",
+        "mmMeaning": "ဖုန်စုပ်စက်ဖြင့် စုပ်သန့်ရှင်းသည်",
+        "exampleEn": "Please vacuum the living room rug before the guests arrive.",
+        "exampleMm": "ဧည့်သည်တွေမရောက်ခင် ဧည့်ခန်းကော်ဇောကို ဖုန်စုပ်စက်နဲ့ သန့်ရှင်းပေးပါ။",
+        "usageTipMm": "'vacuum cleaner' (ဖုန်စုပ်စက်)။"
+      },
+      {
+        "id": "a2-d91-w4",
+        "word": "Scrub",
+        "partOfSpeech": "verb",
+        "phonetic": "/skrʌb/",
+        "mmMeaning": "ပွတ်တိုက်ဆေးကြောသည်",
+        "exampleEn": "Scrub the burnt pan with warm soapy water.",
+        "exampleMm": "တူးသွားတဲ့ဒယ်အိုးကို ဆပ်ပြာရေနွေးနဲ့ သေချာပွတ်တိုက်ဆေးပါ။",
+        "usageTipMm": "အားစိုက်၍ ပွတ်တိုက်ဆေးကြောခြင်းကို ဆိုလိုသည်။"
+      },
+      {
+        "id": "a2-d91-w5",
+        "word": "Polish",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈpɒl.ɪʃ/",
+        "mmMeaning": "တောက်ပြောင်အောင်တိုက်သည်",
+        "exampleEn": "He polished his leather shoes until they shone.",
+        "exampleMm": "သူက သားရေဖိနပ်တွေကို တောက်ပြောင်လာတဲ့အထိ တိုက်ချွတ်ခဲ့တယ်။",
+        "usageTipMm": "'shoe polish' (ဖိနပ်တိုက်ဆေး)။"
+      },
+      {
+        "id": "a2-d91-w6",
+        "word": "Unclog",
+        "partOfSpeech": "verb",
+        "phonetic": "/ʌnˈklɒɡ/",
+        "mmMeaning": "ပိတ်နေသောပိုက်ကို ဖွင့်ရှင်းသည်",
+        "exampleEn": "Hot water and baking soda helped unclog the bathroom drain.",
+        "exampleMm": "ရေနွေးနဲ့ မုန့်ဖုတ်ဆိုဒါက ရေချိုးခန်းရေဆင်းပိုက်ပိတ်နေတာကို ပွင့်သွားစေခဲ့တယ်။",
+        "usageTipMm": "'clogged' (ပိတ်နေသော) ၏ ဆန့်ကျင်ဘက်ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d91-w7",
+        "word": "Rearrange",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌriː.əˈreɪndʒ/",
+        "mmMeaning": "နေရာပြန်လည်စီစဉ်ပြောင်းလဲသည်",
+        "exampleEn": "We rearranged the desk near the window for better daylight.",
+        "exampleMm": "နေရောင်ပိုရအောင် စာကြည့်စားပွဲကို ပြတင်းပေါက်နား ပြန်ပြောင်းစီစဉ်လိုက်တယ်။",
+        "usageTipMm": "'rearrange furniture' (ပရိဘောဂနေရာပြန်ချသည်)။"
+      },
+      {
+        "id": "a2-d91-w8",
+        "word": "Wipe",
+        "partOfSpeech": "verb",
+        "phonetic": "/waɪp/",
+        "mmMeaning": "သုတ်သန့်ရှင်းသည်",
+        "exampleEn": "Wipe the dining table with a damp cloth after meals.",
+        "exampleMm": "ထမင်းစားပြီးတိုင်း ထမင်းစားပွဲကို အဝတ်စိုနဲ့ သုတ်ပါ။",
+        "usageTipMm": "'wipe down' (မျက်နှာပြင်သုတ်သန့်ရှင်းသည်)။"
+      }
+    ]
+  },
+  {
+    "day": 92,
+    "level": "A2",
+    "themeEn": "Weekend Markets & Bargaining",
+    "themeMm": "ပိတ်ရက်ဈေးများနှင့် ဈေးဆစ်ခြင်း",
+    "words": [
+      {
+        "id": "a2-d92-w1",
+        "word": "Bargain",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈbɑː.ɡɪn/",
+        "mmMeaning": "ဈေးဆစ်သည်",
+        "exampleEn": "Smile politely when you bargain at a weekend craft stall.",
+        "exampleMm": "ပိတ်ရက်လက်မှုဆိုင်တွေမှာ ဈေးဆစ်တဲ့အခါ ယဉ်ယဉ်ကျေးကျေး ပြုံးပြောပါ။",
+        "usageTipMm": "'a great bargain' (ဈေးတန်ပြီးအရမ်းကောင်းသောပစ္စည်း) ဟု နာမ်အဖြစ်လည်း သုံးသည်။"
+      },
+      {
+        "id": "a2-d92-w2",
+        "word": "Handmade",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌhændˈmeɪd/",
+        "mmMeaning": "လက်လုပ်",
+        "exampleEn": "She bought a handmade woven bag from a Shan artisan.",
+        "exampleMm": "သူမက ရှမ်းလက်မှုပညာရှင်ဆီက လက်လုပ်ယက်ကန်းအိတ်တစ်လုံး ဝယ်ခဲ့တယ်။",
+        "usageTipMm": "'handmade crafts' (လက်မှုပစ္စည်းများ)။"
+      },
+      {
+        "id": "a2-d92-w3",
+        "word": "Local",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈləʊ.kəl/",
+        "mmMeaning": "ဒေသထွက် / ဒေသတွင်း",
+        "exampleEn": "Weekend markets are the best place to taste local snacks.",
+        "exampleMm": "ပိတ်ရက်ဈေးတွေက ဒေသထွက်မုန့်တွေမြည်းစမ်းဖို့ အကောင်းဆုံးနေရာပါ။",
+        "usageTipMm": "'support local shops' (ဒေသတွင်းဆိုင်များကို အားပေးသည်)။"
+      },
+      {
+        "id": "a2-d92-w4",
+        "word": "Bundle",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈbʌn.dəl/",
+        "mmMeaning": "အစည်း / အတွဲ",
+        "exampleEn": "The farmer tied fresh herbs into neat green bundles.",
+        "exampleMm": "တောင်သူက လတ်ဆတ်တဲ့ဟင်းရွက်တွေကို သပ်သပ်ရပ်ရပ် အစည်းလေးတွေ စည်းထားတယ်။",
+        "usageTipMm": "'a bundle of herbs' (ဟင်းရွက်တစ်စည်း)။"
+      },
+      {
+        "id": "a2-d92-w5",
+        "word": "Sample",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsɑːm.pəl/",
+        "mmMeaning": "နမူနာအမြည်း",
+        "exampleEn": "The tea seller offered a free sample of roasted oolong.",
+        "exampleMm": "လက်ဖက်ခြောက်သည်က လှော်ထားတဲ့အူလုံလက်ဖက်ရည် အခမဲ့အမြည်းတိုက်တယ်။",
+        "usageTipMm": "'free sample' (အခမဲ့နမူနာ)။"
+      },
+      {
+        "id": "a2-d92-w6",
+        "word": "Pack",
+        "partOfSpeech": "verb",
+        "phonetic": "/pæk/",
+        "mmMeaning": "ထုပ်ပိုးသည်",
+        "exampleEn": "Could you pack these ceramic mugs separately?",
+        "exampleMm": "ဒီကြွေခွက်တွေကို သီးသန့်စီ ထုပ်ပိုးပေးနိုင်မလား။",
+        "usageTipMm": "'pack carefully' (သေချာထုပ်ပိုးသည်)။"
+      },
+      {
+        "id": "a2-d92-w7",
+        "word": "Browse",
+        "partOfSpeech": "verb",
+        "phonetic": "/braʊz/",
+        "mmMeaning": "လှည့်ပတ်ကြည့်ရှုသည်",
+        "exampleEn": "I love to browse secondhand bookstalls on Sunday mornings.",
+        "exampleMm": "တနင်္ဂနွေမနက်တိုင်း စာအုပ်အဟောင်းဆိုင်တွေ လှည့်ပတ်ကြည့်ရတာ ကြိုက်တယ်။",
+        "usageTipMm": "'just browsing, thanks' (ကြည့်ရုံသက်သက်ပါ၊ ကျေးဇူးပါ)။"
+      },
+      {
+        "id": "a2-d92-w8",
+        "word": "Cashless",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈkæʃ.ləs/",
+        "mmMeaning": "ငွေသားမလိုဘဲ QR/ကတ်ဖြင့်ပေးချေသော",
+        "exampleEn": "Almost every stall now accepts cashless QR payments.",
+        "exampleMm": "ဆိုင်ခန်းတိုင်းနီးပါး အခု QR နဲ့ ငွေသားမလိုဘဲ ပေးချေလို့ရနေပြီ။",
+        "usageTipMm": "'cashless payment' (ဒစ်ဂျစ်တယ်ငွေပေးချေမှု)။"
+      }
+    ]
+  },
+  {
+    "day": 93,
+    "level": "A2",
+    "themeEn": "Weather & Packing Smart",
+    "themeMm": "ရာသီဥတုနှင့် စမတ်ကျကျခရီးဆောင်ထုပ်ပိုးခြင်း",
+    "words": [
+      {
+        "id": "a2-d93-w1",
+        "word": "Drizzle",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈdrɪz.əl/",
+        "mmMeaning": "မိုးဖွဲဖွဲ",
+        "exampleEn": "A light morning drizzle made the hills look misty.",
+        "exampleMm": "မနက်ခင်းမိုးဖွဲဖွဲလေးက တောင်ကုန်းတွေကို မြူဆိုင်းသလို လှစေခဲ့တယ်။",
+        "usageTipMm": "မိုးသည်း ('heavy rain') မဟုတ်ဘဲ မိုးဖွဲလေးဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d93-w2",
+        "word": "Breeze",
+        "partOfSpeech": "noun",
+        "phonetic": "/briːz/",
+        "mmMeaning": "လေပြည်လေညင်း",
+        "exampleEn": "A cool evening breeze blew off the lake.",
+        "exampleMm": "ညနေခင်းမှာ ကန်ဘက်ကနေ အေးမြတဲ့လေပြည်လေး တိုက်ခတ်လာတယ်။",
+        "usageTipMm": "'cool breeze' (အေးမြသောလေပြည်)။"
+      },
+      {
+        "id": "a2-d93-w3",
+        "word": "Chilly",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈtʃɪl.i/",
+        "mmMeaning": "အနည်းငယ်ချမ်းအေးသော",
+        "exampleEn": "It gets quite chilly in Pyin Oo Lwin after sunset.",
+        "exampleMm": "နေဝင်ပြီးရင် ပြင်ဦးလွင်မှာ တော်တော်လေး ချမ်းအေးလာတယ်။",
+        "usageTipMm": "'freezing' ထက် ပိုနူးညံ့သော အေးမြမှုဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d93-w4",
+        "word": "Sunburn",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsʌn.bɜːn/",
+        "mmMeaning": "နေလောင်ခြင်း",
+        "exampleEn": "Wear a wide hat at the beach to avoid sunburn.",
+        "exampleMm": "ကမ်းခြေမှာ နေမလောင်အောင် ဦးထုပ်အဝိုင်းကြီး ဆောင်းထားပါ။",
+        "usageTipMm": "'get sunburn' (နေလောင်ခံရသည်)။"
+      },
+      {
+        "id": "a2-d93-w5",
+        "word": "Raincoat",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈreɪn.kəʊt/",
+        "mmMeaning": "မိုးကာအင်္ကျီ",
+        "exampleEn": "A thin raincoat takes up less space than a heavy umbrella.",
+        "exampleMm": "မိုးကာအင်္ကျီပါးပါးလေးက ထီးအလေးကြီးထက် နေရာပိုသက်သာတယ်။",
+        "usageTipMm": "မိုးတွင်းခရီးသွားရာတွင် အလွန်အသုံးဝင်သည်။"
+      },
+      {
+        "id": "a2-d93-w6",
+        "word": "Flip-flops",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈflɪp.flɒps/",
+        "mmMeaning": "ညှပ်ဖိနပ်",
+        "exampleEn": "Pack a pair of flip-flops for the hotel shower and beach.",
+        "exampleMm": "ဟိုတယ်ရေချိုးခန်းနဲ့ ကမ်းခြေအတွက် ညှပ်ဖိနပ်တစ်ရံ ထည့်သွားပါ။",
+        "usageTipMm": "အများကိန်းဖြင့် အမြဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d93-w7",
+        "word": "Thermos",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈθɜː.məs/",
+        "mmMeaning": "ဓာတ်ဘူး",
+        "exampleEn": "We brought a thermos of hot ginger tea for the bus ride.",
+        "exampleMm": "ကားစီးရင်းသောက်ဖို့ ချင်းလက်ဖက်ရည်ပူပူ ဓာတ်ဘူးတစ်လုံး ယူလာခဲ့တယ်။",
+        "usageTipMm": "အပူ/အအေးထိန်းဘူးဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d93-w8",
+        "word": "Layer",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈleɪ.ər/",
+        "mmMeaning": "အဝတ်အထပ်ထပ်ဝတ်သည်",
+        "exampleEn": "Layer a light cardigan over a T-shirt for mountain weather.",
+        "exampleMm": "တောင်ပေါ်ရာသီဥတုအတွက် တီရှပ်ပေါ်ကနေ ဆွယ်တာပါးပါးလေး ထပ်ဝတ်ထားပါ။",
+        "usageTipMm": "'dress in layers' (အထပ်လိုက်ဝတ်ဆင်သည်)။"
+      }
+    ]
+  },
+  {
+    "day": 94,
+    "level": "A2",
+    "themeEn": "Café Culture & Ordering",
+    "themeMm": "ကော်ဖီဆိုင်ယဉ်ကျေးမှုနှင့် မှာယူခြင်း",
+    "words": [
+      {
+        "id": "a2-d94-w1",
+        "word": "Espresso",
+        "partOfSpeech": "noun",
+        "phonetic": "/esˈpres.əʊ/",
+        "mmMeaning": "အက်စ်ပရက်ဆို ကော်ဖီအနှစ်",
+        "exampleEn": "A single espresso gives me a quick lift before afternoon meetings.",
+        "exampleMm": "နေ့လယ်အစည်းအဝေးတွေမတိုင်ခင် အက်စ်ပရက်ဆိုတစ်ခွက်က လန်းဆန်းစေတယ်။",
+        "usageTipMm": "အသံထွက်မှာ 'ex-' မဟုတ်ဘဲ 'es-' (/esˈpres.əʊ/) ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d94-w2",
+        "word": "Latte",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈlæt.eɪ/",
+        "mmMeaning": "နို့ကော်ဖီ (လာတေး)",
+        "exampleEn": "Could I have an iced oat latte with less sugar, please?",
+        "exampleMm": "သကြားလျှော့ထားတဲ့ အုတ်နို့လာတေးအေးတစ်ခွက် ရမလားရှင့်။",
+        "usageTipMm": "နို့များများနှင့် အက်စ်ပရက်ဆိုရောထားသော ကော်ဖီဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d94-w3",
+        "word": "Decaf",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈdiː.kæf/",
+        "mmMeaning": "ကဖိန်းဖယ်ရှားထားသော",
+        "exampleEn": "I switch to decaf coffee after 4 p.m. so I sleep well.",
+        "exampleMm": "ညအိပ်ပျော်အောင် ညနေ ၄ နာရီနောက်ပိုင်း ကဖိန်းမပါတဲ့ကော်ဖီ ပြောင်းသောက်တယ်။",
+        "usageTipMm": "'decaffeinated' ၏ အတိုကောက်ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d94-w4",
+        "word": "Pastry",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈpeɪ.stri/",
+        "mmMeaning": "မုန့်ဖုတ်အချိုမုန့်",
+        "exampleEn": "Warm butter pastries sell out before ten on weekends.",
+        "exampleMm": "ပိတ်ရက်တွေမှာ ထောပတ်မုန့်ပူပူလေးတွေ မနက်ဆယ်နာရီမတိုင်ခင် ကုန်သွားတတ်တယ်။",
+        "usageTipMm": "Croissant၊ Danish ကဲ့သို့ ဖုတ်ထားသောမုန့်များကို ညွှန်းသည်။"
+      },
+      {
+        "id": "a2-d94-w5",
+        "word": "Dairy-free",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌdeə.riˈfriː/",
+        "mmMeaning": "နို့ထွက်ပစ္စည်းမပါသော",
+        "exampleEn": "This cafe offers soy and almond milk for dairy-free drinks.",
+        "exampleMm": "ဒီကော်ဖီဆိုင်မှာ နို့ထွက်ပစ္စည်းမပါတဲ့သောက်စရာအတွက် ပဲနို့နဲ့ ဗာဒံနို့ ရနိုင်တယ်။",
+        "usageTipMm": "နို့နှင့်မတည့်သူများအတွက် အသုံးဝင်သော စကားလုံးဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d94-w6",
+        "word": "Refillable",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌriːˈfɪl.ə.bəl/",
+        "mmMeaning": "ပြန်ဖြည့်သုံးနိုင်သော",
+        "exampleEn": "Bring a refillable tumbler to get a small discount.",
+        "exampleMm": "ပြန်ဖြည့်သုံးနိုင်တဲ့ခွက် ယူလာရင် လျှော့ဈေးနည်းနည်း ရနိုင်တယ်။",
+        "usageTipMm": "'refill' (ပြန်ဖြည့်သည်) မှ ဆင်းသက်သည်။"
+      },
+      {
+        "id": "a2-d94-w7",
+        "word": "Cozy",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈkəʊ.zi/",
+        "mmMeaning": "နွေးထွေးသက်တောင့်သက်သာရှိသော",
+        "exampleEn": "The upstairs corner has cozy armchairs and soft music.",
+        "exampleMm": "အပေါ်ထပ်ထောင့်မှာ သက်တောင့်သက်သာရှိတဲ့ လက်တင်ကုလားထိုင်တွေနဲ့ သီချင်းအေးအေးလေးတွေ ရှိတယ်။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'cosy' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d94-w8",
+        "word": "Regular",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈreɡ.jə.lər/",
+        "mmMeaning": "ဖောက်သည်ဟောင်း / ပုံမှန်လာသူ",
+        "exampleEn": "The barista already knows my order because I am a regular.",
+        "exampleMm": "ကျွန်တော်က ပုံမှန်ဖောက်သည်မို့ ကော်ဖီဖျော်သူက ကျွန်တော်မှာနေကျကို သိနေပြီ။",
+        "usageTipMm": "'a regular customer' (ပုံမှန်ဖောက်သည်)။"
+      }
+    ]
+  },
+  {
+    "day": 95,
+    "level": "A2",
+    "themeEn": "Music & Live Performances",
+    "themeMm": "ဂီတနှင့် တိုက်ရိုက်ဖျော်ဖြေပွဲများ",
+    "words": [
+      {
+        "id": "a2-d95-w1",
+        "word": "Melody",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmel.ə.di/",
+        "mmMeaning": "သံစဉ်",
+        "exampleEn": "That gentle guitar melody has been stuck in my head all day.",
+        "exampleMm": "အဲဒီနူးညံ့တဲ့ဂစ်တာသံစဉ်လေး တစ်နေ့လုံး ခေါင်းထဲစွဲနေတယ်။",
+        "usageTipMm": "'catchy melody' (စွဲမက်လွယ်သောသံစဉ်)။"
+      },
+      {
+        "id": "a2-d95-w2",
+        "word": "Rhythm",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈrɪð.əm/",
+        "mmMeaning": "စည်းချက်",
+        "exampleEn": "Everyone clapped along to the lively drum rhythm.",
+        "exampleMm": "လူတိုင်းက သွက်လက်တဲ့ဗုံစည်းချက်နဲ့အညီ လက်ခုပ်တီးလိုက်ကြတယ်။",
+        "usageTipMm": "စာလုံးပေါင်း (r-h-y-t-h-m) ကို သတိထားမှတ်ပါ။"
+      },
+      {
+        "id": "a2-d95-w3",
+        "word": "Lyrics",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈlɪr.ɪks/",
+        "mmMeaning": "သီချင်းစာသား",
+        "exampleEn": "Reading English song lyrics is a fun way to learn idioms.",
+        "exampleMm": "အင်္ဂလိပ်သီချင်းစာသားတွေ ဖတ်တာက စကားပုံအသုံးအနှုန်းသင်ဖို့ ပျော်စရာနည်းလမ်းပါ။",
+        "usageTipMm": "အများကိန်းဖြင့် အမြဲသုံးသည်။"
+      },
+      {
+        "id": "a2-d95-w4",
+        "word": "Chorus",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkɔː.rəs/",
+        "mmMeaning": "သီချင်းသံပြိုင်ပိုဒ်",
+        "exampleEn": "The whole crowd sang the chorus together with their lights up.",
+        "exampleMm": "ပရိသတ်တစ်ခုလုံး ဖုန်းမီးတွေဖွင့်ပြီး သံပြိုင်ပိုဒ်ကို အတူလိုက်ဆိုကြတယ်။",
+        "usageTipMm": "သီချင်းတစ်ပုဒ်တွင် ထပ်ကျော့ပါသော အဓိကအပိုဒ်ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d95-w5",
+        "word": "Acoustic",
+        "partOfSpeech": "adjective",
+        "phonetic": "/əˈkuː.stɪk/",
+        "mmMeaning": "လျှပ်စစ်အသံချဲ့မပါသော သဘာဝတူရိယာသံ",
+        "exampleEn": "They played an intimate acoustic set at a small bookshop.",
+        "exampleMm": "သူတို့ စာအုပ်ဆိုင်လေးတစ်ဆိုင်မှာ ရင်းနှီးနွေးထွေးတဲ့ အကူးစတစ်ဖျော်ဖြေမှု လုပ်ခဲ့ကြတယ်။",
+        "usageTipMm": "'acoustic guitar' (သဘာဝဂစ်တာ)။"
+      },
+      {
+        "id": "a2-d95-w6",
+        "word": "Encore",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈɒŋ.kɔːr/",
+        "mmMeaning": "ပရိသတ်တောင်းဆို၍ ထပ်ဆောင်းဖျော်ဖြေမှု",
+        "exampleEn": "The band came back on stage for one final encore song.",
+        "exampleMm": "တီးဝိုင်းက နောက်ဆုံးထပ်ဆောင်းသီချင်းတစ်ပုဒ်အတွက် စင်ပေါ်ပြန်တက်လာခဲ့တယ်။",
+        "usageTipMm": "ဖျော်ဖြေပွဲပြီးချိန် ပရိသတ်က 'Encore!' ဟု အော်ဟစ်တောင်းဆိုကြသည်။"
+      },
+      {
+        "id": "a2-d95-w7",
+        "word": "Rehearsal",
+        "partOfSpeech": "noun",
+        "phonetic": "/rɪˈhɜː.səl/",
+        "mmMeaning": "အစမ်းလေ့ကျင့်မှု",
+        "exampleEn": "Our choir has a two-hour dress rehearsal on Friday night.",
+        "exampleMm": "ကျွန်တော်တို့သံပြိုင်အဖွဲ့ သောကြာညမှာ နှစ်နာရီကြာ ဝတ်စုံပြည့်အစမ်းလေ့ကျင့်မှု ရှိတယ်။",
+        "usageTipMm": "'rehearse' (အစမ်းလေ့ကျင့်သည်) မှ ဆင်းသက်သည်။"
+      },
+      {
+        "id": "a2-d95-w8",
+        "word": "Backstage",
+        "partOfSpeech": "adverb",
+        "phonetic": "/ˌbækˈsteɪdʒ/",
+        "mmMeaning": "စင်နောက်ကွယ်",
+        "exampleEn": "Volunteers helped carry microphones and cables backstage.",
+        "exampleMm": "စေတနာ့ဝန်ထမ်းတွေက မိုက်ကရိုဖုန်းနဲ့ကြိုးတွေကို စင်နောက်ကွယ် သယ်ကူပေးကြတယ်။",
+        "usageTipMm": "ဖျော်ဖြေသူများ ပြင်ဆင်ရာ စင်နောက်ခန်းဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 96,
+    "level": "A2",
+    "themeEn": "Volunteering & Helping Out",
+    "themeMm": "စေတနာ့ဝန်ထမ်းလုပ်ငန်းနှင့် ကူညီဖေးမခြင်း",
+    "words": [
+      {
+        "id": "a2-d96-w1",
+        "word": "Donate",
+        "partOfSpeech": "verb",
+        "phonetic": "/dəʊˈneɪt/",
+        "mmMeaning": "လှူဒါန်းသည်",
+        "exampleEn": "We collected gently used children's books to donate to village schools.",
+        "exampleMm": "ရွာကျောင်းတွေကိုလှူဖို့ သန့်ရှင်းသပ်ရပ်တဲ့ ကလေးစာအုပ်တွေ စုဆောင်းခဲ့ကြတယ်။",
+        "usageTipMm": "'donate blood / books / funds' ဟု တွဲသုံးပါ။"
+      },
+      {
+        "id": "a2-d96-w2",
+        "word": "Orphanage",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈɔː.fən.ɪdʒ/",
+        "mmMeaning": "မိဘမဲ့ကလေးဂေဟာ",
+        "exampleEn": "Our university club visits the local orphanage once a month.",
+        "exampleMm": "ကျွန်တော်တို့တက္ကသိုလ်ကလပ်က တစ်လတစ်ကြိမ် မိဘမဲ့ကလေးဂေဟာကို သွားလည်လေ့ရှိတယ်။",
+        "usageTipMm": "'orphan' (မိဘမဲ့ကလေး) မှ ဆင်းသက်သည်။"
+      },
+      {
+        "id": "a2-d96-w3",
+        "word": "Elderly",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈel.də.li/",
+        "mmMeaning": "သက်ကြီးရွယ်အိုဖြစ်သော",
+        "exampleEn": "Young neighbors helped elderly residents carry heavy rice bags.",
+        "exampleMm": "ရပ်ကွက်ထဲကလူငယ်တွေက သက်ကြီးရွယ်အိုတွေကို ဆန်အိတ်အလေးကြီးတွေ ကူသယ်ပေးကြတယ်။",
+        "usageTipMm": "'old people' ထက် ပိုယဉ်ကျေးသော အသုံးအနှုန်းဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d96-w4",
+        "word": "Mentor",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈmen.tɔːr/",
+        "mmMeaning": "လမ်းညွှန်သင်ပြပေးသည်",
+        "exampleEn": "Experienced designers mentor high school students on weekends.",
+        "exampleMm": "အတွေ့အကြုံရှိဒီဇိုင်နာတွေက ပိတ်ရက်တွေမှာ အထက်တန်းကျောင်းသားတွေကို လမ်းညွှန်သင်ပြပေးကြတယ်။",
+        "usageTipMm": "နာမ်အဖြစ် လမ်းညွှန်ဆရာကိုလည်း 'mentor' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d96-w5",
+        "word": "Fundraiser",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈfʌndˌreɪ.zər/",
+        "mmMeaning": "ရန်ပုံငွေရှာဖွေပွဲ",
+        "exampleEn": "The bake sale fundraiser paid for ten new classroom fans.",
+        "exampleMm": "မုန့်ရောင်းရန်ပုံငွေရှာပွဲက စာသင်ခန်းပန်ကာအသစ်ဆယ်လုံးအတွက် ကုန်ကျစရိတ်ရရှိစေခဲ့တယ်။",
+        "usageTipMm": "'hold a fundraiser' (ရန်ပုံငွေပွဲကျင်းပသည်)။"
+      },
+      {
+        "id": "a2-d96-w6",
+        "word": "Generous",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˈdʒen.ər.əs/",
+        "mmMeaning": "ရက်ရောသော",
+        "exampleEn": "Thank you for your generous time and thoughtful advice.",
+        "exampleMm": "သင့်ရဲ့ရက်ရောတဲ့အချိန်နဲ့ စေတနာပါတဲ့အကြံဉာဏ်အတွက် ကျေးဇူးတင်ပါတယ်။",
+        "usageTipMm": "ငွေကြေးသာမက အချိန်နှင့်ကြင်နာမှုတွင်လည်း သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d96-w7",
+        "word": "Support",
+        "partOfSpeech": "verb",
+        "phonetic": "/səˈpɔːt/",
+        "mmMeaning": "ပံ့ပိုးကူညီသည်",
+        "exampleEn": "Small monthly contributions support free community reading rooms.",
+        "exampleMm": "လစဉ်အနည်းငယ်ထည့်ဝင်မှုတွေက အခမဲ့ရပ်ရွာစာဖတ်ခန်းတွေကို ပံ့ပိုးပေးနိုင်တယ်။",
+        "usageTipMm": "'support a cause' (ကောင်းမြတ်သောလုပ်ငန်းကို ပံ့ပိုးသည်)။"
+      },
+      {
+        "id": "a2-d96-w8",
+        "word": "Community",
+        "partOfSpeech": "noun",
+        "phonetic": "/kəˈmjuː.nə.ti/",
+        "mmMeaning": "ရပ်ရွာ / အသိုင်းအဝိုင်း",
+        "exampleEn": "Planting shade trees together brought the whole community closer.",
+        "exampleMm": "အရိပ်ရပင်တွေအတူစိုက်ကြတာက ရပ်ရွာတစ်ခုလုံးကို ပိုမိုရင်းနှီးစေခဲ့တယ်။",
+        "usageTipMm": "'community center' (ရပ်ရွာလူထုခန်းမ)။"
+      }
+    ]
+  },
+  {
+    "day": 97,
+    "level": "A2",
+    "themeEn": "Road Trips & Scenic Stops",
+    "themeMm": "ကားခရီးရှည်နှင့် ရှုခင်းသာနားနေရာများ",
+    "words": [
+      {
+        "id": "a2-d97-w1",
+        "word": "Highway",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈhaɪ.weɪ/",
+        "mmMeaning": "အဝေးပြေးလမ်းမကြီး",
+        "exampleEn": "Traffic moved smoothly along the Yangon–Mandalay highway.",
+        "exampleMm": "ရန်ကုန်-မန္တလေးအဝေးပြေးလမ်းမကြီးတစ်လျှောက် ယာဉ်ကြောချောမွေ့နေတယ်။",
+        "usageTipMm": "ဗြိတိသျှအင်္ဂလိပ်တွင် 'motorway' ဟု ခေါ်သည်။"
+      },
+      {
+        "id": "a2-d97-w2",
+        "word": "Detour",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈdiː.tʊər/",
+        "mmMeaning": "လမ်းလွှဲ",
+        "exampleEn": "We took a short detour to visit a famous hilltop monastery.",
+        "exampleMm": "နာမည်ကြီးတောင်ပေါ်ဘုန်းကြီးကျောင်းဝင်ဖူးဖို့ လမ်းလွှဲခဏဝင်လိုက်တယ်။",
+        "usageTipMm": "'take a detour' (လမ်းလွှဲသွားသည်)။"
+      },
+      {
+        "id": "a2-d97-w3",
+        "word": "Viewpoint",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈvjuː.pɔɪnt/",
+        "mmMeaning": "ရှုခင်းကြည့်နေရာ",
+        "exampleEn": "Stop at the mountain viewpoint for photos of the misty valley.",
+        "exampleMm": "မြူဆိုင်းနေတဲ့တောင်ကြားကို ဓာတ်ပုံရိုက်ဖို့ တောင်ပေါ်ရှုခင်းကြည့်နေရာမှာ ခဏရပ်ပါ။",
+        "usageTipMm": "'scenic viewpoint' (ရှုခင်းသာကြည့်ရှုရာနေရာ)။"
+      },
+      {
+        "id": "a2-d97-w4",
+        "word": "Rest stop",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈrest stɒp/",
+        "mmMeaning": "အဝေးပြေးခရီးနားနေစခန်း",
+        "exampleEn": "Let's stretch our legs and grab coffee at the 115-mile rest stop.",
+        "exampleMm": "၁၁၅ မိုင်နားနေစခန်းမှာ ခြေဆန့်လက်ဆန့်လုပ်ပြီး ကော်ဖီဝယ်သောက်ကြမယ်။",
+        "usageTipMm": "အဝေးပြေးလမ်းဘေး စားသောက်နားနေရာဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d97-w5",
+        "word": "Toll",
+        "partOfSpeech": "noun",
+        "phonetic": "/təʊl/",
+        "mmMeaning": "လမ်းအသုံးပြုခ",
+        "exampleEn": "Keep small bills ready for the highway toll gate.",
+        "exampleMm": "အဝေးပြေးလမ်းအသုံးပြုခဂိတ်အတွက် ငွေအကြွေလေးတွေ အဆင်သင့်ထားပါ။",
+        "usageTipMm": "'toll gate' (လမ်းတံတားကြေးကောက်ဂိတ်)။"
+      },
+      {
+        "id": "a2-d97-w6",
+        "word": "Mileage",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈmaɪ.lɪdʒ/",
+        "mmMeaning": "မောင်းနှင်ပြီးမိုင်အကွာအဝေး / ဆီစားနှုန်း",
+        "exampleEn": "Hybrid cars get impressive fuel mileage on long drives.",
+        "exampleMm": "ဟိုက်ဘရစ်ကားတွေက ခရီးဝေးမောင်းရင် ဆီစားနှုန်းအရမ်းသက်သာတယ်။",
+        "usageTipMm": "'fuel mileage' (ဆီတစ်ဂါလံလျှင် သွားနိုင်သောမိုင်နှုန်း)။"
+      },
+      {
+        "id": "a2-d97-w7",
+        "word": "Carpool",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈkɑː.puːl/",
+        "mmMeaning": "ကားတစ်စီးတည်းစုပေါင်းစီးနင်းသည်",
+        "exampleEn": "Four friends decided to carpool to Kalaw to split gas costs.",
+        "exampleMm": "သူငယ်ချင်းလေးယောက် ဆီဖိုးမျှခံဖို့ ကလောကို ကားတစ်စီးတည်း စုစီးသွားကြတယ်။",
+        "usageTipMm": "ကုန်ကျစရိတ်နှင့် ယာဉ်ကြောကျပ်တည်းမှုကို လျှော့ချပေးသည်။"
+      },
+      {
+        "id": "a2-d97-w8",
+        "word": "Dashboard",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈdæʃ.bɔːd/",
+        "mmMeaning": "ကားဒက်ရှ်ဘုတ်",
+        "exampleEn": "A warning light blinked on the dashboard when tire pressure dropped.",
+        "exampleMm": "တာယာလေလျော့သွားတော့ ကားဒက်ရှ်ဘုတ်ပေါ်မှာ သတိပေးမီးလေး လင်းလာတယ်။",
+        "usageTipMm": "ကားရှေ့ခန်းမီတာနှင့် ထိန်းချုပ်ခလုတ်များရှိရာနေရာဖြစ်သည်။"
+      }
+    ]
+  },
+  {
+    "day": 98,
+    "level": "A2",
+    "themeEn": "Tech Troubleshooting Basics",
+    "themeMm": "နည်းပညာအခြေခံပြဿနာဖြေရှင်းခြင်း",
+    "words": [
+      {
+        "id": "a2-d98-w1",
+        "word": "Reboot",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌriːˈbuːt/",
+        "mmMeaning": "စက်ပြန်ဖွင့်သည်",
+        "exampleEn": "Try rebooting your router if the Wi-Fi feels unusually slow.",
+        "exampleMm": "Wi-Fi ပုံမှန်ထက်နှေးနေရင် ရောက်တာကို ပြန်ပိတ်ဖွင့်ကြည့်ပါ။",
+        "usageTipMm": "'restart' နှင့် အဓိပ္ပာယ်တူသည်။"
+      },
+      {
+        "id": "a2-d98-w2",
+        "word": "Freeze",
+        "partOfSpeech": "verb",
+        "phonetic": "/friːz/",
+        "mmMeaning": "စက်/ဖန်သားပြင် ဟန်းသွားသည်",
+        "exampleEn": "My laptop screen froze right before I saved the slide.",
+        "exampleMm": "ဆလိုက်မသိမ်းခင်လေးမှာပဲ လက်ပ်တော့ဖန်သားပြင် ဟန်းသွားတယ်။",
+        "usageTipMm": "'the app froze' (အက်ပ်ဟန်းသွားသည်)။"
+      },
+      {
+        "id": "a2-d98-w3",
+        "word": "Glitch",
+        "partOfSpeech": "noun",
+        "phonetic": "/ɡlɪtʃ/",
+        "mmMeaning": "နည်းပညာအသေးစားချို့ယွင်းချက်",
+        "exampleEn": "Refreshing the page fixed the small display glitch.",
+        "exampleMm": "စာမျက်နှာကို ပြန်ဖွင့်လိုက်တော့ အသေးစားပြသမှုချို့ယွင်းချက် ပြေလည်သွားတယ်။",
+        "usageTipMm": "'technical glitch' (နည်းပညာချို့ယွင်းချက်ငယ်)။"
+      },
+      {
+        "id": "a2-d98-w4",
+        "word": "Charger",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtʃɑː.dʒər/",
+        "mmMeaning": "အားသွင်းကြိုး / အားသွင်းတုံး",
+        "exampleEn": "Did you remember to pack your USB-C laptop charger?",
+        "exampleMm": "မင်း USB-C လက်ပ်တော့အားသွင်းကြိုး ထည့်ဖို့သတိရရဲ့လား။",
+        "usageTipMm": "'portable charger' (ပါဝါဘဏ်)။"
+      },
+      {
+        "id": "a2-d98-w5",
+        "word": "Adapter",
+        "partOfSpeech": "noun",
+        "phonetic": "/əˈdæp.tər/",
+        "mmMeaning": "ပလပ်ပြောင်းကိရိယာ / အဒက်ပ်တာ",
+        "exampleEn": "Bring a universal travel adapter when flying overseas.",
+        "exampleMm": "နိုင်ငံခြားခရီးသွားရင် နိုင်ငံစုံသုံး ပလပ်ပြောင်းအဒက်ပ်တာ ယူသွားပါ။",
+        "usageTipMm": "'power adapter' (ပါဝါအဒက်ပ်တာ)။"
+      },
+      {
+        "id": "a2-d98-w6",
+        "word": "Signal",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈsɪɡ.nəl/",
+        "mmMeaning": "ဖုန်းလိုင်း / အင်တာနက်လိုင်း",
+        "exampleEn": "Phone signal gets weak inside the mountain tunnel.",
+        "exampleMm": "တောင်ဥမင်ထဲဝင်ရင် ဖုန်းလိုင်းအားနည်းသွားတယ်။",
+        "usageTipMm": "'weak/strong signal' (လိုင်းအားနည်း/ကောင်း)။"
+      },
+      {
+        "id": "a2-d98-w7",
+        "word": "Hotspot",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈhɒt.spɒt/",
+        "mmMeaning": "ဖုန်းမှအင်တာနက်မျှဝေခြင်း (Hotspot)",
+        "exampleEn": "I turned on my mobile hotspot to send an urgent file.",
+        "exampleMm": "အရေးကြီးဖိုင်ပို့ဖို့ ဖုန်းကနေ hotspot ဖွင့်သုံးလိုက်တယ်။",
+        "usageTipMm": "'personal hotspot' (ကိုယ်ပိုင်အင်တာနက်မျှဝေစနစ်)။"
+      },
+      {
+        "id": "a2-d98-w8",
+        "word": "Storage",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈstɔː.rɪdʒ/",
+        "mmMeaning": "ဖုန်း/ကွန်ပျူတာ သိုလှောင်မှုနေရာ",
+        "exampleEn": "Clear old video clips to free up phone storage.",
+        "exampleMm": "ဖုန်းသိုလှောင်မှုနေရာလွတ်အောင် ဗီဒီယိုအဟောင်းတွေ ရှင်းထုတ်လိုက်ပါ။",
+        "usageTipMm": "'cloud storage' (အွန်လိုင်းသိုလှောင်မှု)။"
+      }
+    ]
+  },
+  {
+    "day": 99,
+    "level": "A2",
+    "themeEn": "Storytelling & Past Memories",
+    "themeMm": "ပုံပြင်ပြောခြင်းနှင့် အတိတ်အမှတ်တရများ",
+    "words": [
+      {
+        "id": "a2-d99-w1",
+        "word": "Childhood",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtʃaɪld.hʊd/",
+        "mmMeaning": "ငယ်ဘဝ",
+        "exampleEn": "Flying paper kites in October is my happiest childhood memory.",
+        "exampleMm": "အောက်တိုဘာလမှာ စက္ကူစွန်လွှတ်ရတာ ကျွန်တော့်ရဲ့အပျော်ဆုံးငယ်ဘဝအမှတ်တရပါ။",
+        "usageTipMm": "'childhood friend' (ငယ်သူငယ်ချင်း)။"
+      },
+      {
+        "id": "a2-d99-w2",
+        "word": "Nostalgic",
+        "partOfSpeech": "adjective",
+        "phonetic": "/nɒsˈtæl.dʒɪk/",
+        "mmMeaning": "အတိတ်ကိုလွမ်းဆွတ်တမ်းတသော",
+        "exampleEn": "Hearing that old radio song made everyone feel nostalgic.",
+        "exampleMm": "ရေဒီယိုသီချင်းဟောင်းလေးကြားလိုက်တော့ လူတိုင်းအတိတ်ကို လွမ်းဆွတ်သွားကြတယ်။",
+        "usageTipMm": "နာမ်ပုံစံမှာ 'nostalgia' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d99-w3",
+        "word": "Unforgettable",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌʌn.fəˈɡet.ə.bəl/",
+        "mmMeaning": "မေ့မရနိုင်သော",
+        "exampleEn": "Watching hot-air balloons rise over Bagan was truly unforgettable.",
+        "exampleMm": "ပုဂံကောင်းကင်ပေါ် မိုးပျံပူဖောင်းတွေတက်လာတာ ကြည့်ရတာ တကယ်မေ့မရနိုင်စရာပါ။",
+        "usageTipMm": "'an unforgettable experience' (မေ့မရနိုင်သောအတွေ့အကြုံ)။"
+      },
+      {
+        "id": "a2-d99-w4",
+        "word": "Journal",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈdʒɜː.nəl/",
+        "mmMeaning": "နေ့စဉ်မှတ်တမ်းစာအုပ်",
+        "exampleEn": "Writing three lines in a journal each night clears my mind.",
+        "exampleMm": "ညတိုင်း နေ့စဉ်မှတ်တမ်းစာအုပ်မှာ စာသုံးကြောင်းရေးတာ စိတ်ကြည်လင်စေတယ်။",
+        "usageTipMm": "'keep a journal' (နေ့စဉ်မှတ်တမ်းရေးသည်)။"
+      },
+      {
+        "id": "a2-d99-w5",
+        "word": "Keepsake",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈkiːp.seɪk/",
+        "mmMeaning": "အမှတ်တရသိမ်းထားသောပစ္စည်း",
+        "exampleEn": "She kept the train ticket from her first solo trip as a keepsake.",
+        "exampleMm": "သူမက ပထမဆုံးတစ်ကိုယ်တော်ခရီးစဉ်က ရထားလက်မှတ်ကို အမှတ်တရအဖြစ် သိမ်းထားတယ်။",
+        "usageTipMm": "တန်ဖိုးကြီးသည်ဖြစ်စေ မကြီးသည်ဖြစ်စေ စိတ်ခံစားမှုတန်ဖိုးရှိသော အမှတ်တရပစ္စည်းဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d99-w6",
+        "word": "Reunion",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˌriːˈjuː.njən/",
+        "mmMeaning": "ပြန်လည်ဆုံဆည်းပွဲ",
+        "exampleEn": "Our high school class is planning a ten-year reunion next winter.",
+        "exampleMm": "ကျွန်တော်တို့အထက်တန်းအတန်းက နောက်ဆောင်းတွင်းမှာ ဆယ်နှစ်ပြည့်ပြန်ဆုံပွဲ စီစဉ်နေတယ်။",
+        "usageTipMm": "'family/class reunion' (မိသားစု/အတန်းပြန်ဆုံပွဲ)။"
+      },
+      {
+        "id": "a2-d99-w7",
+        "word": "Turning point",
+        "partOfSpeech": "noun",
+        "phonetic": "/ˈtɜː.nɪŋ pɔɪnt/",
+        "mmMeaning": "ဘဝအလှည့်အပြောင်း",
+        "exampleEn": "Learning to code online became a major turning point in his career.",
+        "exampleMm": "အွန်လိုင်းကနေ ကုဒ်ရေးသင်ယူတာက သူ့အသက်မွေးဝမ်းကျောင်းရဲ့ အဓိကအလှည့်အပြောင်း ဖြစ်လာခဲ့တယ်။",
+        "usageTipMm": "အရေးကြီးသော ပြောင်းလဲမှုအခိုက်အတန့်ကို ညွှန်းသည်။"
+      },
+      {
+        "id": "a2-d99-w8",
+        "word": "Reminisce",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˌrem.ɪˈnɪs/",
+        "mmMeaning": "အတိတ်အကြောင်းပြန်ပြောင်းပြောဆိုလွမ်းဆွတ်သည်",
+        "exampleEn": "Old classmates stayed up late to reminisce about hostel life.",
+        "exampleMm": "ကျောင်းနေဖက်သူငယ်ချင်းဟောင်းတွေ အဆောင်ဘဝအကြောင်း ပြန်ပြောင်းပြောရင်း ညဉ့်နက်သွားကြတယ်။",
+        "usageTipMm": "'reminisce about' ဟု တွဲသုံးပါ။"
+      }
+    ]
+  },
+  {
+    "day": 100,
+    "level": "A2",
+    "themeEn": "Ready for Intermediate English",
+    "themeMm": "အလယ်အလတ်အဆင့် အင်္ဂလိပ်စာအတွက် အဆင်သင့်ဖြစ်ခြင်း",
+    "words": [
+      {
+        "id": "a2-d100-w1",
+        "word": "Summarize",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈsʌm.ə.raɪz/",
+        "mmMeaning": "အကျဉ်းချုပ်ပြောပြသည်",
+        "exampleEn": "Try to summarize a short news article in three sentences.",
+        "exampleMm": "သတင်းဆောင်းပါးတိုတစ်ပုဒ်ကို ဝါကျသုံးကြောင်းနဲ့ အကျဉ်းချုပ်ပြောကြည့်ပါ။",
+        "usageTipMm": "ဗြိတိသျှစာလုံးပေါင်းမှာ 'summarise' ဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d100-w2",
+        "word": "Paraphrase",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈpær.ə.freɪz/",
+        "mmMeaning": "ကိုယ်ပိုင်စကားလုံးဖြင့် ပြန်လည်ရှင်းပြသည်",
+        "exampleEn": "If you forget a word, paraphrase the idea using simpler terms.",
+        "exampleMm": "စကားလုံးတစ်လုံးမေ့သွားရင် ပိုရိုးရှင်းတဲ့စကားလုံးတွေနဲ့ အဓိပ္ပာယ်ကို ပြန်ရှင်းပြပါ။",
+        "usageTipMm": "စကားပြောသွက်လက်စေသော အရေးကြီးကျွမ်းကျင်မှုဖြစ်သည်။"
+      },
+      {
+        "id": "a2-d100-w3",
+        "word": "Clarify",
+        "partOfSpeech": "verb",
+        "phonetic": "/ˈklær.ɪ.faɪ/",
+        "mmMeaning": "ရှင်းလင်းအောင်မေးမြန်း/ရှင်းပြသည်",
+        "exampleEn": "Never be shy to ask someone to clarify a fast instruction.",
+        "exampleMm": "မြန်မြန်ပြောလိုက်တဲ့ညွှန်ကြားချက်ကို ရှင်းအောင်ပြန်မေးဖို့ ဘယ်တော့မှ မရှက်ပါနဲ့။",
+        "usageTipMm": "'could you clarify that?' (အဲဒါလေး ရှင်းပြပေးနိုင်မလား)။"
+      },
+      {
+        "id": "a2-d100-w4",
+        "word": "Express",
+        "partOfSpeech": "verb",
+        "phonetic": "/ɪkˈspres/",
+        "mmMeaning": "ထုတ်ဖော်ပြောဆိုသည်",
+        "exampleEn": "At B1 level, you will express opinions with greater detail.",
+        "exampleMm": "B1 အဆင့်မှာ မင်းအမြင်တွေကို ပိုအသေးစိတ် ထုတ်ဖော်ပြောဆိုနိုင်လာမယ်။",
+        "usageTipMm": "'express an opinion' (အမြင်ထုတ်ဖော်သည်)။"
+      },
+      {
+        "id": "a2-d100-w5",
+        "word": "Debate",
+        "partOfSpeech": "verb",
+        "phonetic": "/dɪˈbeɪt/",
+        "mmMeaning": "အကျိုးသင့်အကြောင်းသင့် ဆွေးနွေးငြင်းခုံသည်",
+        "exampleEn": "Our speaking club loves to debate whether remote study beats classrooms.",
+        "exampleMm": "ကျွန်တော်တို့စကားပြောကလပ်က အွန်လိုင်းသင်ယူမှုနဲ့ စာသင်ခန်း ဘယ်ဟာပိုကောင်းလဲ ဆွေးနွေးငြင်းခုံရတာ ကြိုက်တယ်။",
+        "usageTipMm": "နာမ်အဖြစ်လည်း သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d100-w6",
+        "word": "Persuade",
+        "partOfSpeech": "verb",
+        "phonetic": "/pəˈsweɪd/",
+        "mmMeaning": "နားဝင်အောင်တိုက်တွန်းပြောဆိုသည်",
+        "exampleEn": "She persuaded her friends to try morning jogging together.",
+        "exampleMm": "သူမက သူငယ်ချင်းတွေကို မနက်ခင်းအတူပြေးကြဖို့ နားဝင်အောင် တိုက်တွန်းနိုင်ခဲ့တယ်။",
+        "usageTipMm": "'persuade someone to do something' ဟု သုံးပါ။"
+      },
+      {
+        "id": "a2-d100-w7",
+        "word": "Articulate",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ɑːˈtɪk.jə.lət/",
+        "mmMeaning": "ပြတ်သားရှင်းလင်းစွာ ပြောဆိုနိုင်သော",
+        "exampleEn": "Daily reading makes learners far more articulate in interviews.",
+        "exampleMm": "နေ့စဉ်စာဖတ်ခြင်းက သင်ယူသူတွေကို အင်တာဗျူးတွေမှာ ပိုမိုပြတ်သားစွာ ပြောဆိုနိုင်စေတယ်။",
+        "usageTipMm": "ကြိယာအဖြစ်လည်း (/ɑːˈtɪk.jə.leɪt/) သုံးနိုင်သည်။"
+      },
+      {
+        "id": "a2-d100-w8",
+        "word": "Self-reliant",
+        "partOfSpeech": "adjective",
+        "phonetic": "/ˌself.rɪˈlaɪ.ənt/",
+        "mmMeaning": "ကိုယ့်အားကိုယ်ကိုးနိုင်သော",
+        "exampleEn": "Completing 50 days of A2 makes you a confident, self-reliant learner.",
+        "exampleMm": "A2 ရက် ၅၀ ပြီးမြောက်ခြင်းက မင်းကို ယုံကြည်မှုရှိပြီး ကိုယ့်အားကိုယ်ကိုးနိုင်တဲ့ သင်ယူသူဖြစ်စေတယ်။",
+        "usageTipMm": "'independent' နှင့် ဆင်တူသော အပြုသဘောစကားလုံးဖြစ်သည်။"
+      }
+    ]
+  }
+]

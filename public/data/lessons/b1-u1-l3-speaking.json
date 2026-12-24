@@ -1,0 +1,164 @@
+{
+  "lessonId": "b1-u1-l3",
+  "unitId": "b1-u1",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Work Meetings & Emails: Speaking & Shadowing",
+  "titleMm": "အလုပ်အစည်းအဝေးနှင့် အီးမေးလ်များ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u1-l4",
+  "slides": [
+    {
+      "id": "b1-u1-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking Confidently in Meetings",
+      "titleMm": "အစည်းအဝေးများတွင် ယုံကြည်မှုရှိရှိ ပြောဆိုခြင်း",
+      "scenarioEn": "Good B1 workplace speaking sounds calm, structured, and diplomatic. Practice softening requests and offering clear follow-ups at natural speed (1.0x).",
+      "scenarioMm": "B1 အဆင့် လုပ်ငန်းခွင်စကားပြောမှာ တည်ငြိမ်ပြီး သံတမန်ဆန်တဲ့လေသံနဲ့ တောင်းဆိုတာ၊ တာဝန်ယူကမ်းလှမ်းတာတွေကို ပုံမှန်နှုန်း (1.0x) နဲ့ လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Practice sentence stress, shadow 2 workplace requests, and complete 2 office roleplays.",
+      "goalMm": "ဝါကျအလေးပေးအသံထွက်၊ shadowing (၂) ခုနှင့် လုပ်ငန်းခွင် roleplay (၂) ခု လေ့ကျင့်မည်။"
+    },
+    {
+      "id": "b1-u1-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Diplomatic Request Stress Model",
+      "titleMm": "သံတမန်ဆန်သော တောင်းဆိုဝါကျ အလေးပေးပုံစံ",
+      "targetPhrase": "I was WON-der-ing if we could re-SCHED-ule our CALL.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "was", "stressed": false },
+        { "text": "WON-", "stressed": true },
+        { "text": "der-ing", "stressed": false },
+        { "text": "if", "stressed": false },
+        { "text": "we", "stressed": false },
+        { "text": "could", "stressed": false },
+        { "text": "re-", "stressed": false },
+        { "text": "SCHED-", "stressed": true },
+        { "text": "ule", "stressed": false },
+        { "text": "our", "stressed": false },
+        { "text": "CALL.", "stressed": true }
+      ],
+      "mmPhonetic": "အိုင် ဝါ့စ် ဝမ်း-ဒါ-ရင်း အစ်ဖ် ဝီ ခွတ်ဒ် ရီ-ရှက်-ဂျူးလ် အာဝါ ခေါလ်။",
+      "meaningMm": "ကျွန်တော်တို့ ဖုန်းအစည်းအဝေးကို အချိန်ပြန်ညှိလို့ရမလား သိချင်လို့ပါ။",
+      "usageTipMm": "'I was wondering if we could' ကို ခပ်မြန်မြန်ချောချောမွေ့မွေ့ ပြောပြီး 're-SCHED-ule' နဲ့ 'CALL' ကို ရှင်းရှင်းလင်းလင်း ဖိထွက်ပါ။"
+    },
+    {
+      "id": "b1-u1-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Indirect Question",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — ယဉ်ကျေးစွာ မေးမြန်းခြင်း",
+      "promptEn": "Shadow at natural speed (1.0x), keeping 'when the updated slides will be ready' smooth.",
+      "promptMm": "ပုံမှန်နှုန်း (1.0x) နဲ့ ချောချောမွေ့မွေ့ လိုက်ပြောလေ့ကျင့်ပါ။",
+      "targetText": "Could you let me know when the updated slides will be ready?",
+      "mmPhonetic": "ကုဂျူး လက်တ် မီ နိုး ဝှမ်း သဲ အပ်ဒိတ်တက်ဒ် စလိုက်ဒ်စ် ဝစ်လ် ဘီ ရက်ဒီ?",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u1-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Polite Follow-Up Request",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — အစည်းအဝေးမှတ်တမ်း တောင်းဆိုခြင်း",
+      "promptEn": "Practice linking 'Would you' (/wʊdʒu/) and stressing 'MEET-ing notes'.",
+      "promptMm": "'Would you' ကို 'ဝုဂျူး' လို့ ဆက်ထွက်ပြီး 'meeting notes' ကို အလေးပေး လိုက်ပြောပါ။",
+      "targetText": "Would you mind sending me the meeting notes after the call?",
+      "mmPhonetic": "ဝုဂျူး မိုင်းဒ် ဆန့်ဒင်း မီ သဲ မီးတင်း နုတ်စ် အက်ဖ်တာ သဲ ခေါလ်?",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u1-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Rescheduling a Meeting",
+      "titleMm": "လက်တွေ့စကားပြော (၁) — အစည်းအဝေး အချိန်ပြောင်းခြင်း",
+      "partnerName": "David",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Hi! Are we still on for our 2 PM budget review today?",
+      "partnerLineMm": "ဟိုင်း၊ ဒီနေ့ နေ့လယ် ၂ နာရီ ဘတ်ဂျက်ဆွေးနွေးပွဲ အစီအစဉ်အတိုင်းပဲလား။",
+      "userPromptEn": "I was wondering if we could reschedule to 4 PM. I have an urgent client call at 2.",
+      "userPromptMm": "နေ့လယ် ၄ နာရီ ပြန်ရွှေ့လို့ရမလား သိချင်လို့ပါ။ ၂ နာရီမှာ အရေးကြီးတဲ့ client ဖုန်းခေါ်ဆိုမှု ရှိနေလို့ပါ။",
+      "expectedKeywords": ["wondering", "reschedule", "4", "client"]
+    },
+    {
+      "id": "b1-u1-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Taking Ownership of a Follow-Up",
+      "titleMm": "လက်တွေ့စကားပြော (၂) — နောက်ဆက်တွဲတာဝန်ယူခြင်း",
+      "partnerName": "Thida",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "We still haven't heard back from the vendor about the printing quote. Who can handle that?",
+      "partnerLineMm": "ပုံနှိပ်ဈေးနှုန်းနဲ့ပတ်သက်ပြီး vendor ဆီက အကြောင်းပြန်စာ မရသေးဘူး။ ဘယ်သူတာဝန်ယူပေးနိုင်မလဲ။",
+      "userPromptEn": "I'll follow up with them by email today and confirm the price by Friday.",
+      "userPromptMm": "ဒီနေ့ပဲ သူတို့ဆီ အီးမေးလ်နဲ့ နောက်ဆက်တွဲမေးလိုက်ပြီး သောကြာနေ့အမီ ဈေးနှုန်းအတည်ပြုပေးပါမယ်။",
+      "expectedKeywords": ["follow up", "email", "confirm", "Friday"]
+    },
+    {
+      "id": "b1-u1-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Diplomatic Tone",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၁)",
+      "promptEn": "During a video call, your coworker's screen is frozen. Which sentence sounds the most professional?",
+      "promptMm": "Video call အတွင်း လုပ်ဖော်ကိုင်ဖက်ရဲ့ screen ဟန်းသွားရင် ဘယ်ဝါကျက ပရော်ဖက်ရှင်နယ် အကျဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Your screen is broken. Fix it now." },
+        { "id": "b", "textEn": "Sorry to interrupt—would you mind resharing your screen? It seems frozen." },
+        { "id": "c", "textEn": "Why does your screen freeze?" },
+        { "id": "d", "textEn": "You must share the screen again." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Great choice! 'Sorry to interrupt—would you mind + V-ing?' is calm, polite, and effective.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'Sorry to interrupt—would you mind + V-ing?' က ယဉ်ကျေးပြီး ပရော်ဖက်ရှင်နယ်ဆန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Meeting Phrases",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၂) — အစည်းအဝေးသုံး စကားစုများ တွဲပါ",
+      "promptEn": "Match each spoken meeting phrase to its function.",
+      "promptMm": "အစည်းအဝေးသုံး စကားစုတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အသုံးပြုပုံနဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "First on today's agenda...", "rightText": "Introducing the first topic" },
+        { "id": "p2", "leftText": "Sorry to interrupt, but...", "rightText": "Politely jumping into a discussion" },
+        { "id": "p3", "leftText": "I'll follow up by email.", "rightText": "Taking responsibility for next steps" },
+        { "id": "p4", "leftText": "Could we wrap up in five minutes?", "rightText": "Managing meeting time politely" }
+      ],
+      "feedbackEn": "Awesome! These four phrases help you sound fluent in any English team meeting.",
+      "feedbackMm": "တော်လိုက်တာ။ ဒီစကားစု (၄) ခုကို သုံးတတ်ရင် ဘယ်အင်္ဂလိပ်အစည်းအဝေးမှာမဆို ကျွမ်းကျင်ပုံပေါက်စေပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Asking About Availability",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၃)",
+      "promptEn": "Arrange the words to ask a manager politely when they are free.",
+      "promptMm": "မန်နေဂျာ အားမယ့်အချိန်ကို ယဉ်ကျေးစွာ မေးတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "မနက်ဖြန် ဘယ်အချိန်အားမလဲ အကြောင်းကြားပေးလို့ရမလား။",
+      "scrambledWords": ["know", "me", "Could", "you", "free", "when", "let", "are", "you", "tomorrow?"],
+      "correctOrder": ["Could", "you", "let", "me", "know", "when", "you", "are", "free", "tomorrow?"],
+      "feedbackEn": "Perfect! Notice statement order 'when you are free' (not 'when are you free').",
+      "feedbackMm": "မှန်ပါတယ်။ Indirect question ဖြစ်လို့ 'when you are free' လို့ သာမန်ဝါကျအစီအစဉ်အတိုင်း ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I was wondering if we could reschedule to...",
+          "mm": "...သို့ အချိန်ပြန်ရွှေ့လို့ရမလား သိချင်လို့ပါ။"
+        },
+        {
+          "en": "Sorry to interrupt—would you mind + V-ing?",
+          "mm": "စကားဖြတ်ပြောရတာ အားနာပါတယ်—...လုပ်ပေးလို့ရမလား။"
+        },
+        {
+          "en": "I'll follow up by email and confirm by Friday.",
+          "mm": "အီးမေးလ်နဲ့ နောက်ဆက်တွဲမေးပြီး သောကြာနေ့အမီ အတည်ပြုပေးပါမယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, read a professional client follow-up email and check your comprehension.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ပရော်ဖက်ရှင်နယ် client follow-up အီးမေးလ်တစ်စောင်ကို ဖတ်ရှုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

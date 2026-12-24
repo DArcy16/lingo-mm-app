@@ -1,0 +1,187 @@
+{
+  "lessonId": "a1-u1-l5",
+  "unitId": "a1-u1",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Greetings & Introductions: Sentence Writing",
+  "titleMm": "နှုတ်ဆက်ခြင်းနှင့် မိတ်ဆက်ခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u1-l6",
+  "slides": [
+    {
+      "id": "a1-u1-l5-s1",
+      "type": "intro",
+      "titleEn": "Write Your Own Introduction",
+      "titleMm": "ကိုယ်ပိုင်မိတ်ဆက်စာ ရေးသားခြင်း",
+      "scenarioEn": "You just joined an online English course and want to introduce yourself in the chat.",
+      "scenarioMm": "အွန်လိုင်း အင်္ဂလိပ်စာသင်တန်းတစ်ခုထဲ ဝင်ပြီး မိမိကိုယ်ကို စာရေးမိတ်ဆက်ပါမယ်။",
+      "goalEn": "Flip Burmese word order into natural English and write a 2-sentence intro.",
+      "goalMm": "မြန်မာဝါကျအစီအစဉ်မှ အင်္ဂလိပ်ဝါကျအစီအစဉ်သို့ ပြောင်းလဲကာ မိတ်ဆက်စာ ၂ ကြောင်း ရေးနိုင်မည်။"
+    },
+    {
+      "id": "a1-u1-l5-s2",
+      "type": "writing_pattern",
+      "patternTitleEn": "Flipping Burmese SOV → English SVO",
+      "patternTitleMm": "မြန်မာ (SOV) မှ အင်္ဂလိပ် (SVO) သို့ ပြောင်းလဲခြင်း",
+      "burmeseOrderBlocks": [
+        {
+          "label": "Subject",
+          "textMm": "ကျွန်တော်",
+          "role": "subject"
+        },
+        {
+          "label": "Place",
+          "textMm": "ရန်ကုန်မှာ",
+          "role": "object"
+        },
+        {
+          "label": "Verb",
+          "textMm": "နေပါတယ်",
+          "role": "verb"
+        }
+      ],
+      "englishOrderBlocks": [
+        {
+          "label": "Subject",
+          "textEn": "I",
+          "role": "subject"
+        },
+        {
+          "label": "Verb",
+          "textEn": "live",
+          "role": "verb"
+        },
+        {
+          "label": "Place",
+          "textEn": "in Yangon.",
+          "role": "object"
+        }
+      ],
+      "noteMm": "မြန်မာလို 'ရန်ကုန်မှာ နေပါတယ်' လို့ ကြိယာကို အဆုံးမှာထားပေမယ့် အင်္ဂလိပ်လို 'live' (ကြိယာ) ကို ကတ္တား 'I' ရဲ့နောက်မှာ ချက်ချင်းထားရပါတယ်။"
+    },
+    {
+      "id": "a1-u1-l5-s3",
+      "type": "word_order",
+      "promptEn": "Build the English sentence from Burmese word order.",
+      "promptMm": "မြန်မာအဓိပ္ပာယ်အတိုင်း အင်္ဂလိပ်ဝါကျ မှန်ကန်စွာ စီပါ။",
+      "meaningMm": "ကျွန်တော် ရန်ကုန်မှာ နေပါတယ်။",
+      "scrambledWords": [
+        "Yangon.",
+        "in",
+        "live",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "live",
+        "in",
+        "Yangon."
+      ],
+      "feedbackEn": "Subject (I) + Verb (live) + Place (in Yangon).",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ I + live + in Yangon လို့ စီရပါတယ်။",
+      "srsSeed": {
+        "term": "I live in ...",
+        "meaningMm": "ကျွန်တော် ... မှာ နေပါတယ်",
+        "exampleEn": "I live in Yangon."
+      }
+    },
+    {
+      "id": "a1-u1-l5-s4",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Fill in both blanks to introduce a friend.",
+      "promptMm": "သူငယ်ချင်းတစ်ယောက်ကို မိတ်ဆက်ရန် ကွက်လပ်နှစ်ခုကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "This ",
+        " my friend. She is ",
+        " Mandalay."
+      ],
+      "correctAnswers": [
+        "is",
+        "from"
+      ],
+      "wordBank": [
+        "is",
+        "from",
+        "am",
+        "in"
+      ],
+      "hintMm": "This နဲ့တွဲရင် is သုံးပြီး ဇာတိမြို့ရှေ့မှာ from သုံးပါတယ်။",
+      "feedbackEn": "Use 'This is...' to introduce someone next to you, and 'from' for their hometown.",
+      "feedbackMm": "တစ်စုံတစ်ယောက်ကို မိတ်ဆက်ပေးရန် 'This is...' နှင့် ဇာတိမြို့အတွက် 'from' ကို သုံးပါသည်။"
+    },
+    {
+      "id": "a1-u1-l5-s5",
+      "type": "mcq",
+      "promptEn": "Which sentence uses correct capitalization and punctuation?",
+      "promptMm": "ဘယ်ဝါကျက စာလုံးကြီး (Capital) နဲ့ ပုဒ်မ (.) မှန်ကန်စွာ သုံးထားလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Hello! My name is Aye Chan, and I am from Yangon."
+        },
+        {
+          "id": "b",
+          "textEn": "hello my name is aye chan and i am from yangon"
+        },
+        {
+          "id": "c",
+          "textEn": "Hello! my Name is Aye chan from yangon."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Always capitalize 'I', the first word of a sentence, names (Aye Chan), and cities (Yangon).",
+      "feedbackMm": "ဝါကျအစ၊ 'I'၊ လူနာမည်နဲ့ မြို့နာမည်တွေကို အမြဲတမ်း စာလုံးကြီး (Capital letter) နဲ့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u1-l5-s6",
+      "type": "short_answer",
+      "promptEn": "Write a short 2-sentence self-introduction for the study group.",
+      "promptMm": "လေ့လာရေးအဖွဲ့အတွက် မိမိကိုယ်ကို မိတ်ဆက်စာ ၂ ကြောင်းခန့် ရေးကြည့်ပါ။",
+      "minWords": 6,
+      "placeholderEn": "Example: Hello! My name is ... I am from ...",
+      "requiredKeywords": [
+        "name",
+        "from"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "I started with a greeting (Hello / Hi / Good morning).",
+          "mm": "နှုတ်ဆက်စကားဖြင့် စတင်ထားသည်။"
+        },
+        {
+          "en": "I included my name and hometown.",
+          "mm": "မိမိနာမည်နှင့် မြို့အမည် ထည့်သွင်းထားသည်။"
+        },
+        {
+          "en": "I capitalized 'I' and ended with a period.",
+          "mm": "'I' ကို စာလုံးကြီးရေးပြီး ပုဒ်မ (.) ပိတ်ထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Hello! My name is Thura. I am from Mandalay, and I am happy to meet you.",
+      "modelAnswerMm": "မင်္ဂလာပါ။ ကျွန်တော့်နာမည်က သူရပါ။ ကျွန်တော်က မန္တလေးကလာပြီး တွေ့ရတာ ဝမ်းသာပါတယ်။",
+      "feedbackEn": "Awesome writing! Compare your sentences with the model answer above.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ အပေါ်က နမူနာအဖြေနဲ့ မိမိရေးထားတာကို ယှဉ်ကြည့်ပါ။"
+    },
+    {
+      "id": "a1-u1-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Cheat Sheet",
+      "titleMm": "ရေးသားခြင်း မှတ်စုအကျဉ်း",
+      "cheatSheet": [
+        {
+          "en": "Put the verb right after the subject: 'I live in Yangon.'",
+          "mm": "ကြိယာကို ကတ္တားနောက်မှာ ချက်ချင်းထားပါ။"
+        },
+        {
+          "en": "Always capitalize 'I', people's names, and city names.",
+          "mm": "'I'၊ လူနာမည်နှင့် မြို့နာမည်များကို စာလုံးကြီးဖြင့် ရေးပါ။"
+        },
+        {
+          "en": "Use 'This is...' when introducing a friend.",
+          "mm": "သူငယ်ချင်းတစ်ဦးကို မိတ်ဆက်ပေးရန် 'This is...' ကို သုံးပါ။"
+        }
+      ]
+    }
+  ]
+}

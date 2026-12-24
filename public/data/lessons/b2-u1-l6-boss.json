@@ -1,0 +1,155 @@
+{
+  "lessonId": "b2-u1-l6",
+  "unitId": "b2-u1",
+  "level": "B2",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 1 Boss Quiz: Presentations & Persuasion",
+  "titleMm": "Unit 1 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက် (B2)",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b2-u2-l1",
+  "slides": [
+    {
+      "id": "b2-u1-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Inverted 'Not only' Accuracy",
+      "titleMm": "မေးခွန်း ၁ — Not only Inversion မှန်ကန်မှု",
+      "promptEn": "Choose the grammatically correct B2 sentence:",
+      "promptMm": "B2 အဆင့် သဒ္ဒါမှန်ကန်သော ဝါကျကို ရွေးပါ —",
+      "options": [
+        { "id": "a", "textEn": "Not only did the team beat the deadline, but they also stayed under budget." },
+        { "id": "b", "textEn": "Not only the team beat the deadline, but they also stayed under budget." },
+        { "id": "c", "textEn": "Not only did the team beaten the deadline, but they also stayed under budget." },
+        { "id": "d", "textEn": "Not only was the team beat the deadline, but they also stayed under budget." }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Sentence-initial 'Not only' requires 'did' + subject ('the team') + base verb ('beat').",
+      "feedbackMm": "မှန်ပါတယ်။ ဝါကျအစ 'Not only' နောက်မှာ 'did + subject + V1 (beat)' အစီအစဉ်ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: What-Cleft Precision",
+      "titleMm": "မေးခွန်း ၂ — What-Cleft ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the two missing words ('What' and 'is') to emphasize the main selling point.",
+      "promptMm": "အဓိကအားသာချက်ကို အလေးပေးဖို့ စကားလုံးနှစ်လုံး ('What' နှင့် 'is') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " convinced our regional partners ",
+        " the transparent three-year warranty."
+      ],
+      "correctAnswers": ["What", "is"],
+      "hintMm": "What-cleft ဖွဲ့စည်းပုံ — 'What ... is ...'",
+      "feedbackEn": "Spot on! 'What convinced our regional partners is...' spotlights the exact reason.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'What ... is ...' နဲ့ အဓိကအကြောင်းရင်းကို မီးမောင်းထိုးပြနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Build an It-Cleft",
+      "titleMm": "မေးခွန်း ၃ — It-Cleft ဝါကျစီခြင်း",
+      "promptEn": "Arrange the words to create a concise executive It-cleft.",
+      "promptMm": "ကျစ်လျစ်ထိမိတဲ့ It-cleft ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ရေရှည်ယုံကြည်မှုကို တည်ဆောက်ပေးတာက ပွင့်လင်းမြင်သာသော ဆက်သွယ်ပြောဆိုမှုပါပဲ။",
+      "scrambledWords": ["trust.", "honest", "It", "builds", "communication", "that", "is", "long-term"],
+      "correctOrder": ["It", "is", "honest", "communication", "that", "builds", "long-term", "trust."],
+      "feedbackEn": "Clean and authoritative! 'It is [honest communication] that [builds long-term trust].'",
+      "feedbackMm": "အရမ်းထိမိပါတယ်။ 'It is ... that ...' အစီအစဉ် မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Inversion Verb-Form Trap",
+      "titleMm": "မေးခွန်း ၄ — Inversion ကြိယာပုံစံ အမှားစစ်ဆေးခြင်း",
+      "promptEn": "Is this sentence grammatically correct in formal English?",
+      "promptMm": "အောက်ပါဝါကျက တရားဝင်အင်္ဂလိပ်သဒ္ဒါအရ မှန်ကန်ပါသလား။",
+      "statementEn": "'Not only does this strategy reduces costs, but it also improves speed.'",
+      "statementMm": "'Not only does this strategy reduces costs, but it also improves speed.'",
+      "correctAnswer": false,
+      "feedbackEn": "False! After 'does', use the base verb 'reduce' (without -s): 'Not only does this strategy reduce costs...'",
+      "feedbackMm": "မှားပါတယ်။ 'does' ပါပြီးသားမို့ 'reduces' မဟုတ်ဘဲ မူရင်းကြိယာ 'reduce' ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: B2 Persuasion Vocabulary",
+      "titleMm": "မေးခွန်း ၅ — B2 ဝေါဟာရနှင့် အဓိပ္ပာယ် တွဲခြင်း",
+      "promptEn": "Match each B2 presentation word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "m1", "leftText": "compelling", "rightText": "ဆွဲဆောင်မှုအားကောင်းသော" },
+        { "id": "m2", "leftText": "credibility", "rightText": "ယုံကြည်စိတ်ချရမှု / ဂုဏ်သိက္ခာ" },
+        { "id": "m3", "leftText": "skeptical", "rightText": "သံသယရှိသော" },
+        { "id": "m4", "leftText": "consensus", "rightText": "အများသဘောတူညီချက်" }
+      ],
+      "feedbackEn": "All four B2 terms matched accurately!",
+      "feedbackMm": "B2 ဝေါဟာရ လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Audio Rhetorical Intent",
+      "titleMm": "မေးခွန်း ၆ — အသံနားထောင်မှု ရည်ရွယ်ချက်စစ်ဆေးချက်",
+      "promptEn": "Listen to the presenter and identify the rhetorical strategy she is using.",
+      "promptMm": "တင်ဆက်သူရဲ့ စကားကို နားထောင်ပြီး သူမသုံးနေတဲ့ တင်ဆက်မှုနည်းဗျူဟာကို ရွေးပါ။",
+      "audioText": "That's a fair concern about training time, and it brings me directly to our two-hour onboarding kit.",
+      "options": [
+        { "id": "a", "textEn": "Dismissing the question and ending Q&A early" },
+        { "id": "b", "textEn": "Validating an objection and signposting smoothly to her solution" },
+        { "id": "c", "textEn": "Admitting the project has no training plan" },
+        { "id": "d", "textEn": "Asking the audience to vote on a new budget" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She validates the objection ('That's a fair concern') and bridges straight to the solution ('it brings me directly to...').",
+      "feedbackMm": "မှန်ပါတယ်။ စိုးရိမ်ချက်ကို အသိအမှတ်ပြုပြီး ကိုယ့်ရဲ့ဖြေရှင်းချက်ဆီ ချောချောမွေ့မွေ့ ချိတ်ဆက်ပြောဆိုထားပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Signposting Phrase",
+      "titleMm": "မေးခွန်း ၇ — အကူးအပြောင်း လမ်းညွှန်စကားစု",
+      "promptEn": "Type one word ('Turning') to complete this formal slide transition.",
+      "promptMm": "တရားဝင် slide အကူးအပြောင်းစကားစု ပြည့်စုံအောင် စကားလုံးတစ်လုံး ('Turning') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " now to our financial forecast, you'll see a 22% drop in operating costs."
+      ],
+      "correctAnswers": ["Turning"],
+      "hintMm": "ခေါင်းစဉ်အသစ်ဆီ ကူးပြောင်းတဲ့အခါ သုံးတဲ့ '-ing' စကားလုံး ('Turn' မှ) ပါ။",
+      "feedbackEn": "Exact! 'Turning now to...' is a crisp, executive transition.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'Turning now to...' ဟာ လုပ်ငန်းခွင်တင်ဆက်မှုမှာ အသုံးများတဲ့ အကူးအပြောင်းစကားစုပါ။"
+    },
+    {
+      "id": "b2-u1-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Choosing the Strongest Closing",
+      "titleMm": "မေးခွန်း ၈ — အထိရောက်ဆုံး အဆုံးသတ်ရွေးချယ်ခြင်း",
+      "promptEn": "Which closing line best reinforces a single memorable takeaway for stakeholders?",
+      "promptMm": "သက်ဆိုင်ရာပါဝင်ပတ်သက်သူတွေ စိတ်ထဲစွဲကျန်စေဖို့ ဘယ်အဆုံးသတ်ဝါကျက အထိရောက်ဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Okay, that's my last slide, so I guess I'm done." },
+        { "id": "b", "textEn": "If there is one takeaway from today's pitch, it is that early adoption doubles our ROI." },
+        { "id": "c", "textEn": "Sorry if my slides were too long and boring." },
+        { "id": "d", "textEn": "Please read all forty pages of the appendix tonight." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Right! Framing one crisp takeaway with 'If there is one takeaway..., it is...' leaves a lasting impression.",
+      "feedbackMm": "မှန်ပါတယ်။ 'If there is one takeaway..., it is...' နဲ့ အဓိကအချက်ကို ထိထိမိမိ ပိတ်သိမ်းတာ အကောင်းဆုံးပါ။"
+    },
+    {
+      "id": "b2-u1-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Final B2 Pitch Challenge",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံး B2 စိန်ခေါ်မှု",
+      "promptEn": "Assemble this high-impact B2 persuasive statement.",
+      "promptMm": "ထိရောက်အားကောင်းတဲ့ B2 ဆွဲဆောင်မှုဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့အဖွဲ့ကို ထူးခြားစေတာက ဖောက်သည်အကြံပြုချက်အပေါ် မြန်မြန်ဆန်ဆန် တုံ့ပြန်နိုင်စွမ်းပါပဲ။",
+      "scrambledWords": ["our", "What", "fast", "apart", "is", "team", "sets", "response", "to", "feedback."],
+      "correctOrder": ["What", "sets", "our", "team", "apart", "is", "fast", "response", "to", "feedback."],
+      "feedbackEn": "Nailed it! 'What sets our team apart is fast response to feedback.' — welcome to B2!",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ B2 Unit 1 Boss Quiz ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "lessonId": "b1-u4-l1",
+  "unitId": "b1-u4",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Imaginary Scenarios & Tough Choices: Foundation & Core Vocab",
+  "titleMm": "စိတ်ကူးယဉ်အခြေအနေများနှင့် ခက်ခဲသောရွေးချယ်မှုများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u4-l2",
+  "slides": [
+    {
+      "id": "b1-u4-l1-s1",
+      "type": "intro",
+      "titleEn": "What Would You Do?",
+      "titleMm": "မင်းသာဆိုရင် ဘာလုပ်မလဲ — စိတ်ကူးယဉ်အခြေအနေများ",
+      "scenarioEn": "When you imagine unlikely situations or give thoughtful advice on tough life decisions, English uses the Second Conditional ('If + Past Simple, would + V1'). Even though it uses Past Simple, it talks about NOW or the FUTURE!",
+      "scenarioMm": "မဖြစ်နိုင်သေးတဲ့ စိတ်ကူးယဉ်အခြေအနေတွေနဲ့ ခက်ခဲတဲ့ဆုံးဖြတ်ချက်တွေအတွက် အကြံဉာဏ်ပေးတဲ့အခါ Second Conditional ('If + Past Simple, would + V1') ကို သုံးပါတယ်။ Past Simple ပါပေမဲ့ လက်ရှိ သို့မဟုတ် အနာဂတ်အကြောင်း ပြောတာဖြစ်ပါတယ်။",
+      "goalEn": "Learn 6 decision-making words and master the Second Conditional & 'If I were you, I would...'.",
+      "goalMm": "ဆုံးဖြတ်ချက်ဆိုင်ရာ ဝေါဟာရ (၆) လုံးနှင့် Second Conditional / 'If I were you, I would...' သုံးနည်းကို ကျွမ်းကျင်မည်။",
+      "previewWords": [
+        { "word": "dilemma", "mm": "ဝေခွဲရခက်သော အခြေအနေ", "phonetic": "/dɪˈlem.ə/" },
+        { "word": "stability", "mm": "တည်ငြိမ်မှု", "phonetic": "/stəˈbɪl.ə.ti/" },
+        { "word": "relocate", "mm": "နေရာပြောင်းရွှေ့နေထိုင်သည်", "phonetic": "/ˌriː.ləʊˈkeɪt/" }
+      ]
+    },
+    {
+      "id": "b1-u4-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Decision-Making Vocabulary",
+      "titleMm": "ဆုံးဖြတ်ချက်နှင့် ရွေးချယ်မှုဆိုင်ရာ အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v-dilemma",
+          "word": "dilemma",
+          "partOfSpeech": "noun",
+          "phonetic": "/dɪˈlem.ə/",
+          "mm": "ရွေးချယ်ရခက်သော အကျပ်အတည်း",
+          "exampleEn": "Choosing between two great job offers is a tough dilemma.",
+          "exampleMm": "ကောင်းတဲ့အလုပ်ကမ်းလှမ်းချက် နှစ်ခုကြား ရွေးရတာ တကယ်ဝေခွဲရခက်တဲ့ အခြေအနေပါ။"
+        },
+        {
+          "id": "v-risk",
+          "word": "risk",
+          "partOfSpeech": "noun / verb",
+          "phonetic": "/rɪsk/",
+          "mm": "စွန့်စားမှု / အန္တရာယ်",
+          "exampleEn": "Joining an early-stage startup involves some financial risk.",
+          "exampleMm": "Startup အသစ်တစ်ခုမှာ ဝင်လုပ်တာက ငွေကြေးစွန့်စားမှုတချို့ ရှိနိုင်ပါတယ်။"
+        },
+        {
+          "id": "v-stability",
+          "word": "stability",
+          "partOfSpeech": "noun",
+          "phonetic": "/stəˈbɪl.ə.ti/",
+          "mm": "တည်ငြိမ်မှု / စိတ်ချရမှု",
+          "exampleEn": "Many people prefer a bank job for its long-term stability.",
+          "exampleMm": "လူအများစုက ရေရှည်တည်ငြိမ်မှုအတွက် ဘဏ်အလုပ်ကို ပိုနှစ်သက်ကြတယ်။"
+        },
+        {
+          "id": "v-regret",
+          "word": "regret",
+          "partOfSpeech": "verb / noun",
+          "phonetic": "/rɪˈɡret/",
+          "mm": "နောင်တရသည် / နောင်တ",
+          "exampleEn": "If I turned down this scholarship, I would regret it later.",
+          "exampleMm": "ဒီပညာသင်ဆုကို ငြင်းလိုက်ရင် နောက်မှ နောင်တရမိလိမ့်မယ်။"
+        },
+        {
+          "id": "v-scholarship",
+          "word": "scholarship",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈskɒl.ə.ʃɪp/",
+          "mm": "ပညာသင်ဆု",
+          "exampleEn": "If she won the scholarship, she could study in Tokyo.",
+          "exampleMm": "သူမ ပညာသင်ဆုရရင် တိုကျိုမှာ ပညာသွားသင်နိုင်မယ်။"
+        },
+        {
+          "id": "v-relocate",
+          "word": "relocate",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌriː.ləʊˈkeɪt/",
+          "mm": "မြို့/နိုင်ငံ ပြောင်းရွှေ့နေထိုင်သည်",
+          "exampleEn": "Would you relocate to another country for your dream job?",
+          "exampleMm": "ကိုယ်အိပ်မက်မက်တဲ့အလုပ်အတွက် တခြားနိုင်ငံကို ပြောင်းရွှေ့နေထိုင်မလား။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Second Conditional & 'If I were you'",
+      "titleMm": "Second Conditional နှင့် 'If I were you' သုံးနည်း",
+      "ruleTitleEn": "If + Past Simple, Subject + would / could / might + V1",
+      "ruleTitleMm": "စိတ်ကူးယဉ်အခြေအနေနှင့် အကြံဉာဏ်ပေးခြင်း",
+      "explanationEn": "Use Past Simple in the 'If' clause and 'would / could / might + V1' in the result clause for imaginary or unlikely present/future situations. Never put 'would' inside the 'If' clause! With 'be', use 'were' for all subjects in formal/advice phrases ('If I were you...').",
+      "explanationMm": "စိတ်ကူးယဉ် (သို့) ဖြစ်နိုင်ခြေနည်းတဲ့ လက်ရှိ/အနာဂတ်အခြေအနေတွေအတွက် 'If' ဝါကျမှာ Past Simple (V2) သုံးပြီး ရလဒ်ဝါကျမှာ 'would / could / might + V1' သုံးပါ။ 'If' ဝါကျထဲမှာ 'would' လုံးဝမထည့်ပါနဲ့။ အကြံပေးရာမှာ 'If I were you, I would...' ကို သုံးပါ။",
+      "formula": "If + S + V2 (were), S + would / could / might + V1",
+      "examples": [
+        {
+          "en": "If I had more savings, I would start a small cafe.",
+          "mm": "ကျွန်တော့်မှာ စုငွေပိုရှိမယ်ဆိုရင် ကော်ဖီဆိုင်သေးသေးလေးတစ်ဆိုင် ဖွင့်မယ်။",
+          "highlight": "If I had ... I would start"
+        },
+        {
+          "en": "If I were you, I would accept the scholarship.",
+          "mm": "ငါသာ မင်းနေရာမှာဆိုရင် ပညာသင်ဆုကို လက်ခံလိုက်မယ်။",
+          "highlight": "If I were you, I would"
+        },
+        {
+          "en": "What would you do if your company asked you to relocate?",
+          "mm": "ကုမ္ပဏီက မင်းကို တခြားမြို့ပြောင်းခိုင်းရင် ဘာလုပ်မလဲ။",
+          "highlight": "would you do if ... asked"
+        }
+      ]
+    },
+    {
+      "id": "b1-u4-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Correct Second Conditional",
+      "titleMm": "မှန်ကန်သော Second Conditional ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence is grammatically correct for an imaginary situation?",
+      "promptMm": "စိတ်ကူးယဉ်အခြေအနေအတွက် ဘယ်ဝါကျက သဒ္ဒါမှန်ကန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "If I would have a car, I would drive to Kalaw." },
+        { "id": "b", "textEn": "If I had a car, I would drive to Kalaw." },
+        { "id": "c", "textEn": "If I had a car, I will drive to Kalaw." },
+        { "id": "d", "textEn": "If I have a car, I would drive to Kalaw." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Past Simple ('had') in the 'If' clause + 'would + V1' ('would drive') in the main clause.",
+      "feedbackMm": "မှန်ပါတယ်။ 'If' ဝါကျမှာ Past Simple ('had') နဲ့ အဓိကဝါကျမှာ 'would drive' ကို တွဲသုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "If + Past Simple, would + V1",
+        "meaningMm": "...ဖြစ်ခဲ့မယ်ဆိုရင် ...လုပ်မယ် (Second Conditional)",
+        "exampleEn": "If I had a car, I would drive to Kalaw."
+      }
+    },
+    {
+      "id": "b1-u4-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Give Diplomatic Advice (Typed)",
+      "titleMm": "ယဉ်ကျေးစွာ အကြံဉာဏ်ပေးပါ (ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Type the two missing words to give advice using the Second Conditional.",
+      "promptMm": "Second Conditional ကိုသုံးပြီး အကြံဉာဏ်ပေးတဲ့ဝါကျမှာ လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "If I ",
+        " you, I ",
+        " take a few days to think before deciding."
+      ],
+      "correctAnswers": ["were", "would"],
+      "hintMm": "'ငါသာ မင်းနေရာမှာဆိုရင်' (If I were you, I would...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Correct! 'If I were you, I would...' is the most natural way to give empathetic advice in English.",
+      "feedbackMm": "မှန်ပါတယ်။ 'If I were you, I would...' က အကြံဉာဏ်ပေးရာမှာ အသုံးအများဆုံးပုံစံပါ။"
+    },
+    {
+      "id": "b1-u4-l1-s6",
+      "type": "word_order",
+      "titleEn": "Ask a Hypothetical Question",
+      "titleMm": "စိတ်ကူးယဉ်မေးခွန်း တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to ask a friend about an imaginary career choice.",
+      "promptMm": "သူငယ်ချင်းကို စိတ်ကူးယဉ်အလုပ်ရွေးချယ်မှုအကြောင်း မေးတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "မင်း ပညာသင်ဆုရမယ်ဆိုရင် နိုင်ငံခြားကို ပြောင်းရွှေ့နေထိုင်မလား။",
+      "scrambledWords": ["won", "relocate", "you", "Would", "abroad", "you", "if", "a", "scholarship?"],
+      "correctOrder": ["Would", "you", "relocate", "abroad", "if", "you", "won", "a", "scholarship?"],
+      "feedbackEn": "Clean B1 question! Notice no comma is needed when the 'if' clause comes second.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'if' ဝါကျက နောက်မှာလာရင် ကော်မာမလိုပါဘူး။"
+    },
+    {
+      "id": "b1-u4-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "If + S + V2, S + would / could / might + V1",
+          "mm": "စိတ်ကူးယဉ် သို့မဟုတ် ဖြစ်နိုင်ခြေနည်းသော အခြေအနေများ"
+        },
+        {
+          "en": "NEVER put 'would' inside the 'If' clause!",
+          "mm": "'If' ဝါကျထဲတွင် 'would' လုံးဝမထည့်ရ"
+        },
+        {
+          "en": "If I were you, I would... (Empathetic advice)",
+          "mm": "ငါသာ မင်းနေရာမှာဆိုရင် ... လုပ်မယ်"
+        }
+      ],
+      "closingNoteEn": "Next, listen to three friends talking through a tough Singapore vs. Yangon job dilemma.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ စင်ကာပူအလုပ်နဲ့ ရန်ကုန်အလုပ်ကြား ဝေခွဲရခက်နေတဲ့ သူငယ်ချင်း (၃) ဦးရဲ့ စကားဝိုင်းကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

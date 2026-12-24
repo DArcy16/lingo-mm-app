@@ -1,0 +1,253 @@
+{
+  "lessonId": "a2-u3-l6",
+  "unitId": "a2-u3",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Shopping & Services: Unit Boss Quiz",
+  "titleMm": "ဈေးဝယ်ခြင်းနှင့် ဝန်ဆောင်မှုများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u4-l1",
+  "slides": [
+    {
+      "id": "a2-u3-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Shopping Vocabulary",
+      "titleMm": "စစ်ဆေးချက် (၁) — ဈေးဝယ်ဝေါဟာရ",
+      "promptEn": "What paper do you need to keep if you want to exchange or return an item?",
+      "promptMm": "ပစ္စည်းပြန်လဲချင်ရင် သိမ်းထားရမယ့် စာရွက်ကို အင်္ဂလိပ်လို ဘယ်လိုခေါ်သလဲ?",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A receipt",
+          "textMm": "ပြေစာ (receipt)"
+        },
+        {
+          "id": "b",
+          "textEn": "A fitting room",
+          "textMm": "အဝတ်စမ်းဝတ်ခန်း"
+        },
+        {
+          "id": "c",
+          "textEn": "A delivery",
+          "textMm": "ပို့ဆောင်မှု"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Keep your receipt (pronounced 're-SEET') for any exchange or refund.",
+      "feedbackMm": "မှန်ပါတယ်! ပစ္စည်းပြန်လဲဖို့ ပြေစာ (receipt) ကို သိမ်းထားရပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: 'too' vs. 'enough'",
+      "titleMm": "စစ်ဆေးချက် (၂) — 'too' နှင့် 'enough'",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence to say the bag is smaller than needed.",
+      "promptMm": "အိတ်က လုံလောက်အောင် မကြီးဘူးလို့ ပြောတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "This bag is not big ",
+        " for my books and laptop."
+      ],
+      "correctAnswers": [
+        "enough"
+      ],
+      "wordBank": [
+        "enough",
+        "too",
+        "more"
+      ],
+      "hintMm": "နာမဝိသေသန ('big') ရဲ့ အနောက်မှာ 'enough' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! 'enough' always comes after the adjective ('not big enough').",
+      "feedbackMm": "မှန်ပါတယ်! 'enough' ကို နာမဝိသေသနနောက်မှာထားပြီး 'not big enough' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Q3: Listening Check",
+      "titleMm": "စစ်ဆေးချက် (၃) — နားထောင်မှု",
+      "promptEn": "Listen to the audio. What discount is the store offering this weekend?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ ဒီပိတ်ရက် ဆိုင်က လျှော့ဈေးဘယ်လောက်ပေးနေသလဲ?",
+      "audioText": "Welcome to our weekend sale! All cotton shirts and jackets have a twenty percent discount today.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Twenty percent",
+          "textMm": "၂၀ ရာခိုင်နှုန်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Fifty percent",
+          "textMm": "၅၀ ရာခိုင်နှုန်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Five percent",
+          "textMm": "၅ ရာခိုင်နှုန်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! There is a twenty percent discount today.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းတယ်! ၂၀ ရာခိုင်နှုန်း (twenty percent) လျှော့ဈေးပါ။"
+    },
+    {
+      "id": "a2-u3-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: True or False",
+      "titleMm": "စစ်ဆေးချက် (၄) — မှန်/မှား",
+      "promptEn": "Listen carefully and decide if the statement is True or False.",
+      "promptMm": "သေချာနားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "We offer same-day delivery in downtown Yangon, while delivery to Mandalay takes two to three business days.",
+      "statementEn": "Delivery to Mandalay arrives on the same day.",
+      "statementMm": "မန္တလေးကို ပို့ဆောင်မှုက နေ့ချင်းရောက်တယ်။",
+      "excerptEn": "We offer same-day delivery in downtown Yangon, while delivery to Mandalay takes two to three business days.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—same-day delivery is for downtown Yangon; Mandalay takes 2–3 business days.",
+      "feedbackMm": "မှန်ပါတယ်! နေ့ချင်းရောက်က ရန်ကုန်မြို့တွင်းအတွက်ဖြစ်ပြီး မန္တလေးက ရုံးဖွင့်ရက် ၂–၃ ရက် ကြာပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Q5: Word Order",
+      "titleMm": "စစ်ဆေးချက် (၅) — ဝါကျစီခြင်း",
+      "promptEn": "Put the words in the correct English order.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ အစီအစဉ်မှန်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ဒီရှပ်အင်္ကျီက ကျွန်တော့်အတွက် ကျပ်လွန်းတယ်။",
+      "scrambledWords": [
+        "for me.",
+        "too tight",
+        "is",
+        "This shirt"
+      ],
+      "correctOrder": [
+        "This shirt",
+        "is",
+        "too tight",
+        "for me."
+      ],
+      "feedbackEn": "Perfect! 'This shirt is too tight for me.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! 'This shirt is too tight for me.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a2-u3-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Q6: Vocabulary Match",
+      "titleMm": "စစ်ဆေးချက် (၆) — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each English shopping word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဈေးဝယ်ဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "discount",
+          "rightText": "လျှော့ဈေး",
+          "audioText": "discount"
+        },
+        {
+          "id": "p2",
+          "leftText": "refund",
+          "rightText": "ငွေပြန်အမ်းခြင်း",
+          "audioText": "refund"
+        },
+        {
+          "id": "p3",
+          "leftText": "in stock",
+          "rightText": "လက်ကျန်ရှိသော",
+          "audioText": "in stock"
+        },
+        {
+          "id": "p4",
+          "leftText": "fitting room",
+          "rightText": "အဝတ်စမ်းဝတ်ခန်း",
+          "audioText": "fitting room"
+        },
+        {
+          "id": "p5",
+          "leftText": "exchange",
+          "rightText": "အစားထိုးပြန်လဲသည်",
+          "audioText": "exchange"
+        }
+      ],
+      "feedbackEn": "Awesome! You matched all 5 shopping and service terms.",
+      "feedbackMm": "တော်လိုက်တာ! ဈေးဝယ်နဲ့ ဝန်ဆောင်မှုဝေါဟာရ ၅ လုံးစလုံးကို မှန်အောင်တွဲနိုင်ခဲ့တယ်။"
+    },
+    {
+      "id": "a2-u3-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Q7: Spot the Grammar Error",
+      "titleMm": "စစ်ဆေးချက် (၇) — သဒ္ဒါအမှန်ရွေးပါ",
+      "promptEn": "Which sentence uses 'too' or 'enough' correctly?",
+      "promptMm": "'too' သို့မဟုတ် 'enough' ကို အမှန်ကန်ဆုံးသုံးထားတဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "These shoes are too small for me.",
+          "textMm": "ဒီဖိနပ်တွေက ကျွန်တော့်အတွက် သေးလွန်းတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "These shoes are enough big.",
+          "textMm": "သဒ္ဒါမမှန်ပါ ('enough' က နောက်ကလိုက်ရမည်)"
+        },
+        {
+          "id": "c",
+          "textEn": "This shirt is small too.",
+          "textMm": "သဒ္ဒါမမှန်ပါ ('too' က ရှေ့ကလာရမည်)"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'too' goes BEFORE the adjective, and 'enough' goes AFTER the adjective.",
+      "feedbackMm": "မှန်ပါတယ်! 'too' က နာမဝိသေသနရှေ့မှာနေပြီး 'enough' က နာမဝိသေသနနောက်မှာ နေရပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Q8: Polite Shopping Phrase",
+      "titleMm": "စစ်ဆေးချက် (၈) — ယဉ်ကျေးတဲ့ ဈေးဝယ်စကားစု",
+      "mode": "wordbank",
+      "promptEn": "Complete the polite phrase to try clothes on.",
+      "promptMm": "အဝတ်စမ်းဝတ်ကြည့်ဖို့ ယဉ်ကျေးတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Can I ",
+        " this jacket on, please?"
+      ],
+      "correctAnswers": [
+        "try"
+      ],
+      "wordBank": [
+        "try",
+        "refund",
+        "deliver"
+      ],
+      "hintMm": "အဝတ်စမ်းဝတ်ကြည့်သည် = ... on",
+      "feedbackEn": "Correct! 'Can I try this jacket on, please?'",
+      "feedbackMm": "မှန်ပါတယ်! 'Can I try this jacket on, please?' လို့ မေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Q9: Mini Customer Message",
+      "titleMm": "စစ်ဆေးချက် (၉) — ဈေးဝယ်စာတို",
+      "promptEn": "Write 2–3 polite sentences asking a shop to exchange an item that does not fit. Use 'too' or 'enough' and 'exchange'.",
+      "promptMm": "ဆိုက်မတော်တဲ့ပစ္စည်းတစ်ခုကို ပြန်လဲဖို့ 'too' သို့မဟုတ် 'enough' နဲ့ 'exchange' သုံးပြီး ယဉ်ကျေးတဲ့ဝါကျ ၂–၃ ကြောင်း ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Hello! These shoes are too small for me. Could I exchange them for a larger size?",
+      "requiredKeywords": [
+        "exchange"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "I used 'too + adj' or 'not + adj + enough' accurately.",
+          "mm": "'too + adj' သို့မဟုတ် 'not + adj + enough' ကို မှန်ကန်စွာ သုံးထားတယ်။"
+        },
+        {
+          "en": "I made a polite request to exchange the item.",
+          "mm": "ပစ္စည်းပြန်လဲဖို့ ယဉ်ကျေးစွာ တောင်းဆိုထားတယ်။"
+        }
+      ],
+      "modelAnswerEn": "Hello! I bought this jacket yesterday, but it is too tight for me. I have my receipt—could I exchange it for a large size, please?",
+      "modelAnswerMm": "မင်္ဂလာပါ! မနေ့ကဝယ်ခဲ့တဲ့ ဒီဂျာကင်က ကျွန်တော့်အတွက် ကျပ်လွန်းနေပါတယ်။ ပြေစာပါလာပါတယ် — L ဆိုက်နဲ့ ပြန်လဲလို့ရနိုင်မလားခင်ဗျ?",
+      "feedbackEn": "Congratulations on passing A2 Unit 3 Boss Quiz!",
+      "feedbackMm": "A2 Unit 3 Boss Quiz ကို အောင်မြင်စွာ ပြီးဆုံးသွားတဲ့အတွက် ဂုဏ်ယူပါတယ်!"
+    }
+  ]
+}

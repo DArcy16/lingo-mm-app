@@ -1,0 +1,186 @@
+{
+  "lessonId": "c2-u6-l4",
+  "unitId": "c2-u6",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "Literary Stylistics, Irony & Aesthetic Criticism: Reading Comprehension",
+  "titleMm": "စာပေဟန်ပန်ဗေဒ၊ သရော်မှုအနုပညာနှင့် အလှဗေဒဝေဖန်ရေး — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u6-l5",
+  "slides": [
+    {
+      "id": "c2-u6-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading High-Register Aesthetic Criticism",
+      "titleMm": "အဆင့်မြင့် အလှဗေဒဝေဖန်ရေးဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a review essay from Southeast Asian Arts Review examining how restraint, verisimilitude, and deadpan irony protect serious fiction from sentimentality.",
+      "scenarioMm": "ထိန်းချုပ်ဟန်၊ သဘာဝကျမှုနှင့် တည်ငြိမ်သော သရော်မှုတို့က လေးနက်သောစာပေကို အလွန်အကျွံစိတ်ခံစားမှုဖော်ပြခြင်းမှ မည်သို့ကာကွယ်ပေးကြောင်း ဆွေးနွေးသည့် ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Analyze deadpan irony, verisimilitude, bathos, and allegorical depth in a C2 essay.",
+      "goalMm": "C2 ဝေဖန်ရေးဆောင်းပါးအတွင်းရှိ deadpan irony၊ verisimilitude၊ bathos နှင့် allegorical အဓိပ္ပာယ်တို့ကို ခွဲခြမ်းစိတ်ဖြာနိုင်မည်။"
+    },
+    {
+      "id": "c2-u6-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "The Discipline of Restraint: Irony and Craft in Contemporary Fiction",
+      "titleMm": "ထိန်းချုပ်မှု၏ စည်းကမ်း — ခေတ်သစ်ဝတ္ထုများရှိ သရော်မှုနှင့် အနုပညာလက်ရာ",
+      "format": "article",
+      "senderOrAuthor": "Daw Mya Thida — Southeast Asian Arts Review",
+      "paragraphs": [
+        "In contemporary storytelling, emotional force is rarely won through volume. Melodrama announces what readers ought to feel and thereby flattens nuance; austere prose trusts silence to do the heavier work. What gives enduring fiction its verisimilitude is not exhaustive description, but the evocative detail—a cracked teacup, a paused ceiling fan—that lets the reader inhabit an entire world.",
+        "Equally vital is deadpan irony: delivering sober observation while quietly allowing contradiction to speak for itself. Without tonal discipline, a tragic scene easily collapses into accidental bathos, where exaggerated despair invites amusement rather than empathy. Skilled essayists and novelists avoid that trap by pairing pastoral tenderness with sharp structural juxtaposition.",
+        "Seldom has a recurring motif carried more allegorical weight than in recent regional fiction. More than merely documenting vanished landscapes, writers turn ordinary objects—ferries, monsoon shutters, ledger books—into quiet reckonings with memory and modernity. Criticism worthy of the name therefore reads not merely for plot, but for the architecture of omission."
+      ],
+      "glossary": [
+        {
+          "word": "verisimilitude",
+          "mm": "စာပေ သို့မဟုတ် အနုပညာလက်ရာ၏ တကယ့်လက်တွေ့ဘဝနှင့် နီးစပ်သဘာဝကျမှု"
+        },
+        {
+          "word": "deadpan",
+          "mm": "မျက်နှာတည်ဖြင့် အရယ်အမောမပါဘဲ သရော်ပြောဆိုသောဟန်"
+        },
+        {
+          "word": "bathos",
+          "mm": "လေးနက်သောခံစားမှုမှ အပေါ်ယံသေးနုပ်ရယ်စရာအဖြစ် ရုတ်တရက်ကျဆင်းသွားခြင်း"
+        },
+        {
+          "word": "allegorical",
+          "mm": "အပေါ်ယံဇာတ်လမ်းအောက်တွင် ပိုမိုနက်ရှိုင်းသော သင်္ကေတအဓိပ္ပာယ် မြှုပ်နှံထားသော"
+        },
+        {
+          "word": "melodrama",
+          "mm": "စိတ်ခံစားမှုကို အလွန်အကျွံ ချဲ့ကားဖော်ပြသောဟန်"
+        },
+        {
+          "word": "omission",
+          "mm": "ပိုမိုထိရောက်စေရန် တမင်ချန်လှပ်ထားသောအရာ"
+        }
+      ]
+    },
+    {
+      "id": "c2-u6-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: Source of Verisimilitude",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၁ — သဘာဝကျမှု၏ အရင်းအမြစ်",
+      "promptEn": "What gives enduring fiction its 'verisimilitude', according to paragraph 1?",
+      "promptMm": "အပိုဒ် ၁ အရ ရေရှည်တည်တံ့သော စာပေလက်ရာများကို သဘာဝကျစေသည်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Precise, evocative details—like a cracked teacup—rather than exhaustive description",
+          "textMm": "အသေးစိတ်အားလုံးကို ရေးသားခြင်းထက် အက်နေသော လက်ဖက်ရည်ခွက်ကဲ့သို့ ခံစားမှုနိုးကြားစေသော တိကျသည့်အသေးစိတ်များ"
+        },
+        {
+          "id": "b",
+          "textEn": "Loud melodrama telling readers exactly how to feel",
+          "textMm": "စာဖတ်သူများ မည်သို့ခံစားရမည်ကို အတိအကျညွှန်ကြားသော melodrama ဟန်"
+        },
+        {
+          "id": "c",
+          "textEn": "Eliminating every visual object from the setting",
+          "textMm": "ဇာတ်ဝင်ခန်းမှ အရာဝတ္ထုအားလုံးကို ဖယ်ရှားပစ်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Listing twenty adjectives for every room",
+          "textMm": "အခန်းတိုင်းအတွက် နာမဝိသေသန အလုံး ၂၀ စီ ရေးသားခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—one evocative detail lets readers inhabit an entire world.",
+      "feedbackMm": "မှန်ကန်ပါသည် — တိကျပြီး ခံစားမှုနိုးကြားစေသော အသေးစိတ်တစ်ခုက စာဖတ်သူကို ကမ္ဘာတစ်ခုလုံးဆီ ခေါ်ဆောင်သွားနိုင်သည်။"
+    },
+    {
+      "id": "c2-u6-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Understanding Bathos",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၂ — Bathos ကို နားလည်ခြင်း",
+      "promptEn": "Evaluate this statement against paragraph 2.",
+      "promptMm": "အပိုဒ် ၂ နှင့် နှိုင်းယှဉ်၍ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "excerptEn": "Without tonal discipline, a tragic scene easily collapses into accidental bathos, where exaggerated despair invites amusement rather than empathy.",
+      "statementEn": "Accidental bathos strengthens tragic empathy by exaggerating a character's despair.",
+      "statementMm": "မတော်တဆဖြစ်ပေါ်သော bathos သည် ဇာတ်ကောင်၏ စိတ်ဓာတ်ကျမှုကို ချဲ့ကားခြင်းဖြင့် ဝမ်းနည်းစာနာမှုကို ပိုမိုအားကောင်းစေသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Accidental bathos undermines tragedy because exaggerated despair 'invites amusement rather than empathy.'",
+      "feedbackMm": "မှားပါသည်။ အလွန်အကျွံချဲ့ကားမှုက စာနာမှုအစား ရယ်စရာဖြစ်သွားစေတတ်သည်။"
+    },
+    {
+      "id": "c2-u6-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Reading for Omission",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၃ — ချန်လှပ်မှု၏ အဓိပ္ပာယ်",
+      "promptEn": "What does Daw Mya Thida mean by closing with 'the architecture of omission'?",
+      "promptMm": "ဒေါ်မြသီတာ၏ 'the architecture of omission' ဟူသော နိဂုံးချုပ်စကား၏ ဆိုလိုရင်းမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Recognizing how deliberate restraint and what is left unsaid shape a work's artistic power",
+          "textMm": "တမင်ထိန်းချုပ်ချန်လှပ်ထားသော အရာများက အနုပညာလက်ရာ၏ စွမ်းပကားကို မည်သို့ပုံဖော်သည်ကို နားလည်ခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Complaining about missing pages printed by mistake",
+          "textMm": "ပုံနှိပ်အမှားကြောင့် စာမျက်နှာပျောက်ဆုံးနေမှုကို တိုင်ကြားခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Summarizing only the plot outline without analyzing style",
+          "textMm": "ဟန်ပန်ကို မသုံးသပ်ဘဲ ဇာတ်လမ်းအကျဉ်းချုပ်ကိုသာ ရေးသားခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Avoiding all metaphors and recurring motifs",
+          "textMm": "ဥပမာနှင့် နိမိတ်ပုံအားလုံးကို ရှောင်ကြဉ်ခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact—great criticism attends as closely to silence and omission as to what is printed.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ကောင်းမွန်သော ဝေဖန်ရေးသည် ရေးသားထားသည်များနည်းတူ တမင်ချန်လှပ်ထားသည်များကိုလည်း ဂရုတစိုက်ဖတ်ရှုသည်။"
+    },
+    {
+      "id": "c2-u6-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Lexical Synthesis",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၄ — ဝေါဟာရပေါင်းစပ်ဖြည့်သွင်းခြင်း",
+      "promptEn": "Complete the summary sentence using exact terms from the essay.",
+      "promptMm": "ဆောင်းပါးမှ စကားလုံးအတိအကျများဖြင့် အနှစ်ချုပ်ဝါကျကို ဖြည့်သွင်းပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Pairing ",
+        " irony with tonal discipline protects ",
+        " from collapsing into accidental ",
+        "."
+      ],
+      "correctAnswers": [
+        "deadpan",
+        "verisimilitude",
+        "bathos"
+      ],
+      "hintMm": "အရိပ်အမြွက် — မျက်နှာတည်သရော်မှု / သဘာဝကျမှု / ရယ်စရာအဖြစ်ကျဆင်းမှု (bathos)",
+      "feedbackEn": "Well done—all three stylistics concepts are accurately placed.",
+      "feedbackMm": "ကောင်းမွန်ပါသည် — စာပေဟန်ပန်သဘောတရား ၃ ခုလုံးကို တိကျစွာ ဖြည့်သွင်းနိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u6-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "verisimilitude via evocative detail",
+          "mm": "ခံစားမှုနိုးကြားစေသော အသေးစိတ်ဖြင့် သဘာဝကျမှုဖန်တီးခြင်း"
+        },
+        {
+          "en": "deadpan irony vs. accidental bathos",
+          "mm": "တည်ငြိမ်သော သရော်မှု နှင့် မတော်တဆ ရယ်စရာဖြစ်သွားမှု"
+        },
+        {
+          "en": "the architecture of omission",
+          "mm": "တမင်ချန်လှပ်ထားမှု၏ အနုပညာဖွဲ့စည်းပုံ"
+        }
+      ],
+      "closingNoteEn": "Next, you will write a 60+ word C2 critical review synthesizing inversion, pseudo-cleft focus, and thematic elevation.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် inversion၊ pseudo-cleft နှင့် thematic elevation တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါ C2 အနုပညာဝေဖန်ချက် ရေးသားပါမည်။"
+    }
+  ]
+}

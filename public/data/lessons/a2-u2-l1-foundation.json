@@ -1,0 +1,205 @@
+{
+  "lessonId": "a2-u2-l1",
+  "unitId": "a2-u2",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Travel & Transport: Foundation & Core Vocab",
+  "titleMm": "ခရီးသွားခြင်းနှင့် သယ်ယူပို့ဆောင်ရေး — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u2-l2",
+  "slides": [
+    {
+      "id": "a2-u2-l1-s1",
+      "type": "intro",
+      "titleEn": "Smart Travel English",
+      "titleMm": "ခရီးသွားလာရေး အင်္ဂလိပ်စာ",
+      "scenarioEn": "Whether you are catching a flight at Yangon Airport or taking a train abroad, these essential transport words and comparisons will help you travel with confidence.",
+      "scenarioMm": "ရန်ကုန်လေဆိပ်မှာ လေယာဉ်စီးတာဖြစ်ဖြစ်၊ ပြည်ပမှာ ရထားနဲ့ဘတ်စ်ကားစီးတာဖြစ်ဖြစ် ယုံကြည်မှုရှိရှိ ခရီးသွားနိုင်ဖို့ မရှိမဖြစ် ခရီးသွားဝေါဟာရတွေနဲ့ နှိုင်းယှဉ်ပြောနည်းတွေကို လေ့လာကြရအောင်။",
+      "goalEn": "Use airport & transit vocabulary and compare transport options with '-er than / more ... than'.",
+      "goalMm": "လေဆိပ်နဲ့ သယ်ယူပို့ဆောင်ရေး ဝေါဟာရတွေကို သုံးတတ်ပြီး '-er than / more ... than' နဲ့ နှိုင်းယှဉ်ပြောတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "boarding pass", "mm": "လေယာဉ်တက်ခွင့်ကတ်", "phonetic": "ဘောဒင်း ပါ့စ်" },
+        { "word": "luggage", "mm": "ခရီးဆောင်အိတ်", "phonetic": "လဂ်ဂေ့ချ်" },
+        { "word": "delayed", "mm": "နောက်ကျနေသော", "phonetic": "ဒီလေးဒ်" },
+        { "word": "fare", "mm": "ခရီးစရိတ် / ကားခ", "phonetic": "ဖဲ(ရ်)" }
+      ]
+    },
+    {
+      "id": "a2-u2-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Airports & Transport Essentials",
+      "titleMm": "လေဆိပ်နှင့် သယ်ယူပို့ဆောင်ရေး ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "airport",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈeə.pɔːt/",
+          "mm": "လေဆိပ်",
+          "exampleEn": "We arrived at the airport two hours early.",
+          "exampleMm": "ကျွန်တော်တို့ လေဆိပ်ကို နှစ်နာရီကြိုရောက်ခဲ့တယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "boarding pass",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbɔː.dɪŋ pɑːs/",
+          "mm": "လေယာဉ်တက်ခွင့်ကတ်",
+          "exampleEn": "Please keep your passport and boarding pass ready.",
+          "exampleMm": "နိုင်ငံကူးလက်မှတ်နဲ့ လေယာဉ်တက်ခွင့်ကတ်ကို အဆင်သင့်ကိုင်ထားပါ။"
+        },
+        {
+          "id": "v3",
+          "word": "luggage",
+          "partOfSpeech": "noun (uncountable)",
+          "phonetic": "/ˈlʌɡ.ɪdʒ/",
+          "mm": "ခရီးဆောင်အိတ်များ (အများမသုံးရ)",
+          "exampleEn": "My luggage is light, so I can carry it easily.",
+          "exampleMm": "ကျွန်တော့်ခရီးဆောင်အိတ်က ပေါ့လို့ အလွယ်တကူသယ်နိုင်တယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "gate",
+          "partOfSpeech": "noun",
+          "phonetic": "/ɡeɪt/",
+          "mm": "လေယာဉ်တက်ဂိတ်ပေါက်",
+          "exampleEn": "Our flight to Bangkok leaves from Gate 4.",
+          "exampleMm": "ဘန်ကောက်သွားမယ့်လေယာဉ်က ဂိတ် (၄) ကနေ ထွက်ပါမယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "delayed",
+          "partOfSpeech": "adjective",
+          "phonetic": "/dɪˈleɪd/",
+          "mm": "အချိန်နောက်ကျနေသော",
+          "exampleEn": "The flight is delayed by twenty minutes.",
+          "exampleMm": "လေယာဉ်က မိနစ် ၂၀ နောက်ကျနေတယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "platform",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈplæt.fɔːm/",
+          "mm": "ရထားစင်္ကြံ / ပလက်ဖောင်း",
+          "exampleEn": "The train departs from Platform 2.",
+          "exampleMm": "ရထားက ပလက်ဖောင်း (၂) ကနေ ထွက်ခွာပါမယ်။"
+        },
+        {
+          "id": "v7",
+          "word": "transfer",
+          "partOfSpeech": "verb / noun",
+          "phonetic": "/trænsˈfɜːr/",
+          "mm": "ယာဉ်/ရထား ပြောင်းစီးသည်",
+          "exampleEn": "You need to transfer to the green line at the next station.",
+          "exampleMm": "နောက်ဘူတာမှာ အစိမ်းရောင်လိုင်းကို ပြောင်းစီးရပါမယ်။"
+        },
+        {
+          "id": "v8",
+          "word": "fare",
+          "partOfSpeech": "noun",
+          "phonetic": "/feər/",
+          "mm": "ခရီးစရိတ် / ကားခ / လေယာဉ်ခ",
+          "exampleEn": "The bus fare is much cheaper than a taxi.",
+          "exampleMm": "ဘတ်စ်ကားခက တက္ကစီခထက် အများကြီးပိုသက်သာတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Comparing Transport: '-er than' vs. 'more ... than'",
+      "titleMm": "ခရီးသွားနည်းလမ်းများ နှိုင်းယှဉ်ခြင်း",
+      "ruleTitleEn": "Short Adjectives (-er) vs. Long Adjectives (more)",
+      "ruleTitleMm": "တိုတဲ့ နာမဝိသေသန (-er) နှင့် ရှည်တဲ့ နာမဝိသေသန (more)",
+      "explanationEn": "For short 1-syllable adjectives (fast, cheap), add '-er + than'. For longer adjectives (comfortable, expensive), use 'more + adjective + than'. Never use both ('more faster' is incorrect!).",
+      "explanationMm": "တစ်သံတည်း တိုတဲ့နာမဝိသေသန (fast, cheap) တွေကို '-er + than' ထည့်ပါ။ ရှည်တဲ့နာမဝိသေသန (comfortable, expensive) တွေကိုတော့ 'more + adjective + than' သုံးပါ။ 'more faster' လို့ နှစ်ခုတွဲမသုံးရပါဘူး။",
+      "formula": "A + is + Adj-er / more Adj + than + B",
+      "examples": [
+        {
+          "en": "A plane is faster than a bus.",
+          "mm": "လေယာဉ်က ဘတ်စ်ကားထက် ပိုမြန်တယ်။",
+          "highlight": "faster than"
+        },
+        {
+          "en": "The bus is cheaper than a taxi.",
+          "mm": "ဘတ်စ်ကားက တက္ကစီထက် ပိုဈေးသက်သာတယ်။",
+          "highlight": "cheaper than"
+        },
+        {
+          "en": "The express train is more comfortable than the local bus.",
+          "mm": "အမြန်ရထားက ရိုးရိုးဘတ်စ်ကားထက် ပိုသက်သောင့်သက်သာရှိတယ်။",
+          "highlight": "more comfortable than"
+        }
+      ]
+    },
+    {
+      "id": "a2-u2-l1-s4",
+      "type": "match_pairs",
+      "titleEn": "Match Travel Terms",
+      "titleMm": "ခရီးသွားဝေါဟာရများ တွဲပါ",
+      "promptEn": "Match each English travel term to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ခရီးသွားဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "boarding pass", "rightText": "လေယာဉ်တက်ခွင့်ကတ်", "audioText": "boarding pass" },
+        { "id": "p2", "leftText": "luggage", "rightText": "ခရီးဆောင်အိတ်", "audioText": "luggage" },
+        { "id": "p3", "leftText": "delayed", "rightText": "အချိန်နောက်ကျနေသော", "audioText": "delayed" },
+        { "id": "p4", "leftText": "platform", "rightText": "ရထားစင်္ကြံ / ပလက်ဖောင်း", "audioText": "platform" },
+        { "id": "p5", "leftText": "fare", "rightText": "ခရီးစရိတ် / ကားခ", "audioText": "fare" }
+      ],
+      "feedbackEn": "Great job! You know all five essential airport and station terms.",
+      "feedbackMm": "တော်လိုက်တာ! လေဆိပ်နဲ့ ဘူတာရုံသုံး ဝေါဟာရ ၅ လုံးစလုံး မှန်အောင်တွဲနိုင်ခဲ့တယ်။",
+      "srsSeed": {
+        "term": "boarding pass",
+        "meaningMm": "လေယာဉ်တက်ခွင့်ကတ်",
+        "exampleEn": "Please show your passport and boarding pass."
+      }
+    },
+    {
+      "id": "a2-u2-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Compare Two Ways to Travel",
+      "titleMm": "နှိုင်းယှဉ်ဝါကျ ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Choose the correct comparative form of 'fast'.",
+      "promptMm": "'fast' ရဲ့ မှန်ကန်တဲ့ နှိုင်းယှဉ်ပုံစံကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["Taking a flight is much ", " than taking an overnight bus."],
+      "correctAnswers": ["faster"],
+      "wordBank": ["faster", "more fast", "fast"],
+      "hintMm": "'fast' က တစ်သံတည်း တိုတဲ့စကားလုံးမို့လို့ '-er' ထည့်ရပါမယ်။",
+      "feedbackEn": "Spot on! Short adjectives like 'fast' take '-er': 'faster than'.",
+      "feedbackMm": "မှန်ပါတယ်! 'fast' လို တိုတဲ့စကားလုံးမှာ '-er' ထည့်ပြီး 'faster than' လို့ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "faster than",
+        "meaningMm": "...ထက် ပိုမြန်သော",
+        "exampleEn": "Taking a flight is much faster than taking an overnight bus."
+      }
+    },
+    {
+      "id": "a2-u2-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Comparison",
+      "titleMm": "နှိုင်းယှဉ်ဝါကျ စီပါ",
+      "promptEn": "Tap the tiles in order to compare the express train and the bus.",
+      "promptMm": "အမြန်ရထားက ဘတ်စ်ကားထက် ပိုသက်သောင့်သက်သာရှိတယ်လို့ ပြောတဲ့ဝါကျစီပါ။",
+      "meaningMm": "အမြန်ရထားက ဘတ်စ်ကားထက် ပိုသက်သောင့်သက်သာရှိတယ်။",
+      "scrambledWords": ["than the bus.", "more comfortable", "is", "The express train"],
+      "correctOrder": ["The express train", "is", "more comfortable", "than the bus."],
+      "feedbackEn": "Clean comparison! 'comfortable' is a long adjective, so we use 'more comfortable than'.",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! 'comfortable' က ရှည်တဲ့စကားလုံးမို့လို့ 'more comfortable than' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l1-s7",
+      "type": "recap",
+      "titleEn": "Lesson 1 Cheat Sheet",
+      "titleMm": "သင်ခန်းစာ (၁) အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "boarding pass / luggage / gate / delayed", "mm": "လေယာဉ်တက်ခွင့်ကတ် / ခရီးဆောင်အိတ် / ဂိတ် / နောက်ကျနေသော" },
+        { "en": "platform / transfer / fare", "mm": "ပလက်ဖောင်း / ပြောင်းစီး / ခရီးစရိတ်" },
+        { "en": "faster than / cheaper than", "mm": "...ထက် ပိုမြန် / ပိုဈေးသက်သာ" },
+        { "en": "more comfortable than / more expensive than", "mm": "...ထက် ပိုသက်သောင့်သက်သာ / ပိုဈေးကြီး" }
+      ],
+      "closingNoteEn": "Next, listen to a real airport check-in dialogue at Yangon International Airport!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်အပြည်ပြည်ဆိုင်ရာလေဆိပ်က Check-in ကောင်တာ စကားပြောကို နားထောင်ကြမယ်!"
+    }
+  ]
+}

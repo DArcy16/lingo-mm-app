@@ -1,0 +1,149 @@
+{
+  "lessonId": "b1-u1-l4",
+  "unitId": "b1-u1",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Work Meetings & Emails: Reading Comprehension",
+  "titleMm": "အလုပ်အစည်းအဝေးနှင့် အီးမေးလ်များ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "b1-u1-l5",
+  "slides": [
+    {
+      "id": "b1-u1-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Professional Follow-Up Email",
+      "titleMm": "ပရော်ဖက်ရှင်နယ် Follow-Up အီးမေးလ် ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a follow-up email from Khin Myat at Yangon Creative Agency to a regional client after a kickoff meeting. Tap highlighted words to view their meanings.",
+      "scenarioMm": "Yangon Creative Agency က ခင်မြတ် ရေးပို့တဲ့ kickoff အစည်းအဝေးအပြီး client follow-up အီးမေးလ်ကို ဖတ်ပါ။ အရောင်ခြယ်ထားတဲ့ စကားလုံးတွေကို နှိပ်ပြီး အဓိပ္ပာယ်ကြည့်နိုင်ပါတယ်။",
+      "goalEn": "Identify key dates, requests, and formal email phrasing in a real workplace message.",
+      "goalMm": "လုပ်ငန်းခွင်အီးမေးလ်ထဲက အရေးကြီးရက်စွဲများ၊ တောင်းဆိုချက်များနှင့် ရုံးသုံးအသုံးအနှုန်းများကို နားလည်မည်။"
+    },
+    {
+      "id": "b1-u1-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Subject: Follow-up & Revised Timeline — Q3 Campaign",
+      "titleMm": "ခေါင်းစဉ် — နောက်ဆက်တွဲအကြောင်းကြားစာနှင့် ပြင်ဆင်ပြီးအချိန်ဇယား (Q3 Campaign)",
+      "format": "email",
+      "senderOrAuthor": "From: Khin Myat <khin@yangoncreative.com> • To: Daniel Tan",
+      "paragraphs": [
+        {
+          "en": "Dear Daniel, Thank you for taking the time to meet with our team this morning regarding the Q3 digital campaign. It was very helpful to align on your goals and target audience.",
+          "mm": "လေးစားရပါသော Daniel — ဒီမနက် Q3 digital campaign နဲ့ပတ်သက်ပြီး ကျွန်မတို့အဖွဲ့နဲ့ အချိန်ပေးတွေ့ဆုံပေးလို့ ကျေးဇူးတင်ပါတယ်။ ရည်မှန်းချက်တွေနဲ့ target audience ကို တစ်ပြေးညီညှိနှိုင်းနိုင်ခဲ့လို့ အရမ်းအသုံးဝင်ပါတယ်။"
+        },
+        {
+          "en": "As discussed, I have attached the revised project timeline along with the design brief. The first milestone—completing the three homepage mockups—is scheduled for Tuesday, October 14.",
+          "mm": "ဆွေးနွေးခဲ့တဲ့အတိုင်း ပြင်ဆင်ပြီးသား ပရောဂျက်အချိန်ဇယားနဲ့ design brief ကို ပူးတွဲပေးပို့လိုက်ပါတယ်။ ပထမဆုံး မှတ်တိုင်ဖြစ်တဲ့ homepage mockup သုံးခုအပြီးသတ်မယ့်ရက်ကို အောက်တိုဘာ ၁၄၊ အင်္ဂါနေ့လို့ သတ်မှတ်ထားပါတယ်။"
+        },
+        {
+          "en": "Could you let me know if the updated dates work for your marketing team? Also, would you mind sharing any feedback on the color palette by Thursday afternoon so our designers can proceed without delay?",
+          "mm": "ပြင်ဆင်ထားတဲ့ ရက်စွဲတွေက မင်းတို့ marketing အဖွဲ့အတွက် အဆင်ပြေမပြေ အကြောင်းကြားပေးလို့ရမလား။ ပြီးတော့ ကျွန်မတို့ ဒီဇိုင်နာတွေ နှောင့်နှေးမှုမရှိဘဲ ဆက်လုပ်နိုင်အောင် ကြာသပတေးနေ့မွန်းလွဲအမီ color palette အပေါ် အကြံပြုချက်လေး မျှဝေပေးလို့ရမလား။"
+        },
+        {
+          "en": "Please let me know at your earliest convenience if you have any questions. Best regards, Khin Myat",
+          "mm": "မေးခွန်းတစ်စုံတစ်ရာရှိပါက အဆင်ပြေဆုံးအချိန်မှာ အကြောင်းပြန်ပေးပါ။ လေးစားစွာဖြင့် — ခင်မြတ်"
+        }
+      ],
+      "glossary": [
+        { "word": "regarding", "partOfSpeech": "preposition", "mm": "နှင့်ပတ်သက်၍ (formal 'about')", "phonetic": "/rɪˈɡɑː.dɪŋ/" },
+        { "word": "revised", "partOfSpeech": "adjective", "mm": "ပြန်လည်ပြင်ဆင်ပြီးသော", "phonetic": "/rɪˈvaɪzd/" },
+        { "word": "milestone", "partOfSpeech": "noun", "mm": "အရေးကြီးပရောဂျက် မှတ်တိုင်", "phonetic": "/ˈmaɪl.stəʊn/" },
+        { "word": "feedback", "partOfSpeech": "noun", "mm": "အကြံပြုချက် / သုံးသပ်ချက်", "phonetic": "/ˈfiːd.bæk/" },
+        { "word": "proceed", "partOfSpeech": "verb", "mm": "ဆက်လက်လုပ်ဆောင်သည်", "phonetic": "/prəˈsiːd/" },
+        { "word": "convenience", "partOfSpeech": "noun", "mm": "အဆင်ပြေမှု", "phonetic": "/kənˈviː.ni.əns/" }
+      ]
+    },
+    {
+      "id": "b1-u1-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Attachments",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What two documents did Khin Myat attach to the email?",
+      "promptMm": "ခင်မြတ်က အီးမေးလ်ထဲမှာ ဘယ်ဖိုင် (၂) ခုကို ပူးတွဲပေးပို့ခဲ့သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "The budget sheet and invoice" },
+        { "id": "b", "textEn": "The revised project timeline and design brief" },
+        { "id": "c", "textEn": "Three finished homepage mockups and a contract" },
+        { "id": "d", "textEn": "The meeting recording and color palette" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Paragraph 2 states she attached the revised project timeline along with the design brief.",
+      "feedbackMm": "မှန်ပါတယ်။ စာပိုဒ် (၂) မှာ ပြင်ဆင်ပြီးသား timeline နဲ့ design brief ကို ပူးတွဲပေးပို့ထားကြောင်း ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Feedback Deadline",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Read Paragraph 3 and decide if the statement is True or False.",
+      "promptMm": "စာပိုဒ် (၃) ကို ကြည့်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "excerptEn": "Also, would you mind sharing any feedback on the color palette by Thursday afternoon so our designers can proceed without delay?",
+      "statementEn": "Khin Myat needs feedback on the color palette by Tuesday, October 14.",
+      "statementMm": "ခင်မြတ်က အောက်တိုဘာ ၁၄၊ အင်္ဂါနေ့အမီ color palette အပေါ် အကြံပြုချက် လိုအပ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Tuesday, October 14 is the first milestone for homepage mockups; color palette feedback is needed by Thursday afternoon.",
+      "feedbackMm": "မှားပါတယ်။ အောက်တိုဘာ ၁၄ က mockup ပြီးမယ့်ရက်ဖြစ်ပြီး color palette အကြံပြုချက်ကို ကြာသပတေးနေ့မွန်းလွဲအမီ တောင်းထားတာပါ။"
+    },
+    {
+      "id": "b1-u1-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Email Vocabulary",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၃)",
+      "promptEn": "What does 'at your earliest convenience' mean in a work email?",
+      "promptMm": "အလုပ်အီးမေးလ်ထဲက 'at your earliest convenience' ဆိုတာ ဘာကိုဆိုလိုသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Never reply unless there is a problem." },
+        { "id": "b", "textEn": "As soon as it is convenient for you (polite 'as soon as possible')." },
+        { "id": "c", "textEn": "Only reply early in the morning." },
+        { "id": "d", "textEn": "Come to the nearest convenience store." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! It is a polite, professional way to say 'as soon as you can'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'အဆင်ပြေဆုံးအချိန်မှာ အမြန်ဆုံးအကြောင်းပြန်ပေးပါ' လို့ ယဉ်ကျေးစွာ ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u1-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4 (Typed)",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၄ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Type the two words from the email to complete the summary.",
+      "promptMm": "အီးမေးလ်ထဲက စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပြီး အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Khin Myat asked for ",
+        " on the color palette so the designers can ",
+        " without delay."
+      ],
+      "correctAnswers": ["feedback", "proceed"],
+      "hintMm": "'အကြံပြုချက်' (f နဲ့စ) နဲ့ 'ဆက်လက်လုပ်ဆောင်သည်' (p နဲ့စ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent! 'feedback' and 'proceed' are high-value B1 workplace words.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'feedback' နဲ့ 'proceed' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။",
+      "srsSeed": {
+        "term": "proceed without delay",
+        "meaningMm": "နှောင့်နှေးမှုမရှိဘဲ ဆက်လက်လုပ်ဆောင်သည်",
+        "exampleEn": "Please share your feedback so our designers can proceed without delay."
+      }
+    },
+    {
+      "id": "b1-u1-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Thank you for meeting with us regarding...",
+          "mm": "...နှင့်ပတ်သက်၍ တွေ့ဆုံပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။"
+        },
+        {
+          "en": "As discussed, I have attached the revised...",
+          "mm": "ဆွေးနွေးခဲ့သည့်အတိုင်း ပြင်ဆင်ပြီးသား ... ကို ပူးတွဲပေးပို့လိုက်ပါသည်။"
+        },
+        {
+          "en": "Please let me know at your earliest convenience.",
+          "mm": "အဆင်ပြေဆုံးအချိန်တွင် အကြောင်းပြန်ပေးပါ။"
+        }
+      ],
+      "closingNoteEn": "Now let's write your own polished B1 workplace email!",
+      "closingNoteMm": "အခု ကိုယ်တိုင် သပ်ရပ်ယဉ်ကျေးတဲ့ B1 လုပ်ငန်းခွင်အီးမေးလ်တစ်စောင် ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

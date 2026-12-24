@@ -1,0 +1,156 @@
+{
+  "lessonId": "a2-u1-l6",
+  "unitId": "a2-u1",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Past Stories & Memories: Unit Boss Quiz",
+  "titleMm": "အတိတ်က အဖြစ်အပျက်နှင့် အမှတ်တရများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u2-l1",
+  "slides": [
+    {
+      "id": "a2-u1-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Irregular Past Verb",
+      "titleMm": "စစ်ဆေးချက် (၁) — ပုံမမှန် အတိတ်ကြိယာ",
+      "promptEn": "Choose the correct Past Simple form of 'forget': 'I ___ my umbrella on the bus yesterday.'",
+      "promptMm": "'forget' ရဲ့ မှန်ကန်တဲ့ အတိတ်ကြိယာပုံစံကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "forgot", "textMm": "forgot" },
+        { "id": "b", "textEn": "forgetted", "textMm": "သဒ္ဒါမမှန်ပါ" },
+        { "id": "c", "textEn": "forgetting", "textMm": "-ing ပုံစံ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'forget' is irregular: forget → forgot.",
+      "feedbackMm": "မှန်ပါတယ်! 'forget' က ပုံမမှန်ကြိယာဖြစ်ပြီး အတိတ်ပုံစံက 'forgot' ပါ။"
+    },
+    {
+      "id": "a2-u1-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Past Negative Grammar",
+      "titleMm": "စစ်ဆေးချက် (၂) — အတိတ်အငြင်းသဒ္ဒါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the negative past sentence correctly.",
+      "promptMm": "အတိတ်အငြင်းဝါကျမှန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["We didn't ", " to the beach because it rained."],
+      "correctAnswers": ["go"],
+      "wordBank": ["go", "went", "going"],
+      "hintMm": "'didn't' ပါပြီးသားမို့လို့ မူရင်းကြိယာကို ပြန်သုံးပါ။",
+      "feedbackEn": "Spot on! After 'didn't', always use the base verb ('go').",
+      "feedbackMm": "မှန်ပါတယ်! 'didn't' နောက်မှာ မူရင်းကြိယာ 'go' ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u1-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Q3: Listening Check",
+      "titleMm": "စစ်ဆေးချက် (၃) — နားထောင်မှု",
+      "promptEn": "Listen to the audio. What did the speaker eat in Kalaw?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ စကားပြောသူက ကလောမြို့မှာ ဘာစားခဲ့သလဲ?",
+      "audioText": "Last October, we woke up at 6:00 AM in Kalaw and ate hot mohinga at the busy local market.",
+      "options": [
+        { "id": "a", "textEn": "Hot mohinga at the local market", "textMm": "ဒေသခံဈေးမှာ မုန့်ဟင်းခါးပူပူ" },
+        { "id": "b", "textEn": "Pizza at a hotel", "textMm": "ဟိုတယ်မှာ ပီဇာ" },
+        { "id": "c", "textEn": "Ice cream on the bus", "textMm": "ဘတ်စ်ကားပေါ်မှာ ရေခဲမုန့်" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! They ate hot mohinga at the busy local market.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းတယ်! ဒေသခံဈေးမှာ မုန့်ဟင်းခါးပူပူလေး စားခဲ့ကြတာပါ။"
+    },
+    {
+      "id": "a2-u1-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: True or False",
+      "titleMm": "စစ်ဆေးချက် (၄) — မှန်/မှား",
+      "promptEn": "Listen carefully and decide if the statement is True or False.",
+      "promptMm": "သေချာနားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "I didn't take my camera to Bagan because I forgot it at the hotel, so I just watched the sunset with my friends.",
+      "statementEn": "The speaker took hundreds of photos with their camera in Bagan.",
+      "statementMm": "စကားပြောသူက ပုဂံမှာ သူ့ကင်မရာနဲ့ ဓာတ်ပုံရာပေါင်းများစွာ ရိုက်ခဲ့တယ်။",
+      "excerptEn": "I didn't take my camera to Bagan because I forgot it at the hotel, so I just watched the sunset with my friends.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—they forgot their camera at the hotel and just watched the sunset.",
+      "feedbackMm": "မှန်ပါတယ်! ဟိုတယ်မှာ ကင်မရာမေ့ကျန်ခဲ့လို့ နေဝင်ချိန်ကိုပဲ ကြည့်ခဲ့ရတာပါ။"
+    },
+    {
+      "id": "a2-u1-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Q5: Word Order",
+      "titleMm": "စစ်ဆေးချက် (၅) — ဝါကျစီခြင်း",
+      "promptEn": "Put the words in the correct English order.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ အစီအစဉ်မှန်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "လွန်ခဲ့တဲ့ နှစ်နှစ်က ကျွန်တော်တို့ အင်းလေးကန်ကို သွားလည်ခဲ့တယ်။",
+      "scrambledWords": ["two years ago.", "Inle Lake", "visited", "We"],
+      "correctOrder": ["We", "visited", "Inle Lake", "two years ago."],
+      "feedbackEn": "Perfect! 'We' + 'visited' + 'Inle Lake' + 'two years ago.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! 'We' + 'visited' + 'Inle Lake' + 'two years ago.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a2-u1-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Q6: Vocabulary Match",
+      "titleMm": "စစ်ဆေးချက် (၆) — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "memory", "rightText": "အမှတ်တရ", "audioText": "memory" },
+        { "id": "p2", "leftText": "unforgettable", "rightText": "မမေ့နိုင်သော", "audioText": "unforgettable" },
+        { "id": "p3", "leftText": "suddenly", "rightText": "ရုတ်တရက်", "audioText": "suddenly" },
+        { "id": "p4", "leftText": "drenched", "rightText": "တစ်ကိုယ်လုံး ရွှဲရွှဲစိုသော", "audioText": "drenched" },
+        { "id": "p5", "leftText": "yesterday", "rightText": "မနေ့က", "audioText": "yesterday" }
+      ],
+      "feedbackEn": "Awesome! You matched all 5 storytelling words.",
+      "feedbackMm": "တော်လိုက်တာ! ပုံပြင်/အမှတ်တရ ဝေါဟာရ ၅ လုံးစလုံး မှန်အောင်တွဲနိုင်ခဲ့တယ်။"
+    },
+    {
+      "id": "a2-u1-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Q7: Past Question Grammar",
+      "titleMm": "စစ်ဆေးချက် (၇) — အတိတ်မေးခွန်းသဒ္ဒါ",
+      "promptEn": "Which question is grammatically correct?",
+      "promptMm": "အောက်ပါမေးခွန်းတွေထဲက သဒ္ဒါအမှန်ကန်ဆုံး မေးခွန်းကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "Did you enjoy your trip last weekend?", "textMm": "ပြီးခဲ့တဲ့ပိတ်ရက် ခရီးစဉ်မှာ ပျော်ခဲ့လား?" },
+        { "id": "b", "textEn": "Did you enjoyed your trip last weekend?", "textMm": "သဒ္ဒါမမှန်ပါ" },
+        { "id": "c", "textEn": "Do you went to Bagan yesterday?", "textMm": "သဒ္ဒါမမှန်ပါ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Always pair 'Did you' with the base verb ('enjoy').",
+      "feedbackMm": "မှန်ပါတယ်! 'Did you' နဲ့တွဲတဲ့အခါ မူရင်းကြိယာ ('enjoy') ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u1-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Q8: Past Time Expression",
+      "titleMm": "စစ်ဆေးချက် (၈) — အတိတ်အချိန်ပြစကားလုံး",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence to mean 'လွန်ခဲ့တဲ့ သုံးရက်က'.",
+      "promptMm": "'လွန်ခဲ့တဲ့ သုံးရက်က' ဆိုတဲ့ အဓိပ္ပာယ်ရအောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["I met my old classmate three days ", "."],
+      "correctAnswers": ["ago"],
+      "wordBank": ["ago", "tomorrow", "next"],
+      "hintMm": "အချိန်နောက်မှာထားတဲ့ 'လွန်ခဲ့သော' ဆိုတဲ့စကားလုံးက ဘာလဲ?",
+      "feedbackEn": "Correct! 'three days ago' means လွန်ခဲ့တဲ့ သုံးရက်က.",
+      "feedbackMm": "မှန်ပါတယ်! 'three days ago' ဆိုတာ လွန်ခဲ့တဲ့ သုံးရက်က ပါ။"
+    },
+    {
+      "id": "a2-u1-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Q9: Mini Past Story",
+      "titleMm": "စစ်ဆေးချက် (၉) — အတိတ်အမှတ်တရ စာတို",
+      "promptEn": "Write 2–3 sentences about something you did yesterday or last weekend. Use at least one Past Simple verb (e.g., went, ate, met, watched).",
+      "promptMm": "မနေ့က သို့မဟုတ် ပြီးခဲ့တဲ့ပိတ်ရက်က သင်လုပ်ခဲ့တဲ့အရာတစ်ခုအကြောင်း အတိတ်ကြိယာ (went, ate, met, watched စသည်) သုံးပြီး ဝါကျ ၂–၃ ကြောင်း ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Yesterday, I met my friends after work. We ate dinner together and talked for a long time.",
+      "requiredKeywords": ["yesterday"],
+      "selfCheckItems": [
+        { "en": "I used Past Simple verbs accurately.", "mm": "Past Simple အတိတ်ကြိယာတွေကို မှန်ကန်စွာ သုံးထားတယ်။" },
+        { "en": "I included a clear past time expression.", "mm": "အတိတ်အချိန်ပြစကားလုံး ထည့်ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "Yesterday, I went to a quiet café with my sister. We drank iced coffee, ate cake, and talked about our next trip.",
+      "modelAnswerMm": "မနေ့က ကျွန်တော့်အစ်မနဲ့ တိတ်ဆိတ်တဲ့ ကော်ဖီဆိုင်တစ်ဆိုင်ကို သွားခဲ့တယ်။ ကော်ဖီအေးသောက်၊ ကိတ်မုန့်စားပြီး နောက်သွားမယ့်ခရီးအကြောင်း ပြောခဲ့ကြတယ်။",
+      "feedbackEn": "Congratulations on passing A2 Unit 1 Boss Quiz and unlocking Unit 2!",
+      "feedbackMm": "A2 Unit 1 Boss Quiz ကို အောင်မြင်စွာ ပြီးဆုံးသွားတဲ့အတွက် ဂုဏ်ယူပါတယ်!"
+    }
+  ]
+}

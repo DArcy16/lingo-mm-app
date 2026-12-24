@@ -1,0 +1,240 @@
+{
+  "lessonId": "c1-u9-l2",
+  "unitId": "c1-u9",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Public Procurement Review Hearing",
+  "titleMm": "အများပြည်သူတင်ဒါ စိစစ်ကြားနာပွဲ",
+  "xpReward": 25,
+  "nextLessonId": "c1-u9-l3",
+  "slides": [
+    {
+      "id": "c1-u9-l2-s1",
+      "type": "intro",
+      "titleEn": "Following Formal Legal & Governance Hearings",
+      "titleMm": "တရားဝင် ဥပဒေနှင့် အုပ်ချုပ်ရေးဆိုင်ရာ ကြားနာပွဲကို နားထောင်ခြင်း",
+      "scenarioEn": "U Htun Lin (Administrative Counsel), Daw Mya Thida (Ombudsman Representative), and Ko Phyo Wai (Municipal Advisor) review a contested emergency contract.",
+      "scenarioMm": "ဦးထွန်းလင်း (အကြီးတန်းအုပ်ချုပ်ရေးဥပဒေအကြံပေး)၊ ဒေါ်မြသီတာ (ပြည်သူ့တိုင်ကြားစာစိစစ်ရေး ကိုယ်စားလှယ်) နှင့် ကိုဖြိုးဝေ (မြို့တော်ဥပဒေအကြံပေး) တို့က အငြင်းပွားဖွယ် အရေးပေါ်တင်ဒါစာချုပ်တစ်ခုကို စိစစ်နေကြသည်။",
+      "goalEn": "Track statutory citations, procedural defenses, and formal remedies spoken at 1.05x hearing speed.",
+      "goalMm": "1.05x ကြားနာပွဲအမြန်နှုန်းဖြင့် ပြောဆိုသော ဥပဒေကိုးကားချက်များ၊ လုပ်ထုံးလုပ်နည်းခုခံချက်များနှင့် တရားဝင်ဖြေရှင်းချက်များကို တိကျစွာ နားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c1-u9-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Municipal Resolution",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - မြို့တော်ရုံး၏ ဖြေရှင်းချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Listen without reading first. What does Ko Phyo Wai agree to release, and within what timeframe?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ ကိုဖြိုးဝေက မည်သည့်စာရင်းကို မည်မျှအချိန်အတွင်း ထုတ်ပြန်ပေးရန် သဘောတူသနည်း။",
+      "transcript": [
+        {
+          "speaker": "U Htun Lin",
+          "gender": "male",
+          "en": "Let us begin the review. Pursuant to Section Nine of the Municipal Procurement Statute, this panel holds jurisdiction over contested infrastructure awards.",
+          "mm": "စိစစ်မှုကို စတင်ကြပါစို့။ မြို့တော်တင်ဒါပြဋ္ဌာန်းဥပဒေ ပုဒ်မ ၉ နှင့်အညီ ဤအဖွဲ့သည် အငြင်းပွားဖွယ်ဖြစ်နေသော အခြေခံအဆောက်အအုံ တင်ဒါရွေးချယ်မှုများအပေါ် စီရင်ပိုင်ခွင့် ရှိပါသည်။"
+        },
+        {
+          "speaker": "Daw Mya Thida",
+          "gender": "female",
+          "en": "Thank you, Chair. The complainant alleges that the winning bid bypassed mandatory disclosure. Our statute clearly stipulates that every bidder disclose subcontractors prior to signing.",
+          "mm": "ကျေးဇူးတင်ပါတယ် ဥက္ကဋ္ဌကြီး။ တိုင်ကြားသူဘက်က အနိုင်ရတင်ဒါဟာ မဖြစ်မနေထုတ်ဖော်ရမယ့် အချက်အလက်တွေကို ကျော်လွှားခဲ့တယ်လို့ စွပ်စွဲထားပါတယ်။ ကျွန်မတို့ဥပဒေမှာ တင်ဒါတင်သွင်းသူတိုင်း လက်မှတ်မထိုးခင် တစ်ဆင့်ခံကန်ထရိုက်တာတွေကို ထုတ်ဖော်ပြသရမယ်လို့ ရှင်းရှင်းလင်းလင်း ပြဋ္ဌာန်းထားပါတယ်။"
+        },
+        {
+          "speaker": "Ko Phyo Wai",
+          "gender": "male",
+          "en": "To clarify for the record, the municipal office invoked an emergency drainage mandate because monsoon flooding threatened two townships.",
+          "mm": "မှတ်တမ်းအတွက် ရှင်းလင်းတင်ပြရရင် မုတ်သုံရေကြီးမှုက မြို့နယ်နှစ်ခုကို ခြိမ်းခြောက်နေတာကြောင့် မြို့တော်ရုံးအနေနဲ့ အရေးပေါ်ရေနုတ်မြောင်းလုပ်ပိုင်ခွင့်ကို အသုံးပြုခဲ့တာပါ။"
+        },
+        {
+          "speaker": "Daw Mya Thida",
+          "gender": "female",
+          "en": "Emergency authority accelerates timelines, Counsel, yet it does not erase due process. Without timely redress for excluded bidders, institutional legitimacy erodes quickly.",
+          "mm": "အရေးပေါ်လုပ်ပိုင်ခွင့်က အချိန်ကာလကို မြန်ဆန်စေတာမှန်ပေမဲ့ ဥပဒေလုပ်ထုံးလုပ်နည်းကို ပယ်ဖျက်လိုက်တာ မဟုတ်ပါဘူး။ ချန်လှပ်ခံရတဲ့ တင်ဒါရှင်တွေအတွက် အချိန်မီကုစားဖြေရှင်းမှု မရှိရင် အဖွဲ့အစည်းရဲ့ တရားဝင်ယုံကြည်မှုက မြန်မြန်ဆန်ဆန် ပျက်ပြားသွားပါလိမ့်မယ်။"
+        },
+        {
+          "speaker": "U Htun Lin",
+          "gender": "male",
+          "en": "Well put. Not only does transparent review protect taxpayers from inflated costs, but it also shields the municipality from costly international arbitration later.",
+          "mm": "ကောင်းမွန်တဲ့ထောက်ပြချက်ပါ။ ပွင့်လင်းမြင်သာတဲ့ စိစစ်မှုက အခွန်ထမ်းပြည်သူတွေကို ဖောင်းပွနေတဲ့ကုန်ကျစရိတ်တွေကနေ ကာကွယ်ပေးရုံသာမက နောင်မှာ ကုန်ကျစရိတ်များတဲ့ နိုင်ငံတကာ ကြားဝင်ဖျန်ဖြေမှုတွေကနေလည်း မြို့တော်ကို ကာကွယ်ပေးပါတယ်။"
+        },
+        {
+          "speaker": "Ko Phyo Wai",
+          "gender": "male",
+          "en": "Understood. We will release the full subcontractor registry within forty-eight hours so the panel can complete its audit.",
+          "mm": "နားလည်ပါပြီ။ အဖွဲ့အနေနဲ့ စစ်ဆေးမှုပြီးမြောက်နိုင်ဖို့ တစ်ဆင့်ခံကန်ထရိုက်တာစာရင်းအပြည့်အစုံကို ၄၈ နာရီအတွင်း ထုတ်ပြန်ပေးပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u9-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Statutory & Inverted Framing",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - ဥပဒေကိုးကားမှုနှင့် ပြောင်းပြန်ဝါကျများကို လေ့လာပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Follow the bilingual transcript and notice 'Pursuant to', 'stipulates that every bidder disclose', and 'Not only does…'.",
+      "contextHintMm": "နှစ်ဘာသာစာသားကို လိုက်ကြည့်ရင်း 'Pursuant to'၊ 'stipulates that every bidder disclose' နှင့် 'Not only does…' တို့ကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "U Htun Lin",
+          "gender": "male",
+          "en": "Let us begin the review. Pursuant to Section Nine of the Municipal Procurement Statute, this panel holds jurisdiction over contested infrastructure awards.",
+          "mm": "စိစစ်မှုကို စတင်ကြပါစို့။ မြို့တော်တင်ဒါပြဋ္ဌာန်းဥပဒေ ပုဒ်မ ၉ နှင့်အညီ ဤအဖွဲ့သည် အငြင်းပွားဖွယ်ဖြစ်နေသော အခြေခံအဆောက်အအုံ တင်ဒါရွေးချယ်မှုများအပေါ် စီရင်ပိုင်ခွင့် ရှိပါသည်။"
+        },
+        {
+          "speaker": "Daw Mya Thida",
+          "gender": "female",
+          "en": "Thank you, Chair. The complainant alleges that the winning bid bypassed mandatory disclosure. Our statute clearly stipulates that every bidder disclose subcontractors prior to signing.",
+          "mm": "ကျေးဇူးတင်ပါတယ် ဥက္ကဋ္ဌကြီး။ တိုင်ကြားသူဘက်က အနိုင်ရတင်ဒါဟာ မဖြစ်မနေထုတ်ဖော်ရမယ့် အချက်အလက်တွေကို ကျော်လွှားခဲ့တယ်လို့ စွပ်စွဲထားပါတယ်။ ကျွန်မတို့ဥပဒေမှာ တင်ဒါတင်သွင်းသူတိုင်း လက်မှတ်မထိုးခင် တစ်ဆင့်ခံကန်ထရိုက်တာတွေကို ထုတ်ဖော်ပြသရမယ်လို့ ရှင်းရှင်းလင်းလင်း ပြဋ္ဌာန်းထားပါတယ်။"
+        },
+        {
+          "speaker": "Ko Phyo Wai",
+          "gender": "male",
+          "en": "To clarify for the record, the municipal office invoked an emergency drainage mandate because monsoon flooding threatened two townships.",
+          "mm": "မှတ်တမ်းအတွက် ရှင်းလင်းတင်ပြရရင် မုတ်သုံရေကြီးမှုက မြို့နယ်နှစ်ခုကို ခြိမ်းခြောက်နေတာကြောင့် မြို့တော်ရုံးအနေနဲ့ အရေးပေါ်ရေနုတ်မြောင်းလုပ်ပိုင်ခွင့်ကို အသုံးပြုခဲ့တာပါ။"
+        },
+        {
+          "speaker": "Daw Mya Thida",
+          "gender": "female",
+          "en": "Emergency authority accelerates timelines, Counsel, yet it does not erase due process. Without timely redress for excluded bidders, institutional legitimacy erodes quickly.",
+          "mm": "အရေးပေါ်လုပ်ပိုင်ခွင့်က အချိန်ကာလကို မြန်ဆန်စေတာမှန်ပေမဲ့ ဥပဒေလုပ်ထုံးလုပ်နည်းကို ပယ်ဖျက်လိုက်တာ မဟုတ်ပါဘူး။ ချန်လှပ်ခံရတဲ့ တင်ဒါရှင်တွေအတွက် အချိန်မီကုစားဖြေရှင်းမှု မရှိရင် အဖွဲ့အစည်းရဲ့ တရားဝင်ယုံကြည်မှုက မြန်မြန်ဆန်ဆန် ပျက်ပြားသွားပါလိမ့်မယ်။"
+        },
+        {
+          "speaker": "U Htun Lin",
+          "gender": "male",
+          "en": "Well put. Not only does transparent review protect taxpayers from inflated costs, but it also shields the municipality from costly international arbitration later.",
+          "mm": "ကောင်းမွန်တဲ့ထောက်ပြချက်ပါ။ ပွင့်လင်းမြင်သာတဲ့ စိစစ်မှုက အခွန်ထမ်းပြည်သူတွေကို ဖောင်းပွနေတဲ့ကုန်ကျစရိတ်တွေကနေ ကာကွယ်ပေးရုံသာမက နောင်မှာ ကုန်ကျစရိတ်များတဲ့ နိုင်ငံတကာ ကြားဝင်ဖျန်ဖြေမှုတွေကနေလည်း မြို့တော်ကို ကာကွယ်ပေးပါတယ်။"
+        },
+        {
+          "speaker": "Ko Phyo Wai",
+          "gender": "male",
+          "en": "Understood. We will release the full subcontractor registry within forty-eight hours so the panel can complete its audit.",
+          "mm": "နားလည်ပါပြီ။ အဖွဲ့အနေနဲ့ စစ်ဆေးမှုပြီးမြောက်နိုင်ဖို့ တစ်ဆင့်ခံကန်ထရိုက်တာစာရင်းအပြည့်အစုံကို ၄၈ နာရီအတွင်း ထုတ်ပြန်ပေးပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u9-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Legal English Stress & 'Statute' vs. 'Statue'",
+      "titleMm": "ဥပဒေအင်္ဂလိပ်စာ အသံဖိအားနှင့် 'Statute' vs 'Statue' ကွာခြားချက်",
+      "focusSound": "Clear final /t/ in STAT-ute, 3rd-syllable stress in ju-ris-DIC-tion & 2nd in le-GIT-i-ma-cy",
+      "tipEn": "Many learners accidentally pronounce 'statute' (/ˈstætʃ.uːt/ — a law) like 'statue' (/ˈstætʃ.uː/ — a sculpture). Keep a crisp final /t/ on 'statute'. Also stress the THIRD syllable of 'ju-ris-DIC-tion' and the SECOND syllable of 'le-GIT-i-ma-cy'.",
+      "tipMm": "လေ့လာသူအများစုသည် ဥပဒေကိုဆိုလိုသော 'statute' (စတက်-ချု-တ်) ကို ရုပ်တုဖြစ်သော 'statue' (စတက်-ချူး) နှင့် မှားထွက်တတ်ကြသည်။ 'statute' အဆုံးတွင် /t/ အသံကို ရှင်းရှင်းထွက်ပါ။ 'ju-ris-DIC-tion' တွင် တတိယအသံနှင့် 'le-GIT-i-ma-cy' တွင် ဒုတိယအသံကို ဖိပြောပါ။",
+      "examples": [
+        {
+          "word": "statute",
+          "ipa": "/ˈstætʃ.uːt/",
+          "mmGuide": "စတက်-ချု-တ် (အဆုံး /t/ သံ ရှင်းရှင်းထွက်ပါ)"
+        },
+        {
+          "word": "jurisdiction",
+          "ipa": "/ˌdʒʊə.rɪsˈdɪk.ʃən/",
+          "mmGuide": "ဂျူ-ရစ်စ်-ဒစ်ခ်-ရှင်း (တတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "legitimacy",
+          "ipa": "/ləˈdʒɪt.ə.mə.si/",
+          "mmGuide": "လီ-ဂျစ်-တီ-မ-စီ (ဒုတိယအသံ ဖိပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c1-u9-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Statutory Requirement",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ - ပြဋ္ဌာန်းဥပဒေ လိုအပ်ချက်",
+      "promptEn": "What does the municipal procurement statute require every bidder to do prior to signing?",
+      "promptMm": "မြို့တော်တင်ဒါပြဋ္ဌာန်းဥပဒေအရ တင်ဒါတင်သွင်းသူတိုင်း လက်မှတ်မထိုးမီ မည်သည့်အရာကို လုပ်ဆောင်ရမည်နည်း။",
+      "audioText": "Our statute clearly stipulates that every bidder disclose subcontractors prior to signing.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Deposit a forty-eight-hour emergency bond",
+          "textMm": "၄၈ နာရီ အရေးပေါ်အာမခံကြေး တင်သွင်းရန်"
+        },
+        {
+          "id": "b",
+          "textEn": "Disclose all subcontractors prior to signing",
+          "textMm": "လက်မှတ်မထိုးမီ တစ်ဆင့်ခံကန်ထရိုက်တာအားလုံးကို ထုတ်ဖော်ပြသရန်"
+        },
+        {
+          "id": "c",
+          "textEn": "File for international arbitration immediately",
+          "textMm": "နိုင်ငံတကာ ကြားဝင်ဖျန်ဖြေမှု ချက်ချင်းလျှောက်ထားရန်"
+        },
+        {
+          "id": "d",
+          "textEn": "Cancel monsoon drainage repairs",
+          "textMm": "မုတ်သုံရေနုတ်မြောင်း ပြုပြင်မှုများကို ဖျက်သိမ်းရန်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Daw Mya Thida cites the statutory rule that every bidder disclose subcontractors before signing.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ တင်ဒါတင်သွင်းသူတိုင်း လက်မှတ်မထိုးမီ တစ်ဆင့်ခံကန်ထရိုက်တာများကို ထုတ်ဖော်ပြသရမည်ဟု ဒေါ်မြသီတာက ဥပဒေကို ကိုးကားပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c1-u9-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Scope of Emergency Authority",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ - အရေးပေါ်လုပ်ပိုင်ခွင့် အတိုင်းအတာ",
+      "promptEn": "Listen to Daw Mya Thida's response and decide whether the statement is True or False.",
+      "promptMm": "ဒေါ်မြသီတာ၏ တုံ့ပြန်ချက်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "audioText": "Emergency authority accelerates timelines, Counsel, yet it does not erase due process. Without timely redress for excluded bidders, institutional legitimacy erodes quickly.",
+      "statementEn": "Daw Mya Thida agrees that invoking an emergency mandate completely cancels due-process requirements.",
+      "statementMm": "အရေးပေါ်လုပ်ပိုင်ခွင့်ကို အသုံးပြုလိုက်ပါက ဥပဒေလုပ်ထုံးလုပ်နည်း (due process) လိုအပ်ချက်အားလုံး လုံးဝပယ်ဖျက်သွားသည်ဟု ဒေါ်မြသီတာ သဘောတူသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She explicitly states that emergency authority accelerates timelines yet does NOT erase due process.",
+      "feedbackMm": "မှားပါသည်။ အရေးပေါ်လုပ်ပိုင်ခွင့်က အချိန်ကာလကိုသာ မြန်ဆန်စေပြီး ဥပဒေလုပ်ထုံးလုပ်နည်းကို မပယ်ဖျက်ကြောင်း သူမက ရှင်းလင်းစွာ ပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c1-u9-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capture the Dual Benefit",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ - နှစ်ထပ်အကျိုးကျေးဇူး စကားလုံးများ ဖြည့်ပါ",
+      "promptEn": "Listen carefully and type the two exact words U Htun Lin uses.",
+      "promptMm": "သေချာနားထောင်ပြီး ဦးထွန်းလင်း အသုံးပြုသွားသော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "audioText": "Not only does transparent review protect taxpayers from inflated costs, but it also shields the municipality from costly international arbitration later.",
+      "mode": "type",
+      "sentenceParts": [
+        "Not only ",
+        " transparent review protect taxpayers, but it also shields the municipality from costly international ",
+        "."
+      ],
+      "correctAnswers": [
+        "does",
+        "arbitration"
+      ],
+      "hintMm": "ပထမကွက်လပ် 'transparent review' အတွက် အကူကြိယာ (d...) နှင့် ဒုတိယကွက်လပ် 'ကြားဝင်ဖျန်ဖြေဆုံးဖြတ်ခြင်း' (a...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! That inverted 'Not only does…' clause delivers a decisive closing point.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'Not only does…' ပြောင်းပြန်ဝါကျသည် ကြားနာပွဲတွင် ပြတ်သားသော အဆုံးသတ်အချက်ကို ပေးစွမ်းနိုင်သည်။"
+    },
+    {
+      "id": "c1-u9-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Complete",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Pursuant to Section Nine of the statute…",
+          "mm": "ပြဋ္ဌာန်းဥပဒေ ပုဒ်မ ၉ နှင့်အညီ..."
+        },
+        {
+          "en": "stipulates that every bidder disclose…",
+          "mm": "တင်ဒါတင်သွင်းသူတိုင်း ထုတ်ဖော်ပြသရမည်ဟု ပြဋ္ဌာန်းထားသည်..."
+        },
+        {
+          "en": "accelerates timelines, yet does not erase due process",
+          "mm": "အချိန်ကာလကို မြန်ဆန်စေသော်လည်း ဥပဒေလုပ်ထုံးလုပ်နည်းကို မပယ်ဖျက်ပါ"
+        },
+        {
+          "en": "shields the municipality from costly arbitration",
+          "mm": "ကုန်ကျစရိတ်များသော ကြားဝင်ဖျန်ဖြေမှုမှ မြို့တော်ကို ကာကွယ်ပေးသည်"
+        }
+      ],
+      "closingNoteEn": "Next, practice defending due process and arbitration clauses in live governance Speaking roleplays.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဥပဒေလုပ်ထုံးလုပ်နည်းနှင့် ကြားဝင်ဖျန်ဖြေမှုအပိုဒ်များအကြောင်း စကားပြောသရုပ်ဆောင် လေ့ကျင့်ကြပါမည်။"
+    }
+  ]
+}

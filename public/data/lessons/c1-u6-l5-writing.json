@@ -1,0 +1,164 @@
+{
+  "lessonId": "c1-u6-l5",
+  "unitId": "c1-u6",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Drafting a Bioethics Position Statement",
+  "titleMm": "ဇီဝကျင့်ဝတ် ရပ်တည်ချက်စာတမ်း ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u6-l6",
+  "slides": [
+    {
+      "id": "c1-u6-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing with Precautionary Precision",
+      "titleMm": "ကြိုတင်ကာကွယ်မှုဆိုင်ရာ တိကျသော အရေးအသား",
+      "scenarioEn": "Your hospital ethics committee has asked you to draft a concise position statement on adopting an autonomous AI triage system.",
+      "scenarioMm": "သင့်ဆေးရုံ၏ ကျင့်ဝတ်ကော်မတီက ကိုယ်ပိုင်ဆုံးဖြတ်စိစစ်နိုင်သော AI စနစ်တစ်ခုကို အသုံးပြုခြင်းနှင့်ပတ်သက်၍ တိုတောင်းကျစ်လျစ်သော ရပ်တည်ချက်စာတမ်းတစ်စောင် ရေးသားပေးရန် တာဝန်ပေးထားပါသည်။",
+      "goalEn": "Write a cohesive 50+ word C1 position statement combining 'albeit', 'contingent upon', and 'lest'.",
+      "goalMm": "'albeit'၊ 'contingent upon' နှင့် 'lest' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၅၀ နှင့်အထက်ပါဝင်သော C1 အဆင့် ရပ်တည်ချက်စာတမ်းတစ်စောင် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u6-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C1 Bioethics Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ C1 ဇီဝကျင့်ဝတ် စာတမ်းပုံစံ",
+      "patternTitleEn": "Acknowledge Benefit (Albeit) → Anchor Guardrail (Contingent upon) → Warn of Risk (Lest)",
+      "patternTitleMm": "အကျိုးကျေးဇူးကို အသိအမှတ်ပြု (Albeit) → အကာအကွယ်သတ်မှတ် (Contingent upon) → အန္တရာယ်သတိပေး (Lest)",
+      "burmeseOrderBlocks": [
+        "၁။ AI သို့မဟုတ် ဇီဝနည်းပညာ၏ ထိရောက်မှုကို အသိအမှတ်ပြုပြီး 'albeit' ဖြင့် ကန့်သတ်ချက်ကို ဖော်ပြပါ",
+        "၂။ 'contingent upon' သုံး၍ လွတ်လပ်သော ကြီးကြပ်မှုနှင့် လူနာသဘောတူခွင့်ပြုချက် လိုအပ်ကြောင်း သတ်မှတ်ပါ",
+        "၃။ 'lest + S + V1' ဖြင့် နောက်ပြန်လှည့်မရသော ထိခိုက်မှု သို့မဟုတ် ယုံကြည်မှုပျက်ပြားခြင်း မဖြစ်စေရန် သတိပေးအဆုံးသတ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. [Technology] demonstrates strong efficacy, albeit [concise limitation].",
+        "2. Clinical deployment must remain contingent upon [independent oversight & informed consent].",
+        "3. Strict accountability is essential lest [irreversible harm occur / public trust erode]."
+      ],
+      "noteMm": "မြန်မာဘာသာတွင် 'ဖြစ်ပေမယ့်လည်း' ဟု ဝါကျအရှည်ကြီးဖြင့် ဆက်လေ့ရှိသော်လည်း C1 အင်္ဂလိပ်စာတွင် 'albeit + phrase' ဖြင့် ကျစ်ကျစ်လျစ်လျစ် ချုံ့ရေးပြီး 'lest' နောက်တွင် ကြိယာမူရင်း (V1) ကို အသုံးပြုခြင်းဖြင့် ပိုမိုခံ့ညားစေပါသည်။"
+    },
+    {
+      "id": "c1-u6-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Opening Concession",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၁ - အဖွင့်လိုက်လျောမှု ဝါကျ",
+      "promptEn": "Build the opening sentence acknowledging AI triage speed while noting its limitation.",
+      "promptMm": "AI ရောဂါစိစစ်မှု၏ မြန်ဆန်မှုကို အသိအမှတ်ပြုရင်း ကန့်သတ်ချက်ကို ဖော်ပြသည့် အဖွင့်ဝါကျကို စီပါ။",
+      "meaningMm": "ကိုယ်ပိုင်ဆုံးဖြတ်စိစစ်သော စနစ်များသည် ကုသမှုကြန့်ကြာမှုကို လျှော့ချပေးနိုင်သော်ငြားလည်း အယ်လ်ဂိုရီသမ် ပွင့်လင်းမြင်သာမှု အကန့်အသတ်ရှိနေသေးသည်။",
+      "scrambledWords": [
+        "albeit",
+        "with limited algorithmic transparency.",
+        "Autonomous triage tools",
+        "can reduce clinical delays,"
+      ],
+      "correctOrder": [
+        "Autonomous triage tools",
+        "can reduce clinical delays,",
+        "albeit",
+        "with limited algorithmic transparency."
+      ],
+      "feedbackEn": "Crisp opening! It validates efficiency without overlooking the transparency gap.",
+      "feedbackMm": "အဖွင့်ဝါကျ အလွန်ကျစ်လျစ်ပါသည်။ ပွင့်လင်းမြင်သာမှု အားနည်းချက်ကို မလျစ်လျူရှုဘဲ စွမ်းဆောင်ရည်ကို အသိအမှတ်ပြုထားသည်။"
+    },
+    {
+      "id": "c1-u6-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Anchoring the Precondition",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၂ - ကြိုတင်သတ်မှတ်ချက် ချမှတ်ခြင်း",
+      "promptEn": "Select the exact words from the bank to establish the committee's non-negotiable condition.",
+      "promptMm": "ကော်မတီ၏ မဖြစ်မနေလိုက်နာရမည့် သတ်မှတ်ချက်ကို ဖော်ပြရန် စကားလုံးများကို ရွေးဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "Therefore, hospital rollout must remain ",
+        " upon independent ",
+        " and plain-language patient ",
+        "."
+      ],
+      "correctAnswers": [
+        "contingent",
+        "oversight",
+        "consent"
+      ],
+      "wordBank": [
+        "contingent",
+        "oversight",
+        "consent",
+        "moratorium",
+        "albeit"
+      ],
+      "hintMm": "မူတည်သော (contingent)၊ ကြီးကြပ်စစ်ဆေးမှု (oversight) နှင့် သဘောတူခွင့်ပြုချက် (consent) တို့ကို အစဉ်လိုက် ရွေးပါ။",
+      "feedbackEn": "Well structured! You now have an authoritative, unambiguous ethical guardrail.",
+      "feedbackMm": "ဖွဲ့စည်းပုံ အလွန်ကောင်းမွန်ပါသည်။ ယခုအခါ ရှင်းလင်းပြတ်သားသော ကျင့်ဝတ်စည်းမျဉ်းတစ်ခုကို ရရှိပါပြီ။"
+    },
+    {
+      "id": "c1-u6-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Closing Precautionary Warning",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၃ - ကြိုတင်ကာကွယ်မှု သတိပေးချက်ဖြင့် အဆုံးသတ်ခြင်း",
+      "promptEn": "Type the two missing words to complete the formal subjunctive warning.",
+      "promptMm": "တရားဝင် ကြိုတင်ကာကွယ်မှု သတိပေးချက်ဝါကျ ပြည့်စုံစေရန် စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Senior clinicians must retain final accountability ",
+        " an unverified model set a dangerous ",
+        "."
+      ],
+      "correctAnswers": [
+        "lest",
+        "precedent"
+      ],
+      "hintMm": "'မဖြစ်စေရန်အလို့ငှာ' (l...) နှင့် 'ရှေ့ပြေးစံနမူနာ' (p...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! Notice 'lest an unverified model set' uses the subjunctive bare infinitive 'set'.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'lest an unverified model set' တွင် ကြိယာ 'set' ကို s မထည့်ဘဲ subjunctive ပုံစံဖြင့် သုံးထားသည်။"
+    },
+    {
+      "id": "c1-u6-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Bioethics Position Statement (50+ Words)",
+      "titleMm": "လွတ်လပ်စွာရေးသားခြင်း - ဇီဝကျင့်ဝတ် ရပ်တည်ချက်စာတမ်း (စကားလုံး ၅၀+)",
+      "promptEn": "Draft a 50+ word position statement advising your hospital board on deploying an autonomous AI diagnostic tool. Acknowledge its efficacy using 'albeit', specify guardrails using 'contingent upon' (oversight & consent), and close with a precautionary warning using 'lest'.",
+      "promptMm": "ကိုယ်ပိုင်ဆုံးဖြတ်နိုင်သော AI ရောဂါရှာဖွေရေးကိရိယာ အသုံးပြုမှုအပေါ် ဆေးရုံဘုတ်အဖွဲ့သို့ အကြံပြုသည့် စကားလုံး ၅၀ နှင့်အထက် ရပ်တည်ချက်စာတမ်းတစ်စောင် ရေးပါ။ 'albeit'၊ 'contingent upon' (oversight & consent) နှင့် 'lest' တို့ကို ထည့်သွင်းအသုံးပြုပါ။",
+      "minWords": 50,
+      "placeholderEn": "Autonomous diagnostic systems demonstrate encouraging clinical efficacy, albeit...",
+      "requiredKeywords": [
+        "albeit",
+        "contingent",
+        "oversight",
+        "consent",
+        "lest"
+      ],
+      "selfCheckItems": [
+        "Acknowledged clinical benefit while adding a concise limitation with 'albeit'",
+        "Tied deployment explicitly to independent oversight and informed consent using 'contingent upon'",
+        "Closed with a precautionary warning using 'lest + Subject + bare infinitive'",
+        "Maintained an objective, formal C1 bioethics tone (50+ words)"
+      ],
+      "modelAnswerEn": "Autonomous diagnostic systems demonstrate encouraging clinical efficacy, albeit with limited algorithmic transparency across underrepresented patient groups. Consequently, hospital-wide rollout must remain strictly contingent upon independent safety oversight, verifiable accuracy audits, and plain-language informed consent. Senior clinicians should retain final sign-off authority on every flagged case, lest unexamined software biases introduce irreversible clinical harm or set a precedent that erodes public trust.",
+      "modelAnswerMm": "ကိုယ်ပိုင်ဆုံးဖြတ်နိုင်သော ရောဂါရှာဖွေရေးစနစ်များသည် ကိုယ်စားပြုမှုနည်းပါးသော လူနာအုပ်စုများတွင် အယ်လ်ဂိုရီသမ် ပွင့်လင်းမြင်သာမှု အကန့်အသတ်ရှိသော်ငြားလည်း အားရစရာကောင်းသော ဆေးဘက်ဆိုင်ရာ ထိရောက်မှုစွမ်းအားကို ပြသနေပါသည်။ ထို့ကြောင့် ဆေးရုံတစ်ခုလုံးတွင် လက်တွေ့အသုံးချမှုသည် လွတ်လပ်သော ဘေးကင်းရေး ကြီးကြပ်စစ်ဆေးမှု၊ စစ်ဆေးအတည်ပြုနိုင်သော တိကျမှုစံနှုန်းများနှင့် နားလည်လွယ်သော သဘောတူခွင့်ပြုချက်တို့အပေါ်တွင်သာ တင်းကျပ်စွာ မူတည်နေရမည် ဖြစ်သည်။ မစစ်ဆေးရသေးသော ဆော့ဖ်ဝဲဘက်လိုက်မှုများကြောင့် နောက်ပြန်လှည့်၍မရသော ဆေးဘက်ဆိုင်ရာ ထိခိုက်မှုများ မဖြစ်ပေါ်စေရန်နှင့် ပြည်သူ့ယုံကြည်မှုကို ပျက်ပြားစေမည့် ရှေ့ပြေးစံနမူနာတစ်ခု မဖြစ်စေရန်အလို့ငှာ သတိပေးခံရသော လူနာတိုင်းအတွက် အကြီးတန်းဆရာဝန်များကသာ နောက်ဆုံးအတည်ပြုခွင့်ကို ဆက်လက်ထိန်းသိမ်းထားသင့်ပါသည်။",
+      "feedbackEn": "Strong C1 policy writing! Compare your draft against the model answer to verify your subjunctive verb form after 'lest' and conciseness after 'albeit'.",
+      "feedbackMm": "C1 အဆင့် မူဝါဒရေးရာ အရေးအသား ကောင်းမွန်ပါသည်။ 'lest' နောက်မှ ကြိယာမူရင်းပုံစံနှင့် 'albeit' နောက်မှ ကျစ်လျစ်မှုကို စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "c1-u6-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Complete",
+      "titleMm": "အရေးသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Acknowledge efficacy + albeit [limitation]",
+          "mm": "အဆင့် ၁ - ထိရောက်မှုကို အသိအမှတ်ပြု + albeit (ကန့်သတ်ချက်)"
+        },
+        {
+          "en": "Move 2: Deployment contingent upon oversight & consent",
+          "mm": "အဆင့် ၂ - ကြီးကြပ်မှုနှင့် သဘောတူခွင့်ပြုချက်အပေါ် မူတည်ကြောင်း သတ်မှတ်"
+        },
+        {
+          "en": "Move 3: Retain accountability lest irreversible harm occur",
+          "mm": "အဆင့် ၃ - နောက်ပြန်လှည့်မရသော ထိခိုက်မှုမဖြစ်စေရန် တာဝန်ခံမှုထားရှိ"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C1 Unit 6 Boss Quiz! Score at least 80% across 9 mixed-skill challenges to master this unit.",
+      "closingNoteMm": "C1 Unit 6 Boss Quiz အတွက် အဆင်သင့်ဖြစ်ပါပြီ။ ကျွမ်းကျင်မှုစုံ စိန်ခေါ်မှု ၉ ခုတွင် အနည်းဆုံး ၈၀% ရရှိအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

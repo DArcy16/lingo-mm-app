@@ -1,0 +1,247 @@
+{
+  "lessonId": "a1-u7-l1",
+  "unitId": "a1-u7",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Weather & Seasons: Foundation & Core Vocab",
+  "titleMm": "ရာသီဥတုနှင့် ဥတုများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u7-l2",
+  "slides": [
+    {
+      "id": "a1-u7-l1-s1",
+      "type": "intro",
+      "titleEn": "Talk About the Weather Anytime",
+      "titleMm": "ရာသီဥတုနှင့် ဥတုများအကြောင်း ပြောဆိုခြင်း",
+      "scenarioEn": "Weather is the easiest way to start a friendly English chat! Learn core weather words and Myanmar's three seasons.",
+      "scenarioMm": "အင်္ဂလိပ်လို စကားစပြောဖို့ အလွယ်ဆုံးအကြောင်းအရာက ရာသီဥတုပါပဲ။ အဓိကရာသီဥတုဝေါဟာရတွေနဲ့ ဥတုသုံးပါးအကြောင်း လေ့လာပါမယ်။",
+      "goalEn": "Master 6 weather words plus 'It is + [weather]' and 'What is the weather like?'.",
+      "goalMm": "ရာသီဥတုဝေါဟာရ ၆ ခု၊ 'It is + [ရာသီဥတု]' နဲ့ 'What is the weather like?' မေးနည်းကို ကျွမ်းကျင်စွာ သုံးနိုင်မည်။",
+      "previewWords": [
+        {
+          "word": "sunny",
+          "mm": "နေသာသော",
+          "phonetic": "/ˈsʌn.i/"
+        },
+        {
+          "word": "rainy",
+          "mm": "မိုးရွာသော",
+          "phonetic": "/ˈreɪ.ni/"
+        },
+        {
+          "word": "windy",
+          "mm": "လေတိုက်သော",
+          "phonetic": "/ˈwɪn.di/"
+        },
+        {
+          "word": "umbrella",
+          "mm": "ထီး",
+          "phonetic": "/ʌmˈbrel.ə/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u7-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Weather & Seasons Cards",
+      "titleMm": "အဓိက ရာသီဥတု ဝေါဟာရကတ်များ",
+      "cards": [
+        {
+          "id": "v-sunny",
+          "word": "sunny",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈsʌn.i/",
+          "mm": "နေသာသော",
+          "exampleEn": "It is bright and sunny today.",
+          "exampleMm": "ဒီနေ့ နေသာပြီး လင်းထိန်နေတယ်။"
+        },
+        {
+          "id": "v-rainy",
+          "word": "rainy",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈreɪ.ni/",
+          "mm": "မိုးရွာသော / မိုးများသော",
+          "exampleEn": "July is very rainy in Yangon.",
+          "exampleMm": "ဇူလိုင်လက ရန်ကုန်မှာ မိုးအရမ်းများတယ်။"
+        },
+        {
+          "id": "v-cloudy",
+          "word": "cloudy",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈklaʊ.di/",
+          "mm": "တိမ်ထူသော / မိုးအုံ့သော",
+          "exampleEn": "It is cloudy, so it might rain soon.",
+          "exampleMm": "မိုးအုံ့နေတယ်၊ ခဏနေ မိုးရွာနိုင်တယ်။"
+        },
+        {
+          "id": "v-windy",
+          "word": "windy",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈwɪn.di/",
+          "mm": "လေတိုက်သော",
+          "exampleEn": "It is cool and windy in the evening.",
+          "exampleMm": "ညနေပိုင်းမှာ လေတိုက်ပြီး အေးမြနေတယ်။"
+        },
+        {
+          "id": "v-cool",
+          "word": "cool",
+          "partOfSpeech": "adjective",
+          "phonetic": "/kuːl/",
+          "mm": "အေးမြသော / နေလို့ကောင်းသော",
+          "exampleEn": "December is my favorite cool season.",
+          "exampleMm": "ဒီဇင်ဘာလက ကျွန်တော်အကြိုက်ဆုံး အေးမြတဲ့ရာသီပါ။"
+        },
+        {
+          "id": "v-umbrella",
+          "word": "umbrella",
+          "partOfSpeech": "noun",
+          "phonetic": "/ʌmˈbrel.ə/",
+          "mm": "ထီး",
+          "exampleEn": "Don't forget to bring your umbrella!",
+          "exampleMm": "မင်းထီးယူသွားဖို့ မမေ့နဲ့နော်!"
+        }
+      ]
+    },
+    {
+      "id": "a1-u7-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Using 'It is...' for Weather",
+      "titleMm": "ရာသီဥတုပြောရာတွင် 'It is...' သုံးနည်း",
+      "ruleTitleEn": "Always start weather sentences with 'It is...'",
+      "ruleTitleMm": "ရာသီဥတုပြောတိုင်း ရှေ့ဆုံးမှာ 'It is...' (It's...) ထည့်ပါ",
+      "explanationEn": "In English, every sentence needs a subject. For weather, we always use 'It is' + adjective (It is hot / It is sunny) or 'It is raining' for rain happening right now.",
+      "explanationMm": "မြန်မာလိုမှာ 'ဒီနေ့အရမ်းပူတယ်' လို့ ကတ္တားမထည့်ဘဲ ပြောနိုင်ပေမဲ့ အင်္ဂလိပ်လိုမှာတော့ ရာသီဥတုပြောတိုင်း ရှေ့မှာ 'It is' (It's) ကို မဖြစ်မနေ ထည့်ပြောရပါတယ်။ အခုလက်ရှိမိုးရွာနေတာဆိုရင် 'It is raining.' လို့ သုံးပါတယ်။",
+      "formula": "What is the weather like?  →  It is + [sunny / hot / raining].",
+      "examples": [
+        {
+          "en": "It is very hot in April.",
+          "mm": "ဧပြီလမှာ အရမ်းပူတယ်။",
+          "highlight": "It is"
+        },
+        {
+          "en": "It is raining outside right now.",
+          "mm": "အခုအပြင်မှာ မိုးရွာနေတယ်။",
+          "highlight": "raining"
+        },
+        {
+          "en": "It is cool and pleasant in December.",
+          "mm": "ဒီဇင်ဘာလမှာ အေးမြပြီး နေလို့ကောင်းတယ်။",
+          "highlight": "cool"
+        }
+      ]
+    },
+    {
+      "id": "a1-u7-l1-s4",
+      "type": "match_pairs",
+      "promptEn": "Match each English weather word with its natural Myanmar meaning.",
+      "promptMm": "ရာသီဥတု အင်္ဂလိပ်စကားလုံးများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "sunny",
+          "rightText": "နေသာသော",
+          "audioText": "sunny"
+        },
+        {
+          "id": "p2",
+          "leftText": "cloudy",
+          "rightText": "မိုးအုံ့သော / တိမ်ထူသော",
+          "audioText": "cloudy"
+        },
+        {
+          "id": "p3",
+          "leftText": "windy",
+          "rightText": "လေတိုက်သော",
+          "audioText": "windy"
+        },
+        {
+          "id": "p4",
+          "leftText": "umbrella",
+          "rightText": "ထီး",
+          "audioText": "umbrella"
+        }
+      ],
+      "feedbackEn": "Great job! You can now describe almost any kind of weather.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဘယ်လိုရာသီဥတုမျိုးကိုမဆို အင်္ဂလိပ်လို ပြောနိုင်ပါပြီ။",
+      "srsSeed": {
+        "term": "cloudy / windy",
+        "meaningMm": "မိုးအုံ့သော / လေတိုက်သော",
+        "exampleEn": "It is cloudy and windy this afternoon."
+      }
+    },
+    {
+      "id": "a1-u7-l1-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the weather sentence with the required English subject.",
+      "promptMm": "ရာသီဥတုဝါကျအတွက် လိုအပ်သော ရှေ့ဆုံးစကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "",
+        " is warm and sunny today."
+      ],
+      "correctAnswers": [
+        "It"
+      ],
+      "wordBank": [
+        "It",
+        "Are",
+        "We"
+      ],
+      "hintMm": "ရာသီဥတုပြောတိုင်း ရှေ့ဆုံးမှာ 'It' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! Always use 'It is...' for weather in English.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ရာသီဥတုဝါကျတိုင်းကို 'It is...' နဲ့ စရပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l1-s6",
+      "type": "mcq",
+      "promptEn": "How do you ask someone about today's weather?",
+      "promptMm": "ဒီနေ့ရာသီဥတု ဘယ်လိုနေလဲလို့ ဘယ်လိုမေးမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "What is the weather like today?",
+          "textMm": "What is the weather like today?"
+        },
+        {
+          "id": "b",
+          "textEn": "Who is the weather today?",
+          "textMm": "Who is the weather today?"
+        },
+        {
+          "id": "c",
+          "textEn": "Where weather today?",
+          "textMm": "Where weather today?"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Yes! 'What is the weather like today?' is the most natural way to ask.",
+      "feedbackMm": "မှန်ပါတယ်။ 'What is the weather like today?' က အသုံးအများဆုံးနဲ့ အသဘာဝအကျဆုံး မေးခွန်းပါ။"
+    },
+    {
+      "id": "a1-u7-l1-s7",
+      "type": "recap",
+      "titleEn": "Weather Basics Unlocked!",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "What is the weather like today?",
+          "mm": "ဒီနေ့ ရာသီဥတု ဘယ်လိုနေလဲ။"
+        },
+        {
+          "en": "It is sunny and warm.",
+          "mm": "နေသာပြီး နွေးနွေးလေး ဖြစ်နေတယ်။"
+        },
+        {
+          "en": "It is raining, so bring an umbrella.",
+          "mm": "မိုးရွာနေတယ်၊ ထီးယူသွားနော်။"
+        },
+        {
+          "en": "I love the cool season in December.",
+          "mm": "ဒီဇင်ဘာလရဲ့ အေးမြတဲ့ဆောင်းရာသီကို ကြိုက်တယ်။"
+        }
+      ],
+      "closingNoteEn": "Next up: listen to three friends planning a trip and talking about Myanmar's seasons!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ သူငယ်ချင်းသုံးယောက် ခရီးထွက်ဖို့ ရာသီဥတုအကြောင်း ဆွေးနွေးနေတာကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

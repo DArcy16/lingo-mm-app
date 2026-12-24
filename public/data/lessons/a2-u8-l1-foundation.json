@@ -1,0 +1,196 @@
+{
+  "lessonId": "a2-u8-l1",
+  "unitId": "a2-u8",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Rules, Signs & Conditions: Foundation & Core Vocab",
+  "titleMm": "စည်းကမ်းများ၊ ဆိုင်းဘုတ်များနှင့် အခြေအနေပြဝါကျများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u8-l2",
+  "slides": [
+    {
+      "id": "a2-u8-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to A2 Unit 8",
+      "titleMm": "A2 အခန်း ၈ မှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "From condo notices and co-working space signs to everyday 'What if...?' backup plans, understanding rules and First Conditional sentences helps you avoid costly mistakes.",
+      "scenarioMm": "ကွန်ဒိုသတိပေးစာတွေ၊ စာကြည့်တိုက်ဆိုင်းဘုတ်တွေကနေ နေ့စဉ် '...ဖြစ်ရင် ...မယ်' ဆိုတဲ့ အရန်အစီအစဉ်တွေအထိ စည်းကမ်းနဲ့ အခြေအနေပြဝါကျတွေကို နားလည်ထားရင် အမှားအယွင်းမရှိ အဆင်ပြေစေပါတယ်။",
+      "goalEn": "Learn 6 rule/sign words and master First Conditional ('If + Present, will/won't') plus 'must / mustn't'.",
+      "goalMm": "စည်းကမ်းနဲ့ ဆိုင်းဘုတ်သုံး ဝေါဟာရ ၆ လုံး၊ First Conditional ('If + Present, will/won't') နဲ့ 'must / mustn't' အသုံးအနှုန်းတွေကို လေ့လာပါမယ်။",
+      "previewWords": [
+        { "word": "prohibited", "mm": "တားမြစ်ထားသော", "phonetic": "/prəˈhɪb.ɪ.tɪd/" },
+        { "word": "permission", "mm": "ခွင့်ပြုချက်", "phonetic": "/pərˈmɪʃ.ən/" },
+        { "word": "fine", "mm": "ဒဏ်ငွေ", "phonetic": "/faɪn/" },
+        { "word": "emergency", "mm": "အရေးပေါ်အခြေအနေ", "phonetic": "/ɪˈmɜːr.dʒən.si/" }
+      ]
+    },
+    {
+      "id": "a2-u8-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Rules & Public Signs Vocabulary",
+      "titleMm": "စည်းကမ်းနှင့် အများသုံးဆိုင်းဘုတ် ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "prohibited",
+          "partOfSpeech": "adjective",
+          "phonetic": "/prəˈhɪb.ɪ.tɪd/",
+          "mm": "တားမြစ်ထားသော (မလုပ်ရ)",
+          "exampleEn": "Smoking is strictly prohibited inside the building.",
+          "exampleMm": "အဆောက်အဦးအတွင်း ဆေးလိပ်သောက်ခြင်းကို တင်းကျပ်စွာ တားမြစ်ထားပါတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "permission",
+          "partOfSpeech": "noun",
+          "phonetic": "/pərˈmɪʃ.ən/",
+          "mm": "ခွင့်ပြုချက်",
+          "exampleEn": "You must ask for permission before taking photos here.",
+          "exampleMm": "ဒီနေရာမှာ ဓာတ်ပုံမရိုက်ခင် ခွင့်ပြုချက် အရင်တောင်းရပါမယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "fine",
+          "partOfSpeech": "noun",
+          "phonetic": "/faɪn/",
+          "mm": "ဒဏ်ငွေ",
+          "exampleEn": "If you return the library book late, you will pay a small fine.",
+          "exampleMm": "စာကြည့်တိုက်စာအုပ် ပြန်အပ်တာ နောက်ကျရင် ဒဏ်ငွေအနည်းငယ် ပေးရပါမယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "entrance",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈen.trəns/",
+          "mm": "ဝင်ပေါက်",
+          "exampleEn": "Please leave your umbrella at the main entrance.",
+          "exampleMm": "ထီးတွေကို ပင်မဝင်ပေါက်မှာ ထားခဲ့ပေးပါ။"
+        },
+        {
+          "id": "v5",
+          "word": "emergency",
+          "partOfSpeech": "noun",
+          "phonetic": "/ɪˈmɜːr.dʒən.si/",
+          "mm": "အရေးပေါ်အခြေအနေ",
+          "exampleEn": "Never block the emergency exit door.",
+          "exampleMm": "အရေးပေါ်ထွက်ပေါက်တံခါးကို ဘယ်တော့မှ ပိတ်ဆို့မထားပါနဲ့။"
+        },
+        {
+          "id": "v6",
+          "word": "remind",
+          "partOfSpeech": "verb",
+          "phonetic": "/rɪˈmaɪnd/",
+          "mm": "သတိပေးသည်",
+          "exampleEn": "This sign reminds visitors to keep their phones silent.",
+          "exampleMm": "ဒီဆိုင်းဘုတ်က ဧည့်သည်တွေကို ဖုန်းအသံပိတ်ထားဖို့ သတိပေးထားပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u8-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "First Conditional & Strict Rules (mustn't)",
+      "titleMm": "First Conditional (...ရင် ...မယ်) နှင့် တင်းကျပ်သောစည်းကမ်း (mustn't)",
+      "ruleTitleEn": "If + Present Simple, Subject + will / won't + Base Verb   |   must / mustn't",
+      "ruleTitleMm": "If + Present Simple, will/won't + V1   |   must (လုပ်ကိုလုပ်ရမယ်) / mustn't (လုံးဝမလုပ်ရ)",
+      "explanationEn": "Use First Conditional for real future possibilities: put Present Simple right after 'If' (NEVER 'If it will rain'), and put 'will / won't' in the result clause. Use 'mustn't' for strict bans (not allowed), whereas 'don't have to' only means not necessary.",
+      "explanationMm": "တကယ်ဖြစ်နိုင်တဲ့ အနာဂတ်အခြေအနေအတွက် 'If' နောက်မှာ Present Simple ကိုပဲ သုံးပါ ('If it will rain' လို့ မသုံးရ)၊ ရလဒ်ဘက်မှာမှ 'will / won't' ထည့်ပါ။ 'mustn't' က လုံးဝတားမြစ်ထားတာ (မလုပ်ရ) ဖြစ်ပြီး 'don't have to' က မလိုအပ်ဘူးလို့သာ အဓိပ္ပာယ်ရပါတယ်။",
+      "formula": "If + Subject + Present Simple,  Subject + will / won't + Base Verb",
+      "examples": [
+        {
+          "en": "If it rains tonight, we will move the dinner inside.",
+          "mm": "ဒီည မိုးရွာရင် ညစာစားပွဲကို အထဲမှာ ရွှေ့ကျင်းပကြမယ်။",
+          "highlight": "If it rains ... will move"
+        },
+        {
+          "en": "If you forget your ID card, you won't get inside.",
+          "mm": "မှတ်ပုံတင်ကတ် မေ့ခဲ့ရင် အထဲဝင်ခွင့်ရမှာ မဟုတ်ဘူး။",
+          "highlight": "If you forget ... won't get"
+        },
+        {
+          "en": "You mustn't eat or drink near the library computers.",
+          "mm": "စာကြည့်တိုက်ကွန်ပျူတာတွေအနားမှာ အစားအသောက် လုံးဝမစားရပါဘူး။",
+          "highlight": "mustn't eat"
+        },
+        {
+          "en": "Visitors must sign in at the front entrance.",
+          "mm": "ဧည့်သည်တွေ ရှေ့ဝင်ပေါက်မှာ မဖြစ်မနေ စာရင်းသွင်းရပါမယ်။",
+          "highlight": "must sign in"
+        }
+      ]
+    },
+    {
+      "id": "a2-u8-l1-s4",
+      "type": "mcq",
+      "titleEn": "Quick Check: First Conditional Rule",
+      "titleMm": "အမြန်စစ်ဆေးချက် — First Conditional သဒ္ဒါ",
+      "promptEn": "Choose the grammatically correct First Conditional sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်တဲ့ First Conditional ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "If you leave now, you will catch the early bus.", "textMm": "အခုထွက်ရင် စောစောဘတ်စ်ကား မီလိမ့်မယ်။" },
+        { "id": "b", "textEn": "If you will leave now, you catch the early bus.", "textMm": "If နောက်မှာ will မထည့်ရ" },
+        { "id": "c", "textEn": "If you left now, you will catch the early bus.", "textMm": "Past + will မတွဲရ" },
+        { "id": "d", "textEn": "If you leaving now, you will catch the bus.", "textMm": "သဒ္ဒါမှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Always use Present Simple after 'If', and 'will + base verb' in the result clause.",
+      "feedbackMm": "မှန်ပါတယ်! 'If' နောက်မှာ Present Simple ('leave') နဲ့ ရလဒ်ဘက်မှာ 'will catch' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "If + Present Simple, ... will ...",
+        "meaningMm": "...ဖြစ်ရင် ...လိမ့်မယ်",
+        "exampleEn": "If you leave now, you will catch the early bus."
+      }
+    },
+    {
+      "id": "a2-u8-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Ban vs Not Necessary",
+      "titleMm": "တားမြစ်ချက် (mustn't) နှင့် အကျိုးဆက် (will)",
+      "promptEn": "Complete the library rule using the wordbank.",
+      "promptMm": "စာကြည့်တိုက်စည်းကမ်းကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "You ",
+        " talk loudly in the quiet zone; if you return books late, you ",
+        " pay a small fine."
+      ],
+      "correctAnswers": ["mustn't", "will"],
+      "wordBank": ["mustn't", "don't have to", "will", "won't"],
+      "hintMm": "လုံးဝမပြောရ (mustn't) + ဒဏ်ငွေပေးရမယ် (will)",
+      "feedbackEn": "Great! 'mustn't' expresses a strict rule, and 'will pay' states the clear consequence.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! 'mustn't' က တင်းကျပ်တဲ့တားမြစ်ချက်ဖြစ်ပြီး 'will pay' က အကျိုးဆက်ပါ။",
+      "srsSeed": {
+        "term": "mustn't",
+        "meaningMm": "လုံးဝမလုပ်ရ (တားမြစ်ချက်)",
+        "exampleEn": "You mustn't talk loudly in the quiet zone."
+      }
+    },
+    {
+      "id": "a2-u8-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Conditional Sentence",
+      "titleMm": "အခြေအနေပြဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to warn about a late fee.",
+      "promptMm": "မိုးရွာရင် အထဲမှာနေကြမယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "မိုးရွာရင် ကျွန်တော်တို့ အထဲမှာပဲ နေကြမယ်။",
+      "scrambledWords": ["we", "rains,", "inside.", "stay", "it", "will", "If"],
+      "correctOrder": ["If", "it", "rains,", "we", "will", "stay", "inside."],
+      "feedbackEn": "Clean First Conditional: If + it rains, + we will stay inside.",
+      "feedbackMm": "First Conditional ပုံစံ အရမ်းမှန်ပါတယ်! If it rains, we will stay inside."
+    },
+    {
+      "id": "a2-u8-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "If + Present Simple, Subject + will/won't + V1", "mm": "If it rains, we will stay inside." },
+        { "en": "NEVER put 'will' right after 'If'", "mm": "If it rains (NOT If it will rain)" },
+        { "en": "mustn't = forbidden (not allowed)", "mm": "လုံးဝမလုပ်ရ (တားမြစ်ချက်)" },
+        { "en": "don't have to = optional (not necessary)", "mm": "လုပ်ဖို့မလိုဘူး (ရွေးချယ်ခွင့်)" }
+      ],
+      "closingNoteEn": "Next in Lesson 2: Listen to a tour of a co-working space and catch every house rule!",
+      "closingNoteMm": "သင်ခန်းစာ ၂ မှာ co-working space တစ်ခုရဲ့ စည်းကမ်းတွေရှင်းပြတဲ့ စကားဝိုင်းကို နားထောင်ကြည့်ကြမယ်!"
+    }
+  ]
+}

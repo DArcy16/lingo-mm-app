@@ -1,0 +1,188 @@
+{
+  "lessonId": "a2-u10-l2",
+  "unitId": "a2-u10",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Stories & Interrupted Moments: Listening Practice",
+  "titleMm": "အဖြစ်အပျက်များနှင့် ဇာတ်လမ်းပြန်ပြောပြခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u10-l3",
+  "slides": [
+    {
+      "id": "a2-u10-l2-s1",
+      "type": "intro",
+      "titleEn": "Last Night's Sudden Blackout",
+      "titleMm": "မနေ့ညက ရုတ်တရက် မီးပျက်သွားတုန်းက",
+      "scenarioEn": "At morning coffee, Thant Zin, May Myat, and Ko Ye laugh about what each of them was doing when the rainstorm and blackout hit at 8:00 PM last night.",
+      "scenarioMm": "မနက်ခင်းကော်ဖီသောက်ရင်း သန့်ဇင်၊ မေမြတ်နဲ့ ကိုရဲတို့ဟာ မနေ့ည ၈ နာရီ မိုးသည်းပြီး မီးပျက်သွားတုန်း တစ်ယောက်ချင်းဘာလုပ်နေကြလဲဆိုတာ ရယ်မောပြန်ပြောနေကြပါတယ်။",
+      "goalEn": "Catch what each speaker was doing in the background and what suddenly happened.",
+      "goalMm": "တစ်ယောက်ချင်း ဘာလုပ်နေတုန်း ဘာရုတ်တရက်ဖြစ်သွားလဲဆိုတာ နားထောင်ဖမ်းယူပါမယ်။"
+    },
+    {
+      "id": "a2-u10-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Follow Each Person's Story",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — တစ်ယောက်ချင်းရဲ့ အဖြစ်အပျက်ကို ဖမ်းပါ",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen without reading first. What was May Myat doing when the lights went out, and what happened to Ko Ye?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ မီးပျက်သွားတုန်း မေမြတ် ဘာလုပ်နေလဲ၊ ကိုရဲရော ဘာဖြစ်သွားလဲ။",
+      "transcript": [
+        {
+          "speaker": "Thant Zin",
+          "gender": "male",
+          "en": "Did you guys get caught in that huge rainstorm last night? What were you doing when the blackout hit at 8:00?",
+          "mm": "မနေ့ညက မိုးအရမ်းသည်းတာနဲ့ မိသွားကြသေးလား။ ည ၈ နာရီ မီးပျက်သွားတုန်းက ဘာလုပ်နေကြလဲ။"
+        },
+        {
+          "speaker": "May Myat",
+          "gender": "female",
+          "en": "I was baking a cake for my mom's birthday when the power suddenly went out! Thankfully, my dad had a small battery lamp, and the electricity came back twenty minutes later. What a relief!",
+          "mm": "အမေ့မွေးနေ့အတွက် ကိတ်မုန့်ဖုတ်နေတုန်း ရုတ်တရက် မီးပျက်သွားတာ! တော်သေးတယ် အဖေ့ဆီမှာ ဘက်ထရီမီးအိမ်အသေးရှိပြီး မိနစ် ၂၀ အကြာမှာ မီးပြန်လာလို့။ စိတ်သက်သာရာရသွားတာပဲ!"
+        },
+        {
+          "speaker": "Ko Ye",
+          "gender": "male",
+          "en": "You were lucky! I was riding my bicycle home from the gym when it started to pour. While I was looking for shelter, I realized I forgot my raincoat.",
+          "mm": "နင်က ကံကောင်းတာပေါ့! ငါက ဂျင်မ်ကနေ စက်ဘီးနဲ့အိမ်ပြန်လာနေတုန်း မိုးအရမ်းသည်းချလာတာ။ မိုးခိုစရာနေရာရှာနေတုန်း မိုးကာအင်္ကျီမေ့ခဲ့မှန်း သတိထားမိလိုက်တယ်။"
+        },
+        {
+          "speaker": "Thant Zin",
+          "gender": "male",
+          "en": "Oh no! So how did you get home?",
+          "mm": "ဟာ ဒုက္ခပဲ! ဒါနဲ့ အိမ်ဘယ်လိုပြန်ရောက်သွားလဲ။"
+        },
+        {
+          "speaker": "Ko Ye",
+          "gender": "male",
+          "en": "A kind tea shop owner let me wait under his awning and even gave me hot ginger tea until the rain stopped!",
+          "mm": "သဘောကောင်းတဲ့ လက်ဖက်ရည်ဆိုင်ရှင်က သူ့ဆိုင်အမိုးအောက်မှာ ခဏစောင့်ခွင့်ပေးပြီး မိုးတိတ်တဲ့အထိ ချင်းလက်ဖက်ရည်ပူပူတောင် တိုက်လိုက်သေးတယ်!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u10-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနဲ့ တွဲပြီး နားထောင်ပါ",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice 'was baking ... when the power went out', 'was riding ... when it started to pour', and 'While I was looking ..., I realized'.",
+      "contextHintMm": "'was baking ... went out', 'was riding ... started to pour', 'While I was looking ... realized' တွဲသုံးပုံတွေကို သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Thant Zin",
+          "gender": "male",
+          "en": "Did you guys get caught in that huge rainstorm last night? What were you doing when the blackout hit at 8:00?",
+          "mm": "မနေ့ညက မိုးအရမ်းသည်းတာနဲ့ မိသွားကြသေးလား။ ည ၈ နာရီ မီးပျက်သွားတုန်းက ဘာလုပ်နေကြလဲ။"
+        },
+        {
+          "speaker": "May Myat",
+          "gender": "female",
+          "en": "I was baking a cake for my mom's birthday when the power suddenly went out! Thankfully, my dad had a small battery lamp, and the electricity came back twenty minutes later. What a relief!",
+          "mm": "အမေ့မွေးနေ့အတွက် ကိတ်မုန့်ဖုတ်နေတုန်း ရုတ်တရက် မီးပျက်သွားတာ! တော်သေးတယ် အဖေ့ဆီမှာ ဘက်ထရီမီးအိမ်အသေးရှိပြီး မိနစ် ၂၀ အကြာမှာ မီးပြန်လာလို့။ စိတ်သက်သာရာရသွားတာပဲ!"
+        },
+        {
+          "speaker": "Ko Ye",
+          "gender": "male",
+          "en": "You were lucky! I was riding my bicycle home from the gym when it started to pour. While I was looking for shelter, I realized I forgot my raincoat.",
+          "mm": "နင်က ကံကောင်းတာပေါ့! ငါက ဂျင်မ်ကနေ စက်ဘီးနဲ့အိမ်ပြန်လာနေတုန်း မိုးအရမ်းသည်းချလာတာ။ မိုးခိုစရာနေရာရှာနေတုန်း မိုးကာအင်္ကျီမေ့ခဲ့မှန်း သတိထားမိလိုက်တယ်။"
+        },
+        {
+          "speaker": "Thant Zin",
+          "gender": "male",
+          "en": "Oh no! So how did you get home?",
+          "mm": "ဟာ ဒုက္ခပဲ! ဒါနဲ့ အိမ်ဘယ်လိုပြန်ရောက်သွားလဲ။"
+        },
+        {
+          "speaker": "Ko Ye",
+          "gender": "male",
+          "en": "A kind tea shop owner let me wait under his awning and even gave me hot ginger tea until the rain stopped!",
+          "mm": "သဘောကောင်းတဲ့ လက်ဖက်ရည်ဆိုင်ရှင်က သူ့ဆိုင်အမိုးအောက်မှာ ခဏစောင့်ခွင့်ပေးပြီး မိုးတိတ်တဲ့အထိ ချင်းလက်ဖက်ရည်ပူပူတောင် တိုက်လိုက်သေးတယ်!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u10-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Quick Weak 'was' & 'were'",
+      "titleMm": "မြန်မာနားအတွက် အသံထွက်လျှို့ဝှက်ချက် — ခပ်ဖွဖွထွက်သော 'was' နှင့် 'were'",
+      "focusSound": "Weak 'was' (/wəz/) & 'were' (/wər/)",
+      "tipEn": "In natural storytelling, 'was' and 'were' are pronounced quickly and lightly (/wəz/, /wər/) while the main '-ing' verb gets the stress: 'I wəz BAK-ing', 'We wər WAIT-ing'.",
+      "tipMm": "သဘာဝကျတဲ့ အင်္ဂလိပ်ဇာတ်လမ်းပြောရာမှာ 'was' နဲ့ 'were' ကို အသံမဖိဘဲ ခပ်ဖွဖွမြန်မြန်လေး (/wəz/, /wər/) ထွက်ပြီး နောက်က V-ing ကိုပဲ ဖိထွက်ပါတယ်။",
+      "examples": [
+        { "text": "I was baking", "mmPhonetic": "အိုင် ဝဇ် ဘိတ်-ကင်း", "noteMm": "was ကို ဖွဖွလေးထွက်ပြီး BAK-ing ကို ဖိပါ" },
+        { "text": "We were waiting", "mmPhonetic": "ဝီ ဝါ ဝိတ်-တင်း", "noteMm": "were ကို တိုတိုလေးထွက်ပါ" },
+        { "text": "suddenly", "mmPhonetic": "ဆဒ်-ဒန်-လီ", "noteMm": "ပထမအသံ SUD ကို ဖိထွက်ပါ" },
+        { "text": "relief", "mmPhonetic": "ရီ-လိဖ်", "noteMm": "ဒုတိယအသံ LIEF ကို ဖိထွက်ပါ" }
+      ]
+    },
+    {
+      "id": "a2-u10-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: May Myat's Evening",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — မေမြတ်ရဲ့ ညနေခင်း",
+      "promptEn": "Listen to May Myat again. What was she doing when the power went out?",
+      "promptMm": "မေမြတ်ပြောတာကို ပြန်နားထောင်ပါ။ မီးပျက်သွားတုန်း သူမ ဘာလုပ်နေတာလဲ။",
+      "audioText": "I was baking a cake for my mom's birthday when the power suddenly went out! Thankfully, the electricity came back twenty minutes later.",
+      "options": [
+        { "id": "a", "textEn": "Riding her bicycle home from the gym", "textMm": "ဂျင်မ်ကနေ စက်ဘီးစီးပြန်လာနေတာ" },
+        { "id": "b", "textEn": "Baking a cake for her mom's birthday", "textMm": "အမေ့မွေးနေ့အတွက် ကိတ်မုန့်ဖုတ်နေတာ" },
+        { "id": "c", "textEn": "Drinking hot ginger tea at a tea shop", "textMm": "လက်ဖက်ရည်ဆိုင်မှာ ချင်းလက်ဖက်ရည်သောက်နေတာ" },
+        { "id": "d", "textEn": "Saving a work report on her laptop", "textMm": "လက်ပ်တော့မှာ အစီရင်ခံစာ save လုပ်နေတာ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She was baking a cake for her mom's birthday.",
+      "feedbackMm": "မှန်ပါတယ်! အမေ့မွေးနေ့အတွက် ကိတ်မုန့်ဖုတ်နေတုန်း မီးပျက်သွားတာပါ။"
+    },
+    {
+      "id": "a2-u10-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Ko Ye's Raincoat",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — ကိုရဲရဲ့ မိုးကာအင်္ကျီ",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "I was riding my bicycle home from the gym when it started to pour. While I was looking for shelter, I realized I forgot my raincoat.",
+      "statementEn": "Ko Ye remembered to bring his raincoat on his bike ride.",
+      "statementMm": "ကိုရဲက စက်ဘီးစီးထွက်တုန်း မိုးကာအင်္ကျီ ယူလာဖို့ သတိရခဲ့ပါတယ်။",
+      "excerptEn": "While I was looking for shelter, I realized I forgot my raincoat.",
+      "correctAnswer": false,
+      "feedbackEn": "False! He realized he forgot his raincoat while looking for shelter.",
+      "feedbackMm": "မှားပါတယ်! မိုးခိုစရာနေရာရှာနေတုန်း မိုးကာအင်္ကျီမေ့ခဲ့မှန်း သတိထားမိလိုက်တာပါ။"
+    },
+    {
+      "id": "a2-u10-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Catch the Story Verbs",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — ဇာတ်လမ်းကြိယာများ ဖြည့်ပါ",
+      "promptEn": "Listen and complete Ko Ye's sentence.",
+      "promptMm": "ကိုရဲပြောတဲ့ဝါကျကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "I was riding my bicycle home from the gym when it started to pour.",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I ",
+        " my bicycle home from the gym when it ",
+        " to pour."
+      ],
+      "correctAnswers": ["was riding", "started"],
+      "wordBank": ["was riding", "were riding", "started", "starting"],
+      "hintMm": "I + was riding (စီးနေတုန်း) + when + started (စရွာချလာတယ်)",
+      "feedbackEn": "Nice catch! 'was riding' + 'when it started to pour'.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! 'was riding' နဲ့ 'started' ပါ။"
+    },
+    {
+      "id": "a2-u10-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "What were you doing when the blackout hit?", "mm": "မီးပျက်သွားတုန်းက မင်းဘာလုပ်နေတာလဲ။" },
+        { "en": "I was baking a cake when the power went out.", "mm": "ကိတ်မုန့်ဖုတ်နေတုန်း မီးပျက်သွားတယ်။" },
+        { "en": "While I was looking for shelter, I realized...", "mm": "မိုးခိုစရာရှာနေတုန်း သတိထားမိလိုက်တာက..." },
+        { "en": "Weak 'was' (/wəz/) & 'were' (/wər/) before V-ing", "mm": "was/were ကို ဖွဖွထွက်ပြီး V-ing ကို ဖိပြောပါ။" }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, practice telling vivid interrupted stories out loud!",
+      "closingNoteMm": "စကားပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ ဇာတ်လမ်းတိုလေးတွေကို အသံထွက်ပြန်ပြောကြည့်ကြမယ်!"
+    }
+  ]
+}

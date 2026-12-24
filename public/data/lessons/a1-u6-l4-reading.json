@@ -1,0 +1,195 @@
+{
+  "lessonId": "a1-u6-l4",
+  "unitId": "a1-u6",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Places & Directions: Reading Comprehension",
+  "titleMm": "နေရာများနှင့် လမ်းညွှန်ခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u6-l5",
+  "slides": [
+    {
+      "id": "a1-u6-l4-s1",
+      "type": "intro",
+      "titleEn": "Follow a Friend's Directions",
+      "titleMm": "သူငယ်ချင်းပို့ပေးသော လမ်းညွှန်ချက်ကို ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read Thuzar's chat message explaining how to walk from the bus stop to her new bookstore downtown.",
+      "scenarioMm": "သူဇာက ဘတ်စ်ကားမှတ်တိုင်ကနေ သူမရဲ့စာအုပ်ဆိုင်အသစ်ဆီ လမ်းလျှောက်လာပုံကို ပို့ပေးထားတဲ့ မက်ဆေ့ချ်ကို ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Tap highlighted landmarks in the glossary and answer 4 comprehension checks.",
+      "goalMm": "အရောင်တင်ထားတဲ့ လမ်းညွှန်ဝေါဟာရတွေကို နှိပ်ကြည့်ပြီး ဖတ်ရှုနားလည်မှု မေးခွန်း ၄ ခုကို ဖြေဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u6-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Directions to Thuzar's Bookstore",
+      "titleMm": "သူဇာ၏ စာအုပ်ဆိုင်သို့ လမ်းညွှန်ချက်",
+      "format": "chat",
+      "senderOrAuthor": "Thuzar (Downtown Yangon)",
+      "paragraphs": [
+        {
+          "en": "Hi! I am so excited for you to visit my new bookstore today. Here are easy walking directions from the Sule bus stop.",
+          "mm": "ဟိုင်း! ဒီနေ့ ငါ့ရဲ့စာအုပ်ဆိုင်အသစ်ကို လာလည်မှာမို့ အရမ်းဝမ်းသာနေတယ်။ ဆူးလေဘတ်စ်ကားမှတ်တိုင်ကနေ လမ်းလျှောက်လာဖို့ အလွယ်ဆုံးလမ်းညွှန်ချက် ပို့ပေးလိုက်တယ်နော်။"
+        },
+        {
+          "en": "First, get off at the bus stop and go straight past the big bank. At the corner with the red tea shop, turn left and walk for two minutes.",
+          "mm": "အရင်ဆုံး ဘတ်စ်ကားမှတ်တိုင်မှာဆင်းပြီး ဘဏ်ကြီးကိုကျော်အောင် တည့်တည့်လျှောက်လာပါ။ အနီရောင်လက်ဖက်ရည်ဆိုင်ရှိတဲ့ လမ်းထောင့်မှာ ဘယ်ဘက်ကွေ့ပြီး နှစ်မိနစ်လောက် လျှောက်လာပါ။"
+        },
+        {
+          "en": "Our bookstore is on your right, right next to the pharmacy and across from the small park. Look for the blue door! Call me if you need help.",
+          "mm": "ငါတို့စာအုပ်ဆိုင်က မင်းရဲ့ညာဘက်ခြမ်းမှာ၊ ဆေးဆိုင်ဘေးကပ်လျက်နဲ့ ပန်းခြံလေးနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိတယ်။ အပြာရောင်တံခါးလေးကို ကြည့်လိုက်နော်! အကူအညီလိုရင် ဖုန်းဆက်လိုက်ပါ။"
+        }
+      ],
+      "glossary": [
+        {
+          "word": "bus stop",
+          "partOfSpeech": "noun",
+          "mm": "ဘတ်စ်ကားမှတ်တိုင်",
+          "phonetic": "/bʌs stɒp/"
+        },
+        {
+          "word": "go straight",
+          "partOfSpeech": "verb phrase",
+          "mm": "တည့်တည့်သွားသည်",
+          "phonetic": "/ɡəʊ streɪt/"
+        },
+        {
+          "word": "corner",
+          "partOfSpeech": "noun",
+          "mm": "လမ်းထောင့်",
+          "phonetic": "/ˈkɔː.nər/"
+        },
+        {
+          "word": "turn left",
+          "partOfSpeech": "verb phrase",
+          "mm": "ဘယ်ဘက်ကွေ့သည်",
+          "phonetic": "/tɜːn left/"
+        },
+        {
+          "word": "next to",
+          "partOfSpeech": "preposition",
+          "mm": "ဘေးကပ်လျက်မှာ",
+          "phonetic": "/nekst tuː/"
+        },
+        {
+          "word": "across from",
+          "partOfSpeech": "preposition",
+          "mm": "မျက်နှာချင်းဆိုင်မှာ",
+          "phonetic": "/əˈkrɒs frɒm/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u6-l4-s3",
+      "type": "true_false",
+      "promptEn": "Based on Thuzar's message, is this statement True or False?",
+      "promptMm": "သူဇာရဲ့ မက်ဆေ့ချ်အရ ဒီအချက် မှန်လား မှားလား ရွေးပါ။",
+      "statementEn": "You should turn right at the red tea shop.",
+      "statementMm": "အနီရောင်လက်ဖက်ရည်ဆိုင်နားမှာ ညာဘက်ကွေ့ရမယ်။",
+      "excerptEn": "At the corner with the red tea shop, turn left and walk for two minutes.",
+      "correctAnswer": false,
+      "feedbackEn": "False! Thuzar says to turn left at the red tea shop.",
+      "feedbackMm": "မှားပါတယ်။ အနီရောင်လက်ဖက်ရည်ဆိုင်ရှိတဲ့ လမ်းထောင့်မှာ ဘယ်ဘက်ကွေ့ (turn left) ရမှာပါ။"
+    },
+    {
+      "id": "a1-u6-l4-s4",
+      "type": "mcq",
+      "promptEn": "What color is the door of Thuzar's bookstore?",
+      "promptMm": "သူဇာရဲ့ စာအုပ်ဆိုင်တံခါးက ဘာအရောင်လဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Red",
+          "textMm": "အနီရောင်"
+        },
+        {
+          "id": "b",
+          "textEn": "Blue",
+          "textMm": "အပြာရောင်"
+        },
+        {
+          "id": "c",
+          "textEn": "Green",
+          "textMm": "အစိမ်းရောင်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She says, 'Look for the blue door!'",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ အပြာရောင်တံခါး (blue door) ကို ကြည့်လိုက်ပါလို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l4-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the bookstore's exact location.",
+      "promptMm": "စာအုပ်ဆိုင်ရဲ့ တည်နေရာအတိအကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "The bookstore is next to the ",
+        " and across from the small park."
+      ],
+      "correctAnswers": [
+        "pharmacy"
+      ],
+      "wordBank": [
+        "pharmacy",
+        "bank",
+        "bus stop"
+      ],
+      "hintMm": "ဆေးဆိုင် ဆိုတဲ့စကားလုံးကို ရွေးပါ။",
+      "feedbackEn": "Spot on! It is right next to the pharmacy.",
+      "feedbackMm": "မှန်ပါတယ်။ ဆေးဆိုင် (pharmacy) ဘေးကပ်လျက်မှာ ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l4-s6",
+      "type": "mcq",
+      "promptEn": "How long do you walk after turning left at the corner?",
+      "promptMm": "လမ်းထောင့်မှာ ဘယ်ကွေ့ပြီးရင် ဘယ်နှမိနစ်လောက် လမ်းလျှောက်ရမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Two minutes",
+          "textMm": "နှစ်မိနစ်"
+        },
+        {
+          "id": "b",
+          "textEn": "Ten minutes",
+          "textMm": "ဆယ်မိနစ်"
+        },
+        {
+          "id": "c",
+          "textEn": "Twenty minutes",
+          "textMm": "မိနစ်နှစ်ဆယ်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Right! Just a quick two-minute walk after turning left.",
+      "feedbackMm": "မှန်ပါတယ်။ ဘယ်ကွေ့ပြီး နှစ်မိနစ် (two minutes) ပဲ လျှောက်ရမှာပါ။",
+      "srsSeed": {
+        "term": "corner",
+        "meaningMm": "လမ်းထောင့်",
+        "exampleEn": "Turn left at the corner with the red tea shop."
+      }
+    },
+    {
+      "id": "a1-u6-l4-s7",
+      "type": "recap",
+      "titleEn": "Map Reading Complete!",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Go straight past the big bank.",
+          "mm": "ဘဏ်ကြီးကိုကျော်အောင် တည့်တည့်သွားပါ။"
+        },
+        {
+          "en": "Turn left at the corner.",
+          "mm": "လမ်းထောင့်မှာ ဘယ်ဘက်ကွေ့ပါ။"
+        },
+        {
+          "en": "It is on your right, next to the pharmacy.",
+          "mm": "ညာဘက်ခြမ်း၊ ဆေးဆိုင်ဘေးမှာ ရှိပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next: practice writing clear directions to send to a friend in Writing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ သူငယ်ချင်းကို လမ်းညွှန်စာတို ရေးပို့နည်းကို လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

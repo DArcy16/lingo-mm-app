@@ -1,0 +1,246 @@
+{
+  "lessonId": "b2-u3-l6",
+  "unitId": "b2-u3",
+  "level": "B2",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 3 Boss Quiz: Negotiation & Compromise",
+  "titleMm": "Unit 3 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက် (B2)",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b2-u4-l1",
+  "slides": [
+    {
+      "id": "b2-u3-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Vocabulary Precision",
+      "titleMm": "စိန်ခေါ်မှု (၁) — ဝေါဟာရ တိကျမှန်ကန်မှု",
+      "promptEn": "Which noun describes an advantage—such as having competing offers—that strengthens your bargaining power?",
+      "promptMm": "ယှဉ်ပြိုင်ကမ်းလှမ်းချက်များ ရှိနေခြင်းကဲ့သို့ ညှိနှိုင်းရာတွင် မိမိဘက်က အသာစီးရစေသော အားသာချက်ကို မည်သို့ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "impasse",
+          "textMm": "အကျပ်အတည်း"
+        },
+        {
+          "id": "b",
+          "textEn": "leverage",
+          "textMm": "အသာစီးရစေသော အားသာချက်"
+        },
+        {
+          "id": "c",
+          "textEn": "concession",
+          "textMm": "လျှော့ပေးချက်"
+        },
+        {
+          "id": "d",
+          "textEn": "rapport",
+          "textMm": "ယုံကြည်ရင်းနှီးသော ဆက်ဆံရေး"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Leverage' is the bargaining advantage that gives you stronger negotiating power.",
+      "feedbackMm": "မှန်ပါတယ်။ 'leverage' ဆိုတာ ညှိနှိုင်းရာမှာ မိမိဘက်က အသာစီးရစေတဲ့ အားသာချက်ပါ။"
+    },
+    {
+      "id": "b2-u3-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Formal Conditional Inversion",
+      "titleMm": "စိန်ခေါ်မှု (၂) — တရားဝင် Inverted Conditional",
+      "promptEn": "Type the two missing words to make a polite, tentative formal proposal.",
+      "promptMm": "ယဉ်ကျေးတရားဝင်သော အဆိုပြုချက်ဖြစ်အောင် လိုအပ်သော စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " we ",
+        " double the quarterly order, could you waive the freight charge?"
+      ],
+      "correctAnswers": [
+        "Were",
+        "to"
+      ],
+      "hintMm": "Were + subject + to + V1 ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Nailed it! 'Were we to double…' is classic B2 diplomatic phrasing.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Were we to double…' က B2 အဆင့် သံတမန်ဆန်တဲ့ အဆိုပြုပုံပါ။"
+    },
+    {
+      "id": "b2-u3-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Mixed Conditional",
+      "titleMm": "စိန်ခေါ်မှု (၃) — Mixed Conditional ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to link a past contract decision to a present consequence.",
+      "promptMm": "အတိတ်က စာချုပ်ဆုံးဖြတ်ချက်နှင့် လက်ရှိအကျိုးဆက်ကို ချိတ်ဆက်သည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "မနှစ်ကတည်းက နှစ်ရှည်ဈေးနှုန်း သတ်မှတ်ခဲ့မည်ဆိုလျှင် အခုအကျပ်အတည်းနှင့် ရင်ဆိုင်နေရမည်မဟုတ်ပါ။",
+      "scrambledWords": [
+        "this deadlock now.",
+        "If we had",
+        "we wouldn't be facing",
+        "locked in the rate,"
+      ],
+      "correctOrder": [
+        "If we had",
+        "locked in the rate,",
+        "we wouldn't be facing",
+        "this deadlock now."
+      ],
+      "feedbackEn": "Exact! Past condition ('had locked in') + present result ('wouldn't be facing now') is a textbook mixed conditional.",
+      "feedbackMm": "အလွန်မှန်ပါတယ်။ အတိတ်အခြေအနေ (had locked in) နဲ့ လက်ရှိအကျိုးဆက် (wouldn't be facing now) ကို တွဲဖက်ထားတဲ့ Mixed Conditional ပါ။"
+    },
+    {
+      "id": "b2-u3-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Interest-Based Negotiation",
+      "titleMm": "စိန်ခေါ်မှု (၄) — အကျိုးစီးပွားအခြေပြု ညှိနှိုင်းမှု",
+      "promptEn": "Decide whether this statement accurately reflects Unit 3's negotiation principle.",
+      "promptMm": "အောက်ပါဖော်ပြချက်သည် Unit 3 ၏ ညှိနှိုင်းရေးမူဝါဒနှင့် ကိုက်ညီမှု ရှိမရှိ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Uncovering the other side's underlying interests often reveals creative trade-offs beyond arguing over a single price.",
+      "statementMm": "တစ်ဖက်လူ၏ အခြေခံအကျိုးစီးပွားကို ရှာဖွေနားလည်ခြင်းက ဈေးနှုန်းတစ်ခုတည်းပေါ် ငြင်းခုံနေခြင်းထက် ဖန်တီးမှုရှိသော အပေးအယူများကို ပေါ်ထွက်စေတတ်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Moving from rigid positions to underlying interests unlocks mutually beneficial options.",
+      "feedbackMm": "မှန်ပါတယ်။ အပေါ်ယံရပ်တည်ချက်ကနေ အခြေခံအကျိုးစီးပွားဘက်ကို ပြောင်းကြည့်တာက နှစ်ဖက်အကျိုးရှိတဲ့ အပေးအယူတွေကို ဖွင့်ပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Negotiation Term Match",
+      "titleMm": "စိန်ခေါ်မှု (၅) — ညှိနှိုင်းရေးဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each B2 negotiation term to its exact meaning.",
+      "promptMm": "B2 ညှိနှိုင်းရေးဝေါဟာရတစ်ခုစီကို မှန်ကန်သောအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "left": "stipulate",
+          "right": "Specify a binding requirement in a contract"
+        },
+        {
+          "id": "m2",
+          "left": "feasible",
+          "right": "Practical and realistically achievable"
+        },
+        {
+          "id": "m3",
+          "left": "counteroffer",
+          "right": "A revised proposal made in reply to an offer"
+        },
+        {
+          "id": "m4",
+          "left": "rapport",
+          "right": "A trusting, constructive working relationship"
+        }
+      ],
+      "feedbackEn": "Four out of four! You've mastered the core vocabulary of Unit 3.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ Unit 3 ရဲ့ အဓိကဝေါဟာရတွေကို ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "b2-u3-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Listening for Conditions",
+      "titleMm": "စိန်ခေါ်မှု (၆) — စည်းကမ်းချက် နားထောင်စစ်ဆေးခြင်း",
+      "promptEn": "Listen to the procurement lead's reply. What must be included in the contract for him to accept the offer?",
+      "promptMm": "ဝယ်ယူရေးတာဝန်ခံ၏ ပြန်လည်ဖြေကြားချက်ကို နားထောင်ပါ။ ကမ်းလှမ်းချက်ကို လက်ခံရန် စာချုပ်ထဲတွင် ဘာထည့်သွင်းပေးရမည်နည်း။",
+      "audioText": "That's workable, provided that the contract also stipulates a strict 48-hour delivery window for our Yangon warehouse.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A 20% discount on packaging",
+          "textMm": "ထုပ်ပိုးပစ္စည်း ၂၀% လျှော့ဈေး"
+        },
+        {
+          "id": "b",
+          "textEn": "A strict 48-hour delivery window to the Yangon warehouse",
+          "textMm": "ရန်ကုန်ဂိုဒေါင်သို့ ၄၈ နာရီအတွင်း မဖြစ်မနေ ပို့ဆောင်ပေးရန်"
+        },
+        {
+          "id": "c",
+          "textEn": "A six-month cancellation clause",
+          "textMm": "၆ လအတွင်း စာချုပ်ဖျက်သိမ်းခွင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Free weekend warehouse staffing",
+          "textMm": "စနေတနင်္ဂနွေ ဂိုဒေါင်ဝန်ထမ်း အခမဲ့ပံ့ပိုးမှု"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He agreed provided that the contract stipulates a strict 48-hour delivery window.",
+      "feedbackMm": "မှန်ပါတယ်။ ရန်ကုန်ဂိုဒေါင်ကို ၄၈ နာရီအတွင်း မဖြစ်မနေပို့ဆောင်ပေးမယ်လို့ စာချုပ်မှာ အတိအလင်းထည့်ပေးမှ လက်ခံမယ်လို့ ပြောခဲ့တာပါ။"
+    },
+    {
+      "id": "b2-u3-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Conditional Linker",
+      "titleMm": "စိန်ခေါ်မှု (၇) — စည်းကမ်းချက် ဆက်စပ်စကားစု",
+      "promptEn": "Type the missing word to complete the formal conditional phrase 'on ___ that'.",
+      "promptMm": "'on ___ that' ဟူသော တရားဝင်စည်းကမ်းချက်စကားစု ပြည့်စုံအောင် လိုအပ်သောစကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "We can approve the fee reduction on ",
+        " that the second phase starts next quarter."
+      ],
+      "correctAnswers": [
+        "condition"
+      ],
+      "hintMm": "c- ဖြင့်စသော နာမ် (condition) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'On condition that' cleanly links a concession to a firm requirement.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'on condition that' ဆိုတာ တရားဝင်ညှိနှိုင်းမှုတွေမှာ အလွန်အသုံးများတဲ့ စည်းကမ်းချက်စကားစုပါ။"
+    },
+    {
+      "id": "b2-u3-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Choosing a Constructive Response",
+      "titleMm": "စိန်ခေါ်မှု (၈) — အပြုသဘောဆောင်သော တုံ့ပြန်မှု ရွေးချယ်ခြင်း",
+      "promptEn": "Which email sentence best preserves rapport while rejecting an unrealistic 30% discount?",
+      "promptMm": "လက်တွေ့မဖြစ်နိုင်သော ၃၀% လျှော့ဈေးကို ငြင်းပယ်ရင်း ဆက်ဆံရေးကောင်းမွန်စေမည့် အကောင်းဆုံးအီးမေးလ်ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Your request for 30% off makes no financial sense to us.",
+          "textMm": "၃၀% လျှော့ဈေးတောင်းဆိုမှုက ကျွန်တော်တို့အတွက် ဘဏ္ဍာရေးအရ အဓိပ္ပာယ်မရှိပါဘူး။"
+        },
+        {
+          "id": "b",
+          "textEn": "While a 30% reduction isn't feasible for the full scope, we could offer 12% provided that we adjust Phase 2.",
+          "textMm": "လုပ်ငန်းအပြည့်အတွက် ၃၀% လျှော့ပေးဖို့ လက်တွေ့မဖြစ်နိုင်ပေမယ့် Phase 2 ကို ညှိနှိုင်းမယ်ဆိုရင် ၁၂% လျှော့ပေးနိုင်ပါတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "We never give discounts to anyone, so please stop asking.",
+          "textMm": "ကျွန်တော်တို့ ဘယ်သူ့ကိုမှ လျှော့ဈေးမပေးလို့ ထပ်မတောင်းပါနဲ့တော့။"
+        },
+        {
+          "id": "d",
+          "textEn": "Maybe we can just cut quality to match your budget.",
+          "textMm": "ခင်ဗျားတို့ဘတ်ဂျက်နဲ့ ကိုက်အောင် အရည်အသွေးလျှော့လိုက်ကြတာပေါ့။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Excellent choice! Option B holds the boundary calmly and immediately offers a structured compromise.",
+      "feedbackMm": "ရွေးချယ်မှု အလွန်ကောင်းပါတယ်။ (b) က တည်ငြိမ်စွာငြင်းရင်း လက်တွေ့ကျတဲ့ အပေးအယူကို ချက်ချင်းကမ်းလှမ်းထားပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Final Compromise Phrase",
+      "titleMm": "စိန်ခေါ်မှု (၉) — နောက်ဆုံး အပေးအယူဝါကျ",
+      "promptEn": "Put the chunks in order to propose a fair conditional compromise.",
+      "promptMm": "မျှတသော စည်းကမ်းချက်ပါ အပေးအယူဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "ပို့ဆောင်မည့် အချိန်ဇယား မပြောင်းလဲဘူးဆိုရင် ကျွန်တော်တို့ နှစ်ဖက်အလယ်အလတ် ညှိနှိုင်းပေးနိုင်ပါတယ်။",
+      "scrambledWords": [
+        "stays fixed.",
+        "We could meet",
+        "provided that",
+        "you halfway,",
+        "the delivery timeline"
+      ],
+      "correctOrder": [
+        "We could meet",
+        "you halfway,",
+        "provided that",
+        "the delivery timeline",
+        "stays fixed."
+      ],
+      "feedbackEn": "Strong finish! You've mastered B2 negotiation vocabulary, conditional trade-offs, and diplomatic counteroffers.",
+      "feedbackMm": "အပိတ်လှပါတယ်! B2 အဆင့် ညှိနှိုင်းရေးဝေါဟာရတွေ၊ စည်းကမ်းချက်အပေးအယူတွေနဲ့ သံတမန်ဆန်တဲ့ တန်ပြန်ကမ်းလှမ်းပုံတွေကို ကျွမ်းကျင်သွားပါပြီ။"
+    }
+  ]
+}

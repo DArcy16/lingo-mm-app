@@ -1,0 +1,223 @@
+{
+  "lessonId": "c1-u12-l1",
+  "unitId": "c1-u12",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Systems Thinking & Strategic Foresight",
+  "titleMm": "စနစ်တကျတွေးခေါ်ခြင်းနှင့် မဟာဗျူဟာမြောက် ကြိုတင်မျှော်မှန်းခြင်း",
+  "xpReward": 20,
+  "nextLessonId": "c1-u12-l2",
+  "slides": [
+    {
+      "id": "c1-u12-l1-s1",
+      "type": "intro",
+      "titleEn": "C1 Capstone: Connecting Global Systems",
+      "titleMm": "C1 အထွတ်အထိပ် - ကမ္ဘာလုံးဆိုင်ရာစနစ်များကို ချိတ်ဆက်သုံးသပ်ခြင်း",
+      "scenarioEn": "In this C1 capstone unit, you advise an Asia-Pacific leadership forum on navigating converging climate, trade, technological, and institutional risks.",
+      "scenarioMm": "ဤ C1 အထွတ်အထိပ်ယူနစ်တွင် သင်သည် ရာသီဥတု၊ ကုန်သွယ်ရေး၊ နည်းပညာနှင့် အဖွဲ့အစည်းဆိုင်ရာ အန္တရာယ်များ ပေါင်းဆုံလာမှုကို ကျော်ဖြတ်ရန် အာရှ-ပစိဖိတ် ခေါင်းဆောင်မှုဖိုရမ်အား အကြံပေးနေပါသည်။",
+      "goalEn": "Master 6 systems-thinking terms and synthesize complex causality using 'Were it not for', 'Having + V3 …, thereby + V-ing', and 'Little did/do + S + V'.",
+      "goalMm": "စနစ်တကျတွေးခေါ်မှု ဝေါဟာရ ၆ လုံးကို ကျွမ်းကျင်စွာ အသုံးပြုပြီး 'Were it not for'၊ 'Having + V3 …, thereby + V-ing' နှင့် 'Little did/do + S + V' တို့ဖြင့် ရှုပ်ထွေးသော အကြောင်းအကျိုးများကို ပေါင်းစပ်ရေးသားပြောဆိုနိုင်ရန်။",
+      "previewWords": [
+        "systemic",
+        "cascading",
+        "foresight",
+        "paradigm",
+        "convergence",
+        "contingency"
+      ]
+    },
+    {
+      "id": "c1-u12-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Global Systems & Foresight Vocabulary",
+      "titleMm": "အဓိက ကမ္ဘာလုံးဆိုင်ရာစနစ်နှင့် ကြိုတင်မျှော်မှန်းမှု ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "systemic",
+          "ipa": "/sɪˈstem.ɪk/",
+          "mm": "စနစ်တစ်ခုလုံးကို သက်ရောက်သော / ဖွဲ့စည်းပုံအတွင်း အမြစ်တွယ်နေသော",
+          "exampleEn": "A single port closure can expose systemic vulnerabilities across an entire region's food supply.",
+          "exampleMm": "ဆိပ်ကမ်းတစ်ခုတည်း ပိတ်ဆို့သွားခြင်းက ဒေသတစ်ခုလုံး၏ စားနပ်ရိက္ခာထောက်ပံ့မှုစနစ်အတွင်း အမြစ်တွယ်နေသော အားနည်းချက်များကို ဖော်ထုတ်ပြသနိုင်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "cascading",
+          "ipa": "/kæˈskeɪ.dɪŋ/",
+          "mm": "တစ်ခုပြီးတစ်ခု ဆင့်ကဲရိုက်ခတ်ဖြစ်ပေါ်သော",
+          "exampleEn": "Grid outages during heatwaves often trigger cascading disruptions across hospitals and telecom networks.",
+          "exampleMm": "အပူလှိုင်းကျရောက်ချိန် မီးပြတ်တောက်မှုများသည် ဆေးရုံများနှင့် ဆက်သွယ်ရေးကွန်ရက်များအထိ တစ်ခုပြီးတစ်ခု ဆင့်ကဲရိုက်ခတ်မှုများကို ဖြစ်ပေါ်စေလေ့ရှိသည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "foresight",
+          "ipa": "/ˈfɔː.saɪt/",
+          "mm": "အနာဂတ်ကို ကြိုတင်မျှော်မှန်းနိုင်စွမ်း",
+          "exampleEn": "Were it not for long-term strategic foresight, the organization would have been blindsided by the energy shift.",
+          "exampleMm": "ရေရှည်မဟာဗျူဟာမြောက် ကြိုတင်မျှော်မှန်းနိုင်စွမ်းသာ မရှိခဲ့လျှင် အဖွဲ့အစည်းသည် စွမ်းအင်အပြောင်းအလဲဒဏ်ကို အငိုက်မိခံရမည်ဖြစ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "paradigm",
+          "ipa": "/ˈpær.ə.daɪm/",
+          "mm": "အခြေခံအတွေးအခေါ်ပုံစံ / စံနမူနာမူဘောင်",
+          "exampleEn": "Building resilient cities requires a paradigm shift from reactive crisis repair to proactive design.",
+          "exampleMm": "ကြံ့ကြံ့ခံနိုင်သော မြို့တော်များတည်ဆောက်ရန် အရေးပေါ်ဖြစ်မှပြင်ဆင်သည့်ပုံစံမှ ကြိုတင်ကာကွယ်ဒီဇိုင်းဆွဲသည့် အခြေခံအတွေးအခေါ်ပုံစံ (paradigm) သို့ ပြောင်းလဲရန် လိုအပ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "convergence",
+          "ipa": "/kənˈvɜː.dʒəns/",
+          "mm": "အကြောင်းရင်းများ သို့မဟုတ် နည်းပညာများ တစ်နေရာတည်းဆုံစည်းပေါင်းဆုံခြင်း",
+          "exampleEn": "The convergence of climate volatility, AI governance, and trade realignments demands interdisciplinary leadership.",
+          "exampleMm": "ရာသီဥတုမတည်ငြိမ်မှု၊ AI အုပ်ချုပ်စီမံမှုနှင့် ကုန်သွယ်ရေးအပြောင်းအလဲများ ပေါင်းဆုံလာခြင်းက နယ်ပယ်စုံပေါင်းစပ်ခေါင်းဆောင်မှုကို တောင်းဆိုနေသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "contingency",
+          "ipa": "/kənˈtɪn.dʒən.si/",
+          "mm": "အရေးပေါ်အခြေအနေအတွက် ကြိုတင်ပြင်ဆင်ထားသော အရန်အစီအစဉ်",
+          "exampleEn": "Having stress-tested its liquidity, the ministry set up a regional contingency fund, thereby cushioning small firms.",
+          "exampleMm": "ငွေဖြစ်လွယ်မှုကို စမ်းသပ်စစ်ဆေးပြီးနောက် ဝန်ကြီးဌာနက ဒေသတွင်းအရေးပေါ်အရန်ရန်ပုံငွေ ထူထောင်ခဲ့ပြီး ထိုမှတစ်ဆင့် အသေးစားလုပ်ငန်းများကို အကာအကွယ်ပေးနိုင်ခဲ့သည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c1-u12-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Counterfactuals, Participial Synthesis & 'Little Did' Inversion",
+      "titleMm": "Counterfactual ဝါကျ၊ Participle ပေါင်းစပ်မှုနှင့် 'Little Did' ပြောင်းပြန်ဝါကျ",
+      "ruleTitleEn": "Were it not for + N | Having + V3 …, thereby + V-ing | Little did/do + S + V",
+      "ruleTitleMm": "Were it not for (...သာမရှိခဲ့လျှင်) | Having + V3 …, thereby + V-ing (...ပြီးနောက် ထိုမှတစ်ဆင့်) | Little did/do + S + V (...မသိခဲ့/မမျှော်လင့်ခဲ့ကြပါ)",
+      "explanationEn": "Use 'Were it not for + noun, S + would + V1' for formal present/general counterfactuals (or 'Had it not been for' for past). Combine 'Having + V3' (completed prior action) with ', thereby + V-ing' (direct resulting effect) to pack multi-step strategy into one crisp sentence. Use 'Little did + S + V1' to dramatize an overlooked blind spot.",
+      "explanationMm": "တရားဝင် စိတ်ကူးယဉ်ဆန့်ကျင်ဘက်အခြေအနေအတွက် 'Were it not for + နာမ်, S + would + V1' ('...သာမရှိခဲ့လျှင်') ကို သုံးသည်။ ပြီးမြောက်ခဲ့သော လုပ်ဆောင်ချက်နှင့် ၎င်း၏တိုက်ရိုက်အကျိုးဆက်ကို ဝါကျတစ်ကြောင်းတည်းတွင် ကျစ်လျစ်စွာပေါင်းစပ်ရန် 'Having + V3 …, thereby + V-ing' ကို သုံးပြီး၊ မမျှော်လင့်ခဲ့သော အားနည်းချက်ကို အလေးပေးရန် 'Little did + S + V1' ပြောင်းပြန်ဝါကျကို သုံးသည်။",
+      "formula": "Were it not for [N], [S] would [V1]  |  Having [V3], [S + V], thereby [V-ing]  |  Little did [S] [V1]…",
+      "examples": [
+        {
+          "en": "Were it not for decentralized microgrids, monsoon storms would isolate entire townships.",
+          "mm": "ဗဟိုချုပ်ကိုင်မှုမရှိသော မိုက်ခရိုဂရစ်များသာ မရှိခဲ့လျှင် မုတ်သုံမုန်တိုင်းများက မြို့နယ်တစ်ခုလုံးကို အဆက်အသွယ်ပြတ်တောက်သွားစေမည်။"
+        },
+        {
+          "en": "Having diversified its supplier network, the firm absorbed the tariff shock, thereby preserving market share.",
+          "mm": "ကုန်ကြမ်းပေးသွင်းသူကွန်ရက်ကို ဖြန့်ကြက်ပြီးနောက် ကုမ္ပဏီသည် အကောက်ခွန်ရိုက်ခတ်မှုကို ခံနိုင်ရည်ရှိခဲ့ပြီး ထိုမှတစ်ဆင့် ဈေးကွက်ဝေစုကို ထိန်းသိမ်းနိုင်ခဲ့သည်။"
+        },
+        {
+          "en": "Little did planners anticipate how rapidly cascading supply shocks would converge.",
+          "mm": "ဆင့်ကဲရိုက်ခတ်သော ထောက်ပံ့ရေးအကျပ်အတည်းများ မည်မျှလျင်မြန်စွာ ပေါင်းဆုံလာမည်ကို စီမံကိန်းရေးဆွဲသူများ လုံးဝမမျှော်လင့်ခဲ့ကြပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u12-l1-s4",
+      "type": "mcq",
+      "titleEn": "Check 1: Participial Synthesis with 'Thereby'",
+      "titleMm": "စစ်ဆေးချက် ၁ - 'Thereby' ဖြင့် Participle ပေါင်းစပ်မှု",
+      "promptEn": "Which sentence uses 'Having + V3' and 'thereby + V-ing' grammatically and concisely?",
+      "promptMm": "'Having + V3' နှင့် 'thereby + V-ing' ကို သဒ္ဒါမှန်ကန်ကျစ်လျစ်စွာ ပေါင်းစပ်ထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Having audited its systemic risks, the board built contingency reserves, thereby insulating operations.",
+          "textMm": "စနစ်တစ်ခုလုံးဆိုင်ရာ အန္တရာယ်များကို စစ်ဆေးပြီးနောက် ဘုတ်အဖွဲ့က အရေးပေါ်အရန်ငွေများ တည်ဆောက်ခဲ့ပြီး ထိုမှတစ်ဆင့် လုပ်ငန်းလည်ပတ်မှုကို ကာကွယ်နိုင်ခဲ့သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Having audited its systemic risks, contingency reserves were built, thereby insulated operations.",
+          "textMm": "ကတ္တားမကိုက်ညီသည့်အပြင် thereby နောက်တွင် insulated (V2) မှားသုံးထားသည်"
+        },
+        {
+          "id": "c",
+          "textEn": "Having audit its systemic risks, the board built reserves, thereby to insulate operations.",
+          "textMm": "Having audit နှင့် thereby to insulate သဒ္ဒါမှားနေသည်"
+        },
+        {
+          "id": "d",
+          "textEn": "Have audited its systemic risks, the board built reserves, thereby insulates operations.",
+          "textMm": "Have audited နှင့် thereby insulates သဒ္ဒါမှားနေသည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'The board' matches 'Having audited', and 'thereby + V-ing' ('thereby insulating') states the exact strategic payoff.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'The board' သည် 'Having audited' နှင့် ကိုက်ညီပြီး 'thereby + V-ing' ('thereby insulating') ဖြင့် တိုက်ရိုက်အကျိုးဆက်ကို တိကျစွာ ဖော်ပြထားသည်။",
+      "srsSeed": {
+        "en": "paradigm",
+        "mm": "အခြေခံအတွေးအခေါ်ပုံစံ / စံနမူနာမူဘောင်",
+        "exampleEn": "Resilient urban design requires a paradigm shift from reactive repair to proactive foresight."
+      }
+    },
+    {
+      "id": "c1-u12-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Check 2: Type the Counterfactual & Resultative Linkers",
+      "titleMm": "စစ်ဆေးချက် ၂ - Counterfactual နှင့် အကျိုးဆက်ပြ စကားလုံးများ ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two exact words to complete this C1 capstone sentence.",
+      "promptMm": "C1 အထွတ်အထိပ် ဝါကျပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " it not for early foresight, firms would skip contingency drills, ",
+        " exposing themselves to systemic collapse."
+      ],
+      "correctAnswers": [
+        "Were",
+        "thereby"
+      ],
+      "hintMm": "ပထမကွက်လပ် '...သာမရှိခဲ့လျှင်' (W... စာလုံးကြီးဖြင့်) နှင့် ဒုတိယကွက်လပ် 'ထိုမှတစ်ဆင့်' (t...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Were it not for…' sets up the counterfactual cleanly, and 'thereby + V-ing' maps the direct consequence.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'Were it not for…' ဖြင့် ဆန့်ကျင်ဘက်အခြေအနေကို တင်ပြပြီး 'thereby + V-ing' ဖြင့် တိုက်ရိုက်အကျိုးဆက်ကို တိကျစွာ ချိတ်ဆက်ထားသည်။"
+    },
+    {
+      "id": "c1-u12-l1-s6",
+      "type": "word_order",
+      "titleEn": "Check 3: Assemble a 'Little Did' Blind-Spot Inversion",
+      "titleMm": "စစ်ဆေးချက် ၃ - 'Little Did' ပြောင်းပြန်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a polished C1 systems-analysis sentence.",
+      "promptMm": "စကားစုများကို သပ်ရပ်သော C1 စနစ်သုံးသပ်ချက်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ရာသီဥတုနှင့် ထောက်ပံ့ရေးအကျပ်အတည်းများ မည်မျှလျင်မြန်စွာ ပေါင်းဆုံလာမည်ကို ခေါင်းဆောင်များ လုံးဝမမျှော်လင့်ခဲ့ကြပါ။",
+      "scrambledWords": [
+        "how rapidly",
+        "did leaders anticipate",
+        "cascading shocks would converge.",
+        "Little"
+      ],
+      "correctOrder": [
+        "Little",
+        "did leaders anticipate",
+        "how rapidly",
+        "cascading shocks would converge."
+      ],
+      "feedbackEn": "Sharp C1 inversion! 'Little did leaders anticipate…' highlights systemic blind spots effectively.",
+      "feedbackMm": "C1 ပြောင်းပြန်ဝါကျ အလွန်ထက်မြက်ပါသည်။ 'Little did leaders anticipate…' ဖြင့် မမျှော်လင့်ခဲ့သော စနစ်အားနည်းချက်ကို ထိမိစွာ ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u12-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Complete",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "systemic / cascading / convergence",
+          "mm": "စနစ်တစ်ခုလုံးဆိုင်ရာ / ဆင့်ကဲရိုက်ခတ်သော / တစ်နေရာတည်းဆုံစည်းပေါင်းဆုံခြင်း"
+        },
+        {
+          "en": "foresight / paradigm / contingency",
+          "mm": "ကြိုတင်မျှော်မှန်းနိုင်စွမ်း / အခြေခံအတွေးအခေါ်ပုံစံ / အရေးပေါ်အရန်အစီအစဉ်"
+        },
+        {
+          "en": "Were it not for [N], [S] would [V1]",
+          "mm": "...သာမရှိခဲ့လျှင် ...ဖြစ်လိမ့်မည်"
+        },
+        {
+          "en": "Having [V3], [S + V], thereby [V-ing]",
+          "mm": "...ပြီးနောက် ထိုမှတစ်ဆင့်..."
+        },
+        {
+          "en": "Little did [S] [V1]…",
+          "mm": "...လုံးဝမသိခဲ့/မမျှော်လင့်ခဲ့ကြပါ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-speaker Asia-Pacific Strategic Foresight Forum synthesizing climate, trade, and institutional resilience at 1.05x.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ရာသီဥတု၊ ကုန်သွယ်ရေးနှင့် အဖွဲ့အစည်းကြံ့ကြံ့ခံနိုင်စွမ်းတို့ကို ပေါင်းစပ်ဆွေးနွေးနေသည့် အာရှ-ပစိဖိတ် မဟာဗျူဟာကြိုတင်မျှော်မှန်းရေးဖိုရမ်ကို နားထောင်ကြည့်ပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "lessonId": "c1-u8-l2",
+  "unitId": "c1-u8",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Quarterly Macroeconomic Outlook Briefing",
+  "titleMm": "သုံးလပတ် မက်ခရိုစီးပွားရေး ခန့်မှန်းချက် ရှင်းလင်းပွဲ",
+  "xpReward": 25,
+  "nextLessonId": "c1-u8-l3",
+  "slides": [
+    {
+      "id": "c1-u8-l2-s1",
+      "type": "intro",
+      "titleEn": "Decoding Institutional Market Briefings",
+      "titleMm": "ဘဏ္ဍာရေးအဖွဲ့အစည်းများ၏ ဈေးကွက်သုံးသပ်ချက်ကို နားထောင်လေ့လာခြင်း",
+      "scenarioEn": "U Thura Aung (Chief Economist), Daw Ei Mon (FX Strategist), and Ko Nyi Nyi (Sovereign Debt Analyst) review Q4 rate and currency risks.",
+      "scenarioMm": "ဦးသူရအောင် (စီးပွားရေးပညာရှင်ချုပ်)၊ ဒေါ်အိမွန် (ငွေလဲနှုန်းမဟာဗျူဟာမှူး) နှင့် ကိုညီညီ (နိုင်ငံတော်ကြွေးမြီသုံးသပ်သူ) တို့က စတုတ္ထသုံးလပတ် အတိုးနှုန်းနှင့် ငွေလဲနှုန်းအန္တရာယ်များကို သုံးသပ်နေကြသည်။",
+      "goalEn": "Track interest-rate differentials, refinancing costs, and hedged Q4 projections at 1.05x speed.",
+      "goalMm": "1.05x အမြန်နှုန်းဖြင့် ပြောဆိုသော အတိုးနှုန်းကွာဟချက်များ၊ ချေးငွေပြန်လည်ချေးငှားစရိတ်နှင့် စတုတ္ထသုံးလပတ် ခန့်မှန်းချက်များကို တိကျစွာ ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c1-u8-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Q4 Rate Forecast",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - စတုတ္ထသုံးလပတ် အတိုးနှုန်းခန့်မှန်းချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Listen without reading first. Under what condition does Daw Ei Mon expect core inflation to ease by Q4?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ မည်သည့်အခြေအနေမဖြစ်ပေါ်ခဲ့လျှင် စတုတ္ထသုံးလပတ်တွင် အခြေခံငွေကြေးဖောင်းပွမှု လျော့ကျမည်ဟု ဒေါ်အိမွန် ခန့်မှန်းသနည်း။",
+      "transcript": [
+        {
+          "speaker": "U Thura Aung",
+          "gender": "male",
+          "en": "Good morning, everyone. Rarely have regional central banks balanced such stubborn inflationary pressures against slowing manufacturing exports.",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ အားလုံးပဲ။ ဒေသတွင်း ဗဟိုဘဏ်တွေဟာ နှေးကွေးနေတဲ့ ကုန်ထုတ်လုပ်မှုပို့ကုန်တွေနဲ့ တင်းမာနေတဲ့ ငွေကြေးဖောင်းပွမှုဖိအားတွေကြား အခုလိုမျိုး ခက်ခက်ခဲခဲ ချိန်ညှိရတာ ရှားပါတယ်။"
+        },
+        {
+          "speaker": "Daw Ei Mon",
+          "gender": "female",
+          "en": "Exactly. The wider the gap between US and local interest rates grows, the faster regional currencies tend to depreciate.",
+          "mm": "ဟုတ်ပါတယ်။ အမေရိကန်နဲ့ ပြည်တွင်းအတိုးနှုန်း ကွာဟချက် ကျယ်ပြန့်လာလေလေ ဒေသတွင်းငွေကြေးတွေက ပိုမြန်မြန် တန်ဖိုးကျဆင်းလာလေလေ ဖြစ်တတ်ပါတယ်။"
+        },
+        {
+          "speaker": "Ko Nyi Nyi",
+          "gender": "male",
+          "en": "And from the sovereign-debt side, tighter global liquidity means refinancing dollar-denominated bonds now costs nearly two percentage points more than it did two years ago.",
+          "mm": "နိုင်ငံတော်ကြွေးမြီဘက်က ကြည့်ရင်လည်း ကမ္ဘာ့ငွေကြေးလည်ပတ်စီးဆင်းမှု တင်းကျပ်လာတာကြောင့် ဒေါ်လာနဲ့ထုတ်ထားတဲ့ ငွေချေးစာချုပ်တွေကို ပြန်လည်ချေးငှားရာမှာ လွန်ခဲ့တဲ့နှစ်နှစ်ကထက် အတိုးနှုန်း ၂ ရာခိုင်နှုန်းနီးပါး ပိုကုန်ကျနေပါပြီ။"
+        },
+        {
+          "speaker": "U Thura Aung",
+          "gender": "male",
+          "en": "That raises the specter of stagflation if ministries overreact with blunt austerity that chokes off private credit.",
+          "mm": "ဝန်ကြီးဌာနတွေက ပုဂ္ဂလိကချေးငွေစီးဆင်းမှုကို ပိတ်ဆို့စေမယ့် တင်းကျပ်လွန်းတဲ့ အသုံးစရိတ်ချွေတာမှုတွေနဲ့ အလွန်အကျွံတုံ့ပြန်လိုက်ရင် စီးပွားရေးတုံ့ဆိုင်းငွေဖောင်းပွမှု (stagflation) အန္တရာယ် ပေါ်လာနိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Daw Ei Mon",
+          "gender": "female",
+          "en": "Agreed. Barring a major shipping or oil shock, we expect core inflation to ease by the fourth quarter, giving central banks room to pause hikes.",
+          "mm": "သဘောတူပါတယ်။ ကြီးမားတဲ့ ရေကြောင်းပို့ဆောင်ရေး ဒါမှမဟုတ် ရေနံဈေးရိုက်ခတ်မှု မဖြစ်ပေါ်ခဲ့ဘူးဆိုရင် စတုတ္ထသုံးလပတ်လောက်မှာ အခြေခံငွေကြေးဖောင်းပွမှု လျော့ကျလာပြီး ဗဟိုဘဏ်တွေ အတိုးနှုန်းတိုးတာ ခေတ္တရပ်နားနိုင်မယ်လို့ ခန့်မှန်းပါတယ်။"
+        },
+        {
+          "speaker": "Ko Nyi Nyi",
+          "gender": "male",
+          "en": "In the meantime, corporate treasurers should prioritize disciplined fiscal buffers and lock in currency hedges before year-end maturities arrive.",
+          "mm": "အဲဒီအတောအတွင်းမှာ ကုမ္ပဏီဘဏ္ဍာရေးမှူးတွေအနေနဲ့ စည်းကမ်းရှိတဲ့ ဘဏ္ဍာရေးအရန်ငွေတွေကို ဦးစားပေးပြီး နှစ်ကုန်ကြွေးမြီသက်တမ်းမစေ့ခင် ငွေလဲနှုန်းအကာအကွယ် (currency hedges) တွေ ကြိုတင်ချိတ်ဆက်ထားသင့်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u8-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Inversion & Proportionate Trends",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - ပြောင်းပြန်ဝါကျနှင့် အချိုးကျဆက်စပ်မှုများကို လေ့လာပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Follow the transcript and note how analysts link US rate gaps, bond refinancing costs, and stagflation risk.",
+      "contextHintMm": "စာသားကို လိုက်ကြည့်ရင်း သုံးသပ်သူများက အမေရိကန်အတိုးနှုန်းကွာဟချက်၊ ငွေချေးစာချုပ်စရိတ်နှင့် stagflation အန္တရာယ်တို့ကို မည်သို့ချိတ်ဆက်ပြောဆိုသည်ကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "U Thura Aung",
+          "gender": "male",
+          "en": "Good morning, everyone. Rarely have regional central banks balanced such stubborn inflationary pressures against slowing manufacturing exports.",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ အားလုံးပဲ။ ဒေသတွင်း ဗဟိုဘဏ်တွေဟာ နှေးကွေးနေတဲ့ ကုန်ထုတ်လုပ်မှုပို့ကုန်တွေနဲ့ တင်းမာနေတဲ့ ငွေကြေးဖောင်းပွမှုဖိအားတွေကြား အခုလိုမျိုး ခက်ခက်ခဲခဲ ချိန်ညှိရတာ ရှားပါတယ်။"
+        },
+        {
+          "speaker": "Daw Ei Mon",
+          "gender": "female",
+          "en": "Exactly. The wider the gap between US and local interest rates grows, the faster regional currencies tend to depreciate.",
+          "mm": "ဟုတ်ပါတယ်။ အမေရိကန်နဲ့ ပြည်တွင်းအတိုးနှုန်း ကွာဟချက် ကျယ်ပြန့်လာလေလေ ဒေသတွင်းငွေကြေးတွေက ပိုမြန်မြန် တန်ဖိုးကျဆင်းလာလေလေ ဖြစ်တတ်ပါတယ်။"
+        },
+        {
+          "speaker": "Ko Nyi Nyi",
+          "gender": "male",
+          "en": "And from the sovereign-debt side, tighter global liquidity means refinancing dollar-denominated bonds now costs nearly two percentage points more than it did two years ago.",
+          "mm": "နိုင်ငံတော်ကြွေးမြီဘက်က ကြည့်ရင်လည်း ကမ္ဘာ့ငွေကြေးလည်ပတ်စီးဆင်းမှု တင်းကျပ်လာတာကြောင့် ဒေါ်လာနဲ့ထုတ်ထားတဲ့ ငွေချေးစာချုပ်တွေကို ပြန်လည်ချေးငှားရာမှာ လွန်ခဲ့တဲ့နှစ်နှစ်ကထက် အတိုးနှုန်း ၂ ရာခိုင်နှုန်းနီးပါး ပိုကုန်ကျနေပါပြီ။"
+        },
+        {
+          "speaker": "U Thura Aung",
+          "gender": "male",
+          "en": "That raises the specter of stagflation if ministries overreact with blunt austerity that chokes off private credit.",
+          "mm": "ဝန်ကြီးဌာနတွေက ပုဂ္ဂလိကချေးငွေစီးဆင်းမှုကို ပိတ်ဆို့စေမယ့် တင်းကျပ်လွန်းတဲ့ အသုံးစရိတ်ချွေတာမှုတွေနဲ့ အလွန်အကျွံတုံ့ပြန်လိုက်ရင် စီးပွားရေးတုံ့ဆိုင်းငွေဖောင်းပွမှု (stagflation) အန္တရာယ် ပေါ်လာနိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Daw Ei Mon",
+          "gender": "female",
+          "en": "Agreed. Barring a major shipping or oil shock, we expect core inflation to ease by the fourth quarter, giving central banks room to pause hikes.",
+          "mm": "သဘောတူပါတယ်။ ကြီးမားတဲ့ ရေကြောင်းပို့ဆောင်ရေး ဒါမှမဟုတ် ရေနံဈေးရိုက်ခတ်မှု မဖြစ်ပေါ်ခဲ့ဘူးဆိုရင် စတုတ္ထသုံးလပတ်လောက်မှာ အခြေခံငွေကြေးဖောင်းပွမှု လျော့ကျလာပြီး ဗဟိုဘဏ်တွေ အတိုးနှုန်းတိုးတာ ခေတ္တရပ်နားနိုင်မယ်လို့ ခန့်မှန်းပါတယ်။"
+        },
+        {
+          "speaker": "Ko Nyi Nyi",
+          "gender": "male",
+          "en": "In the meantime, corporate treasurers should prioritize disciplined fiscal buffers and lock in currency hedges before year-end maturities arrive.",
+          "mm": "အဲဒီအတောအတွင်းမှာ ကုမ္ပဏီဘဏ္ဍာရေးမှူးတွေအနေနဲ့ စည်းကမ်းရှိတဲ့ ဘဏ္ဍာရေးအရန်ငွေတွေကို ဦးစားပေးပြီး နှစ်ကုန်ကြွေးမြီသက်တမ်းမစေ့ခင် ငွေလဲနှုန်းအကာအကွယ် (currency hedges) တွေ ကြိုတင်ချိတ်ဆက်ထားသင့်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u8-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Financial English Stress & Vowel Precision",
+      "titleMm": "ဘဏ္ဍာရေးအင်္ဂလိပ်စာ အသံဖိအားနှင့် သရသံတိကျမှု",
+      "focusSound": "Stress on the 2nd syllable: li-QUID-i-ty, au-STER-i-ty, de-PRE-ci-ate",
+      "tipEn": "All three key macroeconomic words carry primary stress on the SECOND syllable: li-QUID-i-ty (/lɪˈkwɪd.ə.ti/), au-STER-i-ty (/ɔːˈster.ə.ti/), and de-PRE-ci-ate (/dɪˈpriː.ʃi.eɪt/). Notice the crisp /ʃi/ sound in 'depreciate'—do not drop it into 'de-pre-sate'.",
+      "tipMm": "အဓိက မက်ခရိုစီးပွားရေး ဝေါဟာရ ၃ လုံးလုံးသည် ဒုတိယအသံကို ဖိပြောရပါသည် - 'liquidity' (လီ-ကွစ်-ဒီ-တီ)၊ 'austerity' (အော်-စတဲ-ရီ-တီ) နှင့် 'depreciate' (ဒီ-ပရီး-ရှီ-အိတ်)။ 'depreciate' တွင် /ʃi/ ('ရှီ') အသံကို ရှင်းရှင်းထွက်ပါ။",
+      "examples": [
+        {
+          "word": "liquidity",
+          "ipa": "/lɪˈkwɪd.ə.ti/",
+          "mmGuide": "လီ-ကွစ်-ဒီ-တီ (ဒုတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "austerity",
+          "ipa": "/ɔːˈster.ə.ti/",
+          "mmGuide": "အော်-စတဲ-ရီ-တီ (ဒုတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "depreciate",
+          "ipa": "/dɪˈpriː.ʃi.eɪt/",
+          "mmGuide": "ဒီ-ပရီး-ရှီ-အိတ် (ဒုတိယအသံ ဖိပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c1-u8-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Sovereign Debt Refinancing",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ - နိုင်ငံတော်ကြွေးမြီ ပြန်လည်ချေးငှားစရိတ်",
+      "promptEn": "What effect has tighter global liquidity had on refinancing dollar-denominated bonds?",
+      "promptMm": "ကမ္ဘာ့ငွေကြေးလည်ပတ်စီးဆင်းမှု တင်းကျပ်လာခြင်းက ဒေါ်လာငွေချေးစာချုပ်များ ပြန်လည်ချေးငှားရာတွင် မည်သို့သက်ရောက်မှုရှိသနည်း။",
+      "audioText": "And from the sovereign-debt side, tighter global liquidity means refinancing dollar-denominated bonds now costs nearly two percentage points more than it did two years ago.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Refinancing costs fell by two percentage points.",
+          "textMm": "ပြန်လည်ချေးငှားစရိတ် ၂ ရာခိုင်နှုန်း ကျဆင်းသွားသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Refinancing now costs nearly two percentage points more than two years ago.",
+          "textMm": "လွန်ခဲ့သောနှစ်နှစ်ကထက် အတိုးနှုန်း ၂ ရာခိုင်နှုန်းနီးပါး ပိုမိုကုန်ကျနေသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Dollar-denominated bonds were completely canceled.",
+          "textMm": "ဒေါ်လာငွေချေးစာချုပ်များအားလုံး ဖျက်သိမ်းခံလိုက်ရသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Central banks eliminated all bond maturities.",
+          "textMm": "ဗဟိုဘဏ်များက ငွေချေးစာချုပ်သက်တမ်းအားလုံးကို ဖျက်ပစ်လိုက်သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Ko Nyi Nyi notes refinancing now costs nearly two percentage points more than two years ago.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ လွန်ခဲ့သောနှစ်နှစ်ကထက် အတိုးနှုန်း ၂ ရာခိုင်နှုန်းနီးပါး ပိုကုန်ကျနေကြောင်း ကိုညီညီက ထောက်ပြခဲ့သည်။"
+    },
+    {
+      "id": "c1-u8-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Stagflation Trigger",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ - Stagflation ဖြစ်ပေါ်စေနိုင်သည့် အကြောင်းရင်း",
+      "promptEn": "Listen to U Thura Aung's warning and decide whether the statement is True or False.",
+      "promptMm": "ဦးသူရအောင်၏ သတိပေးချက်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "audioText": "That raises the specter of stagflation if ministries overreact with blunt austerity that chokes off private credit.",
+      "statementEn": "U Thura Aung recommends aggressive, blunt austerity right now to prevent stagflation.",
+      "statementMm": "stagflation ကို ကာကွယ်ရန် ယခုချက်ချင်း ပြင်းထန်တင်းကျပ်သော အသုံးစရိတ်ချွေတာမှုကို လုပ်ဆောင်ရန် ဦးသူရအောင်က အကြံပြုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He warns that overreacting with blunt austerity could choke off private credit and actually raise the risk of stagflation.",
+      "feedbackMm": "မှားပါသည်။ ပြင်းထန်တင်းကျပ်လွန်းသော အသုံးစရိတ်ချွေတာမှုက ပုဂ္ဂလိကချေးငွေကို ပိတ်ဆို့စေပြီး stagflation အန္တရာယ်ကို ပိုမိုမြင့်တက်စေနိုင်ကြောင်း သူက သတိပေးခဲ့သည်။"
+    },
+    {
+      "id": "c1-u8-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capture the FX Relationship",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ - ငွေလဲနှုန်းဆက်စပ်မှု စကားလုံးများ ဖြည့်ပါ",
+      "promptEn": "Listen carefully and type the two exact words Daw Ei Mon uses.",
+      "promptMm": "သေချာနားထောင်ပြီး ဒေါ်အိမွန် အသုံးပြုသွားသော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "audioText": "The wider the gap between US and local interest rates grows, the faster regional currencies tend to depreciate.",
+      "mode": "type",
+      "sentenceParts": [
+        "The ",
+        " the gap between US and local interest rates grows, the faster regional currencies tend to ",
+        "."
+      ],
+      "correctAnswers": [
+        "wider",
+        "depreciate"
+      ],
+      "hintMm": "ပထမကွက်လပ် 'ပိုကျယ်ပြန့်လာလေလေ' (w...) နှင့် ဒုတိယကွက်လပ် 'တန်ဖိုးကျဆင်းသည်' (d...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great listening! That double comparative explains FX rate-differential pressure cleanly.",
+      "feedbackMm": "နားထောင်စွမ်းရည် အလွန်ကောင်းပါသည်။ ဤအချိုးကျဝါကျက အတိုးနှုန်းကွာဟချက်ကြောင့် ငွေလဲနှုန်းဖိအားဖြစ်ပုံကို ရှင်းလင်းစွာ ရှင်းပြထားသည်။"
+    },
+    {
+      "id": "c1-u8-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Complete",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Rarely have central banks balanced…",
+          "mm": "ဗဟိုဘဏ်များသည် ဤသို့ ချိန်ညှိရခဲပါသည်..."
+        },
+        {
+          "en": "The wider the rate gap grows, the faster currencies depreciate.",
+          "mm": "အတိုးနှုန်းကွာဟချက် ကျယ်ပြန့်လာလေလေ ငွေကြေးတန်ဖိုး ပိုမြန်မြန်ကျဆင်းလေလေ ဖြစ်သည်။"
+        },
+        {
+          "en": "blunt austerity that chokes off private credit",
+          "mm": "ပုဂ္ဂလိကချေးငွေကို ပိတ်ဆို့စေသော တင်းကျပ်လွန်းသည့် ချွေတာမှု"
+        },
+        {
+          "en": "Barring a major shipping or oil shock…",
+          "mm": "ကြီးမားသော ပို့ဆောင်ရေး သို့မဟုတ် ရေနံဈေးရိုက်ခတ်မှု မဖြစ်ခဲ့လျှင်..."
+        }
+      ],
+      "closingNoteEn": "Next, practice advising business leaders on rate hikes and currency hedging in Speaking.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အတိုးနှုန်းမြင့်တက်မှုနှင့် ငွေလဲနှုန်းအကာအကွယ်ယူခြင်းအကြောင်း စီးပွားရေးခေါင်းဆောင်များကို အကြံပေးပြောဆို လေ့ကျင့်ကြပါမည်။"
+    }
+  ]
+}

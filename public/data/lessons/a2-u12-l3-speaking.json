@@ -1,0 +1,160 @@
+{
+  "lessonId": "a2-u12-l3",
+  "unitId": "a2-u12",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Past Habits, Childhood & Life Changes: Speaking & Shadowing",
+  "titleMm": "ငယ်ဘဝအလေ့အထများနှင့် ဘဝအပြောင်းအလဲများ — အပြောနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u12-l4",
+  "slides": [
+    {
+      "id": "a2-u12-l3-s1",
+      "type": "intro",
+      "titleEn": "Sharing Memories Naturally",
+      "titleMm": "ငယ်ဘဝအမှတ်တရများကို သဘာဝကျကျ ပြောပြခြင်း",
+      "scenarioEn": "Practice saying 'used to' smoothly as /ˈjuːs.tə/ and contrasting your past habits with 'but now...' in real conversations.",
+      "scenarioMm": "'used to' ကို 'ယူးစ်-တ' လို့ ချောချောမွေ့မွေ့ အသံထွက်ပြီး 'but now...' နဲ့ တွဲပြောတတ်အောင် လက်တွေ့စကားပြော လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Master rhythm on 'used to', shadow 2 sentences, and complete 2 childhood roleplays.",
+      "goalMm": "'used to' စည်းချက်အသံထွက်၊ shadowing (၂) ခုနှင့် စကားပြော roleplay (၂) ခု လေ့ကျင့်မည်။"
+    },
+    {
+      "id": "a2-u12-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Sentence Stress Model",
+      "titleMm": "ဝါကျအလေးပေးအသံထွက် ပုံစံ",
+      "targetPhrase": "I used to RIDE my BIKE to SCHOOL.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "used", "stressed": false },
+        { "text": "to", "stressed": false },
+        { "text": "RIDE", "stressed": true },
+        { "text": "my", "stressed": false },
+        { "text": "BIKE", "stressed": true },
+        { "text": "to", "stressed": false },
+        { "text": "SCHOOL.", "stressed": true }
+      ],
+      "mmPhonetic": "အိုင် ယူးစ်-တ ရိုက်ဒ် မိုင် ဘိုက်ခ် တူ စကူးလ်။",
+      "meaningMm": "ကျွန်တော် အရင်က ကျောင်းကို စက်ဘီးစီးသွားလေ့ရှိခဲ့တယ်။",
+      "usageTipMm": "'used to' ကို ခပ်မြန်မြန်နဲ့ ပေါ့ပေါ့လေးထွက်ပြီး အဓိကစကားလုံးတွေဖြစ်တဲ့ RIDE, BIKE, SCHOOL ကို အလေးပေးပြောပါ။"
+    },
+    {
+      "id": "a2-u12-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Describing a Place",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — နေရာအပြောင်းအလဲ ပြောပြခြင်း",
+      "promptEn": "Keep 'There used to be' light and smooth, then stress 'QUIET PARK'.",
+      "promptMm": "'There used to be' ကို ပေါ့ပေါ့ပါးပါး ဆက်ထွက်ပြီး 'quiet park' ကို အလေးပေး လိုက်ပြောပါ။",
+      "targetText": "There used to be a quiet park near my house.",
+      "mmPhonetic": "သဲ ယူးစ်-တ ဘီ အ ခွိုင်းယက် ပါ့ခ် နီးယား မိုင် ဟောက်စ်။",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u12-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Past vs. Present Contrast",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — အတိတ်နှင့် ပစ္စုပ္ပန် နှိုင်းယှဉ်ခြင်း",
+      "promptEn": "Notice the gentle pause before 'but now' to highlight the change.",
+      "promptMm": "'but now' မတိုင်ခင် ခဏလေးနားပြီး အပြောင်းအလဲကို ပေါ်လွင်အောင် လိုက်ပြောကြည့်ပါ။",
+      "targetText": "I didn't use to drink coffee, but now I love it.",
+      "mmPhonetic": "အိုင် ဒစ်ဒန့် ယူးစ်-တ ဒရင့်ခ် ကော်ဖီ၊ ဘတ် နောင်း အိုင် လဗ် အစ်တ်။",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u12-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: After-School Childhood Habit",
+      "titleMm": "လက်တွေ့စကားပြော (၁) — ငယ်ငယ်က ကျောင်းဆင်းချိန် အလေ့အထ",
+      "partnerName": "May Thu",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "What did you use to do after school when you were a kid?",
+      "partnerLineMm": "ငယ်ငယ်တုန်းက ကျောင်းဆင်းရင် ဘာလုပ်လေ့ရှိခဲ့လဲ။",
+      "userPromptEn": "I used to play football with my neighbors until sunset.",
+      "userPromptMm": "နေဝင်တဲ့အထိ ရပ်ကွက်ထဲက သူငယ်ချင်းတွေနဲ့ ဘောလုံးကန်လေ့ရှိခဲ့တယ်။",
+      "expectedKeywords": ["used", "play", "football"]
+    },
+    {
+      "id": "a2-u12-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: A Taste That Changed",
+      "titleMm": "လက်တွေ့စကားပြော (၂) — ပြောင်းလဲသွားသော အကြိုက်",
+      "partnerName": "Ko Sai",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Did you use to like spicy food when you were younger?",
+      "partnerLineMm": "ငယ်ငယ်တုန်းက အစပ်ကြိုက်ခဲ့လား။",
+      "userPromptEn": "No, I didn't use to eat spicy food at all, but now I love it!",
+      "userPromptMm": "ဟင့်အင်း၊ အရင်က အစပ်လုံးဝမစားခဲ့ဘူး၊ ဒါပေမဲ့ အခုတော့ အရမ်းကြိုက်နေပြီ။",
+      "expectedKeywords": ["didn't", "use", "spicy", "now"]
+    },
+    {
+      "id": "a2-u12-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Natural Reply",
+      "titleMm": "အပြောစွမ်းရည် စစ်ဆေးချက် (၁)",
+      "promptEn": "Your friend asks: 'Do you still play guitar every day?' Which reply uses 'used to' and 'anymore' naturally?",
+      "promptMm": "သူငယ်ချင်းက 'အခုထိ နေ့တိုင်း ဂစ်တာတီးတုန်းလား' လို့ မေးရင် 'used to' နဲ့ 'anymore' ကို သဘာဝအကျဆုံး သုံးထားတဲ့ အဖြေက ဘယ်ဟာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "I used to play every day, but I don't anymore." },
+        { "id": "b", "textEn": "I use to play every day, and I don't anymore." },
+        { "id": "c", "textEn": "I am used to play every day anymore." },
+        { "id": "d", "textEn": "I didn't used to play anymore." }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Perfect! 'I used to..., but I don't anymore' is one of the most natural spoken patterns in English.",
+      "feedbackMm": "မှန်ပါတယ်။ 'I used to..., but I don't anymore' က အရင်ကလုပ်ခဲ့ပေမဲ့ အခုမလုပ်တော့ဘူးလို့ ပြောတဲ့ အကောင်းဆုံးပုံစံပါ။"
+    },
+    {
+      "id": "a2-u12-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Past & Present",
+      "titleMm": "အပြောစွမ်းရည် စစ်ဆေးချက် (၂) — အတိတ်နှင့် ပစ္စုပ္ပန် တွဲပါ",
+      "promptEn": "Match each past habit with its logical present contrast.",
+      "promptMm": "အတိတ်က အလေ့အထတစ်ခုချင်းစီကို လိုက်ဖက်တဲ့ လက်ရှိအခြေအနေနဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "I used to be shy,", "rightText": "but now I enjoy meeting new people." },
+        { "id": "p2", "leftText": "She used to live in a village,", "rightText": "but now she works in Yangon." },
+        { "id": "p3", "leftText": "We didn't use to cook at home,", "rightText": "but now we make dinner every night." },
+        { "id": "p4", "leftText": "There used to be a small market,", "rightText": "but now there is a shopping mall." }
+      ],
+      "feedbackEn": "Great job pairing every 'then vs. now' contrast!",
+      "feedbackMm": "အတိတ်နဲ့ ပစ္စုပ္ပန် နှိုင်းယှဉ်ချက်အားလုံးကို မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Asking About Old Hobbies",
+      "titleMm": "အပြောစွမ်းရည် စစ်ဆေးချက် (၃)",
+      "promptEn": "Put the words in order to ask where someone used to live.",
+      "promptMm": "အရင်က ဘယ်မှာနေခဲ့ဖူးသလဲ မေးတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေ စီပါ။",
+      "meaningMm": "မင်း အရင်က ဘယ်မှာနေခဲ့ဖူးလဲ။",
+      "scrambledWords": ["live?", "did", "Where", "to", "you", "use"],
+      "correctOrder": ["Where", "did", "you", "use", "to", "live?"],
+      "feedbackEn": "Spot on! Wh-word + did + subject + use to + V1?",
+      "feedbackMm": "မှန်ပါတယ်။ 'Where did you use to live?' — Wh-မေးခွန်းမှာလည်း 'did' ပါလို့ 'use' မှာ -d မပါပါဘူး။"
+    },
+    {
+      "id": "a2-u12-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "အပြောစွမ်းရည် အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I used to..., but I don't anymore.",
+          "mm": "အရင်က ... လုပ်လေ့ရှိပေမဲ့ အခုတော့ မလုပ်တော့ဘူး။"
+        },
+        {
+          "en": "I didn't use to..., but now I love it!",
+          "mm": "အရင်က ... မလုပ်ခဲ့ဖူးဘူး၊ ဒါပေမဲ့ အခုတော့ အရမ်းကြိုက်နေပြီ။"
+        },
+        {
+          "en": "Where did you use to live? / What did you use to do?",
+          "mm": "အရင်က ဘယ်မှာနေခဲ့ဖူးလဲ / ဘာလုပ်လေ့ရှိခဲ့လဲ။"
+        }
+      ],
+      "closingNoteEn": "Next, read a short blog post about how Mandalay has changed over the past 15 years.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လွန်ခဲ့တဲ့ ၁၅ နှစ်အတွင်း မန္တလေးမြို့ ဘယ်လိုပြောင်းလဲသွားသလဲဆိုတဲ့ ဘလော့ဂ်ဆောင်းပါးလေးကို ဖတ်ကြပါမယ်။"
+    }
+  ]
+}

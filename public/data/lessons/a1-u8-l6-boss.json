@@ -1,0 +1,156 @@
+{
+  "lessonId": "a1-u8-l6",
+  "unitId": "a1-u8",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Home & Rooms: Unit Boss Quiz",
+  "titleMm": "အိမ်နှင့် အခန်းများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u9-l1",
+  "slides": [
+    {
+      "id": "a1-u8-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Room Vocabulary",
+      "titleMm": "စစ်ဆေးချက် (၁) — အခန်းဝေါဟာရ",
+      "promptEn": "Where do people usually cook food?",
+      "promptMm": "လူတွေ များသောအားဖြင့် ဘယ်အခန်းမှာ ထမင်းဟင်းချက်ကြသလဲ?",
+      "options": [
+        { "id": "a", "textEn": "In the bedroom", "textMm": "အိပ်ခန်းထဲမှာ" },
+        { "id": "b", "textEn": "In the kitchen", "textMm": "မီးဖိုချောင်ထဲမှာ" },
+        { "id": "c", "textEn": "In the bathroom", "textMm": "ရေချိုးခန်းထဲမှာ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! We cook food in the kitchen.",
+      "feedbackMm": "မှန်ပါတယ်! ထမင်းဟင်းကို မီးဖိုချောင် (kitchen) ထဲမှာ ချက်ကြပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Grammar Check",
+      "titleMm": "စစ်ဆေးချက် (၂) — သဒ္ဒါ",
+      "mode": "wordbank",
+      "promptEn": "Choose 'is' or 'are' to complete the sentence.",
+      "promptMm": "ဝါကျမှန်ကန်အောင် 'is' သို့မဟုတ် 'are' ကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["There ", " three windows in the living room."],
+      "correctAnswers": ["are"],
+      "wordBank": ["are", "is", "am"],
+      "hintMm": "'three windows' က ၃ ခု (အများ) ဖြစ်ပါတယ်။",
+      "feedbackEn": "Spot on! 'three windows' is plural, so we use 'There are'.",
+      "feedbackMm": "မှန်ပါတယ်! 'three windows' က အများနာမ်ဖြစ်လို့ 'There are' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Q3: Listening Check",
+      "titleMm": "စစ်ဆေးချက် (၃) — နားထောင်မှု",
+      "promptEn": "Listen to the audio. What is in the living room?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ ဧည့်ခန်းထဲမှာ ဘာရှိသလဲ?",
+      "audioText": "Our apartment is on the second floor. There is a blue sofa and a wooden table in the living room.",
+      "options": [
+        { "id": "a", "textEn": "A blue sofa and a wooden table", "textMm": "အပြာရောင်ဆိုဖာနဲ့ သစ်သားစားပွဲ" },
+        { "id": "b", "textEn": "A new fridge and a stove", "textMm": "ရေခဲသေတ္တာအသစ်နဲ့ မီးဖို" },
+        { "id": "c", "textEn": "Two beds and a desk", "textMm": "ခုတင်နှစ်လုံးနဲ့ စာကြည့်စားပွဲ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great ears! There is a blue sofa and a wooden table in the living room.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းတယ်! ဧည့်ခန်းထဲမှာ အပြာရောင်ဆိုဖာနဲ့ သစ်သားစားပွဲ ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: True or False",
+      "titleMm": "စစ်ဆေးချက် (၄) — မှန်/မှား",
+      "promptEn": "Listen carefully and decide if the statement is True or False.",
+      "promptMm": "သေချာနားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "The apartment has two bedrooms, one bathroom, and a small balcony next to the living room.",
+      "statementEn": "The apartment has two bathrooms.",
+      "statementMm": "တိုက်ခန်းမှာ ရေချိုးခန်းနှစ်ခန်း ရှိတယ်။",
+      "excerptEn": "The apartment has two bedrooms, one bathroom, and a small balcony next to the living room.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—there are two bedrooms, but only one bathroom.",
+      "feedbackMm": "မှန်ပါတယ်! အိပ်ခန်းက နှစ်ခန်းဖြစ်ပြီး ရေချိုးခန်းက တစ်ခန်းတည်း (one bathroom) ရှိတာပါ။"
+    },
+    {
+      "id": "a1-u8-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Q5: Word Order",
+      "titleMm": "စစ်ဆေးချက် (၅) — ဝါကျစီခြင်း",
+      "promptEn": "Put the words in the correct English order.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ အစီအစဉ်မှန်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မီးဖိုချောင်ထဲမှာ ရေခဲသေတ္တာအသစ်တစ်လုံး ရှိတယ်။",
+      "scrambledWords": ["in the kitchen.", "a new fridge", "There", "is"],
+      "correctOrder": ["There", "is", "a new fridge", "in the kitchen."],
+      "feedbackEn": "Perfect! 'There is' + 'a new fridge' + 'in the kitchen.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! 'There is' + 'a new fridge' + 'in the kitchen.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u8-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Q6: Vocabulary Match",
+      "titleMm": "စစ်ဆေးချက် (၆) — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "balcony", "rightText": "ဝရန်တာ", "audioText": "balcony" },
+        { "id": "p2", "leftText": "fridge", "rightText": "ရေခဲသေတ္တာ", "audioText": "fridge" },
+        { "id": "p3", "leftText": "desk", "rightText": "စာကြည့်စားပွဲ", "audioText": "desk" },
+        { "id": "p4", "leftText": "bright", "rightText": "အလင်းရောင်ကောင်းသော", "audioText": "bright" },
+        { "id": "p5", "leftText": "sofa", "rightText": "ဆိုဖာထိုင်ခုံ", "audioText": "sofa" }
+      ],
+      "feedbackEn": "Nice! You matched all 5 home words accurately.",
+      "feedbackMm": "တော်လိုက်တာ! အိမ်သုံးဝေါဟာရ ၅ လုံးစလုံးကို မှန်အောင်တွဲနိုင်ခဲ့တယ်။"
+    },
+    {
+      "id": "a1-u8-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Q7: Prepositions of Place",
+      "titleMm": "စစ်ဆေးချက် (၇) — နေရာပြဝိဘတ်",
+      "promptEn": "Choose the best phrase: 'The bathroom is ___ my bedroom.' (ဘေးမှာ)",
+      "promptMm": "မြန်မာလို 'ဘေးမှာ' ဆိုတဲ့ အဓိပ္ပာယ်ရအောင် မှန်တဲ့စကားလုံးကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "next to", "textMm": "ဘေးမှာ" },
+        { "id": "b", "textEn": "under", "textMm": "အောက်မှာ" },
+        { "id": "c", "textEn": "between", "textMm": "ကြားမှာ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'next to' means right beside something.",
+      "feedbackMm": "မှန်ပါတယ်! 'next to' က ဘေးချင်းကပ်လျက် 'ဘေးမှာ' လို့ အဓိပ္ပာယ်ရပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Q8: Asking Questions",
+      "titleMm": "စစ်ဆေးချက် (၈) — မေးခွန်းမေးခြင်း",
+      "mode": "wordbank",
+      "promptEn": "Complete the question asking about a balcony.",
+      "promptMm": "ဝရန်တာရှိလားလို့ မေးတဲ့မေးခွန်းဖြစ်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["", " there a balcony in your apartment?"],
+      "correctAnswers": ["Is"],
+      "wordBank": ["Is", "Are", "Do"],
+      "hintMm": "'a balcony' က တစ်ခုတည်းမို့လို့ 'Is' နဲ့ စမလား 'Are' နဲ့ စမလား?",
+      "feedbackEn": "Correct! Use 'Is there + a/an...' to ask about one thing.",
+      "feedbackMm": "မှန်ပါတယ်! တစ်ခုတည်းရှိမရှိ မေးတဲ့အခါ 'Is there + a/an...' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Q9: Mini Writing Challenge",
+      "titleMm": "စစ်ဆေးချက် (၉) — စာတိုရေးသားခြင်း",
+      "promptEn": "Write 1–2 sentences describing two things in your home or room using 'There is' or 'There are' and 'in'.",
+      "promptMm": "သင့်အိမ် သို့မဟုတ် အခန်းထဲမှာရှိတဲ့ ပစ္စည်းနှစ်ခုအကြောင်း 'There is/are' နဲ့ 'in' ကိုသုံးပြီး ဝါကျ ၁–၂ ကြောင်း ရေးပါ။",
+      "minWords": 8,
+      "placeholderEn": "There is a sofa in my living room. There are two chairs in the kitchen.",
+      "requiredKeywords": ["there", "in"],
+      "selfCheckItems": [
+        { "en": "I used 'There is' or 'There are' correctly.", "mm": "'There is' သို့မဟုတ် 'There are' ကို မှန်ကန်စွာ သုံးထားတယ်။" },
+        { "en": "I included 'in' to show the room.", "mm": "အခန်းကိုဖော်ပြဖို့ 'in' ကို ထည့်သုံးထားတယ်။" }
+      ],
+      "modelAnswerEn": "There is a sofa in my living room. There are two windows in my bedroom.",
+      "modelAnswerMm": "ကျွန်တော့်ဧည့်ခန်းထဲမှာ ဆိုဖာတစ်လုံး ရှိတယ်။ ကျွန်တော့်အိပ်ခန်းထဲမှာ ပြတင်းပေါက်နှစ်ခု ရှိတယ်။",
+      "feedbackEn": "Congratulations on finishing the Unit 8 Boss Quiz!",
+      "feedbackMm": "အခန်း (၈) Boss Quiz ပြီးဆုံးသွားတဲ့အတွက် ဂုဏ်ယူပါတယ်!"
+    }
+  ]
+}

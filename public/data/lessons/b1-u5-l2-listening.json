@@ -1,0 +1,217 @@
+{
+  "lessonId": "b1-u5-l2",
+  "unitId": "b1-u5",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "News, Processes & Passive Voice: Listening Practice",
+  "titleMm": "သတင်းများ၊ လုပ်ငန်းစဉ်များနှင့် Passive Voice — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u5-l3",
+  "slides": [
+    {
+      "id": "b1-u5-l2-s1",
+      "type": "intro",
+      "titleEn": "Evening Business & Community News",
+      "titleMm": "ညနေခင်း စီးပွားရေးနှင့် ဒေသတွင်းသတင်းအစီအစဉ်",
+      "scenarioEn": "Listen to a short podcast news segment hosted by Wai, with field reporter Ko Tun and business analyst May, covering a rural solar project and Shan coffee exports at normal speed (1.0x).",
+      "scenarioMm": "အစီအစဉ်တင်ဆက်သူ ဝေ၊ သတင်းထောက် ကိုထွန်းနဲ့ စီးပွားရေးသုံးသပ်သူ မေတို့ တင်ဆက်တဲ့ ဆိုလာစီမံကိန်းနဲ့ ရှမ်းကော်ဖီပို့ကုန်သတင်းကို ပုံမှန်နှုန်း (1.0x) နဲ့ နားထောင်ပါ။",
+      "goalEn": "Catch Passive Voice tenses in news reporting and distinguish final '-ed' sounds.",
+      "goalMm": "သတင်းတင်ဆက်မှုထဲက Passive Voice ကာလများနှင့် '-ed' အဆုံးသတ်အသံထွက်များကို ဖမ်းယူနားလည်မည်။"
+    },
+    {
+      "id": "b1-u5-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the News Headlines",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကသတင်းအချက်အလက်များကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for how many villages will be connected to solar power and where Shan coffee is exported.",
+      "contextHintMm": "ကျေးရွာဘယ်နှစ်ရွာ ဆိုလာမီးရရှိမလဲနဲ့ ရှမ်းကော်ဖီကို ဘယ်နိုင်ငံတွေဆီ တင်ပို့သလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Host Wai",
+          "gender": "female",
+          "en": "Good evening and welcome to Myanmar Daily Brief. Two major community stories were announced today. First, a clean-energy project in southern Shan State has been approved. Ko Tun, what can you tell us?",
+          "mm": "မင်္ဂလာညနေခင်းပါ Myanmar Daily Brief မှ ကြိုဆိုပါတယ်။ ဒီနေ့ အဓိကသတင်းကြီးနှစ်ပုဒ် ကြေညာခဲ့ပါတယ်။ ပထမဆုံးအနေနဲ့ ရှမ်းပြည်နယ်တောင်ပိုင်းက သန့်ရှင်းစွမ်းအင်စီမံကိန်းကို အတည်ပြုလိုက်ပါပြီ။ ကိုထွန်း ဘာတွေသိထားပါသလဲ။"
+        },
+        {
+          "speaker": "Ko Tun",
+          "gender": "male",
+          "en": "Thanks, Wai. Three solar micro-grids will be constructed over the next six months. Once completed, steady electricity will be delivered to more than twenty rural villages.",
+          "mm": "ကျေးဇူးပါ ဝေ။ လာမယ့်ခြောက်လအတွင်း ဆိုလာဓာတ်အားပေးစနစ်ငယ် သုံးခု တည်ဆောက်သွားပါမယ်။ ပြီးစီးသွားရင် ကျေးရွာပေါင်း ၂၀ ကျော်ကို တည်ငြိမ်တဲ့လျှပ်စစ်မီး ပေးပို့နိုင်မှာဖြစ်ပါတယ်။"
+        },
+        {
+          "speaker": "Host Wai",
+          "gender": "female",
+          "en": "That's great news for local schools and clinics. Our second story is about specialty coffee. May, how is Myanmar coffee performing overseas this year?",
+          "mm": "ဒေသခံကျောင်းတွေနဲ့ ဆေးခန်းတွေအတွက် သတင်းကောင်းပါပဲ။ ဒုတိယသတင်းက အထူးတန်းကော်ဖီအကြောင်းပါ။ မေရေ၊ ဒီနှစ် ပြည်ပဈေးကွက်မှာ မြန်မာ့ကော်ဖီ ဘယ်လိုအခြေအနေရှိပါသလဲ။"
+        },
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "Very strongly! Over forty tons of high-altitude coffee were exported to Japan and South Korea this season. The beans are harvested by hand and dried naturally in the sun before they are packaged.",
+          "mm": "အရမ်းအားကောင်းပါတယ်။ ဒီရာသီမှာ တောင်ပေါ်အမြင့်စိုက်ကော်ဖီ တန်ချိန် ၄၀ ကျော်ကို ဂျပန်နဲ့ တောင်ကိုရီးယားဆီ တင်ပို့နိုင်ခဲ့ပါတယ်။ ကော်ဖီစေ့တွေကို လက်နဲ့ခူးပြီး မထုပ်ပိုးခင် နေရောင်ခြည်နဲ့ သဘာဝအတိုင်း အခြောက်လှန်းကြတာပါ။"
+        },
+        {
+          "speaker": "Ko Tun",
+          "gender": "male",
+          "en": "And I heard a new roasting workshop was opened in Kalaw last month so farmers can test quality locally.",
+          "mm": "ပြီးတော့ တောင်သူတွေ ကိုယ်တိုင်အရည်အသွေးစမ်းသပ်နိုင်အောင် မနှစ်ကလ ကလောမှာ ကော်ဖီလှော်စက်ရုံငယ်အသစ်တစ်ခု ဖွင့်လှစ်ခဲ့တယ်လို့ ကြားပါတယ်။"
+        },
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "Exactly! When more value is added locally, farmers earn a much fairer income.",
+          "mm": "အတိအကျပါပဲ။ ပြည်တွင်းမှာတင် တန်ဖိုးမြှင့်ထုတ်လုပ်နိုင်လေ တောင်သူတွေ ပိုမျှတတဲ့ဝင်ငွေ ရရှိလေဖြစ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot the Four Passive Tenses",
+      "titleMm": "ဒုတိယအကြိမ် — Passive Voice ကာလ (၄) မျိုးကို သတိထားနားထောင်ပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Spot 'were announced' (Past), 'has been approved' (Perfect), 'will be constructed' (Future), and 'are harvested' (Present).",
+      "contextHintMm": "'were announced', 'has been approved', 'will be constructed', 'are harvested' တို့ရဲ့ ကာလကွာခြားချက်ကို မှတ်သားပါ။",
+      "transcript": [
+        {
+          "speaker": "Host Wai",
+          "gender": "female",
+          "en": "Good evening and welcome to Myanmar Daily Brief. Two major community stories were announced today. First, a clean-energy project in southern Shan State has been approved. Ko Tun, what can you tell us?",
+          "mm": "မင်္ဂလာညနေခင်းပါ Myanmar Daily Brief မှ ကြိုဆိုပါတယ်။ ဒီနေ့ အဓိကသတင်းကြီးနှစ်ပုဒ် ကြေညာခဲ့ပါတယ်။ ပထမဆုံးအနေနဲ့ ရှမ်းပြည်နယ်တောင်ပိုင်းက သန့်ရှင်းစွမ်းအင်စီမံကိန်းကို အတည်ပြုလိုက်ပါပြီ။ ကိုထွန်း ဘာတွေသိထားပါသလဲ။"
+        },
+        {
+          "speaker": "Ko Tun",
+          "gender": "male",
+          "en": "Thanks, Wai. Three solar micro-grids will be constructed over the next six months. Once completed, steady electricity will be delivered to more than twenty rural villages.",
+          "mm": "ကျေးဇူးပါ ဝေ။ လာမယ့်ခြောက်လအတွင်း ဆိုလာဓာတ်အားပေးစနစ်ငယ် သုံးခု တည်ဆောက်သွားပါမယ်။ ပြီးစီးသွားရင် ကျေးရွာပေါင်း ၂၀ ကျော်ကို တည်ငြိမ်တဲ့လျှပ်စစ်မီး ပေးပို့နိုင်မှာဖြစ်ပါတယ်။"
+        },
+        {
+          "speaker": "Host Wai",
+          "gender": "female",
+          "en": "That's great news for local schools and clinics. Our second story is about specialty coffee. May, how is Myanmar coffee performing overseas this year?",
+          "mm": "ဒေသခံကျောင်းတွေနဲ့ ဆေးခန်းတွေအတွက် သတင်းကောင်းပါပဲ။ ဒုတိယသတင်းက အထူးတန်းကော်ဖီအကြောင်းပါ။ မေရေ၊ ဒီနှစ် ပြည်ပဈေးကွက်မှာ မြန်မာ့ကော်ဖီ ဘယ်လိုအခြေအနေရှိပါသလဲ။"
+        },
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "Very strongly! Over forty tons of high-altitude coffee were exported to Japan and South Korea this season. The beans are harvested by hand and dried naturally in the sun before they are packaged.",
+          "mm": "အရမ်းအားကောင်းပါတယ်။ ဒီရာသီမှာ တောင်ပေါ်အမြင့်စိုက်ကော်ဖီ တန်ချိန် ၄၀ ကျော်ကို ဂျပန်နဲ့ တောင်ကိုရီးယားဆီ တင်ပို့နိုင်ခဲ့ပါတယ်။ ကော်ဖီစေ့တွေကို လက်နဲ့ခူးပြီး မထုပ်ပိုးခင် နေရောင်ခြည်နဲ့ သဘာဝအတိုင်း အခြောက်လှန်းကြတာပါ။"
+        },
+        {
+          "speaker": "Ko Tun",
+          "gender": "male",
+          "en": "And I heard a new roasting workshop was opened in Kalaw last month so farmers can test quality locally.",
+          "mm": "ပြီးတော့ တောင်သူတွေ ကိုယ်တိုင်အရည်အသွေးစမ်းသပ်နိုင်အောင် ပြီးခဲ့တဲ့လက ကလောမှာ ကော်ဖီလှော်စက်ရုံငယ်အသစ်တစ်ခု ဖွင့်လှစ်ခဲ့တယ်လို့ ကြားပါတယ်။"
+        },
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "Exactly! When more value is added locally, farmers earn a much fairer income.",
+          "mm": "အတိအကျပါပဲ။ ပြည်တွင်းမှာတင် တန်ဖိုးမြှင့်ထုတ်လုပ်နိုင်လေ တောင်သူတွေ ပိုမျှတတဲ့ဝင်ငွေ ရရှိလေဖြစ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Three '-ed' Endings on Passive Participles",
+      "titleMm": "Passive V3 များ၏ '-ed' အဆုံးသတ်အသံ (၃) မျိုး",
+      "focusSound": "-ed -> /t/ (launched), /d/ (approved), /ɪd/ (exported, constructed)",
+      "tipEn": "Only add an extra syllable (/ɪd/) when the base verb ends in /t/ or /d/ (ex-POR-ted, con-STRUC-ted, HAR-ves-ted). For verbs like 'approved' or 'launched', keep it one smooth ending without adding '-id'!",
+      "tipMm": "ကြိယာအရင်းက /t/ သို့မဟုတ် /d/ နဲ့ဆုံးမှသာ '-ed' ကို 'တက်ဒ် / ဒက်ဒ်' (/ɪd/) လို့ နောက်ထပ်တစ်သံတိုးထွက်ပါ။ 'approved', 'announced' တို့မှာတော့ အသံမတိုးဘဲ တစ်ဆက်တည်း ပိတ်ထွက်ပါ။",
+      "examples": [
+        {
+          "text": "announced / packaged (/t/)",
+          "mmPhonetic": "အ-နောင့်စ်တ် / ပက်-ကစ်ဂျ်ဒ်",
+          "noteMm": "'an-nounced' ကို 'အ-နောင့်-ဆက်ဒ်' လို့ အသံမတိုးပါနဲ့။"
+        },
+        {
+          "text": "approved / delivered (/d/)",
+          "mmPhonetic": "အ-ပရုဗ်ဒ် / ဒီ-လစ်ဗားဒ်",
+          "noteMm": "နူးညံ့တဲ့ /d/ သံလေးနဲ့ပဲ ပိတ်ပါ။"
+        },
+        {
+          "text": "exported / constructed (/ɪd/)",
+          "mmPhonetic": "အစ်က်-စပေါ့-တက်ဒ် / ခန်-စထရပ်-တက်ဒ်",
+          "noteMm": "/t/ နဲ့ဆုံးလို့ '-တက်ဒ်' (/ɪd/) လို့ တစ်သံတိုးထွက်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u5-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "How long will it take to construct the three solar micro-grids?",
+      "promptMm": "ဆိုလာဓာတ်အားပေးစနစ်ငယ် (၃) ခု တည်ဆောက်ဖို့ ဘယ်လောက်ကြာမလဲ။",
+      "audioText": "Three solar micro-grids will be constructed over the next six months. Once completed, steady electricity will be delivered to more than twenty rural villages.",
+      "options": [
+        { "id": "a", "textEn": "Three months" },
+        { "id": "b", "textEn": "Six months" },
+        { "id": "c", "textEn": "Twelve months" },
+        { "id": "d", "textEn": "Twenty months" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! They will be constructed over the next six months to serve over 20 villages.",
+      "feedbackMm": "မှန်ပါတယ်။ လာမယ့် ခြောက်လအတွင်း တည်ဆောက်သွားမှာ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to May's report and decide if the statement is True or False.",
+      "promptMm": "မေရဲ့ သတင်းတင်ဆက်မှုကို နားထောင်ပြီး မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "audioText": "Over forty tons of high-altitude coffee were exported to Japan and South Korea this season. The beans are harvested by hand and dried naturally in the sun before they are packaged.",
+      "statementEn": "The coffee beans are harvested by large machines and dried in electric ovens.",
+      "statementMm": "ကော်ဖီစေ့တွေကို စက်ကြီးတွေနဲ့ခူးပြီး လျှပ်စစ်မီးဖိုတွေနဲ့ အခြောက်လှန်းကြသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The beans are harvested by hand and dried naturally in the sun.",
+      "feedbackMm": "မှားပါတယ်။ လက်နဲ့ခူးပြီး နေရောင်ခြည်နဲ့ သဘာဝအတိုင်း အခြောက်လှန်းကြတာပါ။"
+    },
+    {
+      "id": "b1-u5-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3 (Typed)",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Listen to Ko Tun and type the two missing words.",
+      "promptMm": "ကိုထွန်းပြောတာကို နားထောင်ပြီး လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "And I heard a new roasting workshop was opened in Kalaw last month so farmers can test quality locally.",
+      "mode": "type",
+      "sentenceParts": [
+        "A new roasting workshop ",
+        " ",
+        " in Kalaw last month."
+      ],
+      "correctAnswers": ["was", "opened"],
+      "hintMm": "Past Simple Passive ပုံစံ 'was + V3' (was opened) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp listening! 'was opened' is clean Past Simple Passive.",
+      "feedbackMm": "အကြားစွမ်းရည် အရမ်းကောင်းပါတယ်။ 'was opened' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "A clean-energy project has been approved.",
+          "mm": "သန့်ရှင်းစွမ်းအင်စီမံကိန်းကို အတည်ပြုပြီးဖြစ်ပါသည်။"
+        },
+        {
+          "en": "Three micro-grids will be constructed over six months.",
+          "mm": "ခြောက်လအတွင်း ဓာတ်အားပေးစနစ်သုံးခု တည်ဆောက်သွားပါမည်။"
+        },
+        {
+          "en": "The beans are harvested by hand and dried in the sun.",
+          "mm": "ကော်ဖီစေ့တွေကို လက်နဲ့ခူးပြီး နေလှန်းကြပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, practice explaining processes and giving polite work updates out loud!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လုပ်ငန်းစဉ်တွေနဲ့ ရုံးသုံး status update တွေကို အသံထွက်ပြောလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

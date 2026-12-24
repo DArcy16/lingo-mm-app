@@ -1,0 +1,161 @@
+{
+  "lessonId": "b1-u6-l3",
+  "unitId": "b1-u6",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Reporting Conversations & Updates: Speaking & Shadowing",
+  "titleMm": "စကားပြောများနှင့် အကြောင်းကြားချက်များကို ပြန်လည်ပြောပြခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u6-l4",
+  "slides": [
+    {
+      "id": "b1-u6-l3-s1",
+      "type": "intro",
+      "titleEn": "Relaying Updates Clearly & Confidently",
+      "titleMm": "အကြောင်းကြားချက်များကို ရှင်းလင်းတိကျစွာ တစ်ဆင့်ပြန်ပြောခြင်း",
+      "scenarioEn": "Practice natural B1 reported-speech rhythm (1.0x), smooth reporting verbs, and passing on client and HR updates without missing key details.",
+      "scenarioMm": "ပုံမှန်စကားပြောနှုန်း (1.0x) နဲ့ reporting verbs တွေကို ချောချောမွေ့မွေ့သုံးပြီး client နဲ့ HR အကြောင်းကြားချက်တွေကို တစ်ဆင့်ပြန်ပြောလေ့ကျင့်ပါမယ်။",
+      "goalEn": "Practice stress on reported updates, shadow 2 sentences, and complete 2 workplace roleplays.",
+      "goalMm": "တစ်ဆင့်ပြောဝါကျ အလေးပေးအသံထွက်၊ shadowing (၂) ခုနှင့် roleplay (၂) ခု လေ့ကျင့်မည်။"
+    },
+    {
+      "id": "b1-u6-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Reported Update Stress Model",
+      "titleMm": "တစ်ဆင့်ပြန်ပြောဝါကျ အလေးပေးပုံစံ",
+      "targetPhrase": "She TOLD me that the FLIGHT was de-LAYED.",
+      "syllables": [
+        { "text": "She", "stressed": false },
+        { "text": "TOLD", "stressed": true },
+        { "text": "me", "stressed": false },
+        { "text": "that", "stressed": false },
+        { "text": "the", "stressed": false },
+        { "text": "FLIGHT", "stressed": true },
+        { "text": "was", "stressed": false },
+        { "text": "de-", "stressed": false },
+        { "text": "LAYED.", "stressed": true }
+      ],
+      "mmPhonetic": "ရှီ တိုးလ်ဒ် မီ သက်တ် သဲ ဖလိုက်တ် ဝါ့စ် ဒီ-လေးဒ်။",
+      "meaningMm": "လေယာဉ်ချိန်နောက်ကျသွားတယ်လို့ သူမက ကျွန်တော့်ကို ပြောခဲ့တယ်။",
+      "usageTipMm": "'that the' နဲ့ 'was' ကို ခပ်ပေါ့ပေါ့ဆက်ထွက်ပြီး TOLD, FLIGHT, de-LAYED ကို အလေးပေးပါ။"
+    },
+    {
+      "id": "b1-u6-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Reporting a Promise",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — ကတိစကား ပြန်ပြောခြင်း",
+      "promptEn": "Shadow at natural speed (1.0x), keeping 'would arrive' smooth.",
+      "promptMm": "ပုံမှန်နှုန်း (1.0x) နဲ့ 'promised' နဲ့ 'would arrive' ကို ချောချောမွေ့မွေ့ လိုက်ပြောပါ။",
+      "targetText": "He promised that the delivery would arrive by Friday.",
+      "mmPhonetic": "ဟီ ပရောမစ်စ်တ် သက်တ် သဲ ဒီလစ်ဗာရီ ဝုဒ် အရိုက်ဗ် ဘိုင် ဖရိုင်းဒေး။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u6-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Reporting a Request",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — တောင်းဆိုချက် ပြန်ပြောခြင်း",
+      "promptEn": "Stress 'MAN-a-ger', 'DOU-ble-check', and 'FIG-ures'.",
+      "promptMm": "'manager', 'double-check', 'figures' တို့ကို အလေးပေးပြီး လိုက်ပြောပါ။",
+      "targetText": "The manager asked us to double-check the final figures.",
+      "mmPhonetic": "သဲ မန်နေဂျာ အက်စ်ခ်တ် အပ်စ် တူ ဒါဘယ်လ်-ချက်ခ် သဲ ဖိုင်နယ်လ် ဖစ်ဂါစ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u6-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Relaying a Client Call",
+      "titleMm": "လက်တွေ့စကားပြော (၁) — Client ဖုန်းခေါ်ဆိုမှုကို ပြန်တင်ပြခြင်း",
+      "partnerName": "Bo Bo",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "I missed the client call this morning. What did they say about the launch date?",
+      "partnerLineMm": "ဒီမနက် client ဖုန်းခေါ်ဆိုမှုကို ငါလွတ်သွားတယ်။ Launch date နဲ့ပတ်သက်ပြီး သူတို့ ဘာပြောသွားလဲ။",
+      "userPromptEn": "They told me that they needed one extra week, and they asked us to send the updated contract by Friday.",
+      "userPromptMm": "နောက်ထပ်တစ်ပတ်အချိန်ပိုလိုတယ်လို့ သူတို့ပြောပြီး သောကြာနေ့အမီ ပြင်ဆင်ပြီးစာချုပ်ပို့ပေးဖို့ တောင်းဆိုသွားတယ်။",
+      "expectedKeywords": ["told", "extra week", "asked", "Friday"]
+    },
+    {
+      "id": "b1-u6-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Passing On an IT Security Reminder",
+      "titleMm": "လက်တွေ့စကားပြော (၂) — IT လုံခြုံရေးသတိပေးချက် တစ်ဆင့်ပြောခြင်း",
+      "partnerName": "Hlaing",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Did IT announce anything important during the morning briefing?",
+      "partnerLineMm": "မနက်ပိုင်းအစည်းအဝေးမှာ IT ဌာနက အရေးကြီးတာ ဘာကြေညာသွားသေးလဲ။",
+      "userPromptEn": "Yes, they reminded us to update our passwords today and warned us not to click unknown links.",
+      "userPromptMm": "ဟုတ်တယ်၊ ဒီနေ့ password တွေပြောင်းဖို့ သတိပေးပြီး မသိတဲ့လင့်ခ်တွေ မနှိပ်ဖို့လည်း သတိပေးတားမြစ်သွားတယ်။",
+      "expectedKeywords": ["reminded", "passwords", "warned", "not to"]
+    },
+    {
+      "id": "b1-u6-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Reporting a Yes/No Question",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Direct question: \"Are you free tomorrow?\" How do you report this question accurately?",
+      "promptMm": "\"Are you free tomorrow?\" ဆိုတဲ့မေးခွန်းကို တစ်ဆင့်ပြန်ပြောရင် ဘယ်ဝါကျက မှန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "She asked me was I free the next day." },
+        { "id": "b", "textEn": "She asked me if I was free the next day." },
+        { "id": "c", "textEn": "She said me if I was free tomorrow." },
+        { "id": "d", "textEn": "She asked me that I was free." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Report Yes/No questions with 'asked + person + if/whether + S + V' (statement word order).",
+      "feedbackMm": "မှန်ပါတယ်။ Yes/No မေးခွန်းကို ပြန်ပြောရင် 'asked + လူ + if + S + V' ပုံစံနဲ့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Direct Speech to Reporting Verb",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၂) — တိုက်ရိုက်စကားနှင့် Reporting Verb တွဲပါ",
+      "promptEn": "Match each direct quote to the most accurate reporting verb.",
+      "promptMm": "တိုက်ရိုက်စကားတစ်ခုချင်းစီကို အသင့်တော်ဆုံး reporting verb နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "\"Don't touch that hot cable!\"", "rightText": "warned us not to..." },
+        { "id": "p2", "leftText": "\"Don't forget to lock the office.\"", "rightText": "reminded us to..." },
+        { "id": "p3", "leftText": "\"I'll definitely pay you back Monday.\"", "rightText": "promised to..." },
+        { "id": "p4", "leftText": "\"By the way, I'm moving to Bago.\"", "rightText": "mentioned that..." }
+      ],
+      "feedbackEn": "Awesome! Choosing the right reporting verb makes your storytelling much clearer than overusing 'said'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ Reporting verb မှန်ကန်စွာရွေးသုံးနိုင်ရင် စကားပြောပိုပြီးတိကျရှင်းလင်းပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Reporting a Question",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၃)",
+      "promptEn": "Arrange the words to report what the client asked.",
+      "promptMm": "Client ဘာမေးသွားသလဲ တစ်ဆင့်ပြန်ပြောတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "Client က ပြင်ဆင်ပြီးသားဈေးနှုန်း ဘယ်အချိန်အဆင်သင့်ဖြစ်မလဲ မေးသွားတယ်။",
+      "scrambledWords": ["when", "asked", "ready.", "The", "the", "would", "client", "quote", "be"],
+      "correctOrder": ["The", "client", "asked", "when", "the", "quote", "would", "be", "ready."],
+      "feedbackEn": "Clean reported question! Notice statement order ('the quote would be ready') and no question mark.",
+      "feedbackMm": "မှန်ပါတယ်။ Reported question မှာ S + V အစီအစဉ် ('the quote would be ready') နဲ့ period (.) ပဲ ထည့်ရပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "They told me that... / promised that...",
+          "mm": "...ဟု ပြောခဲ့သည် / ကတိပေးခဲ့သည်"
+        },
+        {
+          "en": "She asked me if I was free. / He asked when the quote would be ready.",
+          "mm": "မေးခွန်းများကို if/wh-word + S + V ဖြင့် ပြန်ပြောခြင်း"
+        },
+        {
+          "en": "They reminded us to... and warned us not to...",
+          "mm": "...လုပ်ဖို့ သတိပေးပြီး ...မလုပ်ဖို့ တားမြစ်ခဲ့သည်"
+        }
+      ],
+      "closingNoteEn": "Next, read a B1 call-summary email from a regional trade coordinator.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ဒေသတွင်းမိတ်ဖက်နဲ့ ဖုန်းပြောအပြီး ပေးပို့တဲ့ call summary အီးမေးလ်ကို ဖတ်ပါမယ်။"
+    }
+  ]
+}

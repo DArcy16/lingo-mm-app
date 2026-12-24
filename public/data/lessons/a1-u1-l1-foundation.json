@@ -1,0 +1,275 @@
+{
+  "lessonId": "a1-u1-l1",
+  "unitId": "a1-u1",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Greetings & Introductions: Foundation & Core Vocab",
+  "titleMm": "နှုတ်ဆက်ခြင်းနှင့် မိတ်ဆက်ခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u1-l2",
+  "slides": [
+    {
+      "id": "a1-u1-l1-s1",
+      "type": "intro",
+      "titleEn": "Meeting Someone New",
+      "titleMm": "လူသစ်တစ်ဦးနှင့် တွေ့ဆုံမိတ်ဆက်ခြင်း",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
+      "scenarioEn": "You meet a friendly new classmate at a coffee shop in Yangon.",
+      "scenarioMm": "ရန်ကုန်က ကော်ဖီဆိုင်တစ်ဆိုင်မှာ အတန်းဖော်အသစ်တစ်ယောက်နဲ့ စတွေ့ပါတယ်။",
+      "goalEn": "Greet politely, say your name, and tell someone where you are from.",
+      "goalMm": "ယဉ်ကျေးစွာ နှုတ်ဆက်နိုင်မည်၊ နာမည်ပြောနိုင်မည်၊ ဘယ်ကလာကြောင်း မိတ်ဆက်နိုင်မည်။",
+      "previewWords": [
+        {
+          "word": "Hello",
+          "mm": "မင်္ဂလာပါ",
+          "phonetic": "/həˈloʊ/"
+        },
+        {
+          "word": "Nice to meet you",
+          "mm": "တွေ့ရတာ ဝမ်းသာပါတယ်",
+          "phonetic": "/naɪs tu miːt juː/"
+        },
+        {
+          "word": "From",
+          "mm": "မှ / ကနေ",
+          "phonetic": "/frʌm/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Greeting Words",
+      "titleMm": "မရှိမဖြစ် နှုတ်ဆက်စကား ၆ ခု",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "Good morning",
+          "partOfSpeech": "phrase",
+          "phonetic": "/ɡʊd ˈmɔːr.nɪŋ/",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ",
+          "exampleEn": "Good morning! How are you today?",
+          "exampleMm": "မင်္ဂလာနံနက်ခင်းပါ။ ဒီနေ့ နေကောင်းလား။",
+          "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "v2",
+          "word": "My name is",
+          "partOfSpeech": "phrase",
+          "phonetic": "/maɪ neɪm ɪz/",
+          "mm": "ကျွန်တော့်/ကျွန်မ နာမည်က ... ပါ",
+          "exampleEn": "Hello, my name is Su Su.",
+          "exampleMm": "မင်္ဂလာပါ၊ ကျွန်မနာမည်က စုစုပါ။",
+          "imageUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "v3",
+          "word": "Nice to meet you",
+          "partOfSpeech": "phrase",
+          "phonetic": "/naɪs tu miːt juː/",
+          "mm": "တွေ့ရတာ ဝမ်းသာပါတယ်",
+          "exampleEn": "Nice to meet you, Ko Min!",
+          "exampleMm": "တွေ့ရတာ ဝမ်းသာပါတယ် ကိုမင်း။",
+          "imageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "v4",
+          "word": "I am from",
+          "partOfSpeech": "phrase",
+          "phonetic": "/aɪ æm frʌm/",
+          "mm": "ကျွန်တော်/ကျွန်မက ... ကလာပါတယ်",
+          "exampleEn": "I am from Mandalay.",
+          "exampleMm": "ကျွန်တော်က မန္တလေးကလာပါတယ်။",
+          "imageUrl": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "id": "v5",
+          "word": "How are you?",
+          "partOfSpeech": "question",
+          "phonetic": "/haʊ ɑːr juː/",
+          "mm": "နေကောင်းလား",
+          "exampleEn": "Hi Thura! How are you?",
+          "exampleMm": "ဟိုင်း သူရ။ နေကောင်းလား။"
+        },
+        {
+          "id": "v6",
+          "word": "See you later",
+          "partOfSpeech": "phrase",
+          "phonetic": "/siː juː ˈleɪ.tər/",
+          "mm": "နောက်မှ ပြန်တွေ့မယ်",
+          "exampleEn": "Thanks for the coffee. See you later!",
+          "exampleMm": "ကော်ဖီအတွက် ကျေးဇူးပါ။ နောက်မှ ပြန်တွေ့မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l1-s3",
+      "type": "foundation_grammar",
+      "ruleTitleEn": "Using 'am / is / are' (To Be)",
+      "ruleTitleMm": "am / is / are ကြိယာ အသုံးပြုပုံ",
+      "formula": "Subject + am / is / are + Name / Place",
+      "explanationEn": "In English, the verb (am, is, are) comes right after the subject—before the noun or place.",
+      "explanationMm": "အင်္ဂလိပ်စာမှာ am / is / are ကြိယာကို ကတ္တား (I, You, He, She) ရဲ့နောက်မှာ ချက်ချင်းထားရပါတယ်။ မြန်မာလို ဝါကျအဆုံးမှာ မထားပါဘူး။",
+      "examples": [
+        {
+          "en": "I am Kyaw Kyaw.",
+          "mm": "ကျွန်တော်က ကျော်ကျော်ပါ။",
+          "highlight": "am"
+        },
+        {
+          "en": "She is from Yangon.",
+          "mm": "သူမက ရန်ကုန်ကပါ။",
+          "highlight": "is"
+        },
+        {
+          "en": "You are very kind.",
+          "mm": "မင်းက အရမ်းကြင်နာတတ်တယ်။",
+          "highlight": "are"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l1-s4",
+      "type": "match_pairs",
+      "promptEn": "Match each English greeting with its Burmese meaning.",
+      "promptMm": "အင်္ဂလိပ်နှုတ်ဆက်စကားများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "feedbackEn": "Great matching! These are the four most common daily greetings.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဒါတွေက နေ့စဉ်အသုံးအများဆုံး နှုတ်ဆက်စကား ၄ ခုပါ။",
+      "srsSeed": {
+        "term": "Nice to meet you",
+        "meaningMm": "တွေ့ရတာ ဝမ်းသာပါတယ်",
+        "exampleEn": "Hello! Nice to meet you."
+      },
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "Good morning",
+          "rightText": "မင်္ဂလာနံနက်ခင်းပါ",
+          "audioText": "Good morning"
+        },
+        {
+          "id": "p2",
+          "leftText": "How are you?",
+          "rightText": "နေကောင်းလား",
+          "audioText": "How are you?"
+        },
+        {
+          "id": "p3",
+          "leftText": "Nice to meet you",
+          "rightText": "တွေ့ရတာ ဝမ်းသာပါတယ်",
+          "audioText": "Nice to meet you"
+        },
+        {
+          "id": "p4",
+          "leftText": "See you later",
+          "rightText": "နောက်မှ ပြန်တွေ့မယ်",
+          "audioText": "See you later"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l1-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the self-introduction with the right verb.",
+      "promptMm": "မှန်ကန်သော ကြိယာကို ရွေးချယ်ပြီး ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Hello! I ",
+        " from Mandalay."
+      ],
+      "correctAnswers": [
+        "am"
+      ],
+      "wordBank": [
+        "am",
+        "is",
+        "are"
+      ],
+      "hintMm": "I နဲ့တွဲရင် အမြဲတမ်း am သုံးရပါတယ်။",
+      "feedbackEn": "Always pair 'I' with 'am': I am from Mandalay.",
+      "feedbackMm": "I နဲ့တွဲတဲ့အခါ am ကိုသုံးရပါတယ် — I am from Mandalay။",
+      "srsSeed": {
+        "term": "I am from ...",
+        "meaningMm": "ကျွန်တော်/ကျွန်မက ... ကလာပါတယ်",
+        "exampleEn": "I am from Mandalay."
+      }
+    },
+    {
+      "id": "a1-u1-l1-s6",
+      "type": "word_order",
+      "promptEn": "Build the English sentence in SVO order.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ အစီအစဉ်အတိုင်း စီပါ။",
+      "meaningMm": "ကျွန်မနာမည်က ဧပရယ်ပါ။",
+      "scrambledWords": [
+        "April.",
+        "is",
+        "name",
+        "My"
+      ],
+      "correctOrder": [
+        "My",
+        "name",
+        "is",
+        "April."
+      ],
+      "feedbackEn": "Clean English order: My name + is + April.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ My name + is + April လို့ စီရပါတယ်။",
+      "srsSeed": {
+        "term": "My name is ...",
+        "meaningMm": "ကျွန်တော့်/ကျွန်မ နာမည်က ... ပါ",
+        "exampleEn": "My name is April."
+      }
+    },
+    {
+      "id": "a1-u1-l1-s7",
+      "type": "mcq",
+      "promptEn": "Someone says: 'Nice to meet you!' What is the most natural reply?",
+      "promptMm": "တစ်စုံတစ်ယောက်က 'Nice to meet you!' လို့ပြောရင် ဘယ်လိုပြန်ဖြေတာ အသဘာဝကျဆုံးလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Nice to meet you, too!",
+          "textMm": "ကျွန်တော်လည်း တွေ့ရတာ ဝမ်းသာပါတယ်"
+        },
+        {
+          "id": "b",
+          "textEn": "Good morning, too!",
+          "textMm": "မင်္ဂလာနံနက်ခင်းပါ"
+        },
+        {
+          "id": "c",
+          "textEn": "I am Mandalay.",
+          "textMm": "ကျွန်တော်က မန္တလေးပါ"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Adding 'too' at the end means 'me as well' — Nice to meet you, too!",
+      "feedbackMm": "အဆုံးမှာ too ထည့်လိုက်ရင် 'ကျွန်တော်လည်း ထပ်တူပါပဲ' လို့ အဓိပ္ပာယ်ရပါတယ်။",
+      "srsSeed": {
+        "term": "Nice to meet you, too",
+        "meaningMm": "ကျွန်တော်လည်း တွေ့ရတာ ဝမ်းသာပါတယ်",
+        "exampleEn": "Nice to meet you, too!"
+      }
+    },
+    {
+      "id": "a1-u1-l1-s8",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံ မှတ်စုအကျဉ်း",
+      "cheatSheet": [
+        {
+          "en": "Use 'I am', 'You are', 'He/She is' right after the subject.",
+          "mm": "ကတ္တားနောက်မှာ am / is / are ကို ချက်ချင်းတွဲသုံးပါ။"
+        },
+        {
+          "en": "Say 'I am from [City]' to share your hometown.",
+          "mm": "မိမိဇာတိမြို့ပြောရန် 'I am from ...' ကို သုံးပါ။"
+        },
+        {
+          "en": "Reply to 'Nice to meet you' with 'Nice to meet you, too!'",
+          "mm": "တွေ့ရတာဝမ်းသာပါတယ်လို့ပြောရင် 'Nice to meet you, too!' လို့ ပြန်ဖြေပါ။"
+        }
+      ]
+    }
+  ]
+}

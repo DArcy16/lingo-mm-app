@@ -1,0 +1,196 @@
+{
+  "lessonId": "c2-u10-l2",
+  "unitId": "c2-u10",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Bioethics, Public Health Governance & Global Equity: Listening Practice",
+  "titleMm": "ဇီဝကျင့်ဝတ်၊ ပြည်သူ့ကျန်းမာရေး အုပ်ချုပ်မှုနှင့် ကမ္ဘာလုံးဆိုင်ရာ တန်းတူညီမျှမှု — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u10-l3",
+  "slides": [
+    {
+      "id": "c2-u10-l2-s1",
+      "type": "intro",
+      "titleEn": "Global Vaccine Allocation Roundtable",
+      "titleMm": "ကမ္ဘာလုံးဆိုင်ရာ ကာကွယ်ဆေးခွဲဝေမှု ဆွေးနွေးပွဲ",
+      "scenarioEn": "Dr. Hnin Wutyi, Prof. Aung Ko, and Daw May Thu debate how to balance innovation incentives with equitable access during emergencies.",
+      "scenarioMm": "ဒေါက်တာနှင်းဝတ်ရည်၊ ပါမောက္ခအောင်ကိုနှင့် ဒေါ်မေသူတို့က အရေးပေါ်ကာလတွင် ဆန်းသစ်တီထွင်မှုမက်လုံးနှင့် တရားမျှတသော ဆေးဝါးရရှိမှုတို့ကို မည်သို့ ချိန်ညှိမည်ကို ဆွေးနွေးနေကြပါသည်။",
+      "goalEn": "Follow rapid 1.1x synthesis and catch concession, precaution, and inversion markers.",
+      "goalMm": "1.1x အမြန်နှုန်းဖြင့် ဆွေးနွေးချက်များကို လိုက်နားထောင်ပြီး အဓိက ချိတ်ဆက်စကားစုများကို ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u10-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Full Roundtable (1.1x)",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း (1.1x)",
+      "speechRate": 1.1,
+      "contextHintEn": "Track each speaker's trade-off between incentives and fairness.",
+      "contextHintMm": "ဆန်းသစ်တီထွင်မှု မက်လုံးနှင့် တရားမျှတမှုအကြား ပြောဆိုသူတစ်ဦးချင်းစီ၏ ရှုထောင့်ကို ခြေရာခံပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Hnin Wutyi",
+          "gender": "female",
+          "en": "Even granting that pharmaceutical firms need incentives to innovate, global health equity cannot survive pure highest-bidder allocation during a pandemic.",
+          "mm": "ဆေးဝါးကုမ္ပဏီများ ဆန်းသစ်တီထွင်ရန် မက်လုံးလိုအပ်သည်ကို လက်ခံသော်လည်း ကပ်ရောဂါကာလတွင် ဈေးအများဆုံးပေးနိုင်သူကိုသာ ရောင်းချသည့်စနစ်ဖြင့် ကမ္ဘာလုံးဆိုင်ရာ ကျန်းမာရေးတန်းတူညီမျှမှု မတည်တံ့နိုင်ပါဘူး။"
+        },
+        {
+          "speaker": "Prof. Aung Ko",
+          "gender": "male",
+          "en": "True, yet policy must protect intellectual-property confidence lest future labs hesitate to fund risky vaccine platforms.",
+          "mm": "မှန်ပါတယ်။ ဒါပေမဲ့ အနာဂတ်ဓာတ်ခွဲခန်းတွေ အန္တရာယ်များတဲ့ ကာကွယ်ဆေးနည်းပညာတွေမှာ ရင်းနှီးမြှုပ်နှံဖို့ တုံ့ဆိုင်းမသွားစေရန် မူပိုင်ခွင့်ယုံကြည်မှုကိုလည်း မူဝါဒက ကာကွယ်ပေးရပါမယ်။"
+        },
+        {
+          "speaker": "Daw May Thu",
+          "gender": "female",
+          "en": "That is why pooled procurement paired with transparent triage works best. Not only does it reward early R&D, but it also reserves doses for frontline health workers everywhere.",
+          "mm": "ဒါကြောင့် စုပေါင်းဝယ်ယူမှုနဲ့ ပွင့်လင်းမြင်သာတဲ့ ဦးစားပေးခွဲခြားမှုကို တွဲဖက်သုံးတာ အကောင်းဆုံးဖြစ်ပါတယ်။ ဒါက အစောပိုင်းသုတေသနတွေကို ဆုချပေးရုံသာမက နေရာတိုင်းက ရှေ့တန်းကျန်းမာရေးဝန်ထမ်းတွေအတွက်ပါ ကာကွယ်ဆေးတွေကို ချန်လှပ်ပေးနိုင်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u10-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Synthesis Solution",
+      "titleMm": "လမ်းညွှန် နားထောင်ခြင်း — ပေါင်းစပ်ဖြေရှင်းနည်း",
+      "speechRate": 1.1,
+      "contextHintEn": "Notice how Daw May Thu uses 'Not only does it...' to bridge both sides.",
+      "contextHintMm": "ဒေါ်မေသူက နှစ်ဖက်စလုံး၏ အချက်ကို ပေါင်းစပ်ရန် 'Not only does it...' ကို မည်သို့ သုံးသွားကြောင်း သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Hnin Wutyi",
+          "gender": "female",
+          "en": "Even granting that pharmaceutical firms need incentives to innovate, global health equity cannot survive pure highest-bidder allocation during a pandemic.",
+          "mm": "ဆေးဝါးကုမ္ပဏီများ ဆန်းသစ်တီထွင်ရန် မက်လုံးလိုအပ်သည်ကို လက်ခံသော်လည်း ကပ်ရောဂါကာလတွင် ဈေးအများဆုံးပေးနိုင်သူကိုသာ ရောင်းချသည့်စနစ်ဖြင့် ကမ္ဘာလုံးဆိုင်ရာ ကျန်းမာရေးတန်းတူညီမျှမှု မတည်တံ့နိုင်ပါဘူး။"
+        },
+        {
+          "speaker": "Prof. Aung Ko",
+          "gender": "male",
+          "en": "True, yet policy must protect intellectual-property confidence lest future labs hesitate to fund risky vaccine platforms.",
+          "mm": "မှန်ပါတယ်။ ဒါပေမဲ့ အနာဂတ်ဓာတ်ခွဲခန်းတွေ အန္တရာယ်များတဲ့ ကာကွယ်ဆေးနည်းပညာတွေမှာ ရင်းနှီးမြှုပ်နှံဖို့ တုံ့ဆိုင်းမသွားစေရန် မူပိုင်ခွင့်ယုံကြည်မှုကိုလည်း မူဝါဒက ကာကွယ်ပေးရပါမယ်။"
+        },
+        {
+          "speaker": "Daw May Thu",
+          "gender": "female",
+          "en": "That is why pooled procurement paired with transparent triage works best. Not only does it reward early R&D, but it also reserves doses for frontline health workers everywhere.",
+          "mm": "ဒါကြောင့် စုပေါင်းဝယ်ယူမှုနဲ့ ပွင့်လင်းမြင်သာတဲ့ ဦးစားပေးခွဲခြားမှုကို တွဲဖက်သုံးတာ အကောင်းဆုံးဖြစ်ပါတယ်။ ဒါက အစောပိုင်းသုတေသနတွေကို ဆုချပေးရုံသာမက နေရာတိုင်းက ရှေ့တန်းကျန်းမာရေးဝန်ထမ်းတွေအတွက်ပါ ကာကွယ်ဆေးတွေကို ချန်လှပ်ပေးနိုင်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u10-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Stress in Bioethics Terms",
+      "titleMm": "ဇီဝကျင့်ဝတ် ဝေါဟာရများ၏ အလေးထားသံ",
+      "focusSound": "Clean vowel & primary stress in autonomy, beneficence, and triage",
+      "tipEn": "Keep the silent or soft ending clean in 'triage' (TREE-ahzh) and avoid dropping the '-ce' tail in 'beneficence'.",
+      "tipMm": "'triage' ကို (ထရီး-အာ့ရှ်) ဟု နှစ်ဝဏ္ဏတည်းဖြင့် ညက်ညောစွာ ရွတ်ဆိုပြီး 'autonomy' နှင့် 'beneficence' တို့၏ အဓိကအလေးထားသံကို ပြတ်သားစွာ ထားပါ။",
+      "examples": [
+        {
+          "word": "autonomy",
+          "guide": "aw-TON-uh-mee",
+          "mmNote": "ဒုတိယဝဏ္ဏ 'TON' ကို အလေးထားရွတ်ပါ"
+        },
+        {
+          "word": "beneficence",
+          "guide": "buh-NEF-i-sence",
+          "mmNote": "'NEF' ကို အလေးထားပြီး အဆုံး 'sence' ကို မပျောက်စေပါနှင့်"
+        },
+        {
+          "word": "triage",
+          "guide": "TREE-ahzh",
+          "mmNote": "'TREE' ကို အလေးထားပြီး ညင်သာသော 'ahzh' ဖြင့် ပိတ်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "c2-u10-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Daw May Thu's Proposal",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — ဒေါ်မေသူ၏ အဆိုပြုချက်",
+      "promptEn": "What policy combination does Daw May Thu propose?",
+      "promptMm": "ဒေါ်မေသူက မည်သည့်မူဝါဒ ပေါင်းစပ်မှုကို အဆိုပြုသနည်း။",
+      "audioText": "That is why pooled procurement paired with transparent triage works best. Not only does it reward early R&D, but it also reserves doses for frontline health workers everywhere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pooled procurement paired with transparent triage"
+        },
+        {
+          "id": "b",
+          "text": "Eliminating all private medical laboratories"
+        },
+        {
+          "id": "c",
+          "text": "Highest-bidder auctions for scarce doses"
+        },
+        {
+          "id": "d",
+          "text": "Postponing research funding until pandemics end"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact. She pairs pooled procurement with transparent triage to reward R&D and protect frontline staff.",
+      "feedbackMm": "မှန်ပါတယ်။ စုပေါင်းဝယ်ယူမှုနှင့် ပွင့်လင်းမြင်သာသော ဦးစားပေးခွဲခြားမှုကို တွဲဖက်အဆိုပြုခြင်း ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u10-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Prof. Aung Ko's Concern",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — ပါမောက္ခအောင်ကို၏ စိုးရိမ်ချက်",
+      "promptEn": "Listen to Prof. Aung Ko and evaluate the statement.",
+      "promptMm": "ပါမောက္ခအောင်ကို၏ စကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မမှန် ဆုံးဖြတ်ပါ။",
+      "audioText": "True, yet policy must protect intellectual-property confidence lest future labs hesitate to fund risky vaccine platforms.",
+      "statementEn": "Prof. Aung Ko warns that undermining intellectual-property confidence could deter future investment in risky vaccine platforms.",
+      "statementMm": "မူပိုင်ခွင့်ယုံကြည်မှု ပျက်ပြားပါက အနာဂတ်တွင် အန္တရာယ်များသော ကာကွယ်ဆေးနည်းပညာ ရင်းနှီးမြှုပ်နှံမှုများ လျော့နည်းသွားနိုင်ကြောင်း ပါမောက္ခအောင်ကိုက သတိပေးသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True. That exact caution follows 'lest future labs hesitate to fund risky vaccine platforms.'",
+      "feedbackMm": "မှန်ပါတယ်။ 'lest' ဖြင့် ထိုစိုးရိမ်ချက်ကို တိကျစွာ ဖော်ပြထားပါသည်။"
+    },
+    {
+      "id": "c2-u10-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Catch the Concession & Risk",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — လက်ခံစကားစုနှင့် အန္တရာယ်သတိပေးချက်",
+      "promptEn": "Type the missing formal words from the dialogue.",
+      "promptMm": "ဆွေးနွေးပွဲထဲမှ လိုအပ်နေသော တရားဝင်စကားလုံးများကို ဖြည့်ပါ။",
+      "audioText": "Even granting that pharmaceutical firms need incentives to innovate, global health equity cannot survive pure highest-bidder allocation during a pandemic.",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " pharmaceutical firms need incentives to innovate, global health ",
+        " cannot survive pure highest-bidder allocation."
+      ],
+      "correctAnswers": [
+        "Even granting that",
+        "equity"
+      ],
+      "hintMm": "ပထမကွက်လပ်တွင် 'Even granting that' နှင့် ဒုတိယကွက်လပ်တွင် 'equity' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Clean catch at 1.1x speed.",
+      "feedbackMm": "1.1x အမြန်နှုန်းတွင် တိကျစွာ ဖမ်းယူနိုင်ခဲ့ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "highest-bidder allocation",
+          "mm": "ဈေးအများဆုံးပေးနိုင်သူကို ဦးစားပေးခွဲဝေမှု"
+        },
+        {
+          "en": "pooled procurement",
+          "mm": "စုပေါင်းဝယ်ယူမှုစနစ်"
+        },
+        {
+          "en": "intellectual-property confidence",
+          "mm": "မူပိုင်ခွင့်ဆိုင်ရာ ယုံကြည်စိတ်ချမှု"
+        }
+      ],
+      "closingNoteEn": "Next, rehearse high-stakes bioethics positions aloud through shadowing and roleplay.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် ဇီဝကျင့်ဝတ်ဆိုင်ရာ ရပ်တည်ချက်များကို အသံတုလေ့ကျင့်ခန်းနှင့် ဇာတ်ရုပ်သရုပ်ဆောင်မှုဖြင့် လေ့ကျင့်ရပါမည်။"
+    }
+  ]
+}

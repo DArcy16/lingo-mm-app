@@ -1,0 +1,268 @@
+{
+  "lessonId": "c1-u1-l6",
+  "unitId": "c1-u1",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "C1 Unit 1 Boss Challenge: Leadership & Negotiation",
+  "titleMm": "C1 Unit 1 စိန်ခေါ်မှုစာမေးပွဲ - ခေါင်းဆောင်မှုနှင့် ညှိနှိုင်းဆွေးနွေးခြင်း",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u2-l1",
+  "slides": [
+    {
+      "id": "c1-u1-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: 'Not until' Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၁ - 'Not until' ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "promptEn": "Which sentence applies C1 'Not until' inversion accurately?",
+      "promptMm": "'Not until' ရှေ့နောက်ပြောင်းသဒ္ဒါကို မှန်ကန်စွာသုံးထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Not until did both sides confirm reciprocity we could break the impasse.",
+          "textMm": "Not until did both sides confirm reciprocity we could break the impasse."
+        },
+        {
+          "id": "b",
+          "textEn": "Not until both sides confirmed reciprocity could we break the impasse.",
+          "textMm": "Not until both sides confirmed reciprocity could we break the impasse."
+        },
+        {
+          "id": "c",
+          "textEn": "Not until both sides confirmed reciprocity we could break the impasse.",
+          "textMm": "Not until both sides confirmed reciprocity we could break the impasse."
+        },
+        {
+          "id": "d",
+          "textEn": "Not until confirmed both sides reciprocity could we break the impasse.",
+          "textMm": "Not until confirmed both sides reciprocity could we break the impasse."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Keep normal word order inside the 'until' clause, and invert the main clause ('could we break').",
+      "feedbackMm": "မှန်ပါတယ်။ 'until' အပိုင်းတွင် ပုံမှန်အတိုင်းထားပြီး ပင်မဝါကျ ('could we break') ၌သာ ရှေ့နောက်ပြောင်းရသည်။"
+    },
+    {
+      "id": "c1-u1-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Tentative Trade-Off Syntax",
+      "titleMm": "စိန်ခေါ်မှု ၂ - စမ်းသပ်အပေးအယူ သဒ္ဒါ",
+      "promptEn": "Type the missing verb to open an inverted Type 2 conditional.",
+      "promptMm": "Inverted Type 2 Conditional ဝါကျအစအတွက် လိုအပ်သောကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " the vendor to stipulate free onboarding, the bank would accept the standard license fee."
+      ],
+      "correctAnswers": [
+        "Were"
+      ],
+      "hintMm": "'If the vendor were to stipulate...' ကို ရှေ့နောက်ပြောင်းပါ (W...)",
+      "feedbackEn": "Spot on! 'Were + Subject + to V1' works even with singular subjects ('Were the vendor to…').",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ကတ္တားအနည်းကိန်း ('the vendor') ဖြစ်သော်လည်း 'Were' ကိုသာ သုံးရသည်။"
+    },
+    {
+      "id": "c1-u1-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Emphatic Denial",
+      "titleMm": "စိန်ခေါ်မှု ၃ - ပြတ်သားသော ငြင်းဆိုချက်",
+      "promptEn": "Arrange the words to build a formal 'By no means' sentence.",
+      "promptMm": "တရားဝင် 'By no means' ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့သည် တစ်ဖက်သတ်အလျှော့ပေးချက်တစ်ခုကို လုံးဝလက်ခံမည်မဟုတ်ပါ။",
+      "scrambledWords": [
+        "accept",
+        "means",
+        "unilateral",
+        "By",
+        "we",
+        "a",
+        "no",
+        "will",
+        "concession."
+      ],
+      "correctOrder": [
+        "By",
+        "no",
+        "means",
+        "will",
+        "we",
+        "accept",
+        "a",
+        "unilateral",
+        "concession."
+      ],
+      "feedbackEn": "Flawless C1 inversion!",
+      "feedbackMm": "C1 ရှေ့နောက်ပြောင်းဝါကျ အလွန်တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Negotiation Strategy",
+      "titleMm": "စိန်ခေါ်မှု ၄ - ညှိနှိုင်းရေးဗျူဟာ",
+      "promptEn": "Decide if the following C1 negotiation principle is True or False.",
+      "promptMm": "အောက်ပါ C1 ညှိနှိုင်းရေးမူဝါဒ မှန်/မှား ရွေးပါ။",
+      "statementEn": "An asymmetric trade works by offering a concession that is low-cost to your side yet high-value to the other side.",
+      "statementMm": "Asymmetric trade ဆိုသည်မှာ မိမိဘက်အတွက် ကုန်ကျစရိတ်နည်းပြီး တစ်ဖက်အတွက် တန်ဖိုးကြီးသော အလျှော့ပေးချက်ကို လဲလှယ်ခြင်းဖြင့် အလုပ်ဖြစ်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Asymmetric trades expand value instead of eroding margins through simple price cuts.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Executive Lexis",
+      "titleMm": "စိန်ခေါ်မှု ၅ - အမှုဆောင်ဝေါဟာရများ",
+      "promptEn": "Match each C1 negotiation term with its Myanmar meaning.",
+      "promptMm": "C1 ညှိနှိုင်းရေးဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "impasse",
+          "rightMm": "ညှိနှိုင်းမရဘဲ ရပ်တန့်နေသောအခြေအနေ"
+        },
+        {
+          "id": "m2",
+          "leftEn": "reciprocity",
+          "rightMm": "အပြန်အလှန် အပေးအယူမျှတမှု"
+        },
+        {
+          "id": "m3",
+          "leftEn": "stipulate",
+          "rightMm": "စာချုပ်စည်းကမ်းအဖြစ် အတိအကျသတ်မှတ်သည်"
+        },
+        {
+          "id": "m4",
+          "leftEn": "arbitration",
+          "rightMm": "ကြားနေတတိယအဖွဲ့အစည်းဖြင့် အငြင်းပွားမှုဖြေရှင်းခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်စွာ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Boardroom Listening Check",
+      "titleMm": "စိန်ခေါ်မှု ၆ - ဘုတ်အဖွဲ့နားထောင်မှုစစ်ဆေးခြင်း",
+      "promptEn": "Listen to the executive's remark. What is her exact stance on the proposed merger?",
+      "promptMm": "အမှုဆောင်အရာရှိ၏ မှတ်ချက်ကို နားထောင်ပါ။ ပေါင်းစည်းရေးအဆိုပြုချက်အပေါ် သူမ၏တိကျသောရပ်တည်ချက်မှာ အဘယ်နည်း။",
+      "audioText": "Be that as it may, by no means are we ruling out a merger; we simply cannot proceed until independent arbitration resolves the licensing dispute.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "She has permanently canceled all merger discussions.",
+          "textMm": "ပေါင်းစည်းရေးဆွေးနွေးမှုအားလုံးကို အပြီးဖျက်သိမ်းလိုက်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "She remains open to the merger, contingent on arbitration resolving the licensing dispute first.",
+          "textMm": "ပေါင်းစည်းရေးအတွက် လမ်းဖွင့်ထားဆဲဖြစ်သော်လည်း လိုင်စင်အငြင်းပွားမှုကို ကြားနေဖြေရှင်းမှုဖြင့် အရင်ရှင်းလင်းရန် လိုအပ်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "She wants to sign the merger immediately without arbitration.",
+          "textMm": "ကြားနေဖြေရှင်းမှုမပါဘဲ ပေါင်းစည်းရေးကို ချက်ချင်းလက်မှတ်ထိုးလိုသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "She believes the licensing dispute is irrelevant.",
+          "textMm": "လိုင်စင်အငြင်းပွားမှုသည် မသက်ဆိုင်ဟု ယူဆသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! 'By no means are we ruling out a merger' keeps the door open while setting arbitration as the strict precondition.",
+      "feedbackMm": "မှန်ပါတယ်။ ပေါင်းစည်းရေးကို ပယ်ချခြင်းမဟုတ်ဘဲ လိုင်စင်အငြင်းပွားမှု ကြားနေဖြေရှင်းပြီးမှ ရှေ့ဆက်နိုင်မည်ဟု ပြောထားသည်။"
+    },
+    {
+      "id": "c1-u1-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Core Negotiation Term",
+      "titleMm": "စိန်ခေါ်မှု ၇ - အဓိကညှိနှိုင်းရေးဝေါဟာရ",
+      "promptEn": "Type the noun meaning 'strategic power or advantage in a negotiation'.",
+      "promptMm": "'ညှိနှိုင်းပွဲအတွင်း ဗျူဟာမြောက်အားသာချက်' ဟု အဓိပ္ပာယ်ရသော နာမ်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Offering unprompted discounts early signals weak ",
+        "."
+      ],
+      "correctAnswers": [
+        "leverage"
+      ],
+      "hintMm": "ညှိနှိုင်းရေးအားသာချက် (l... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! Protecting 'leverage' is central to C1 negotiation fluency.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Executive Register Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အမှုဆောင်အဆင့် အသုံးအနှုန်း",
+      "promptEn": "Which sentence best expresses a C1 diplomatic concession-and-pivot?",
+      "promptMm": "C1 အဆင့် သံတမန်ရေးရာ စကားခံအကွေ့အပြောင်းကို အကောင်းဆုံးဖော်ပြထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Be that as it may, a three-year price freeze remains commercially untenable for our operations.",
+          "textMm": "Be that as it may, a three-year price freeze remains commercially untenable for our operations."
+        },
+        {
+          "id": "b",
+          "textEn": "Whatever you say, we are totally not doing a three-year price freeze.",
+          "textMm": "Whatever you say, we are totally not doing a three-year price freeze."
+        },
+        {
+          "id": "c",
+          "textEn": "Be that as it might be, we hate the three-year price freeze.",
+          "textMm": "Be that as it might be, we hate the three-year price freeze."
+        },
+        {
+          "id": "d",
+          "textEn": "Even though it may, three-year price freeze is untenable.",
+          "textMm": "Even though it may, three-year price freeze is untenable."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Polished and precise! 'Be that as it may' + 'remains commercially untenable' is peak C1 boardroom register.",
+      "feedbackMm": "အလွန်တိကျပြီး ဘုတ်အဖွဲ့အဆင့် အသုံးအနှုန်းဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Breaking the Deadlock",
+      "titleMm": "စိန်ခေါ်မှု ၉ - တင်းမာမှုကို ဖြေရှင်းခြင်း",
+      "promptEn": "Order the words to complete this C1 closing statement.",
+      "promptMm": "C1 နိဂုံးချုပ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "နှစ်ဖက်စလုံး ရိုးသားသောယုံကြည်စိတ်ဖြင့် ညှိနှိုင်းမပြီးမချင်း မည်သည့်စာချုပ်မျှ ရေရှည်တည်တံ့နိုင်မည်မဟုတ်ပါ။",
+      "scrambledWords": [
+        "in",
+        "until",
+        "parties",
+        "viable.",
+        "negotiate",
+        "Not",
+        "faith",
+        "both",
+        "good",
+        "is",
+        "any",
+        "deal"
+      ],
+      "correctOrder": [
+        "Not",
+        "until",
+        "both",
+        "parties",
+        "negotiate",
+        "in",
+        "good",
+        "faith",
+        "is",
+        "any",
+        "deal",
+        "viable."
+      ],
+      "feedbackEn": "Masterful C1 finish! You've conquered C1 Unit 1 and unlocked C1 Unit 2.",
+      "feedbackMm": "အလွန်ထက်မြက်သော C1 အဆုံးသတ်ပါ! C1 Unit 1 ကို အောင်မြင်စွာ ပြီးမြောက်သွားပါပြီ!"
+    }
+  ]
+}

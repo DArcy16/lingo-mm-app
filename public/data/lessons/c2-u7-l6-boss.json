@@ -1,0 +1,250 @@
+{
+  "lessonId": "c2-u7-l6",
+  "unitId": "c2-u7",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Scientific Synthesis, Peer Review & Frontier Research: Unit Boss Quiz",
+  "titleMm": "သိပ္ပံနည်းကျ ပေါင်းစပ်သုံးသပ်မှု၊ သုတေသနစိစစ်ချက်နှင့် ရှေ့ပြေးသုတေသန — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u8-l1",
+  "slides": [
+    {
+      "id": "c2-u7-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Research Methodology Term",
+      "titleMm": "စိန်ခေါ်မှု ၁ — သုတေသနနည်းစနစ် ဝေါဟာရ",
+      "promptEn": "Which term refers to a hidden variable that distorts the apparent causal link between two other factors?",
+      "promptMm": "အခြားအချက်နှစ်ခုကြားက အကြောင်းအကျိုးဆက်စပ်မှုကို ရှုပ်ထွေးလွဲချော်စေသော ကြားခံအချက်ကို မည်သို့ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "confounding variable",
+          "textMm": "ရောထွေးအချက် (confounding variable)"
+        },
+        {
+          "id": "b",
+          "textEn": "pre-registration",
+          "textMm": "ကြိုတင်မှတ်ပုံတင်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "null finding",
+          "textMm": "ရလဒ်မထွက်သောလေ့လာမှု"
+        },
+        {
+          "id": "d",
+          "textEn": "consensus",
+          "textMm": "သဘောတူညီချက်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "A confounding variable influences both predictor and outcome, masking true causality.",
+      "feedbackMm": "Confounding variable သည် အကြောင်းနှင့်အကျိုးနှစ်ခုလုံးအပေါ် သက်ရောက်မှုရှိပြီး ဆက်စပ်မှုကို လွဲချော်စေသည်။"
+    },
+    {
+      "id": "c2-u7-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Scholarly Concession",
+      "titleMm": "စိန်ခေါ်မှု ၂ — 'Notwithstanding' ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact words to complete this peer-review statement.",
+      "promptMm": "သုတေသနစိစစ်ချက်ဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " the limitations of its small ",
+        ", open code improves ",
+        "."
+      ],
+      "correctAnswers": [
+        "Notwithstanding",
+        "cohort",
+        "reproducibility"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Notwithstanding / လေ့လာခံအုပ်စု / ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှု",
+      "feedbackEn": "Exact—balanced academic concession and precise vocabulary.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — သဒ္ဒါနှင့် သိပ္ပံဝေါဟာရ ၃ မျိုးလုံး ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u7-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Open Inquiry Syntax",
+      "titleMm": "စိန်ခေါ်မှု ၃ — 'It remains to be seen' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Order the segments to construct an accurate scholarly conclusion.",
+      "promptMm": "တိကျသော သုတေသနနိဂုံးချုပ်ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ရန်ပုံငွေအဖွဲ့များက ပြန်လည်စမ်းသပ်အတည်ပြုမှုကို အသစ်တီထွင်မှုနည်းတူ ဆုလာဘ်ပေးမည်၊ မပေးမည်ကို စောင့်ကြည့်ရဦးမည်။",
+      "scrambledWords": [
+        "as generously as novelty.",
+        "It remains to be seen whether",
+        "will reward replication",
+        "funding agencies"
+      ],
+      "correctOrder": [
+        "It remains to be seen whether",
+        "funding agencies",
+        "will reward replication",
+        "as generously as novelty."
+      ],
+      "feedbackEn": "Clean C2 scholarly phrasing.",
+      "feedbackMm": "တိကျပြတ်သားသော C2 သုတေသနဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Publication Bias & Null Findings",
+      "titleMm": "စိန်ခေါ်မှု ၄ — Publication Bias နှင့် Null Findings",
+      "promptEn": "Evaluate this statement based on the unit's meta-science principles.",
+      "promptMm": "ဤအခန်း၏ သိပ္ပံနည်းစနစ်သဘောတရားများအရ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "statementEn": "Shelving null findings while preferentially publishing dramatic positive results drives publication bias.",
+      "statementMm": "ရလဒ်မထွက်သောလေ့လာမှုများကို ချန်လှပ်ထားပြီး ထူးခြားသောအပြုသဘောရလဒ်များကိုသာ ဦးစားပေးထုတ်ဝေခြင်းသည် publication bias ကို ဖြစ်ပေါ်စေသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True—shelving null findings skews the visible literature toward false positives.",
+      "feedbackMm": "မှန်ပါသည်။ Null findings များကို ဖုံးကွယ်ချန်လှပ်ထားခြင်းက သုတေသနစာပေကို လွဲချော်စေသည်။"
+    },
+    {
+      "id": "c2-u7-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Scientific Glossary Check",
+      "titleMm": "စိန်ခေါ်မှု ၅ — သိပ္ပံဝေါဟာရ တွဲစပ်ခြင်း",
+      "promptEn": "Match each C2 research term to its accurate Myanmar meaning.",
+      "promptMm": "C2 သုတေသနဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာအနက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "pre-registration",
+          "rightMm": "ရလဒ်မကြည့်မီ နည်းလမ်းနှင့် အဆိုပြုချက်ကို ကြိုတင်မှတ်ပုံတင်ခြင်း"
+        },
+        {
+          "id": "m2",
+          "leftEn": "longitudinal",
+          "rightMm": "တူညီသောအုပ်စုကို နှစ်ရှည်ကြာ စောင့်ကြည့်လေ့လာသော"
+        },
+        {
+          "id": "m3",
+          "leftEn": "anomaly",
+          "rightMm": "ပုံမှန်ပုံစံမှ ကွဲထွက်နေသော ထူးခြားချက်"
+        },
+        {
+          "id": "m4",
+          "leftEn": "granular",
+          "rightMm": "အသေးစိတ်အဆင့်အထိ ခွဲခြမ်းတိကျသော"
+        }
+      ],
+      "feedbackEn": "All four terms accurately mapped.",
+      "feedbackMm": "ဝေါဟာရ ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u7-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Audio Synthesis Inference",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသံဖိုင်မှ သုတေသနသုံးသပ်ချက် ဖော်ထုတ်ခြင်း",
+      "promptEn": "Listen to the researcher's statement and identify what safeguard is described.",
+      "promptMm": "သုတေသီ၏ ပြောကြားချက်ကို နားထောင်ပြီး မည်သည့်အကာအကွယ်စနစ်ကို ဖော်ပြနေကြောင်း ရွေးချယ်ပါ။",
+      "audioText": "Before inspecting a single outcome metric, the team locked its primary hypothesis and statistical code in a public timestamped registry.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Pre-registration",
+          "textMm": "ကြိုတင်မှတ်ပုံတင်ခြင်း (Pre-registration)"
+        },
+        {
+          "id": "b",
+          "textEn": "Publication bias",
+          "textMm": "ထုတ်ဝေမှုဘက်လိုက်မှု"
+        },
+        {
+          "id": "c",
+          "textEn": "Confounding distortion",
+          "textMm": "ရောထွေးအချက်လွဲချော်မှု"
+        },
+        {
+          "id": "d",
+          "textEn": "Post-hoc storytelling",
+          "textMm": "ရလဒ်ကြည့်ပြီးမှ အကြောင်းရှာခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—locking hypotheses before examining data defines pre-registration.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ရလဒ်မကြည့်မီ အဆိုပြုချက်ကို အတည်ပြုမှတ်ပုံတင်ခြင်းသည် pre-registration ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Evidence Alignment Production",
+      "titleMm": "စိန်ခေါ်မှု ၇ — အထောက်အထားချိတ်ဆက်မှု ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact words to complete the scientific synthesis.",
+      "promptMm": "သိပ္ပံပေါင်းစပ်သုံးသပ်ချက် ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " with earlier ",
+        " studies, the ",
+        " indicates modest yet durable gains."
+      ],
+      "correctAnswers": [
+        "Consistent",
+        "longitudinal",
+        "meta-analysis"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Consistent / နှစ်ရှည်လေ့လာသော / စုစည်းခွဲခြမ်းစိတ်ဖြာမှု",
+      "feedbackEn": "Flawless C2 scholarly precision.",
+      "feedbackMm": "အပြစ်အနာအဆာမရှိသော C2 သုတေသနအရေးအသားဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အသံဖိထွက်မှု စစ်ဆေးခြင်း",
+      "promptEn": "Which stress pattern is accurate for these C2 scientific terms?",
+      "promptMm": "ဤ C2 သိပ္ပံဝေါဟာရများအတွက် မှန်ကန်သော အသံဖိထွက်ပုံစံမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "'re-pro-du-ci-BIL-i-ty' (stress on '-BIL-'), 'a-NOM-a-ly' (2nd syllable), and 'GRAN-u-lar' (1st syllable).",
+          "textMm": "'re-pro-du-ci-BIL-i-ty' ('BIL' ဖိထွက်)၊ 'a-NOM-a-ly' ('NOM' ဖိထွက်) နှင့် 'GRAN-u-lar' ('GRAN' ဖိထွက်)။"
+        },
+        {
+          "id": "b",
+          "textEn": "'RE-pro-du-ci-bi-li-ty' and 'a-no-MA-ly'.",
+          "textMm": "ပထမအသံနှင့် တတိယအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "'gran-u-LAR' with stress on the final syllable.",
+          "textMm": "'granular' တွင် နောက်ဆုံးအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "'AN-o-ma-ly' with primary stress on the first syllable.",
+          "textMm": "'anomaly' တွင် ပထမအသံကို ဖိထွက်သည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—'/ˌriːprəˌdjuːsəˈbɪləti/', '/əˈnɒməli/', and '/ˈɡrænjələ(r)/'.",
+      "feedbackMm": "မှန်ကန်ပါသည် — သိပ္ပံဝေါဟာရ ၃ ခုလုံး၏ အသံဖိထွက်မှု တိကျမှန်ကန်ပါသည်။"
+    },
+    {
+      "id": "c2-u7-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Capstone Research Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ — အထွတ်အထိပ် သုတေသနပေါင်းစပ်ဝါကျ",
+      "promptEn": "Order the segments to produce a final C2 statement on enduring consensus.",
+      "promptMm": "ရေရှည်တည်တံ့သော သိပ္ပံသဘောတူညီချက်ဆိုင်ရာ နောက်ဆုံး C2 ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ပြန်လည်အတည်ပြုမှုသည် အသစ်တီထွင်မှုနည်းတူ ဂုဏ်သိက္ခာရရှိမှသာ သိပ္ပံသဘောတူညီချက် အမှန်တကယ် တည်တံ့မည်ဖြစ်သည်။",
+      "scrambledWords": [
+        "does scientific consensus",
+        "Only when verification",
+        "truly endure.",
+        "earns equal prestige"
+      ],
+      "correctOrder": [
+        "Only when verification",
+        "earns equal prestige",
+        "does scientific consensus",
+        "truly endure."
+      ],
+      "feedbackEn": "Outstanding—you have mastered CEFR C2 Unit 7: Scientific Synthesis, Peer Review & Frontier Research!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါသည် — CEFR C2 Unit 7 ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

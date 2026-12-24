@@ -1,0 +1,167 @@
+{
+  "lessonId": "b1-u10-l3",
+  "unitId": "b1-u10",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Talking About Habits & Plans Naturally",
+  "titleMm": "အလေ့အထနှင့် အစီအစဉ်များကို သဘာဝကျကျ ပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u10-l4",
+  "slides": [
+    {
+      "id": "b1-u10-l3-s1",
+      "type": "intro",
+      "titleEn": "Fluency With Verb Patterns",
+      "titleMm": "ကြိယာတွဲဖက်ပုံစံများကို သွက်လက်စွာ ပြောဆိုခြင်း",
+      "scenarioEn": "In real conversation, you don't have time to look up a grammar chart—so training your ear and mouth on common chunks ('decided to', 'avoid doing', 'look forward to') makes accurate speech automatic.",
+      "scenarioMm": "တကယ့်စကားဝိုင်းမှာ သဒ္ဒါဇယားပြန်ကြည့်ဖို့ အချိန်မရှိပါဘူး — ဒါကြောင့် 'decided to', 'avoid doing', 'look forward to' စတဲ့ စကားစုတွေကို နှုတ်တိုက်လေ့ကျင့်ထားရင် အလိုအလျောက် မှန်ကန်သွက်လက်စွာ ပြောနိုင်ပါလိမ့်မယ်။",
+      "goalEn": "Speak common gerund and infinitive chunks smoothly with weak 'to' (/tə/) at 1.0x speed.",
+      "goalMm": "Gerund နဲ့ Infinitive စကားစုတွေကို ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် သွက်လက်မှန်ကန်စွာ ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u10-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Stress Pattern: Combining Infinitive + Gerund",
+      "titleMm": "အသံဖိအားပုံစံ — Infinitive နှင့် Gerund တွဲပြောခြင်း",
+      "targetPhrase": "I decided to stop checking work emails after nine o'clock.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "de-", "stressed": false },
+        { "text": "CID-", "stressed": true },
+        { "text": "ed", "stressed": false },
+        { "text": "to", "stressed": false },
+        { "text": "STOP", "stressed": true },
+        { "text": "CHECK-", "stressed": true },
+        { "text": "ing", "stressed": false },
+        { "text": "WORK", "stressed": true },
+        { "text": "E-", "stressed": true },
+        { "text": "mails", "stressed": false },
+        { "text": "af-", "stressed": false },
+        { "text": "ter", "stressed": false },
+        { "text": "NINE", "stressed": true },
+        { "text": "o'clock.", "stressed": false }
+      ],
+      "mmPhonetic": "အိုင် ဒီဆိုက်ဒစ် တ စတော့ပ် ချက်ကင်း ဝပ်ခ် အီးမေးလ်စ် အက်ဖ်တာ နိုင်း အကလော့ခ်",
+      "meaningMm": "ည ၉ နာရီနောက်ပိုင်း အလုပ်အီးမေးလ်တွေ စစ်တဲ့အကျင့်ကို ရပ်ဖို့ ကျွန်တော် ဆုံးဖြတ်လိုက်တယ်။",
+      "usageTipMm": "'to' ကို ပေါ့ပေါ့ 'တ' လို့ ဆက်ရွတ်ပြီး 'STOP CHECKing' ကို တွဲဖိပြောပါ။"
+    },
+    {
+      "id": "b1-u10-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Polite Suggestion & Enthusiasm",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၁ — အကြံပြုခြင်းနှင့် မျှော်လင့်ခြင်း",
+      "promptEn": "Keep 'look forward to' smooth and make sure the '-ing' on 'working' is clear.",
+      "promptMm": "'look forward to' ကို ချောချောမွေ့မွေ့ ရွတ်ပြီး 'working' က '-ing' သံကို ရှင်းအောင် လိုက်ဆိုပါ။",
+      "targetText": "I really look forward to working with your design team.",
+      "mmPhonetic": "အိုင် ရီးယယ်လီ လွတ်ခ် ဖော်ဝပ် တ ဝပ်ကင်း ဝစ် ယော ဒီဇိုင်း တီးမ်",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u10-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: 'Remember to do' vs. 'Remember doing'",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၂ — 'Remember to' နှင့် 'Remember + V-ing'",
+      "promptEn": "Practice saying this clear reminder at natural 1.0x speed.",
+      "promptMm": "ဒီသတိပေးချက်ဝါကျကို ပုံမှန်အမြန်နှုန်း (1.0x) အတိုင်း ရှင်းရှင်းလင်းလင်း လိုက်ဆိုပါ။",
+      "targetText": "Please remember to back up your files before leaving the office.",
+      "mmPhonetic": "ပလိစ် ရီမမ်ဘာ တ ဘက်ကပ် ယော ဖိုင်စ် ဘီဖော လိဗင်း သ အော့ဖစ်စ်",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u10-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Sharing Focus Tips",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — အာရုံစိုက်နည်း မျှဝေခြင်း",
+      "partnerName": "May Zin",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "I keep getting distracted by group chats while studying English. What works for you?",
+      "partnerLineMm": "အင်္ဂလိပ်စာလေ့လာနေတုန်း group chat တွေကြောင့် ခဏခဏ အာရုံပျံ့နေတယ်။ မင်းအတွက် ဘယ်နည်းက အဆင်ပြေလဲ။",
+      "userPromptEn": "Suggest putting her phone in another room ('suggest + V-ing') and say you decided to mute notifications during study sessions.",
+      "userPromptMm": "ဖုန်းကို တခြားအခန်းမှာ ထားဖို့ အကြံပြုပြီး ('suggest + V-ing') စာလုပ်ချိန် notification ပိတ်ထားဖို့ ဆုံးဖြတ်ခဲ့ကြောင်း ('decided to') ပြောပြပါ။",
+      "expectedKeywords": ["suggest", "putting", "decided to", "notifications"]
+    },
+    {
+      "id": "b1-u10-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Planning a Weekend Meetup",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — စနေ၊ တနင်္ဂနွေ ဆုံဖို့ စီစဉ်ခြင်း",
+      "partnerName": "Sai Htet",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Are you free this Saturday morning? We're thinking of grabbing coffee near Inya Lake.",
+      "partnerLineMm": "ဒီစနေနေ့မနက် အားလား။ အင်းလျားကန်နားမှာ ကော်ဖီသွားသောက်ကြမလားလို့။",
+      "userPromptEn": "Say you'd enjoy going for a walk too, and that you look forward to catching up with everyone.",
+      "userPromptMm": "လမ်းလျှောက်ရတာလည်း ကြိုက်ကြောင်း ('enjoy + V-ing') နဲ့ အားလုံးနဲ့ ပြန်ဆုံစကားပြောဖို့ မျှော်လင့်နေကြောင်း ('look forward to + V-ing') ပြန်ပြောပါ။",
+      "expectedKeywords": ["enjoy", "look forward to", "catching", "walk"]
+    },
+    {
+      "id": "b1-u10-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Accurate Spoken Sentence",
+      "titleMm": "မှန်ကန်သော ပြောစကားဝါကျကို ရွေးပါ",
+      "promptEn": "You want to recommend a quiet café to your teammate. Which sentence is grammatically natural?",
+      "promptMm": "လုပ်ဖော်ကိုင်ဖက်ကို တိတ်ဆိတ်တဲ့ ကော်ဖီဆိုင်တစ်ဆိုင် အကြံပြုချင်တယ်။ ဘယ်ဝါကျက သဒ္ဒါမှန်ပြီး သဘာဝကျသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "I suggest to try the café on Golden Valley Road." },
+        { "id": "b", "textEn": "I suggest trying the café on Golden Valley Road." },
+        { "id": "c", "textEn": "I suggest you to try the café on Golden Valley Road." },
+        { "id": "d", "textEn": "I suggest tried the café on Golden Valley Road." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Never say 'suggest to do' or 'suggest someone to do'—use 'suggest + V-ing' (or 'suggest that you try').",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'suggest to do' လို့ မပြောရဘဲ 'suggest + V-ing' ('suggest trying') ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Meaning-Changing Pairs",
+      "titleMm": "အဓိပ္ပာယ်ပြောင်း ကြိယာအတွဲများကို တွဲပါ",
+      "promptEn": "Match each sentence on the left with its exact meaning on the right.",
+      "promptMm": "ဘယ်ဘက်က ဝါကျတစ်ခုချင်းစီကို ညာဘက်က တိကျတဲ့အဓိပ္ပာယ်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "He stopped drinking soda.", "rightText": "He quit the habit of drinking soda." },
+        { "id": "p2", "leftText": "He stopped to drink soda.", "rightText": "He paused what he was doing in order to have a soda." },
+        { "id": "p3", "leftText": "I remember locking the gate.", "rightText": "I have a clear memory of locking it earlier." },
+        { "id": "p4", "leftText": "Please remember to lock the gate.", "rightText": "Don't forget to lock it before you leave." }
+      ],
+      "feedbackEn": "All four meaning-changers matched cleanly!",
+      "feedbackMm": "အဓိပ္ပာယ်ပြောင်း အတွဲ လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l3-s9",
+      "type": "word_order",
+      "titleEn": "Spoken Habit Builder",
+      "titleMm": "ပြောစကား အလေ့အထဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Put the words in order to talk about a successful habit.",
+      "promptMm": "အောင်မြင်တဲ့ အလေ့အထအကြောင်း ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော် ဒီလမှာ နေ့တိုင်း စာမျက်နှာ ၁၀ မျက်နှာ ဖတ်နိုင်အောင် လုပ်နိုင်ခဲ့တယ်။",
+      "scrambledWords": ["read", "ten", "I", "to", "managed", "every", "pages", "this", "day", "month."],
+      "correctOrder": ["I", "managed", "to", "read", "ten", "pages", "every", "day", "this", "month."],
+      "feedbackEn": "Great job! 'manage' always takes 'to + V1' ('managed to read').",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'manage' နောက်မှာ အမြဲတမ်း 'to + V1' ('managed to read') လိုက်ပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Practice fixed chunks: 'suggest + V-ing', 'avoid + V-ing', 'look forward to + V-ing'.",
+          "mm": "အသေတွဲဖက် စကားစုတွေကို နှုတ်တိုက်လေ့ကျင့်ပါ — suggest / avoid / look forward to + V-ing"
+        },
+        {
+          "en": "Remember the meaning flip: 'remember + V-ing' (past memory) vs. 'remember + to V1' (task reminder).",
+          "mm": "'remember + V-ing' (အတိတ်ကလုပ်ခဲ့တာ မှတ်မိ) နှင့် 'remember + to V1' (လုပ်ဖို့ မမေ့နဲ့) ခွဲခြားသုံးပါ။"
+        },
+        {
+          "en": "Pronounce 'to' lightly (/tə/) so infinitives flow smoothly at natural speed.",
+          "mm": "Infinitive ထဲက 'to' ကို ပေါ့ပေါ့ (/tə/) ရွတ်ရင် ပြောစကား ပိုသွက်လက်ပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, read a practical article about a 30-minute morning digital detox in Lesson 4.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၄ မှာ မနက်ခင်း မိနစ် ၃၀ ဖုန်းမသုံးဘဲနေခြင်းအကြောင်း ဆောင်းပါးကို ဖတ်ရှုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

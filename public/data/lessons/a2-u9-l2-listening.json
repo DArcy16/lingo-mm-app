@@ -1,0 +1,188 @@
+{
+  "lessonId": "a2-u9-l2",
+  "unitId": "a2-u9",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Describing People & Places: Listening Practice",
+  "titleMm": "လူနှင့် နေရာများ ဖော်ပြပြောဆိုခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u9-l3",
+  "slides": [
+    {
+      "id": "a2-u9-l2-s1",
+      "type": "intro",
+      "titleEn": "Welcoming a New Teammate",
+      "titleMm": "အဖွဲ့ဝင်အသစ်ကို ကြိုဆိုခြင်း",
+      "scenarioEn": "Alex just moved to Yangon and joined Min Khant and Hsu Myat's team. Listen as they introduce colleagues and recommend cozy places in the neighborhood.",
+      "scenarioMm": "Alex က ရန်ကုန်ကို အသစ်ပြောင်းလာပြီး မင်းခန့်နဲ့ ဆုမြတ်တို့အဖွဲ့ထဲ ဝင်လာပါတယ်။ သူတို့က လုပ်ဖော်ကိုင်ဖက်တွေကို မိတ်ဆက်ပေးပြီး အနီးအနားက ဆိုင်ကောင်းလေးတွေ ညွှန်းပေးတာကို နားထောင်ပါ။",
+      "goalEn": "Follow who does what and which place does what by catching 'who', 'that/which', and 'where' clauses.",
+      "goalMm": "'who', 'that/which', 'where' ချိတ်ဆက်ဝါကျတွေကို နားထောင်ပြီး ဘယ်သူဘာလုပ်သလဲ၊ ဘယ်နေရာက ဘာကောင်းသလဲဆိုတာ ဖမ်းယူပါမယ်။"
+    },
+    {
+      "id": "a2-u9-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: People & Local Spots",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — လူနှင့် နေရာများ",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen without reading first. Who is Daw Thida, and which place do they recommend for lunch?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ ဒေါ်သီတာက ဘယ်သူလဲ၊ နေ့လယ်စာအတွက် ဘယ်ဆိုင်ကို ညွှန်းသလဲ။",
+      "transcript": [
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Welcome to our Yangon office, Alex! Let me show you around the neighborhood before lunch.",
+          "mm": "ရန်ကုန်ရုံးကနေ ကြိုဆိုပါတယ် Alex! နေ့လယ်စာမစားခင် အနီးအနားဝန်းကျင်ကို လိုက်ပြပေးမယ်နော်။"
+        },
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "Thanks so much! First, who is the friendly colleague sitting near the window?",
+          "mm": "ကျေးဇူးအများကြီးတင်ပါတယ်! အရင်ဆုံး ပြတင်းပေါက်နားမှာ ထိုင်နေတဲ့ ဖော်ရွေတဲ့လုပ်ဖော်ကိုင်ဖက်က ဘယ်သူလဲ။"
+        },
+        {
+          "speaker": "Hsu Myat",
+          "gender": "female",
+          "en": "Oh, that's Daw Thida—she's the manager who handles all our design projects. She's super generous and always brings homemade snacks on Fridays.",
+          "mm": "ဪ အဲဒါ ဒေါ်သီတာပါ — သူမက ကျွန်မတို့ဒီဇိုင်းပရောဂျက်အားလုံးကို ကိုင်တွယ်တဲ့ မန်နေဂျာပါ။ အရမ်းသဘောကောင်းပြီး သောကြာနေ့တိုင်း အိမ်လုပ်မုန့်တွေ ယူလာပေးတတ်တယ်။"
+        },
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "Nice! And can you recommend a quiet cafe where I can read or work after office hours?",
+          "mm": "ကောင်းလိုက်တာ! ရုံးဆင်းပြီးနောက် စာဖတ်ဖို့ ဒါမှမဟုတ် အလုပ်လုပ်ဖို့ တိတ်ဆိတ်တဲ့ ကော်ဖီဆိုင်တစ်ဆိုင် ညွှန်းပေးနိုင်မလား။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Definitely try Green Leaf Cafe on the corner. It's a cozy spot that has fast Wi-Fi and great iced coffee. And right next door is a family noodle shop where we usually eat lunch!",
+          "mm": "ထောင့်နားက Green Leaf Cafe ကို သေချာပေါက် စမ်းကြည့်ပါ။ Wi-Fi မြန်ပြီး ကော်ဖီအေးအရမ်းကောင်းတဲ့ သက်သောင့်သက်သာဆိုင်လေးပါ။ ပြီးတော့ ဘေးကပ်လျက်မှာ ငါတို့ပုံမှန်နေ့လယ်စာစားတဲ့ မိသားစုခေါက်ဆွဲဆိုင် ရှိတယ်!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u9-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနဲ့ တွဲပြီး နားထောင်ပါ",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice 'the manager who handles...', 'a quiet cafe where I can read...', 'a cozy spot that has...', and 'a family noodle shop where we usually eat'.",
+      "contextHintMm": "'who handles', 'where I can read', 'that has', 'where we usually eat' ဆိုတဲ့ ချိတ်ဆက်ပုံတွေကို သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Welcome to our Yangon office, Alex! Let me show you around the neighborhood before lunch.",
+          "mm": "ရန်ကုန်ရုံးကနေ ကြိုဆိုပါတယ် Alex! နေ့လယ်စာမစားခင် အနီးအနားဝန်းကျင်ကို လိုက်ပြပေးမယ်နော်။"
+        },
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "Thanks so much! First, who is the friendly colleague sitting near the window?",
+          "mm": "ကျေးဇူးအများကြီးတင်ပါတယ်! အရင်ဆုံး ပြတင်းပေါက်နားမှာ ထိုင်နေတဲ့ ဖော်ရွေတဲ့လုပ်ဖော်ကိုင်ဖက်က ဘယ်သူလဲ။"
+        },
+        {
+          "speaker": "Hsu Myat",
+          "gender": "female",
+          "en": "Oh, that's Daw Thida—she's the manager who handles all our design projects. She's super generous and always brings homemade snacks on Fridays.",
+          "mm": "ဪ အဲဒါ ဒေါ်သီတာပါ — သူမက ကျွန်မတို့ဒီဇိုင်းပရောဂျက်အားလုံးကို ကိုင်တွယ်တဲ့ မန်နေဂျာပါ။ အရမ်းသဘောကောင်းပြီး သောကြာနေ့တိုင်း အိမ်လုပ်မုန့်တွေ ယူလာပေးတတ်တယ်။"
+        },
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "Nice! And can you recommend a quiet cafe where I can read or work after office hours?",
+          "mm": "ကောင်းလိုက်တာ! ရုံးဆင်းပြီးနောက် စာဖတ်ဖို့ ဒါမှမဟုတ် အလုပ်လုပ်ဖို့ တိတ်ဆိတ်တဲ့ ကော်ဖီဆိုင်တစ်ဆိုင် ညွှန်းပေးနိုင်မလား။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Definitely try Green Leaf Cafe on the corner. It's a cozy spot that has fast Wi-Fi and great iced coffee. And right next door is a family noodle shop where we usually eat lunch!",
+          "mm": "ထောင့်နားက Green Leaf Cafe ကို သေချာပေါက် စမ်းကြည့်ပါ။ Wi-Fi မြန်ပြီး ကော်ဖီအေးအရမ်းကောင်းတဲ့ သက်သောင့်သက်သာဆိုင်လေးပါ။ ပြီးတော့ ဘေးကပ်လျက်မှာ ငါတို့ပုံမှန်နေ့လယ်စာစားတဲ့ မိသားစုခေါက်ဆွဲဆိုင် ရှိတယ်!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u9-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Word Stress in 'colleague' & 'recommend'",
+      "titleMm": "မြန်မာနားအတွက် အသံထွက်လျှို့ဝှက်ချက် — 'colleague' နှင့် 'recommend'",
+      "focusSound": "COL-league (/ˈkɑː.liːɡ/) & rec-om-MEND (/ˌrek.əˈmend/)",
+      "tipEn": "Watch 'colleague': stress the first syllable COL-league (silent '-ue' at the end, sounds like /liːɡ/, not 'college'). And in 'recommend', stress the last syllable: rec-om-MEND.",
+      "tipMm": "'colleague' (လုပ်ဖော်ကိုင်ဖက်) ကို college (ကောလိပ်) နဲ့ မမှားအောင် 'ကော-လိဂ်' လို့ ထွက်ပါ (အဆုံးသတ် -ue အသံမထွက်ပါ)။ 'recommend' မှာတော့ နောက်ဆုံးအသံ MEND ကို ဖိထွက်ပါ။",
+      "examples": [
+        { "text": "colleague", "mmPhonetic": "ကော-လိဂ်", "noteMm": "college ('ကော-လစ်ဂျ်') နဲ့ မမှားပါနဲ့" },
+        { "text": "recommend", "mmPhonetic": "ရက်-က-မန့်ဒ်", "noteMm": "နောက်ဆုံးအသံ MEND ကို ဖိထွက်ပါ" },
+        { "text": "neighborhood", "mmPhonetic": "နေ-ဘာ-ဟုဒ်", "noteMm": "ပထမအသံ NEIGH ကို ဖိထွက်ပါ" },
+        { "text": "generous", "mmPhonetic": "ဂျန်-န-ရက်စ်", "noteMm": "ပထမအသံ GEN ကို ဖိထွက်ပါ" }
+      ]
+    },
+    {
+      "id": "a2-u9-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: About Daw Thida",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — ဒေါ်သီတာအကြောင်း",
+      "promptEn": "Listen to Hsu Myat again. What does Daw Thida do at the office?",
+      "promptMm": "ဆုမြတ်ပြောတာကို ပြန်နားထောင်ပါ။ ဒေါ်သီတာက ရုံးမှာ ဘာတာဝန်ယူသလဲ။",
+      "audioText": "Oh, that's Daw Thida—she's the manager who handles all our design projects. She's super generous and always brings homemade snacks on Fridays.",
+      "options": [
+        { "id": "a", "textEn": "She owns Green Leaf Cafe", "textMm": "Green Leaf Cafe ပိုင်ရှင်" },
+        { "id": "b", "textEn": "She is the manager who handles all design projects", "textMm": "ဒီဇိုင်းပရောဂျက်အားလုံးကို ကိုင်တွယ်တဲ့ မန်နေဂျာ" },
+        { "id": "c", "textEn": "She is a new teammate who just moved to Yangon", "textMm": "ရန်ကုန်ကို အသစ်ပြောင်းလာတဲ့ အဖွဲ့ဝင်" },
+        { "id": "d", "textEn": "She runs the family noodle shop", "textMm": "မိသားစုခေါက်ဆွဲဆိုင် ဖွင့်ထားသူ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Daw Thida is the manager who handles all their design projects.",
+      "feedbackMm": "မှန်ပါတယ်! ဒေါ်သီတာက ဒီဇိုင်းပရောဂျက်အားလုံးကို ကိုင်တွယ်တဲ့ မန်နေဂျာပါ။"
+    },
+    {
+      "id": "a2-u9-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Green Leaf Cafe",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — Green Leaf Cafe",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "Definitely try Green Leaf Cafe on the corner. It's a cozy spot that has fast Wi-Fi and great iced coffee.",
+      "statementEn": "Green Leaf Cafe has fast Wi-Fi and great iced coffee.",
+      "statementMm": "Green Leaf Cafe မှာ Wi-Fi မြန်ပြီး ကော်ဖီအေးလည်း အရမ်းကောင်းပါတယ်။",
+      "excerptEn": "It's a cozy spot that has fast Wi-Fi and great iced coffee.",
+      "correctAnswer": true,
+      "feedbackEn": "True! Min Khant recommended it for both its fast Wi-Fi and great iced coffee.",
+      "feedbackMm": "မှန်ပါတယ်! Wi-Fi မြန်ပြီး ကော်ဖီအေးကောင်းတယ်လို့ မင်းခန့်က ညွှန်းထားပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Catch the Relative Pronoun",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — ချိတ်ဆက်စကားလုံး ဖြည့်ပါ",
+      "promptEn": "Listen and complete Min Khant's description of the noodle shop.",
+      "promptMm": "မင်းခန့်ပြောတဲ့ ခေါက်ဆွဲဆိုင်ဖော်ပြချက်ကို ဖြည့်ပါ။",
+      "audioText": "And right next door is a family noodle shop where we usually eat lunch!",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Right next door is a family noodle shop ",
+        " we usually ",
+        " lunch."
+      ],
+      "correctAnswers": ["where", "eat"],
+      "wordBank": ["where", "who", "eat", "eats"],
+      "hintMm": "နေရာ (where) + we + eat",
+      "feedbackEn": "Great ear! 'a family noodle shop where we usually eat lunch.'",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! 'where we usually eat lunch' ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "She's the manager who handles design projects.", "mm": "သူမက ဒီဇိုင်းပရောဂျက်တွေကိုင်တွယ်တဲ့ မန်နေဂျာပါ။" },
+        { "en": "It's a cozy spot that has fast Wi-Fi.", "mm": "Wi-Fi မြန်တဲ့ သက်သောင့်သက်သာဆိုင်လေးပါ။" },
+        { "en": "A family noodle shop where we usually eat lunch.", "mm": "ငါတို့ပုံမှန်နေ့လယ်စာစားတဲ့ မိသားစုခေါက်ဆွဲဆိုင်။" },
+        { "en": "colleague (/ˈkɑː.liːɡ/) ≠ college (/ˈkɑː.lɪdʒ/)", "mm": "လုပ်ဖော်ကိုင်ဖက် နှင့် ကောလိပ် အသံထွက်မမှားပါနဲ့" }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, practice describing people, dishes, and favorite places out loud!",
+      "closingNoteMm": "စကားပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ လူတွေ၊ အစားအစာတွေနဲ့ နေရာကောင်းတွေကို အသံထွက်ဖော်ပြပြောကြည့်ကြမယ်!"
+    }
+  ]
+}

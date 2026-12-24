@@ -1,0 +1,213 @@
+{
+  "lessonId": "b2-u1-l2",
+  "unitId": "b2-u1",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Investor Pitch & Handling Objections",
+  "titleMm": "ရင်းနှီးမြှုပ်နှံမှု တင်ဆက်ခြင်းနှင့် ကန့်ကွက်မေးခွန်းများ ဖြေရှင်းခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u1-l3",
+  "slides": [
+    {
+      "id": "b2-u1-l2-s1",
+      "type": "intro",
+      "titleEn": "Following a Persuasive Pitch & Q&A",
+      "titleMm": "ဆွဲဆောင်မှုရှိသော တင်ဆက်မှုနှင့် အမေးအဖြေကို နားထောင်ခြင်း",
+      "scenarioEn": "Ma Thandar and her operations lead Ko Htet are pitching solar-powered cold storage for Shan State farmers to regional investor Mr. Tan. Notice how they signpost transitions and handle tough budget questions calmly.",
+      "scenarioMm": "မသန္တာနဲ့ လုပ်ငန်းလည်ပတ်မှုခေါင်းဆောင် ကိုထက်တို့က ရှမ်းပြည်နယ်တောင်သူတွေအတွက် ဆိုလာအအေးခန်းစနစ်ကို ဒေသတွင်းရင်းနှီးမြှုပ်နှံသူ Mr. Tan ထံ တင်ဆက်နေကြပါတယ်။ အကူးအပြောင်းတွေနဲ့ ဘတ်ဂျက်မေးခွန်းတွေ ဘယ်လိုတည်ငြိမ်စွာ ဖြေရှင်းလဲ နားထောင်ပါ။",
+      "goalEn": "Track signposting cues, cleft emphasis, and objection-handling strategies at natural 1.0x B2 speed.",
+      "goalMm": "ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် ပြောသော တင်ဆက်မှုလမ်းညွှန်စကားစုများနှင့် ကန့်ကွက်ချက်ဖြေရှင်းပုံများကို နားလည်ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u1-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Solar Cold-Storage Pitch",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ဆိုလာအအေးခန်း တင်ဆက်မှု",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for the core takeaway, Mr. Tan's main objection, and how Ko Htet counters it with numbers.",
+      "contextHintMm": "အဓိကမှတ်သားစရာအချက်၊ Mr. Tan ရဲ့ စိုးရိမ်မေးခွန်းနဲ့ ကိုထက် ဘယ်လိုကိန်းဂဏန်းနဲ့ ပြန်ဖြေလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Thandar",
+          "gender": "female",
+          "en": "Turning now to our impact in Kalaw: what sets our solar cold units apart is zero reliance on diesel generators.",
+          "mm": "ကလောမြို့က ရလဒ်ပိုင်းကို ဆက်ပြောရရင် ကျွန်မတို့ ဆိုလာအအေးခန်းတွေကို ထူးခြားစေတာက ဒီဇယ်မီးစက်အပေါ် လုံးဝမှီခိုစရာမလိုခြင်းပါပဲ။"
+        },
+        {
+          "speaker": "Ma Thandar",
+          "gender": "female",
+          "en": "Not only do farmers cut post-harvest spoilage by 40%, but they also keep produce fresh long enough to wait for better market prices.",
+          "mm": "တောင်သူတွေဟာ ရိတ်သိမ်းပြီးသီးနှံပျက်စီးမှုကို ၄၀% လျှော့ချနိုင်ရုံတင်မကဘဲ ဈေးကောင်းရချိန်ထိ စောင့်နိုင်အောင် လတ်လတ်ဆတ်ဆတ် ထိန်းထားနိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Mr. Tan",
+          "gender": "male",
+          "en": "That's a compelling story, Thandar. However, my main objection is upfront hardware cost—can small cooperatives actually afford these units?",
+          "mm": "ဆွဲဆောင်မှုရှိတဲ့ အချက်အလက်ပါပဲ သန္တာ။ ဒါပေမဲ့ ကျွန်တော့်ရဲ့ အဓိကစိုးရိမ်ချက်က ကနဦးစက်ပစ္စည်းကုန်ကျစရိတ်ပါ — သမဝါယမအသင်းငယ်လေးတွေ တကယ်တတ်နိုင်ပါ့မလား။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "That's a fair question, and it brings me to our pay-per-crate model. Rather than buying the unit outright, farmers pay a small daily fee per crate.",
+          "mm": "သင့်တော်တဲ့မေးခွန်းပါ၊ အဲဒါက ကျွန်တော်တို့ရဲ့ ခြင်းအလိုက်ငွေပေးချေတဲ့စနစ်ဆီ ရောက်လာစေပါတယ်။ စက်ကို အပြတ်ဝယ်စရာမလိုဘဲ တောင်သူတွေက ခြင်းတစ်ခြင်းချင်းစီအတွက် နေ့စဉ်အခကြေးငွေ အနည်းငယ်ပဲ ပေးရပါတယ်။"
+        },
+        {
+          "speaker": "Mr. Tan",
+          "gender": "male",
+          "en": "I see—so it was the pay-per-crate pricing that drove 90% adoption in your pilot. Let's look at the unit economics next.",
+          "mm": "နားလည်ပြီ — ဒါဆို စမ်းသပ်ကာလမှာ ၉၀% အသုံးပြုလာအောင် တွန်းအားပေးခဲ့တာက အဲဒီခြင်းအလိုက်ဈေးနှုန်းစနစ်ပေါ့။ ဆက်ပြီး ကုန်ကျစရိတ်တွက်ချက်မှုကို ကြည့်ကြရအောင်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Signposts & Emphasis",
+      "titleMm": "စာသားနှင့်တွဲ၍ နားထောင်ခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice the transitions ('Turning now to...', 'it brings me to...') and the clefts ('what sets ... apart is...', 'it was ... that drove...').",
+      "contextHintMm": "အကူးအပြောင်းစကားစုတွေ ('Turning now to...', 'it brings me to...') နဲ့ Cleft အလေးပေးပုံတွေကို သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Thandar",
+          "gender": "female",
+          "en": "Turning now to our impact in Kalaw: what sets our solar cold units apart is zero reliance on diesel generators.",
+          "mm": "ကလောမြို့က ရလဒ်ပိုင်းကို ဆက်ပြောရရင် ကျွန်မတို့ ဆိုလာအအေးခန်းတွေကို ထူးခြားစေတာက ဒီဇယ်မီးစက်အပေါ် လုံးဝမှီခိုစရာမလိုခြင်းပါပဲ။"
+        },
+        {
+          "speaker": "Ma Thandar",
+          "gender": "female",
+          "en": "Not only do farmers cut post-harvest spoilage by 40%, but they also keep produce fresh long enough to wait for better market prices.",
+          "mm": "တောင်သူတွေဟာ ရိတ်သိမ်းပြီးသီးနှံပျက်စီးမှုကို ၄၀% လျှော့ချနိုင်ရုံတင်မကဘဲ ဈေးကောင်းရချိန်ထိ စောင့်နိုင်အောင် လတ်လတ်ဆတ်ဆတ် ထိန်းထားနိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Mr. Tan",
+          "gender": "male",
+          "en": "That's a compelling story, Thandar. However, my main objection is upfront hardware cost—can small cooperatives actually afford these units?",
+          "mm": "ဆွဲဆောင်မှုရှိတဲ့ အချက်အလက်ပါပဲ သန္တာ။ ဒါပေမဲ့ ကျွန်တော့်ရဲ့ အဓိကစိုးရိမ်ချက်က ကနဦးစက်ပစ္စည်းကုန်ကျစရိတ်ပါ — သမဝါယမအသင်းငယ်လေးတွေ တကယ်တတ်နိုင်ပါ့မလား။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "That's a fair question, and it brings me to our pay-per-crate model. Rather than buying the unit outright, farmers pay a small daily fee per crate.",
+          "mm": "သင့်တော်တဲ့မေးခွန်းပါ၊ အဲဒါက ကျွန်တော်တို့ရဲ့ ခြင်းအလိုက်ငွေပေးချေတဲ့စနစ်ဆီ ရောက်လာစေပါတယ်။ စက်ကို အပြတ်ဝယ်စရာမလိုဘဲ တောင်သူတွေက ခြင်းတစ်ခြင်းချင်းစီအတွက် နေ့စဉ်အခကြေးငွေ အနည်းငယ်ပဲ ပေးရပါတယ်။"
+        },
+        {
+          "speaker": "Mr. Tan",
+          "gender": "male",
+          "en": "I see—so it was the pay-per-crate pricing that drove 90% adoption in your pilot. Let's look at the unit economics next.",
+          "mm": "နားလည်ပြီ — ဒါဆို စမ်းသပ်ကာလမှာ ၉၀% အသုံးပြုလာအောင် တွန်းအားပေးခဲ့တာက အဲဒီခြင်းအလိုက်ဈေးနှုန်းစနစ်ပေါ့။ ဆက်ပြီး ကုန်ကျစရိတ်တွက်ချက်မှုကို ကြည့်ကြရအောင်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "B2 Delivery Tip: Strategic Pauses & Contrastive Stress",
+      "titleMm": "B2 တင်ဆက်မှု အသံထွက်မှတ်ချက် — ခဏရပ်နားခြင်းနှင့် အသံဖိအား",
+      "focusSound": "Pause after 'is' • Stress on 'NOT only' / 'ALso'",
+      "tipEn": "Confident speakers don't rush through cleft sentences. Pause for half a beat right after 'is' ('What sets us apart is — [pause] ZERO reliance...') and put clear stress on contrasting pairs ('NOT only... but ALso', 'RATHER than buying...').",
+      "tipMm": "ယုံကြည်မှုရှိတဲ့ တင်ဆက်သူတွေဟာ Cleft ဝါကျကို အလျင်စလို မရွတ်ပါဘူး။ 'is' နောက်မှာ စက္ကန့်ဝက်လောက် ရပ်နားပြီးမှ အဓိကအချက်ကို အသံဖိပြောပါတယ်။ 'NOT only ... but ALso' လို နှိုင်းယှဉ်အတွဲတွေကိုလည်း ပီပီပြင်ပြင် ဖိရွတ်ကြပါတယ်။",
+      "examples": [
+        {
+          "text": "What sets our units apart is — zero reliance on diesel.",
+          "mmPhonetic": "ဝှပ် ဆက်စ် အာဝါ ယူနစ်စ် အပတ် အစ်စ် — ဇီးရိုး ရီလိုင်းယန့်စ် အွန် ဒီဇယ်",
+          "noteMm": "'is' နောက်မှာ ခဏရပ်ပြီး 'ZERO' ကို အသံဖိပြောပါ"
+        },
+        {
+          "text": "Not only do farmers cut spoilage, but they also earn more.",
+          "mmPhonetic": "နော့တ် အုန်းလီ ဒူး ဖားမားစ် ကတ် စပွိုင်းလစ်ချ် — ဘတ် သေး အောလ်ဆို အန်း မော",
+          "noteMm": "'NOT only' နဲ့ 'ALso' ကို ဟန်ချက်ညီညီ အသံဖိပါ"
+        }
+      ]
+    },
+    {
+      "id": "b2-u1-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Handling the Budget Objection",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် — ကုန်ကျစရိတ်မေးခွန်း ဖြေရှင်းပုံ",
+      "promptEn": "How does Ko Htet resolve Mr. Tan's concern about upfront hardware costs?",
+      "promptMm": "ကနဦးစက်ပစ္စည်းကုန်ကျစရိတ်အပေါ် Mr. Tan ရဲ့ စိုးရိမ်ချက်ကို ကိုထက် ဘယ်လိုဖြေရှင်းပြသလဲ။",
+      "audioText": "That's a fair question, and it brings me to our pay-per-crate model. Rather than buying the unit outright, farmers pay a small daily fee per crate.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "By offering a 50% government subsidy on unit purchases"
+        },
+        {
+          "id": "b",
+          "textEn": "By letting farmers pay a small daily fee per crate instead of buying the unit"
+        },
+        {
+          "id": "c",
+          "textEn": "By lending units for free for the first five years"
+        },
+        {
+          "id": "d",
+          "textEn": "By selling smaller diesel-powered cooling boxes"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Farmers pay a small daily fee per crate rather than buying the hardware outright.",
+      "feedbackMm": "မှန်ပါတယ်။ စက်ကို အပြတ်ဝယ်စရာမလိုဘဲ ခြင်းတစ်ခြင်းချင်းစီအတွက် နေ့စဉ်အခကြေးငွေ အနည်းငယ်ပဲ ပေးရတဲ့စနစ်နဲ့ ဖြေရှင်းထားပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Impact Data",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ရလဒ်ကိန်းဂဏန်း",
+      "promptEn": "Listen to Ma Thandar and decide if the statement is true or false.",
+      "promptMm": "မသန္တာရဲ့ စကားကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Not only do farmers cut post-harvest spoilage by 40%, but they also keep produce fresh long enough to wait for better market prices.",
+      "statementEn": "The solar cold units reduce post-harvest spoilage by 40% and help farmers wait for better prices.",
+      "statementMm": "ဆိုလာအအေးခန်းတွေက ရိတ်သိမ်းပြီးသီးနှံပျက်စီးမှုကို ၄၀% လျှော့ချပေးပြီး ဈေးကောင်းရချိန်ထိ စောင့်နိုင်အောင် ကူညီပေးသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! 'Not only... but also...' highlights both verified benefits in one smooth sentence.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Not only... but also...' နဲ့ အကျိုးကျေးဇူးနှစ်ခုလုံးကို တစ်ပြိုင်နက် အလေးပေးပြောထားပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listen & Type the Signpost Phrase",
+      "titleMm": "နားထောင်ပြီး အကူးအပြောင်းစကားစု ရိုက်ထည့်ပါ",
+      "promptEn": "Listen to Ko Htet and type the two words he uses to bridge smoothly to his next point.",
+      "promptMm": "ကိုထက်ရဲ့ စကားကို နားထောင်ပြီး နောက်အချက်ဆီ ချိတ်ဆက်ပြောတဲ့ စကားလုံးနှစ်လုံး ရိုက်ထည့်ပါ။",
+      "audioText": "That's a fair question, and it brings me to our pay-per-crate model.",
+      "mode": "type",
+      "sentenceParts": [
+        "That's a fair question, and it ",
+        " to our pay-per-crate model."
+      ],
+      "correctAnswers": [
+        "brings me"
+      ],
+      "hintMm": "နောက်အကြောင်းအရာဆီ ချိတ်ဆက်တဲ့ လမ်းညွှန်စကားစု ('brings' + 'me') ပါ။",
+      "feedbackEn": "Spot on! 'That brings me to...' is one of the smoothest ways to bridge from a question to your next slide.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'That brings me to...' ဟာ မေးခွန်းတစ်ခုကနေ ကိုယ့်ရဲ့နောက်အချက်ဆီ ချောချောမွေ့မွေ့ ကူးပြောင်းနည်းကောင်းပါ။"
+    },
+    {
+      "id": "b2-u1-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်ခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Acknowledge objections before countering: 'That's a fair question, and it brings me to...'",
+          "mm": "ကန့်ကွက်မေးခွန်းကို ချက်ချင်းမငြင်းဘဲ 'That's a fair question...' နဲ့ အသိအမှတ်ပြုပြီးမှ ပြန်ဖြေပါ။"
+        },
+        {
+          "en": "Signpost topic shifts clearly: 'Turning now to...', 'Let's look at... next.'",
+          "mm": "ခေါင်းစဉ်ပြောင်းရင် 'Turning now to...' နဲ့ ရှင်းရှင်းလင်းလင်း လမ်းညွှန်ပြောပါ။"
+        },
+        {
+          "en": "Use strategic half-beat pauses before emphasized cleft payoffs.",
+          "mm": "Cleft ဝါကျရဲ့ အဓိကအချက်မပြောခင် ခဏလေးရပ်နားပြောရင် ပိုထိရောက်ပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, practice delivering persuasive signposts and handling tough questions out loud in Lesson 3!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ မှာ ဆွဲဆောင်မှုရှိတဲ့ တင်ဆက်မှုစကားစုတွေနဲ့ ခက်ခဲတဲ့မေးခွန်းဖြေပုံတွေကို အသံထွက်လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

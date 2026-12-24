@@ -1,0 +1,217 @@
+{
+  "lessonId": "b1-u3-l2",
+  "unitId": "b1-u3",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Career Goals & Job Interviews: Listening Practice",
+  "titleMm": "အလုပ်အကိုင်ရည်မှန်းချက်များနှင့် အင်တာဗျူးဖြေဆိုခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u3-l3",
+  "slides": [
+    {
+      "id": "b1-u3-l2-s1",
+      "type": "intro",
+      "titleEn": "Inside a Job Interview",
+      "titleMm": "အလုပ်အင်တာဗျူးအတွင်း နားထောင်လေ့ကျင့်ခြင်း",
+      "scenarioEn": "Nyi Nyi is interviewing with Daw Aye Aye (HR Manager) and James (Operations Lead) for a Project Coordinator position. Listen at normal speed (1.0x) to how he describes his experience and strengths.",
+      "scenarioMm": "ညီညီက HR မန်နေဂျာ ဒေါ်အေးအေးနဲ့ Operations Lead James တို့နဲ့ Project Coordinator ရာထူးအတွက် အင်တာဗျူးဖြေနေပါတယ်။ သူ့အတွေ့အကြုံနဲ့ အားသာချက်တွေကို ဘယ်လိုဖြေသလဲ နားထောင်ပါ။",
+      "goalEn": "Catch career timelines ('for'/'since'), strengths, and natural interview phrasing at 1.0x speed.",
+      "goalMm": "အလုပ်အတွေ့အကြုံကာလ ('for'/'since')၊ အားသာချက်များနှင့် အင်တာဗျူးအဖြေပုံစံများကို ဖမ်းယူနားလည်မည်။"
+    },
+    {
+      "id": "b1-u3-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Follow the Interview",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အင်တာဗျူးအဖြေများကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for how long Nyi Nyi has worked in logistics and what new challenge he wants.",
+      "contextHintMm": "ညီညီ logistics မှာ အလုပ်လုပ်နေတာ ဘယ်လောက်ကြာပြီလဲနဲ့ ဘယ်လိုစိန်ခေါ်မှုအသစ် လိုချင်သလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Aye Aye",
+          "gender": "female",
+          "en": "Welcome, Nyi Nyi! Thanks for coming in today. Could you start by telling us a little about your current role?",
+          "mm": "ကြိုဆိုပါတယ် ညီညီ။ ဒီနေ့လာပေးလို့ ကျေးဇူးပါ။ လက်ရှိလုပ်နေတဲ့အလုပ်အကြောင်း နည်းနည်းလောက် စပြောပြပေးလို့ရမလား။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "Thank you for having me. I've been working as a logistics assistant for three years, and since last year I've also been coordinating delivery schedules for twelve retail partners.",
+          "mm": "ဖိတ်ခေါ်ပေးလို့ ကျေးဇူးတင်ပါတယ်။ ကျွန်တော် logistics assistant အဖြစ် အလုပ်လုပ်နေတာ သုံးနှစ်ရှိပါပြီ၊ မနှစ်ကစပြီး လက်လီမိတ်ဖက်ဆိုင် ၁၂ ဆိုင်အတွက် ပို့ဆောင်ရေးအချိန်ဇယားတွေကိုပါ ညှိနှိုင်းပေးနေပါတယ်။"
+        },
+        {
+          "speaker": "James",
+          "gender": "male",
+          "en": "That's great experience. What would you say is your biggest strength when managing tight deadlines?",
+          "mm": "အတွေ့အကြုံအရမ်းကောင်းပါတယ်။ အချိန်ကန့်သတ်ချက်ကျပ်တဲ့အခါ ကိုယ့်ရဲ့အကြီးဆုံးအားသာချက်က ဘာလို့ထင်လဲ။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "I stay organized and communicate early. Whenever a shipment is delayed, I immediately update the client and offer a backup plan instead of waiting until the last minute.",
+          "mm": "ကျွန်တော် စနစ်တကျစီစဉ်တတ်ပြီး ကြိုတင်ဆက်သွယ်အကြောင်းကြားတတ်ပါတယ်။ ပစ္စည်းပို့တာ နောက်ကျမယ့်အခြေအနေရှိတိုင်း နောက်ဆုံးမိနစ်အထိ မစောင့်ဘဲ client ကို ချက်ချင်းအကြောင်းကြားပြီး အရန်အစီအစဉ် ပေးလေ့ရှိပါတယ်။"
+        },
+        {
+          "speaker": "Daw Aye Aye",
+          "gender": "female",
+          "en": "And why are you looking to leave your current company now?",
+          "mm": "ဒါဆို အခုလက်ရှိကုမ္ပဏီကနေ ဘာကြောင့်ပြောင်းချင်တာလဲ။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "I've learned a lot there, but I'm ready for a bigger challenge. I've been studying project management tools in the evenings, and I'd love to collaborate with a regional team like yours.",
+          "mm": "အဲဒီမှာ အများကြီးသင်ယူခဲ့ရပေမဲ့ ပိုကြီးတဲ့စိန်ခေါ်မှုတစ်ခုအတွက် အဆင်သင့်ဖြစ်နေပါပြီ။ ညနေပိုင်းတွေမှာ project management tools တွေ လေ့လာနေပြီး အစ်မတို့လို ဒေသတွင်းအဖွဲ့တစ်ခုနဲ့ ပူးပေါင်းလုပ်ကိုင်ချင်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Notice Positive Interview Framing",
+      "titleMm": "ဒုတိယအကြိမ် — အပြုသဘောဆောင်သော အင်တာဗျူးအဖြေပုံစံကို လေ့လာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice how Nyi Nyi answers 'Why are you leaving?' positively—focusing on growth ('ready for a bigger challenge') rather than complaining.",
+      "contextHintMm": "ဘာကြောင့်အလုပ်ပြောင်းချင်သလဲမေးတဲ့အခါ အရင်ကုမ္ပဏီကို မဝေဖန်ဘဲ တိုးတက်မှု ('ready for a bigger challenge') ဘက်ကနေ အပြုသဘောဆောင် ဖြေသွားပုံကို မှတ်သားပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Aye Aye",
+          "gender": "female",
+          "en": "Welcome, Nyi Nyi! Thanks for coming in today. Could you start by telling us a little about your current role?",
+          "mm": "ကြိုဆိုပါတယ် ညီညီ။ ဒီနေ့လာပေးလို့ ကျေးဇူးပါ။ လက်ရှိလုပ်နေတဲ့အလုပ်အကြောင်း နည်းနည်းလောက် စပြောပြပေးလို့ရမလား။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "Thank you for having me. I've been working as a logistics assistant for three years, and since last year I've also been coordinating delivery schedules for twelve retail partners.",
+          "mm": "ဖိတ်ခေါ်ပေးလို့ ကျေးဇူးတင်ပါတယ်။ ကျွန်တော် logistics assistant အဖြစ် အလုပ်လုပ်နေတာ သုံးနှစ်ရှိပါပြီ၊ မနှစ်ကစပြီး လက်လီမိတ်ဖက်ဆိုင် ၁၂ ဆိုင်အတွက် ပို့ဆောင်ရေးအချိန်ဇယားတွေကိုပါ ညှိနှိုင်းပေးနေပါတယ်။"
+        },
+        {
+          "speaker": "James",
+          "gender": "male",
+          "en": "That's great experience. What would you say is your biggest strength when managing tight deadlines?",
+          "mm": "အတွေ့အကြုံအရမ်းကောင်းပါတယ်။ အချိန်ကန့်သတ်ချက်ကျပ်တဲ့အခါ ကိုယ့်ရဲ့အကြီးဆုံးအားသာချက်က ဘာလို့ထင်လဲ။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "I stay organized and communicate early. Whenever a shipment is delayed, I immediately update the client and offer a backup plan instead of waiting until the last minute.",
+          "mm": "ကျွန်တော် စနစ်တကျစီစဉ်တတ်ပြီး ကြိုတင်ဆက်သွယ်အကြောင်းကြားတတ်ပါတယ်။ ပစ္စည်းပို့တာ နောက်ကျမယ့်အခြေအနေရှိတိုင်း နောက်ဆုံးမိနစ်အထိ မစောင့်ဘဲ client ကို ချက်ချင်းအကြောင်းကြားပြီး အရန်အစီအစဉ် ပေးလေ့ရှိပါတယ်။"
+        },
+        {
+          "speaker": "Daw Aye Aye",
+          "gender": "female",
+          "en": "And why are you looking to leave your current company now?",
+          "mm": "ဒါဆို အခုလက်ရှိကုမ္ပဏီကနေ ဘာကြောင့်ပြောင်းချင်တာလဲ။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "I've learned a lot there, but I'm ready for a bigger challenge. I've been studying project management tools in the evenings, and I'd love to collaborate with a regional team like yours.",
+          "mm": "အဲဒီမှာ အများကြီးသင်ယူခဲ့ရပေမဲ့ ပိုကြီးတဲ့စိန်ခေါ်မှုတစ်ခုအတွက် အဆင်သင့်ဖြစ်နေပါပြီ။ ညနေပိုင်းတွေမှာ project management tools တွေ လေ့လာနေပြီး အစ်မတို့လို ဒေသတွင်းအဖွဲ့တစ်ခုနဲ့ ပူးပေါင်းလုပ်ကိုင်ချင်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Natural Weak Form: 'I've been' (/aɪv bɪn/)",
+      "titleMm": "'I've been' ၏ သဘာဝကျသော အသံတိုထွက်ပုံ",
+      "focusSound": "I've been -> /aɪv bɪn/ (short 'bin', NOT long 'bean')",
+      "tipEn": "In fluent spoken English, 'been' inside 'I've been + V-ing' is almost always pronounced short like 'bin' (/bɪn/), not stretched like 'bean' (/biːn/).",
+      "tipMm": "သဘာဝကျတဲ့ အင်္ဂလိပ်စကားပြောမှာ 'I've been + V-ing' ထဲက 'been' ကို 'ဘီးန်' လို့ အရှည်ဆွဲမထွက်ဘဲ 'ဘင်န်' (/bɪn/) လို့ တိုတိုပေါ့ပေါ့ပဲ ထွက်ပါတယ်။",
+      "examples": [
+        {
+          "text": "I've been working...",
+          "mmPhonetic": "အိုက်ဗ် ဘင်န် ဝါ့ကင်း...",
+          "noteMm": "'I've been' ကို ခပ်မြန်မြန်ဆက်ထွက်ပြီး 'WORK-ing' ကို အလေးပေးပါ။"
+        },
+        {
+          "text": "I've been studying...",
+          "mmPhonetic": "အိုက်ဗ် ဘင်န် စတားဒီးယင်း...",
+          "noteMm": "အင်တာဗျူးမှာ အသံထွက်ပိုသွက်လက်ပြီး ယုံကြည်မှုရှိပုံ ပေါက်စေပါတယ်။"
+        },
+        {
+          "text": "She's been leading...",
+          "mmPhonetic": "ရှီးစ် ဘင်န် လီးဒင်း...",
+          "noteMm": "'She has been' ကို 'She's been' လို့ ချုံ့ပြောပါ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "How long has Nyi Nyi been coordinating delivery schedules for retail partners?",
+      "promptMm": "ညီညီက လက်လီမိတ်ဖက်ဆိုင်တွေအတွက် ပို့ဆောင်ရေးအချိန်ဇယားတွေကို ဘယ်အချိန်ကတည်းက ညှိနှိုင်းပေးနေတာလဲ။",
+      "audioText": "I've been working as a logistics assistant for three years, and since last year I've also been coordinating delivery schedules for twelve retail partners.",
+      "options": [
+        { "id": "a", "textEn": "For three years" },
+        { "id": "b", "textEn": "Since last year" },
+        { "id": "c", "textEn": "For twelve years" },
+        { "id": "d", "textEn": "Since last month" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He has worked as an assistant for three years, and started coordinating delivery schedules since last year.",
+      "feedbackMm": "မှန်ပါတယ်။ Logistics assistant အဖြစ် သုံးနှစ်လုပ်ခဲ့ပြီး ပို့ဆောင်ရေးအချိန်ဇယားတွေကိုတော့ မနှစ်ကစပြီး (since last year) ညှိနှိုင်းပေးနေတာပါ။"
+    },
+    {
+      "id": "b1-u3-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Nyi Nyi's answer and decide if the statement is True or False.",
+      "promptMm": "ညီညီ့အဖြေကို နားထောင်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "audioText": "Whenever a shipment is delayed, I immediately update the client and offer a backup plan instead of waiting until the last minute.",
+      "statementEn": "When a shipment is delayed, Nyi Nyi waits until the last minute before telling the client.",
+      "statementMm": "ပစ္စည်းပို့တာနောက်ကျတဲ့အခါ ညီညီက နောက်ဆုံးမိနစ်အထိစောင့်ပြီးမှ client ကို ပြောလေ့ရှိသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He immediately updates the client and offers a backup plan.",
+      "feedbackMm": "မှားပါတယ်။ နောက်ဆုံးမိနစ်အထိ မစောင့်ဘဲ ချက်ချင်းအကြောင်းကြားပြီး အရန်အစီအစဉ်ပေးလေ့ရှိပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3 (Typed)",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Listen to Nyi Nyi's career goal and type the two missing words.",
+      "promptMm": "ညီညီရဲ့ ရည်မှန်းချက်ကို နားထောင်ပြီး လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "I've learned a lot there, but I'm ready for a bigger challenge. I've been studying project management tools in the evenings.",
+      "mode": "type",
+      "sentenceParts": [
+        "I'm ready for a bigger ",
+        ". I've been ",
+        " project management tools in the evenings."
+      ],
+      "correctAnswers": ["challenge", "studying"],
+      "hintMm": "'စိန်ခေါ်မှု' (challenge) နဲ့ 'လေ့လာနေသည်' (studying) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp listening! Both 'challenge' and 'studying' are spot on.",
+      "feedbackMm": "အကြားစွမ်းရည် အရမ်းကောင်းပါတယ်။ 'challenge' နဲ့ 'studying' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Thank you for having me.",
+          "mm": "အင်တာဗျူးဖိတ်ခေါ်ပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်။"
+        },
+        {
+          "en": "I've been working as a ... for [duration].",
+          "mm": "...အဖြစ် အလုပ်လုပ်နေတာ [ကာလ] ရှိပါပြီ။"
+        },
+        {
+          "en": "I'm ready for a bigger challenge.",
+          "mm": "ပိုကြီးတဲ့ စိန်ခေါ်မှုတစ်ခုအတွက် အဆင်သင့်ဖြစ်နေပါပြီ။"
+        }
+      ],
+      "closingNoteEn": "Now practice answering real interview questions out loud!",
+      "closingNoteMm": "အခု လက်တွေ့အင်တာဗျူးမေးခွန်းတွေကို အသံထွက်ဖြေဆို လေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

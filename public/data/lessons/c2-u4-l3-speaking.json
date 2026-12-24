@@ -1,0 +1,204 @@
+{
+  "lessonId": "c2-u4-l3",
+  "unitId": "c2-u4",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Philosophical Argumentation & Ethical Dilemmas: Speaking & Shadowing",
+  "titleMm": "ဒဿနိကဗေဒဆိုင်ရာ ဆင်ခြင်တုံတရားနှင့် ကျင့်ဝတ်ဆိုင်ရာ အကျပ်အတည်းများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u4-l4",
+  "slides": [
+    {
+      "id": "c2-u4-l3-s1",
+      "type": "intro",
+      "titleEn": "Arguing Moral Principles Without Preaching",
+      "titleMm": "တရားဟောသည့်ဟန်မပေါ်ဘဲ ကျင့်ဝတ်မူဝါဒများကို ငြင်းခုံတင်ပြခြင်း",
+      "scenarioEn": "When raising ethical objections in a boardroom or policy hearing, lecturing alienates listeners. C2 speakers concede legitimate practical benefits first, then anchor non-negotiable duties calmly.",
+      "scenarioMm": "ဘုတ်အဖွဲ့အစည်းအဝေး သို့မဟုတ် မူဝါဒဆွေးနွေးပွဲတွင် ကျင့်ဝတ်ဆိုင်ရာ ကန့်ကွက်ချက်တင်ပြရာ၌ ဆုံးမသည့်ဟန်ပေါ်ပါက နားထောင်သူများ စိတ်အနှောင့်အယှက်ဖြစ်နိုင်သည်။ C2 ပြောဆိုသူများသည် လက်တွေ့အကျိုးကျေးဇူးကို ဦးစွာအသိအမှတ်ပြုပြီးမှ မဖြစ်မနေလိုက်နာရမည့် တာဝန်ကို တည်ငြိမ်စွာ တင်ပြကြသည်။",
+      "goalEn": "Deliver 'Be that as it may', 'Should + S + V1', and 'Whether… or…' with measured gravitas at 1.1x pace.",
+      "goalMm": "1.1x မြန်နှုန်းဖြင့် 'Be that as it may'၊ 'Should + S + V1' နှင့် 'Whether… or…' တို့ကို တည်ကြည်လေးနက်စွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "c2-u4-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C2 Ethical Deliberation Model",
+      "titleMm": "C2 ကျင့်ဝတ်ချိန်ဆမှု စံပြဝါကျ",
+      "targetPhrase": "The utilitarian gains are undeniable; be that as it may, equitable access and human autonomy remain non-negotiable.",
+      "syllables": "The u-til-i-TAR-i-an gains are un-de-NI-a-ble; | be THAT as it MAY, | EQ-ui-ta-ble AC-cess and HU-man au-TON-o-my | re-MAIN non-ne-GO-ti-a-ble.",
+      "mmPhonetic": "သ ယူ-တီ-လီ-တဲ-ရီ-ယန် ဂိန်းစ် အာ အန်-ဒီ-နိုင်း-အ-ဘယ်လ် | ဘီ သက် အက်စ် အစ် မေ | အက်ခ်-ကွီ-တ-ဘယ်လ် အက်ခ်-ဆက်စ် အန် ဟျူး-မန် အော-တော့-န-မီ | ရီ-မိန်း နွန်-နီ-ဂို-ရှီ-အ-ဘယ်လ်",
+      "meaningMm": "အကျိုးရလဒ်ပိုင်း တိုးတက်မှုများမှာ မငြင်းနိုင်ပါ — သို့သော်လည်း တရားမျှတစွာ လက်လှမ်းမီမှုနှင့် လူသား၏ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်တို့သည် အပေးအယူမလုပ်နိုင်သော စံနှုန်းများဖြစ်သည်။",
+      "usageTipMm": "'be that as it may' အပြီးတွင် ခဏရပ်ကာ အေးဆေးတည်ငြိမ်သော အသံဖြင့် ဆက်ပြောခြင်းဖြင့် ဩဇာတိက္ကမရှိသော ဆွေးနွေးဟန်ကို ဖန်တီးပါ။"
+    },
+    {
+      "id": "c2-u4-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 1: Conditional Ethical Warning",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — ကျင့်ဝတ်ဆိုင်ရာ သတိပေးချက်",
+      "promptEn": "Stress 'equitable' and 'complicity', keeping your delivery calm and crisp.",
+      "promptMm": "တည်ငြိမ်ပြတ်သားသော လေသံဖြင့် 'equitable' နှင့် 'complicity' တို့ကို ဖိထွက်လိုက်ဆိုပါ။",
+      "targetText": "Should our platform monetize user data without informed consent, commercial success cannot mask institutional complicity.",
+      "mmPhonetic": "ရှုဒ် အာဝါ ပလက်-ဖောင်း မွန်-နီ-တိုက်စ် ယူ-ဇာ ဒေ-တာ ဝစ်သောက် အင်-ဖောင်းမ် ကွန်-ဆန့် | က-မာ-ရှယ်လ် ဆက်ခ်-ဆက်စ် ကန်-နော့တ် မက်စ်ခ် အင်-စတီ-ကျူး-ရှင်-နယ်လ် ကမ်-ပလစ်-ဆ-တီ",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u4-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 2: Universal Normative Duty",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — အမြဲတည်မြဲရမည့် စံနှုန်းတာဝန်",
+      "promptEn": "Balance the rising pitch on 'short-term profit' against the firm landing on 'normative standards'.",
+      "promptMm": "'short-term profit' တွင် အသံအနည်းငယ်တင်ပြီး 'normative standards' ကို ပြတ်သားစွာ ပိတ်သိမ်းလိုက်ဆိုပါ။",
+      "targetText": "Whether markets reward short-term profit or penalize restraint, deontological duty requires upholding normative standards.",
+      "mmPhonetic": "ဝှဲ-သာ မာ-ကက်စ် ရီ-ဝေါ့ဒ် ရှော့တ်-ထမ်း ပရော့-ဖစ် အော ပီ-န-လိုက်စ် ရီ-စထရိန့် | ဒီ-အွန်-တ-လော့ဂျ်-ဂျီ-ကယ်လ် ဒျူး-တီ ရီ-ကွိုင်း-ယားစ် အပ်-ဟိုးလ်-ဒင်း နော-မ-တစ်ဗ် စတန်း-ဒတ်စ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u4-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Pushing Back on Pure Utilitarianism",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ — အကျိုးရလဒ်သက်သက်အမြင်ကို ပြန်လည်ချိန်ညှိခြင်း",
+      "partnerName": "U Soe Moe",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "If this automated credit-scoring model approves eighty percent of urban loans twice as fast, why hold up launch over a small rural accuracy gap?",
+      "partnerLineMm": "ဒီအလိုအလျောက် ချေးငွေအကဲဖြတ်စနစ်က မြို့ပြချေးငွေ ၈၀ ရာခိုင်နှုန်းကို နှစ်ဆပိုမြန်အောင် ခွင့်ပြုပေးနိုင်တယ်ဆိုရင် ကျေးလက်ဘက်က အနည်းငယ်လွဲချော်မှုလေးအတွက် ဘာလို့ဆိုင်းငံ့ထားမှာလဲ။",
+      "userPromptEn": "Acknowledge the speed gain, then pivot with 'Be that as it may' to highlight equitable access and deontological responsibility.",
+      "userPromptMm": "မြန်ဆန်မှုအကျိုးကျေးဇူးကို အသိအမှတ်ပြုပြီး 'Be that as it may' ဖြင့် တရားမျှတစွာ လက်လှမ်းမီမှုနှင့် တာဝန်ဝတ္တရားကို ထောက်ပြပါ။",
+      "expectedKeywords": [
+        "be that as it may",
+        "equitable",
+        "utilitarian",
+        "deontological",
+        "complicity"
+      ]
+    },
+    {
+      "id": "c2-u4-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Setting a Normative Red Line",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ — စံနှုန်းဆိုင်ရာ အနီရောင်မျဉ်း သတ်မှတ်ခြင်း",
+      "partnerName": "Dr. Thiri",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our research consortium wants to share patient records with an external analytics vendor without re-collecting consent. What safeguard should we insist on?",
+      "partnerLineMm": "ကျွန်မတို့ သုတေသနအဖွဲ့က လူနာမှတ်တမ်းတွေကို သဘောတူညီချက်ထပ်မယူဘဲ ပြင်ပဒေတာကုမ္ပဏီတစ်ခုနဲ့ မျှဝေချင်နေတယ်။ ဘယ်လိုအကာအကွယ်မျိုးကို မဖြစ်မနေတောင်းဆိုသင့်လဲ။",
+      "userPromptEn": "Use 'Should + S + V1' and 'Whether… or…' to defend patient autonomy and transparent consent.",
+      "userPromptMm": "'Should + S + V1' နှင့် 'Whether… or…' တို့ကိုသုံး၍ လူနာ၏ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်နှင့် ပွင့်လင်းသောသဘောတူညီချက်ကို ကာကွယ်ပြောဆိုပါ။",
+      "expectedKeywords": [
+        "should",
+        "whether",
+        "autonomy",
+        "normative"
+      ]
+    },
+    {
+      "id": "c2-u4-l3-s7",
+      "type": "mcq",
+      "titleEn": "Evaluating Ethical Persuasion Tone",
+      "titleMm": "ကျင့်ဝတ်ဆွဲဆောင်မှု လေသံစစ်ဆေးခြင်း",
+      "promptEn": "Which spoken objection best balances practical empathy with firm ethical rigor?",
+      "promptMm": "လက်တွေ့စာနာနားလည်မှုနှင့် ခိုင်မာသော ကျင့်ဝတ်စံနှုန်းကို အကောင်းဆုံးဟန်ချက်ညီစေသည့် ကန့်ကွက်စကားမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Anyone who supports faster triage clearly has no conscience.",
+          "textMm": "ပိုမြန်တဲ့ ဦးစားပေးစနစ်ကို ထောက်ခံသူတိုင်းဟာ ကိုယ်ချင်းစာစိတ် လုံးဝမရှိသူတွေပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "The operational savings are substantial; be that as it may, should the tool penalize vulnerable patients, we cannot proceed without redesign.",
+          "textMm": "လုပ်ငန်းကုန်ကျစရိတ် သက်သာမှုက ကြီးမားပါတယ် — သို့သော်လည်း ဒီစနစ်က ထိခိုက်လွယ်တဲ့လူနာတွေကို နစ်နာစေမယ်ဆိုရင် ပြန်လည်မပြင်ဆင်ဘဲ ဆက်မလုပ်နိုင်ပါဘူး။"
+        },
+        {
+          "id": "c",
+          "textEn": "Ethics is just a philosophy class topic and does not apply to real budgets.",
+          "textMm": "ကျင့်ဝတ်ဆိုတာ ဒဿနိကစာသင်ခန်းထဲက အကြောင်းအရာသက်သက်ဖြစ်ပြီး တကယ့်ဘတ်ဂျက်နဲ့ မသက်ဆိုင်ပါဘူး။"
+        },
+        {
+          "id": "d",
+          "textEn": "Let's launch now and worry about fairness only if journalists find out.",
+          "textMm": "အခုစတင်လိုက်ပြီး သတင်းထောက်တွေ သိသွားမှပဲ တရားမျှတမှုကို စိတ်ပူကြတာပေါ့။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Measured, fair, and immovable on core duty—classic C2 ethical leadership.",
+      "feedbackMm": "တည်ငြိမ်မျှတပြီး အဓိကကျင့်ဝတ်တာဝန်အပေါ် ခိုင်မာစွာရပ်တည်နိုင်သော C2 ခေါင်းဆောင်မှုလေသံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u4-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Ethical Terms to Real-World Decisions",
+      "titleMm": "ကျင့်ဝတ်ဝေါဟာရများနှင့် လက်တွေ့ဆုံးဖြတ်ချက် တွဲစပ်ခြင်း",
+      "promptEn": "Match each ethical concept to its accurate Myanmar meaning.",
+      "promptMm": "ကျင့်ဝတ်သဘောတရားတစ်ခုစီကို တိကျသော မြန်မာအနက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "utilitarian calculus",
+          "rightMm": "အများစုအတွက် အမြင့်ဆုံးအကျိုးရလဒ် တွက်ချက်မှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "deontological duty",
+          "rightMm": "အကျိုးရလဒ်မည်သို့ပင်ဖြစ်စေ လိုက်နာရမည့် တာဝန်ဝတ္တရား"
+        },
+        {
+          "id": "p3",
+          "leftEn": "passive complicity",
+          "rightMm": "မတရားမှုကို သိလျက်နှင့် နှုတ်ဆိတ်နေခြင်းဖြင့် ကြံရာပါဖြစ်မှု"
+        },
+        {
+          "id": "p4",
+          "leftEn": "normative judgment",
+          "rightMm": "မည်သည့်တန်ဖိုးကို ဦးစားပေးသင့်သည်ဟူသော စံနှုန်းဆုံးဖြတ်ချက်"
+        }
+      ],
+      "feedbackEn": "All four philosophical distinctions accurately mapped.",
+      "feedbackMm": "ဒဿနိကသဘောတရား ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u4-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a 'Whether… or…' Ethical Principle",
+      "titleMm": "'Whether… or…' ကျင့်ဝတ်မူဝါဒဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to state a universal ethical standard.",
+      "promptMm": "မည်သည့်အခြေအနေတွင်မဆို တည်မြဲရမည့် ကျင့်ဝတ်စံနှုန်းဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "အလိုအလျောက်စနစ်က ကုန်ကျစရိတ်လျှော့ချပေးသည်ဖြစ်စေ၊ မလျှော့ချပေးသည်ဖြစ်စေ လူသား၏ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်ကို လေးစားရမည်။",
+      "scrambledWords": [
+        "human autonomy",
+        "Whether automation",
+        "must remain respected.",
+        "lowers costs or not,"
+      ],
+      "correctOrder": [
+        "Whether automation",
+        "lowers costs or not,",
+        "human autonomy",
+        "must remain respected."
+      ],
+      "feedbackEn": "Clean, authoritative statement of a universal deontological safeguard.",
+      "feedbackMm": "တိကျပြတ်သားပြီး ဩဇာရှိသော ကျင့်ဝတ်စံနှုန်းဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u4-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "The gains are undeniable; be that as it may, …",
+          "mm": "အကျိုးကျေးဇူးမှာ မငြင်းနိုင်ပါ — သို့သော်လည်း…"
+        },
+        {
+          "en": "Should a tool reproduce inequity, …",
+          "mm": "စနစ်တစ်ခုက မမျှတမှုကို ဖြစ်ပေါ်စေမည်ဆိုပါက…"
+        },
+        {
+          "en": "Whether X or Y, autonomy remains non-negotiable.",
+          "mm": "X ဖြစ်စေ Y ဖြစ်စေ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်သည် အပေးအယူမလုပ်နိုင်ပါ။"
+        }
+      ],
+      "closingNoteEn": "Next, you will read an analytical essay on moral hazard, paternalism, and proportionality in governance.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အုပ်ချုပ်မှုစနစ်ရှိ ကျင့်ဝတ်အန္တရာယ်၊ အုပ်ထိန်းသူဆန်သော ဝင်ရောက်စွက်ဖက်မှုနှင့် အချိုးညီမှုဆိုင်ရာ ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

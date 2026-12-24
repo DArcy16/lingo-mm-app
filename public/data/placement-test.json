@@ -1,0 +1,328 @@
+{
+  "version": "1.0.0",
+  "titleEn": "4-Skill CEFR Placement Test",
+  "titleMm": "ကျွမ်းကျင်မှု ၄ မျိုး CEFR အဆင့်စစ်ဆေးခြင်း",
+  "subtitleEn": "Real-world Listening, Speaking, Reading, and Writing tasks from A1 to C2. Takes about 5 minutes.",
+  "subtitleMm": "နားထောင်၊ ပြောဆို၊ ဖတ်ရှု၊ ရေးသား စွမ်းရည် ၄ မျိုးကို A1 မှ C2 အထိ လက်တွေ့စစ်ဆေးပြီး သင့်အဆင့်မှ တိုက်ရိုက်စတင်နိုင်ပါသည်။",
+  "estimatedMinutes": 5,
+  "bands": {
+    "band1": {
+      "id": "band1",
+      "labelEn": "Stage 1 · Everyday Foundations",
+      "labelMm": "အဆင့် ၁ · နေ့စဉ်အခြေခံ",
+      "cefrRange": "A1–A2",
+      "tasks": [
+        {
+          "id": "b1-listening",
+          "band": "band1",
+          "skill": "listening",
+          "taskType": "listening_detail",
+          "titleEn": "Café Order",
+          "instructionEn": "Listen to the short café dialogue and select what the customer orders.",
+          "speechRate": 0.85,
+          "contextEn": "At a neighborhood coffee shop in the morning.",
+          "audioLines": [
+            {
+              "speaker": "Barista",
+              "text": "Good morning! What can I get for you today?"
+            },
+            {
+              "speaker": "Customer",
+              "text": "Hi! Can I have one iced latte with oat milk, please? And a warm croissant."
+            },
+            {
+              "speaker": "Barista",
+              "text": "Sure thing. That will be six dollars. Have a seat at table four."
+            }
+          ],
+          "promptEn": "What did the customer order?",
+          "interactionMode": "mcq",
+          "options": [
+            { "id": "a", "text": "A hot americano and a chocolate muffin" },
+            { "id": "b", "text": "An iced latte with oat milk and a warm croissant" },
+            { "id": "c", "text": "Two iced green teas and a cheese sandwich" },
+            { "id": "d", "text": "A small cappuccino with soy milk only" }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "b1-speaking",
+          "band": "band1",
+          "skill": "speaking",
+          "taskType": "speaking_read_aloud",
+          "titleEn": "Everyday Introduction",
+          "instructionEn": "Read the sentence aloud clearly at a natural pace.",
+          "speechRate": 0.9,
+          "contextEn": "Introducing yourself and your morning routine to a new classmate.",
+          "targetText": "I usually wake up at seven and drink coffee before work.",
+          "keyWords": ["usually", "wake", "seven", "drink", "coffee", "work"]
+        },
+        {
+          "id": "b1-reading",
+          "band": "band1",
+          "skill": "reading",
+          "taskType": "reading_evidence",
+          "titleEn": "Quick Text Message",
+          "instructionEn": "Read the chat message and choose the accurate statement.",
+          "format": "chat",
+          "headerEn": "Messages · Su Su",
+          "senderOrSource": "Su Su · 9:15 AM",
+          "passage": [
+            "Hey! Are we still meeting at Blue Cup Café today?",
+            "My bus is running a little late, so I won't make it by 10:00. Can we meet at 10:30 instead? I'll grab a table near the window."
+          ],
+          "promptEn": "Why did Su Su send this message?",
+          "interactionMode": "mcq",
+          "options": [
+            { "id": "a", "text": "She wants to cancel the meeting completely." },
+            { "id": "b", "text": "She wants to move the meeting from 10:00 to 10:30 because her bus is late." },
+            { "id": "c", "text": "She is already sitting at the café waiting." },
+            { "id": "d", "text": "She wants to change the location to a different restaurant." }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "b1-writing",
+          "band": "band1",
+          "skill": "writing",
+          "taskType": "writing_task",
+          "mode": "word_order",
+          "titleEn": "Build a Natural Sentence",
+          "instructionEn": "Tap the words in the correct English order to form a complete sentence.",
+          "promptEn": "Arrange the words to describe a weekend visit.",
+          "scrambledWords": ["visited", "last", "My", "sister", "Mandalay", "weekend."],
+          "correctOrder": ["My", "sister", "visited", "Mandalay", "last", "weekend."],
+          "modelAnswerEn": "My sister visited Mandalay last weekend."
+        }
+      ]
+    },
+    "band2": {
+      "id": "band2",
+      "labelEn": "Stage 2 · Independent Workplace & Travel",
+      "labelMm": "အဆင့် ၂ · လုပ်ငန်းခွင်နှင့် ခရီးသွား",
+      "cefrRange": "B1–B2",
+      "tasks": [
+        {
+          "id": "b2-listening",
+          "band": "band2",
+          "skill": "listening",
+          "taskType": "listening_dictation",
+          "titleEn": "Airport Gate Announcement",
+          "instructionEn": "Listen to the travel announcement and type the new boarding gate number.",
+          "speechRate": 1.0,
+          "contextEn": "Departure lounge announcement before an international flight.",
+          "audioLines": [
+            {
+              "speaker": "Announcer",
+              "text": "Attention passengers traveling on Flight 408 to Singapore. Due to a late arriving aircraft, boarding has been delayed by twenty-five minutes."
+            },
+            {
+              "speaker": "Announcer",
+              "text": "Please also note a gate change: Flight 408 will now depart from Gate B14 instead of Gate A9. Thank you for your patience."
+            }
+          ],
+          "promptEn": "Complete the passenger note with the new gate:",
+          "interactionMode": "fill",
+          "sentenceBefore": "Flight 408 has been moved to Gate",
+          "sentenceAfter": "and is delayed by 25 minutes.",
+          "acceptedAnswers": ["B14", "b14", "B 14", "b 14"]
+        },
+        {
+          "id": "b2-speaking",
+          "band": "band2",
+          "skill": "speaking",
+          "taskType": "speaking_read_aloud",
+          "titleEn": "Sharing an Opinion",
+          "instructionEn": "Read this workplace opinion smoothly, linking words naturally.",
+          "speechRate": 1.0,
+          "contextEn": "Giving a clear reason during a team discussion.",
+          "targetText": "Although remote work saves commuting time, meeting in person still helps teams solve complex problems faster.",
+          "keyWords": ["although", "remote", "commuting", "person", "solve", "complex", "faster"]
+        },
+        {
+          "id": "b2-reading",
+          "band": "band2",
+          "skill": "reading",
+          "taskType": "reading_evidence",
+          "titleEn": "Workplace Update Email",
+          "instructionEn": "Read the email and identify the writer's main request and tone.",
+          "format": "email",
+          "headerEn": "Subject: Rescheduling Thursday's Launch Review",
+          "senderOrSource": "From: Maya Lin (Product Lead) · To: Marketing & Engineering",
+          "passage": [
+            "Hi everyone, thanks for pulling the Q3 campaign metrics together ahead of schedule. While the design assets are ready, our analytics team flagged a minor tracking discrepancy on mobile sign-ups that needs a quick audit before we finalize projections.",
+            "Rather than rushing through incomplete numbers on Thursday morning, I'd like to move the launch review to Friday at 2:00 PM. Please let me know by end of day if that slot creates a conflict so we can adjust early."
+          ],
+          "promptEn": "What is the main reason Maya wants to move the meeting, and how would you describe her tone?",
+          "options": [
+            { "id": "a", "text": "The design assets are unfinished; her tone is frustrated and urgent." },
+            { "id": "b", "text": "Mobile sign-up data needs a quick audit first; her tone is organized and considerate." },
+            { "id": "c", "text": "The marketing team missed their deadline; her tone is critical." },
+            { "id": "d", "text": "She wants to cancel the launch review permanently; her tone is casual." }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "b2-writing",
+          "band": "band2",
+          "skill": "writing",
+          "taskType": "writing_task",
+          "mode": "rewrite",
+          "titleEn": "Error Correction & Rewrite",
+          "instructionEn": "Rewrite the sentence below to fix the tense and connector errors.",
+          "promptEn": "Correct the grammar so the sentence sounds natural in professional English:",
+          "sourceSentence": "I am working here since 2022, although I still enjoy learning new skills.",
+          "acceptedRewrites": [
+            "I have worked here since 2022, and I still enjoy learning new skills.",
+            "I have been working here since 2022, and I still enjoy learning new skills.",
+            "I've worked here since 2022, and I still enjoy learning new skills.",
+            "I've been working here since 2022, and I still enjoy learning new skills."
+          ],
+          "requiredKeywords": ["since 2022", "enjoy", "skills"],
+          "grammarPatterns": [
+            "\\b(have|['’]ve)\\s+(been\\s+working|worked)\\b",
+            "\\b(and|yet)\\b"
+          ],
+          "modelAnswerEn": "I have been working here since 2022, and I still enjoy learning new skills."
+        }
+      ]
+    },
+    "band3": {
+      "id": "band3",
+      "labelEn": "Stage 3 · Advanced Nuance & Executive Precision",
+      "labelMm": "အဆင့် ၃ · အဆင့်မြင့် နားလည်မှုနှင့် ကျွမ်းကျင်မှု",
+      "cefrRange": "C1–C2",
+      "tasks": [
+        {
+          "id": "b3-listening",
+          "band": "band3",
+          "skill": "listening",
+          "taskType": "listening_detail",
+          "titleEn": "Executive Strategy Exchange",
+          "instructionEn": "Listen closely to the subtle disagreement and choose what the second speaker implies.",
+          "speechRate": 1.1,
+          "contextEn": "Two directors discussing an aggressive expansion timeline.",
+          "audioLines": [
+            {
+              "speaker": "Director A",
+              "text": "If we compress onboarding into two weeks, we could enter three regional markets before the fiscal quarter closes."
+            },
+            {
+              "speaker": "Director B",
+              "text": "That certainly looks compelling on paper. I just wonder whether our support infrastructure won't end up paying the price once retention figures come in next spring."
+            }
+          ],
+          "promptEn": "What is Director B subtly implying?",
+          "interactionMode": "mcq",
+          "options": [
+            { "id": "a", "text": "She fully endorses the two-week timeline without reservations." },
+            { "id": "b", "text": "She thinks rushing expansion may overload support and hurt customer retention later." },
+            { "id": "c", "text": "She believes the company lacks the budget to print onboarding manuals." },
+            { "id": "d", "text": "She wants to delay expansion until at least two years from now." }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "b3-speaking",
+          "band": "band3",
+          "skill": "speaking",
+          "taskType": "speaking_read_aloud",
+          "titleEn": "Diplomatic Executive Statement",
+          "instructionEn": "Deliver this statement clearly with confident stress and pacing.",
+          "speechRate": 1.05,
+          "contextEn": "Balancing ambition with risk during a board review.",
+          "targetText": "While the proposal is undeniably ambitious, we should phase the rollout so that quality is never compromised for speed.",
+          "keyWords": ["proposal", "undeniably", "ambitious", "phase", "rollout", "quality", "compromised"]
+        },
+        {
+          "id": "b3-reading",
+          "band": "band3",
+          "skill": "reading",
+          "taskType": "reading_evidence",
+          "titleEn": "Editorial Analysis",
+          "instructionEn": "Read the editorial excerpt and identify the author's underlying argument.",
+          "format": "editorial",
+          "headerEn": "Opinion · The Paradox of Instant Efficiency",
+          "senderOrSource": "Global Policy Review",
+          "passage": [
+            "Automation rarely fails because its algorithms are slow; it falters when institutions mistake frictionless output for sound judgment. When every approval is reduced to a single click, the quiet pauses that once invited scrutiny disappear—and with them, the habit of asking whether a technically flawless decision is actually the right one."
+          ],
+          "promptEn": "Which statement best captures the author's central critique?",
+          "options": [
+            { "id": "a", "text": "Modern algorithms are still too slow to replace manual workflows." },
+            { "id": "b", "text": "Eliminating all friction can erode thoughtful oversight and ethical judgment." },
+            { "id": "c", "text": "Institutions should abandon automation altogether and return to paper records." },
+            { "id": "d", "text": "Single-click approvals always guarantee more accurate outcomes." }
+          ],
+          "correctOptionId": "b"
+        },
+        {
+          "id": "b3-writing",
+          "band": "band3",
+          "skill": "writing",
+          "taskType": "writing_task",
+          "mode": "short_answer",
+          "titleEn": "Concise Executive Rewrite",
+          "instructionEn": "Rewrite the blunt message below into a diplomatic, formal 1–2 sentence executive update (15–45 words).",
+          "promptEn": "Original blunt message: \"Your team's report was late and missed key numbers, so we can't present it to the client tomorrow. Fix it by noon.\"",
+          "requiredKeywords": [
+            "report|figures|numbers|data",
+            "client|presentation",
+            "noon|revised|updated"
+          ],
+          "grammarPatterns": [
+            "\\b(appreciate|thank|would|could|please|recommend|suggest|ensure)\\b",
+            "\\b(prior to|before|by noon|in order to|so that|ahead of)\\b"
+          ],
+          "minWords": 15,
+          "maxWords": 50,
+          "modelAnswerEn": "To ensure our client presentation is complete, could your team incorporate the missing figures and share the revised report by noon tomorrow?"
+        }
+      ]
+    }
+  },
+  "levelDescriptions": {
+    "A1": {
+      "titleEn": "A1 · Beginner",
+      "titleMm": "A1 · အခြေခံစတင်သူ",
+      "summaryEn": "You are building core everyday phrases, essential vocabulary, and English SVO sentence order with full Burmese support.",
+      "summaryMm": "နေ့စဉ်သုံး စကားစုများ၊ အခြေခံဝေါဟာရများနှင့် အင်္ဂလိပ်ဝါကျတည်ဆောက်ပုံ (SVO) ကို မြန်မာအကူအညီအပြည့်ဖြင့် စတင်လေ့လာရန် အသင့်တော်ဆုံးဖြစ်ပါသည်။",
+      "startingVocabDay": 1
+    },
+    "A2": {
+      "titleEn": "A2 · Elementary",
+      "titleMm": "A2 · အခြေခံတတ်မြောက်သူ",
+      "summaryEn": "You handle simple daily conversations and short messages. Next, expand your fluency with past/future tenses and practical situations.",
+      "summaryMm": "နေ့စဉ်ရိုးရှင်းသော စကားပြောနှင့် မက်ဆေ့ချ်များကို နားလည်နိုင်ပါပြီ။ အတိတ်/အနာဂတ်ကာလများနှင့် လက်တွေ့အခြေအနေများကို ဆက်လက်တိုးချဲ့လေ့လာနိုင်ပါသည်။",
+      "startingVocabDay": 51
+    },
+    "B1": {
+      "titleEn": "B1 · Intermediate",
+      "titleMm": "B1 · အလယ်အလတ်အဆင့်",
+      "summaryEn": "You can follow clear workplace and travel English and share opinions. Ready to sharpen connectors, conditionals, and natural phrasing.",
+      "summaryMm": "လုပ်ငန်းခွင်နှင့် ခရီးသွားအင်္ဂလိပ်စာကို နားလည်ပြီး ထင်မြင်ချက်ပေးနိုင်ပါပြီ။ ဝါကျဆက်စပ်ပုံနှင့် သဘာဝကျသော အသုံးအနှုန်းများကို ဆက်လက်လေ့ကျင့်နိုင်ပါသည်။",
+      "startingVocabDay": 101
+    },
+    "B2": {
+      "titleEn": "B2 · Upper-Intermediate",
+      "titleMm": "B2 · အလယ်အလတ်အထက်အဆင့်",
+      "summaryEn": "You communicate confidently on complex topics and workplace emails. Ready to master subtle tone, persuasion, and idiomatic precision.",
+      "summaryMm": "လုပ်ငန်းခွင်အီးမေးလ်နှင့် ရှုပ်ထွေးသောအကြောင်းအရာများကို ယုံကြည်မှုရှိရှိ ဆွေးနွေးနိုင်ပါပြီ။ အသုံးအနှုန်းနက်နဲမှုနှင့် လေသံထိန်းညှိမှုကို ဆက်လက်မြှင့်တင်နိုင်ပါသည်။",
+      "startingVocabDay": 151
+    },
+    "C1": {
+      "titleEn": "C1 · Advanced",
+      "titleMm": "C1 · အဆင့်မြင့်ကျွမ်းကျင်သူ",
+      "summaryEn": "You catch implied meaning, nuance, and executive register with ease. Ready to refine rhetorical precision and high-level writing.",
+      "summaryMm": "သွယ်ဝိုက်အဓိပ္ပာယ်၊ အသုံးအနှုန်းနက်နဲမှုနှင့် လုပ်ငန်းခွင်အဆင့်မြင့်ဘာသာစကားကို ကောင်းစွာနားလည်ပါသည်။ အဆင့်မြင့်အရေးအသားနှင့် ဆွေးနွေးမှုစွမ်းရည်ကို ပိုမိုချွန်ထက်အောင် လေ့ကျင့်နိုင်ပါသည်။",
+      "startingVocabDay": 201
+    },
+    "C2": {
+      "titleEn": "C2 · Mastery",
+      "titleMm": "C2 · အမြင့်ဆုံးကျွမ်းကျင်သူ",
+      "summaryEn": "You demonstrate near-native command across all four skills, handling subtle subtext and executive communication effortlessly.",
+      "summaryMm": "ကျွမ်းကျင်မှု ၄ မျိုးလုံးတွင် အမြင့်ဆုံးအဆင့် ကျွမ်းကျင်မှုရှိပြီး နက်နဲသောအဓိပ္ပာယ်နှင့် အဆင့်မြင့်ဆက်သွယ်ရေးကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ပါသည်။",
+      "startingVocabDay": 251
+    }
+  }
+}

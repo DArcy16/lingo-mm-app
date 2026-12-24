@@ -1,0 +1,234 @@
+{
+  "lessonId": "a1-u6-l6",
+  "unitId": "a1-u6",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Places & Directions: Unit Boss Quiz",
+  "titleMm": "နေရာများနှင့် လမ်းညွှန်ခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u7-l1",
+  "slides": [
+    {
+      "id": "a1-u6-l6-s1",
+      "type": "mcq",
+      "promptEn": "Which phrase means 'မျက်နှာချင်းဆိုင်မှာ'?",
+      "promptMm": "'မျက်နှာချင်းဆိုင်မှာ' လို့ အဓိပ္ပာယ်ရတဲ့ စကားစုကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "next to",
+          "textMm": "ဘေးမှာ"
+        },
+        {
+          "id": "b",
+          "textEn": "across from",
+          "textMm": "မျက်နှာချင်းဆိုင်မှာ"
+        },
+        {
+          "id": "c",
+          "textEn": "turn left",
+          "textMm": "ဘယ်ဘက်ကွေ့ပါ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Across from' means facing something on the other side of the street.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'across from' ဆိုတာ လမ်းတစ်ဖက်ခြမ်း မျက်နှာချင်းဆိုင်မှာ ရှိတာကို ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l6-s2",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the polite direction question.",
+      "promptMm": "ယဉ်ကျေးသော လမ်းမေးဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Excuse me, ",
+        " is the nearest pharmacy?"
+      ],
+      "correctAnswers": [
+        "where"
+      ],
+      "wordBank": [
+        "where",
+        "who",
+        "when"
+      ],
+      "hintMm": "နေရာမေးရင် 'where' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! 'Excuse me, where is the nearest pharmacy?'",
+      "feedbackMm": "မှန်ပါတယ်။ နေရာမေးတဲ့အခါ 'where' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l6-s3",
+      "type": "mcq",
+      "promptEn": "Listen to the audio. What is right next to the green pharmacy?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး အစိမ်းရောင်ဆေးဆိုင်ဘေးမှာ ဘာရှိလဲ ရွေးပါ။",
+      "audioText": "Yes, you will see a green pharmacy right next to the bakery. It is only a three-minute walk.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The bakery",
+          "textMm": "မုန့်တိုက်"
+        },
+        {
+          "id": "b",
+          "textEn": "The school",
+          "textMm": "ကျောင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "The hotel",
+          "textMm": "ဟိုတယ်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! The green pharmacy is right next to the bakery.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ မုန့်တိုက် (bakery) ဘေးကပ်လျက်မှာ ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l6-s4",
+      "type": "word_order",
+      "promptEn": "Put the words in the right order to give directions.",
+      "promptMm": "လမ်းညွှန်ဝါကျ မှန်ကန်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "တည့်တည့်သွားပြီး ညာဘက်ကွေ့ပါ။",
+      "scrambledWords": [
+        "right.",
+        "turn",
+        "and",
+        "straight",
+        "Go"
+      ],
+      "correctOrder": [
+        "Go",
+        "straight",
+        "and",
+        "turn",
+        "right."
+      ],
+      "feedbackEn": "Perfect! 'Go straight and turn right.'",
+      "feedbackMm": "ဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l6-s5",
+      "type": "match_pairs",
+      "promptEn": "Match each place or direction phrase with its Myanmar meaning.",
+      "promptMm": "နေရာနှင့် လမ်းညွှန်စကားလုံးများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "pharmacy",
+          "rightText": "ဆေးဆိုင်",
+          "audioText": "pharmacy"
+        },
+        {
+          "id": "b2",
+          "leftText": "bus stop",
+          "rightText": "ဘတ်စ်ကားမှတ်တိုင်",
+          "audioText": "bus stop"
+        },
+        {
+          "id": "b3",
+          "leftText": "corner",
+          "rightText": "လမ်းထောင့်",
+          "audioText": "corner"
+        },
+        {
+          "id": "b4",
+          "leftText": "next to",
+          "rightText": "ဘေးကပ်လျက်မှာ",
+          "audioText": "next to"
+        }
+      ],
+      "feedbackEn": "All four pairs matched accurately!",
+      "feedbackMm": "လေးတွဲလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l6-s6",
+      "type": "true_false",
+      "promptEn": "Read the directions and decide: True or False?",
+      "promptMm": "လမ်းညွှန်ချက်ကို ဖတ်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "excerptEn": "Our bookstore is on your right, right next to the pharmacy and across from the small park.",
+      "statementEn": "The bookstore is across from the small park.",
+      "statementMm": "စာအုပ်ဆိုင်က ပန်းခြံလေးနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိတယ်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! It is next to the pharmacy and across from the small park.",
+      "feedbackMm": "မှန်ပါတယ်။ စာအုပ်ဆိုင်က ပန်းခြံလေးနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l6-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the direction sentence with the right verb.",
+      "promptMm": "လမ်းညွှန်ဝါကျအတွက် မှန်ကန်သော ကြိယာကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "",
+        " left at the traffic light."
+      ],
+      "correctAnswers": [
+        "Turn"
+      ],
+      "wordBank": [
+        "Turn",
+        "Across",
+        "Next"
+      ],
+      "hintMm": "ဘယ်ဘက်ကွေ့ပါ လို့ ပြောရင် 'Turn left' ကို သုံးပါတယ်။",
+      "feedbackEn": "Correct! 'Turn left at the traffic light.'",
+      "feedbackMm": "မှန်ပါတယ်။ 'Turn left' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l6-s8",
+      "type": "word_order",
+      "promptEn": "Arrange the words to tell someone where the bus stop is.",
+      "promptMm": "ဘတ်စ်ကားမှတ်တိုင်က ပန်းခြံနဲ့ မျက်နှာချင်းဆိုင်မှာရှိတယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "ဘတ်စ်ကားမှတ်တိုင်က ပန်းခြံနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိတယ်။",
+      "scrambledWords": [
+        "park.",
+        "the",
+        "from",
+        "across",
+        "is",
+        "stop",
+        "bus",
+        "The"
+      ],
+      "correctOrder": [
+        "The",
+        "bus",
+        "stop",
+        "is",
+        "across",
+        "from",
+        "the",
+        "park."
+      ],
+      "feedbackEn": "Awesome! Clean, clear location sentence.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l6-s9",
+      "type": "short_answer",
+      "promptEn": "Final Boss Challenge: Write 2 sentences giving simple walking directions to a pharmacy or café.",
+      "promptMm": "နောက်ဆုံးစိန်ခေါ်မှု — ဆေးဆိုင် သို့မဟုတ် ကော်ဖီဆိုင်တစ်ခုဆီ လမ်းညွှန်ပေးတဲ့ ဝါကျ ၂ ကြောင်း ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Example: Go straight and turn left at the corner. The pharmacy is next to the bakery.",
+      "requiredKeywords": [
+        "straight",
+        "turn"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'Go straight' and 'Turn left/right'",
+          "mm": "'Go straight' နဲ့ 'Turn left/right' ကို သုံးထားတယ်"
+        },
+        {
+          "en": "Mentioned a landmark using 'next to' or 'across from'",
+          "mm": "'next to' သို့မဟုတ် 'across from' နဲ့ အထင်ကရနေရာ ထည့်ရေးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "Go straight for two minutes and turn right at the corner. The pharmacy is next to the bakery, across from the park.",
+      "modelAnswerMm": "နှစ်မိနစ်လောက် တည့်တည့်သွားပြီး လမ်းထောင့်မှာ ညာဘက်ကွေ့ပါ။ ဆေးဆိုင်က မုန့်တိုက်ဘေး၊ ပန်းခြံနဲ့ မျက်နှာချင်းဆိုင်မှာ ရှိပါတယ်။",
+      "feedbackEn": "Unit 6 Boss Quiz complete! You're ready for Unit 7: Weather & Seasons.",
+      "feedbackMm": "အခန်း (၆) Boss Quiz ပြီးဆုံးပါပြီ! အခန်း (၇) ကို ဆက်လေ့လာဖို့ အဆင်သင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

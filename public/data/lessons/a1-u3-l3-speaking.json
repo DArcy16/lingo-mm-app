@@ -1,0 +1,206 @@
+{
+  "lessonId": "a1-u3-l3",
+  "unitId": "a1-u3",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Daily Routines & Time: Speaking & Shadowing",
+  "titleMm": "နေ့စဉ်လုပ်ငန်းစဉ်နှင့် အချိန် — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u3-l4",
+  "slides": [
+    {
+      "id": "a1-u3-l3-s1",
+      "type": "intro",
+      "titleEn": "Share Your Daily Rhythm",
+      "titleMm": "သင့်တစ်နေ့တာအချိန်ဇယားကို သွက်သွက်လက်လက် ပြောဆိုခြင်း",
+      "scenarioEn": "Practice stressing action verbs and clock times so people catch your schedule effortlessly.",
+      "scenarioMm": "အဓိကလုပ်ဆောင်ချက်တွေနဲ့ နာရီအချိန်တွေကို အသံဖိပြောပြီး တစ်နေ့တာအကြောင်း ယုံကြည်မှုရှိရှိ ပြောတတ်အောင် လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Ask and answer 'What time do you...?' smoothly in two realistic roleplay turns.",
+      "goalMm": "'What time do you...?' အမေးအဖြေများကို စကားပြောအတို ၂ ခုဖြင့် ချောမွေ့စွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u3-l3-s2",
+      "type": "speaking_model",
+      "targetPhrase": "I wake up at six thirty!",
+      "syllables": [
+        {
+          "text": "I",
+          "stressed": false
+        },
+        {
+          "text": "WAKE",
+          "stressed": true
+        },
+        {
+          "text": "UP",
+          "stressed": true
+        },
+        {
+          "text": "at",
+          "stressed": false
+        },
+        {
+          "text": "SIX",
+          "stressed": true
+        },
+        {
+          "text": "THIR-ty",
+          "stressed": true
+        }
+      ],
+      "mmPhonetic": "အိုင် ဝိတ်ခ်-အပ်ပ် အက်တ် စစ်က်စ် သား-တီ",
+      "meaningMm": "ကျွန်တော် ၆ နာရီခွဲမှာ အိပ်ရာထတယ်!",
+      "usageTipMm": "WAKE UP နဲ့ SIX THIR-ty ကို ရှင်းရှင်းလင်းလင်း အသံဖိပြောပြီး I နဲ့ at ကို ပေါ့ပေါ့လေး ဖြတ်ပြောပါ။"
+    },
+    {
+      "id": "a1-u3-l3-s3",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 1: Practice your morning routine with clear pacing.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၁) — မနက်ခင်းလုပ်ငန်းစဉ်ကို အသံနားထောင်ပြီး လိုက်ပြောကြည့်ပါ။",
+      "targetText": "I wake up at six thirty and eat breakfast at seven.",
+      "mmPhonetic": "အိုင် ဝိတ်ခ်-အပ်ပ် အက်တ် စစ်က်စ် သားတီ အန် အိ-တ် ဘရက်ခ်ဖတ်စ်တ် အက်တ် ဆဲဗင်းန်။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u3-l3-s4",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 2: Practice talking about your evening study habit.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ညနေပိုင်း စာလေ့လာချိန်အကြောင်း လိုက်ပြောကြည့်ပါ။",
+      "targetText": "In the evening, I take a rest and study English at eight.",
+      "mmPhonetic": "အင်န် သီ အီးဗနင်း၊ အိုင် တိတ်ခ် အ ရက်စ်တ် အန် စတာဒီ အင်းဂလစ်ရှ် အက်တ် အိတ်တ်။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u3-l3-s5",
+      "type": "speaking_roleplay",
+      "partnerName": "Emma",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "What time do you usually wake up on weekdays?",
+      "partnerLineMm": "အလုပ်ဖွင့်ရက်တွေဆို မနက်ဘယ်နှနာရီ အိပ်ရာထလေ့ရှိလဲ။",
+      "userPromptEn": "I usually wake up at 6:30 and eat breakfast at 7 o'clock.",
+      "userPromptMm": "ပုံမှန် ၆ နာရီခွဲထပြီး ၇ နာရီမှာ မနက်စာစားပါတယ်လို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "wake up",
+        "breakfast",
+        "at"
+      ]
+    },
+    {
+      "id": "a1-u3-l3-s6",
+      "type": "speaking_roleplay",
+      "partnerName": "Tom",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "What do you do in the evening after work or class?",
+      "partnerLineMm": "အလုပ် ဒါမှမဟုတ် ကျောင်းပြီးတဲ့ ညနေပိုင်းမှာ ဘာလုပ်လေ့ရှိလဲ။",
+      "userPromptEn": "I take a rest, study English at 8:00, and go to bed at 10:30.",
+      "userPromptMm": "ခဏနားပြီး ည ၈ နာရီမှာ အင်္ဂလိပ်စာလေ့ကျင့်တယ်၊ ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တယ်လို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "rest",
+        "english",
+        "bed"
+      ]
+    },
+    {
+      "id": "a1-u3-l3-s7",
+      "type": "mcq",
+      "promptEn": "How do you politely ask someone what time they go to bed?",
+      "promptMm": "တစ်ဖက်လူကို ဘယ်နှနာရီ အိပ်ရာဝင်လဲလို့ ဘယ်လိုမေးမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "What time do you go to bed?",
+          "textMm": "What time do you go to bed?"
+        },
+        {
+          "id": "b",
+          "textEn": "When you going bed time?",
+          "textMm": "When you going bed time?"
+        },
+        {
+          "id": "c",
+          "textEn": "What clock are you bed?",
+          "textMm": "What clock are you bed?"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Natural and clear! 'What time do you + [verb]?' works for any daily habit.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'What time do you + [ကြိယာ]?' ပုံစံနဲ့ နေ့စဉ်အချိန်တိုင်းကို မေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l3-s8",
+      "type": "word_order",
+      "promptEn": "Arrange the words to ask about someone's morning wake-up time.",
+      "promptMm": "မနက်ဘယ်နှနာရီ အိပ်ရာထလဲလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မင်း ဘယ်နှနာရီ အိပ်ရာထလဲ။",
+      "scrambledWords": [
+        "up?",
+        "wake",
+        "you",
+        "do",
+        "time",
+        "What"
+      ],
+      "correctOrder": [
+        "What",
+        "time",
+        "do",
+        "you",
+        "wake",
+        "up?"
+      ],
+      "feedbackEn": "Perfect! 'What time do you wake up?' is an everyday conversation staple.",
+      "feedbackMm": "တိကျပါတယ်။ 'What time do you wake up?' လို့ သွက်သွက်လက်လက် မေးနိုင်ပါတယ်။",
+      "srsSeed": {
+        "term": "What time do you wake up?",
+        "meaningMm": "မင်း ဘယ်နှနာရီ အိပ်ရာထလဲ",
+        "exampleEn": "What time do you wake up on Sundays?"
+      }
+    },
+    {
+      "id": "a1-u3-l3-s9",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the natural reply about your evening routine.",
+      "promptMm": "ညနေပိုင်းလုပ်ငန်းစဉ်အကြောင်း ပြန်ဖြေတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "",
+        " the evening, I study English at 8 o'clock."
+      ],
+      "correctAnswers": [
+        "In"
+      ],
+      "wordBank": [
+        "In",
+        "At",
+        "On"
+      ],
+      "hintMm": "မနက်ပိုင်း/ညနေပိုင်း (the morning / the evening) ရှေ့မှာ 'In' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Right! Use 'In the morning / afternoon / evening' and 'at' for exact clock times.",
+      "feedbackMm": "မှန်ပါတယ်။ 'In the evening' လို့ သုံးပြီး နာရီအချိန်ရှေ့မှာတော့ 'at 8 o'clock' လို့ သုံးပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking On Time!",
+      "titleMm": "ပြောဆိုမှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "What time do you wake up?",
+          "mm": "မင်း ဘယ်နှနာရီ အိပ်ရာထလဲ။"
+        },
+        {
+          "en": "I wake up at 6:30 and eat breakfast at 7:00.",
+          "mm": "ကျွန်တော် ၆ နာရီခွဲထပြီး ၇ နာရီမှာ မနက်စာစားတယ်။"
+        },
+        {
+          "en": "In the evening, I take a rest and study English.",
+          "mm": "ညနေပိုင်းမှာ ခဏနားပြီး အင်္ဂလိပ်စာ လေ့ကျင့်တယ်။"
+        }
+      ],
+      "closingNoteEn": "Next: read about Ko Tun's busy weekday in Yangon and check tappable glossary tips.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်က ကိုထွန်းရဲ့ တစ်နေ့တာအချိန်ဇယားအကြောင်း ဖတ်ရှုလေ့လာပါမယ်။"
+    }
+  ]
+}

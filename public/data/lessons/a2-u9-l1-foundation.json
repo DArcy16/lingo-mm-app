@@ -1,0 +1,196 @@
+{
+  "lessonId": "a2-u9-l1",
+  "unitId": "a2-u9",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Describing People & Places: Foundation & Core Vocab",
+  "titleMm": "လူနှင့် နေရာများ ဖော်ပြပြောဆိုခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u9-l2",
+  "slides": [
+    {
+      "id": "a2-u9-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to A2 Unit 9",
+      "titleMm": "A2 အခန်း ၉ မှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "When you introduce a coworker or recommend your favorite tea shop to a visitor, relative clauses ('who', 'which/that', 'where') let you combine ideas into one smooth sentence.",
+      "scenarioMm": "အလုပ်ဖော်တစ်ယောက်ကို မိတ်ဆက်ပေးတဲ့အခါဖြစ်ဖြစ်၊ ဧည့်သည်ကို ကိုယ်ကြိုက်တဲ့ လက်ဖက်ရည်ဆိုင် ညွှန်းပေးတဲ့အခါဖြစ်ဖြစ် 'who / which / that / where' တွေနဲ့ ဝါကျတစ်ကြောင်းတည်း ချောချောမွေ့မွေ့ ချိတ်ပြောတတ်ဖို့ လိုအပ်ပါတယ်။",
+      "goalEn": "Learn 6 descriptive words and master relative clauses with 'who' (people), 'which / that' (things), and 'where' (places).",
+      "goalMm": "လူနဲ့နေရာဖော်ပြတဲ့ ဝေါဟာရ ၆ လုံးနဲ့ လူအတွက် 'who'၊ အရာဝတ္ထုအတွက် 'which / that'၊ နေရာအတွက် 'where' သုံးနည်းကို လေ့လာပါမယ်။",
+      "previewWords": [
+        { "word": "colleague", "mm": "လုပ်ဖော်ကိုင်ဖက်", "phonetic": "/ˈkɑː.liːɡ/" },
+        { "word": "neighborhood", "mm": "ရပ်ကွက် / အနီးအနားဝန်းကျင်", "phonetic": "/ˈneɪ.bər.hʊd/" },
+        { "word": "cozy", "mm": "နွေးထွေးသက်သောင့်သက်သာရှိသော", "phonetic": "/ˈkoʊ.zi/" },
+        { "word": "recommend", "mm": "အကြံပြုညွှန်းဆိုသည်", "phonetic": "/ˌrek.əˈmend/" }
+      ]
+    },
+    {
+      "id": "a2-u9-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "People & Places Vocabulary",
+      "titleMm": "လူနှင့် နေရာ ဖော်ပြဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "colleague",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈkɑː.liːɡ/",
+          "mm": "လုပ်ဖော်ကိုင်ဖက်",
+          "exampleEn": "Ko Thura is the colleague who trained me on my first day.",
+          "exampleMm": "ကိုသူရက ကျွန်တော့်ပထမဆုံးအလုပ်နေ့မှာ သင်ပြပေးခဲ့တဲ့ လုပ်ဖော်ကိုင်ဖက်ပါ။"
+        },
+        {
+          "id": "v2",
+          "word": "neighborhood",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈneɪ.bər.hʊd/",
+          "mm": "ရပ်ကွက် / အနီးအနားဝန်းကျင်",
+          "exampleEn": "I live in a quiet neighborhood where there are many trees.",
+          "exampleMm": "သစ်ပင်တွေအများကြီးရှိတဲ့ တိတ်ဆိတ်တဲ့ရပ်ကွက်တစ်ခုမှာ ကျွန်တော်နေပါတယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "cozy",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈkoʊ.zi/",
+          "mm": "နွေးထွေးသက်သောင့်သက်သာရှိသော",
+          "exampleEn": "It's a cozy little bookstore that also serves coffee.",
+          "exampleMm": "ကော်ဖီပါတွဲရောင်းတဲ့ နွေးထွေးသက်သောင့်သက်သာရှိတဲ့ စာအုပ်ဆိုင်လေးတစ်ဆိုင်ပါ။"
+        },
+        {
+          "id": "v4",
+          "word": "generous",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈdʒen.ər.əs/",
+          "mm": "ရက်ရောသော / သဘောကောင်းသော",
+          "exampleEn": "Auntie Khin is a generous neighbor who often shares fruit with us.",
+          "exampleMm": "အန်တီခင်က ကျွန်တော်တို့ကို သစ်သီးတွေမကြာခဏ ဝေမျှပေးတတ်တဲ့ ရက်ရောတဲ့အိမ်နီးချင်းပါ။"
+        },
+        {
+          "id": "v5",
+          "word": "landmark",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈlænd.mɑːrk/",
+          "mm": "အထင်ကရနေရာ / လမ်းညွှန်မှတ်တိုင်",
+          "exampleEn": "Mandalay Hill is a famous landmark that every visitor loves.",
+          "exampleMm": "မန္တလေးတောင်က ဧည့်သည်တိုင်းနှစ်သက်တဲ့ အထင်ကရနေရာတစ်ခုပါ။"
+        },
+        {
+          "id": "v6",
+          "word": "recommend",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌrek.əˈmend/",
+          "mm": "အကြံပြုညွှန်းဆိုသည်",
+          "exampleEn": "Can you recommend a restaurant where we can try Shan noodles?",
+          "exampleMm": "ရှမ်းခေါက်ဆွဲမြည်းကြည့်လို့ရမယ့် စားသောက်ဆိုင်တစ်ဆိုင် ညွှန်းပေးနိုင်မလား။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u9-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Relative Clauses: who, which / that, where",
+      "titleMm": "ဆက်စပ်ဝါကျများ (who, which / that, where)",
+      "ruleTitleEn": "who (people)  |  which / that (things)  |  where (places)",
+      "ruleTitleMm": "who (လူ) | which / that (အရာဝတ္ထု) | where (နေရာ)",
+      "explanationEn": "Use 'who' after a person, 'which' or 'that' after a thing/app/dish, and 'where' after a place (meaning 'in/at that place'). Never repeat the pronoun after 'who/which' (say 'the woman who helped me', NOT 'the woman who she helped me').",
+      "explanationMm": "လူနောက်မှာ 'who'၊ အရာဝတ္ထု/အက်ပ်/အစားအစာနောက်မှာ 'which' (သို့) 'that'၊ နေရာနောက်မှာ (...မှာ လုပ်တဲ့နေရာ) 'where' ကို သုံးပါ။ 'who/which' နောက်မှာ he/she/it ကို ထပ်မထည့်ရပါဘူး ('the woman who helped me' — 'who she helped me' မဟုတ်ပါ)။",
+      "formula": "Person + who + ...   |   Thing + which / that + ...   |   Place + where + Subject + Verb",
+      "examples": [
+        {
+          "en": "She is the designer who created our app logo.",
+          "mm": "သူမက ကျွန်တော်တို့အက်ပ်လိုဂိုကို ဆွဲပေးခဲ့တဲ့ ဒီဇိုင်နာပါ။",
+          "highlight": "who created"
+        },
+        {
+          "en": "Mohinga is a noodle soup that people eat for breakfast.",
+          "mm": "မုန့်ဟင်းခါးဆိုတာ လူတွေမနက်စာအဖြစ် စားကြတဲ့ ခေါက်ဆွဲဟင်းရည်ပါ။",
+          "highlight": "that people eat"
+        },
+        {
+          "en": "That's the cafe where we practice English every Sunday.",
+          "mm": "အဲဒါက တနင်္ဂနွေတိုင်း ငါတို့အင်္ဂလိပ်စာလေ့ကျင့်တဲ့ ကော်ဖီဆိုင်ပါ။",
+          "highlight": "where we practice"
+        },
+        {
+          "en": "This is a dictionary app which works offline.",
+          "mm": "ဒါက အင်တာနက်မလိုဘဲ သုံးလို့ရတဲ့ အဘိဓာန်အက်ပ်ပါ။",
+          "highlight": "which works"
+        }
+      ]
+    },
+    {
+      "id": "a2-u9-l1-s4",
+      "type": "mcq",
+      "titleEn": "Quick Check: Pick the Right Connector",
+      "titleMm": "အမြန်စစ်ဆေးချက် — မှန်ကန်တဲ့ ချိတ်ဆက်စကားလုံး",
+      "promptEn": "Choose the best sentence describing a helpful coworker.",
+      "promptMm": "ကူညီတတ်တဲ့ လုပ်ဖော်ကိုင်ဖက်အကြောင်း ဖော်ပြတဲ့ အမှန်ဆုံးဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "He is the colleague who speaks three languages.", "textMm": "သူက ဘာသာစကား ၃ မျိုးပြောတတ်တဲ့ လုပ်ဖော်ကိုင်ဖက်ပါ။" },
+        { "id": "b", "textEn": "He is the colleague where speaks three languages.", "textMm": "လူအတွက် where မသုံးရ" },
+        { "id": "c", "textEn": "He is the colleague who he speaks three languages.", "textMm": "'he' နှစ်ထပ်ပါနေလို့ မှား" },
+        { "id": "d", "textEn": "He is the colleague which speaks three languages.", "textMm": "လူအတွက် which မသုံးရ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Use 'who' for people and never add an extra 'he/she' right after 'who'.",
+      "feedbackMm": "မှန်ပါတယ်! လူအတွက် 'who' ကိုသုံးပြီး 'who' နောက်မှာ 'he/she' ထပ်မထည့်ရပါဘူး။",
+      "srsSeed": {
+        "term": "the colleague who...",
+        "meaningMm": "...တဲ့ လုပ်ဖော်ကိုင်ဖက်",
+        "exampleEn": "He is the colleague who speaks three languages."
+      }
+    },
+    {
+      "id": "a2-u9-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Place & Thing Descriptions",
+      "titleMm": "နေရာနှင့် အရာဝတ္ထု ဖော်ပြချက်ကို ဖြည့်ပါ",
+      "promptEn": "Fill in the blanks with the correct relative pronouns.",
+      "promptMm": "သင့်တော်တဲ့ ချိတ်ဆက်စကားလုံးတွေကို ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "This is the cozy cafe ",
+        " we met last week, and they serve a tea ",
+        " tastes amazing."
+      ],
+      "correctAnswers": ["where", "that"],
+      "wordBank": ["where", "who", "that", "what"],
+      "hintMm": "နေရာ (...မှာ ဆုံခဲ့တဲ့ဆိုင် = where) + အရာဝတ္ထု (လက်ဖက်ရည် = that)",
+      "feedbackEn": "Awesome! 'where' describes what happens in a place, and 'that' (or 'which') describes a thing.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! နေရာအတွက် 'where' နဲ့ အရာဝတ္ထုအတွက် 'that' ပါ။",
+      "srsSeed": {
+        "term": "the cafe where...",
+        "meaningMm": "...တဲ့ ကော်ဖီဆိုင်",
+        "exampleEn": "This is the cozy cafe where we met last week."
+      }
+    },
+    {
+      "id": "a2-u9-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Relative Clause Sentence",
+      "titleMm": "Relative Clause ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to describe a helpful English teacher.",
+      "promptMm": "အင်္ဂလိပ်စာရှင်းရှင်းလင်းလင်း သင်ပေးတဲ့ ဆရာမအကြောင်း ဝါကျစီပါ။",
+      "meaningMm": "သူမက ကျွန်တော်တို့ကို အင်္ဂလိပ်စာသင်ပေးတဲ့ ဆရာမပါ။",
+      "scrambledWords": ["teacher", "teaches", "She", "English.", "us", "the", "is", "who"],
+      "correctOrder": ["She", "is", "the", "teacher", "who", "teaches", "us", "English."],
+      "feedbackEn": "Clean English order: noun ('the teacher') FIRST, then 'who teaches us English.'",
+      "feedbackMm": "အင်္ဂလိပ်ဝါကျစီစဉ်ပုံ အရမ်းမှန်ပါတယ်! 'the teacher' ကို အရင်ထားပြီးမှ 'who teaches us English' နောက်ကလိုက်ရပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "who → people (the friend who helped me)", "mm": "လူအတွက် 'who'" },
+        { "en": "which / that → things (an app that works offline)", "mm": "အရာဝတ္ထုအတွက် 'which / that'" },
+        { "en": "where → places (the park where I jog)", "mm": "နေရာအတွက် 'where'" },
+        { "en": "No extra pronoun: who helped (NOT who he helped)", "mm": "who/which နောက်မှာ he/she/it ထပ်မထည့်ရ" }
+      ],
+      "closingNoteEn": "Next in Lesson 2: Listen to colleagues welcoming a new teammate and recommending local spots!",
+      "closingNoteMm": "သင်ခန်းစာ ၂ မှာ အလုပ်ဖော်အသစ်ကို ကြိုဆိုရင်း အနီးအနားက ဆိုင်ကောင်းတွေ ညွှန်းပေးတဲ့ စကားဝိုင်းကို နားထောင်ကြည့်ကြမယ်!"
+    }
+  ]
+}

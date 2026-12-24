@@ -1,0 +1,247 @@
+{
+  "lessonId": "a1-u2-l1",
+  "unitId": "a1-u2",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Family & Friends: Foundation & Core Vocab",
+  "titleMm": "မိသားစုနှင့် သူငယ်ချင်းများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u2-l2",
+  "slides": [
+    {
+      "id": "a1-u2-l1-s1",
+      "type": "intro",
+      "titleEn": "Meet the People in Your Life",
+      "titleMm": "သင့်ဘဝထဲက မိသားစုနှင့် သူငယ်ချင်းများ",
+      "scenarioEn": "Learn how to talk about your parents, siblings, and close friends in clear, simple English.",
+      "scenarioMm": "မိဘတွေ၊ မောင်နှမတွေနဲ့ အချစ်ဆုံးသူငယ်ချင်းတွေအကြောင်း ရိုးရှင်းရှင်းလင်းတဲ့ အင်္ဂလိပ်စာနဲ့ ပြောတတ်အောင် လေ့လာပါမယ်။",
+      "goalEn": "Master 6 core family & friend words plus have/has and possessive adjectives (my, his, her).",
+      "goalMm": "မိသားစုနှင့် သူငယ်ချင်း ဝေါဟာရ ၆ လုံး၊ have/has နဲ့ ပိုင်ဆိုင်မှုပြစကားလုံး (my, his, her) တွေကို မှန်ကန်စွာ သုံးနိုင်မည်။",
+      "previewWords": [
+        {
+          "word": "parents",
+          "mm": "မိဘများ",
+          "phonetic": "/ˈpeə.rənts/"
+        },
+        {
+          "word": "brother",
+          "mm": "အစ်ကို / မောင်လေး",
+          "phonetic": "/ˈbrʌð.ər/"
+        },
+        {
+          "word": "sister",
+          "mm": "အစ်မ / ညီမလေး",
+          "phonetic": "/ˈsɪs.tər/"
+        },
+        {
+          "word": "best friend",
+          "mm": "အချစ်ဆုံးသူငယ်ချင်း",
+          "phonetic": "/best frend/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Family & Friends Cards",
+      "titleMm": "အဓိက ဝေါဟာရကတ်များ",
+      "cards": [
+        {
+          "id": "v-parents",
+          "word": "parents",
+          "partOfSpeech": "noun (plural)",
+          "phonetic": "/ˈpeə.rənts/",
+          "mm": "မိဘနှစ်ပါး",
+          "exampleEn": "My parents live in Mandalay.",
+          "exampleMm": "ကျွန်တော့်မိဘတွေက မန္တလေးမှာ နေကြတယ်။"
+        },
+        {
+          "id": "v-older-brother",
+          "word": "older brother",
+          "partOfSpeech": "noun phrase",
+          "phonetic": "/ˈəʊl.dər ˈbrʌð.ər/",
+          "mm": "အစ်ကို",
+          "exampleEn": "I have one older brother.",
+          "exampleMm": "ကျွန်တော့်မှာ အစ်ကိုတစ်ယောက် ရှိတယ်။"
+        },
+        {
+          "id": "v-younger-sister",
+          "word": "younger sister",
+          "partOfSpeech": "noun phrase",
+          "phonetic": "/ˈjʌŋ.ɡər ˈsɪs.tər/",
+          "mm": "ညီမလေး",
+          "exampleEn": "Her younger sister is a student.",
+          "exampleMm": "သူမရဲ့ ညီမလေးက ကျောင်းသူတစ်ယောက်ပါ။"
+        },
+        {
+          "id": "v-best-friend",
+          "word": "best friend",
+          "partOfSpeech": "noun phrase",
+          "phonetic": "/best frend/",
+          "mm": "အချစ်ဆုံးသူငယ်ချင်း",
+          "exampleEn": "Su Su is my best friend.",
+          "exampleMm": "စုစုက ကျွန်မရဲ့ အချစ်ဆုံးသူငယ်ချင်းပါ။"
+        },
+        {
+          "id": "v-kind",
+          "word": "kind",
+          "partOfSpeech": "adjective",
+          "phonetic": "/kaɪnd/",
+          "mm": "ကြင်နာတတ်သော / စိတ်ထားကောင်းသော",
+          "exampleEn": "My mother is very kind.",
+          "exampleMm": "ကျွန်တော့်အမေက အရမ်းစိတ်ထားကောင်းတယ်။"
+        },
+        {
+          "id": "v-funny",
+          "word": "funny",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈfʌn.i/",
+          "mm": "ဟာသဉာဏ်ရှိသော / ရယ်စရာကောင်းသော",
+          "exampleEn": "My friend Ko Min is really funny.",
+          "exampleMm": "ကျွန်တော့်သူငယ်ချင်း ကိုမင်းက တကယ်ရယ်စရာကောင်းတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Using 'have / has' & Possessives",
+      "titleMm": "'have / has' နှင့် ပိုင်ဆိုင်မှုပြစကားလုံးများ",
+      "ruleTitleEn": "Subject + have / has + Family Member",
+      "ruleTitleMm": "ကတ္တား + have / has + မိသားစုဝင်",
+      "explanationEn": "Use 'have' with I, you, we, they. Use 'has' with he, she, it, or one person's name. Use my / his / her before a family word to show whose family member it is.",
+      "explanationMm": "I, you, we, they နဲ့ဆိုရင် 'have' ကို သုံးပြီး He, she, it ဒါမှမဟုတ် လူတစ်ယောက်နာမည်နဲ့ဆိုရင် 'has' ကို သုံးရပါတယ်။ မြန်မာလို 'ရှိတယ်' လို့ နောက်ဆုံးမှာထားပေမဲ့ အင်္ဂလိပ်လိုမှာတော့ ကတ္တားနောက်က ချက်ချင်းလိုက်ပါတယ်။",
+      "formula": "I / You / We / They + have  |  He / She + has",
+      "examples": [
+        {
+          "en": "I have two younger sisters.",
+          "mm": "ကျွန်တော့်မှာ ညီမလေးနှစ်ယောက် ရှိတယ်။",
+          "highlight": "have"
+        },
+        {
+          "en": "She has a very kind father.",
+          "mm": "သူမမှာ အရမ်းကြင်နာတတ်တဲ့ အဖေတစ်ယောက် ရှိတယ်။",
+          "highlight": "has"
+        },
+        {
+          "en": "His older brother lives in Yangon.",
+          "mm": "သူ့အစ်ကိုက ရန်ကုန်မှာ နေတယ်။",
+          "highlight": "His"
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l1-s4",
+      "type": "match_pairs",
+      "promptEn": "Match each English word with its natural Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးများကို မှန်ကန်သော မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "parents",
+          "rightText": "မိဘနှစ်ပါး",
+          "audioText": "parents"
+        },
+        {
+          "id": "p2",
+          "leftText": "older brother",
+          "rightText": "အစ်ကို",
+          "audioText": "older brother"
+        },
+        {
+          "id": "p3",
+          "leftText": "younger sister",
+          "rightText": "ညီမလေး",
+          "audioText": "younger sister"
+        },
+        {
+          "id": "p4",
+          "leftText": "best friend",
+          "rightText": "အချစ်ဆုံးသူငယ်ချင်း",
+          "audioText": "best friend"
+        }
+      ],
+      "feedbackEn": "Great job! These four words cover most everyday family and friend conversations.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဒီစကားလုံးလေးလုံးက နေ့စဉ်မိသားစုအကြောင်းပြောရာမှာ အသုံးအများဆုံးပါ။",
+      "srsSeed": {
+        "term": "older brother / younger sister",
+        "meaningMm": "အစ်ကို / ညီမလေး",
+        "exampleEn": "I have one older brother and one younger sister."
+      }
+    },
+    {
+      "id": "a1-u2-l1-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb ('have' or 'has') to complete the sentence.",
+      "promptMm": "ဝါကျမှန်ကန်အောင် 'have' သို့မဟုတ် 'has' ကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "My best friend ",
+        " two older brothers."
+      ],
+      "correctAnswers": [
+        "has"
+      ],
+      "wordBank": [
+        "has",
+        "have",
+        "are"
+      ],
+      "hintMm": "'My best friend' က လူတစ်ယောက်တည်း (He/She) ဖြစ်လို့ 'has' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! 'My best friend' is singular (he/she), so we use 'has'.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'My best friend' က တစ်ဦးတည်းဖြစ်တာကြောင့် 'has' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l1-s6",
+      "type": "mcq",
+      "promptEn": "Which sentence correctly says 'သူမရဲ့ အမေက အရမ်းကြင်နာတတ်တယ်'?",
+      "promptMm": "'သူမရဲ့ အမေက အရမ်းကြင်နာတတ်တယ်' ကို မှန်ကန်စွာ ရေးထားတဲ့ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Her mother is very kind.",
+          "textMm": "Her mother is very kind."
+        },
+        {
+          "id": "b",
+          "textEn": "She mother is very kind.",
+          "textMm": "She mother is very kind."
+        },
+        {
+          "id": "c",
+          "textEn": "His mother are very kind.",
+          "textMm": "His mother are very kind."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exactly right! Use 'Her' (possessive) before a noun like 'mother', not 'She'.",
+      "feedbackMm": "တိကျပါတယ်။ နာမ်စကားလုံး (mother) ရှေ့မှာ 'She' အစား ပိုင်ဆိုင်မှုပြ 'Her' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Unlocked!",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "I have one older brother.",
+          "mm": "ကျွန်တော့်မှာ အစ်ကိုတစ်ယောက် ရှိတယ်။"
+        },
+        {
+          "en": "She has a younger sister.",
+          "mm": "သူမမှာ ညီမလေးတစ်ယောက် ရှိတယ်။"
+        },
+        {
+          "en": "My parents live in Mandalay.",
+          "mm": "ကျွန်တော့်မိဘတွေက မန္တလေးမှာ နေကြတယ်။"
+        },
+        {
+          "en": "My best friend is very kind and funny.",
+          "mm": "ကျွန်တော့်အချစ်ဆုံးသူငယ်ချင်းက အရမ်းစိတ်ထားကောင်းပြီး ရယ်စရာကောင်းတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next up: listen to a real three-person café chat about family photos!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ မိသားစုဓာတ်ပုံကြည့်ရင်း စကားပြောနေတဲ့ အသံဖိုင်ကို နားထောင်လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

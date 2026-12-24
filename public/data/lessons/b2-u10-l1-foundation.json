@@ -1,0 +1,229 @@
+{
+  "lessonId": "b2-u10-l1",
+  "unitId": "b2-u10",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Digital Privacy & Legal Boundaries",
+  "titleMm": "ဒစ်ဂျစ်တယ်ကိုယ်ရေးလုံခြုံမှုနှင့် ဥပဒေဆိုင်ရာ စည်းမျဉ်းများ",
+  "xpReward": 20,
+  "nextLessonId": "b2-u10-l2",
+  "slides": [
+    {
+      "id": "b2-u10-l1-s1",
+      "type": "intro",
+      "titleEn": "Law, Ethics & Digital Privacy",
+      "titleMm": "ဥပဒေ၊ ကျင့်ဝတ်နှင့် ဒစ်ဂျစ်တယ်ကိုယ်ရေးလုံခြုံမှု",
+      "scenarioEn": "Your company is launching a new digital service, and you need to discuss user consent, data security, and legal obligations with both engineers and clients.",
+      "scenarioMm": "သင့်ကုမ္ပဏီက ဒစ်ဂျစ်တယ်ဝန်ဆောင်မှုအသစ်တစ်ခု စတင်တော့မည်ဖြစ်ပြီး အင်ဂျင်နီယာများနှင့် ဖောက်သည်များထံ အသုံးပြုသူသဘောတူညီချက်၊ ဒေတာလုံခြုံရေးနှင့် ဥပဒေဆိုင်ရာတာဝန်များကို ဆွေးနွေးရမည်ဖြစ်သည်။",
+      "goalEn": "Master 6 core law & privacy terms and use passive modals and 'Under no circumstances' for formal legal precision.",
+      "goalMm": "ဥပဒေနှင့် ကိုယ်ရေးလုံခြုံမှုဆိုင်ရာ အဓိကဝေါဟာရ ၆ လုံးနှင့် Passive Modals ၊ 'Under no circumstances' သဒ္ဒါပုံစံများကို တိကျစွာအသုံးပြုတတ်ရန်။",
+      "previewWords": [
+        "consent",
+        "compliance",
+        "breach",
+        "liability",
+        "encryption",
+        "accountable"
+      ]
+    },
+    {
+      "id": "b2-u10-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Privacy & Legal Vocabulary",
+      "titleMm": "ကိုယ်ရေးလုံခြုံမှုနှင့် ဥပဒေဆိုင်ရာ အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "consent",
+          "ipa": "/kənˈsent/",
+          "mm": "ခွင့်ပြုချက် / သဘောတူညီချက်",
+          "exampleEn": "Companies must obtain explicit consent before tracking a user's location.",
+          "exampleMm": "ကုမ္ပဏီများသည် အသုံးပြုသူ၏ တည်နေရာကို ခြေရာမခံမီ တိကျသော သဘောတူညီချက် ရယူရမည်။",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "en": "compliance",
+          "ipa": "/kəmˈplaɪ.əns/",
+          "mm": "စည်းမျဉ်းဥပဒေ လိုက်နာမှု",
+          "exampleEn": "Strict compliance with data protection standards builds long-term customer trust.",
+          "exampleMm": "ဒေတာကာကွယ်ရေးစံနှုန်းများကို တင်းကျပ်စွာလိုက်နာမှုက ရေရှည်ဖောက်သည်ယုံကြည်မှုကို တည်ဆောက်ပေးသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "breach",
+          "ipa": "/briːtʃ/",
+          "mm": "ချိုးဖောက်မှု / ဒေတာပေါက်ကြားမှု",
+          "exampleEn": "In the event of a data breach, users must be notified within 72 hours.",
+          "exampleMm": "ဒေတာပေါက်ကြားမှုဖြစ်ပွားပါက အသုံးပြုသူများကို ၇၂ နာရီအတွင်း အကြောင်းကြားရမည်။",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "en": "liability",
+          "ipa": "/ˌlaɪ.əˈbɪl.ə.ti/",
+          "mm": "ဥပဒေအရ တာဝန်ရှိမှု",
+          "exampleEn": "Ignoring security warnings exposes the organization to serious legal liability.",
+          "exampleMm": "လုံခြုံရေးသတိပေးချက်များကို လျစ်လျူရှုခြင်းက အဖွဲ့အစည်းကို ကြီးလေးသော ဥပဒေဆိုင်ရာတာဝန်ရှိမှုနှင့် ရင်ဆိုင်ရစေသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "encryption",
+          "ipa": "/ɪnˈkrɪp.ʃən/",
+          "mm": "ဒေတာကုဒ်ဝှက်ကာကွယ်ခြင်း",
+          "exampleEn": "End-to-end encryption ensures that third parties cannot read private messages.",
+          "exampleMm": "အစအဆုံး ဒေတာကုဒ်ဝှက်ကာကွယ်ခြင်းက ပြင်ပအဖွဲ့အစည်းများ ကိုယ်ရေးကိုယ်တာမက်ဆေ့ချ်များကို မဖတ်နိုင်စေရန် သေချာစေသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "accountable",
+          "ipa": "/əˈkaʊn.tə.bəl/",
+          "mm": "တာဝန်ယူမှု၊ တာဝန်ခံမှုရှိသော",
+          "exampleEn": "Tech platforms should be held accountable for how they use personal data.",
+          "exampleMm": "နည်းပညာပလက်ဖောင်းများသည် ကိုယ်ရေးဒေတာအသုံးပြုပုံအတွက် တာဝန်ခံမှုရှိစေသင့်သည်။",
+          "partOfSpeech": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Formal Prohibition & Passive Modals",
+      "titleMm": "တရားဝင်တားမြစ်ချက်နှင့် Passive Modals သဒ္ဒါ",
+      "ruleTitleEn": "Passive Modals & 'Under no circumstances' Inversion",
+      "ruleTitleMm": "Passive Modals နှင့် 'Under no circumstances' ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "explanationEn": "In legal, policy, and ethics contexts, passive modals (must not be + V3, are prohibited from + V-ing) keep rules objective and firm. Starting a sentence with 'Under no circumstances' triggers inversion (auxiliary + subject + verb) to emphasize an absolute rule.",
+      "explanationMm": "ဥပဒေ၊ မူဝါဒနှင့် ကျင့်ဝတ်ဆိုင်ရာ အသုံးအနှုန်းများတွင် Passive Modals (must not be + V3 ၊ are prohibited from + V-ing) ကို သုံးခြင်းဖြင့် စည်းကမ်းချက်ကို ခိုင်မာတိကျစေသည်။ 'Under no circumstances' (မည်သည့်အခြေအနေမျိုးတွင်မျှ) ဖြင့် ဝါကျစပါက ကြိယာအကူကို ကတ္တားရှေ့ပို့ (Inversion) ရသည်။",
+      "formula": "Under no circumstances + should/may + Subject + be + V3 ... | Subject + be prohibited from + V-ing",
+      "examples": [
+        {
+          "en": "Under no circumstances should personal records be shared without explicit consent.",
+          "mm": "မည်သည့်အခြေအနေမျိုးတွင်မျှ တိကျသောသဘောတူညီချက်မရှိဘဲ ကိုယ်ရေးမှတ်တမ်းများကို မမျှဝေသင့်ပါ။"
+        },
+        {
+          "en": "Staff are strictly prohibited from storing customer passwords in plain text.",
+          "mm": "ဝန်ထမ်းများအနေဖြင့် ဖောက်သည်စကားဝှက်များကို ရိုးရိုးစာသားဖြင့် သိမ်းဆည်းခြင်းကို တင်းကျပ်စွာ တားမြစ်ထားသည်။"
+        },
+        {
+          "en": "In the event of a breach, all affected accounts must be locked immediately.",
+          "mm": "ဒေတာပေါက်ကြားမှုဖြစ်ပွားပါက သက်ရောက်မှုရှိသော အကောင့်အားလုံးကို ချက်ချင်းပိတ်ထားရမည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u10-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Accurate Term",
+      "titleMm": "တိကျသောဝေါဟာရကို ရွေးချယ်ပါ",
+      "promptEn": "Which word best completes the policy: 'Failing to protect user financial records could expose the firm to severe legal ___.'",
+      "promptMm": "မူဝါဒဝါကျကို အသင့်တော်ဆုံး ဖြည့်စွက်ပေးမည့် စကားလုံးကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "liability",
+          "textMm": "ဥပဒေအရ တာဝန်ရှိမှု"
+        },
+        {
+          "id": "b",
+          "textEn": "encryption",
+          "textMm": "ဒေတာကုဒ်ဝှက်ကာကွယ်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "consent",
+          "textMm": "သဘောတူညီချက်"
+        },
+        {
+          "id": "d",
+          "textEn": "compliance",
+          "textMm": "စည်းမျဉ်းလိုက်နာမှု"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'Legal liability' refers to being legally responsible for harm, loss, or rule violations.",
+      "feedbackMm": "မှန်ပါတယ်။ 'legal liability' ဆိုသည်မှာ ထိခိုက်နစ်နာမှု သို့မဟုတ် စည်းကမ်းချိုးဖောက်မှုအတွက် ဥပဒေအရ တာဝန်ခံရခြင်းကို ဆိုလိုသည်။",
+      "srsSeed": {
+        "en": "liability",
+        "mm": "ဥပဒေအရ တာဝန်ရှိမှု",
+        "exampleEn": "Ignoring security warnings exposes the organization to serious legal liability."
+      }
+    },
+    {
+      "id": "b2-u10-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Policy Rule",
+      "titleMm": "မူဝါဒစည်းကမ်းချက်ကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing verb form to complete the formal prohibition.",
+      "promptMm": "တရားဝင်တားမြစ်ချက်ဝါကျ ပြည့်စုံစေရန် လိုအပ်သော ကြိယာပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Contractors are strictly prohibited from ",
+        " client data onto personal USB drives."
+      ],
+      "correctAnswers": [
+        "copying"
+      ],
+      "hintMm": "'prohibited from' နောက်တွင် V-ing (copy + ing) လိုက်ရမည်။",
+      "feedbackEn": "Spot on! 'Be prohibited from' is always followed by a gerund (V-ing): 'prohibited from copying'.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'be prohibited from' နောက်တွင် အမြဲတမ်း V-ing (copying) လိုက်ရသည်။"
+    },
+    {
+      "id": "b2-u10-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an Emphatic Prohibition",
+      "titleMm": "ခိုင်မာသော တားမြစ်ချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to form an inverted prohibition sentence.",
+      "promptMm": "စကားလုံးများကို မှန်ကန်စွာစီပြီး တားမြစ်ချက်ဝါကျ တည်ဆောက်ပါ။",
+      "meaningMm": "မည်သည့်အခြေအနေမျိုးတွင်မျှ အသုံးပြုသူဒေတာကို သဘောတူညီချက်မရှိဘဲ မရောင်းသင့်ပါ။",
+      "scrambledWords": [
+        "should",
+        "consent.",
+        "Under",
+        "be",
+        "data",
+        "circumstances",
+        "without",
+        "no",
+        "sold",
+        "user"
+      ],
+      "correctOrder": [
+        "Under",
+        "no",
+        "circumstances",
+        "should",
+        "user",
+        "data",
+        "be",
+        "sold",
+        "without",
+        "consent."
+      ],
+      "feedbackEn": "Great structure! Notice how 'should' comes directly before the subject 'user data' after 'Under no circumstances'.",
+      "feedbackMm": "ဝါကျတည်ဆောက်ပုံ အလွန်ကောင်းပါတယ်။ 'Under no circumstances' နောက်တွင် 'should' က ကတ္တား 'user data' ရှေ့သို့ ရောက်နေသည်ကို သတိပြုပါ။"
+    },
+    {
+      "id": "b2-u10-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "consent / compliance / breach",
+          "mm": "သဘောတူညီချက် / စည်းမျဉ်းလိုက်နာမှု / ဒေတာပေါက်ကြားမှု"
+        },
+        {
+          "en": "liability / encryption / accountable",
+          "mm": "ဥပဒေအရတာဝန်ရှိမှု / ဒေတာကုဒ်ဝှက်ကာကွယ်ခြင်း / တာဝန်ခံမှုရှိသော"
+        },
+        {
+          "en": "Under no circumstances should + S + be + V3",
+          "mm": "မည်သည့်အခြေအနေမျိုးတွင်မျှ ... မပြုလုပ်သင့်ပါ"
+        },
+        {
+          "en": "be prohibited from + V-ing",
+          "mm": "... ပြုလုပ်ခြင်းကို တားမြစ်ထားသည်"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a real-world privacy compliance review before an app launch.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အက်ပ်မမိတ်ဆက်မီ ကိုယ်ရေးလုံခြုံမှုနှင့် စည်းမျဉ်းလိုက်နာမှု စစ်ဆေးဆွေးနွေးခန်းကို နားထောင်ကြပါမည်။"
+    }
+  ]
+}

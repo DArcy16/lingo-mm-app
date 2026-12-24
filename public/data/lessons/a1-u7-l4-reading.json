@@ -1,0 +1,195 @@
+{
+  "lessonId": "a1-u7-l4",
+  "unitId": "a1-u7",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Weather & Seasons: Reading Comprehension",
+  "titleMm": "ရာသီဥတုနှင့် ဥတုများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u7-l5",
+  "slides": [
+    {
+      "id": "a1-u7-l4-s1",
+      "type": "intro",
+      "titleEn": "Myanmar's Three Seasons",
+      "titleMm": "မြန်မာနိုင်ငံ၏ ဥတုသုံးပါး",
+      "scenarioEn": "Read a short travel guide explaining Myanmar's cool, hot, and rainy seasons and what to pack for each.",
+      "scenarioMm": "မြန်မာနိုင်ငံရဲ့ ဆောင်း၊ နွေ၊ မိုး ဥတုသုံးပါးနဲ့ ရာသီအလိုက် ဆောင်သွားသင့်တဲ့ပစ္စည်းတွေအကြောင်း ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Tap highlighted words in the glossary and answer 4 comprehension questions.",
+      "goalMm": "အရောင်တင်ထားတဲ့ ဝေါဟာရတွေကို နှိပ်ကြည့်ပြီး ဖတ်ရှုနားလည်မှု မေးခွန်း ၄ ခုကို ဖြေဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u7-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Myanmar's Three Seasons: Travel Guide",
+      "titleMm": "မြန်မာနိုင်ငံ၏ ဥတုသုံးပါး — ခရီးသွားလမ်းညွှန်",
+      "format": "article",
+      "senderOrAuthor": "Lingo MM Travel Notes",
+      "paragraphs": [
+        {
+          "en": "Myanmar has three main seasons: the cool season, the hot season, and the rainy season. Each season feels very different!",
+          "mm": "မြန်မာနိုင်ငံမှာ အဓိကဥတုသုံးပါး ရှိပါတယ် — ဆောင်းရာသီ၊ နွေရာသီနဲ့ မိုးရာသီပါ။ ရာသီတစ်ခုချင်းစီက မတူညီတဲ့ခံစားချက်ကို ပေးပါတယ်။"
+        },
+        {
+          "en": "The cool season lasts from November to February. It is sunny and dry, with cool evenings — perfect for visiting Bagan or Inle Lake. Pack a light jacket for the hills!",
+          "mm": "ဆောင်းရာသီက နိုဝင်ဘာကနေ ဖေဖော်ဝါရီအထိ ကြာပါတယ်။ နေသာပြီး ခြောက်သွေ့ကာ ညနေပိုင်းအေးမြတာကြောင့် ပုဂံနဲ့ အင်းလေးသွားလည်ဖို့ အကောင်းဆုံးပါပဲ။ တောင်ပေါ်ဒေသအတွက် အနွေးထည်ပါးပါးလေး ဆောင်သွားပါ!"
+        },
+        {
+          "en": "From March to May, it is the hot season, and temperatures in Mandalay can reach 40°C. Then the rainy season arrives from June to October. It is green and fresh, so always carry an umbrella when you go out.",
+          "mm": "မတ်လကနေ မေလအထိက နွေရာသီဖြစ်ပြီး မန္တလေးမှာ အပူချိန် ၄၀ ဒီဂရီစင်တီဂရိတ်အထိ ရောက်နိုင်ပါတယ်။ ဇွန်လကနေ အောက်တိုဘာအထိက မိုးရာသီဖြစ်ပြီး စိမ်းလန်းလတ်ဆတ်တာကြောင့် အပြင်ထွက်တိုင်း ထီးဆောင်သွားပါ။"
+        }
+      ],
+      "glossary": [
+        {
+          "word": "seasons",
+          "partOfSpeech": "noun",
+          "mm": "ရာသီဥတုများ / ဥတုများ",
+          "phonetic": "/ˈsiː.zənz/"
+        },
+        {
+          "word": "dry",
+          "partOfSpeech": "adjective",
+          "mm": "ခြောက်သွေ့သော",
+          "phonetic": "/draɪ/"
+        },
+        {
+          "word": "jacket",
+          "partOfSpeech": "noun",
+          "mm": "အနွေးထည် / ဂျာကင်",
+          "phonetic": "/ˈdʒæk.ɪt/"
+        },
+        {
+          "word": "temperatures",
+          "partOfSpeech": "noun",
+          "mm": "အပူချိန်များ",
+          "phonetic": "/ˈtem.prə.tʃərz/"
+        },
+        {
+          "word": "fresh",
+          "partOfSpeech": "adjective",
+          "mm": "လတ်ဆတ်သော",
+          "phonetic": "/freʃ/"
+        },
+        {
+          "word": "umbrella",
+          "partOfSpeech": "noun",
+          "mm": "ထီး",
+          "phonetic": "/ʌmˈbrel.ə/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u7-l4-s3",
+      "type": "true_false",
+      "promptEn": "Based on the travel guide, is this statement True or False?",
+      "promptMm": "ခရီးသွားလမ်းညွှန်အရ ဒီအချက် မှန်လား မှားလား ရွေးပါ။",
+      "statementEn": "The hot season in Myanmar lasts from November to February.",
+      "statementMm": "မြန်မာနိုင်ငံရဲ့ နွေရာသီက နိုဝင်ဘာကနေ ဖေဖော်ဝါရီအထိ ကြာတယ်။",
+      "excerptEn": "The cool season lasts from November to February.",
+      "correctAnswer": false,
+      "feedbackEn": "False! November to February is the cool season; the hot season is March to May.",
+      "feedbackMm": "မှားပါတယ်။ နိုဝင်ဘာကနေ ဖေဖော်ဝါရီက ဆောင်းရာသီ (cool season) ပါ။"
+    },
+    {
+      "id": "a1-u7-l4-s4",
+      "type": "mcq",
+      "promptEn": "What should you pack if you visit the hills during the cool season?",
+      "promptMm": "ဆောင်းရာသီမှာ တောင်ပေါ်ဒေသသွားလည်ရင် ဘာဆောင်သွားသင့်လဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A light jacket",
+          "textMm": "အနွေးထည်ပါးပါးတစ်ထည်"
+        },
+        {
+          "id": "b",
+          "textEn": "Swimwear only",
+          "textMm": "ရေကူးဝတ်စုံတစ်မျိုးတည်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Two umbrellas",
+          "textMm": "ထီးနှစ်ချောင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Pack a light jacket for the cool evenings in the hills.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ တောင်ပေါ်ညနေခင်းအေးလို့ အနွေးထည်ပါးပါး (a light jacket) ဆောင်သွားသင့်ပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l4-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the advice for the rainy season.",
+      "promptMm": "မိုးရာသီအတွက် အကြံပြုချက်ကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "During the rainy season, always carry an ",
+        " when you go out."
+      ],
+      "correctAnswers": [
+        "umbrella"
+      ],
+      "wordBank": [
+        "umbrella",
+        "jacket",
+        "bag"
+      ],
+      "hintMm": "မိုးရွာရင် ဆောင်သွားရမယ့်ပစ္စည်း (ထီး) ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! Carrying an umbrella keeps you dry from June to October.",
+      "feedbackMm": "မှန်ပါတယ်။ မိုးရာသီမှာ အပြင်ထွက်တိုင်း ထီး (umbrella) ဆောင်သွားသင့်ပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l4-s6",
+      "type": "mcq",
+      "promptEn": "When does the rainy season arrive in Myanmar?",
+      "promptMm": "မြန်မာနိုင်ငံမှာ မိုးရာသီက ဘယ်လတွေလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "March to May",
+          "textMm": "မတ်လမှ မေလ"
+        },
+        {
+          "id": "b",
+          "textEn": "June to October",
+          "textMm": "ဇွန်လမှ အောက်တိုဘာလ"
+        },
+        {
+          "id": "c",
+          "textEn": "November to February",
+          "textMm": "နိုဝင်ဘာလမှ ဖေဖော်ဝါရီလ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Right! The rainy season lasts from June to October.",
+      "feedbackMm": "မှန်ပါတယ်။ ဇွန်လကနေ အောက်တိုဘာလအထိက မိုးရာသီပါ။",
+      "srsSeed": {
+        "term": "cool season / rainy season",
+        "meaningMm": "ဆောင်းရာသီ / မိုးရာသီ",
+        "exampleEn": "The cool season lasts from November to February."
+      }
+    },
+    {
+      "id": "a1-u7-l4-s7",
+      "type": "recap",
+      "titleEn": "Season Reading Complete!",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Myanmar has three main seasons.",
+          "mm": "မြန်မာနိုင်ငံမှာ အဓိကဥတုသုံးပါး ရှိတယ်။"
+        },
+        {
+          "en": "It is sunny and dry in the cool season.",
+          "mm": "ဆောင်းရာသီမှာ နေသာပြီး ခြောက်သွေ့တယ်။"
+        },
+        {
+          "en": "Always carry an umbrella in the rainy season.",
+          "mm": "မိုးရာသီမှာ အမြဲထီးဆောင်သွားပါ။"
+        }
+      ],
+      "closingNoteEn": "Next: practice writing clean weather updates using 'It is...' in Writing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ 'It is...' သုံးပြီး ရာသီဥတုအကြောင်း ဝါကျရေးနည်းကို လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

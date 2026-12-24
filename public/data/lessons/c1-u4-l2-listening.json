@@ -1,0 +1,210 @@
+{
+  "lessonId": "c1-u4-l2",
+  "unitId": "c1-u4",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Diagnosing Choice Overload & Loss Aversion",
+  "titleMm": "ရွေးချယ်စရာများလွန်းမှုနှင့် ဆုံးရှုံးမှုရှောင်ကြဉ်စိတ်ကို သုံးသပ်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u4-l3",
+  "slides": [
+    {
+      "id": "c1-u4-l2-s1",
+      "type": "intro",
+      "titleEn": "Behavioral Strategy Workshop",
+      "titleMm": "အပြုအမူဆိုင်ရာ မဟာဗျူဟာဆွေးနွေးပွဲ",
+      "scenarioEn": "Listen to Ma Zin Mar (Behavioral Economist), Ko Wai Yan (Growth Lead), and U Soe Moe (Investment Chair) unpacking why adding more plans lowered conversions at 1.05x speed.",
+      "scenarioMm": "ရွေးချယ်စရာများထပ်ထည့်လိုက်ခြင်းက စာရင်းသွင်းမှုကို ဘာကြောင့်ကျဆင်းစေခဲ့သလဲဆိုသည်ကို ဆွေးနွေးနေသည့် မဇင်မာ၊ ကိုဝေယံ နှင့် ဦးစိုးမိုးတို့၏ ဆွေးနွေးခန်းကို 1.05x အမြန်နှုန်းဖြင့် နားထောင်ပါ။",
+      "goalEn": "Follow counterintuitive behavioral explanations and extract concrete product redesign steps.",
+      "goalMm": "သာမန်အတွေးနှင့်ဆန့်ကျင်ဘက် အပြုအမူဆိုင်ရာရှင်းပြချက်များနှင့် လက်တွေ့ပြင်ဆင်ရမည့်အဆင့်များကို ဖမ်းယူနားလည်ရန်။"
+    },
+    {
+      "id": "c1-u4-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Behavioral Diagnosis",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - အပြုအမူဆိုင်ရာ အကြောင်းရင်းကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Track the two psychological biases Ma Zin Mar identifies and her two redesign recommendations.",
+      "contextHintMm": "မဇင်မာထောက်ပြသည့် စိတ်ပိုင်းဆိုင်ရာဘက်လိုက်ချက်နှစ်ခုနှင့် ပြင်ဆင်ရန်အကြံပြုချက်နှစ်ခုကို နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ko Wai Yan",
+          "gender": "male",
+          "en": "Our savings-app experiment produced a counterintuitive result. We offered a two-percent cash incentive and twelve flexible savings plans, yet sign-ups actually dropped by eighteen percent.",
+          "mm": "ကျွန်တော်တို့ရဲ့ ငွေစုအက်ပ်စမ်းသပ်မှုက သာမန်အတွေးနဲ့ဆန့်ကျင်ဘက်ရလဒ် ထွက်လာတယ်။ ၂ ရာခိုင်နှုန်း ငွေသားဆုကြေးနဲ့ ရွေးချယ်စရာ ငွေစုအစီအစဉ် ၁၂ မျိုးပေးထားပေမဲ့ စာရင်းသွင်းသူက ၁၈ ရာခိုင်နှုန်းတောင် ကျသွားတယ်။"
+        },
+        {
+          "speaker": "Ma Zin Mar",
+          "gender": "female",
+          "en": "That's textbook choice overload. So pervasive is cognitive friction when users face twelve plans that they freeze and postpone deciding. People rely on simple heuristics, not spreadsheets.",
+          "mm": "အဲဒါက ရွေးချယ်စရာများလွန်းတဲ့ပြဿနာအတိအကျပါပဲ။ အသုံးပြုသူတွေ အစီအစဉ် ၁၂ မျိုးနဲ့ရင်ဆိုင်ရတဲ့အခါ တွေးခေါ်မှုဝန်ထုပ်ဝန်ပိုးကြီးလွန်းလို့ ဆုံးဖြတ်ချက်မချဘဲ ရွှေ့ဆိုင်းလိုက်ကြတာ။ လူတွေက ဇယားကွက်တွေထက် ရိုးရှင်းတဲ့ ဦးနှောက်ဖြတ်လမ်းနည်းတွေကိုပဲ အားကိုးကြတယ်။"
+        },
+        {
+          "speaker": "U Soe Moe",
+          "gender": "male",
+          "en": "And what about the cash incentive? Why didn't two percent outweigh the friction?",
+          "mm": "ဒါဆို ငွေသားဆုကြေးကရော။ ၂ ရာခိုင်နှုန်းက အဲဒီအခက်အခဲကို ဘာကြောင့် မကျော်လွှားနိုင်တာလဲ။"
+        },
+        {
+          "speaker": "Ma Zin Mar",
+          "gender": "female",
+          "en": "Such is the power of loss aversion that locking away money today feels like an immediate loss, whereas a distant two-percent bonus barely registers. Trim it to three clear tiers and make auto-save the opt-out default.",
+          "mm": "ဆုံးရှုံးမှုကို ရှောင်ကြဉ်လိုစိတ်ရဲ့ စွမ်းအားကြီးမားလွန်းတော့ ဒီနေ့ငွေစုထားလိုက်ရတာကို လက်ငင်းဆုံးရှုံးမှုလို ခံစားရပြီး အဝေးက ၂ ရာခိုင်နှုန်းဆုကြေးကို သိပ်မခံစားမိကြဘူး။ ရှင်းလင်းတဲ့အဆင့် ၃ ခုပဲထားပြီး အလိုအလျောက်စုဆောင်းမှုကို ပုံသေရွေးချယ်မှုအဖြစ် ထားလိုက်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: 'So…' & 'Such is…' in Spoken Analysis",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - စကားဝိုင်းထဲမှ 'So…' နှင့် 'Such is…'",
+      "speechRate": 1.05,
+      "contextHintEn": "Notice 'So pervasive is cognitive friction…' and 'Such is the power of loss aversion…' in natural executive dialogue.",
+      "contextHintMm": "'So pervasive is cognitive friction…' နှင့် 'Such is the power of loss aversion…' သုံးသွားပုံကို လေ့လာပါ။",
+      "transcript": [
+        {
+          "speaker": "Ko Wai Yan",
+          "gender": "male",
+          "en": "Our savings-app experiment produced a counterintuitive result. We offered a two-percent cash incentive and twelve flexible savings plans, yet sign-ups actually dropped by eighteen percent.",
+          "mm": "ကျွန်တော်တို့ရဲ့ ငွေစုအက်ပ်စမ်းသပ်မှုက သာမန်အတွေးနဲ့ဆန့်ကျင်ဘက်ရလဒ် ထွက်လာတယ်။ ၂ ရာခိုင်နှုန်း ငွေသားဆုကြေးနဲ့ ရွေးချယ်စရာ ငွေစုအစီအစဉ် ၁၂ မျိုးပေးထားပေမဲ့ စာရင်းသွင်းသူက ၁၈ ရာခိုင်နှုန်းတောင် ကျသွားတယ်။"
+        },
+        {
+          "speaker": "Ma Zin Mar",
+          "gender": "female",
+          "en": "That's textbook choice overload. So pervasive is cognitive friction when users face twelve plans that they freeze and postpone deciding. People rely on simple heuristics, not spreadsheets.",
+          "mm": "အဲဒါက ရွေးချယ်စရာများလွန်းတဲ့ပြဿနာအတိအကျပါပဲ။ အသုံးပြုသူတွေ အစီအစဉ် ၁၂ မျိုးနဲ့ရင်ဆိုင်ရတဲ့အခါ တွေးခေါ်မှုဝန်ထုပ်ဝန်ပိုးကြီးလွန်းလို့ ဆုံးဖြတ်ချက်မချဘဲ ရွှေ့ဆိုင်းလိုက်ကြတာ။ လူတွေက ဇယားကွက်တွေထက် ရိုးရှင်းတဲ့ ဦးနှောက်ဖြတ်လမ်းနည်းတွေကိုပဲ အားကိုးကြတယ်။"
+        },
+        {
+          "speaker": "U Soe Moe",
+          "gender": "male",
+          "en": "And what about the cash incentive? Why didn't two percent outweigh the friction?",
+          "mm": "ဒါဆို ငွေသားဆုကြေးကရော။ ၂ ရာခိုင်နှုန်းက အဲဒီအခက်အခဲကို ဘာကြောင့် မကျော်လွှားနိုင်တာလဲ။"
+        },
+        {
+          "speaker": "Ma Zin Mar",
+          "gender": "female",
+          "en": "Such is the power of loss aversion that locking away money today feels like an immediate loss, whereas a distant two-percent bonus barely registers. Trim it to three clear tiers and make auto-save the opt-out default.",
+          "mm": "ဆုံးရှုံးမှုကို ရှောင်ကြဉ်လိုစိတ်ရဲ့ စွမ်းအားကြီးမားလွန်းတော့ ဒီနေ့ငွေစုထားလိုက်ရတာကို လက်ငင်းဆုံးရှုံးမှုလို ခံစားရပြီး အဝေးက ၂ ရာခိုင်နှုန်းဆုကြေးကို သိပ်မခံစားမိကြဘူး။ ရှင်းလင်းတဲ့အဆင့် ၃ ခုပဲထားပြီး အလိုအလျောက်စုဆောင်းမှုကို ပုံသေရွေးချယ်မှုအဖြစ် ထားလိုက်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Pronouncing Behavioral Economics Terms Smoothly",
+      "titleMm": "အပြုအမူဆိုင်ရာ စီးပွားရေးဝေါဟာရများကို ချောမွေ့စွာအသံထွက်ခြင်း",
+      "focusSound": "Stress in 'heuristic', 'aversion', & 'counterintuitive'",
+      "tipEn": "In 'heuristic' (/hjʊəˈrɪs.tɪk/), stress the second syllable (-RIS-) and keep the initial 'h' soft. In 'aversion', stress -VER- (a-VER-sion). In 'counterintuitive', put primary stress on -TU- (coun-ter-in-TU-i-tive).",
+      "tipMm": "'heuristic' တွင် ဒုတိယဝဏ္ဏ (-RIS-) ကို ဖိထွက်ပါ။ 'aversion' တွင် (-VER-) ကို ဖိထွက်ပြီး 'counterintuitive' တွင် (-TU-) ကို အဓိကဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "heuristic",
+          "ipa": "/hjʊəˈrɪs.tɪk/",
+          "mmGuide": "ဟျူ-ရစ်စ်-တစ်ခ်"
+        },
+        {
+          "word": "aversion",
+          "ipa": "/əˈvɜː.ʃən/",
+          "mmGuide": "အ-ဗား-ရှင်"
+        },
+        {
+          "word": "counterintuitive",
+          "ipa": "/ˌkaʊn.tər.ɪnˈtjuː.ɪ.tɪv/",
+          "mmGuide": "ကောင်-တာ-အင်-တျူး-အစ်-တစ်ဗ်"
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Why Sign-Ups Dropped",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - စာရင်းသွင်းမှုကျဆင်းရခြင်းအကြောင်းရင်း",
+      "promptEn": "Why did offering twelve flexible savings plans reduce sign-ups by 18%?",
+      "promptMm": "ငွေစုအစီအစဉ် ၁၂ မျိုး ပေးထားခြင်းက စာရင်းသွင်းသူကို ၁၈% ဘာကြောင့်ကျဆင်းစေခဲ့သနည်း။",
+      "audioText": "That's textbook choice overload. So pervasive is cognitive friction when users face twelve plans that they freeze and postpone deciding. People rely on simple heuristics, not spreadsheets.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because twelve options created cognitive friction that caused users to postpone deciding",
+          "textMm": "ရွေးချယ်စရာ ၁၂ မျိုးကြောင့် တွေးခေါ်မှုဝန်ထုပ်ဝန်ပိုးဖြစ်ပြီး ဆုံးဖြတ်ချက်ရွှေ့ဆိုင်းသွားကြသောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because users wanted at least twenty-four plans to compare",
+          "textMm": "အသုံးပြုသူများက အနည်းဆုံး ၂၄ မျိုး နှိုင်းယှဉ်ချင်သောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because the app crashed when loading twelve plans",
+          "textMm": "အစီအစဉ် ၁၂ မျိုးတင်ချိန်တွင် အက်ပ်ပျက်သွားသောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because users disliked the two-percent bonus",
+          "textMm": "အသုံးပြုသူများက ၂% ဆုကြေးကို မနှစ်သက်သောကြောင့်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Twelve options triggered choice overload and cognitive friction, causing users to freeze.",
+      "feedbackMm": "မှန်ပါတယ်။ ရွေးချယ်စရာ ၁၂ မျိုးကြောင့် တွေးခေါ်မှုဝန်ထုပ်ဝန်ပိုးဖြစ်ပြီး ဆုံးဖြတ်ချက်မချဘဲ ရွှေ့ဆိုင်းသွားကြခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u4-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check: Loss Aversion Psychology",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - ဆုံးရှုံးမှုရှောင်ကြဉ်စိတ်",
+      "promptEn": "Listen to Ma Zin Mar's explanation of loss aversion and decide if the statement is True or False.",
+      "promptMm": "မဇင်မာ၏ ရှင်းပြချက်ကို နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "Such is the power of loss aversion that locking away money today feels like an immediate loss, whereas a distant two-percent bonus barely registers.",
+      "statementEn": "According to Ma Zin Mar, users are motivated more strongly by a future 2% bonus than by avoiding the immediate feeling of losing spending money today.",
+      "statementMm": "မဇင်မာ၏အဆိုအရ အသုံးပြုသူများသည် ယနေ့သုံးငွေလျော့သွားသလိုခံစားရခြင်းကို ရှောင်ကြဉ်လိုစိတ်ထက် အနာဂတ် ၂% ဆုကြေးကို ပိုမိုစိတ်အားထက်သန်ကြသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She explains the reverse: locking money away today feels like an immediate loss, outweighing a distant 2% bonus.",
+      "feedbackMm": "မှားပါတယ်။ ယနေ့ငွေစုထားလိုက်ရခြင်းကို လက်ငင်းဆုံးရှုံးမှုလိုခံစားရမှုက အဝေးက ၂% ဆုကြေးထက် ပိုမိုအားကောင်းကြောင်း ရှင်းပြထားသည်။"
+    },
+    {
+      "id": "c1-u4-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Detail: Redesigning the Default",
+      "titleMm": "နားထောင်မှုအသေးစိတ် - ပုံသေရွေးချယ်မှု ပြန်လည်ဒီဇိုင်းဆွဲခြင်း",
+      "promptEn": "Listen to Ko Wai Yan's opening and type the exact C1 adjective describing the surprising drop in sign-ups.",
+      "promptMm": "ကိုဝေယံ၏ အဖွင့်စကားကို နားထောင်ပြီး အံ့ဩဖွယ်ဆန့်ကျင်ဘက်ရလဒ်အတွက် သုံးသွားသည့် နာမဝိသေသနကို ရိုက်ထည့်ပါ။",
+      "audioText": "Our savings-app experiment produced a counterintuitive result. We offered a two-percent cash incentive and twelve flexible savings plans, yet sign-ups actually dropped by eighteen percent.",
+      "mode": "type",
+      "sentenceParts": [
+        "Adding twelve plans produced a ",
+        " drop in sign-ups."
+      ],
+      "correctAnswers": [
+        "counterintuitive"
+      ],
+      "hintMm": "counter + intuitive (c... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'A counterintuitive result' is a staple phrase in behavioral science and strategy.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "choice overload / cognitive friction",
+          "mm": "ရွေးချယ်စရာများလွန်းမှု / တွေးခေါ်မှုဝန်ထုပ်ဝန်ပိုး"
+        },
+        {
+          "en": "Such is the power of loss aversion that...",
+          "mm": "ဆုံးရှုံးမှုရှောင်ကြဉ်စိတ်၏ စွမ်းအားကြီးမားလွန်းသဖြင့် ..."
+        },
+        {
+          "en": "make auto-save the opt-out default",
+          "mm": "အလိုအလျောက်စုဆောင်းမှုကို ပုံသေရွေးချယ်မှုအဖြစ် ထားသည်"
+        }
+      ],
+      "closingNoteEn": "Next, practice calling out cognitive biases tactfully in leadership meetings in Lesson 3.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ တွင် အစည်းအဝေးများ၌ တွေးခေါ်မှုဘက်လိုက်ချက်များကို လိမ္မာပါးနပ်စွာ ထောက်ပြပြောဆိုနည်းကို လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

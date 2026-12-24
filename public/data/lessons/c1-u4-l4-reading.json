@@ -1,0 +1,179 @@
+{
+  "lessonId": "c1-u4-l4",
+  "unitId": "c1-u4",
+  "level": "C1",
+  "skill": "reading",
+  "titleEn": "The Architecture of Choice: Nudges vs. Mandates",
+  "titleMm": "ရွေးချယ်မှုဗိသုကာ - ညင်သာသောလမ်းညွှန်ချက်နှင့် တင်းကျပ်သောအမိန့်",
+  "xpReward": 25,
+  "nextLessonId": "c1-u4-l5",
+  "slides": [
+    {
+      "id": "c1-u4-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Behavioral Policy Analysis",
+      "titleMm": "အပြုအမူဆိုင်ရာ မူဝါဒသုံးသပ်ချက် ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read an essay by Dr. Myo Min explaining how choice architecture—defaults, anchoring, and pre-commitment—helps citizens and teams make better long-term decisions without heavy-handed rules.",
+      "scenarioMm": "ပုံသေရွေးချယ်မှု၊ အခြေခံစံနှုန်းချိတ်ဆက်မှုနှင့် ကြိုတင်ကတိကဝတ်ပြုမှုတို့က တင်းကျပ်သောစည်းမျဉ်းများမပါဘဲ ပိုမိုကောင်းမွန်သော ရေရှည်ဆုံးဖြတ်ချက်များချမှတ်နိုင်အောင် ဘယ်လိုကူညီသလဲဆိုသည်ကို ဒေါက်တာမျိုးမင်း၏ ဆောင်းပါးတွင် ဖတ်ရှုပါ။",
+      "goalEn": "Analyze behavioral mechanisms and master 6 C1 decision-science terms in context.",
+      "goalMm": "အပြုအမူဆိုင်ရာယန္တရားများကို ခွဲခြမ်းစိတ်ဖြာပြီး C1 ဆုံးဖြတ်ချက်သိပ္ပံ ဝေါဟာရ ၆ လုံးကို ဝါကျအတွင်း ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "c1-u4-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "The Architecture of Choice: How Nudges Outperform Mandates",
+      "titleMm": "ရွေးချယ်မှုဗိသုကာ - ညင်သာသောလမ်းညွှန်ချက်များက အမိန့်များထက် ပိုမိုထိရောက်ပုံ",
+      "format": "article",
+      "senderOrAuthor": "Dr. Myo Min — Behavioral Policy Researcher",
+      "paragraphs": [
+        "Classical economic models assumed that human beings weigh every option calmly and rationally. Yet real-world field trials paint a far more nuanced picture. Because people juggle daily stress and limited attention, seemingly irrational habits—such as ignoring retirement savings or clinging to a failing sunk cost—appear across every income bracket.",
+        "Rather than relying solely on lectures or heavy fines, behavioral economists design choice architecture: subtle environmental cues known as a nudge that preserve freedom while making the beneficial option easiest. Such is the strength of human inertia that shifting a workplace pension from opt-in to automatic opt-out routinely doubles participation overnight.",
+        "Equally revealing is the power of anchoring. When a charity form suggests starter donations of 5,000, 15,000, and 30,000 kyats, donors subconsciously use the middle anchor as a heuristic for what is normal. Meanwhile, pre-commitment devices—like scheduling automatic payday transfers before spending begins—neutralize loss aversion before temptation strikes.",
+        "Yet ethical choice architects observe a clear boundary. So persuasive are behavioral defaults that using them to trap customers in hidden subscriptions crosses from nudging into manipulation. Good decision design aligns incentives with what users genuinely want for their future selves."
+      ],
+      "glossary": [
+        {
+          "word": "sunk cost",
+          "mm": "ပြန်လည်မရရှိနိုင်တော့သည့် ကုန်ကျပြီးစရိတ်"
+        },
+        {
+          "word": "nudge",
+          "mm": "လွတ်လပ်ခွင့်မပိတ်ဘဲ ကောင်းမွန်သောရွေးချယ်မှုဘက် ညင်သာစွာလမ်းညွှန်မှု"
+        },
+        {
+          "word": "inertia",
+          "mm": "လက်ရှိအခြေအနေအတိုင်း မပြောင်းလဲဘဲ ဆက်နေလိုသည့်အရှိန်"
+        },
+        {
+          "word": "anchoring",
+          "mm": "ပထမဆုံးမြင်ရသော ကိန်းဂဏန်း/အချက်ကို စံအဖြစ်စွဲမှတ်ခြင်း"
+        },
+        {
+          "word": "pre-commitment",
+          "mm": "အနာဂတ်စိတ်ယိုင်မှုကိုကာကွယ်ရန် ကြိုတင်ကတိကဝတ်ချမှတ်ထားခြင်း"
+        },
+        {
+          "word": "irrational",
+          "mm": "ကျိုးကြောင်းဆီလျော်မှုမရှိသော"
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l4-s3",
+      "type": "mcq",
+      "titleEn": "Understanding Choice Architecture",
+      "titleMm": "ရွေးချယ်မှုဗိသုကာ နားလည်မှုစစ်ဆေးခြင်း",
+      "promptEn": "Why does switching a workplace pension from opt-in to automatic opt-out often double participation?",
+      "promptMm": "လုပ်ငန်းခွင်ပင်စင်စုဆောင်းမှုကို ကိုယ်တိုင်စာရင်းသွင်းရသည့်ပုံစံမှ အလိုအလျောက်ပါဝင်ပြီး နုတ်ထွက်ခွင့်ရှိသည့်ပုံစံသို့ ပြောင်းလိုက်ခြင်းက ပါဝင်မှုကို ဘာကြောင့်နှစ်ဆတိုးစေတတ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because it eliminates employees' freedom to leave the plan",
+          "textMm": "ဝန်ထမ်းများ နုတ်ထွက်ခွင့်ကို ပိတ်ပင်ထားသောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because human inertia makes most people stick with whichever option is the effortless default",
+          "textMm": "လက်ရှိအတိုင်းဆက်နေလိုသည့်အရှိန် (Inertia) ကြောင့် လူအများစုက ပုံသေရွေးချယ်မှုအတိုင်း ဆက်ထားတတ်ကြသောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because it doubles employee salaries automatically",
+          "textMm": "ဝန်ထမ်းလစာကို အလိုအလျောက်နှစ်ဆတိုးပေးသောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because employees are fined if they opt out",
+          "textMm": "နုတ်ထွက်ပါက ဒဏ်ငွေရိုက်ခံရသောကြောင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Automatic opt-out harnesses status-quo inertia in the user's favor while preserving freedom to opt out.",
+      "feedbackMm": "မှန်ပါတယ်။ နုတ်ထွက်ခွင့်ကို ဆက်လက်ပေးထားရင်း လူသား၏ပုံသေအတိုင်းနေလိုစိတ် (Inertia) ကို အကျိုးရှိအောင် အသုံးချထားခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u4-l4-s4",
+      "type": "true_false",
+      "titleEn": "Ethical Boundary Check",
+      "titleMm": "ကျင့်ဝတ်ကန့်သတ်ချက် စစ်ဆေးခြင်း",
+      "promptEn": "Check the excerpt and decide if the statement is True or False.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "excerptEn": "So persuasive are behavioral defaults that using them to trap customers in hidden subscriptions crosses from nudging into manipulation.",
+      "statementEn": "Dr. Myo Min views hidden auto-renewing subscriptions as an ethical example of behavioral nudging.",
+      "statementMm": "ဒေါက်တာမျိုးမင်းက လျှို့ဝှက်အလိုအလျောက်သက်တမ်းတိုး စာရင်းသွင်းမှုများကို ကျင့်ဝတ်နှင့်ညီသော Nudge ဥပမာတစ်ခုအဖြစ် ရှုမြင်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He explicitly draws an ethical line: trapping customers in hidden subscriptions crosses from nudging into manipulation.",
+      "feedbackMm": "မှားပါတယ်။ လျှို့ဝှက်စာရင်းသွင်းမှုများထဲ ထောင်ချောက်ဆင်ခြင်းသည် ညင်သာသောလမ်းညွှန်မှုမဟုတ်ဘဲ လှည့်ဖြားချုပ်ကိုင်မှု (Manipulation) ဖြစ်ကြောင်း ပြတ်ပြတ်သားသား ခွဲခြားထားသည်။"
+    },
+    {
+      "id": "c1-u4-l4-s5",
+      "type": "mcq",
+      "titleEn": "C1 Vocabulary in Context",
+      "titleMm": "ဝါကျအတွင်း C1 ဝေါဟာရနားလည်မှု",
+      "promptEn": "In paragraph 3, how does a 'pre-commitment device' help people save money?",
+      "promptMm": "စာပိုဒ် ၃ ပါ 'pre-commitment device' က လူများငွေစုနိုင်အောင် ဘယ်လိုကူညီသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "By scheduling automatic payday transfers before spending temptation arises",
+          "textMm": "သုံးစွဲလိုစိတ်မဖြစ်ပေါ်မီ လစာထုတ်ရက်တွင် အလိုအလျောက်ငွေလွှဲစုဆောင်းရန် ကြိုတင်သတ်မှတ်ထားခြင်းဖြင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "By showing donors three suggested donation amounts",
+          "textMm": "အလှူရှင်များကို အကြံပြုပမာဏသုံးခု ပြသခြင်းဖြင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "By charging heavy penalties for late bill payments",
+          "textMm": "ဘေလ်နောက်ကျပေးဆောင်မှုအတွက် ဒဏ်ကြေးကြီးကောက်ခံခြင်းဖြင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "By removing all savings options from banking apps",
+          "textMm": "ဘဏ်အက်ပ်များမှ ငွေစုရွေးချယ်စရာအားလုံးကို ဖယ်ရှားခြင်းဖြင့်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Pre-commitment locks in a good habit ahead of time so loss aversion doesn't derail it on payday.",
+      "feedbackMm": "မှန်ပါတယ်။ စိတ်ယိုင်မှုမဖြစ်ခင် အလိုအလျောက်စုဆောင်းမှုကို ကြိုတင်သတ်မှတ်ထားခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u4-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Behavioral Principle",
+      "titleMm": "အပြုအမူဆိုင်ရာမူဝါဒဝါကျကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type one glossary noun meaning 'relying heavily on the first number or reference point presented'.",
+      "promptMm": "'ပထမဆုံးမြင်ရသော ကိန်းဂဏန်း/စံနှုန်းကို အခြေခံအဖြစ်စွဲမှတ်ခြင်း' ဟု အဓိပ္ပာယ်ရသော ဝေါဟာရကို ဆောင်းပါးထဲမှ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Suggested donation tiers use ",
+        " to shape what donors perceive as a normal contribution."
+      ],
+      "correctAnswers": [
+        "anchoring"
+      ],
+      "hintMm": "anchor + ing (a... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Anchoring' explains why starter numbers strongly influence negotiations, pricing, and donations.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "စာဖတ်သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "nudge / inertia / anchoring",
+          "mm": "ညင်သာသောလမ်းညွှန်မှု / မပြောင်းလဲလိုသည့်အရှိန် / ပထမစံနှုန်းစွဲမှတ်ခြင်း"
+        },
+        {
+          "en": "sunk cost / pre-commitment / irrational",
+          "mm": "ကုန်ကျပြီးစရိတ် / ကြိုတင်ကတိကဝတ် / ကျိုးကြောင်းဆီလျော်မှုမရှိသော"
+        }
+      ],
+      "closingNoteEn": "Next, write a sharp C1 Behavioral Strategy Note diagnosing a bias and redesigning incentives in Lesson 5.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ တွင် တွေးခေါ်မှုဘက်လိုက်ချက်တစ်ခုကို သုံးသပ်ပြီး လှုံ့ဆော်မှုဒီဇိုင်းပြန်ဆွဲမည့် C1 မဟာဗျူဟာမှတ်စု ရေးသားပါမည်။"
+    }
+  ]
+}

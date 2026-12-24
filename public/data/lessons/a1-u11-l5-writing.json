@@ -1,0 +1,128 @@
+{
+  "lessonId": "a1-u11-l5",
+  "unitId": "a1-u11",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Health & Feelings: Sentence Writing",
+  "titleMm": "ကျန်းမာရေးနှင့် ခံစားချက်များ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u11-l6",
+  "slides": [
+    {
+      "id": "a1-u11-l5-s1",
+      "type": "intro",
+      "titleEn": "Write About How You Feel",
+      "titleMm": "ခံစားချက်များကို ရေးသားဖော်ပြခြင်း",
+      "scenarioEn": "In Myanmar, we put 'today' near the start and the verb at the end. In English, put the subject and verb ('have / feel / am') first, and 'today' at the end!",
+      "scenarioMm": "မြန်မာလိုမှာ 'ဒီနေ့' ကို အရှေ့နားထားပြီး ကြိယာကို နောက်ဆုံးထားလေ့ရှိပါတယ်။ အင်္ဂလိပ်လိုမှာတော့ ကတ္တားနဲ့ ကြိယာ ('have / feel / am') ကို အရှေ့မှာထားပြီး 'today' ကို နောက်ဆုံးမှာ ထားရေးရပါတယ်။",
+      "goalEn": "Write clean sentences using 'feel / am + adj' and 'have / has + a + symptom'.",
+      "goalMm": "'feel / am + adj' နဲ့ 'have / has + a + ဝေဒနာ' ဝါကျတွေကို မှန်ကန်စွာ ရေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "walk", "mm": "လမ်းလျှောက်ခြင်း", "phonetic": "ဝေါ့ခ်" },
+        { "word": "sleep early", "mm": "စောစောအိပ်သည်", "phonetic": "စလိပ် အားလီ" },
+        { "word": "warm water", "mm": "ရေနွေး", "phonetic": "ဝေါမ် ဝါးတား" }
+      ]
+    },
+    {
+      "id": "a1-u11-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese SOV → English SVO",
+      "titleMm": "မြန်မာ SOV မှ အင်္ဂလိပ် SVO သို့",
+      "patternTitleEn": "Subject + have + a + Symptom + Time",
+      "patternTitleMm": "ကတ္တား + have + a + ဝေဒနာ + အချိန်",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော်", "role": "subject" },
+        { "label": "Time", "textMm": "ဒီနေ့", "role": "time" },
+        { "label": "Symptom", "textMm": "ခေါင်းကိုက်", "role": "object" },
+        { "label": "Verb", "textMm": "နေတယ်။", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "I", "role": "subject" },
+        { "label": "Verb", "textEn": "have", "role": "verb" },
+        { "label": "Symptom", "textEn": "a headache", "role": "object" },
+        { "label": "Time", "textEn": "today.", "role": "time" }
+      ],
+      "noteMm": "ဝေဒနာတစ်ခုခုဖြစ်နေတယ်လို့ ရေးရင် 'Subject + have/has + a + Symptom + today' အစီအစဉ်အတိုင်း ရေးပါ။"
+    },
+    {
+      "id": "a1-u11-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁)",
+      "promptEn": "Put the words in order to say you are thirsty after walking.",
+      "promptMm": "လမ်းလျှောက်ပြီး ရေဆာနေတယ်လို့ ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ကျွန်တော် လမ်းလျှောက်ပြီးတော့ ရေဆာနေတယ်။",
+      "scrambledWords": ["after my walk.", "thirsty", "I", "am"],
+      "correctOrder": ["I", "am", "thirsty", "after my walk."],
+      "feedbackEn": "Clean order! 'I' + 'am' + 'thirsty' + 'after my walk.'",
+      "feedbackMm": "အစီအစဉ်အရမ်းမှန်ပါတယ်! 'I' + 'am' + 'thirsty' + 'after my walk.' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂)",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb for 'She' + 'a sore throat'.",
+      "promptMm": "'She' နဲ့ 'a sore throat' တွဲဖို့ မှန်ကန်တဲ့ ကြိယာကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["She ", " a sore throat today."],
+      "correctAnswers": ["has"],
+      "wordBank": ["has", "have", "is"],
+      "hintMm": "'She' + ရောဂါလက္ခဏာ ဆိုရင် 'has' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Correct! 'She has a sore throat today.'",
+      "feedbackMm": "မှန်ပါတယ်! 'She has a sore throat today.' လို့ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "She has a sore throat.",
+        "meaningMm": "သူမ လည်ချောင်းနာနေတယ်။",
+        "exampleEn": "She has a sore throat today."
+      }
+    },
+    {
+      "id": "a1-u11-l5-s5",
+      "type": "word_order",
+      "titleEn": "Guided Builder 3",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃)",
+      "promptEn": "Arrange the words to give gentle health advice.",
+      "promptMm": "ကျန်းမာရေးအကြံပြုစကား ဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ရေနွေးလေးသောက်ပြီး အနားယူလိုက်ပါ။",
+      "scrambledWords": ["and rest.", "warm water", "Please", "drink"],
+      "correctOrder": ["Please", "drink", "warm water", "and rest."],
+      "feedbackEn": "Warm and clear! 'Please drink warm water and rest.'",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! 'Please drink warm water and rest.' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: How You Feel Today",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — ဒီနေ့ ခံစားချက်",
+      "promptEn": "Write 2–3 short sentences about how you feel today and what you do when you are tired. Include 'feel' and 'tired'.",
+      "promptMm": "ဒီနေ့ သင်ဘယ်လိုခံစားရလဲနဲ့ ပင်ပန်းတဲ့အခါ ဘာလုပ်လေ့ရှိလဲ ဝါကျတို ၂–၃ ကြောင်း ရေးကြည့်ပါ။ 'feel' နဲ့ 'tired' ကို ထည့်သုံးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Today I feel happy and healthy. When I am tired, I drink water and sleep early...",
+      "requiredKeywords": ["feel", "tired"],
+      "selfCheckItems": [
+        { "en": "I used 'feel' or 'am' with a feeling adjective.", "mm": "ခံစားချက်နာမဝိသေသနနဲ့ 'feel' သို့မဟုတ် 'am' ကို မှန်ကန်စွာ တွဲသုံးထားတယ်။" },
+        { "en": "I wrote what I do when I am tired.", "mm": "ပင်ပန်းတဲ့အခါ ဘာလုပ်လေ့ရှိလဲ ထည့်ရေးထားတယ်။" },
+        { "en": "I kept clear English SVO word order.", "mm": "အင်္ဂလိပ် SVO ဝါကျအစီအစဉ်မှန်အောင် ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "Today I feel happy and relaxed. When I am tired after work, I drink warm tea and get some rest early.",
+      "modelAnswerMm": "ဒီနေ့ ကျွန်တော် ပျော်ရွှင်ပြီး စိတ်အေးချမ်းနေပါတယ်။ အလုပ်ပြီးလို့ ပင်ပန်းတဲ့အခါ လက်ဖက်ရည်နွေးနွေးလေးသောက်ပြီး စောစောအနားယူလေ့ရှိတယ်။",
+      "feedbackEn": "Great writing! Compare your sentences with the model answer.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! နမူနာအဖြေလေးနဲ့ ယှဉ်ပြီး ပြန်စစ်ကြည့်ပါဦး။"
+    },
+    {
+      "id": "a1-u11-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "I have a headache today.", "mm": "ဒီနေ့ ကျွန်တော် ခေါင်းကိုက်နေတယ်။" },
+        { "en": "She has a sore throat.", "mm": "သူမ လည်ချောင်းနာနေတယ်။" },
+        { "en": "I am thirsty after my walk.", "mm": "လမ်းလျှောက်ပြီး ရေဆာနေတယ်။" },
+        { "en": "Please drink warm water and rest.", "mm": "ရေနွေးလေးသောက်ပြီး အနားယူပါ။" }
+      ],
+      "closingNoteEn": "Ready for the Unit 11 Boss Quiz! Score 80% or higher to unlock the final A1 unit (Unit 12).",
+      "closingNoteMm": "အခန်း (၁၁) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်နေပါပြီ! ၈၀% နဲ့အထက်ရအောင် ဖြေပြီး A1 ရဲ့ နောက်ဆုံးအခန်း (Unit 12) ကို ဖွင့်လိုက်ကြရအောင်။"
+    }
+  ]
+}

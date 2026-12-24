@@ -1,0 +1,142 @@
+{
+  "lessonId": "b1-u8-l5",
+  "unitId": "b1-u8",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Writing a Troubleshooting Update",
+  "titleMm": "ပြဿနာသုံးသပ်ချက် အကြောင်းကြားစာ ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u8-l6",
+  "slides": [
+    {
+      "id": "b1-u8-l5-s1",
+      "type": "intro",
+      "titleEn": "Putting Certainty Front and Center",
+      "titleMm": "သေချာမှုအဆင့်ကို ဝါကျအစပိုင်းတွင် ထားရေးခြင်း",
+      "scenarioEn": "In Burmese, certainty markers ('ဖြစ်ရမယ် / ဖြစ်နိုင်တယ် / မဖြစ်နိုင်ဘူး') sit at the very end of the sentence. In English, you put 'must / might / can't' right after the subject so your reader knows your confidence level immediately.",
+      "scenarioMm": "မြန်မာစာမှာ သေချာမှုပြစကားလုံးတွေ ('ဖြစ်ရမယ် / ဖြစ်နိုင်တယ် / မဖြစ်နိုင်ဘူး') က ဝါကျအဆုံးမှာ နေပါတယ်။ အင်္ဂလိပ်စာမှာတော့ Subject နောက်မှာ 'must / might / can't' ကို ချက်ချင်းထားရေးရပါတယ်။",
+      "goalEn": "Write a concise troubleshooting update using present and past modals of deduction accurately.",
+      "goalMm": "ပစ္စုပ္ပန်နဲ့ အတိတ် Modals of Deduction တွေကို မှန်ကန်စွာ သုံးပြီး ပြဿနာသုံးသပ်ချက် စာပိုဒ်တို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u8-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English Deduction Placement",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် ခန့်မှန်းချက် ဝါကျအစီအစဉ် နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "Subject + Modal + have + V3",
+      "patternTitleMm": "Subject + Modal + have + V3 အစီအစဉ်",
+      "burmeseOrderBlocks": [
+        "[ဖောက်သည်က]",
+        "[အီးမေးလ်လိပ်စာ မှားရိုက်မိတာ]",
+        "[ဖြစ်ရမယ်။]"
+      ],
+      "englishOrderBlocks": [
+        "[The customer]",
+        "[must have typed]",
+        "[the wrong email address.]"
+      ],
+      "noteMm": "သတိပြုရန် — အတိတ်ခန့်မှန်းချက်မှာ 'must typed' လို့ မရေးရပါ။ 'have' ကို မမေ့ဘဲ 'must have typed' (modal + have + V3) လို့ အပြည့်အစုံ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Past Certainty",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၁ — အတိတ်သေချာမှု",
+      "promptEn": "Arrange the words to write a clear deduction about a missing parcel.",
+      "promptMm": "ပျောက်နေတဲ့ ပါဆယ်အကြောင်း တိကျတဲ့ ခန့်မှန်းချက်ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ပို့ဆောင်ရေးဝန်ထမ်းက ပါဆယ်ကို ဧည့်ကြိုကောင်တာမှာ ထားခဲ့တာ ဖြစ်ရမယ်။",
+      "scrambledWords": ["left", "the", "have", "courier", "reception.", "The", "at", "must", "parcel"],
+      "correctOrder": ["The", "courier", "must", "have", "left", "the", "parcel", "at", "reception."],
+      "feedbackEn": "Clean structure! 'The courier' + 'must have left' + 'the parcel at reception.'",
+      "feedbackMm": "ဖွဲ့စည်းပုံ မှန်ကန်သပ်ရပ်ပါတယ်။ Subject + must have + V3 ('left') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u8-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Rule Out & Hypothesize",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၂ — ပယ်ချခြင်းနှင့် ခန့်မှန်းခြင်း",
+      "promptEn": "Tap the best modal phrases to complete this short IT note.",
+      "promptMm": "IT အကြောင်းကြားစာတိုကို ပြည့်စုံအောင် အသင့်တော်ဆုံး Modal စကားစုများ ရွေးထည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "The printer ",
+        " out of paper because the tray is full, so a sheet ",
+        " jammed inside."
+      ],
+      "correctAnswers": ["can't be", "might have"],
+      "wordBank": ["can't be", "mustn't be", "might have", "must be", "can't have"],
+      "hintMm": "စက္ကူအပြည့်ရှိနေလို့ စက္ကူကုန်တာ 'မဖြစ်နိုင်ဘူး' (can't be)၊ အထဲမှာ စက္ကူညပ်သွားတာ 'ဖြစ်နိုင်တယ်' (might have) ပါ။",
+      "feedbackEn": "Spot on! 'can't be' rules out empty paper, and 'might have jammed' offers a logical possibility.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'can't be' နဲ့ စက္ကူကုန်တာကို ပယ်ချပြီး 'might have' နဲ့ စက္ကူညပ်နိုင်ခြေကို ခန့်မှန်းထားပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Don't Drop 'have'",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၃ — 'have' မကျန်စေရန်",
+      "promptEn": "Type the missing past deduction words (two words per blank).",
+      "promptMm": "လွတ်နေသော အတိတ်ခန့်မှန်းချက် စကားလုံးများကို (တစ်ကွက်လျှင် ၂ လုံးစီ) ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "She ",
+        " forgotten the meeting because she confirmed it ten minutes ago; her Wi-Fi ",
+        " dropped."
+      ],
+      "correctAnswers": ["can't have", "must have"],
+      "hintMm": "လွန်ခဲ့တဲ့ ၁၀ မိနစ်ကပဲ အတည်ပြုထားတာမို့ မေ့တာ 'မဖြစ်နိုင်ဘူး' (can't have)၊ Wi-Fi ပြတ်သွားတာ 'ဖြစ်ရမယ်' (must have) ပါ။",
+      "feedbackEn": "Excellent precision! Both past modals include 'have' before the past participle.",
+      "feedbackMm": "အရမ်းတိကျပါတယ်။ အတိတ် Modal နှစ်ခုစလုံးမှာ V3 ရှေ့က 'have' ကို မှန်ကန်စွာ ထည့်ရေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Short Troubleshooting Update",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — ပြဿနာသုံးသပ်ချက် အကြောင်းကြားစာတို",
+      "promptEn": "Write a short update (30+ words) to a teammate about a missing delivery or a login error. Rule out one impossible cause ('can't be' or 'can't have'), state one likely cause ('must have' or 'must be'), and mention one possibility ('might have' or 'might be').",
+      "promptMm": "ပျောက်နေတဲ့ ပစ္စည်းပို့ဆောင်မှု ဒါမှမဟုတ် login ဝင်မရတဲ့ ပြဿနာအကြောင်း အဖွဲ့သားဆီ အနည်းဆုံး စကားလုံး ၃၀ ဖြင့် အကြောင်းကြားစာတို ရေးပါ။ မဖြစ်နိုင်တဲ့အကြောင်းရင်း ၁ ခု ('can't be/have')၊ သေချာသလောက်အကြောင်းရင်း ၁ ခု ('must be/have') နဲ့ ဖြစ်နိုင်ခြေ ၁ ခု ('might be/have') ပါဝင်ပါစေ။",
+      "minWords": 30,
+      "placeholderEn": "Hi Ko Aung, I checked why our client couldn't log in this morning...",
+      "requiredKeywords": ["must", "might"],
+      "selfCheckItems": [
+        {
+          "en": "I used 'can't be / can't have' (NOT 'mustn't') to rule out an impossible cause.",
+          "mm": "မဖြစ်နိုင်တဲ့အကြောင်းရင်းကို ပယ်ချဖို့ 'can't be / can't have' ('mustn't' မဟုတ်) ကို သုံးထားသည်။"
+        },
+        {
+          "en": "I included 'have + V3' for past deductions (e.g., 'must have typed', 'might have expired').",
+          "mm": "အတိတ်ခန့်မှန်းချက်တွေမှာ 'have + V3' ကို မကျန်ဘဲ အပြည့်အစုံ ရေးထားသည်။"
+        },
+        {
+          "en": "I backed up at least one deduction with a clear clue or piece of evidence.",
+          "mm": "ခန့်မှန်းချက် အနည်းဆုံးတစ်ခုကို ခိုင်လုံတဲ့ အထောက်အထားနဲ့ တွဲရေးထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Hi Ko Aung, I checked why our client couldn't log in this morning. It can't be a server outage because every other account is working fine. She must have entered an old password after yesterday's reset, or her browser might have saved an outdated link. I've emailed her a fresh reset link to confirm.",
+      "modelAnswerMm": "မင်္ဂလာပါ ကိုအောင်၊ ဒီမနက် ဖောက်သည် login ဝင်မရတဲ့ကိစ္စကို ကျွန်တော် စစ်ကြည့်ပြီးပါပြီ။ တခြားအကောင့်တွေအားလုံး ပုံမှန်အလုပ်လုပ်နေလို့ ဆာဗာပျက်တာတော့ မဖြစ်နိုင်ပါဘူး။ မနေ့က password ပြောင်းပြီးနောက် အဟောင်းကို ရိုက်ထည့်မိတာ ဖြစ်ရမယ်၊ ဒါမှမဟုတ် သူ့ browser က လင့်ခ်အဟောင်းကို မှတ်ထားမိတာ ဖြစ်နိုင်ပါတယ်။ အတည်ပြုဖို့ password အသစ်ပြောင်းတဲ့ လင့်ခ်ကို အီးမေးလ်ပို့ထားပါတယ်။",
+      "feedbackEn": "Great work! Compare your message with the model answer and verify that every past modal has 'have + V3'.",
+      "feedbackMm": "ကြိုးစားမှုကောင်းပါတယ်။ နမူနာအဖြေနဲ့ တိုက်စစ်ပြီး အတိတ် Modal တိုင်းမှာ 'have + V3' ပါမပါ စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u8-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Place must / might / can't right after the subject—never wait until the end of the sentence.",
+          "mm": "must / might / can't ကို Subject နောက်မှာ ချက်ချင်းထားရေးပါ။"
+        },
+        {
+          "en": "Never drop 'have' in past deductions: 'must have left' (NOT 'must left').",
+          "mm": "အတိတ်ခန့်မှန်းချက်မှာ 'have' ကို ဘယ်တော့မှ မဖြုတ်ပါနဲ့ ('must have left')။"
+        },
+        {
+          "en": "Use 'can't be / can't have' for negative certainty—never 'mustn't'.",
+          "mm": "မဖြစ်နိုင်ကြောင်း သေချာရင် 'can't be / can't have' ကိုသာ သုံးပါ။"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 8 Boss Quiz? Score 80%+ to master logical deductions and unlock the next unit!",
+      "closingNoteMm": "B1 Unit 8 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နဲ့အထက် ရအောင် ဖြေဆိုပြီး နောက် Unit ကို ဖွင့်လိုက်ပါ။"
+    }
+  ]
+}

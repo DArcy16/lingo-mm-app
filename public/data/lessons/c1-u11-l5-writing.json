@@ -1,0 +1,164 @@
+{
+  "lessonId": "c1-u11-l5",
+  "unitId": "c1-u11",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Drafting a Public Verification Advisory",
+  "titleMm": "အများပြည်သူဆိုင်ရာ သတင်းစိစစ်ရေး အကြံပြုချက် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u11-l6",
+  "slides": [
+    {
+      "id": "c1-u11-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Clear, Evidence-Backed Debunks",
+      "titleMm": "ရှင်းလင်းပြီး သက်သေခိုင်လုံသော သတင်းမှားချေပချက် ရေးသားခြင်း",
+      "scenarioEn": "Your newsroom's verification desk is publishing a concise public advisory explaining how a viral health voice note was fabricated and how citizens can verify future claims.",
+      "scenarioMm": "သင့်သတင်းခန်း၏ စိစစ်ရေးအဖွဲ့က ပျံ့နှံ့နေသော ကျန်းမာရေးအသံဖိုင်သည် မည်သို့လုပ်ကြံဖန်တီးထားကြောင်းနှင့် နောင်တွင် ပြည်သူများကိုယ်တိုင် မည်သို့စစ်ဆေးနိုင်ကြောင်း အများပြည်သူသို့ အကြံပြုချက်တစ်စောင် ထုတ်ပြန်ရန် ရေးသားနေပါသည်။",
+      "goalEn": "Write a 50+ word C1 verification advisory combining 'No sooner had… than…', 'be purported to…', and 'Contrary to…'.",
+      "goalMm": "'No sooner had… than…'၊ 'be purported to…' နှင့် 'Contrary to…' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၅၀ နှင့်အထက်ပါဝင်သော C1 သတင်းစိစစ်ရေးအကြံပြုချက်တစ်စောင် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u11-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C1 Verification Advisory Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ C1 သတင်းစိစစ်ရေး အကြံပြုချက်ပုံစံ",
+      "patternTitleEn": "Distance the Claim (Purported to) → Expose Spread/Check (No sooner had… than…) → Refute & Empower (Contrary to)",
+      "patternTitleMm": "ပြောဆိုချက်ကို အကွာအဝေးထား (Purported to) → ပျံ့နှံ့မှု/စစ်ဆေးမှုဖော်ပြ (No sooner had… than…) → ချေပ၍နည်းလမ်းပေး (Contrary to)",
+      "burmeseOrderBlocks": [
+        "၁။ 'purported to…' သုံး၍ ပျံ့နှံ့နေသော အသံဖိုင်/ပို့စ်သည် မည်သည့်အရာဖြစ်ကြောင်း ပြောဆိုနေသည်ကို အတည်မပြုဘဲ ဖော်ပြပါ",
+        "၂။ 'No sooner had… than…' ဖြင့် မည်မျှလျင်မြန်စွာ ချဲ့ထွင်ဖြန့်ဝေခံရကြောင်း သို့မဟုတ် စစ်ဆေးတွေ့ရှိခဲ့ကြောင်း တင်ပြပါ",
+        "၃။ 'Contrary to…' သုံး၍ အမှန်တရားကို ချေပပြီး စာဖတ်သူများအတွက် lateral reading နှင့် provenance စစ်ဆေးနည်း အကြံပြုအဆုံးသတ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. A viral audio clip purported to [show official briefing] has not been corroborated by any independent source.",
+        "2. No sooner had the fabricated file surfaced than coordinated accounts amplified it across messaging groups.",
+        "3. Contrary to viral rumors, [verified fact]; readers should check provenance and practice lateral reading before forwarding."
+      ],
+      "noteMm": "သတင်းမှားချေပရာတွင် စာဖတ်သူကို အပြစ်တင်သောလေသံ မသုံးဘဲ လှည့်ဖြားသည့်နည်းလမ်း (synthetic voice, astroturfing) ကို ရှင်းပြပြီး ကိုယ်တိုင်စစ်ဆေးနိုင်မည့် လက်တွေ့အဆင့်ကို ပေးပါ။"
+    },
+    {
+      "id": "c1-u11-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Establishing Journalistic Distance",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၁ - သတင်းစာပညာဆိုင်ရာ အကွာအဝေးထားဖော်ပြခြင်း",
+      "promptEn": "Assemble the opening sentence reporting an unverified clip neutrally.",
+      "promptMm": "အတည်မပြုရသေးသော အသံဖိုင်အကြောင်း ဘက်မလိုက်ဘဲ ဖော်ပြသည့် အဖွင့်ဝါကျကို စီပါ။",
+      "meaningMm": "ကျန်းမာရေးရှင်းလင်းပွဲမှ အသံသွင်းထားသည်ဟု ဆိုထားသော ပျံ့နှံ့နေသည့် အသံဖိုင်ကို မည်သည့်သီးခြားအရင်းအမြစ်ကမျှ ထပ်မံအတည်မပြုနိုင်ခဲ့ပါ။",
+      "scrambledWords": [
+        "to be from a health briefing",
+        "A viral clip purported",
+        "by any independent source.",
+        "has not been corroborated"
+      ],
+      "correctOrder": [
+        "A viral clip purported",
+        "to be from a health briefing",
+        "has not been corroborated",
+        "by any independent source."
+      ],
+      "feedbackEn": "Textbook C1 editorial neutrality!",
+      "feedbackMm": "စံပြ C1 သတင်းခန်း ဘက်မလိုက်အရေးအသား ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u11-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Describing Coordinated Amplification",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၂ - စုပေါင်းချဲ့ထွင်ဖြန့်ဝေမှုကို ဖော်ပြခြင်း",
+      "promptEn": "Select the exact words from the bank to describe how the clip spread.",
+      "promptMm": "အသံဖိုင် မည်သို့ပျံ့နှံ့သွားကြောင်း ဖော်ပြရန် စကားလုံးများကို ရွေးဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "No sooner ",
+        " the ",
+        " clip surfaced ",
+        " coordinated accounts amplified it across closed groups."
+      ],
+      "correctAnswers": [
+        "had",
+        "fabricated",
+        "than"
+      ],
+      "wordBank": [
+        "had",
+        "fabricated",
+        "than",
+        "when",
+        "corroborated"
+      ],
+      "hintMm": "အကူကြိယာ (had)၊ လုပ်ကြံဖန်တီးထားသော (fabricated) နှင့် 'No sooner' နှင့်တွဲရမည့် စကားလုံး (than) ကို ရွေးပါ။",
+      "feedbackEn": "Exact! 'No sooner had… surfaced than…' captures instant viral amplification cleanly.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'No sooner had… surfaced than…' ဖြင့် ချက်ချင်းပျံ့နှံ့သွားပုံကို တိကျစွာ ဖော်ပြနိုင်ခဲ့သည်။"
+    },
+    {
+      "id": "c1-u11-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Refuting & Advising Readers",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၃ - ချေပ၍ စာဖတ်သူကို အကြံပြုခြင်း",
+      "promptEn": "Type the two missing words to complete the reader-resilience advice.",
+      "promptMm": "စာဖတ်သူအတွက် အကြံပြုချက်ဝါကျ ပြည့်စုံစေရန် စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " to alarmist forwards, clinics remain open; verify ",
+        " through lateral reading before sharing."
+      ],
+      "correctAnswers": [
+        "Contrary",
+        "provenance"
+      ],
+      "hintMm": "'...နှင့် ဆန့်ကျင်ဘက်အားဖြင့်' (C... စာလုံးကြီးဖြင့်) နှင့် 'မူလရင်းမြစ်မှတ်တမ်း' (p...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Clear and empowering! Ready for the full 50+ word public advisory.",
+      "feedbackMm": "ရှင်းလင်းပြီး စာဖတ်သူကို အားပေးလမ်းညွှန်နိုင်ပါသည်။ စကားလုံး ၅၀+ အကြံပြုချက်ရေးရန် အဆင်သင့်ဖြစ်ပါပြီ။"
+    },
+    {
+      "id": "c1-u11-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Public Verification Advisory (50+ Words)",
+      "titleMm": "လွတ်လပ်စွာရေးသားခြင်း - အများပြည်သူဆိုင်ရာ သတင်းစိစစ်ရေး အကြံပြုချက် (စကားလုံး ၅၀+)",
+      "promptEn": "Draft a 50+ word public verification advisory addressing a viral synthetic voice clip. Use 'purported to' to distance the unverified claim, 'No sooner had… than…' to describe its spread or verification, and 'Contrary to' to refute the rumor while recommending lateral reading or provenance checks.",
+      "promptMm": "ပျံ့နှံ့နေသော AI ဖန်တီးအသံဖိုင်တစ်ခုနှင့်ပတ်သက်၍ စကားလုံး ၅၀ နှင့်အထက် အများပြည်သူသို့ သတင်းစိစစ်ရေးအကြံပြုချက်တစ်စောင် ရေးပါ။ 'purported to'၊ 'No sooner had… than…' နှင့် 'Contrary to' တို့ကို ထည့်သွင်းအသုံးပြုပါ။",
+      "minWords": 50,
+      "placeholderEn": "A viral voice note purported to come from a ministry health briefing...",
+      "requiredKeywords": [
+        "purported",
+        "no sooner",
+        "than",
+        "contrary",
+        "corroborate"
+      ],
+      "selfCheckItems": [
+        "Used 'purported to' to report the unverified claim with journalistic distance",
+        "Applied accurate 'No sooner had + S + V3 + than + V2' inversion (paired with 'than', not 'when')",
+        "Used 'Contrary to…' to refute the rumor cleanly without lecturing the audience",
+        "Recommended practical resilience habits (lateral reading, checking provenance, corroboration) in 50+ words"
+      ],
+      "modelAnswerEn": "A viral voice note purported to have been recorded at a ministry health briefing has not been corroborated by any independent newsroom. No sooner had the fabricated synthetic audio surfaced than coordinated accounts amplified it across closed messaging groups through astroturfing. Contrary to alarmist forwards, community clinic schedules remain completely unchanged. Rather than sharing sensational clips immediately, readers should pause to inspect content provenance and practice lateral reading across trusted sources to protect shared credibility.",
+      "modelAnswerMm": "ကျန်းမာရေးဝန်ကြီးဌာန ရှင်းလင်းပွဲတွင် အသံသွင်းထားသည်ဟု ဆိုထားသော ပျံ့နှံ့နေသည့် အသံဖိုင်ကို မည်သည့်သီးခြားသတင်းဌာနကမျှ ထပ်မံအတည်မပြုနိုင်ခဲ့ပါ။ လုပ်ကြံဖန်တီးထားသော AI အသံဖိုင် ထွက်ပေါ်လာပြီးလျှင်ပြီးချင်း စုပေါင်းထိန်းချုပ်ထားသော အကောင့်များက astroturfing နည်းလမ်းဖြင့် အလုံပိတ်စာတိုပို့အဖွဲ့များထဲသို့ ချဲ့ထွင်ဖြန့်ဝေခဲ့ကြသည်။ ထိတ်လန့်ဖွယ် ဖြန့်ဝေနေသောစာများနှင့် ဆန့်ကျင်ဘက်အားဖြင့် ရပ်ရွာဆေးခန်းအချိန်ဇယားများသည် လုံးဝမပြောင်းလဲဘဲ ပုံမှန်အတိုင်းရှိနေပါသည်။ ထိတ်လန့်ဖွယ်အသံဖိုင်များကို ချက်ချင်းဆက်လက်မျှဝေမည့်အစား စာဖတ်သူများအနေဖြင့် အားလုံး၏ ယုံကြည်စိတ်ချရမှုကို ကာကွယ်ရန် မူလရင်းမြစ်မှတ်တမ်း (provenance) ကို စစ်ဆေးပြီး ယုံကြည်စိတ်ချရသော သတင်းရင်းမြစ်များတွင် ဘေးတိုက်စစ်ဆေးဖတ်ရှုခြင်း (lateral reading) ကို ကျင့်သုံးသင့်ပါသည်။",
+      "feedbackEn": "Crisp, trustworthy C1 journalism! Compare your advisory with the model answer to check 'No sooner… than' inversion and constructive tone.",
+      "feedbackMm": "ကျစ်လျစ်ပြီး ယုံကြည်စိတ်ချရသော C1 သတင်းစာပညာအရေးအသား ဖြစ်ပါသည်။ 'No sooner… than' ပြောင်းပြန်ဝါကျနှင့် အပြုသဘောဆောင်သော လေသံကို စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "c1-u11-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Complete",
+      "titleMm": "အရေးသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Move 1: purported to have been recorded (distance)",
+          "mm": "အဆင့် ၁ - အတည်မပြုရသေးသော ပြောဆိုချက်ကို အကွာအဝေးထားဖော်ပြ"
+        },
+        {
+          "en": "Move 2: No sooner had… surfaced than… (rapid spread)",
+          "mm": "အဆင့် ၂ - လျင်မြန်သောပျံ့နှံ့မှု/စစ်ဆေးမှုကို ပြောင်းပြန်ဝါကျဖြင့်တင်ပြ"
+        },
+        {
+          "en": "Move 3: Contrary to rumors… check provenance & lateral reading",
+          "mm": "အဆင့် ၃ - အမှန်တရားဖြင့်ချေပပြီး လက်တွေ့စစ်ဆေးနည်းလမ်းညွှန်"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C1 Unit 11 Boss Quiz! Score at least 80% across 9 mixed-skill challenges to master this unit.",
+      "closingNoteMm": "C1 Unit 11 Boss Quiz အတွက် အဆင်သင့်ဖြစ်ပါပြီ။ ကျွမ်းကျင်မှုစုံ စိန်ခေါ်မှု ၉ ခုတွင် အနည်းဆုံး ၈၀% ရရှိအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

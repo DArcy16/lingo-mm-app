@@ -1,0 +1,179 @@
+{
+  "lessonId": "c1-u3-l4",
+  "unitId": "c1-u3",
+  "level": "C1",
+  "skill": "reading",
+  "titleEn": "The Anatomy of a Credible Apology",
+  "titleMm": "ယုံကြည်စိတ်ချရသော တောင်းပန်ချက်၏ ဖွဲ့စည်းပုံ",
+  "xpReward": 25,
+  "nextLessonId": "c1-u3-l5",
+  "slides": [
+    {
+      "id": "c1-u3-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Strategic Communications Analysis",
+      "titleMm": "မဟာဗျူဟာဆက်သွယ်ရေး သုံးသပ်ချက်ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read an essay by communications director Daw Ei Shwe Sin dissecting why 'non-apologies' backfire in the social-media era and how candor and concrete redress repair brand trust.",
+      "scenarioMm": "လူမှုကွန်ရက်ခေတ်တွင် ရှောင်လွှဲတောင်းပန်ချက်များ ဘာကြောင့်တန်ပြန်ဆိုးကျိုးဖြစ်စေသလဲနှင့် ပွင့်လင်းရိုးသားမှုနှင့် လက်တွေ့ကုစားမှုက ယုံကြည်မှုကို ဘယ်လိုပြန်တည်ဆောက်ပေးသလဲဆိုသည်ကို ဒေါ်အိရွှေစင်၏ ဆောင်းပါးတွင် ဖတ်ရှုပါ။",
+      "goalEn": "Analyze persuasive rhetorical critiques and master 6 C1 reputation-management terms in context.",
+      "goalMm": "အဆင့်မြင့်ဆက်သွယ်ရေးသုံးသပ်ချက်ကို နားလည်ပြီး ဂုဏ်သိက္ခာထိန်းသိမ်းရေး ဝေါဟာရ ၆ လုံးကို ဝါကျအတွင်း ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "c1-u3-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "The Anatomy of a Credible Apology: Why Evasion Amplifies Backlash",
+      "titleMm": "ယုံကြည်စိတ်ချရသော တောင်းပန်ချက်၏ ဖွဲ့စည်းပုံ - ရှောင်လွှဲမှုက ကန့်ကွက်မှုကို ပိုမိုကြီးထွားစေပုံ",
+      "format": "article",
+      "senderOrAuthor": "Daw Ei Shwe Sin — Strategic Communications Director",
+      "paragraphs": [
+        "When an organization stumbles in public, the initial operational mistake rarely inflicts the deepest wound; the cover-up or evasive statement does. Audiences immediately recognize hollow phrasing such as 'mistakes were made' or 'we regret if anyone felt inconvenienced.' Rather than calming critics, attempts to deflect blame onto third-party vendors almost always amplify social-media backlash.",
+        "Research across dozens of corporate crises points to a counterintuitive truth: early candor limits reputational repercussions. When executives issue an unequivocal holding statement—stating plainly what happened, what remains under investigation, and what safeguards are already active—they deprive speculation of oxygen.",
+        "Yet words alone cannot restore credibility. A serious apology must pair ownership with tangible redress: refunding disrupted customers, waiving fees, or publishing an unvarnished technical post-mortem. Only by demonstrating verifiable remediation can a company prove that its standards are more than public-relations theater.",
+        "At no point should crisis leadership confuse humility with weakness. Admitting a flaw swiftly while executing a disciplined fix signals institutional maturity—and often leaves customers more loyal than before the incident occurred."
+      ],
+      "glossary": [
+        {
+          "word": "evasive",
+          "mm": "တိုက်ရိုက်မဖြေဘဲ ရှောင်လွှဲနေသော"
+        },
+        {
+          "word": "deflect",
+          "mm": "အပြစ် သို့မဟုတ် အာရုံကို တခြားဘက်လွှဲချသည်"
+        },
+        {
+          "word": "candor",
+          "mm": "ပွင့်လင်းရိုးသားမှု"
+        },
+        {
+          "word": "redress",
+          "mm": "နစ်နာမှုအတွက် လက်တွေ့ပြန်လည်ကုစားပေးမှု"
+        },
+        {
+          "word": "post-mortem",
+          "mm": "ပြဿနာဖြစ်ပြီးနောက် အသေးစိတ်ပြန်လည်သုံးသပ်ချက်"
+        },
+        {
+          "word": "remediation",
+          "mm": "ချို့ယွင်းချက်ကို စနစ်တကျပြုပြင်ကုစားခြင်း"
+        }
+      ]
+    },
+    {
+      "id": "c1-u3-l4-s3",
+      "type": "mcq",
+      "titleEn": "Core Thesis Check",
+      "titleMm": "အဓိကအဆို စစ်ဆေးခြင်း",
+      "promptEn": "According to Daw Ei Shwe Sin, what usually causes the deepest reputational damage during a crisis?",
+      "promptMm": "ဒေါ်အိရွှေစင်၏အဆိုအရ အကျပ်အတည်းတစ်ခုအတွင်း ဂုဏ်သိက္ခာကို အနက်ရှိုင်းဆုံးထိခိုက်စေသည့်အရာမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Publishing a technical post-mortem too quickly",
+          "textMm": "နည်းပညာသုံးသပ်ချက်ကို စောလွန်းစွာထုတ်ပြန်ခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Issuing an evasive statement or trying to deflect blame",
+          "textMm": "ရှောင်လွှဲသောထုတ်ပြန်ချက်ထုတ်ခြင်း သို့မဟုတ် အပြစ်ကိုတခြားဘက်လွှဲချရန် ကြိုးစားခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Refunding disrupted customers immediately",
+          "textMm": "ထိခိုက်ခံရသောဖောက်သည်များကို ချက်ချင်းငွေပြန်အမ်းခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Admitting that some details remain under investigation",
+          "textMm": "အသေးစိတ်အချို့ကို စုံစမ်းစစ်ဆေးနေဆဲဖြစ်ကြောင်း ဝန်ခံခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! She opens by noting that the cover-up or evasive statement—not the initial operational mistake—inflicts the deepest wound.",
+      "feedbackMm": "မှန်ပါတယ်။ မူလအမှားထက် ဖုံးကွယ်မှုနှင့် ရှောင်လွှဲထုတ်ပြန်ချက်ကသာ ဂုဏ်သိက္ခာကို အနက်ရှိုင်းဆုံးထိခိုက်စေကြောင်း ဆိုထားသည်။"
+    },
+    {
+      "id": "c1-u3-l4-s4",
+      "type": "true_false",
+      "titleEn": "Evaluating the Author's Claim",
+      "titleMm": "စာရေးသူ၏အဆို စစ်ဆေးခြင်း",
+      "promptEn": "Check the excerpt and decide if the statement is True or False.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "excerptEn": "Admitting a flaw swiftly while executing a disciplined fix signals institutional maturity—and often leaves customers more loyal than before the incident occurred.",
+      "statementEn": "The author argues that admitting an operational flaw publicly makes a company appear weak to customers.",
+      "statementMm": "စာရေးသူက လုပ်ငန်းချို့ယွင်းချက်ကို လူသိရှင်ကြားဝန်ခံခြင်းသည် ကုမ္ပဏီကို အားနည်းသည့်ပုံစံပေါ်စေသည်ဟု ဆိုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She explicitly warns not to confuse humility with weakness—swift admission paired with a disciplined fix signals maturity and can deepen loyalty.",
+      "feedbackMm": "မှားပါတယ်။ နှိမ့်ချဝန်ခံမှုကို အားနည်းမှုဟု မမှတ်ယူသင့်ဘဲ စနစ်တကျပြုပြင်မှုနှင့်တွဲဖက်ပါက ရင့်ကျက်မှုကိုပြသပြီး ဖောက်သည်သစ္စာရှိမှုကိုပင် ပိုတိုးစေနိုင်ကြောင်း ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u3-l4-s5",
+      "type": "mcq",
+      "titleEn": "C1 Vocabulary in Context",
+      "titleMm": "ဝါကျအတွင်း C1 ဝေါဟာရနားလည်မှု",
+      "promptEn": "In paragraph 3, what does 'tangible redress' mean?",
+      "promptMm": "စာပိုဒ် ၃ ပါ 'tangible redress' ဆိုသည်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A vague press release blaming outside vendors",
+          "textMm": "ပြင်ပပေးသွင်းသူများကို အပြစ်တင်သော မရေရာသည့်ထုတ်ပြန်ချက်"
+        },
+        {
+          "id": "b",
+          "textEn": "Concrete, practical compensation or corrective action for those harmed",
+          "textMm": "နစ်နာသူများအတွက် လက်တွေ့ကျသော လျော်ကြေး သို့မဟုတ် ပြန်လည်ကုစားပေးမှု"
+        },
+        {
+          "id": "c",
+          "textEn": "Deleting critical comments from social media",
+          "textMm": "လူမှုကွန်ရက်မှ ဝေဖန်မှတ်ချက်များကို ဖျက်ပစ်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Waiting quietly until the news cycle moves on",
+          "textMm": "သတင်းများငြိမ်သွားသည်အထိ တိတ်တဆိတ်စောင့်နေခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Examples in the passage include refunding disrupted customers, waiving fees, and publishing a technical post-mortem.",
+      "feedbackMm": "မှန်ပါတယ်။ ငွေပြန်အမ်းခြင်း၊ ဝန်ဆောင်ခကင်းလွတ်ခွင့်ပေးခြင်းကဲ့သို့ လက်တွေ့ပြန်လည်ကုစားပေးမှုကို ဆိုလိုသည်။"
+    },
+    {
+      "id": "c1-u3-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Communications Principle",
+      "titleMm": "ဆက်သွယ်ရေးမူဝါဒဝါကျကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type one glossary noun meaning 'open, direct honesty'.",
+      "promptMm": "'ပွင့်လင်းရိုးသားမှု' ဟု အဓိပ္ပာယ်ရသော နာမ်စကားလုံးကို ဆောင်းပါးထဲမှ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Early ",
+        " deprives viral speculation of oxygen and limits reputational repercussions."
+      ],
+      "correctAnswers": [
+        "candor"
+      ],
+      "hintMm": "ပွင့်လင်းရိုးသားမှု (c... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'Early candor' is a classic C1 executive leadership phrase.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "စာဖတ်သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "evasive / deflect / candor",
+          "mm": "ရှောင်လွှဲနေသော / အပြစ်လွှဲချသည် / ပွင့်လင်းရိုးသားမှု"
+        },
+        {
+          "en": "redress / post-mortem / remediation",
+          "mm": "လက်တွေ့ကုစားမှု / ဖြစ်စဉ်အပြီးသုံးသပ်ချက် / စနစ်တကျပြုပြင်ကုစားခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, draft a crisp, credible C1 Public Crisis & Remediation Statement in Lesson 5.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ တွင် ယုံကြည်စိတ်ချရသော C1 အများပြည်သူဆိုင်ရာ အကျပ်အတည်းထုတ်ပြန်ချက်တစ်စောင် ရေးသားပါမည်။"
+    }
+  ]
+}

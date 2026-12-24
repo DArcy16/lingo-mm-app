@@ -1,0 +1,189 @@
+{
+  "lessonId": "c1-u6-l4",
+  "unitId": "c1-u6",
+  "level": "C1",
+  "skill": "reading",
+  "titleEn": "Editing Tomorrow: Frontier Science & Guardrails",
+  "titleMm": "မနက်ဖြန်ကို ပြုပြင်ခြင်း - ခေတ်ရှေ့ပြေးသိပ္ပံနှင့် ကျင့်ဝတ်စည်းမျဉ်းများ",
+  "xpReward": 25,
+  "nextLessonId": "c1-u6-l5",
+  "slides": [
+    {
+      "id": "c1-u6-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Analytical Science Journalism",
+      "titleMm": "သုံးသပ်ချက်ပါသော သိပ္ပံဆောင်းပါး ဖတ်ရှုလေ့လာခြင်း",
+      "scenarioEn": "Read a feature essay examining why gene-editing breakthroughs and clinical AI demand precautionary governance.",
+      "scenarioMm": "မျိုးဗီဇပြုပြင်မှု အောင်မြင်မှုများနှင့် ဆေးဘက်ဆိုင်ရာ AI တို့သည် အဘယ်ကြောင့် ကြိုတင်ကာကွယ်မှုအခြေခံ အုပ်ချုပ်စီမံမှု လိုအပ်ကြောင်း သုံးသပ်ထားသည့် ဆောင်းပါးတစ်ပုဒ်ကို ဖတ်ရှုပါ။",
+      "goalEn": "Analyze authorial stance, distinguish somatic vs. germline ethics, and decode 6 advanced scientific-policy terms.",
+      "goalMm": "စာရေးသူ၏ ရပ်တည်ချက်ကို သုံးသပ်နိုင်ရန်၊ မျိုးရိုးလိုက် မျိုးဗီဇပြုပြင်မှု ကျင့်ဝတ်ကို ခွဲခြားသိမြင်ရန်နှင့် အဆင့်မြင့် သိပ္ပံမူဝါဒ ဝေါဟာရ ၆ လုံးကို နားလည်ရန်။"
+    },
+    {
+      "id": "c1-u6-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Editing Tomorrow: Where Frontier Science Meets Ethical Guardrails",
+      "titleMm": "မနက်ဖြန်ကို ပြုပြင်ခြင်း - ခေတ်ရှေ့ပြေးသိပ္ပံနှင့် ကျင့်ဝတ်စည်းမျဉ်းများ ဆုံတွေ့ရာ",
+      "format": "article",
+      "senderOrAuthor": "Asia-Pacific Science & Policy Review",
+      "paragraphs": [
+        "Over the past decade, precision gene editing and autonomous clinical AI have migrated from speculative labs into real hospital wards. Somatic therapies—which correct defective DNA in a single patient without affecting future offspring—have already shown remarkable efficacy against inherited blood disorders, albeit at staggering treatment costs that threaten equitable access.",
+        "Far more contentious is germline editing, which alters embryos in ways that pass permanently to subsequent generations. Many international bioethics panels have called for a strict global moratorium on clinical germline modifications, warning that society must pause lest irreversible genetic errors enter the human gene pool before long-term effects are fully understood.",
+        "A parallel dilemma is unfolding in algorithmic medicine. Machine-learning models can detect subtle retinal or radiological anomalies faster than exhausted specialists, yet their internal reasoning often remains opaque. Without rigorous algorithmic transparency and clear legal accountability, hospitals risk automating hidden biases drawn from unrepresentative training datasets.",
+        "Ultimately, frontier innovation need not be framed as a binary choice between reckless speed and permanent paralysis. Adopting a precautionary framework—one in which public rollout remains contingent upon independent oversight, verifiable safety benchmarks, and informed patient consent—allows science to advance without eroding the civic trust on which medicine depends."
+      ],
+      "glossary": [
+        {
+          "word": "germline",
+          "mm": "မျိုးဆက်သစ်များသို့ ဆက်ခံကူးစက်နိုင်သော မျိုးဗီဇဆဲလ်"
+        },
+        {
+          "word": "moratorium",
+          "mm": "လုပ်ငန်းတစ်ခုကို တရားဝင် ယာယီရပ်ဆိုင်းထားခြင်း"
+        },
+        {
+          "word": "algorithmic",
+          "mm": "အယ်လ်ဂိုရီသမ် (ကွန်ပျူတာတွက်ချက်မှုစနစ်) နှင့် ဆိုင်သော"
+        },
+        {
+          "word": "transparency",
+          "mm": "ပွင့်လင်းမြင်သာမှု (လုပ်ဆောင်ပုံကို ရှင်းလင်းစွာ သိမြင်နိုင်မှု)"
+        },
+        {
+          "word": "accountability",
+          "mm": "တာဝန်ယူမှု၊ တာဝန်ခံမှု"
+        },
+        {
+          "word": "precautionary",
+          "mm": "အန္တရာယ်မဖြစ်မီ ကြိုတင်ကာကွယ်သော"
+        }
+      ]
+    },
+    {
+      "id": "c1-u6-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Somatic vs. Germline Distinction",
+      "titleMm": "စာဖတ်စစ်ဆေးချက် ၁ - Somatic နှင့် Germline ကွာခြားချက်",
+      "promptEn": "Why do international bioethics panels view germline editing as far more contentious than somatic therapy?",
+      "promptMm": "နိုင်ငံတကာ ဇီဝကျင့်ဝတ်အဖွဲ့များက germline မျိုးဗီဇပြုပြင်မှုကို somatic ကုထုံးထက် အဘယ်ကြောင့် ပိုမိုအငြင်းပွားဖွယ်ရာအဖြစ် ရှုမြင်ကြသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because somatic therapies have never worked in real hospitals.",
+          "textMm": "somatic ကုထုံးများသည် လက်တွေ့ဆေးရုံများတွင် တစ်ခါမှ အလုပ်မဖြစ်ခဲ့သောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Because germline edits permanently pass to future generations, risking irreversible errors in the gene pool.",
+          "textMm": "germline ပြုပြင်မှုများသည် နောင်မျိုးဆက်များသို့ အမြဲတမ်း ကူးစက်နိုင်ပြီး နောက်ပြန်လှည့်မရသော မျိုးဗီဇအမှားများ ဖြစ်နိုင်သောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Because germline editing is much cheaper than somatic therapy.",
+          "textMm": "germline ပြုပြင်မှုသည် somatic ကုထုံးထက် များစွာဈေးသက်သာသောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Because germline editing relies entirely on radiological AI.",
+          "textMm": "germline ပြုပြင်မှုသည် ဓာတ်မှန် AI အပေါ် လုံးဝမှီခိုနေသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Somatic edits affect only one patient, whereas germline edits are heritable across future generations.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ Somatic ပြုပြင်မှုသည် လူနာတစ်ဦးတည်းကိုသာ သက်ရောက်သော်လည်း germline ပြုပြင်မှုသည် နောင်မျိုးဆက်များအထိ အမြဲတမ်း မျိုးရိုးလိုက်နိုင်သောကြောင့် ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u6-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Author's Stance on Innovation",
+      "titleMm": "စာဖတ်စစ်ဆေးချက် ၂ - ဆန်းသစ်တီထွင်မှုအပေါ် စာရေးသူ၏ ရပ်တည်ချက်",
+      "promptEn": "Read the excerpt from paragraph 4 and decide whether the statement is True or False.",
+      "promptMm": "စာပိုဒ် ၄ မှ ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "excerptEn": "Ultimately, frontier innovation need not be framed as a binary choice between reckless speed and permanent paralysis.",
+      "statementEn": "The author argues that society must permanently ban all frontier biotech and AI to protect civic trust.",
+      "statementMm": "ပြည်သူ့ယုံကြည်မှုကို ကာကွယ်ရန် လူ့အဖွဲ့အစည်းသည် ခေတ်ရှေ့ပြေး ဇီဝနည်းပညာနှင့် AI အားလုံးကို အမြဲတမ်း ပိတ်ပင်ရမည်ဟု စာရေးသူက အခိုင်အမာ ဆိုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The author explicitly rejects 'permanent paralysis' and advocates advancing science within a precautionary governance framework.",
+      "feedbackMm": "မှားပါသည်။ စာရေးသူက 'အမြဲတမ်း ရပ်တန့်နေခြင်း' (permanent paralysis) ကို ပယ်ချပြီး ကြိုတင်ကာကွယ်မှု မူဘောင်အတွင်းမှ သိပ္ပံတိုးတက်မှုကို ဆက်လက်ဖော်ဆောင်ရန် အကြံပြုထားသည်။"
+    },
+    {
+      "id": "c1-u6-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Hidden Risk in Algorithmic Medicine",
+      "titleMm": "စာဖတ်စစ်ဆေးချက် ၃ - အယ်လ်ဂိုရီသမ် ဆေးပညာရှိ ဖုံးကွယ်နေသော အန္တရာယ်",
+      "promptEn": "According to paragraph 3, what happens if hospitals deploy opaque medical AI without transparency and accountability?",
+      "promptMm": "စာပိုဒ် ၃ အရ ဆေးရုံများသည် ပွင့်လင်းမြင်သာမှုနှင့် တာဝန်ခံမှုမရှိဘဲ ဆေးဘက်ဆိုင်ရာ AI ကို အသုံးပြုပါက မည်သည့်အန္တရာယ် ဖြစ်နိုင်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The AI models immediately stop detecting retinal anomalies.",
+          "textMm": "AI မော်ဒယ်များသည် မျက်စိအာရုံခံလွှာ ပုံမှန်မဟုတ်မှုများကို ချက်ချင်း မရှာဖွေနိုင်တော့ပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "Hospitals risk automating hidden biases from unrepresentative training datasets.",
+          "textMm": "ကိုယ်စားပြုမှု မပြည့်စုံသော လေ့ကျင့်ရေးဒေတာများမှ ဖုံးကွယ်နေသည့် ဘက်လိုက်မှုများကို အလိုအလျောက် လုပ်ဆောင်မိနိုင်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Specialists will no longer experience fatigue.",
+          "textMm": "အထူးကုဆရာဝန်များ ပင်ပန်းနွမ်းနယ်မှု လုံးဝမရှိတော့ပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Treatment costs for inherited blood disorders will drop to zero.",
+          "textMm": "မျိုးရိုးလိုက် သွေးရောဂါကုသစရိတ်များ သုညအထိ ကျဆင်းသွားမည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Unrepresentative training data combined with opaque reasoning can quietly automate diagnostic bias.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ ကိုယ်စားပြုမှု မပြည့်စုံသော ဒေတာများနှင့် ပွင့်လင်းမြင်သာမှုမရှိသော တွက်ချက်မှုပေါင်းစပ်ပါက ဘက်လိုက်မှုများကို အလိုအလျောက် ဖြစ်ပေါ်စေနိုင်ပါသည်။"
+    },
+    {
+      "id": "c1-u6-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4: Vocabulary in Context",
+      "titleMm": "စာဖတ်စစ်ဆေးချက် ၄ - စာသားအတွင်း ဝေါဟာရအသုံးပြုမှု",
+      "promptEn": "Type the two exact glossary terms from the article to complete the summary.",
+      "promptMm": "ဆောင်းပါးပါ ဝေါဟာရအညွှန်းမှ တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်၍ အနှစ်ချုပ်ကို ဖြည့်စွက်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Bioethicists urged a global ",
+        " on germline editing while advocating a ",
+        " framework for clinical AI."
+      ],
+      "correctAnswers": [
+        "moratorium",
+        "precautionary"
+      ],
+      "hintMm": "ပထမကွက်လပ် 'တရားဝင် ယာယီရပ်ဆိုင်းခြင်း' (m...) နှင့် ဒုတိယကွက်လပ် 'ကြိုတင်ကာကွယ်သော' (p...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! Both 'moratorium' and 'precautionary' are staple terms in international science policy.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'moratorium' နှင့် 'precautionary' နှစ်လုံးစလုံးသည် နိုင်ငံတကာ သိပ္ပံမူဝါဒရေးရာတွင် အဓိကအသုံးပြုသော ဝေါဟာရများ ဖြစ်ကြသည်။"
+    },
+    {
+      "id": "c1-u6-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Complete",
+      "titleMm": "စာဖတ်သင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "germline vs. somatic editing",
+          "mm": "မျိုးဆက်သစ်သို့ ကူးစက်နိုင်သော မျိုးဗီဇပြုပြင်မှု နှင့် လူနာတစ်ဦးတည်းအတွက် ပြုပြင်မှု"
+        },
+        {
+          "en": "global moratorium",
+          "mm": "ကမ္ဘာလုံးဆိုင်ရာ တရားဝင် ယာယီရပ်ဆိုင်းမှု"
+        },
+        {
+          "en": "algorithmic transparency & accountability",
+          "mm": "အယ်လ်ဂိုရီသမ် ပွင့်လင်းမြင်သာမှုနှင့် တာဝန်ခံမှု"
+        },
+        {
+          "en": "precautionary framework",
+          "mm": "ကြိုတင်ကာကွယ်မှုအခြေခံ မူဘောင်"
+        }
+      ],
+      "closingNoteEn": "In Lesson 5, you will draft a formal C1 Bioethics Position Statement of 50+ words using this exact architecture.",
+      "closingNoteMm": "သင်ခန်းစာ ၅ တွင် ဤဖွဲ့စည်းပုံအတိုင်း စကားလုံး ၅၀ နှင့်အထက်ပါဝင်သော C1 ဇီဝကျင့်ဝတ် ရပ်တည်ချက်စာတမ်းတစ်စောင်ကို ကိုယ်တိုင်ရေးသားကြပါမည်။"
+    }
+  ]
+}

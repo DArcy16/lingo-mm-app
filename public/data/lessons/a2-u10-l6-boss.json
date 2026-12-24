@@ -1,0 +1,272 @@
+{
+  "lessonId": "a2-u10-l6",
+  "unitId": "a2-u10",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Stories & Interrupted Moments: Unit Boss Quiz",
+  "titleMm": "အဖြစ်အပျက်များနှင့် ဇာတ်လမ်းပြန်ပြောပြခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u11-l1",
+  "slides": [
+    {
+      "id": "a2-u10-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Storytelling Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — ဇာတ်လမ်းဝေါဟာရ",
+      "promptEn": "When all the electricity in your neighborhood stops at once, what is that called?",
+      "promptMm": "ရပ်ကွက်တစ်ခုလုံး လျှပ်စစ်မီးရုတ်တရက် ပျက်သွားတာကို ဘာခေါ်သလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A relief",
+          "textMm": "စိတ်သက်သာရာရခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "A blackout",
+          "textMm": "မီးပျက်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "A vendor",
+          "textMm": "ဈေးသည်"
+        },
+        {
+          "id": "d",
+          "textEn": "An awning",
+          "textMm": "ဆိုင်အမိုးအဖီ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! A blackout is a sudden loss of electrical power.",
+      "feedbackMm": "မှန်ပါတယ်! 'blackout' ဆိုတာ လျှပ်စစ်မီးပျက်ခြင်းပါ။"
+    },
+    {
+      "id": "a2-u10-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Past Continuous + Past Simple",
+      "titleMm": "စိန်ခေါ်မှု ၂ — Past Continuous နှင့် Past Simple",
+      "promptEn": "Complete the story sentence with the right tense forms.",
+      "promptMm": "ဇာတ်လမ်းဝါကျကို မှန်ကန်တဲ့ ကာလပုံစံတွေနဲ့ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "They ",
+        " through the night market when a strong wind suddenly ",
+        "."
+      ],
+      "correctAnswers": [
+        "were strolling",
+        "blew"
+      ],
+      "wordBank": [
+        "were strolling",
+        "was strolling",
+        "blew",
+        "blowing"
+      ],
+      "hintMm": "They + were strolling (လမ်းလျှောက်နေတုန်း) + Past Simple (blew)",
+      "feedbackEn": "Spot on! 'They were strolling' + 'when a strong wind suddenly blew.'",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'were strolling' နဲ့ 'blew' ပါ။"
+    },
+    {
+      "id": "a2-u10-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 3: Listening — Blackout Story",
+      "titleMm": "စိန်ခေါ်မှု ၃ — နားထောင်မှု (မီးပျက်တဲ့အဖြစ်အပျက်)",
+      "promptEn": "Listen to May Myat. How long did the blackout last?",
+      "promptMm": "မေမြတ်ပြောတာကို နားထောင်ပါ။ မီးပျက်တာ ဘယ်လောက်ကြာခဲ့သလဲ။",
+      "audioText": "I was baking a cake when the power suddenly went out, and thankfully the electricity came back twenty minutes later.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Five minutes",
+          "textMm": "၅ မိနစ်"
+        },
+        {
+          "id": "b",
+          "textEn": "Twenty minutes",
+          "textMm": "မိနစ် ၂၀"
+        },
+        {
+          "id": "c",
+          "textEn": "Forty minutes",
+          "textMm": "မိနစ် ၄၀"
+        },
+        {
+          "id": "d",
+          "textEn": "Two hours",
+          "textMm": "၂ နာရီ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Sharp listening! The electricity came back twenty minutes later.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! မိနစ် ၂၀ အကြာမှာ မီးပြန်လာခဲ့ပါတယ်။"
+    },
+    {
+      "id": "a2-u10-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Listening — Helping a Stranger",
+      "titleMm": "စိန်ခေါ်မှု ၄ — နားထောင်မှု (ကူညီမှု)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "A kind tea shop owner let me wait under his awning and even gave me hot ginger tea until the rain stopped.",
+      "statementEn": "The tea shop owner gave Ko Ye hot ginger tea while he waited for the rain to stop.",
+      "statementMm": "မိုးတိတ်အောင်စောင့်နေတုန်း လက်ဖက်ရည်ဆိုင်ရှင်က ကိုရဲကို ချင်းလက်ဖက်ရည်ပူပူ တိုက်ခဲ့ပါတယ်။",
+      "excerptEn": "let me wait under his awning and even gave me hot ginger tea until the rain stopped.",
+      "correctAnswer": true,
+      "feedbackEn": "True! He waited under the awning and had hot ginger tea.",
+      "feedbackMm": "မှန်ပါတယ်! ဆိုင်အမိုးအောက်မှာစောင့်ရင်း ချင်းလက်ဖက်ရည်ပူပူ သောက်ခဲ့ရပါတယ်။"
+    },
+    {
+      "id": "a2-u10-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 5: Build an Interrupted Sentence",
+      "titleMm": "စိန်ခေါ်မှု ၅ — ကြားဖြတ်ဖြစ်ရပ် ဝါကျစီပါ",
+      "promptEn": "Arrange the words to say you were cooking dinner when the phone rang.",
+      "promptMm": "ညစာချက်နေတုန်း ဖုန်းမြည်လာတယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "ကျွန်တော် ညစာချက်နေတုန်း ဖုန်းမြည်လာတယ်။",
+      "scrambledWords": [
+        "rang.",
+        "cooking",
+        "when",
+        "was",
+        "dinner",
+        "the",
+        "I",
+        "phone"
+      ],
+      "correctOrder": [
+        "I",
+        "was",
+        "cooking",
+        "dinner",
+        "when",
+        "the",
+        "phone",
+        "rang."
+      ],
+      "feedbackEn": "Spotless: I was cooking dinner when the phone rang.",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! I was cooking dinner when the phone rang."
+    },
+    {
+      "id": "a2-u10-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 6: Vocabulary Match",
+      "titleMm": "စိန်ခေါ်မှု ၆ — ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each storytelling word to its Myanmar meaning.",
+      "promptMm": "ဇာတ်လမ်းသုံးဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "suddenly",
+          "rightText": "ရုတ်တရက်"
+        },
+        {
+          "id": "m2",
+          "leftText": "realize",
+          "rightText": "သတိထားမိသည်"
+        },
+        {
+          "id": "m3",
+          "leftText": "relief",
+          "rightText": "စိတ်သက်သာရာရခြင်း"
+        },
+        {
+          "id": "m4",
+          "leftText": "shelter",
+          "rightText": "မိုးခိုရာနေရာ / အကာအကွယ်"
+        }
+      ],
+      "feedbackEn": "4/4! Your storytelling vocabulary is sharp.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! ဇာတ်လမ်းပြောဝေါဟာရတွေ ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u10-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 7: Spot the Error-Free Sentence",
+      "titleMm": "စိန်ခေါ်မှု ၇ — သဒ္ဒါမှန်ဝါကျ ရွေးပါ",
+      "promptEn": "Which sentence is 100% grammatically correct?",
+      "promptMm": "သဒ္ဒါ ၁၀၀% မှန်ကန်တဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "What was you doing when the rain started?",
+          "textMm": "you + was မှား"
+        },
+        {
+          "id": "b",
+          "textEn": "What were you doing when the rain started?",
+          "textMm": "မိုးစရွာတုန်းက မင်းဘာလုပ်နေတာလဲ။"
+        },
+        {
+          "id": "c",
+          "textEn": "What were you do when the rain started?",
+          "textMm": "were + do မှား"
+        },
+        {
+          "id": "d",
+          "textEn": "What you doing when the rain start?",
+          "textMm": "were ပျောက်ပြီး start tense မှား"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'What were you doing when the rain started?'",
+      "feedbackMm": "မှန်ပါတယ်! 'What were you doing when the rain started?' က ၁၀၀% မှန်ပါတယ်။"
+    },
+    {
+      "id": "a2-u10-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 8: 'when' vs 'while'",
+      "titleMm": "စိန်ခေါ်မှု ၈ — when နှင့် while",
+      "promptEn": "Fill in the blanks with 'While' and 'when'.",
+      "promptMm": "'While' နဲ့ 'when' ကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "",
+        " I was saving my file, my laptop shut down; I was really worried ",
+        " I saw the blank screen."
+      ],
+      "correctAnswers": [
+        "While",
+        "when"
+      ],
+      "wordBank": [
+        "While",
+        "When",
+        "when",
+        "until"
+      ],
+      "hintMm": "V-ing ရှေ့မှာ (While) + Past Simple 'saw' ရှေ့မှာ (when)",
+      "feedbackEn": "Spot on! 'While + Past Continuous' and 'when + Past Simple'.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! V-ing ရှေ့မှာ 'While'၊ V2 ရှေ့မှာ 'when' ပါ။"
+    },
+    {
+      "id": "a2-u10-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Challenge 9: Tell a Mini Interrupted Story",
+      "titleMm": "စိန်ခေါ်မှု ၉ — ကြားဖြတ်အဖြစ်အပျက်တိုတစ်ခု ရေးပါ",
+      "promptEn": "Write 2 sentences about a time something interrupted what you were doing. Use 'was / were + V-ing' and 'when' + Past Simple.",
+      "promptMm": "ကိုယ်တစ်ခုခုလုပ်နေတုန်း ရုတ်တရက်ကြားဖြတ်ဖြစ်သွားတဲ့ အဖြစ်အပျက်တစ်ခုအကြောင်း 'was/were + V-ing' နဲ့ 'when + Past Simple' သုံးပြီး စာကြောင်း ၂ ကြောင်း ရေးပါ။",
+      "minWords": 12,
+      "placeholderEn": "Yesterday I was ... when...",
+      "requiredKeywords": [
+        "when"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'was / were + V-ing' for the ongoing past action",
+          "mm": "ဖြစ်နေဆဲလုပ်ရပ်အတွက် 'was/were + V-ing' သုံးထားသလား"
+        },
+        {
+          "en": "Used Past Simple (V2) for the sudden interruption",
+          "mm": "ရုတ်တရက်ကြားဖြတ်မှုအတွက် Past Simple (V2) သုံးထားသလား"
+        }
+      ],
+      "modelAnswerEn": "Yesterday evening, I was studying English on my laptop when the Wi-Fi suddenly stopped working. Thankfully, it came back ten minutes later—what a relief!",
+      "modelAnswerMm": "မနေ့ညနေက လက်ပ်တော့ပေါ်မှာ အင်္ဂလိပ်စာလေ့လာနေတုန်း ရုတ်တရက် Wi-Fi ပြတ်သွားတယ်။ တော်သေးတယ် ၁၀ မိနစ်အကြာမှာ ပြန်ကောင်းသွားလို့ — စိတ်သက်သာရာရသွားတာပဲ!",
+      "feedbackEn": "Unit 10 Boss Quiz complete! You can now tell vivid, natural stories using Past Continuous and Past Simple.",
+      "feedbackMm": "အခန်း ၁၀ Boss Quiz ပြီးဆုံးပါပြီ! အခုဆို Past Continuous နဲ့ Past Simple ကိုတွဲပြီး အသက်ဝင်တဲ့ဇာတ်လမ်းတွေ ပြန်ပြောပြနိုင်ပါပြီ။"
+    }
+  ]
+}

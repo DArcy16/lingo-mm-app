@@ -1,0 +1,159 @@
+{
+  "lessonId": "a2-u2-l3",
+  "unitId": "a2-u2",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Travel & Transport: Speaking & Shadowing",
+  "titleMm": "ခရီးသွားခြင်းနှင့် သယ်ယူပို့ဆောင်ရေး — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u2-l4",
+  "slides": [
+    {
+      "id": "a2-u2-l3-s1",
+      "type": "intro",
+      "titleEn": "Travel With Confidence",
+      "titleMm": "ယုံကြည်မှုရှိရှိ ခရီးသွားပြောဆိုမယ်",
+      "scenarioEn": "Practice polite airport requests, asking for gates, and checking taxi fares so you feel calm and confident on every trip.",
+      "scenarioMm": "လေဆိပ်မှာ ယဉ်ယဉ်ကျေးကျေး တောင်းဆိုပုံ၊ ဂိတ်မေးပုံနဲ့ တက္ကစီခမေးပုံတွေကို ကိုယ်တိုင်ပြောလေ့ကျင့်ကြရအောင်။",
+      "goalEn": "Make polite travel requests with 'Could I have...?' and ask clear transit questions.",
+      "goalMm": "'Could I have...?' နဲ့ ယဉ်ကျေးစွာတောင်းဆိုတတ်ပြီး ခရီးသွားမေးခွန်းတွေကို ရှင်းရှင်းလင်းလင်း မေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "Could I have...?", "mm": "...ရနိုင်မလားခင်ဗျ/ရှင့်?", "phonetic": "ကွတ်ဒ် အိုင် ဟက်ဗ်" },
+        { "word": "heading", "mm": "ဦးတည်သွားနေသည်", "phonetic": "ဟက်ဒင်း" },
+        { "word": "how long", "mm": "ဘယ်လောက်ကြာမလဲ", "phonetic": "ဟောင်း လောင်" }
+      ]
+    },
+    {
+      "id": "a2-u2-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံဖိအား လေ့ကျင့်ခြင်း",
+      "targetPhrase": "Could I have a window seat?",
+      "syllables": [
+        { "text": "Could", "stressed": false },
+        { "text": "I", "stressed": false },
+        { "text": "have", "stressed": false },
+        { "text": "a", "stressed": false },
+        { "text": "WIN", "stressed": true },
+        { "text": "dow", "stressed": false },
+        { "text": "SEAT?", "stressed": true }
+      ],
+      "mmPhonetic": "ကွတ်ဒ် အိုင် ဟက်ဗ် အ ဝင်း-ဒိုး ဆိ(တ်)?",
+      "meaningMm": "ပြတင်းပေါက်ဘေးထိုင်ခုံ ရနိုင်မလား?",
+      "usageTipMm": "'Could I' ကို 'ကွတ်-ဒိုင်' လို့ ချောချောလေးတွဲပြောပြီး 'WIN' နဲ့ 'SEAT' ကို အဓိကဖိထွက်ပါ။"
+    },
+    {
+      "id": "a2-u2-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Finding Your Gate",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁)",
+      "promptEn": "Listen to the polite airport question and repeat clearly.",
+      "promptMm": "လေဆိပ်မှာ ဂိတ်မေးတဲ့ ယဉ်ကျေးတဲ့မေးခွန်းလေးကို နားထောင်ပြီး လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Excuse me, which gate is the flight to Bangkok?",
+      "mmPhonetic": "အစ်ခ်စ်ကျူး(စ်) မီ၊ ဝှစ်ချ် ဂိတ် အစ်(စ်) သယ် ဖလိုက် တူ ဘန်ကောက်?",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u2-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Checking the Taxi Fare",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂)",
+      "promptEn": "Stress 'how much', 'taxi fare', and 'airport'. Repeat aloud!",
+      "promptMm": "'how much'၊ 'taxi fare' နဲ့ 'airport' ကို ဖိပြီး ကြည်ကြည်လင်လင် လိုက်ပြောပါ။",
+      "targetText": "How much is the taxi fare to the airport?",
+      "mmPhonetic": "ဟောင်း မတ်ချ် အစ်(စ်) သယ် တက္ကစီ ဖဲ(ရ်) တူ သယ် အဲ(ရ်)ပေါ့တ်?",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u2-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: At the Check-In Counter",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၁)",
+      "partnerName": "Airport Staff",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Good morning! May I see your passport and ticket, please?",
+      "partnerLineMm": "မင်္ဂလာနံနက်ခင်းပါ! နိုင်ငံကူးလက်မှတ်နဲ့ လက်မှတ်လေး ပြပေးပါဦး။",
+      "userPromptEn": "Here you go. Could I have a window seat, please?",
+      "userPromptMm": "ဒီမှာပါခင်ဗျ။ ပြတင်းပေါက်ဘေးထိုင်ခုံ ရနိုင်မလားခင်ဗျ?",
+      "expectedKeywords": ["window", "seat", "please"]
+    },
+    {
+      "id": "a2-u2-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Taking a Taxi",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၂)",
+      "partnerName": "Taxi Driver",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Hello! Where are you heading today?",
+      "partnerLineMm": "မင်္ဂလာပါ! ဒီနေ့ ဘယ်ကိုသွားမှာလဲ?",
+      "userPromptEn": "To the airport, please. How long will it take?",
+      "userPromptMm": "လေဆိပ်ကိုပါရှင့်။ ဘယ်လောက်ကြာမလဲရှင့်?",
+      "expectedKeywords": ["airport", "how long"]
+    },
+    {
+      "id": "a2-u2-l3-s7",
+      "type": "mcq",
+      "titleEn": "Polite Travel Request",
+      "titleMm": "ယဉ်ကျေးတဲ့ တောင်းဆိုမှုကို ရွေးပါ",
+      "promptEn": "Which sentence is the most polite way to ask for a seat at check-in?",
+      "promptMm": "Check-in ကောင်တာမှာ ထိုင်ခုံတောင်းတဲ့အခါ အယဉ်ကျေးဆုံးဝါကျက ဘယ်တစ်ခုလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Could I have a window seat, please?", "textMm": "ပြတင်းပေါက်ဘေးထိုင်ခုံ ရနိုင်မလားခင်ဗျ/ရှင့်?" },
+        { "id": "b", "textEn": "Give me window seat now.", "textMm": "အမိန့်ပေးသလိုဖြစ်ပြီး မယဉ်ကျေးပါ" },
+        { "id": "c", "textEn": "Window seat I want.", "textMm": "သဒ္ဒါမမှန်ပါ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Polite and natural! 'Could I have..., please?' works everywhere when traveling.",
+      "feedbackMm": "အရမ်းယဉ်ကျေးပြီး သဘာဝကျပါတယ်! 'Could I have..., please?' ကို ခရီးသွားတိုင်း နေရာစုံမှာ သုံးနိုင်ပါတယ်။",
+      "srsSeed": {
+        "term": "Could I have a window seat, please?",
+        "meaningMm": "ပြတင်းပေါက်ဘေးထိုင်ခုံ ရနိုင်မလား?",
+        "exampleEn": "Could I have a window seat, please?"
+      }
+    },
+    {
+      "id": "a2-u2-l3-s8",
+      "type": "word_order",
+      "titleEn": "Ask About a Train Platform",
+      "titleMm": "ဘူတာရုံမေးခွန်း စီပါ",
+      "promptEn": "Arrange the words to ask which platform the train leaves from.",
+      "promptMm": "ရထားဘယ်ပလက်ဖောင်းက ထွက်မလဲ မေးတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ရထားက ဘယ်ပလက်ဖောင်းကနေ ထွက်သလဲ?",
+      "scrambledWords": ["leave from?", "the train", "does", "Which platform"],
+      "correctOrder": ["Which platform", "does", "the train", "leave from?"],
+      "feedbackEn": "Spot on! 'Which platform does the train leave from?'",
+      "feedbackMm": "မှန်ပါတယ်! 'Which platform does the train leave from?' လို့ မေးရပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l3-s9",
+      "type": "fill_blank",
+      "titleEn": "Compare Taxi vs. Airport Bus",
+      "titleMm": "နှိုင်းယှဉ်ဝါကျ ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the comparison using the right word before 'expensive'.",
+      "promptMm": "'expensive' ရှေ့မှာ မှန်ကန်တဲ့စကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["A taxi is ", " expensive than the airport bus."],
+      "correctAnswers": ["more"],
+      "wordBank": ["more", "most", "much"],
+      "hintMm": "'expensive' က ရှည်တဲ့နာမဝိသေသနမို့လို့ ရှေ့မှာ 'more' ထည့်ရပါမယ်။",
+      "feedbackEn": "Correct! 'A taxi is more expensive than the airport bus.'",
+      "feedbackMm": "မှန်ပါတယ်! 'more expensive than' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "Could I have a WIN-dow SEAT, please?", "mm": "ပြတင်းပေါက်ဘေးထိုင်ခုံ ရနိုင်မလား?" },
+        { "en": "Excuse me, which gate is the flight to Bangkok?", "mm": "တစ်ဆိတ်လောက်၊ ဘန်ကောက်လေယာဉ်က ဘယ်ဂိတ်လဲ?" },
+        { "en": "How much is the taxi fare to the airport?", "mm": "လေဆိပ်ကို တက္ကစီခ ဘယ်လောက်လဲ?" },
+        { "en": "How long will it take?", "mm": "ဘယ်လောက်ကြာမလဲ?" }
+      ],
+      "closingNoteEn": "Awesome speaking! Next, read an official airport passenger guide.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ လေဆိပ်ခရီးသည်လမ်းညွှန်စာလေး ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

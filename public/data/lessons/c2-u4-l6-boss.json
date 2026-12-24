@@ -1,0 +1,252 @@
+{
+  "lessonId": "c2-u4-l6",
+  "unitId": "c2-u4",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Philosophical Argumentation & Ethical Dilemmas: Unit Boss Quiz",
+  "titleMm": "ဒဿနိကဗေဒဆိုင်ရာ ဆင်ခြင်တုံတရားနှင့် ကျင့်ဝတ်ဆိုင်ရာ အကျပ်အတည်းများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u5-l1",
+  "slides": [
+    {
+      "id": "c2-u4-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Ethical Frameworks",
+      "titleMm": "စိန်ခေါ်မှု ၁ — ကျင့်ဝတ်သဘောတရား ခွဲခြားခြင်း",
+      "promptEn": "Which ethical framework holds that certain duties and rights must be respected regardless of whether violating them produces faster aggregate outcomes?",
+      "promptMm": "ပိုမိုမြန်ဆန်သော အကျိုးရလဒ်ရရှိစေသည့်တိုင် အချို့သော တာဝန်ဝတ္တရားနှင့် အခွင့်အရေးများကို မဖြစ်မနေလေးစားရမည်ဟု ခံယူသော ကျင့်ဝတ်သဘောတရားမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Deontological ethics",
+          "textMm": "တာဝန်ဝတ္တရားအခြေပြု ကျင့်ဝတ် (Deontological)"
+        },
+        {
+          "id": "b",
+          "textEn": "Pure utilitarianism",
+          "textMm": "အကျိုးရလဒ်သက်သက် ကျင့်ဝတ်"
+        },
+        {
+          "id": "c",
+          "textEn": "Paternalism",
+          "textMm": "အုပ်ထိန်းသူဆန်သော ဝင်ရောက်စွက်ဖက်မှု"
+        },
+        {
+          "id": "d",
+          "textEn": "Moral hazard",
+          "textMm": "ကျင့်ဝတ်အန္တရာယ်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Deontological ethics grounds morality in duties and rights rather than aggregate outcomes alone.",
+      "feedbackMm": "Deontological ကျင့်ဝတ်သည် အကျိုးရလဒ်သက်သက်ထက် တာဝန်ဝတ္တရားနှင့် အခွင့်အရေးများအပေါ် အခြေခံသည်။"
+    },
+    {
+      "id": "c2-u4-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Conditional Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၂ — Conditional Inversion ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact words to complete this formal C2 ethical warning.",
+      "promptMm": "တရားဝင် C2 ကျင့်ဝတ်သတိပေးချက် ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " an institution ignore documented bias, its silence constitutes passive ",
+        " and undermines ",
+        " governance."
+      ],
+      "correctAnswers": [
+        "Should",
+        "complicity",
+        "equitable"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Should / ကြံရာပါဖြစ်မှု / တရားမျှတသော",
+      "feedbackEn": "Exact—crisp formal inversion and precise ethical vocabulary.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — သဒ္ဒါနှင့် ကျင့်ဝတ်ဝေါဟာရ ၃ မျိုးလုံး ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u4-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Dialectical Pivot",
+      "titleMm": "စိန်ခေါ်မှု ၃ — 'Be that as it may' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Order the chunks to build a balanced C2 ethical counter-argument.",
+      "promptMm": "ဟန်ချက်ညီသော C2 ကျင့်ဝတ်တုံ့ပြန်ချက် ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "အလိုအလျောက်စနစ်၏ စွမ်းဆောင်ရည်မှာ အထင်ကြီးဖွယ်ဖြစ်သော်လည်း လူသားတာဝန်ခံမှုကို ဆော့ဖ်ဝဲလ်ထံ လွှဲအပ်၍မရပါ။",
+      "scrambledWords": [
+        "cannot be delegated to software.",
+        "be that as it may,",
+        "Automated efficiency is impressive;",
+        "human accountability"
+      ],
+      "correctOrder": [
+        "Automated efficiency is impressive;",
+        "be that as it may,",
+        "human accountability",
+        "cannot be delegated to software."
+      ],
+      "feedbackEn": "Clean concession and decisive ethical pivot.",
+      "feedbackMm": "တစ်ဖက်အားသာချက်ကို အသိအမှတ်ပြုပြီး ပြတ်သားစွာ ကူးပြောင်းနိုင်သော ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u4-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Normative vs. Technical Choices",
+      "titleMm": "စိန်ခေါ်မှု ၄ — စံနှုန်းဆိုင်ရာနှင့် နည်းပညာဆိုင်ရာ ရွေးချယ်မှု",
+      "promptEn": "Decide whether this statement aligns with the unit's philosophical principles.",
+      "promptMm": "အောက်ပါအဆိုသည် ဤအခန်း၏ ဒဿနိကသဘောတရားနှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "statementEn": "Deciding which fairness metric an algorithm should optimize is inherently a normative judgment, not merely a technical calculation.",
+      "statementMm": "အယ်လ်ဂိုရီသမ်တစ်ခုက မည်သည့်တရားမျှတမှုစံနှုန်းကို ဦးစားပေးမည်ဟု ဆုံးဖြတ်ခြင်းသည် နည်းပညာတွက်ချက်မှုသက်သက်မဟုတ်ဘဲ စံနှုန်းသတ်မှတ်ချက်ဆိုင်ရာ ဆုံးဖြတ်ချက်ဖြစ်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True—data describes what is; choosing what ought to be prioritized is always normative.",
+      "feedbackMm": "မှန်ပါသည်။ အချက်အလက်က ဖြစ်နေသည်ကိုသာ ပြပြီး မည်သည်ကို ဦးစားပေးသင့်သည်ဟု ရွေးချယ်ခြင်းမှာ စံနှုန်းဆိုင်ရာ ဆုံးဖြတ်ချက်ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u4-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Ethical Vocabulary Mapping",
+      "titleMm": "စိန်ခေါ်မှု ၅ — ကျင့်ဝတ်ဝေါဟာရ တွဲစပ်ခြင်း",
+      "promptEn": "Match each philosophical term to its accurate Myanmar explanation.",
+      "promptMm": "ဒဿနိကဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာရှင်းလင်းချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "autonomy",
+          "rightMm": "လူသား၏ ကိုယ်ပိုင်ဆုံးဖြတ်ပိုင်ခွင့်"
+        },
+        {
+          "id": "m2",
+          "leftEn": "paternalism",
+          "rightMm": "အကျိုးအတွက်ဟုဆိုကာ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်ကို ကန့်သတ်စွက်ဖက်ခြင်း"
+        },
+        {
+          "id": "m3",
+          "leftEn": "proportionality",
+          "rightMm": "အရေးကြီးမှုအတိုင်းအတာနှင့် လျော်ညီမျှတစွာ ဆောင်ရွက်ခြင်း"
+        },
+        {
+          "id": "m4",
+          "leftEn": "moral hazard",
+          "rightMm": "တာဝန်တိုက်ရိုက်မခံရသောအခါ အန္တရာယ်များသော ဆုံးဖြတ်ချက်ချမိခြင်း"
+        }
+      ],
+      "feedbackEn": "All four ethical terms accurately mapped.",
+      "feedbackMm": "ကျင့်ဝတ်ဝေါဟာရ ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u4-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Audio Ethical Diagnosis",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသံဖိုင်မှ ကျင့်ဝတ်ပြဿနာ ဖော်ထုတ်ခြင်း",
+      "promptEn": "Listen to the executive's remark and identify the ethical risk it illustrates.",
+      "promptMm": "အမှုဆောင်၏ ပြောကြားချက်ကို နားထောင်ပြီး မည်သည့်ကျင့်ဝတ်အန္တရာယ်ကို ဖော်ပြနေကြောင်း ရွေးချယ်ပါ။",
+      "audioText": "We don't need to review why the vendor's software denied those rural loans—if anyone complains, we can simply say the algorithm decided.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Moral hazard and diffused human accountability",
+          "textMm": "ကျင့်ဝတ်အန္တရာယ်နှင့် လူသားတာဝန်ခံမှု ဝေဝါးခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Equitable proportionality",
+          "textMm": "တရားမျှတသော အချိုးညီမှု"
+        },
+        {
+          "id": "c",
+          "textEn": "Transparent deontological duty of care",
+          "textMm": "ပွင့်လင်းသော စောင့်ရှောက်မှုတာဝန်"
+        },
+        {
+          "id": "d",
+          "textEn": "Respect for informed citizen autonomy",
+          "textMm": "နိုင်ငံသား၏ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့်ကို လေးစားခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—hiding behind 'the algorithm decided' diffuses accountability and creates institutional moral hazard.",
+      "feedbackMm": "မှန်ကန်ပါသည် — 'အယ်လ်ဂိုရီသမ်က ဆုံးဖြတ်တာ' ဟု အပြစ်လွှဲချခြင်းသည် တာဝန်ခံမှုကို ဝေဝါးစေပြီး moral hazard ဖြစ်စေသည်။"
+    },
+    {
+      "id": "c2-u4-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Universal Normative Safeguard",
+      "titleMm": "စိန်ခေါ်မှု ၇ — အမြဲတည်မြဲရမည့် စံနှုန်းအကာအကွယ်",
+      "promptEn": "Type the exact words to complete the normative safeguard.",
+      "promptMm": "စံနှုန်းအကာအကွယ်ဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " innovation lowers costs or not, ",
+        " legitimacy endures only where ",
+        " stays visible."
+      ],
+      "correctAnswers": [
+        "Whether",
+        "normative",
+        "accountability"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...သည်ဖြစ်စေ (Whether) / စံနှုန်းဆိုင်ရာ / တာဝန်ယူတာဝန်ခံမှု",
+      "feedbackEn": "Flawless C2 ethical precision.",
+      "feedbackMm": "အပြစ်အနာအဆာမရှိသော C2 ကျင့်ဝတ်အရေးအသားဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u4-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အသံဖိထွက်မှု စစ်ဆေးခြင်း",
+      "promptEn": "Which stress pattern is accurate for these Greek/Latin ethical terms?",
+      "promptMm": "ဤကျင့်ဝတ်ဝေါဟာရများအတွက် မှန်ကန်သော အသံဖိထွက်ပုံစံမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Stress falls immediately before '-ical', '-omy', and '-ity': 'de-on-to-LOG-i-cal', 'au-TON-o-my', 'com-PLIC-i-ty'.",
+          "textMm": "'-ical'၊ '-omy' နှင့် '-ity' မတိုင်မီ ကပ်လျက်အသံကို ဖိထွက်သည် — 'de-on-to-LOG-i-cal'၊ 'au-TON-o-my'၊ 'com-PLIC-i-ty'။"
+        },
+        {
+          "id": "b",
+          "textEn": "Primary stress always falls on the very first syllable of all three words.",
+          "textMm": "စကားလုံး ၃ ခုလုံးတွင် ပထမဆုံးအသံကိုသာ ဖိထွက်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Primary stress falls on the final syllable ('-CAL', '-MY', '-TY').",
+          "textMm": "နောက်ဆုံးအသံကိုသာ ဖိထွက်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "All syllables carry completely flat, equal stress.",
+          "textMm": "အသံအားလုံးကို တစ်ပြေးညီ ဖိထွက်သည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—predictable suffix-driven stress makes long C2 philosophical vocabulary effortless to pronounce.",
+      "feedbackMm": "မှန်ကန်ပါသည် — နောက်ဆက်အလိုက် အသံဖိထွက်စည်းမျဉ်းကို သိထားခြင်းက ရှည်လျားသော C2 ဝေါဟာရများကို မှန်ကန်စွာ ထွက်နိုင်စေသည်။"
+    },
+    {
+      "id": "c2-u4-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Capstone Ethical Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ — အထွတ်အထိပ် ကျင့်ဝတ်ပေါင်းစပ်ဝါကျ",
+      "promptEn": "Order the segments to produce a final C2 ethical governance principle.",
+      "promptMm": "နောက်ဆုံး C2 ကျင့်ဝတ်အုပ်ချုပ်မှု မူဝါဒဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ရင့်ကျက်သော ကျင့်ဝတ်အုပ်ချုပ်မှုသည် အချိုးညီမှုကို ကျင့်သုံးပြီး ထိခိုက်လွယ်သူများအား ပွင့်လင်းသော အယူခံခွင့်ပေးအပ်ခြင်းဖြင့် တရားမျှတမှုကို ကာကွယ်သည်။",
+      "scrambledWords": [
+        "applies proportionality",
+        "Mature ethical governance",
+        "transparent recourse.",
+        "and guarantees",
+        "vulnerable citizens"
+      ],
+      "correctOrder": [
+        "Mature ethical governance",
+        "applies proportionality",
+        "and guarantees",
+        "vulnerable citizens",
+        "transparent recourse."
+      ],
+      "feedbackEn": "Outstanding—you have mastered CEFR C2 Unit 4: Philosophical Argumentation & Ethical Dilemmas!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါသည် — CEFR C2 Unit 4 ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

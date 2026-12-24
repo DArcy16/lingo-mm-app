@@ -1,0 +1,125 @@
+{
+  "lessonId": "a2-u6-l5",
+  "unitId": "a2-u6",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Life Experiences & Achievements: Sentence Writing",
+  "titleMm": "ဘဝအတွေ့အကြုံများနှင့် အောင်မြင်မှုများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u6-l6",
+  "slides": [
+    {
+      "id": "a2-u6-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing About Your Experiences",
+      "titleMm": "ကိုယ့်အတွေ့အကြုံများအကြောင်း ရေးသားခြင်း",
+      "scenarioEn": "Whether you're filling out a scholarship form, introducing yourself in an English club, or writing a short bio, Present Perfect lets you highlight what you have accomplished.",
+      "scenarioMm": "ပညာသင်ဆုလျှောက်လွှာဖြည့်တဲ့အခါ၊ အင်္ဂလိပ်စာကလပ်မှာ မိတ်ဆက်တဲ့အခါ ဒါမှမဟုတ် ကိုယ်ရေးအကျဉ်းတိုရေးတဲ့အခါ Present Perfect နဲ့ ကိုယ့်အောင်မြင်မှုတွေကို ပေါ်လွင်အောင် ရေးတတ်ဖို့ လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Compare Burmese '...ဖူးတယ်' with English 'have + V3', complete 3 builders, and write a short experience paragraph.",
+      "goalMm": "မြန်မာ '...ဖူးတယ်' နဲ့ အင်္ဂလိပ် 'have + V3' စီစဉ်ပုံကို နှိုင်းယှဉ်ပြီး ဝါကျ ၃ ကြောင်း တည်ဆောက်ကာ ကိုယ့်အတွေ့အကြုံ စာပိုဒ်တိုတစ်ပုဒ် ကိုယ်တိုင်ရေးပါမယ်။"
+    },
+    {
+      "id": "a2-u6-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese '...ဖူးတယ်' vs English 'have + V3'",
+      "titleMm": "မြန်မာ '...ဖူးတယ်' နှင့် အင်္ဂလိပ် 'have + V3' ဝါကျစီစဉ်ပုံ",
+      "patternTitleEn": "Put 'have / has + V3' right after the subject",
+      "patternTitleMm": "အင်္ဂလိပ်မှာ 'have / has + V3' ကို Subject နောက်ကပ်လျက်မှာ ထားပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော်", "role": "subject" },
+        { "label": "Place / Object", "textMm": "ပုဂံကို", "role": "object" },
+        { "label": "Frequency", "textMm": "နှစ်ကြိမ်", "role": "other" },
+        { "label": "Verb + ဖူးတယ်", "textMm": "ရောက်ဖူးတယ်", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "I", "role": "subject" },
+        { "label": "have + V3", "textEn": "have visited", "role": "verb" },
+        { "label": "Object", "textEn": "Bagan", "role": "object" },
+        { "label": "Frequency", "textEn": "twice.", "role": "other" }
+      ],
+      "noteMm": "မြန်မာလို 'ဖူးတယ်' က ဝါကျအဆုံးမှာ နေပေမယ့် အင်္ဂလိပ်လို Subject နောက်မှာ 'have/has + V3' ကို တန်းထည့်ပြီးမှ နေရာနဲ့ အကြိမ်အရေအတွက် (twice, many times) ကို နောက်ဆုံးမှာ ထားရပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Sharing an Achievement",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၁ — အောင်မြင်မှုတစ်ခု ပြောပြခြင်း",
+      "promptEn": "Arrange the words to say she has already finished three English courses.",
+      "promptMm": "သူမက အင်္ဂလိပ်စာသင်တန်း ၃ ခု ပြီးသွားပြီးပြီဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "သူမက အင်္ဂလိပ်စာသင်တန်း ၃ ခု ပြီးသွားပြီးပါပြီ။",
+      "scrambledWords": ["three", "finished", "already", "She", "English", "has", "courses."],
+      "correctOrder": ["She", "has", "already", "finished", "three", "English", "courses."],
+      "feedbackEn": "Clean order! Notice 'already' sits between 'has' and 'finished'.",
+      "feedbackMm": "ဝါကျစီစဉ်ပုံ အရမ်းမှန်ပါတယ်! 'already' ကို 'has' နဲ့ 'finished' ကြားမှာ ထားရပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Present Perfect vs Past Simple",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၂ — Present Perfect နှင့် Past Simple တွဲသုံးခြင်း",
+      "promptEn": "Complete the two sentences: general experience first, then exact past year.",
+      "promptMm": "ယေဘုယျအတွေ့အကြုံ (Present Perfect) နဲ့ အချိန်အတိအကျ (Past Simple) ကို မှန်အောင်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I have ",
+        " at a charity fair before. I ",
+        " there in 2024."
+      ],
+      "correctAnswers": ["volunteered", "helped"],
+      "wordBank": ["volunteered", "volunteer", "helped", "have helped"],
+      "hintMm": "have + V3 (volunteered) + in 2024 ပါလို့ Past Simple (helped)",
+      "feedbackEn": "Spot on! 'have volunteered' for general experience, then 'helped' for 'in 2024'.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! ယေဘုယျအတွက် 'have volunteered'၊ 'in 2024' ပါလို့ Past Simple 'helped' ပါ။"
+    },
+    {
+      "id": "a2-u6-l5-s5",
+      "type": "mcq",
+      "titleEn": "Guided Builder 3: Spot the Correct Sentence",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၃ — သဒ္ဒါမှန်ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence has NO grammar mistake?",
+      "promptMm": "သဒ္ဒါအမှား လုံးဝမပါတဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "I have been to Kalaw last December.", "textMm": "last December ပါလို့ Present Perfect မသုံးရ" },
+        { "id": "b", "textEn": "I have never been to Kalaw yet.", "textMm": "ကလောကို တစ်ခါမှ မရောက်ဖူးသေးဘူး။" },
+        { "id": "c", "textEn": "I haven't never been to Kalaw.", "textMm": "haven't နဲ့ never အငြင်းနှစ်ထပ်မှား" },
+        { "id": "d", "textEn": "I have go to Kalaw twice.", "textMm": "V3 been မဟုတ် go သုံးထားလို့ မှား" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Never combine 'haven't' + 'never', and never use Present Perfect with 'last December'.",
+      "feedbackMm": "မှန်ပါတယ်! 'haven't' နဲ့ 'never' နှစ်ထပ်မသုံးရသလို 'last December' နဲ့လည်း Present Perfect မတွဲရပါဘူး။"
+    },
+    {
+      "id": "a2-u6-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Your Experiences & Goal",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — ကိုယ့်အတွေ့အကြုံနှင့် ပန်းတိုင်",
+      "promptEn": "Write 2–3 sentences about one achievement or experience you have already done, and one thing you have never done yet but want to try.",
+      "promptMm": "ကိုယ်လုပ်ဖူးပြီးသား အတွေ့အကြုံ ဒါမှမဟုတ် အောင်မြင်မှု ၁ ခုနဲ့ တစ်ခါမှမလုပ်ဖူးသေးပေမယ့် စမ်းလုပ်ချင်တဲ့အရာ ၁ ခုအကြောင်း စာကြောင်း ၂–၃ ကြောင်း ရေးပါ။",
+      "minWords": 15,
+      "placeholderEn": "I have already... I have never...",
+      "requiredKeywords": ["have", "never"],
+      "selfCheckItems": [
+        { "en": "Used 'have + V3' for something you have done", "mm": "လုပ်ဖူးတဲ့အရာအတွက် 'have + V3' သုံးထားသလား" },
+        { "en": "Used 'have never + V3' (without 'haven't') for something not done yet", "mm": "မလုပ်ဖူးသေးတာအတွက် 'have never + V3' မှန်ကန်စွာ သုံးထားသလား" },
+        { "en": "Added a future hope or detail (e.g., I want to try it next year)", "mm": "နောက်ပိုင်းလုပ်ချင်တဲ့ ရည်မှန်းချက်လေး ထည့်ထားသလား" }
+      ],
+      "modelAnswerEn": "I have already finished A1 English and practiced speaking with friends online. I have never traveled abroad yet, but I hope to visit Singapore next year for a short holiday.",
+      "modelAnswerMm": "ကျွန်တော် A1 အင်္ဂလိပ်စာပြီးသွားပြီး အွန်လိုင်းမှာ သူငယ်ချင်းတွေနဲ့ စကားပြောလေ့ကျင့်ဖူးပါပြီ။ နိုင်ငံခြားကိုတော့ တစ်ခါမှ မသွားဖူးသေးပေမယ့် နောက်နှစ် အားလပ်ရက်ခရီးတိုအနေနဲ့ စင်ကာပူသွားလည်ချင်ပါတယ်။",
+      "feedbackEn": "Inspiring! Compare your sentences with the model answer above.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! ကိုယ်ရေးထားတာကို အပေါ်က နမူနာအဖြေနဲ့ တိုက်ကြည့်လိုက်ပါ။"
+    },
+    {
+      "id": "a2-u6-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "I have already + V3 (completed)", "mm": "လုပ်ပြီးသွားပြီ" },
+        { "en": "I have never + V3 (no double negative)", "mm": "တစ်ခါမှ မလုပ်ဖူးသေးဘူး (haven't never မသုံးရ)" },
+        { "en": "Exact past date → Past Simple (V2)", "mm": "last year / in 2024 ပါရင် V2 သုံးပါ" }
+      ],
+      "closingNoteEn": "Ready for the A2 Unit 6 Boss Quiz? Score 80%+ to finish Life Experiences & Achievements!",
+      "closingNoteMm": "A2 အခန်း ၆ Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက်ရအောင် ဖြေပြီး ဒီအခန်းကို အောင်မြင်စွာ ပြီးဆုံးလိုက်ပါ!"
+    }
+  ]
+}

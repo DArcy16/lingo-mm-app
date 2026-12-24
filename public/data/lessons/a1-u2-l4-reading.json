@@ -1,0 +1,195 @@
+{
+  "lessonId": "a1-u2-l4",
+  "unitId": "a1-u2",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Family & Friends: Reading Comprehension",
+  "titleMm": "မိသားစုနှင့် သူငယ်ချင်းများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u2-l5",
+  "slides": [
+    {
+      "id": "a1-u2-l4-s1",
+      "type": "intro",
+      "titleEn": "A Message From Mandalay",
+      "titleMm": "မန္တလေးမှ မက်ဆေ့ချ်တစ်စောင်",
+      "scenarioEn": "Read a short chat message from Hnin introducing her family and her close friend Thuzar.",
+      "scenarioMm": "နှင်းက သူ့မိသားစုနဲ့ သူငယ်ချင်း သူဇာအကြောင်း ရေးပို့ထားတဲ့ မက်ဆေ့ချ်အတိုလေးကို ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Tap highlighted glossary words to check meanings and answer 3 quick comprehension checks.",
+      "goalMm": "အရောင်တင်ထားတဲ့ ဝေါဟာရတွေကို နှိပ်ကြည့်ပြီး ဖတ်ရှုနားလည်မှု မေးခွန်း ၃ ခုကို ဖြေဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u2-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Hnin's Family Chat",
+      "titleMm": "နှင်း၏ မိသားစုအကြောင်း မက်ဆေ့ချ်",
+      "format": "chat",
+      "senderOrAuthor": "Hnin (Mandalay)",
+      "paragraphs": [
+        {
+          "en": "Hi! My name is Hnin, and I live with my parents in Mandalay. We have a small, happy family. My father is a shop owner, and my mother is very kind.",
+          "mm": "ဟိုင်း! ကျွန်မနာမည်က နှင်းပါ၊ မန္တလေးမှာ မိဘတွေနဲ့အတူ နေပါတယ်။ ကျွန်မတို့မှာ သေးငယ်ပြီး ပျော်ရွှင်တဲ့ မိသားစုလေး ရှိပါတယ်။ အဖေက ဆိုင်ပိုင်ရှင်ဖြစ်ပြီး အမေက အရမ်းကြင်နာတတ်ပါတယ်။"
+        },
+        {
+          "en": "I have one older brother, Aung. He works in Yangon, so we video call every Sunday. I do not have a younger sister, but my best friend Thuzar is like a sister to me.",
+          "mm": "ကျွန်မမှာ အောင်ဆိုတဲ့ အစ်ကိုတစ်ယောက် ရှိတယ်။ သူက ရန်ကုန်မှာ အလုပ်လုပ်နေလို့ တနင်္ဂနွေနေ့တိုင်း ဗီဒီယိုကော ခေါ်ဖြစ်ကြတယ်။ ကျွန်မမှာ ညီမလေးမရှိပေမဲ့ အချစ်ဆုံးသူငယ်ချင်း သူဇာက ညီမလေးတစ်ယောက်လိုပါပဲ။"
+        },
+        {
+          "en": "Thuzar is really funny. After work, we drink tea and practice English together!",
+          "mm": "သူဇာက တကယ်ရယ်စရာကောင်းတယ်။ အလုပ်ပြီးရင် ကျွန်မတို့ အတူတူ လက်ဖက်ရည်သောက်ရင်း အင်္ဂလိပ်စာ လေ့ကျင့်ကြတယ်!"
+        }
+      ],
+      "glossary": [
+        {
+          "word": "parents",
+          "partOfSpeech": "noun",
+          "mm": "မိဘနှစ်ပါး",
+          "phonetic": "/ˈpeə.rənts/"
+        },
+        {
+          "word": "kind",
+          "partOfSpeech": "adjective",
+          "mm": "ကြင်နာတတ်သော",
+          "phonetic": "/kaɪnd/"
+        },
+        {
+          "word": "older brother",
+          "partOfSpeech": "noun phrase",
+          "mm": "အစ်ကို",
+          "phonetic": "/ˈəʊl.dər ˈbrʌð.ər/"
+        },
+        {
+          "word": "best friend",
+          "partOfSpeech": "noun phrase",
+          "mm": "အချစ်ဆုံးသူငယ်ချင်း",
+          "phonetic": "/best frend/"
+        },
+        {
+          "word": "funny",
+          "partOfSpeech": "adjective",
+          "mm": "ရယ်စရာကောင်းသော",
+          "phonetic": "/ˈfʌn.i/"
+        },
+        {
+          "word": "together",
+          "partOfSpeech": "adverb",
+          "mm": "အတူတူ",
+          "phonetic": "/təˈɡeð.ər/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l4-s3",
+      "type": "true_false",
+      "promptEn": "Based on Hnin's message, is this statement True or False?",
+      "promptMm": "နှင်းရဲ့ မက်ဆေ့ချ်အရ ဒီအချက်က မှန်လား မှားလား ရွေးပါ။",
+      "statementEn": "Hnin's older brother Aung lives in Mandalay with their parents.",
+      "statementMm": "နှင်းရဲ့အစ်ကို အောင်က မိဘတွေနဲ့အတူ မန္တလေးမှာ နေတယ်။",
+      "excerptEn": "He works in Yangon, so we video call every Sunday.",
+      "correctAnswer": false,
+      "feedbackEn": "False! Hnin lives in Mandalay, while her older brother Aung works in Yangon.",
+      "feedbackMm": "မှားပါတယ်။ နှင်းက မန္တလေးမှာနေပြီး အစ်ကိုအောင်ကတော့ ရန်ကုန်မှာ အလုပ်လုပ်နေတာပါ။"
+    },
+    {
+      "id": "a1-u2-l4-s4",
+      "type": "mcq",
+      "promptEn": "What do Hnin and Thuzar do together after work?",
+      "promptMm": "အလုပ်ပြီးရင် နှင်းနဲ့ သူဇာတို့ အတူတူ ဘာလုပ်ကြလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "They go swimming.",
+          "textMm": "ရေကူးသွားကြတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "They drink tea and practice English.",
+          "textMm": "လက်ဖက်ရည်သောက်ပြီး အင်္ဂလိပ်စာ လေ့ကျင့်ကြတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "They travel to Yangon.",
+          "textMm": "ရန်ကုန်ကို ခရီးသွားကြတယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Hnin writes: 'After work, we drink tea and practice English together!'",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ အလုပ်ပြီးရင် လက်ဖက်ရည်သောက်ရင်း အင်္ဂလိပ်စာ အတူတူလေ့ကျင့်ကြတယ်လို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l4-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the summary of Hnin's message.",
+      "promptMm": "နှင်းရဲ့ မက်ဆေ့ချ်အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Hnin does not have a younger sister, but her ",
+        " Thuzar is like a sister to her."
+      ],
+      "correctAnswers": [
+        "best friend"
+      ],
+      "wordBank": [
+        "best friend",
+        "father",
+        "teacher"
+      ],
+      "hintMm": "အချစ်ဆုံးသူငယ်ချင်း ဆိုတဲ့ စကားစုကို ရွေးပါ။",
+      "feedbackEn": "Great reading! Thuzar is Hnin's best friend.",
+      "feedbackMm": "မှန်ပါတယ်။ သူဇာက နှင်းရဲ့ အချစ်ဆုံးသူငယ်ချင်း (best friend) ပါ။",
+      "srsSeed": {
+        "term": "together",
+        "meaningMm": "အတူတူ",
+        "exampleEn": "We drink tea and practice English together."
+      }
+    },
+    {
+      "id": "a1-u2-l4-s5b",
+      "type": "mcq",
+      "promptEn": "How often does Hnin video call her older brother Aung?",
+      "promptMm": "နှင်းက သူ့အစ်ကို အောင်ကို ဘယ်နှစ်ရက်တစ်ခါ ဗီဒီယိုကော ခေါ်လေ့ရှိလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Every Monday",
+          "textMm": "တနင်္လာနေ့တိုင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Every Sunday",
+          "textMm": "တနင်္ဂနွေနေ့တိုင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Every morning",
+          "textMm": "မနက်တိုင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Hnin says, 'so we video call every Sunday.'",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ တနင်္ဂနွေနေ့တိုင်း ဗီဒီယိုကော ခေါ်ဖြစ်ကြတယ်လို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l4-s6",
+      "type": "recap",
+      "titleEn": "Reading Complete!",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "I live with my parents in Mandalay.",
+          "mm": "ကျွန်မ မန္တလေးမှာ မိဘတွေနဲ့အတူ နေပါတယ်။"
+        },
+        {
+          "en": "I do not have a younger sister.",
+          "mm": "ကျွန်မမှာ ညီမလေး မရှိပါဘူး။"
+        },
+        {
+          "en": "We practice English together.",
+          "mm": "ကျွန်မတို့ အင်္ဂလိပ်စာ အတူတူ လေ့ကျင့်ကြတယ်။"
+        }
+      ],
+      "closingNoteEn": "Now let's turn Burmese word order into clean English sentences in Writing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ မြန်မာဝါကျပုံစံကနေ အင်္ဂလိပ်ဝါကျ မှန်မှန်ရေးနည်းကို လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

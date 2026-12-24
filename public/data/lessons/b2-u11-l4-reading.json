@@ -1,0 +1,179 @@
+{
+  "lessonId": "b2-u11-l4",
+  "unitId": "b2-u11",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "When Tradition Meets the Screen",
+  "titleMm": "ရိုးရာနှင့် ခေတ်သစ်ပိတ်ကား ဆုံတွေ့သောအခါ",
+  "xpReward": 25,
+  "nextLessonId": "b2-u11-l5",
+  "slides": [
+    {
+      "id": "b2-u11-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Cultural Criticism Essay",
+      "titleMm": "ယဉ်ကျေးမှုဝေဖန်ရေး ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read an essay by cultural critic U Nay Lin exploring how a new generation of Myanmar and Southeast Asian creators blend traditional crafts with contemporary digital media.",
+      "scenarioMm": "မြန်မာနှင့် အရှေ့တောင်အာရှ မျိုးဆက်သစ်ဖန်တီးသူများက ရိုးရာလက်မှုအနုပညာကို ခေတ်ပြိုင်ဒစ်ဂျစ်တယ်မီဒီယာနှင့် ပေါင်းစပ်နေပုံအကြောင်း ယဉ်ကျေးမှုဝေဖန်ရေးဆရာ ဦးနေလင်း၏ ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Follow nuanced arguments about artistic authenticity and learn 6 cultural-criticism terms in context.",
+      "goalMm": "အနုပညာစစ်မှန်မှုအကြောင်း အနုစိတ်သုံးသပ်ချက်များကို နားလည်ပြီး ဝေါဟာရ ၆ လုံးကို ဝါကျအတွင်း လေ့လာရန်။"
+    },
+    {
+      "id": "b2-u11-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "When Tradition Meets the Screen: Reimagining Heritage",
+      "titleMm": "ရိုးရာနှင့် ခေတ်သစ်ပိတ်ကား - အမွေအနှစ်ကို အသစ်တစ်ဖန်ပုံဖော်ခြင်း",
+      "format": "article",
+      "senderOrAuthor": "U Nay Lin — Cultural Essayist",
+      "paragraphs": [
+        "Walk into a contemporary gallery in Yangon or Bangkok today, and you are just as likely to encounter animated projection mapping as hand-carved wood. A new wave of artists is borrowing centuries-old textiles, puppetry, and architectural motifs and translating them into interactive installations and indie films.",
+        "Skeptics occasionally worry that merging heritage with digital tools dilutes authenticity, reducing sacred or intricate crafts to shallow nostalgia. Yet compelling though that concern may sound, history reminds us that living traditions have never stood still. Master artisans have always adapted their aesthetic to new pigments, patrons, and storytelling mediums.",
+        "The most resonant works succeed through thoughtful juxtaposition rather than surface decoration. When a filmmaker pairs acoustic harp melodies with stark urban cinematography, the contrast invites viewers to reflect on memory and rapid change. Far from being derivative, such pieces reinterpret the past so younger audiences can experience it firsthand.",
+        "Ultimately, great criticism asks not whether an artwork follows old rules, but whether it earns its emotional weight. When artists honor the discipline behind a craft while taking bold creative risks, tradition ceases to be a museum piece and becomes a vibrant conversation."
+      ],
+      "glossary": [
+        {
+          "word": "aesthetic",
+          "mm": "အလှအပဆိုင်ရာ အမြင်နှင့်ဟန်"
+        },
+        {
+          "word": "motif",
+          "mm": "ထပ်တလဲလဲပါဝင်သော အနုပညာပုံစံ/ပန်းကနုတ်"
+        },
+        {
+          "word": "authenticity",
+          "mm": "စစ်မှန်မှု / မူရင်းတန်ဖိုးရှိမှု"
+        },
+        {
+          "word": "juxtaposition",
+          "mm": "မတူညီသောအရာနှစ်ခုကို ယှဉ်တွဲဖော်ပြခြင်း"
+        },
+        {
+          "word": "nostalgia",
+          "mm": "အတိတ်ကို လွမ်းဆွတ်တမ်းတမှု"
+        },
+        {
+          "word": "reinterpret",
+          "mm": "ရှုထောင့်အသစ်ဖြင့် ပြန်လည်ပုံဖော်အဓိပ္ပာယ်ဖွင့်သည်"
+        }
+      ]
+    },
+    {
+      "id": "b2-u11-l4-s3",
+      "type": "mcq",
+      "titleEn": "Author's Perspective",
+      "titleMm": "စာရေးသူ၏ ရှုထောင့် စစ်ဆေးခြင်း",
+      "promptEn": "How does U Nay Lin respond to skeptics who fear digital tools dilute traditional authenticity?",
+      "promptMm": "ဒစ်ဂျစ်တယ်နည်းပညာက ရိုးရာစစ်မှန်မှုကို လျော့ကျစေမည်ဟု စိုးရိမ်သူများကို ဦးနေလင်းက ဘယ်လိုတုံ့ပြန်ထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "He agrees that digital installations should stay out of art galleries.",
+          "textMm": "ဒစ်ဂျစ်တယ်ပြကွက်များကို ပန်းချီပြခန်းများမှ ဖယ်ရှားသင့်ကြောင်း သဘောတူသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "He argues that living traditions have historically evolved with new tools and mediums.",
+          "textMm": "သက်ဝင်နေသော ရိုးရာအနုပညာသည် သမိုင်းတစ်လျှောက် နည်းပညာနှင့် မီဒီယာအသစ်များနှင့်အတူ အမြဲပြောင်းလဲတိုးတက်ခဲ့ကြောင်း ထောက်ပြသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "He claims younger audiences have no interest in heritage crafts.",
+          "textMm": "လူငယ်ပရိသတ်များသည် ရိုးရာလက်မှုပညာကို လုံးဝစိတ်မဝင်စားဟု ဆိုသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "He suggests keeping all traditional art strictly inside museums.",
+          "textMm": "ရိုးရာအနုပညာအားလုံးကို ပြတိုက်ထဲတွင်သာ သိမ်းထားသင့်ကြောင်း အကြံပြုသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! He acknowledges the concern ('compelling though that concern may sound') and points out that master artisans have always adapted to new mediums.",
+      "feedbackMm": "မှန်ပါတယ်။ စိုးရိမ်မှုကို အသိအမှတ်ပြုပြီးမှ သက်ဝင်နေသော ရိုးရာအနုပညာသည် ခေတ်အဆက်ဆက် ပစ္စည်းကိရိယာအသစ်များနှင့်အတူ ပြောင်းလဲခဲ့ကြောင်း ရှင်းပြထားသည်။"
+    },
+    {
+      "id": "b2-u11-l4-s4",
+      "type": "true_false",
+      "titleEn": "Close Reading Check",
+      "titleMm": "အသေးစိတ်ဖတ်ရှုမှု စစ်ဆေးခြင်း",
+      "promptEn": "Read the excerpt and decide if the statement is True or False.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "excerptEn": "Ultimately, great criticism asks not whether an artwork follows old rules, but whether it earns its emotional weight.",
+      "statementEn": "According to the author, the primary test of a great artwork is whether it strictly obeys traditional rules.",
+      "statementMm": "စာရေးသူ၏အမြင်အရ ကြီးကျယ်သော အနုပညာလက်ရာတစ်ခု၏ အဓိကစံနှုန်းမှာ ရိုးရာစည်းမျဉ်းများကို တင်းကျပ်စွာလိုက်နာခြင်း ဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The author argues that great criticism asks whether an artwork earns its emotional weight, not whether it merely follows old rules.",
+      "feedbackMm": "မှားပါတယ်။ စာရေးသူက စည်းမျဉ်းဟောင်းများ လိုက်နာခြင်းထက် ခံစားချက်အလေးချိန် အမှန်တကယ်ပေးနိုင်ခြင်း ရှိ/မရှိကသာ အဓိကဟု ဆိုထားသည်။"
+    },
+    {
+      "id": "b2-u11-l4-s5",
+      "type": "mcq",
+      "titleEn": "Vocabulary in Context",
+      "titleMm": "ဝါကျအတွင်း ဝေါဟာရနားလည်မှု",
+      "promptEn": "In paragraph 3, what does 'juxtaposition' refer to?",
+      "promptMm": "စာပိုဒ် ၃ ပါ 'juxtaposition' ဆိုသည်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Repeating the exact same melody throughout a film",
+          "textMm": "ရုပ်ရှင်တစ်ကားလုံးတွင် တေးသွားတစ်ခုတည်းကို ထပ်တလဲလဲဖွင့်ခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Placing two contrasting elements side by side for artistic effect",
+          "textMm": "မတူညီသောအရာနှစ်ခုကို အနုပညာအရ ထိရောက်စေရန် ယှဉ်တွဲဖော်ပြခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Hiding traditional symbols from modern audiences",
+          "textMm": "ခေတ်သစ်ပရိသတ်ထံမှ ရိုးရာသင်္ကေတများကို ဖုံးကွယ်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Replacing live music with silence",
+          "textMm": "တိုက်ရိုက်တေးဂီတအစား တိတ်ဆိတ်မှုဖြင့် အစားထိုးခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Pairing acoustic harp melodies with stark urban cinematography is a classic artistic juxtaposition.",
+      "feedbackMm": "မှန်ပါတယ်။ ရိုးရာစောင်းသံနှင့် ခေတ်သစ်မြို့ပြမြင်ကွင်းကို ယှဉ်တွဲပြသခြင်းသည် 'juxtaposition' ၏ ထင်ရှားသောဥပမာဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u11-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Reading Takeaway",
+      "titleMm": "စာဖတ်အနှစ်ချုပ်ကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type one glossary verb from the article meaning 'to present something in a fresh way'.",
+      "promptMm": "'ရှုထောင့်အသစ်ဖြင့် ပြန်လည်ပုံဖော်သည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာတစ်လုံးကို ဆောင်းပါးထဲမှ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Contemporary creators ",
+        " classic heritage motifs for younger audiences."
+      ],
+      "correctAnswers": [
+        "reinterpret"
+      ],
+      "hintMm": "re + interpret (r... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Reinterpret' captures creative renewal without erasing the original roots.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'reinterpret' ဆိုသည်မှာ မူရင်းအမြစ်ကို မဖျက်ဘဲ ရှုထောင့်အသစ်ဖြင့် ပြန်လည်ပုံဖော်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u11-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "စာဖတ်သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "aesthetic / motif / authenticity",
+          "mm": "အလှအပဟန် / ပန်းကနုတ်ပုံစံ / စစ်မှန်မှု"
+        },
+        {
+          "en": "juxtaposition / nostalgia / reinterpret",
+          "mm": "ယှဉ်တွဲဖော်ပြခြင်း / အတိတ်လွမ်းဆွတ်မှု / အသစ်တစ်ဖန်ပုံဖော်သည်"
+        }
+      ],
+      "closingNoteEn": "Next, write your own concise, balanced critical review of a film, book, album, or exhibition in Lesson 5.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ တွင် သင်နှစ်သက်သော ရုပ်ရှင်၊ စာအုပ်၊ တေးအယ်လ်ဘမ် သို့မဟုတ် ပြပွဲတစ်ခုအကြောင်း မျှတသောဝေဖန်သုံးသပ်ချက် ရေးသားပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u11-l1",
+  "unitId": "b1-u11",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Causative: Have / Get Something Done",
+  "titleMm": "သူတစ်ပါးအား လုပ်ခိုင်းခြင်း — Have / Get Something Done",
+  "xpReward": 20,
+  "nextLessonId": "b1-u11-l2",
+  "slides": [
+    {
+      "id": "b1-u11-l1-s1",
+      "type": "intro",
+      "titleEn": "Services, Repairs & Getting Things Done",
+      "titleMm": "ဝန်ဆောင်မှုများ၊ ပြုပြင်ရေးနှင့် ကိစ္စရပ်များ ပြီးမြောက်အောင် ဆောင်ရွက်ခြင်း",
+      "scenarioEn": "When you pay a barber, mechanic, or technician to do something for you, English uses a special pattern—'have/get something done'—so people don't think you did the repair yourself!",
+      "scenarioMm": "ဆံပင်ညှပ်ဆရာ၊ စက်ပြင်ဆရာ ဒါမှမဟုတ် ပညာရှင်တစ်ယောက်ကို ငွေပေးပြီး လုပ်ခိုင်းတဲ့အခါ ကိုယ်တိုင်လုပ်တာမဟုတ်ကြောင်း ရှင်းအောင် အင်္ဂလိပ်စာမှာ 'have/get something done' ပုံစံကို သုံးရပါတယ်။",
+      "goalEn": "Use have/get + object + V3 across tenses to talk about professional services and repairs.",
+      "goalMm": "ဝန်ဆောင်မှုနဲ့ ပြုပြင်ရေးကိစ္စတွေ ပြောတဲ့အခါ have/get + object + V3 ကို ကာလအမျိုးမျိုးမှာ မှန်ကန်စွာ သုံးတတ်စေရန်။",
+      "previewWords": [
+        "service",
+        "renew",
+        "tailor",
+        "install",
+        "estimate",
+        "warranty"
+      ]
+    },
+    {
+      "id": "b1-u11-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Key Services & Repairs Vocabulary",
+      "titleMm": "ဝန်ဆောင်မှုနှင့် ပြုပြင်ရေး အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "service",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈsɜː.vɪs/",
+          "mm": "စက်ပစ္စည်းကို ပုံမှန်စစ်ဆေးပြုပြင်သည်",
+          "exampleEn": "We should get the air conditioner serviced before April.",
+          "exampleMm": "ဧပြီလမတိုင်ခင် အဲကွန်းကို ဆေးကြောစစ်ဆေးခိုင်းသင့်တယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "renew",
+          "partOfSpeech": "verb",
+          "phonetic": "/rɪˈnjuː/",
+          "mm": "သက်တမ်းတိုးသည်",
+          "exampleEn": "I had my driver's license renewed last Tuesday.",
+          "exampleMm": "ပြီးခဲ့တဲ့ အင်္ဂါနေ့က ကျွန်တော် ယာဉ်မောင်းလိုင်စင် သက်တမ်းတိုးခဲ့တယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "tailor",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈteɪ.lər/",
+          "mm": "အတိုင်းအထွာအတိုင်း ချုပ်လုပ်သည် / ပြင်ချုပ်သည်",
+          "exampleEn": "She is having a traditional jacket tailored for the wedding.",
+          "exampleMm": "မင်္ဂလာဆောင်အတွက် သူမ မြန်မာအင်္ကျီတစ်ထည် အပ်ချုပ်ခိုင်းထားတယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "install",
+          "partOfSpeech": "verb",
+          "phonetic": "/ɪnˈstɔːl/",
+          "mm": "တပ်ဆင်သည်",
+          "exampleEn": "They got fiber internet installed in the new studio.",
+          "exampleMm": "စတူဒီယိုအသစ်မှာ သူတို့ ဖိုက်ဘာအင်တာနက် တပ်ဆင်ခိုင်းလိုက်ကြတယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "estimate",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈes.tɪ.mət/",
+          "mm": "ခန့်မှန်းကုန်ကျစရိတ်",
+          "exampleEn": "Always ask for a written estimate before getting a car repaired.",
+          "exampleMm": "ကားမပြင်ခင် ခန့်မှန်းကုန်ကျစရိတ်စာရွက် အမြဲတောင်းကြည့်ပါ။"
+        },
+        {
+          "id": "v6",
+          "word": "warranty",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈwɒr.ən.ti/",
+          "mm": "အာမခံချက်",
+          "exampleEn": "My phone is still under warranty, so I'll have the battery replaced for free.",
+          "exampleMm": "ဖုန်းက အာမခံကာလအတွင်း ရှိသေးလို့ ဘက်ထရီကို အခမဲ့ လဲလှယ်ခိုင်းလိုက်မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Active (DIY) vs. Causative (Professional Service)",
+      "titleMm": "ကိုယ်တိုင်လုပ်ခြင်းနှင့် ပညာရှင်အား လုပ်ခိုင်းခြင်း",
+      "ruleTitleEn": "have / get + object + V3 (past participle)",
+      "ruleTitleMm": "have / get + object + V3 ဖွဲ့စည်းပုံ",
+      "explanationEn": "Saying 'I cut my hair' sounds like you held the scissors yourself! When you arrange for someone else to do a job, use 'have + object + V3' (slightly more formal) or 'get + object + V3' (common in everyday speech). Change the tense on 'have/get'—the V3 never changes.",
+      "explanationMm": "'I cut my hair' လို့ ပြောရင် ကိုယ်တိုင်ကတ်ကြေးကိုင်ပြီး ညှပ်သလို ဖြစ်သွားပါတယ်။ တခြားသူ (ပညာရှင်) ကို လုပ်ခိုင်းတာဆိုရင် 'have + object + V3' (ပိုယဉ်ကျေး/တရားဝင်) ဒါမှမဟုတ် 'get + object + V3' (နေ့စဉ်ပြောစကား) ကို သုံးပါ။ ကာလပြောင်းရင် 'have/get' ကိုသာ ပြောင်းရပြီး V3 က အမြဲတမ်း V3 အတိုင်း ရှိနေပါတယ်။",
+      "formula": "Subject + have / get (any tense) + Object + V3",
+      "examples": [
+        {
+          "en": "I had my hair cut at a new salon in Bahan.",
+          "mm": "ဗဟန်းက ဆံပင်ညှပ်ဆိုင်အသစ်မှာ ကျွန်တော် ဆံပင်ညှပ်ခဲ့တယ်။",
+          "highlight": "had my hair cut"
+        },
+        {
+          "en": "We are having the office walls painted this weekend.",
+          "mm": "ဒီစနေ၊ တနင်္ဂနွေမှာ ရုံးနံရံတွေကို ဆေးသုတ်ခိုင်းထားပါတယ်။",
+          "highlight": "are having the office walls painted"
+        },
+        {
+          "en": "You need to get your brakes checked before driving to Kalaw.",
+          "mm": "ကလောကို ကားမမောင်းခင် ဘရိတ်တွေကို စစ်ဆေးခိုင်းဖို့ လိုတယ်။",
+          "highlight": "get your brakes checked"
+        },
+        {
+          "en": "She got her cracked screen replaced in one hour.",
+          "mm": "သူမ ကွဲနေတဲ့ ဖုန်းမှန်ကို တစ်နာရီအတွင်း လဲလှယ်ခိုင်းလိုက်နိုင်တယ်။",
+          "highlight": "got her cracked screen replaced"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Causative Form",
+      "titleMm": "မှန်ကန်သော Causative ပုံစံကို ရွေးပါ",
+      "promptEn": "You paid a mechanic to fix your motorbike yesterday. Which sentence expresses this accurately?",
+      "promptMm": "မနေ့က ဆိုင်ကယ်ပြင်ဆရာကို ငွေပေးပြီး ဆိုင်ကယ်ပြင်ခိုင်းခဲ့တယ်။ ဘယ်ဝါကျက အမှန်ကန်ဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "I had repaired my motorbike yesterday." },
+        { "id": "b", "textEn": "I had my motorbike repaired yesterday." },
+        { "id": "c", "textEn": "I had my motorbike repair yesterday." },
+        { "id": "d", "textEn": "I got repair my motorbike yesterday." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Always place the object ('my motorbike') BETWEEN 'had/got' and the V3 ('repaired').",
+      "feedbackMm": "မှန်ပါတယ်။ Object ('my motorbike') ကို 'had/got' နဲ့ V3 ('repaired') ရဲ့ ကြားထဲမှာ အမြဲထားရပါတယ်။",
+      "srsSeed": {
+        "term": "have / get + object + V3",
+        "meaningMm": "တစ်စုံတစ်ခုကို သူတစ်ပါးအား လုပ်ခိုင်းသည်",
+        "exampleEn": "I had my motorbike repaired yesterday."
+      }
+    },
+    {
+      "id": "b1-u11-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Type the Past Participle (V3)",
+      "titleMm": "မှန်ကန်သော V3 ကြိယာပုံစံ ရိုက်ထည့်ပါ",
+      "promptEn": "Type the correct V3 form of 'service' to complete the causative sentence.",
+      "promptMm": "Causative ဝါကျပြည့်စုံအောင် 'service' ရဲ့ V3 ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "We usually get our car ",
+        " every six months."
+      ],
+      "correctAnswers": ["serviced"],
+      "hintMm": "'get + object + V3' ပုံစံမို့ 'service' ကို '-d' ထည့်ပေးရပါမယ်။",
+      "feedbackEn": "Spot on! 'get our car serviced' follows the exact causative formula.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'get our car serviced' က မှန်ကန်တဲ့ Causative ပုံစံပါ။"
+    },
+    {
+      "id": "b1-u11-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Causative Sentence",
+      "titleMm": "Causative ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to say you are arranging a delivery.",
+      "promptMm": "ပစ္စည်းပို့ခိုင်းထားကြောင်း ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ ရုံးခန်းအသစ်ကို စားပွဲတွေ ပို့ခိုင်းထားပါတယ်။",
+      "scrambledWords": ["delivered", "the", "are", "desks", "We", "new", "having", "to", "office."],
+      "correctOrder": ["We", "are", "having", "desks", "delivered", "to", "the", "new", "office."],
+      "feedbackEn": "Clean and natural! 'are having' + object ('desks') + V3 ('delivered').",
+      "feedbackMm": "သဘာဝကျပြီး မှန်ကန်ပါတယ်။ 'are having' + object ('desks') + V3 ('delivered') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u11-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Formula: have / get + OBJECT + V3 (never put V3 before the object!).",
+          "mm": "ပုံစံ — have / get + OBJECT + V3 (V3 ကို Object ရှေ့မှာ မထားရ)"
+        },
+        {
+          "en": "Change tense on have/get: had it fixed, am getting it checked, will have it delivered.",
+          "mm": "ကာလပြောင်းရင် have/get ကိုပဲ ပြောင်းပါ — had it fixed, am getting it checked"
+        },
+        {
+          "en": "'have' is slightly more formal; 'get' is super natural in everyday speech.",
+          "mm": "'have' က ပိုယဉ်ကျေးတရားဝင်ပြီး 'get' က နေ့စဉ်ပြောစကားမှာ အသုံးများပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, listen to two flatmates arranging home maintenance and AC servicing in Yangon at 1.0x speed!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်က အိမ်ဖော်နှစ်ယောက် အဲကွန်းဆေးဖို့နဲ့ အိမ်ပြုပြင်ရေးတွေ စီစဉ်ဖုန်းဆက်နေတာ နားထောင်ပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u10-l2",
+  "unitId": "b1-u10",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Building Better Daily Habits",
+  "titleMm": "နေ့စဉ်အလေ့အထကောင်းများ တည်ဆောက်ခြင်းကို နားထောင်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u10-l3",
+  "slides": [
+    {
+      "id": "b1-u10-l2-s1",
+      "type": "intro",
+      "titleEn": "Catching Verb Patterns at Natural Speed",
+      "titleMm": "ပုံမှန်အမြန်နှုန်းတွင် ကြိယာပုံစံများကို ဖမ်းယူနားထောင်ခြင်း",
+      "scenarioEn": "Hsu Myat and Pyae Sone chat with coach Ko Thura after an evening workout in Yangon about quitting late-night scrolling and sticking to a realistic morning routine.",
+      "scenarioMm": "ဆုမြတ်နဲ့ ပြည့်စုံတို့ ညနေပိုင်း လေ့ကျင့်ခန်းလုပ်ပြီးနောက် နည်းပြ ကိုသူရနဲ့အတူ ညဘက်ဖုန်းကြည့်တဲ့အကျင့်ဖြတ်ဖို့နဲ့ မနက်ခင်းအလေ့အထကောင်း တည်ဆောက်ဖို့အကြောင်း စကားပြောနေကြပါတယ်။",
+      "goalEn": "Hear the difference between 'V-ing' and weak 'to' (/tə/) + V1 in fast everyday speech (1.0x).",
+      "goalMm": "ပုံမှန်အမြန်နှုန်း (1.0x) ပြောစကားထဲက V-ing နဲ့ တိုတောင်းတဲ့ 'to' (/tə/) + V1 ကွာခြားချက်ကို နားထောင်ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u10-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: After-Workout Chat",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — လေ့ကျင့်ခန်းအပြီး စကားဝိုင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for what Pyae Sone stopped doing and what Ko Thura suggests trying.",
+      "contextHintMm": "ပြည့်စုံ ဘယ်အကျင့်ကို ရပ်လိုက်လဲနဲ့ ကိုသူရ ဘာစမ်းလုပ်ကြည့်ဖို့ အကြံပြုလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Hsu Myat",
+          "gender": "female",
+          "en": "I finally managed to wake up at 6 a.m. three days in a row! How do you keep staying consistent, Pyae Sone?",
+          "mm": "နောက်ဆုံးတော့ မနက် ၆ နာရီ သုံးရက်ဆက်တိုက် ထနိုင်သွားပြီ။ ပြည့်စုံ၊ မင်း ဘယ်လိုပုံမှန်ဖြစ်အောင် ထိန်းထားတာလဲ။"
+        },
+        {
+          "speaker": "Pyae Sone",
+          "gender": "male",
+          "en": "Honestly, I decided to stop bringing my phone into the bedroom. Once I avoided scrolling in bed, I fell asleep in ten minutes.",
+          "mm": "တကယ်တော့ အိပ်ခန်းထဲ ဖုန်းယူမဝင်တော့ဖို့ ဆုံးဖြတ်လိုက်တာ။ အိပ်ရာပေါ်မှာ ဖုန်းမပွတ်တော့ဘဲ ရှောင်လိုက်တာနဲ့ ဆယ်မိနစ်အတွင်း အိပ်ပျော်သွားတယ်။"
+        },
+        {
+          "speaker": "Ko Thura",
+          "gender": "male",
+          "en": "That's the smartest habit change. Also, remember to stretch for five minutes after work—don't wait until your shoulders hurt.",
+          "mm": "အဲဒါ အကောင်းဆုံး အလေ့အထပြောင်းလဲမှုပဲ။ ပြီးတော့ အလုပ်ပြီးရင် ငါးမိနစ်လောက် အကြောလျှော့ဖို့ သတိရပါ — ပခုံးနာလာတဲ့အထိ မစောင့်ပါနဲ့။"
+        },
+        {
+          "speaker": "Hsu Myat",
+          "gender": "female",
+          "en": "Good point. Sometimes I work for four hours straight without even stopping to drink water.",
+          "mm": "မှန်တယ်။ တစ်ခါတလေ ရေသောက်ဖို့တောင် ခဏမရပ်ဘဲ လေးနာရီဆက်တိုက် အလုပ်လုပ်မိနေတတ်တယ်။"
+        },
+        {
+          "speaker": "Ko Thura",
+          "gender": "male",
+          "en": "Try setting a quiet hourly reminder on your desk. You'll look forward to taking those short breaks once your energy improves.",
+          "mm": "စားပွဲပေါ်မှာ တစ်နာရီတစ်ခါ အသံတိတ်သတိပေးချက်လေး ထားကြည့်ပါ။ အားအင်ပြန်ပြည့်လာတာ ခံစားရရင် အဲဒီခဏနားချိန်လေးတွေကို မျှော်လင့်နေမိလိမ့်မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Notice V-ing vs. to + V1",
+      "titleMm": "စာသားနှင့်တွဲ၍ နားထောင်ခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Contrast 'stop bringing' (quit a habit) with 'stopping to drink water' (pausing in order to drink).",
+      "contextHintMm": "'stop bringing' (အကျင့်ရပ်လိုက်ခြင်း) နဲ့ 'stopping to drink water' (ရေသောက်ဖို့ ခဏရပ်ခြင်း) ကွာခြားပုံကို သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Hsu Myat",
+          "gender": "female",
+          "en": "I finally managed to wake up at 6 a.m. three days in a row! How do you keep staying consistent, Pyae Sone?",
+          "mm": "နောက်ဆုံးတော့ မနက် ၆ နာရီ သုံးရက်ဆက်တိုက် ထနိုင်သွားပြီ။ ပြည့်စုံ၊ မင်း ဘယ်လိုပုံမှန်ဖြစ်အောင် ထိန်းထားတာလဲ။"
+        },
+        {
+          "speaker": "Pyae Sone",
+          "gender": "male",
+          "en": "Honestly, I decided to stop bringing my phone into the bedroom. Once I avoided scrolling in bed, I fell asleep in ten minutes.",
+          "mm": "တကယ်တော့ အိပ်ခန်းထဲ ဖုန်းယူမဝင်တော့ဖို့ ဆုံးဖြတ်လိုက်တာ။ အိပ်ရာပေါ်မှာ ဖုန်းမပွတ်တော့ဘဲ ရှောင်လိုက်တာနဲ့ ဆယ်မိနစ်အတွင်း အိပ်ပျော်သွားတယ်။"
+        },
+        {
+          "speaker": "Ko Thura",
+          "gender": "male",
+          "en": "That's the smartest habit change. Also, remember to stretch for five minutes after work—don't wait until your shoulders hurt.",
+          "mm": "အဲဒါ အကောင်းဆုံး အလေ့အထပြောင်းလဲမှုပဲ။ ပြီးတော့ အလုပ်ပြီးရင် ငါးမိနစ်လောက် အကြောလျှော့ဖို့ သတိရပါ — ပခုံးနာလာတဲ့အထိ မစောင့်ပါနဲ့။"
+        },
+        {
+          "speaker": "Hsu Myat",
+          "gender": "female",
+          "en": "Good point. Sometimes I work for four hours straight without even stopping to drink water.",
+          "mm": "မှန်တယ်။ တစ်ခါတလေ ရေသောက်ဖို့တောင် ခဏမရပ်ဘဲ လေးနာရီဆက်တိုက် အလုပ်လုပ်မိနေတတ်တယ်။"
+        },
+        {
+          "speaker": "Ko Thura",
+          "gender": "male",
+          "en": "Try setting a quiet hourly reminder on your desk. You'll look forward to taking those short breaks once your energy improves.",
+          "mm": "စားပွဲပေါ်မှာ တစ်နာရီတစ်ခါ အသံတိတ်သတိပေးချက်လေး ထားကြည့်ပါ။ အားအင်ပြန်ပြည့်လာတာ ခံစားရရင် အဲဒီခဏနားချိန်လေးတွေကို မျှော်လင့်နေမိလိမ့်မယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Weak 'to' (/tə/) & Clear '-ing'",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်မှတ်ချက် — တိုတောင်းသော 'to' (/tə/) နှင့် '-ing'",
+      "focusSound": "to /tə/ • -ing /ɪŋ/",
+      "tipEn": "In 'managed to wake' or 'remember to stretch', 'to' is quick and weak (/tə/, like 'tuh'), NOT a heavy /tuː/. Meanwhile, listen for the soft nasal '-ing' (/ɪŋ/) on gerunds—it often tells you whether someone quit a habit ('stopped drinking') or paused to do it ('stopped to drink').",
+      "tipMm": "'managed to wake' နဲ့ 'remember to stretch' တို့မှာ 'to' ကို ခပ်ပေါ့ပေါ့ /tə/ (တ) လို့ မြန်မြန်ဆက်ရွတ်ပါတယ်။ Gerund ရဲ့ '-ing' (/ɪŋ/) သံကို ဖမ်းနိုင်ရင် အကျင့်ရပ်လိုက်တာ ('stopped drinking') လား၊ ခဏရပ်ပြီးသောက်တာ ('stopped to drink') လား ချက်ချင်းခွဲခြားနိုင်ပါတယ်။",
+      "examples": [
+        {
+          "text": "I managed to wake up at six.",
+          "mmPhonetic": "အိုင် မဲနစ်ချ်တ် တ ဝိတ်ကပ် အက် ဆစ်က်စ်",
+          "noteMm": "'to' ကို 'တူး' မထွက်ဘဲ 'တ' လို့ တိုတိုဆက်ရွတ်ပါ"
+        },
+        {
+          "text": "without stopping to drink water",
+          "mmPhonetic": "ဝစ်သောက် စတော့ပင်း တ ဒရင့်ခ် ဝါတာ",
+          "noteMm": "'-ing' နဲ့ 'to' နှစ်ခုလုံးကို ရှင်းရှင်းလင်းလင်း ခွဲနားထောင်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Pyae Sone's Sleep Tip",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် — ပြည့်စုံ၏ အိပ်စက်မှုအလေ့အထ",
+      "promptEn": "What helped Pyae Sone fall asleep in ten minutes?",
+      "promptMm": "ပြည့်စုံ ဆယ်မိနစ်အတွင်း အိပ်ပျော်အောင် ဘာက ကူညီပေးခဲ့သလဲ။",
+      "audioText": "Honestly, I decided to stop bringing my phone into the bedroom. Once I avoided scrolling in bed, I fell asleep in ten minutes.",
+      "options": [
+        { "id": "a", "textEn": "Drinking herbal tea before bed" },
+        { "id": "b", "textEn": "Leaving his phone out of the bedroom and avoiding scrolling in bed" },
+        { "id": "c", "textEn": "Exercising right before midnight" },
+        { "id": "d", "textEn": "Setting three loud alarms on his phone" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He stopped bringing his phone into the bedroom and avoided scrolling in bed.",
+      "feedbackMm": "မှန်ပါတယ်။ အိပ်ခန်းထဲ ဖုန်းမယူတော့ဘဲ အိပ်ရာပေါ်မှာ ဖုန်းပွတ်တာကို ရှောင်လိုက်တာကြောင့်ပါ။"
+    },
+    {
+      "id": "b1-u10-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Meaning of 'stopping to drink'",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — 'stopping to drink' အဓိပ္ပာယ်",
+      "promptEn": "Listen to Hsu Myat and decide if the statement is true or false.",
+      "promptMm": "ဆုမြတ်ရဲ့ စကားကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Sometimes I work for four hours straight without even stopping to drink water.",
+      "statementEn": "Hsu Myat means she wants to quit drinking water forever.",
+      "statementMm": "ဆုမြတ်က ရေသောက်တဲ့အကျင့်ကို အပြီးတိုင်ဖြတ်ချင်တယ်လို့ ဆိုလိုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'stopping to drink water' means pausing her work in order to take a drink of water.",
+      "feedbackMm": "မှားပါတယ်။ 'stopping to drink water' ဆိုတာ ရေသောက်ဖို့ အလုပ်ကို ခဏရပ်တာကို ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u10-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listen & Type the Gerund",
+      "titleMm": "နားထောင်ပြီး Gerund စကားလုံး ရိုက်ထည့်ပါ",
+      "promptEn": "Listen to Ko Thura's last sentence and type the exact V-ing word after 'look forward to'.",
+      "promptMm": "ကိုသူရရဲ့ နောက်ဆုံးဝါကျကို နားထောင်ပြီး 'look forward to' နောက်က V-ing စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "You'll look forward to taking those short breaks once your energy improves.",
+      "mode": "type",
+      "sentenceParts": [
+        "You'll look forward to ",
+        " those short breaks once your energy improves."
+      ],
+      "correctAnswers": ["taking"],
+      "hintMm": "'look forward to' နောက်မှာ V-ing ('take' ၏ V-ing ပုံစံ) လိုက်ပါတယ်။",
+      "feedbackEn": "Great ears! 'look forward to taking' uses the gerund right after the preposition 'to'.",
+      "feedbackMm": "နားအရမ်းပါးပါတယ်။ 'look forward to taking' ကို မှန်ကန်စွာ ဖမ်းမိပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်ခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "'to' before an infinitive sounds quick and light (/tə/), not heavy /tuː/.",
+          "mm": "Infinitive ရှေ့က 'to' ကို /tə/ (တ) လို့ တိုတိုပေါ့ပေါ့ ထွက်ပါတယ်။"
+        },
+        {
+          "en": "Listen for '-ing' vs. 'to + V1' after stop, remember, and try—it changes the meaning.",
+          "mm": "stop, remember, try တို့နောက်က '-ing' နဲ့ 'to + V1' ကွာခြားချက်ကို အဓိပ္ပာယ်အလိုက် ဖမ်းနားထောင်ပါ။"
+        },
+        {
+          "en": "'Try + V-ing' means 'experiment with a solution' (e.g., 'Try setting a reminder').",
+          "mm": "'Try + V-ing' ဆိုတာ ဖြေရှင်းနည်းတစ်ခုအနေနဲ့ စမ်းလုပ်ကြည့်ပါလို့ အကြံပြုတာပါ။"
+        }
+      ],
+      "closingNoteEn": "Next, practice speaking about your own routines and plans cleanly at 1.0x speed in Lesson 3!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ မှာ သင့်ရဲ့ နေ့စဉ်အလေ့အထနဲ့ အစီအစဉ်တွေအကြောင်း အသံထွက်ပြောဆို လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

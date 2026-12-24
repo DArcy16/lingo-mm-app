@@ -1,0 +1,167 @@
+{
+  "lessonId": "b2-u11-l5",
+  "unitId": "b2-u11",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Writing a Nuanced Critical Review",
+  "titleMm": "အနုစိတ်ပြီး မျှတသော ဝေဖန်သုံးသပ်ချက် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u11-l6",
+  "slides": [
+    {
+      "id": "b2-u11-l5-s1",
+      "type": "intro",
+      "titleEn": "Crafting a Sharp Cultural Review",
+      "titleMm": "ထိမိသော အနုပညာဝေဖန်ရေးသုံးသပ်ချက် ရေးသားခြင်း",
+      "scenarioEn": "You're writing a short review of a film, album, novel, or art exhibition for an online cultural magazine. Your editors want a balanced voice—concrete praise, honest critique, and a memorable verdict.",
+      "scenarioMm": "အွန်လိုင်းယဉ်ကျေးမှုမဂ္ဂဇင်းတစ်ခုအတွက် ရုပ်ရှင်၊ တေးအယ်လ်ဘမ်၊ ဝတ္ထု သို့မဟုတ် ပန်းချီပြပွဲတစ်ခုအကြောင်း သုံးသပ်ချက်တိုတစ်ပုဒ် ရေးသားရမည်။ တိကျသောချီးကျူးမှု၊ ရိုးသားသောဝေဖန်ချက်နှင့် ထိမိသောနိဂုံးချုပ် ပါဝင်ရမည်။",
+      "goalEn": "Follow a 3-step review blueprint and write a 40+ word balanced review using concessive structures.",
+      "goalMm": "အဆင့် ၃ ဆင့် သုံးသပ်ချက်ပုံစံကို အသုံးပြု၍ Concessive Structures ပါဝင်သော စကားလုံး ၄၀+ ရှိ ဝေဖန်သုံးသပ်ချက် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u11-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Step Critical Review Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့် ဝေဖန်သုံးသပ်ချက် ပုံစံ",
+      "patternTitleEn": "Standout Quality → Balanced Concession → Final Resonance & Verdict",
+      "patternTitleMm": "ထူးခြားသောအားသာချက် → ချိန်ညှိဝေဖန်ချက် → ရင်ထဲကျန်ရစ်မှုနှင့် နိဂုံးချုပ်",
+      "burmeseOrderBlocks": [
+        "၁။ လက်ရာ၏ အထင်ရှားဆုံး အားသာချက်နှင့် ဟန်ကို မိတ်ဆက်ပါ",
+        "၂။ Much as / Adj + though သုံး၍ အားနည်းချက်တစ်ခုကို မျှတစွာထောက်ပြပါ",
+        "၃။ Far from being... ဖြင့် မူရင်းတန်ဖိုးနှင့် ကြည့်သင့်/ဖတ်သင့်ကြောင်း နိဂုံးချုပ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Standout Quality: Set in rainy Yangon, the film immediately captivates with its evocative cinematography and nuanced performances.",
+        "2. Balanced Concession: Much as I admired its visual aesthetic, the pacing loses momentum briefly in the middle act.",
+        "3. Verdict & Resonance: Yet far from being derivative, its quiet finale delivers lasting emotional resonance well worth experiencing."
+      ],
+      "noteMm": "ဝေဖန်ရေးသုံးသပ်ချက်ကောင်းတစ်ပုဒ်တွင် 'good' သို့မဟုတ် 'bad' အစား 'evocative', 'nuanced', 'uneven', 'resonant' ကဲ့သို့သော တိကျသည့် နာမဝိသေသနများကို သုံးပါ။"
+    },
+    {
+      "id": "b2-u11-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Fronted Concession",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၁ - ရှေ့ထုတ်ချိန်ညှိဝါကျ",
+      "promptEn": "Order the words to write an editorial-grade concession.",
+      "promptMm": "မဂ္ဂဇင်းအဆင့် ချိန်ညှိဝေဖန်ချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဇာတ်ကောင်များက အနုစိတ်သိမ်မွေ့သော်လည်း အလယ်ခန်းများတွင် ဇာတ်လမ်းအရှိန်အဟုန် နှေးသွားသည်။",
+      "scrambledWords": [
+        "the",
+        "slows",
+        "Nuanced",
+        "are,",
+        "characters",
+        "though",
+        "pacing",
+        "midway.",
+        "the"
+      ],
+      "correctOrder": [
+        "Nuanced",
+        "though",
+        "the",
+        "characters",
+        "are,",
+        "the",
+        "pacing",
+        "slows",
+        "midway."
+      ],
+      "feedbackEn": "Crisp and polished! 'Nuanced though the characters are' reads like a real magazine review.",
+      "feedbackMm": "အလွန်သပ်ရပ်ပြီး မဂ္ဂဇင်းသုံးသပ်ချက်အဆင့် ရှိပါတယ်။"
+    },
+    {
+      "id": "b2-u11-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Rejecting a Cliché",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၂ - ပုံသေကားကျမဟုတ်ကြောင်း ဖော်ပြခြင်း",
+      "promptEn": "Tap the right words to praise a work's originality.",
+      "promptMm": "လက်ရာ၏ မူရင်းတန်ဖိုးကို ချီးကျူးသည့်ဝါကျ ပြည့်စုံစေရန် မှန်ကန်သောစကားလုံးများ နှိပ်ပါ။",
+      "mode": "tap",
+      "sentenceParts": [
+        "Far from being ",
+        ", the album blends folk instrumentation with bold modern ",
+        "."
+      ],
+      "correctAnswers": [
+        "derivative",
+        "resonance"
+      ],
+      "wordBank": [
+        "derivative",
+        "resonance",
+        "liability",
+        "pacing"
+      ],
+      "hintMm": "ကူးယူထားသော (derivative) နှင့် ရင်ထဲစွဲထင်မှု (resonance) ကို ရွေးပါ။",
+      "feedbackEn": "Exact fit! Pairing 'far from being derivative' with 'resonance' makes your verdict punchy and credible.",
+      "feedbackMm": "အလွန်ကိုက်ညီပါတယ်။ 'far from being derivative' နှင့် 'resonance' တွဲသုံးခြင်းက နိဂုံးချုပ်ကို ထိမိစေသည်။"
+    },
+    {
+      "id": "b2-u11-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Balanced Opening",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၃ - မျှတသော အဖွင့်ဝါကျ",
+      "promptEn": "Type the missing conjunction to complete the 'Much ___ I enjoyed…' clause.",
+      "promptMm": "'Much ___ I enjoyed…' ပုံစံပြည့်စုံစေရန် လိုအပ်သော စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Much ",
+        " I admired the exhibition's aesthetic, several gallery labels were too brief."
+      ],
+      "correctAnswers": [
+        "as"
+      ],
+      "hintMm": "စာလုံး ၂ လုံး (a...)",
+      "feedbackEn": "Correct! 'Much as + Subject + Verb' is a fixed B2 concessive frame.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Much as + Subject + Verb' သည် B2 အဆင့် ချိန်ညှိဝေဖန်သည့် ပုံသေသဒ္ဒါပုံစံဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u11-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write a Short Critical Review",
+      "titleMm": "ဝေဖန်သုံးသပ်ချက်တို ရေးသားပါ",
+      "promptEn": "Write a 40+ word balanced review of any film, novel, album, or art exhibition (real or imagined). Highlight one strength, include a balanced concession ('Much as…' or 'Adj + though…'), and close with a clear verdict using Unit 11 vocabulary.",
+      "promptMm": "သင်ကြည့်ဖူး/ဖတ်ဖူးသော (သို့မဟုတ် စိတ်ကူးထဲမှ) ရုပ်ရှင်၊ ဝတ္ထု၊ တေးအယ်လ်ဘမ် သို့မဟုတ် ပြပွဲတစ်ခုအကြောင်း စကားလုံး ၄၀ အထက်ရှိ မျှတသောသုံးသပ်ချက် ရေးသားပါ။ အားသာချက်တစ်ခု၊ ချိန်ညှိဝေဖန်ချက် ('Much as…' သို့မဟုတ် 'Adj + though…') နှင့် Unit 11 ဝေါဟာရများ ပါဝင်ပါစေ။",
+      "minWords": 40,
+      "placeholderEn": "Set against the backdrop of..., this work immediately stands out for its evocative...",
+      "requiredKeywords": [
+        "evocative",
+        "pacing",
+        "resonance"
+      ],
+      "selfCheckItems": [
+        "Highlighted a specific strength (e.g., evocative visuals, nuanced characters, aesthetic)",
+        "Used a B2 concessive structure ('Much as…', 'Adj + though…', or 'Far from being…')",
+        "Addressed one area for improvement (e.g., pacing) diplomatically",
+        "Wrote at least 40 natural, cohesive words"
+      ],
+      "modelAnswerEn": "Set in coastal Myanmar, 'Monsoon Letters' immediately captivates viewers with its evocative cinematography and remarkably nuanced lead performances. Much as I admired the director's poetic aesthetic, the pacing drags slightly during the middle act, where a few repetitive scenes could have been trimmed. Yet far from being derivative of typical family dramas, the film pairs quiet acoustic music with honest dialogue to create lasting emotional resonance that stays with you long after the credits roll.",
+      "modelAnswerMm": "မြန်မာနိုင်ငံ ကမ်းရိုးတန်းဒေသကို နောက်ခံထားသည့် 'Monsoon Letters' ရုပ်ရှင်သည် ခံစားချက်ကို နိုးထစေသော ရိုက်ကူးမှုအနုပညာနှင့် အလွန်သိမ်မွေ့အနုစိတ်သော သရုပ်ဆောင်ချက်များဖြင့် ပရိသတ်ကို ချက်ချင်းဆွဲဆောင်နိုင်သည်။ ဒါရိုက်တာ၏ ကဗျာဆန်သော အလှအပဟန်ကို အလွန်သဘောကျသော်လည်း အလယ်ပိုင်းတွင် ဇာတ်လမ်းအရှိန်အဟုန် အနည်းငယ်နှေးသွားပြီး ထပ်နေသောအခန်းအချို့ကို ဖြတ်တောက်နိုင်ခဲ့လျှင် ပိုကောင်းမည်ဖြစ်သည်။ သို့သော် သာမန်မိသားစုဒရာမာများကို မှီငြမ်းကူးယူထားခြင်းမဟုတ်ဘဲ ငြိမ့်ညောင်းသောတေးဂီတနှင့် ရိုးသားသောစကားပြောခန်းများကို တွဲဖက်ထားသဖြင့် ဇာတ်ကားပြီးသွားသည့်တိုင် ရင်ထဲစွဲထင်ကျန်ရစ်စေမည့် ခံစားချက်ကို ပေးစွမ်းနိုင်သည်။",
+      "feedbackEn": "Strong editorial voice! Combining concrete details with concessive structures makes your review persuasive and mature.",
+      "feedbackMm": "မဂ္ဂဇင်းဝေဖန်ရေးအဆင့် အလွန်ကောင်းမွန်ပါတယ်။ တိကျသောအသေးစိတ်အချက်များနှင့် ချိန်ညှိသဒ္ဒါပုံစံများ ပေါင်းစပ်ရေးသားထားသဖြင့် ယုံကြည်လက်ခံဖွယ် ဖြစ်စေသည်။"
+    },
+    {
+      "id": "b2-u11-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "စာရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "evocative cinematography / nuanced performances",
+          "mm": "ခံစားချက်နိုးထစေသော ရိုက်ကူးမှု / အနုစိတ်သရုပ်ဆောင်ချက်"
+        },
+        {
+          "en": "Much as I admired..., the pacing...",
+          "mm": "... ကို အလွန်သဘောကျသော်လည်း ဇာတ်လမ်းအရှိန်အဟုန်က ..."
+        },
+        {
+          "en": "Far from being derivative, ... lasting emotional resonance",
+          "mm": "ကူးယူထားခြင်းမဟုတ်ဘဲ ... ရင်ထဲစွဲထင်ကျန်ရစ်မှု"
+        }
+      ],
+      "closingNoteEn": "Ready for the Unit 11 Boss Quiz? Score 80% or higher to conquer B2 Unit 11!",
+      "closingNoteMm": "Unit 11 Boss Quiz အတွက် အဆင်သင့်ဖြစ်ပြီလား။ B2 Unit 11 အောင်မြင်ရန် ၈၀% နှင့်အထက် ရယူလိုက်ပါ!"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "lessonId": "a2-u4-l4",
+  "unitId": "a2-u4",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Health, Clinic & Advice: Reading Comprehension",
+  "titleMm": "ကျန်းမာရေး၊ ဆေးခန်းနှင့် အကြံပေးခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u4-l5",
+  "slides": [
+    {
+      "id": "a2-u4-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Clinic Reminder Email",
+      "titleMm": "ဆေးခန်းရက်ချိန်း သတိပေးအီးမေးလ် ဖတ်ရှုခြင်း",
+      "scenarioEn": "You booked an annual health checkup at Shwe Health Clinic in Mandalay. The clinic just emailed your appointment details and preparation rules.",
+      "scenarioMm": "မန္တလေးက ရွှေကျန်းမာရေးဆေးခန်းမှာ နှစ်စဉ်ကျန်းမာရေးစစ်ဆေးဖို့ ရက်ချိန်းယူထားပါတယ်။ ဆေးခန်းက ရက်ချိန်းအသေးစိတ်နဲ့ ကြိုတင်ပြင်ဆင်ရမယ့်အချက်တွေ အီးမေးလ်ပို့လာပါတယ်။",
+      "goalEn": "Read a practical clinic email, tap highlighted medical terms, and spot what you have to vs don't have to do.",
+      "goalMm": "ဆေးခန်းအီးမေးလ်ကို ဖတ်ပြီး မျဉ်းသားထားတဲ့ ဝေါဟာရတွေကို နှိပ်ကြည့်ကာ မဖြစ်မနေလုပ်ရမယ့်အချက်နဲ့ မလိုအပ်တဲ့အချက်တွေကို ခွဲခြားပါမယ်။"
+    },
+    {
+      "id": "a2-u4-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Appointment Reminder & Checkup Guide",
+      "titleMm": "ရက်ချိန်းသတိပေးချက်နှင့် ကြိုတင်ပြင်ဆင်မှုလမ်းညွှန်",
+      "format": "email",
+      "senderOrAuthor": "Shwe Health Clinic Care Team",
+      "paragraphs": [
+        {
+          "en": "Subject: Reminder — Annual Health Checkup on Friday at 9:30 AM. Dear Ma Hsu, this is a friendly reminder of your appointment with Dr. Nandar at Shwe Health Clinic (Room 204).",
+          "mm": "ခေါင်းစဉ် — သောကြာနေ့ မနက် ၉:၃၀ နာရီ နှစ်စဉ်ကျန်းမာရေးစစ်ဆေးမှု သတိပေးချက်။ မဆုရှင့် — ရွှေကျန်းမာရေးဆေးခန်း (အခန်း ၂၀၄) တွင် ဒေါက်တာနန္ဒာနှင့် ချိန်းဆိုထားသော ရက်ချိန်းကို သတိပေးအပ်ပါသည်။"
+        },
+        {
+          "en": "Because your checkup includes a blood test, you have to fast for 8 hours before your visit. Please do not eat breakfast or drink sweet coffee, though you should still drink plain water.",
+          "mm": "သင့်စစ်ဆေးမှုတွင် သွေးစစ်ခြင်းပါဝင်သောကြောင့် ဆေးခန်းမလာမီ ၈ နာရီကြိုတင်၍ အစာဖြတ်ထားရပါမည်။ မနက်စာနှင့် အချိုပါသောကော်ဖီ မသောက်သုံးပါနှင့်၊ သို့သော် ရေသန့်ကိုတော့ သောက်သင့်ပါသည်။"
+        },
+        {
+          "en": "Please arrive 15 minutes early to register at the front desk, and bring a list of any regular medicine or allergies. You don't have to bring old paper records because our clinic already has your digital file.",
+          "mm": "ကောင်တာတွင် စာရင်းသွင်းရန် ၁၅ မိနစ်ကြိုတင်လာရောက်ပေးပြီး ပုံမှန်သောက်နေသောဆေးများ သို့မဟုတ် ဓာတ်မတည့်မှုစာရင်းကို ယူလာပေးပါ။ ဆေးခန်းတွင် သင့်ဒစ်ဂျစ်တယ်မှတ်တမ်း ရှိပြီးဖြစ်၍ စာရွက်မှတ်တမ်းဟောင်းများ ယူလာရန် မလိုပါ။"
+        },
+        {
+          "en": "If you need to reschedule, please call us at least 24 hours in advance. We look forward to helping you stay healthy!",
+          "mm": "ရက်ချိန်းပြောင်းလိုပါက အနည်းဆုံး ၂၄ နာရီကြိုတင်၍ ဖုန်းဆက်အကြောင်းကြားပေးပါ။ သင့်ကျန်းမာရေးကို စောင့်ရှောက်ပေးရန် ကြိုဆိုလျက်ရှိပါသည်။"
+        }
+      ],
+      "glossary": [
+        { "word": "checkup", "partOfSpeech": "noun", "mm": "ကျန်းမာရေးစစ်ဆေးမှု", "phonetic": "/ˈtʃek.ʌp/" },
+        { "word": "fast", "partOfSpeech": "verb", "mm": "အစာဖြတ်ထားသည်", "phonetic": "/fæst/" },
+        { "word": "plain water", "partOfSpeech": "noun phrase", "mm": "ရိုးရိုးရေသန့်", "phonetic": "/pleɪn ˈwɔː.tər/" },
+        { "word": "register", "partOfSpeech": "verb", "mm": "စာရင်းသွင်းသည်", "phonetic": "/ˈredʒ.ɪ.stər/" },
+        { "word": "records", "partOfSpeech": "noun", "mm": "ဆေးမှတ်တမ်းများ", "phonetic": "/ˈrek.ərdz/" },
+        { "word": "reschedule", "partOfSpeech": "verb", "mm": "ရက်ချိန်းပြောင်းရွှေ့သည်", "phonetic": "/ˌriːˈskedʒ.uːl/" }
+      ]
+    },
+    {
+      "id": "a2-u4-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Before the Blood Test",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၁ — သွေးမစစ်ခင် ပြင်ဆင်မှု",
+      "promptEn": "What is Ma Hsu allowed and advised to drink before her 9:30 AM appointment?",
+      "promptMm": "မနက် ၉:၃၀ ရက်ချိန်းမတိုင်ခင် မဆု ဘာသောက်လို့ရပြီး ဘာသောက်သင့်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Sweet coffee", "textMm": "အချိုပါတဲ့ ကော်ဖီ" },
+        { "id": "b", "textEn": "Plain water", "textMm": "ရိုးရိုးရေသန့်" },
+        { "id": "c", "textEn": "Milk tea and breakfast", "textMm": "လက်ဖက်ရည်နဲ့ မနက်စာ" },
+        { "id": "d", "textEn": "Nothing at all, not even water", "textMm": "ရေတောင် မသောက်ရဘူး" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! The email says she shouldn't eat or drink sweet coffee, 'though you should still drink plain water.'",
+      "feedbackMm": "မှန်ပါတယ်! အစာနဲ့ ကော်ဖီချို မသောက်ရပေမယ့် ရိုးရိုးရေသန့် (plain water) ကိုတော့ သောက်သင့်တယ်လို့ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Old Paper Records",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၂ — စာရွက်မှတ်တမ်းဟောင်းများ",
+      "promptEn": "Based on the email, is this statement True or False?",
+      "promptMm": "အီးမေးလ်အရ အောက်ပါအချက် မှန်သလား၊ မှားသလား။",
+      "statementEn": "Ma Hsu does not have to bring her old paper medical records.",
+      "statementMm": "မဆုက သူ့ရဲ့ စာရွက်ဆေးမှတ်တမ်းဟောင်းတွေကို ယူလာဖို့ မလိုပါဘူး။",
+      "excerptEn": "You don't have to bring old paper records because our clinic already has your digital file.",
+      "correctAnswer": true,
+      "feedbackEn": "True! The clinic already has her digital file on record.",
+      "feedbackMm": "မှန်ပါတယ်! ဆေးခန်းမှာ ဒစ်ဂျစ်တယ်မှတ်တမ်း ရှိပြီးသားမို့ စာရွက်ဟောင်းတွေ ယူလာဖို့ မလိုပါဘူး။"
+    },
+    {
+      "id": "a2-u4-l4-s5",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 3: Key Details",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၃ — အဓိကအချက်အလက်များ",
+      "promptEn": "Complete the summary using details from the email.",
+      "promptMm": "အီးမေးလ်ထဲက အချက်အလက်တွေနဲ့ အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Ma Hsu has to fast for ",
+        " hours and arrive ",
+        " minutes early to register."
+      ],
+      "correctAnswers": ["8", "15"],
+      "wordBank": ["8", "12", "15", "24"],
+      "hintMm": "အစာဖြတ်ရမယ့် နာရီ (8) + ကြိုလာရမယ့် မိနစ် (15)",
+      "feedbackEn": "Spot on! Fast for 8 hours, arrive 15 minutes early (and call 24 hours ahead to reschedule).",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! ၈ နာရီ အစာဖြတ်ရမယ်၊ ၁၅ မိနစ် ကြိုလာရမယ် (ရက်ချိန်းပြောင်းချင်မှ ၂၄ နာရီကြိုဖုန်းဆက်ရမယ်)။"
+    },
+    {
+      "id": "a2-u4-l4-s6",
+      "type": "match_pairs",
+      "titleEn": "Reading Check 4: Glossary Match",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၄ — ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each clinic word from the email to its Myanmar meaning.",
+      "promptMm": "အီးမေးလ်ထဲက ဆေးခန်းဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "g1", "leftText": "fast", "rightText": "အစာဖြတ်ထားသည်" },
+        { "id": "g2", "leftText": "register", "rightText": "စာရင်းသွင်းသည်" },
+        { "id": "g3", "leftText": "reschedule", "rightText": "ရက်ချိန်းပြောင်းရွှေ့သည်" },
+        { "id": "g4", "leftText": "checkup", "rightText": "ကျန်းမာရေးစစ်ဆေးမှု" }
+      ],
+      "feedbackEn": "Excellent! These four words appear in almost every clinic or hospital notice.",
+      "feedbackMm": "အရမ်းတော်ပါတယ်! ဒီစကားလုံး ၄ လုံးက ဆေးခန်းနဲ့ ဆေးရုံသတိပေးစာတိုင်းလိုလိုမှာ ပါလေ့ရှိပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "You have to fast for 8 hours before a blood test.", "mm": "သွေးမစစ်ခင် ၈ နာရီ အစာဖြတ်ထားရပါမယ်။" },
+        { "en": "Arrive 15 minutes early to register.", "mm": "စာရင်းသွင်းဖို့ ၁၅ မိနစ် ကြိုလာပါ။" },
+        { "en": "You don't have to bring old paper records.", "mm": "စာရွက်မှတ်တမ်းဟောင်းတွေ ယူလာဖို့ မလိုပါဘူး။" },
+        { "en": "Call 24 hours in advance to reschedule.", "mm": "ရက်ချိန်းပြောင်းချင်ရင် ၂၄ နာရီကြိုဖုန်းဆက်ပါ။" }
+      ],
+      "closingNoteEn": "Next in Lesson 5: Write a clear health message and give practical advice in English!",
+      "closingNoteMm": "သင်ခန်းစာ ၅ မှာ နေမကောင်းကြောင်း မက်ဆေ့ချ်နဲ့ ကျန်းမာရေးအကြံပေးစာ ရေးနည်းကို လေ့ကျင့်ကြမယ်!"
+    }
+  ]
+}

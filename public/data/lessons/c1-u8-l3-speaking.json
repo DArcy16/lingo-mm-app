@@ -1,0 +1,209 @@
+{
+  "lessonId": "c1-u8-l3",
+  "unitId": "c1-u8",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Advising Executives on Rates & FX Volatility",
+  "titleMm": "အတိုးနှုန်းနှင့် ငွေလဲနှုန်းမတည်ငြိမ်မှုအပေါ် အမှုဆောင်များအား အကြံပေးပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u8-l4",
+  "slides": [
+    {
+      "id": "c1-u8-l3-s1",
+      "type": "intro",
+      "titleEn": "Communicating Macro Forecasts Calmly",
+      "titleMm": "မက်ခရိုစီးပွားရေး ခန့်မှန်းချက်များကို တည်ငြိမ်စွာ ပြောဆိုတင်ပြခြင်း",
+      "scenarioEn": "You are briefing corporate CFOs and export directors on how to navigate tight liquidity and currency depreciation.",
+      "scenarioMm": "သင်သည် ငွေကြေးလည်ပတ်မှုတင်းကျပ်ခြင်းနှင့် ငွေကြေးတန်ဖိုးကျဆင်းခြင်းကို မည်သို့ကျော်ဖြတ်ရမည်ကို ကုမ္ပဏီ CFO များနှင့် ပို့ကုန်ဒါရိုက်တာများအား ရှင်းလင်းတင်ပြနေပါသည်။",
+      "goalEn": "Deliver hedged, data-grounded advice without triggering panic or making reckless guarantees.",
+      "goalMm": "ထိတ်လန့်မှုမဖြစ်စေဘဲ မဆင်မခြင်အာမခံချက်များမပေးဘဲ အချက်အလက်အခြေခံသည့် ကန့်သတ်ခန့်မှန်းချက်များကို တည်ငြိမ်စွာ ပြောဆိုတင်ပြနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u8-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Executive Model: Hedged Macro Projection",
+      "titleMm": "စံပြအသုံးအနှုန်း - ကန့်သတ်ခန့်မှန်းချက် တင်ပြခြင်း",
+      "targetPhrase": "Barring a sudden commodity shock, the sooner fiscal discipline returns, the faster currency volatility will ease.",
+      "syllables": "BAR-ring a SUD-den com-MOD-i-ty shock, the SOO-ner FIS-cal DIS-ci-pline re-TURNS, the FAS-ter CUR-ren-cy vo-la-TIL-i-ty will ease.",
+      "mmPhonetic": "ဘားရင်း အ ဆတ်ဒန် ကော်မော်ဒီတီ ရှော့ခ်၊ သီ ဆူးနား ဖစ်စကယ်လ် ဒစ်စီပလင်း ရီတန်းစ်၊ သီ ဖတ်စတာ ကာရန်စီ ဗိုလာတီလီတီ ဝီလ် အီးစ်။",
+      "meaningMm": "ရုတ်တရက် ကုန်စည်ဈေးနှုန်း ရိုက်ခတ်မှုမဖြစ်ပေါ်ခဲ့လျှင် ဘဏ္ဍာရေးစည်းကမ်း ပိုမြန်မြန်ပြန်လည်ထိန်းသိမ်းနိုင်လေလေ ငွေလဲနှုန်းမတည်ငြိမ်မှု ပိုမြန်မြန်လျော့ကျလေလေ ဖြစ်မည်။",
+      "usageTipMm": "'Barring a sudden commodity shock,' ကို အေးဆေးတည်ငြိမ်စွာ အစပျိုးပြီး 'sooner' နှင့် 'faster' ကို အသံဖိ၍ အချိုးကျဆက်စပ်မှုကို ပေါ်လွင်စေပါ။"
+    },
+    {
+      "id": "c1-u8-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Negative Inversion Emphasis",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၁ - ပြောင်းပြန်ဝါကျဖြင့် အလေးပေးပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.05x, stressing 'Seldom' and the 2nd syllable of 'au-STER-i-ty'.",
+      "promptMm": "'Seldom' နှင့် 'au-STER-i-ty' ၏ ဒုတိယအသံကို ဖိပြီး 1.05x အမြန်နှုန်းဖြင့် လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "Seldom does blunt austerity curb inflation without slowing domestic credit and raising stagflation risks.",
+      "mmPhonetic": "ဆယ်လ်ဒမ် ဒတ်စ် ဘလန့် အော်စတဲရီတီ ကာ့ဘ် အင်ဖလေးရှင်း ဝစ်သောက် စလိုးဝင်း ဒိုမက်စတစ် ခရက်ဒစ် အန် ရိုက်ဇင်း စတက်ဖလေးရှင်း ရစ်စ်ခ်စ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u8-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Explaining Liquidity Pressure",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၂ - ငွေဖြစ်လွယ်မှု ဖိအားကို ရှင်းပြခြင်း",
+      "promptEn": "Shadow clearly, stressing 'li-QUID-i-ty' and 'de-PRE-ci-ate'.",
+      "promptMm": "'li-QUID-i-ty' နှင့် 'de-PRE-ci-ate' တို့၏ ဒုတိယအသံကို ဖိပြီး ရှင်းလင်းစွာ လိုက်ဆိုပါ။",
+      "targetText": "The tighter global liquidity becomes, the more sharply unhedged regional currencies tend to depreciate.",
+      "mmPhonetic": "သီ တိုက်တာ ဂလိုဘယ်လ် လီကွစ်ဒီတီ ဘီကမ်းစ်၊ သီ မော ရှပ်ပလီ အန်ဟက်ဂျ် ရီဂျင်နယ်လ် ကာရန်စီစ် တန့် တူ ဒီပရီးရှီအိတ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u8-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Reassuring an SME Association Chair",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ - SME အသင်းဥက္ကဋ္ဌကို ရှင်းပြအားပေးခြင်း",
+      "partnerName": "Daw Hlaing Hlaing",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "If the central bank hikes rates again this quarter, won't tight liquidity push our small businesses straight into a recession?",
+      "partnerLineMm": "ဒီသုံးလပတ်မှာ ဗဟိုဘဏ်က အတိုးနှုန်းထပ်တိုးလိုက်ရင် ငွေကြေးလည်ပတ်မှုတင်းကျပ်ပြီး ကျွန်မတို့ အသေးစားလုပ်ငန်းတွေ စီးပွားရေးကျဆင်းမှုထဲ တန်းဝင်သွားမှာ မဟုတ်ဘူးလား။",
+      "userPromptEn": "Acknowledge liquidity strain using 'the tighter…, the harder…', then offer a hedged outlook with 'barring' that inflation should ease and rates pause by Q4.",
+      "userPromptMm": "'the tighter..., the harder...' ဖြင့် ငွေဖြစ်လွယ်မှု ('liquidity') ဖိအားကို အသိအမှတ်ပြုပြီး၊ ပြင်ပရိုက်ခတ်မှုမရှိလျှင် ('barring') Q4 တွင် ငွေကြေးဖောင်းပွမှု လျော့ကျနိုင်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "liquidity",
+        "tighter",
+        "barring",
+        "inflation",
+        "pause"
+      ]
+    },
+    {
+      "id": "c1-u8-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Advising an Export Director on FX Risk",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ - ပို့ကုန်ဒါရိုက်တာကို ငွေလဲနှုန်းအန္တရာယ် အကြံပေးခြင်း",
+      "partnerName": "U Min Oo",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "We import raw packaging in dollars while earning half our revenue locally. What should we do if the currency keeps depreciating?",
+      "partnerLineMm": "ကျွန်တော်တို့က ထုပ်ပိုးကုန်ကြမ်းတွေကို ဒေါ်လာနဲ့တင်သွင်းပြီး ဝင်ငွေတစ်ဝက်ကို ပြည်တွင်းငွေနဲ့ရနေတာပါ။ ငွေကြေးတန်ဖိုး ဆက်ကျနေရင် ဘာလုပ်သင့်သလဲ။",
+      "userPromptEn": "Use 'Rarely' with inversion to note that unhedged importers survive FX swings unscathed, and advise building fiscal buffers and locking in currency hedges.",
+      "userPromptMm": "'Rarely' ပြောင်းပြန်ဝါကျသုံး၍ အကာအကွယ်မယူထားသူများ ငွေလဲနှုန်းအတက်အကျဒဏ်မှ မလွတ်နိုင်ကြောင်းပြောပြီး ဘဏ္ဍာရေးအရန်ငွေ ('fiscal') နှင့် ငွေလဲနှုန်းအကာအကွယ် ('hedge') ယူရန် အကြံပြုပါ။",
+      "expectedKeywords": [
+        "rarely",
+        "depreciate",
+        "fiscal",
+        "hedge",
+        "buffer"
+      ]
+    },
+    {
+      "id": "c1-u8-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Calibrated Forecast Language",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၁ - ချိန်ဆတိကျသော ခန့်မှန်းချက်အသုံးအနှုန်း",
+      "promptEn": "Which sentence sounds most credible from a C1 chief economist speaking to institutional investors?",
+      "promptMm": "ရင်းနှီးမြှုပ်နှံသူများအား ပြောကြားသည့် C1 စီးပွားရေးပညာရှင်ချုပ်တစ်ဦးအတွက် အယုံကြည်ရဆုံးနှင့် အသင့်တော်ဆုံး ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I guarantee one hundred percent that inflation will vanish next month.",
+          "textMm": "နောက်လမှာ ငွေကြေးဖောင်းပွမှု လုံးဝပျောက်သွားမယ်လို့ ၁၀၀% အာမခံတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Barring an unexpected energy shock, core inflation should moderate gradually by the fourth quarter.",
+          "textMm": "မမျှော်လင့်ထားသော စွမ်းအင်ဈေးရိုက်ခတ်မှု မဖြစ်ပေါ်ခဲ့လျှင် စတုတ္ထသုံးလပတ်တွင် အခြေခံငွေကြေးဖောင်းပွမှု တဖြည်းဖြည်း လျော့ကျလာသင့်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Nobody understands economics anyway, so just guess the exchange rate.",
+          "textMm": "စီးပွားရေးကို ဘယ်သူမှ နားမလည်ပါဘူး၊ ငွေလဲနှုန်းကို မှန်းသာထည့်လိုက်ပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Central banks always cut rates every December without exception.",
+          "textMm": "ဗဟိုဘဏ်တွေက ခြွင်းချက်မရှိ ဒီဇင်ဘာတိုင်း အတိုးနှုန်းလျှော့ချလေ့ရှိတယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Professional economists hedge forecasts with 'Barring…' and calibrated modals like 'should moderate gradually'.",
+      "feedbackMm": "အလွန်မှန်ကန်ပါသည်။ ကျွမ်းကျင်သော စီးပွားရေးပညာရှင်များသည် 'Barring...' နှင့် 'should moderate gradually' ကဲ့သို့ ချိန်ဆထားသော အသုံးအနှုန်းများဖြင့် ခန့်မှန်းပြောဆိုလေ့ရှိသည်။"
+    },
+    {
+      "id": "c1-u8-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Macro Expressions",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၂ - မက်ခရိုစီးပွားရေး အသုံးအနှုန်းများ တွဲပါ",
+      "promptEn": "Match each C1 financial expression with its accurate Myanmar meaning.",
+      "promptMm": "C1 ဘဏ္ဍာရေးအသုံးအနှုန်းတစ်ခုချင်းစီကို မှန်ကန်သော မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "fiscal discipline",
+          "rightMm": "စည်းကမ်းရှိသော ဘဏ္ဍာရေးစီမံခန့်ခွဲမှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "blunt austerity",
+          "rightMm": "တင်းကျပ်လွန်းသော အသုံးစရိတ်ချွေတာမှု"
+        },
+        {
+          "id": "p3",
+          "leftEn": "tighter global liquidity",
+          "rightMm": "ကမ္ဘာ့ငွေကြေးလည်ပတ်စီးဆင်းမှု တင်းကျပ်လာခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "lock in currency hedges",
+          "rightMm": "ငွေလဲနှုန်းအကာအကွယ်များ ကြိုတင်ချိတ်ဆက်ထားသည်"
+        }
+      ],
+      "feedbackEn": "All four financial collocations matched accurately!",
+      "feedbackMm": "ဘဏ္ဍာရေးတွဲဖက်အသုံးအနှုန်း ၄ တွဲလုံး မှန်ကန်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u8-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Build an Inverted Market Caution",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၃ - ပြောင်းပြန်ဝါကျ ဈေးကွက်သတိပေးချက် တည်ဆောက်ပါ",
+      "promptEn": "Arrange the segments into a sharp C1 macroeconomic statement.",
+      "promptMm": "စကားစုများကို တိကျသော C1 မက်ခရိုစီးပွားရေး ဝါကျတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "အစိုးရဘဏ္ဍာရေးစည်းကမ်းမရှိဘဲ ငွေကြေးဖောင်းပွမှု လျင်မြန်စွာ ကျဆင်းလေ့ ရှားပါးပါသည်။",
+      "scrambledWords": [
+        "inflation cool rapidly",
+        "Rarely",
+        "without fiscal discipline.",
+        "does"
+      ],
+      "correctOrder": [
+        "Rarely",
+        "does",
+        "inflation cool rapidly",
+        "without fiscal discipline."
+      ],
+      "feedbackEn": "Crisp negative inversion! 'Rarely does inflation cool…' commands immediate attention in a briefing.",
+      "feedbackMm": "ပြောင်းပြန်ဝါကျ အလွန်ကျစ်လျစ်ပါသည်။ 'Rarely does inflation cool…' သည် ရှင်းလင်းတင်ပြပွဲများတွင် နားထောင်သူ၏ အာရုံကို ချက်ချင်းဖမ်းစားနိုင်သည်။"
+    },
+    {
+      "id": "c1-u8-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Complete",
+      "titleMm": "စကားပြောသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Barring a sudden commodity shock…",
+          "mm": "ရုတ်တရက် ကုန်စည်ဈေးရိုက်ခတ်မှု မဖြစ်ခဲ့လျှင်..."
+        },
+        {
+          "en": "The sooner fiscal discipline returns, the faster volatility eases.",
+          "mm": "ဘဏ္ဍာရေးစည်းကမ်း ပိုမြန်မြန်ပြန်ရလေလေ မတည်ငြိမ်မှု ပိုမြန်မြန်လျော့ကျလေလေ ဖြစ်သည်။"
+        },
+        {
+          "en": "Seldom does blunt austerity curb inflation without slowing credit.",
+          "mm": "တင်းကျပ်လွန်းသော ချွေတာမှုသည် ချေးငွေမနှေးစေဘဲ ငွေဖောင်းပွမှုကို ထိန်းနိုင်ခဲသည်။"
+        },
+        {
+          "en": "Rarely does inflation cool without fiscal discipline.",
+          "mm": "ဘဏ္ဍာရေးစည်းကမ်းမရှိဘဲ ငွေဖောင်းပွမှု ကျဆင်းခဲသည်။"
+        }
+      ],
+      "closingNoteEn": "Next, read an in-depth financial analysis on hawkish policy, yield curves, quantitative tightening, and capital flight.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် တင်းကျပ်သော ငွေကြေးမူဝါဒ (hawkish)၊ အတိုးနှုန်းမျဉ်းကွေး (yield curve)၊ ငွေကြေးလျှော့ချမှုနှင့် အရင်းအနှီးပြည်ပထွက်ခွာမှု (capital flight) တို့အကြောင်း ဆောင်းပါးကို ဖတ်ရှုကြပါမည်။"
+    }
+  ]
+}

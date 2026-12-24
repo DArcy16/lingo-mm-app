@@ -1,0 +1,232 @@
+{
+  "lessonId": "a1-u3-l6",
+  "unitId": "a1-u3",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Daily Routines & Time: Unit Boss Quiz",
+  "titleMm": "နေ့စဉ်လုပ်ငန်းစဉ်နှင့် အချိန် — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u4-l1",
+  "slides": [
+    {
+      "id": "a1-u3-l6-s1",
+      "type": "mcq",
+      "promptEn": "Choose the right preposition: 'I go to work ___ 8 o'clock.'",
+      "promptMm": "မှန်ကန်တဲ့ ဝိဘတ်ကို ရွေးပါ — 'I go to work ___ 8 o'clock.'",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "in",
+          "textMm": "in"
+        },
+        {
+          "id": "b",
+          "textEn": "at",
+          "textMm": "at"
+        },
+        {
+          "id": "c",
+          "textEn": "to",
+          "textMm": "to"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Use 'at' for exact clock times.",
+      "feedbackMm": "မှန်ပါတယ်။ နာရီအချိန်တိတိကျကျရှေ့မှာ 'at' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l6-s2",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence with the correct verb form for 'She'.",
+      "promptMm": "'She' အတွက် မှန်ကန်သော ကြိယာပုံစံကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "She ",
+        " up at 6:30 every weekday."
+      ],
+      "correctAnswers": [
+        "wakes"
+      ],
+      "wordBank": [
+        "wakes",
+        "wake",
+        "waking"
+      ],
+      "hintMm": "She နဲ့ဆို ကြိယာနောက် '-s' ထည့်ရပါတယ်။",
+      "feedbackEn": "Spot on! 'She wakes up at 6:30.'",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'She wakes up' လို့ '-s' ထည့်ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l6-s3",
+      "type": "mcq",
+      "promptEn": "Listen to the audio. What time does Emma go to bed?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး အမ်မာ ဘယ်နှနာရီ အိပ်ရာဝင်လဲ ရွေးပါ။",
+      "audioText": "I read a book at 9:30 and go to bed at 10:30.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "At 9:30",
+          "textMm": "၉ နာရီခွဲ"
+        },
+        {
+          "id": "b",
+          "textEn": "At 10:00",
+          "textMm": "၁၀ နာရီ"
+        },
+        {
+          "id": "c",
+          "textEn": "At 10:30",
+          "textMm": "၁၀ နာရီခွဲ"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Great listening! She reads at 9:30 and goes to bed at 10:30.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ ၉ နာရီခွဲမှာ စာဖတ်ပြီး ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l6-s4",
+      "type": "word_order",
+      "promptEn": "Arrange the words into a natural English sentence.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ မှန်ကန်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်တော် ၇ နာရီမှာ မနက်စာစားတယ်။",
+      "scrambledWords": [
+        "7:00.",
+        "at",
+        "breakfast",
+        "eat",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "eat",
+        "breakfast",
+        "at",
+        "7:00."
+      ],
+      "feedbackEn": "Perfect SVO + Time order!",
+      "feedbackMm": "SVO + Time အစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l6-s5",
+      "type": "match_pairs",
+      "promptEn": "Match each routine phrase with its Myanmar meaning.",
+      "promptMm": "နေ့စဉ်လုပ်ငန်းစဉ် စကားစုများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "brush my teeth",
+          "rightText": "သွားတိုက်သည်",
+          "audioText": "brush my teeth"
+        },
+        {
+          "id": "b2",
+          "leftText": "go to work",
+          "rightText": "အလုပ်သွားသည်",
+          "audioText": "go to work"
+        },
+        {
+          "id": "b3",
+          "leftText": "take a rest",
+          "rightText": "ခဏနားသည်",
+          "audioText": "take a rest"
+        },
+        {
+          "id": "b4",
+          "leftText": "weekday",
+          "rightText": "ရုံးဖွင့်ရက်",
+          "audioText": "weekday"
+        }
+      ],
+      "feedbackEn": "All four pairs matched accurately!",
+      "feedbackMm": "လေးတွဲလုံး တိတိကျကျ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l6-s6",
+      "type": "true_false",
+      "promptEn": "Read the excerpt and decide: True or False?",
+      "promptMm": "စာကြောင်းလေးကို ဖတ်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "excerptEn": "Work finishes at 5:30 in the evening. Then Ko Tun eats dinner at 7:00.",
+      "statementEn": "Ko Tun eats dinner before he finishes work.",
+      "statementMm": "ကိုထွန်းက ရုံးမဆင်းခင် ညစာစားတယ်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He finishes work at 5:30 first, and then eats dinner at 7:00.",
+      "feedbackMm": "မှားပါတယ်။ ၅ နာရီခွဲရုံးဆင်းပြီးမှ ည ၇ နာရီမှာ ညစာစားတာပါ။"
+    },
+    {
+      "id": "a1-u3-l6-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Choose the right preposition for a part of the day.",
+      "promptMm": "နေ့တာအပိုင်းအခြားအတွက် မှန်ကန်သော ဝိဘတ်ကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "",
+        " the morning, I drink a warm cup of tea."
+      ],
+      "correctAnswers": [
+        "In"
+      ],
+      "wordBank": [
+        "In",
+        "At",
+        "On"
+      ],
+      "hintMm": "'the morning' ရှေ့မှာ 'In' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Correct! 'In the morning', 'in the afternoon', and 'in the evening'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'In the morning' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l6-s8",
+      "type": "word_order",
+      "promptEn": "Build this question to ask when someone goes to bed.",
+      "promptMm": "ဘယ်နှနာရီ အိပ်ရာဝင်လဲလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မင်း ဘယ်နှနာရီ အိပ်ရာဝင်လဲ။",
+      "scrambledWords": [
+        "bed?",
+        "to",
+        "go",
+        "you",
+        "do",
+        "time",
+        "What"
+      ],
+      "correctOrder": [
+        "What",
+        "time",
+        "do",
+        "you",
+        "go",
+        "to",
+        "bed?"
+      ],
+      "feedbackEn": "Awesome! 'What time do you go to bed?' is completely natural.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l6-s9",
+      "type": "short_answer",
+      "promptEn": "Final Boss Challenge: Write 2 sentences describing what time you wake up and what you do in the evening.",
+      "promptMm": "နောက်ဆုံးစိန်ခေါ်မှု — မနက်ဘယ်နှနာရီထလဲနဲ့ ညနေပိုင်း ဘာလုပ်လဲဆိုတာ ဝါကျ ၂ ကြောင်း ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Example: I wake up at 6:30 every morning. In the evening, I study English and go to bed at 10:30.",
+      "requiredKeywords": [
+        "wake up",
+        "at"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'at' before clock times",
+          "mm": "နာရီအချိန်ရှေ့မှာ 'at' ကို မှန်ကန်စွာ သုံးထားတယ်"
+        },
+        {
+          "en": "Included both a morning time and an evening activity",
+          "mm": "မနက်အိပ်ရာထချိန်နဲ့ ညနေပိုင်းလုပ်ငန်းစဉ် နှစ်ခုလုံး ထည့်ရေးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "I wake up at 6:30 and eat breakfast at 7:00. In the evening, I take a rest and go to bed at 10:30.",
+      "modelAnswerMm": "ကျွန်တော် ၆ နာရီခွဲအိပ်ရာထပြီး ၇ နာရီမှာ မနက်စာစားတယ်။ ညနေပိုင်းမှာ ခဏနားပြီး ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တယ်။",
+      "feedbackEn": "Unit 3 Boss Quiz complete! You're ready for Unit 4: Food & Tea Shop English.",
+      "feedbackMm": "အခန်း (၃) Boss Quiz ပြီးဆုံးပါပြီ! အခန်း (၄) ကို ဆက်လေ့လာဖို့ အဆင်သင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

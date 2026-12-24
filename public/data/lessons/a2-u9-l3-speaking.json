@@ -1,0 +1,153 @@
+{
+  "lessonId": "a2-u9-l3",
+  "unitId": "a2-u9",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Describing People & Places: Speaking & Shadowing",
+  "titleMm": "လူနှင့် နေရာများ ဖော်ပြပြောဆိုခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u9-l4",
+  "slides": [
+    {
+      "id": "a2-u9-l3-s1",
+      "type": "intro",
+      "titleEn": "Describe People & Spots Smoothly",
+      "titleMm": "လူနှင့် နေရာများကို ချောချောမွေ့မွေ့ ဖော်ပြပြောဆိုခြင်း",
+      "scenarioEn": "When you recommend a favorite cafe or explain a Myanmar dish to a foreign visitor, keeping 'who / that / where' light and stressing the key nouns makes your speech effortless.",
+      "scenarioMm": "နိုင်ငံခြားဧည့်သည်ကို ကော်ဖီဆိုင်ကောင်းညွှန်းတဲ့အခါဖြစ်ဖြစ်၊ မြန်မာအစားအစာတစ်ခု ရှင်းပြတဲ့အခါဖြစ်ဖြစ် 'who / that / where' ကို ခပ်ဖွဖွထွက်ပြီး အဓိကစကားလုံးတွေကို ဖိပြောရင် ပိုသွက်လက်ပါတယ်။",
+      "goalEn": "Practice relative-clause rhythm, shadow two local recommendations, and complete two roleplays.",
+      "goalMm": "Relative clause ရဲ့ အသံစည်းချက်ကို လေ့ကျင့်ပြီး အသံတု ၂ ခုနဲ့ roleplay ၂ ခုကို လက်တွေ့ပြောကြည့်ပါမယ်။"
+    },
+    {
+      "id": "a2-u9-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံအဖိအဖော့ ပုံစံ",
+      "targetPhrase": "That's the cafe where we usually meet.",
+      "syllables": [
+        { "text": "That's", "stressed": false },
+        { "text": "the", "stressed": false },
+        { "text": "ca-", "stressed": false },
+        { "text": "FE", "stressed": true },
+        { "text": "where", "stressed": false },
+        { "text": "we", "stressed": false },
+        { "text": "U-", "stressed": true },
+        { "text": "su-al-ly", "stressed": false },
+        { "text": "MEET.", "stressed": true }
+      ],
+      "mmPhonetic": "သတ်စ် သ က-ဖေး ဝဲ ဝီ ယူ-ရှူး-အ-လီ မိတ့်",
+      "meaningMm": "အဲဒါက ငါတို့ပုံမှန်ဆုံလေ့ရှိတဲ့ ကော်ဖီဆိုင်ပါ။",
+      "usageTipMm": "'where we' ကို ခပ်မြန်မြန်လေး ဆက်ထွက်ပြီး ca-FE, U-sually, MEET ကို ဖိပြောပေးပါ။"
+    },
+    {
+      "id": "a2-u9-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Describing a Myanmar Dish",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — မြန်မာအစားအစာ ရှင်းပြခြင်း",
+      "promptEn": "Listen to how 'that' links the dish to its description, then repeat.",
+      "promptMm": "'that' နဲ့ အစားအစာဖော်ပြချက် ချိတ်ပြောတာကို နားထောင်ပြီး လိုက်ပြောပါ။",
+      "targetText": "Laphet Thoke is a famous tea leaf salad that people love to share.",
+      "mmPhonetic": "လက်ဖက်သုပ် အစ်ဇ် အ ဖေး-မတ်စ် တီး လိဖ် ဆယ်-လက်ဒ် သတ် ပီး-ပယ်လ် လပ်ဗ် တူ ရှဲ",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u9-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Introducing a Helpful Colleague",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — လုပ်ဖော်ကိုင်ဖက် မိတ်ဆက်ပေးခြင်း",
+      "promptEn": "Practice stressing 'COL-league' cleanly (not 'college').",
+      "promptMm": "'colleague' (ကော-လိဂ်) အသံထွက်မှန်အောင် ဂရုစိုက်ပြီး လိုက်ပြောပါ။",
+      "targetText": "Ko Min is the colleague who helped me set up my laptop yesterday.",
+      "mmPhonetic": "ကိုမင်း အစ်ဇ် သ ကော-လိဂ် ဟူး ဟဲလ်ပ်တ် မီ ဆက်တ်-အပ် မိုင် လက်ပ်-တော့ပ် ယက်စ်-တာ-ဒေး",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u9-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Helping a New Teammate",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — အဖွဲ့ဝင်အသစ်ကို ကူညီခြင်း",
+      "partnerName": "Alex",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Hey! Can you recommend a good place near our office where I can get quick lunch?",
+      "partnerLineMm": "ဟေး! ရုံးနားမှာ နေ့လယ်စာမြန်မြန်စားလို့ရမယ့် ဆိုင်ကောင်းတစ်ဆိုင် ညွှန်းပေးနိုင်မလား။",
+      "userPromptEn": "Sure! There is a cozy noodle shop on the corner where we usually eat.",
+      "userPromptMm": "ရတာပေါ့! လမ်းထောင့်မှာ ကျွန်မတို့ပုံမှန်စားတဲ့ သက်သောင့်သက်သာ ခေါက်ဆွဲဆိုင်လေးရှိတယ်။",
+      "expectedKeywords": ["cozy", "where", "eat"]
+    },
+    {
+      "id": "a2-u9-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Recommending a Landmark",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — အထင်ကရနေရာ ညွှန်းပေးခြင်း",
+      "partnerName": "Sarah",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "I only have one evening in Mandalay. What is one landmark I shouldn't miss?",
+      "partnerLineMm": "ကျွန်မ မန္တလေးမှာ တစ်ညနေပဲ အချိန်ရတာ။ မလွတ်သင့်တဲ့ အထင်ကရနေရာတစ်ခု ညွှန်းပေးပါဦး။",
+      "userPromptEn": "I recommend Mandalay Hill, which is the best spot where you can watch the sunset.",
+      "userPromptMm": "မန္တလေးတောင်ကို ညွှန်းချင်ပါတယ်၊ နေဝင်ချိန်ကြည့်ဖို့ အကောင်းဆုံးနေရာပါပဲ။",
+      "expectedKeywords": ["recommend", "Mandalay Hill", "sunset"]
+    },
+    {
+      "id": "a2-u9-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Explaining a Local Dish",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၁ — အစားအစာတစ်ခု ရှင်းပြခြင်း",
+      "promptEn": "Choose the clearest way to explain Shan noodles to a visitor.",
+      "promptMm": "ဧည့်သည်တစ်ယောက်ကို ရှမ်းခေါက်ဆွဲအကြောင်း ရှင်းပြဖို့ အမှန်ဆုံးဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "It's a delicious noodle dish that comes with tomato sauce and peanuts.", "textMm": "ခရမ်းချဉ်သီးအနှစ်နဲ့ မြေပဲပါတဲ့ အရသာရှိတဲ့ ခေါက်ဆွဲတစ်မျိုးပါ။" },
+        { "id": "b", "textEn": "It's a delicious noodle dish who comes with peanuts.", "textMm": "အစားအစာအတွက် who မသုံးရ" },
+        { "id": "c", "textEn": "It's a delicious noodle dish where comes with peanuts.", "textMm": "where မသုံးရ" },
+        { "id": "d", "textEn": "It's a delicious noodle dish that it comes with peanuts.", "textMm": "'it' နှစ်ထပ်ပါနေလို့ မှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Use 'that' (or 'which') for food and things, with no extra 'it'.",
+      "feedbackMm": "မှန်ပါတယ်! အစားအစာအတွက် 'that' (သို့) 'which' ကိုသုံးပြီး 'it' ထပ်မထည့်ရပါဘူး။"
+    },
+    {
+      "id": "a2-u9-l3-s8",
+      "type": "word_order",
+      "titleEn": "Speaking Check 2: Asking for a Recommendation",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၂ — နေရာကောင်း မေးမြန်းခြင်း",
+      "promptEn": "Put the words in order to ask for a quiet study cafe.",
+      "promptMm": "စာလေ့လာလို့ရမယ့် ကော်ဖီဆိုင်တစ်ဆိုင် ညွှန်းပေးနိုင်မလားလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "ငါစာလေ့လာလို့ရမယ့် ကော်ဖီဆိုင်တစ်ဆိုင် ညွှန်းပေးနိုင်မလား။",
+      "scrambledWords": ["where", "Can", "cafe", "a", "study?", "recommend", "you", "I", "can"],
+      "correctOrder": ["Can", "you", "recommend", "a", "cafe", "where", "I", "can", "study?"],
+      "feedbackEn": "Natural and polite: Can you recommend a cafe where I can study?",
+      "feedbackMm": "သဘာဝကျပြီး ယဉ်ကျေးပါတယ်! Can you recommend a cafe where I can study?"
+    },
+    {
+      "id": "a2-u9-l3-s9",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 3: Match Noun to Relative Clause",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၃ — နာမ်နှင့် Relative Clause တွဲပါ",
+      "promptEn": "Match each person, thing, or place with its matching description.",
+      "promptMm": "လူ၊ အရာဝတ္ထုနဲ့ နေရာတစ်ခုချင်းစီကို ကိုက်ညီတဲ့ဖော်ပြချက်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "A generous colleague", "rightText": "who always shares homemade snacks" },
+        { "id": "p2", "leftText": "A famous landmark", "rightText": "that every visitor loves to photograph" },
+        { "id": "p3", "leftText": "A quiet neighborhood", "rightText": "where families walk in the evening" },
+        { "id": "p4", "leftText": "A free study app", "rightText": "which works offline on my phone" }
+      ],
+      "feedbackEn": "4/4! You can now connect people, things, and places effortlessly.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! လူ၊ အရာဝတ္ထုနဲ့ နေရာတွေကို ချောချောမွေ့မွေ့ ချိတ်ဆက်ဖော်ပြတတ်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u9-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "That's the ca-FE where we U-su-al-ly MEET.", "mm": "အဓိကနာမ်နဲ့ ကြိယာကို ဖိပြောပါ။" },
+        { "en": "Can you recommend a cafe where I can study?", "mm": "စာလေ့လာလို့ရမယ့် ကော်ဖီဆိုင် ညွှန်းပေးနိုင်မလား။" },
+        { "en": "He is the colleague who helped me.", "mm": "သူက ကျွန်တော့်ကိုကူညီပေးတဲ့ လုပ်ဖော်ကိုင်ဖက်ပါ။" },
+        { "en": "It's a dish that people love to share.", "mm": "လူတွေဝေမျှစားရတာကြိုက်တဲ့ ဟင်းပွဲတစ်မျိုးပါ။" }
+      ],
+      "closingNoteEn": "Great speaking! Next in Lesson 4, read a neighborhood blog post describing three favorite spots in Mandalay.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! သင်ခန်းစာ ၄ မှာ မန္တလေးက နှစ်သက်စရာနေရာ ၃ ခုအကြောင်း ရေးထားတဲ့ ဘလော့ဂ်ပို့စ်ကို ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

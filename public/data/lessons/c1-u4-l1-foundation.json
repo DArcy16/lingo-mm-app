@@ -1,0 +1,227 @@
+{
+  "lessonId": "c1-u4-l1",
+  "unitId": "c1-u4",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Cognitive Biases, Incentives & 'So / Such' Inversion",
+  "titleMm": "တွေးခေါ်မှုဘက်လိုက်ချက်များ၊ လှုံ့ဆော်မှုနှင့် 'So / Such' ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u4-l2",
+  "slides": [
+    {
+      "id": "c1-u4-l1-s1",
+      "type": "intro",
+      "titleEn": "C1 Unit 4: Behavioral Economics & Decision-Making",
+      "titleMm": "C1 ယူနစ် ၄ - အပြုအမူဆိုင်ရာ စီးပွားရေးပညာနှင့် ဆုံးဖြတ်ချက်ချမှတ်ခြင်း",
+      "scenarioEn": "Why do smart leaders cling to failing projects, or why do too many choices lower sales? Master C1 behavioral-economics lexis and 'So… / Such…' inversion to analyze human decision-making with analytical flair.",
+      "scenarioMm": "ထက်မြက်သောခေါင်းဆောင်များပင် မအောင်မြင်သောစီမံကိန်းကို ဘာကြောင့်ဆက်ဖက်တွယ်ထားကြသလဲ၊ ရွေးချယ်စရာများလွန်းခြင်းက အရောင်းကို ဘာကြောင့်ကျစေသလဲ။ C1 အပြုအမူဆိုင်ရာစီးပွားရေးဝေါဟာရနှင့် 'So… / Such…' ရှေ့နောက်ပြောင်းသဒ္ဒါကို ကျွမ်းကျင်စေမည်။",
+      "goalEn": "Learn 6 behavioral-economics terms and use 'So + adj + be + S + that…' and 'Such is + N + that…' fluently.",
+      "goalMm": "အပြုအမူဆိုင်ရာစီးပွားရေး ဝေါဟာရ ၆ လုံးနှင့် 'So + adj + be + S + that…' ၊ 'Such is + N + that…' သဒ္ဒါပုံစံများကို တိကျစွာအသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "cognitive",
+        "heuristic",
+        "aversion",
+        "incentive",
+        "counterintuitive",
+        "pervasive"
+      ]
+    },
+    {
+      "id": "c1-u4-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Behavioral Economics Vocabulary",
+      "titleMm": "အပြုအမူဆိုင်ရာ စီးပွားရေး အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "cognitive",
+          "ipa": "/ˈkɒɡ.nə.tɪv/",
+          "mm": "သိမြင်နားလည်မှုနှင့် ဦးနှောက်တွေးခေါ်မှုဆိုင်ရာ",
+          "exampleEn": "Recognizing cognitive biases helps teams make calmer strategic choices under pressure.",
+          "exampleMm": "တွေးခေါ်မှုဘက်လိုက်ချက်များကို သိမြင်နားလည်ခြင်းက ဖိအားအောက်တွင် ပိုမိုတည်ငြိမ်သော မဟာဗျူဟာဆုံးဖြတ်ချက်များ ချမှတ်နိုင်စေသည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "heuristic",
+          "ipa": "/hjʊəˈrɪs.tɪk/",
+          "mm": "အမြန်ဆုံးဖြတ်ရန် ဦးနှောက်သုံးသော ဖြတ်လမ်းနည်း",
+          "exampleEn": "Under time pressure, shoppers rely on price as a quick mental heuristic for quality.",
+          "exampleMm": "အချိန်ကျပ်နေချိန်တွင် ဝယ်သူများသည် အရည်အသွေးကိုအကဲဖြတ်ရန် ဈေးနှုန်းကို အမြန်ဖြတ်လမ်းနည်းအဖြစ် အားကိုးတတ်ကြသည်။",
+          "partOfSpeech": "noun / adjective"
+        },
+        {
+          "en": "aversion",
+          "ipa": "/əˈvɜː.ʃən/",
+          "mm": "မနှစ်သက်မှု / ရှောင်ကြဉ်လိုစိတ်",
+          "exampleEn": "Because of loss aversion, people feel the pain of losing 10,000 kyats more strongly than the joy of gaining it.",
+          "exampleMm": "ဆုံးရှုံးမှုကို ရှောင်ကြဉ်လိုစိတ်ကြောင့် လူများသည် ကျပ်တစ်သောင်းရခြင်း၏ ပျော်ရွှင်မှုထက် ကျပ်တစ်သောင်းဆုံးရှုံးရခြင်း၏ နာကျင်မှုကို ပိုမိုပြင်းထန်စွာ ခံစားရသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "incentive",
+          "ipa": "/ɪnˈsen.tɪv/",
+          "mm": "လှုံ့ဆော်အားပေးသည့် အကျိုးခံစားခွင့်",
+          "exampleEn": "Poorly designed sales incentives can accidentally reward short-term volume over retention.",
+          "exampleMm": "ဒီဇိုင်းမကောင်းသော အရောင်းလှုံ့ဆော်မှုအကျိုးခံစားခွင့်များက ရေရှည်ဖောက်သည်ထိန်းသိမ်းမှုထက် ရေတိုအရောင်းပမာဏကိုသာ မတော်တဆအားပေးမိစေတတ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "counterintuitive",
+          "ipa": "/ˌkaʊn.tər.ɪnˈtjuː.ɪ.tɪv/",
+          "mm": "သာမန်အတွေးနှင့် ဆန့်ကျင်ဘက်ဖြစ်နေသော",
+          "exampleEn": "Reducing the menu from twelve plans to three had the counterintuitive effect of lifting sales.",
+          "exampleMm": "ရွေးချယ်စရာ ၁၂ မျိုးမှ ၃ မျိုးသို့ လျှော့ချလိုက်ခြင်းက သာမန်အတွေးနှင့်ဆန့်ကျင်ဘက် အရောင်းမြင့်တက်စေခဲ့သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "pervasive",
+          "ipa": "/pəˈveɪ.sɪv/",
+          "mm": "နေရာအနှံ့ ပျံ့နှံ့လွှမ်းမိုးနေသော",
+          "exampleEn": "Confirmation bias is so pervasive that even experienced committees need structured dissent.",
+          "exampleMm": "မိမိအမြင်ကိုသာထောက်ခံသော ဘက်လိုက်မှုသည် နေရာအနှံ့လွှမ်းမိုးနေသဖြင့် အတွေ့အကြုံရင့်ကော်မတီများပင် စနစ်တကျကွဲလွဲသုံးသပ်မှု လိုအပ်သည်။",
+          "partOfSpeech": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "'So + Adj' & 'Such is' Emphatic Inversion",
+      "titleMm": "'So + Adj' နှင့် 'Such is' အလေးပေးရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "ruleTitleEn": "Fronting Degree & Intensity for Analytical Impact",
+      "ruleTitleMm": "အတိုင်းအတာနှင့် ပြင်းအားကို ရှေ့ထုတ်အလေးပေးခြင်း",
+      "explanationEn": "To highlight a powerful cause-and-effect pattern in C1 essays and briefings, front 'So + adjective + be + Subject + that…' or 'Such + be + noun phrase + that…'. Both structures trigger immediate verb-subject inversion and add crisp rhetorical emphasis.",
+      "explanationMm": "C1 သုံးသပ်ချက်ဆောင်းပါးများနှင့် ရှင်းလင်းပွဲများတွင် ပြင်းထန်သောအကြောင်းအကျိုးဆက်စပ်မှုကို အလေးပေးရန် 'So + adjective + be + Subject + that…' သို့မဟုတ် 'Such + be + noun phrase + that…' ကို ဝါကျရှေ့ထုတ်သုံးနိုင်သည်။ နှစ်မျိုးစလုံးတွင် ကြိယာ 'be' ကို ကတ္တားရှေ့ပို့ (Inversion) ရသည်။",
+      "formula": "So + adj + is/are + S + that... | Such + is/was + [noun phrase] + that...",
+      "examples": [
+        {
+          "en": "So pervasive is confirmation bias that even seasoned analysts overlook red flags.",
+          "mm": "မိမိအမြင်ကိုသာထောက်ခံသော ဘက်လိုက်မှုသည် အလွန်လွှမ်းမိုးနေသဖြင့် အတွေ့အကြုံရင့်သုံးသပ်သူများပင် သတိပေးလက္ခဏာများကို လွတ်သွားတတ်ကြသည်။"
+        },
+        {
+          "en": "Such is the pull of loss aversion that investors hold failing assets far too long.",
+          "mm": "ဆုံးရှုံးမှုကို ရှောင်ကြဉ်လိုစိတ်၏ ဆွဲအားကြီးမားလွန်းသဖြင့် ရင်းနှီးမြှုပ်နှံသူများသည် ရှုံးနေသောပိုင်ဆိုင်မှုများကို အချိန်အကြာကြီး ဆက်ကိုင်ထားတတ်ကြသည်။"
+        },
+        {
+          "en": "Little wonder that automatic defaults outperform voluntary opt-in forms.",
+          "mm": "အလိုအလျောက်သတ်မှတ်ထားသော ပုံစံများက ကိုယ်တိုင်စာရင်းသွင်းရသောပုံစံများထက် ပိုမိုအောင်မြင်နေသည်မှာ အံ့ဩစရာမဟုတ်ပေ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u4-l1-s4",
+      "type": "mcq",
+      "titleEn": "Precision Check: Behavioral Lexis",
+      "titleMm": "တိကျမှုစစ်ဆေးခြင်း - အပြုအမူဆိုင်ရာဝေါဟာရ",
+      "promptEn": "Which word refers to a mental shortcut the brain uses to make rapid judgments under uncertainty?",
+      "promptMm": "မရေရာသောအခြေအနေတွင် ဦးနှောက်က အမြန်ဆုံးဖြတ်ချက်ချရန် အသုံးပြုသော စိတ်ပိုင်းဆိုင်ရာဖြတ်လမ်းနည်းကို မည်သည့်စကားလုံးခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "heuristic",
+          "textMm": "အမြန်ဆုံးဖြတ်ရန် ဦးနှောက်သုံးသော ဖြတ်လမ်းနည်း"
+        },
+        {
+          "id": "b",
+          "textEn": "aversion",
+          "textMm": "ရှောင်ကြဉ်လိုစိတ်"
+        },
+        {
+          "id": "c",
+          "textEn": "incentive",
+          "textMm": "လှုံ့ဆော်အကျိုးခံစားခွင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "disparity",
+          "textMm": "ကွာဟချက်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! A 'heuristic' is a fast rule-of-thumb mental shortcut—useful in daily life, yet prone to systematic bias.",
+      "feedbackMm": "မှန်ပါတယ်။ 'heuristic' ဆိုသည်မှာ ဦးနှောက်က အမြန်အကဲဖြတ်ရန်သုံးသော ဖြတ်လမ်းနည်းစနစ်ဖြစ်သည်။",
+      "srsSeed": {
+        "en": "heuristic",
+        "mm": "အမြန်ဆုံးဖြတ်ရန် ဦးနှောက်သုံးသော ဖြတ်လမ်းနည်း",
+        "exampleEn": "Under time pressure, shoppers rely on price as a quick mental heuristic for quality."
+      }
+    },
+    {
+      "id": "c1-u4-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Mastering 'Such is' Inversion",
+      "titleMm": "'Such is' ရှေ့နောက်ပြောင်းသဒ္ဒါ လေ့ကျင့်ခန်း",
+      "promptEn": "Type the missing opening word to trigger noun-phrase inversion.",
+      "promptMm": "နာမ်စုရှေ့နောက်ပြောင်းသဒ္ဒါ မှန်ကန်စေရန် ဝါကျအစစကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " is the force of status-quo inertia that most users never change their default settings."
+      ],
+      "correctAnswers": [
+        "Such"
+      ],
+      "hintMm": "S... is the force of... that...",
+      "feedbackEn": "Exact! Use 'Such is + [noun phrase] + that…' for nouns, and 'So + [adjective] + is… + that…' for adjectives.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ နာမ်စုအတွက် 'Such is…' နှင့် နာမဝိသေသနအတွက် 'So + adj + is…' ကိုသုံးရသည်။"
+    },
+    {
+      "id": "c1-u4-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a 'So + Adj' Analytical Sentence",
+      "titleMm": "'So + Adj' သုံးသပ်ချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the words to construct a sharp C1 inverted cause-and-effect sentence.",
+      "promptMm": "'So + Adj' ရှေ့နောက်ပြောင်းဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ရွေးချယ်စရာများလွန်းခြင်းသည် အလွန်လွှမ်းမိုးနေသဖြင့် ဖောက်သည်များက ဘာမှမရွေးဘဲ ထွက်သွားတတ်ကြသည်။",
+      "scrambledWords": [
+        "walk",
+        "that",
+        "overload",
+        "choice",
+        "So",
+        "buyers",
+        "pervasive",
+        "away.",
+        "is"
+      ],
+      "correctOrder": [
+        "So",
+        "pervasive",
+        "is",
+        "choice",
+        "overload",
+        "that",
+        "buyers",
+        "walk",
+        "away."
+      ],
+      "feedbackEn": "Crisp, elevated, and effortless C1 syntax!",
+      "feedbackMm": "ကျစ်လျစ်ခံ့ညားသော C1 ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "cognitive / heuristic / aversion",
+          "mm": "သိမြင်တွေးခေါ်မှုဆိုင်ရာ / ဦးနှောက်ဖြတ်လမ်းနည်း / ရှောင်ကြဉ်လိုစိတ်"
+        },
+        {
+          "en": "incentive / counterintuitive / pervasive",
+          "mm": "လှုံ့ဆော်အကျိုးခံစားခွင့် / သာမန်အတွေးနှင့်ဆန့်ကျင်ဘက် / နေရာအနှံ့လွှမ်းမိုးနေသော"
+        },
+        {
+          "en": "So + adj + is/are + S + that...",
+          "mm": "... သည် အလွန် ... သဖြင့် ..."
+        },
+        {
+          "en": "Such is + [noun phrase] + that...",
+          "mm": "... ၏ ပြင်းအားကြီးမားလွန်းသဖြင့် ..."
+        }
+      ],
+      "closingNoteEn": "Next, listen to a product strategy workshop diagnosing why cash incentives failed to boost savings.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ငွေသားဆုကြေးများ ဘာကြောင့်စုဆောင်းငွေမတိုးစေခဲ့သလဲဆိုသည်ကို သုံးသပ်သည့် မဟာဗျူဟာဆွေးနွေးပွဲကို နားထောင်ပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "lessonId": "a2-u2-l4",
+  "unitId": "a2-u2",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Travel & Transport: Reading Comprehension",
+  "titleMm": "ခရီးသွားခြင်းနှင့် သယ်ယူပို့ဆောင်ရေး — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u2-l5",
+  "slides": [
+    {
+      "id": "a2-u2-l4-s1",
+      "type": "intro",
+      "titleEn": "Airport Passenger Guide",
+      "titleMm": "လေဆိပ် ခရီးသည်လမ်းညွှန်",
+      "scenarioEn": "Read this helpful airport sign and passenger guide for international travelers. Tap any highlighted word to check its Myanmar meaning.",
+      "scenarioMm": "ပြည်ပခရီးသည်တွေအတွက် အသုံးဝင်တဲ့ လေဆိပ်လမ်းညွှန်ဆိုင်းဘုတ်စာလေးကို ဖတ်ကြည့်ပါ။ အရောင်တင်ထားတဲ့ စကားလုံးတွေကို နှိပ်ပြီး အဓိပ္ပာယ်ကြည့်နိုင်ပါတယ်။",
+      "goalEn": "Read real-world travel signs and rules for baggage, boarding times, and airport transfers.",
+      "goalMm": "လေဆိပ်ဆိုင်းဘုတ်တွေ၊ ခရီးဆောင်အိတ်ကန့်သတ်ချက်နဲ့ ကြိုပို့ယာဉ်အချက်အလက်တွေကို ဖတ်ရှုနားလည်နိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "departure", "mm": "ထွက်ခွာခြင်း", "phonetic": "ဒီပါ့ချာ" },
+        { "word": "cabin luggage", "mm": "လေယာဉ်ပေါ်သယ်ခွင့်ရ လက်ဆွဲအိတ်", "phonetic": "ကက်ဘင် လဂ်ဂေ့ချ်" },
+        { "word": "shuttle bus", "mm": "လေဆိပ်ကြိုပို့ဘတ်စ်ကား", "phonetic": "ရှတ်တယ်လ် ဘတ်(စ်)" }
+      ]
+    },
+    {
+      "id": "a2-u2-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "International Passenger Guide",
+      "titleMm": "အပြည်ပြည်ဆိုင်ရာ ခရီးသည်လမ်းညွှန်",
+      "format": "sign",
+      "senderOrAuthor": "Yangon–Bangkok Passenger Guide",
+      "paragraphs": [
+        {
+          "en": "Check-In & Departure: Please arrive at the airport at least two hours before your international departure time. Check-in counters close 45 minutes before the flight leaves.",
+          "mm": "Check-in နှင့် ထွက်ခွာခြင်း — ပြည်ပလေယာဉ်ထွက်ခွာချိန်မတိုင်မီ အနည်းဆုံး ၂ နာရီကြိုတင်ပြီး လေဆိပ်သို့ ရောက်ရှိပေးပါ။ လေယာဉ်မထွက်ခင် ၄၅ မိနစ်အလိုမှာ Check-in ကောင်တာတွေ ပိတ်ပါတယ်။"
+        },
+        {
+          "en": "Luggage & Boarding: Each passenger may bring one cabin luggage bag up to 7 kg onto the plane. Please listen carefully to gate announcements and arrive at your boarding gate on time.",
+          "mm": "ခရီးဆောင်အိတ်နှင့် လေယာဉ်တက်ရောက်ခြင်း — ခရီးသည်တစ်ဦးလျှင် ၇ ကီလိုဂရမ်အထိရှိသော လက်ဆွဲအိတ်တစ်လုံး လေယာဉ်ပေါ်သယ်ဆောင်ခွင့်ရှိပါတယ်။ ဂိတ်ကြေညာချက်တွေကို သေချာနားထောင်ပြီး ဂိတ်ပေါက်သို့ အချိန်မီရောက်ရှိပေးပါ။"
+        },
+        {
+          "en": "Airport Transfers on Arrival: After landing, you can take the airport shuttle bus or a metered taxi into the city. The shuttle bus is cheaper than a taxi, while a taxi is faster and more convenient if you have heavy luggage.",
+          "mm": "ဆိုက်ရောက်ပြီးနောက် မြို့တွင်းသွားလာခြင်း — လေယာဉ်ဆင်းပြီးနောက် မြို့ထဲသို့ လေဆိပ်ကြိုပို့ဘတ်စ်ကား သို့မဟုတ် မီတာတက္ကစီ စီးနိုင်ပါတယ်။ ကြိုပို့ဘတ်စ်ကားက တက္ကစီထက် ပိုဈေးသက်သာပြီး အိတ်လေးတွေများရင်တော့ တက္ကစီက ပိုမြန်ပြီး ပိုအဆင်ပြေပါတယ်။"
+        }
+      ],
+      "glossary": [
+        { "word": "departure", "partOfSpeech": "noun", "mm": "ထွက်ခွာခြင်း", "phonetic": "/dɪˈpɑː.tʃər/" },
+        { "word": "cabin luggage", "partOfSpeech": "noun phrase", "mm": "လေယာဉ်ပေါ်သယ်ခွင့်ရ လက်ဆွဲအိတ်", "phonetic": "/ˈkæb.ɪn ˈlʌɡ.ɪdʒ/" },
+        { "word": "announcement", "partOfSpeech": "noun", "mm": "ကြေညာချက်", "phonetic": "/əˈnaʊns.mənt/" },
+        { "word": "on time", "partOfSpeech": "phrase", "mm": "အချိန်မီ / အချိန်မှန်", "phonetic": "/ɒn taɪm/" },
+        { "word": "shuttle bus", "partOfSpeech": "noun", "mm": "လေဆိပ်ကြိုပို့ဘတ်စ်ကား", "phonetic": "/ˈʃʌt.əl bʌs/" },
+        { "word": "convenient", "partOfSpeech": "adjective", "mm": "အဆင်ပြေလွယ်ကူသော", "phonetic": "/kənˈviː.ni.ənt/" }
+      ]
+    },
+    {
+      "id": "a2-u2-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "How early should international passengers arrive before departure?",
+      "promptMm": "ပြည်ပခရီးသည်တွေ လေယာဉ်မထွက်ခင် အနည်းဆုံး ဘယ်လောက်ကြိုရောက်သင့်သလဲ?",
+      "options": [
+        { "id": "a", "textEn": "At least two hours early", "textMm": "အနည်းဆုံး ၂ နာရီကြို" },
+        { "id": "b", "textEn": "At least 15 minutes early", "textMm": "အနည်းဆုံး ၁၅ မိနစ်ကြို" },
+        { "id": "c", "textEn": "At least five hours early", "textMm": "အနည်းဆုံး ၅ နာရီကြို" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Passengers should arrive at least two hours before international departure.",
+      "feedbackMm": "မှန်ပါတယ်! ပြည်ပခရီးစဉ်အတွက် အနည်းဆုံး ၂ နာရီ (two hours) ကြိုရောက်ဖို့ ညွှန်ကြားထားပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Based on the passenger guide, is this statement True or False?",
+      "promptMm": "ခရီးသည်လမ်းညွှန်အရ အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Each passenger may bring one cabin luggage bag up to 7 kg onto the plane.",
+      "statementMm": "ခရီးသည်တစ်ဦးလျှင် ၇ ကီလိုဂရမ်အထိရှိတဲ့ လက်ဆွဲအိတ်တစ်လုံး လေယာဉ်ပေါ်သယ်ခွင့်ရှိတယ်။",
+      "excerptEn": "Each passenger may bring one cabin luggage bag up to 7 kg onto the plane.",
+      "correctAnswer": true,
+      "feedbackEn": "True! The cabin luggage limit is one bag up to 7 kg.",
+      "feedbackMm": "မှန်ပါတယ်! ၇ ကီလိုဂရမ်အထိရှိတဲ့ လက်ဆွဲအိတ်တစ်လုံး သယ်ခွင့်ရှိပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l4-s5",
+      "type": "match_pairs",
+      "titleEn": "Airport Vocabulary Match",
+      "titleMm": "လေဆိပ်ဝေါဟာရ တွဲစပ်ပါ",
+      "promptEn": "Match each travel word from the guide to its Myanmar meaning.",
+      "promptMm": "လမ်းညွှန်ထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "departure", "rightText": "ထွက်ခွာခြင်း", "audioText": "departure" },
+        { "id": "p2", "leftText": "announcement", "rightText": "ကြေညာချက်", "audioText": "announcement" },
+        { "id": "p3", "leftText": "shuttle bus", "rightText": "လေဆိပ်ကြိုပို့ဘတ်စ်ကား", "audioText": "shuttle bus" },
+        { "id": "p4", "leftText": "convenient", "rightText": "အဆင်ပြေလွယ်ကူသော", "audioText": "convenient" }
+      ],
+      "feedbackEn": "Well done! You can now read international airport signs with ease.",
+      "feedbackMm": "တော်လိုက်တာ! ပြည်ပလေဆိပ်ဆိုင်းဘုတ်တွေကို အလွယ်တကူ ဖတ်နားလည်နိုင်နေပါပြီ။",
+      "srsSeed": {
+        "term": "departure",
+        "meaningMm": "ထွက်ခွာခြင်း",
+        "exampleEn": "Please arrive two hours before your departure time."
+      }
+    },
+    {
+      "id": "a2-u2-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Summary",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the comparison based on the passenger guide.",
+      "promptMm": "ခရီးသည်လမ်းညွှန်အရ ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["The airport shuttle bus is ", " than a metered taxi."],
+      "correctAnswers": ["cheaper"],
+      "wordBank": ["cheaper", "faster", "heavier"],
+      "hintMm": "လေဆိပ်ကြိုပို့ဘတ်စ်ကားက တက္ကစီထက်... (ပိုဈေးသက်သာတယ်)",
+      "feedbackEn": "Correct! The guide states that the shuttle bus is cheaper than a taxi.",
+      "feedbackMm": "မှန်ပါတယ်! ကြိုပို့ဘတ်စ်ကားက တက္ကစီထက် ပိုဈေးသက်သာ (cheaper) ပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "two hours before departure", "mm": "ထွက်ခွာချိန်မတိုင်မီ ၂ နာရီအလို" },
+        { "en": "cabin luggage up to 7 kg", "mm": "၇ ကီလိုဂရမ်အထိ လက်ဆွဲအိတ်" },
+        { "en": "gate announcements / on time", "mm": "ဂိတ်ကြေညာချက်များ / အချိန်မီ" },
+        { "en": "shuttle bus vs. metered taxi", "mm": "ကြိုပို့ဘတ်စ်ကား နှင့် မီတာတက္ကစီ" }
+      ],
+      "closingNoteEn": "Well read! Next, practice writing clear travel comparisons and requests.",
+      "closingNoteMm": "ဖတ်ရှုနားလည်မှု ကောင်းမွန်ပါတယ်! နောက်သင်ခန်းစာမှာ ခရီးသွားနှိုင်းယှဉ်ချက်ဝါကျတွေ ရေးကြည့်ကြမယ်။"
+    }
+  ]
+}

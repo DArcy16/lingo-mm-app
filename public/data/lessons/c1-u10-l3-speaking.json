@@ -1,0 +1,209 @@
+{
+  "lessonId": "c1-u10-l3",
+  "unitId": "c1-u10",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Debating Art, Translation & Cultural Meaning",
+  "titleMm": "အနုပညာ၊ ဘာသာပြန်ခြင်းနှင့် ယဉ်ကျေးမှုအဓိပ္ပာယ်အကြောင်း ဆွေးနွေးပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u10-l4",
+  "slides": [
+    {
+      "id": "c1-u10-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking with Aesthetic & Intellectual Nuance",
+      "titleMm": "အနုပညာနှင့် အတွေးအခေါ် သိမ်မွေ့မှုဖြင့် ပြောဆိုဆွေးနွေးခြင်း",
+      "scenarioEn": "You are taking part in an international book-festival Q&A debating narrative endings, cultural idioms, and the literary canon.",
+      "scenarioMm": "သင်သည် ဇာတ်သိမ်းပုံစံများ၊ ယဉ်ကျေးမှုအသုံးအနှုန်းများနှင့် ဂန္ထဝင်စာပေစာရင်းအကြောင်း ဆွေးနွေးသည့် နိုင်ငံတကာစာအုပ်ပွဲတော် အမေးအဖြေကဏ္ဍတွင် ပါဝင်ပြောဆိုနေပါသည်။",
+      "goalEn": "Articulate complex aesthetic judgments respectfully without sounding dismissive of other readers' tastes.",
+      "goalMm": "အခြားစာဖတ်သူများ၏ အကြိုက်ကို မနှိမ့်ချဘဲ နက်နဲသော အနုပညာသုံးသပ်ချက်များကို လေးစားမှုရှိစွာ ပြောဆိုတင်ပြနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u10-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Executive Model: Defending Artistic Ambiguity",
+      "titleMm": "စံပြအသုံးအနှုန်း - အနုပညာမရေရာမှု၏ တန်ဖိုးကို ရှင်းပြခြင်း",
+      "targetPhrase": "However understated the dialogue may seem, it is precisely its moral ambiguity that lingers with the reader.",
+      "syllables": "How-EV-er un-der-STA-ted the DI-a-logue may seem, it is pre-CISE-ly its MO-ral am-bi-GU-i-ty that LIN-gers with the REA-der.",
+      "mmPhonetic": "ဟောင်အက်ဗာ အန်ဒါစတိတ်တက် သီ ဒိုင်ယာလော့ဂ် မေး ဆီးမ်၊ အစ် အစ် ပရီဆိုက်စ်လီ အစ် မောရယ်လ် အမ်ဘီဂျူးအီတီ သက် လင်ဂါစ် ဝစ် သီ ရီးဒါ။",
+      "meaningMm": "စကားပြောခန်းများ မည်မျှပင် ရိုးရှင်းတည်ငြိမ်ပုံပေါ်စေကာမူ ၎င်း၏ ကိုယ်ကျင့်တရားဆိုင်ရာ အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှုသည်သာလျှင် စာဖတ်သူ၏ စိတ်ထဲတွင် စွဲကျန်နေစေခြင်းဖြစ်သည်။",
+      "usageTipMm": "'pre-CISE-ly' နှင့် 'am-bi-GU-i-ty' ကို ကြည်လင်စွာ အသံဖိပြောခြင်းဖြင့် သုံးသပ်ချက် ပိုမိုလေးနက်စေပါသည်။"
+    },
+    {
+      "id": "c1-u10-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Reframing Literary Purpose",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၁ - စာပေရည်ရွယ်ချက်ကို ပြန်လည်ပုံဖော်ပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.05x, stressing 'AL-le-go-ry' (1st syllable) and 'sub-VERTS' (2nd syllable).",
+      "promptMm": "'AL-le-go-ry' (ပထမအသံ) နှင့် 'sub-VERTS' (ဒုတိယအသံ) တို့ကို ဖိပြီး 1.05x ဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Rather than merely entertaining audiences, the allegory quietly subverts inherited social clichés.",
+      "mmPhonetic": "ရာသား သန်း မီးယားလီ အင်တာတိန်းနင်း အော်ဒီယန့်စ်၊ သီ အယ်လ်လီဂေါ်ရီ ကွိုင်းရက်လီ ဆပ်ဘ်ဗာ့တ်စ် အင်ဟယ်ရီတက် ဆိုရှယ်လ် ကလီရှေးစ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u10-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Preserving Cultural Nuance",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၂ - ယဉ်ကျေးမှုအနုစိတ်အဓိပ္ပာယ်ကို ထိန်းသိမ်းခြင်း",
+      "promptEn": "Shadow clearly, stressing 'NU-ance' (1st syllable) and 'CAN-on' (1st syllable).",
+      "promptMm": "'NU-ance' နှင့် 'CAN-on' တို့၏ ပထမအသံကို ဖိပြီး ရှင်းလင်းစွာ လိုက်ဆိုပါ။",
+      "targetText": "Preserving local nuance allows translated fiction to enrich—rather than merely mirror—the global canon.",
+      "mmPhonetic": "ပရီဇာ့ဗင်း လိုကယ်လ် ညူးအန့်စ် အလောင်းစ် ထရန်စလိတ်တက် ဖစ်ခ်ရှင်း တူ အင်ရစ်ချ်—ရာသား သန်း မီးယားလီ မီရာ—သီ ဂလိုဘယ်လ် ကန်နွန်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u10-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Defending Open-Ended Storytelling",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ - အတွေးချန်ထားသော ဇာတ်သိမ်းပုံစံကို ရှင်းပြခြင်း",
+      "partnerName": "U Nyein Chan",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Honestly, I found the film's open ending frustrating. Why couldn't the director just tell us who was morally right?",
+      "partnerLineMm": "ပွင့်ပွင့်လင်းလင်းပြောရရင် ရုပ်ရှင်ရဲ့ အတွေးချန်ထားတဲ့ဇာတ်သိမ်းကို ကျွန်တော် စိတ်တိုင်းမကျဘူး။ ဘယ်သူက ကိုယ်ကျင့်တရားအရ မှန်တယ်ဆိုတာ ဒါရိုက်တာက တိုက်ရိုက်ဘာလို့မပြောလိုက်တာလဲ။",
+      "userPromptEn": "Validate his reaction using 'However frustrating… may feel', then explain using 'It is precisely… that' how moral ambiguity invites deeper reflection.",
+      "userPromptMm": "'However frustrating… may feel' ဖြင့် သူ၏ခံစားချက်ကို အသိအမှတ်ပြုပြီး 'It is precisely… that' သုံး၍ ကိုယ်ကျင့်တရားဆိုင်ရာ မရေရာမှု ('ambiguity') က စာဖတ်သူ/ပရိသတ်ကို ပိုမိုနက်နဲစွာ တွေးတောစေကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "however",
+        "precisely",
+        "ambiguity",
+        "subvert",
+        "reflection"
+      ]
+    },
+    {
+      "id": "c1-u10-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Debating Literary Translation",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ - စာပေဘာသာပြန်မှုအပေါ် ဆွေးနွေးခြင်း",
+      "partnerName": "Daw Thiri",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "When translating Burmese poetry into English, shouldn't we replace unfamiliar cultural idioms with simple Western equivalents?",
+      "partnerLineMm": "မြန်မာကဗျာတွေကို အင်္ဂလိပ်လို ဘာသာပြန်တဲ့အခါ မရင်းနှီးတဲ့ ယဉ်ကျေးမှုအသုံးအနှုန်းတွေကို ရိုးရှင်းတဲ့ အနောက်တိုင်းအသုံးအနှုန်းတွေနဲ့ အစားထိုးလိုက်သင့်တာ မဟုတ်ဘူးလား။",
+      "userPromptEn": "Use 'Rather than merely…' to argue for preserving cultural nuance so translated literature enriches the global canon.",
+      "userPromptMm": "'Rather than merely…' ကိုသုံး၍ အလွယ်တကူပြန်ဆိုရုံမျှမကဘဲ ယဉ်ကျေးမှုအနုစိတ်အဓိပ္ပာယ် ('nuance') ကို ထိန်းသိမ်းခြင်းဖြင့် ကမ္ဘာ့ဂန္ထဝင်စာပေစာရင်း ('canon') ကို ကြွယ်ဝစေကြောင်း ဆွေးနွေးပါ။",
+      "expectedKeywords": [
+        "rather than merely",
+        "nuance",
+        "canon",
+        "metaphor",
+        "preserve"
+      ]
+    },
+    {
+      "id": "c1-u10-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Respectful Critical Disagreement",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၁ - လေးစားမှုရှိသော ဝေဖန်ရေးသဘောကွဲလွဲမှု",
+      "promptEn": "Which reply best counters a preference for tidy endings during a literary festival Q&A?",
+      "promptMm": "စာအုပ်ပွဲတော် အမေးအဖြေကဏ္ဍတွင် ရှင်းလင်းပြတ်သားသော ဇာတ်သိမ်းကိုကြိုက်နှစ်သက်သူအား လေးစားမှုရှိစွာ ပြန်လည်ဆွေးနွေးသည့် အကောင်းဆုံးတုံ့ပြန်ချက်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Only unsophisticated viewers want clear endings.",
+          "textMm": "အဆင့်မမီတဲ့ ပရိသတ်တွေပဲ ရှင်းလင်းတဲ့ဇာတ်သိမ်းကို လိုချင်ကြတာပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "However tempting a neat resolution may be, it is precisely the unresolved tension that keeps the ethical question alive.",
+          "textMm": "ပြေလည်သွားတဲ့ ဇာတ်သိမ်းမျိုးက မည်မျှပင် ဆွဲဆောင်မှုရှိစေကာမူ မဖြေရှင်းရသေးတဲ့ တင်းမာမှုကသာလျှင် ကျင့်ဝတ်မေးခွန်းကို ဆက်လက်ရှင်သန်နေစေတာပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "The director simply forgot to film the final chapter.",
+          "textMm": "ဒါရိုက်တာက နောက်ဆုံးအခန်းကို ရိုက်ဖို့ မေ့သွားတာနေမှာပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Literature should never be clear about anything.",
+          "textMm": "စာပေဆိုတာ ဘာတစ်ခုမှ ရှင်းလင်းမနေသင့်ဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'However tempting… may be' validates the listener's instinct before introducing your critical insight.",
+      "feedbackMm": "အလွန်မှန်ကန်ပါသည်။ 'However tempting… may be' ဖြင့် နားထောင်သူ၏ အမြင်ကို အရင်အသိအမှတ်ပြုပြီးမှ ဝေဖန်ရေးအမြင်ကို တင်ပြခြင်းသည် အလွန်ယဉ်ကျေးထက်မြက်သည်။"
+    },
+    {
+      "id": "c1-u10-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Literary Criticism Phrases",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၂ - စာပေဝေဖန်ရေး စကားစုများ တွဲပါ",
+      "promptEn": "Match each C1 critical expression with its accurate Myanmar meaning.",
+      "promptMm": "C1 ဝေဖန်ရေးအသုံးအနှုန်းတစ်ခုချင်းစီကို မှန်ကန်သော မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "moral ambiguity",
+          "rightMm": "ကိုယ်ကျင့်တရားဆိုင်ရာ အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "political allegory",
+          "rightMm": "နိုင်ငံရေးသင်္ကေတ ပုံဆောင်ဇာတ်လမ်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "subvert clichés",
+          "rightMm": "ပုံစံခွက်ဟောင်းများကို ပြောင်းပြန်လှန်သည်"
+        },
+        {
+          "id": "p4",
+          "leftEn": "literary canon",
+          "rightMm": "ဂန္ထဝင်စံပြုစာပေစာရင်း"
+        }
+      ],
+      "feedbackEn": "All four critical phrases matched accurately!",
+      "feedbackMm": "စာပေဝေဖန်ရေးစကားစု ၄ တွဲလုံး မှန်ကန်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u10-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Build a Concessive Insight",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၃ - လိုက်လျောမှုသုံးသပ်ချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the segments into an elegant C1 critical statement.",
+      "promptMm": "စကားစုများကို လှပသပ်ရပ်သော C1 စာပေဝေဖန်ရေးဝါကျတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "ဇာတ်အိမ်သည် မည်မျှပင် ရိုးရှင်းပုံပေါ်စေကာမူ စကားပြောခန်းတိုင်းတွင် နက်နဲသော ခံစားချက်အနုစိတ်များ ပါဝင်နေသည်။",
+      "scrambledWords": [
+        "carries deep emotional nuance.",
+        "the plot may seem,",
+        "However simple",
+        "every dialogue exchange"
+      ],
+      "correctOrder": [
+        "However simple",
+        "the plot may seem,",
+        "every dialogue exchange",
+        "carries deep emotional nuance."
+      ],
+      "feedbackEn": "Fluid and refined—ideal for literary discussions!",
+      "feedbackMm": "ချောမွေ့ပြီး ခံ့ညားပါသည်—စာပေဆွေးနွေးပွဲများအတွက် အထူးသင့်တော်ပါသည်။"
+    },
+    {
+      "id": "c1-u10-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Complete",
+      "titleMm": "စကားပြောသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "However understated the dialogue may seem…",
+          "mm": "စကားပြောခန်းများ မည်မျှပင် ရိုးရှင်းတည်ငြိမ်ပုံပေါ်စေကာမူ..."
+        },
+        {
+          "en": "It is precisely its moral ambiguity that lingers…",
+          "mm": "၎င်း၏ ကိုယ်ကျင့်တရားဆိုင်ရာ မရေရာမှုသည်သာလျှင် စွဲကျန်နေစေခြင်းဖြစ်သည်..."
+        },
+        {
+          "en": "Rather than merely entertaining audiences…",
+          "mm": "ပရိသတ်ကို ဖျော်ဖြေရုံမျှမကဘဲ..."
+        },
+        {
+          "en": "enrich—rather than merely mirror—the global canon",
+          "mm": "ကမ္ဘာ့ဂန္ထဝင်စာပေစာရင်းကို အတုခိုးရုံမကဘဲ ပိုမိုကြွယ်ဝစေသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read a humanities essay exploring aesthetics, false dichotomies, subtext, epistemology, and catharsis.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အနုပညာရသ (aesthetic)၊ မှားယွင်းသောနှစ်ပိုင်းခွဲမှု (dichotomy)၊ မြှုပ်ကွယ်အဓိပ္ပာယ် (subtext) နှင့် စိတ်ခံစားမှုသန့်စင်ခြင်း (catharsis) တို့အကြောင်း ဆောင်းပါးကို ဖတ်ရှုကြပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "lessonId": "c2-u10-l5",
+  "unitId": "c2-u10",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Bioethics, Public Health Governance & Global Equity: Sentence Writing",
+  "titleMm": "ဇီဝကျင့်ဝတ်၊ ပြည်သူ့ကျန်းမာရေး အုပ်ချုပ်မှုနှင့် ကမ္ဘာလုံးဆိုင်ရာ တန်းတူညီမျှမှု — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u10-l6",
+  "slides": [
+    {
+      "id": "c2-u10-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing a Bioethics Policy Brief",
+      "titleMm": "ဇီဝကျင့်ဝတ်မူဝါဒ အကျဉ်းချုပ်စာတမ်း ရေးသားခြင်း",
+      "scenarioEn": "Effective policy briefs acknowledge scarcity honestly, prevent foreseeable harm, and escalate the strategic case for fairness.",
+      "scenarioMm": "ထိရောက်သော မူဝါဒအကျဉ်းချုပ်စာတမ်းများသည် အရင်းအမြစ်ရှားပါးမှုကို ရိုးသားစွာ အသိအမှတ်ပြုပြီး ဖြစ်လာနိုင်သည့်အန္တရာယ်ကို ကြိုတင်ကာကွယ်ကာ တရားမျှတမှု၏ အရေးပါပုံကို ခိုင်မာစွာ တင်ပြကြပါသည်။",
+      "goalEn": "Draft a 60+ word brief combining Even granting that, lest, and Not only does... but.",
+      "goalMm": "Even granting that၊ lest နှင့် Not only does... but တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါသော အကျဉ်းချုပ်စာတမ်း ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u10-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Move Bioethics Brief Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ ဇီဝကျင့်ဝတ်မူဝါဒ ရေးနည်းပုံစံ",
+      "patternTitleEn": "Concede Constraint → Warn Against Harm → Elevate Imperative",
+      "patternTitleMm": "အကန့်အသတ်ကိုလက်ခံ → အန္တရာယ်ကိုသတိပေး → အရေးကြီးအချက်ကိုတိုးမြှင့်",
+      "burmeseOrderBlocks": [
+        "လက်တွေ့အကန့်အသတ်ကို အသိအမှတ်ပြုပါ",
+        "ယုံကြည်မှုမပြိုကွဲစေရန် သတိပေးပါ",
+        "တရားမျှတမှု၏ နှစ်ထပ်အကျိုးကျေးဇူးကို ပြသပါ"
+      ],
+      "englishOrderBlocks": [
+        "Even granting that [constraint],",
+        "must uphold [safeguard] lest [harm].",
+        "Not only does [equity], but it also [benefit]."
+      ],
+      "noteMm": "'Even granting that → lest → Not only does' အစီအစဉ်က စာဖတ်သူ၏ ကန့်ကွက်လိုစိတ်ကို လျှော့ချပေးပြီး မူဝါဒအဆိုပြုချက်ကို အားကောင်းစေပါသည်။"
+    },
+    {
+      "id": "c2-u10-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Concession",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — လက်ခံအသိအမှတ်ပြုခြင်း",
+      "promptEn": "Assemble the conceding opening clause.",
+      "promptMm": "အဖွင့်လက်ခံစကားဝါကျကို ပြန်စီပါ။",
+      "meaningMm": "ထောက်ပံ့မှုများ ရှားပါးသည်ကို လက်ခံသော်လည်း ခွဲဝေမှုစည်းမျဉ်းများ ပွင့်လင်းမြင်သာရမည်။",
+      "scrambledWords": [
+        "rules must remain",
+        "Even granting that",
+        "transparent.",
+        "allocation",
+        "supplies are scarce,"
+      ],
+      "correctOrder": [
+        "Even granting that",
+        "supplies are scarce,",
+        "allocation",
+        "rules must remain",
+        "transparent."
+      ],
+      "feedbackEn": "Clean concession frame.",
+      "feedbackMm": "ပြတ်သားသော လက်ခံစကားအဖွင့် ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Word-Bank Safeguard",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — စကားလုံးရွေးဖြည့်ခြင်း",
+      "promptEn": "Pick the two precise bioethics words to complete the warning.",
+      "promptMm": "သတိပေးဝါကျကို မှန်ကန်သော ဇီဝကျင့်ဝတ်စကားလုံး နှစ်ခုဖြင့် ဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "Clinicians must uphold informed ",
+        " ",
+        " vulnerable patients lose trust."
+      ],
+      "correctAnswers": [
+        "consent",
+        "lest"
+      ],
+      "wordBank": [
+        "consent",
+        "lest",
+        "triage",
+        "equity"
+      ],
+      "hintMm": "သဘောတူညီချက်နှင့် မလိုလားအပ်သောအကျိုးဆက်ပြ စကားလုံးကို ရွေးပါ။",
+      "feedbackEn": "Strong safeguard clause.",
+      "feedbackMm": "ခိုင်မာသော အကာအကွယ်ဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Inversion",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — အလေးအနက်တိုးမြှင့်ဝါကျ ရိုက်ထည့်ခြင်း",
+      "promptEn": "Type the missing inversion words.",
+      "promptMm": "လိုအပ်နေသော စကားလုံးများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " does equitable access save lives, ",
+        " it also curbs dangerous variants."
+      ],
+      "correctAnswers": [
+        "Not only",
+        "but"
+      ],
+      "hintMm": "'Not only' နှင့် 'but' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Crisp rhetorical escalation.",
+      "feedbackMm": "အလွန်ထိရောက်သော တိုးမြှင့်အသုံးအနှုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free-Write: Bioethics Policy Brief",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — ဇီဝကျင့်ဝတ်မူဝါဒ အကျဉ်းချုပ်စာတမ်း",
+      "promptEn": "Write a 60+ word policy brief arguing why emergency vaccine campaigns must protect transparent triage, informed consent, and global equity.",
+      "promptMm": "အရေးပေါ် ကာကွယ်ဆေးထိုးနှံရေး လုပ်ငန်းများသည် ပွင့်လင်းမြင်သာသော ဦးစားပေးခွဲခြားမှု၊ အသိအမှတ်ပြုသဘောတူညီချက်နှင့် ကမ္ဘာလုံးဆိုင်ရာ တန်းတူညီမျှမှုကို အဘယ်ကြောင့် ကာကွယ်ရမည်ဖြစ်ကြောင်း စကားလုံး ၆၀ ကျော်ပါသော မူဝါဒအကျဉ်းချုပ်စာတမ်း ရေးသားပါ။",
+      "minWords": 60,
+      "placeholderEn": "Even granting that emergency campaigns face severe constraints, ...",
+      "requiredKeywords": [
+        "Even granting that",
+        "lest",
+        "Not only",
+        "equity"
+      ],
+      "selfCheckItems": [
+        "Conceded operational constraints using 'Even granting that'",
+        "Warned against eroding trust using 'lest'",
+        "Used 'Not only does..., but...' inversion for emphasis",
+        "Included 'triage', 'consent', or 'stewardship' in at least 60 words"
+      ],
+      "modelAnswerEn": "Even granting that emergency immunization campaigns operate under severe time and supply constraints, health ministries must uphold transparent triage and informed consent lest public trust fracture during peak transmission. Not only does equitable allocation protect frontline workers and high-risk communities first, but it also slows the emergence of dangerous viral variants abroad. Responsible pandemic stewardship therefore treats vaccines as a shared public good rather than a commodity reserved exclusively for the highest bidder.",
+      "modelAnswerMm": "အရေးပေါ် ကာကွယ်ဆေးထိုးနှံရေး လုပ်ငန်းများသည် အချိန်နှင့် ဆေးဝါးထောက်ပံ့မှု အကန့်အသတ်များအောက်တွင် လုပ်ဆောင်ရသည်ကို လက်ခံသော်လည်း ရောဂါကူးစက်မှု အမြင့်ဆုံးကာလတွင် အများပြည်သူယုံကြည်မှု ပြိုကွဲမသွားစေရန် ကျန်းမာရေးဝန်ကြီးဌာနများသည် ပွင့်လင်းမြင်သာသော ဦးစားပေးခွဲခြားမှုနှင့် အသိအမှတ်ပြု သဘောတူညီချက်ကို ထိန်းသိမ်းရမည်။ တရားမျှတစွာ ခွဲဝေပေးခြင်းသည် ရှေ့တန်းဝန်ထမ်းများနှင့် အန္တရာယ်များသော အသိုင်းအဝိုင်းများကို ဦးစွာကာကွယ်ပေးရုံသာမက ပြည်ပတွင် အန္တရာယ်ရှိသော ဗိုင်းရပ်စ်မျိုးကွဲများ ပေါ်ပေါက်လာမှုကိုပါ နှေးကွေးစေသည်။ ထို့ကြောင့် တာဝန်ယူမှုရှိသော ကပ်ရောဂါစီမံထိန်းသိမ်းမှုသည် ကာကွယ်ဆေးများကို ဈေးအများဆုံးပေးနိုင်သူအတွက်သာ သီးသန့်ကုန်စည်အဖြစ် မသတ်မှတ်ဘဲ မျှဝေသုံးစွဲရမည့် အများပြည်သူအကျိုးပြု အရင်းအမြစ်အဖြစ် သဘောထားသည်။",
+      "feedbackEn": "Compare your brief with the model answer to check pacing, concession, and formal register.",
+      "feedbackMm": "အလေးထားမှု၊ လက်ခံစကားနှင့် တရားဝင်အရေးအသားတို့ကို စံပြအဖြေနှင့် တိုက်ဆိုင်စစ်ဆေးပါ။"
+    },
+    {
+      "id": "c2-u10-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Even granting that...",
+          "mm": "လက်တွေ့အကန့်အသတ်ကို အသိအမှတ်ပြုပါ"
+        },
+        {
+          "en": "Move 2: ...lest trust fracture",
+          "mm": "ယုံကြည်မှုမပြိုကွဲစေရန် သတိပေးပါ"
+        },
+        {
+          "en": "Move 3: Not only does..., but...",
+          "mm": "နှစ်ထပ်အကျိုးကျေးဇူးကို အလေးထားဖော်ပြပါ"
+        }
+      ],
+      "closingNoteEn": "Clear the 9-question Boss Quiz at 80% or higher to complete Unit 10.",
+      "closingNoteMm": "အခန်း ၁၀ ကို ပြီးမြောက်ရန် မေးခွန်း ၉ ခုပါ အခန်းဆုံး စစ်ဆေးမှုတွင် အနည်းဆုံး ၈၀% ရရှိအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

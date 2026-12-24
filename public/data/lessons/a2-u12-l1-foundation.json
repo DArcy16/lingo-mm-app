@@ -1,0 +1,202 @@
+{
+  "lessonId": "a2-u12-l1",
+  "unitId": "a2-u12",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Past Habits, Childhood & Life Changes: Foundation & Core Vocab",
+  "titleMm": "ငယ်ဘဝအလေ့အထများနှင့် ဘဝအပြောင်းအလဲများ — အခြေခံဝေါဟာရနှင့် သဒ္ဒါ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u12-l2",
+  "slides": [
+    {
+      "id": "a2-u12-l1-s1",
+      "type": "intro",
+      "titleEn": "Then vs. Now: Talking About Past Habits",
+      "titleMm": "အရင်တုန်းကနဲ့ အခု — အတိတ်က အလေ့အထများအကြောင်း ပြောဆိုခြင်း",
+      "scenarioEn": "When you catch up with old friends, you often compare life today with how things were in the past. In English, 'used to' is the clearest way to describe past habits and states that have changed.",
+      "scenarioMm": "ငယ်သူငယ်ချင်းတွေနဲ့ ပြန်တွေ့တဲ့အခါ အရင်ကနေထိုင်ခဲ့ပုံနဲ့ အခုလက်ရှိဘဝကို နှိုင်းယှဉ်ပြောလေ့ရှိကြပါတယ်။ အရင်ကလုပ်လေ့ရှိခဲ့ပေမဲ့ အခုမလုပ်တော့တဲ့ အလေ့အထတွေကို ပြောဖို့ 'used to' က အရှင်းလင်းဆုံးပါ။",
+      "goalEn": "Learn 6 lifestyle-change words and master 'used to', 'didn't use to', and 'Did you use to...?'.",
+      "goalMm": "ဘဝအပြောင်းအလဲဆိုင်ရာ ဝေါဟာရ (၆) လုံးနှင့် 'used to / didn't use to / Did you use to...?' သုံးနည်းကို ကျွမ်းကျင်စွာ တတ်မြောက်မည်။",
+      "previewWords": [
+        { "word": "childhood", "mm": "ငယ်ဘဝ", "phonetic": "/ˈtʃaɪld.hʊd/" },
+        { "word": "habit", "mm": "အလေ့အထ", "phonetic": "/ˈhæb.ɪt/" },
+        { "word": "anymore", "mm": "မ...တော့ဘူး (ယခုမဟုတ်တော့)", "phonetic": "/ˌen.iˈmɔːr/" }
+      ]
+    },
+    {
+      "id": "a2-u12-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Vocabulary for Memories & Change",
+      "titleMm": "ငယ်ဘဝနှင့် အပြောင်းအလဲဆိုင်ရာ အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v-childhood",
+          "word": "childhood",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈtʃaɪld.hʊd/",
+          "mm": "ငယ်ဘဝ / ကလေးဘဝ",
+          "exampleEn": "I spent my childhood in a small town near Bago.",
+          "exampleMm": "ကျွန်တော့်ငယ်ဘဝကို ပဲခူးနားက မြို့ငယ်လေးတစ်မြို့မှာ ကုန်ဆုံးခဲ့တယ်။"
+        },
+        {
+          "id": "v-habit",
+          "word": "habit",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈhæb.ɪt/",
+          "mm": "အလေ့အထ / အကျင့်",
+          "exampleEn": "Drinking green tea after dinner is a healthy habit.",
+          "exampleMm": "ညစာစားပြီး ရေနွေးကြမ်းသောက်တာက ကျန်းမာရေးနဲ့ညီညွတ်တဲ့ အလေ့အထတစ်ခုပါ။"
+        },
+        {
+          "id": "v-neighborhood",
+          "word": "neighborhood",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈneɪ.bə.hʊd/",
+          "mm": "ရပ်ကွက် / အိမ်နီးချင်းဝန်းကျင်",
+          "exampleEn": "Our neighborhood used to have only a few small shops.",
+          "exampleMm": "ကျွန်တော်တို့ရပ်ကွက်မှာ အရင်က ဆိုင်သေးသေးလေး နည်းနည်းပဲ ရှိခဲ့ဖူးတယ်။"
+        },
+        {
+          "id": "v-quiet",
+          "word": "quiet",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈkwaɪ.ət/",
+          "mm": "တိတ်ဆိတ်ငြိမ်သက်သော",
+          "exampleEn": "This street used to be very quiet at night.",
+          "exampleMm": "ဒီလမ်းက အရင်က ညဘက်ဆို အရမ်းတိတ်ဆိတ်ခဲ့တယ်။"
+        },
+        {
+          "id": "v-anymore",
+          "word": "anymore",
+          "partOfSpeech": "adverb",
+          "phonetic": "/ˌen.iˈmɔːr/",
+          "mm": "(အခု) မ...တော့ဘူး",
+          "exampleEn": "I used to play video games every night, but I don't anymore.",
+          "exampleMm": "အရင်က ညတိုင်း ဗီဒီယိုဂိမ်းဆော့လေ့ရှိပေမဲ့ အခုတော့ မဆော့တော့ပါဘူး။"
+        },
+        {
+          "id": "v-change",
+          "word": "change",
+          "partOfSpeech": "verb",
+          "phonetic": "/tʃeɪndʒ/",
+          "mm": "ပြောင်းလဲသည်",
+          "exampleEn": "My daily routine has changed a lot since I started working.",
+          "exampleMm": "အလုပ်စလုပ်ကတည်းက ကျွန်တော့်နေ့စဉ်အချိန်ဇယားတွေ အများကြီး ပြောင်းလဲသွားတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u12-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Past Habits: used to / didn't use to",
+      "titleMm": "အတိတ်က အလေ့အထများ — used to / didn't use to",
+      "ruleTitleEn": "used to + V1 vs. didn't use to + V1",
+      "ruleTitleMm": "used to + V1 နှင့် didn't use to + V1 သုံးနည်း",
+      "explanationEn": "Use 'used to + V1' for past habits or situations that are no longer true today. In negatives and questions, drop the '-d': use 'didn't use to + V1' and 'Did you use to + V1?'. Never use 'used to' for present habits—use 'usually + Present Simple' instead.",
+      "explanationMm": "အရင်က လုပ်လေ့ရှိခဲ့ (သို့) ဖြစ်ခဲ့ပေမဲ့ အခုမဟုတ်တော့တဲ့ အရာတွေအတွက် 'used to + V1' ကို သုံးပါ။ အငြင်းဝါကျနဲ့ မေးခွန်းဝါကျမှာ 'did / didn't' ပါလာတဲ့အတွက် 'used' က '-d' ကို ဖြုတ်ပြီး 'didn't use to + V1' နဲ့ 'Did you use to + V1?' လို့ ရေးရပါတယ်။ လက်ရှိအလေ့အထအတွက်တော့ 'usually' ကိုပဲ သုံးပါ။",
+      "formula": "(+) S + used to + V1 | (-) S + didn't use to + V1 | (?) Did + S + use to + V1?",
+      "examples": [
+        {
+          "en": "I used to live in Taunggyi when I was a child.",
+          "mm": "ငယ်ငယ်တုန်းက တောင်ကြီးမှာ နေခဲ့ဖူးတယ်။",
+          "highlight": "used to live"
+        },
+        {
+          "en": "She didn't use to like spicy food, but now she loves it.",
+          "mm": "သူက အရင်က အစပ်မကြိုက်ခဲ့ပေမဲ့ အခုတော့ အရမ်းကြိုက်နေပြီ။",
+          "highlight": "didn't use to like"
+        },
+        {
+          "en": "Did you use to walk to school every morning?",
+          "mm": "မနက်တိုင်း ကျောင်းကို လမ်းလျှောက်သွားလေ့ရှိခဲ့လား။",
+          "highlight": "Did you use to walk"
+        }
+      ]
+    },
+    {
+      "id": "a2-u12-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Correct Negative Form",
+      "titleMm": "မှန်ကန်သော အငြင်းဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence is grammatically correct for a negative past habit?",
+      "promptMm": "အတိတ်က မလုပ်ခဲ့ဖူးတဲ့ အလေ့အထကို ပြောရာမှာ ဘယ်ဝါကျက သဒ္ဒါမှန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "I didn't used to drink coffee." },
+        { "id": "b", "textEn": "I didn't use to drink coffee." },
+        { "id": "c", "textEn": "I don't used to drink coffee." },
+        { "id": "d", "textEn": "I wasn't use to drink coffee." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Because 'didn't' already shows the past tense, 'use' stays in base form without '-d'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'didn't' က အတိတ်ကာလကို ပြပြီးသားမို့ 'use' မှာ '-d' မထည့်ဘဲ 'didn't use to' လို့ပဲ ရေးရပါတယ်။",
+      "srsSeed": {
+        "term": "didn't use to + V1",
+        "meaningMm": "အရင်က ... မလုပ်ခဲ့ဖူးဘူး / မဖြစ်ခဲ့ဖူးဘူး",
+        "exampleEn": "I didn't use to drink coffee."
+      }
+    },
+    {
+      "id": "a2-u12-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Compare Past & Present",
+      "titleMm": "အတိတ်နှင့် ပစ္စုပ္ပန်ကို နှိုင်းယှဉ်ဖြည့်ပါ",
+      "promptEn": "Choose the right words to contrast a past habit with a present routine.",
+      "promptMm": "အတိတ်ကအလေ့အထနဲ့ လက်ရှိအလေ့အထကို နှိုင်းယှဉ်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "My brother ",
+        " to stay up late, but now he ",
+        " goes to bed at 10 PM."
+      ],
+      "correctAnswers": ["used", "usually"],
+      "wordBank": ["used", "use", "usually", "anymore"],
+      "hintMm": "အတိတ်အလေ့အထအတွက် 'used' နဲ့ လက်ရှိပုံမှန်အလေ့အထအတွက် 'usually' ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! Use 'used to' for the past and 'usually' for present habits.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ အတိတ်အတွက် 'used to' နဲ့ လက်ရှိအလေ့အထအတွက် 'usually' ကို ခွဲခြားသုံးနိုင်ပါပြီ။"
+    },
+    {
+      "id": "a2-u12-l1-s6",
+      "type": "word_order",
+      "titleEn": "Ask About Childhood",
+      "titleMm": "ငယ်ဘဝအကြောင်း မေးခွန်းတည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to ask a friend about their childhood habit.",
+      "promptMm": "သူငယ်ချင်းရဲ့ ငယ်ဘဝအလေ့အထကို မေးဖို့ စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မင်း ငယ်ငယ်တုန်းက ဘောလုံးကန်လေ့ရှိခဲ့လား။",
+      "scrambledWords": ["play", "Did", "to", "football", "you", "use", "a", "as", "kid?"],
+      "correctOrder": ["Did", "you", "use", "to", "play", "football", "as", "a", "kid?"],
+      "feedbackEn": "Awesome! Remember: 'Did you use to + V1?' (no '-d' on 'use').",
+      "feedbackMm": "တော်လိုက်တာ။ မေးခွန်းမှာ 'Did you use to + V1?' ('use' မှာ -d မပါ) ကို မှန်ကန်စွာ စီနိုင်ပါပြီ။",
+      "srsSeed": {
+        "term": "Did you use to...?",
+        "meaningMm": "မင်း အရင်က ... လုပ်လေ့ရှိခဲ့လား။",
+        "exampleEn": "Did you use to play football as a kid?"
+      }
+    },
+    {
+      "id": "a2-u12-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I used to + V1 (Past habit, not true now)",
+          "mm": "အရင်က ... လုပ်လေ့ရှိခဲ့တယ် (အခုမဟုတ်တော့)"
+        },
+        {
+          "en": "I didn't use to + V1 (No '-d' after didn't)",
+          "mm": "အရင်က ... မလုပ်ခဲ့ဖူးဘူး"
+        },
+        {
+          "en": "Did you use to + V1? (No '-d' after Did)",
+          "mm": "အရင်က ... လုပ်လေ့ရှိခဲ့လား"
+        },
+        {
+          "en": "Present habit -> usually + V1 (NOT 'use to')",
+          "mm": "လက်ရှိအလေ့အထ -> usually + V1 ကိုသာ သုံးပါ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to old friends catching up at a Yangon tea shop about how their neighborhood has changed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်လက်ဖက်ရည်ဆိုင်မှာ ပြန်တွေ့တဲ့ သူငယ်ချင်းတွေ အရင်ကရပ်ကွက်အကြောင်း ပြောကြတာကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

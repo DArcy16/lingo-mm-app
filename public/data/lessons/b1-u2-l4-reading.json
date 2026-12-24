@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u2-l4",
+  "unitId": "b1-u2",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Opinions & Everyday Debates: Reading Comprehension",
+  "titleMm": "အမြင်များနှင့် နေ့စဉ်ဆွေးနွေးမှုများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "b1-u2-l5",
+  "slides": [
+    {
+      "id": "b1-u2-l4-s1",
+      "type": "intro",
+      "titleEn": "Opinion Column: Going Cashless?",
+      "titleMm": "အမြင်ဆောင်းပါး — ငွေသားမဲ့စနစ်ဆီ သွားသင့်သလား",
+      "scenarioEn": "Read a balanced opinion column about the rise of QR and mobile wallet payments across Myanmar cities. Tap highlighted words to check their meanings.",
+      "scenarioMm": "မြန်မာမြို့ကြီးတွေမှာ QR နဲ့ မိုဘိုင်းပိုက်ဆံအိတ်သုံးစွဲမှု တိုးတက်လာခြင်းအပေါ် နှစ်ဖက်မျှတစွာ ရေးထားတဲ့ အမြင်ဆောင်းပါးကို ဖတ်ပါ။",
+      "goalEn": "Distinguish pros, cons, and the writer's balanced conclusion in a B1 opinion article.",
+      "goalMm": "B1 အမြင်ဆောင်းပါးတစ်ပုဒ်ထဲမှ အားသာချက်၊ အားနည်းချက်နှင့် စာရေးသူ၏ မျှတသောနိဂုံးချုပ်ကို ခွဲခြားနားလည်မည်။"
+    },
+    {
+      "id": "b1-u2-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Cash or QR? Finding the Right Balance",
+      "titleMm": "ငွေသားလား QR လား — မျှတသောအဖြေရှာခြင်း",
+      "format": "article",
+      "senderOrAuthor": "Opinion Column • Yangon Today",
+      "paragraphs": [
+        {
+          "en": "Over the past few years, paying with a quick QR scan has become normal at cafes, supermarkets, and even street-food stalls. Supporters argue that mobile wallets are far more convenient than carrying thick stacks of banknotes.",
+          "mm": "ပြီးခဲ့တဲ့နှစ်အနည်းငယ်အတွင်း ကော်ဖီဆိုင်၊ စူပါမားကတ်နဲ့ လမ်းဘေးစားသောက်ဆိုင်တွေအထိ QR scan ဖတ်ပြီး ငွေရှင်းတာ ပုံမှန်ဖြစ်လာပါပြီ။ ထောက်ခံသူတွေက မိုဘိုင်းပိုက်ဆံအိတ်ဟာ ငွေစက္ကူအထပ်လိုက်သယ်ရတာထက် အများကြီးပိုအဆင်ပြေတယ်လို့ ဆိုကြပါတယ်။"
+        },
+        {
+          "en": "In addition, digital payments automatically record every expense, which helps young professionals track their monthly budgets. Shop owners also benefit because they do not have to worry about running out of small change.",
+          "mm": "ဒါ့အပြင် ဒစ်ဂျစ်တယ်ငွေပေးချေမှုက အသုံးစရိတ်တိုင်းကို အလိုအလျောက် မှတ်တမ်းတင်ပေးတာကြောင့် လူငယ်ဝန်ထမ်းတွေ လစဉ်ဘတ်ဂျက်ထိန်းဖို့ ကူညီပေးပါတယ်။ ဆိုင်ရှင်တွေလည်း အကြွေပြတ်မှာ မပူရတော့တဲ့ အကျိုးကျေးဇူး ရကြပါတယ်။"
+        },
+        {
+          "en": "On the other hand, critics point out several practical drawbacks. Despite growing popularity, mobile payments depend on a reliable internet connection and phone battery. Some people also worry about privacy or accidentally sending money to the wrong account. Moreover, many elderly shoppers still feel much safer using cash.",
+          "mm": "တစ်ဖက်မှာတော့ ဝေဖန်သူတွေက လက်တွေ့အားနည်းချက်တချို့ကို ထောက်ပြကြပါတယ်။ လူသုံးများလာပေမဲ့ မိုဘိုင်းငွေပေးချေမှုက စိတ်ချရတဲ့အင်တာနက်နဲ့ ဖုန်းဘက်ထရီအပေါ် မှီခိုနေရပါတယ်။ တချို့က ကိုယ်ရေးလုံခြုံမှု ဒါမှမဟုတ် အကောင့်မှားလွှဲမိမှာကို စိုးရိမ်ကြသလို သက်ကြီးရွယ်အိုအများစုကလည်း ငွေသားသုံးရတာ ပိုစိတ်ချတယ်လို့ ခံစားကြပါတယ်။"
+        },
+        {
+          "en": "Although digital payments will gradually take a bigger role, going 100% cashless is not realistic yet. In my view, the healthiest balance is keeping both options open so every customer can choose what works best.",
+          "mm": "ဒစ်ဂျစ်တယ်ငွေပေးချေမှုက တဖြည်းဖြည်း ပိုအရေးပါလာမှာဖြစ်ပေမဲ့ ၁၀၀% ငွေသားမဲ့စနစ်ကတော့ လက်တွေ့မကျသေးပါဘူး။ ကျွန်တော့်အမြင်အရ ဖောက်သည်တိုင်း ကိုယ်အဆင်ပြေရာ ရွေးနိုင်အောင် နည်းလမ်းနှစ်မျိုးလုံး ဖွင့်ထားတာက အမျှတဆုံးပါ။"
+        }
+      ],
+      "glossary": [
+        { "word": "convenient", "partOfSpeech": "adjective", "mm": "အဆင်ပြေလွယ်ကူသော", "phonetic": "/kənˈviː.ni.ənt/" },
+        { "word": "reliable", "partOfSpeech": "adjective", "mm": "စိတ်ချအားကိုးရသော", "phonetic": "/rɪˈlaɪ.ə.bəl/" },
+        { "word": "privacy", "partOfSpeech": "noun", "mm": "ကိုယ်ရေးလုံခြုံမှု", "phonetic": "/ˈprɪv.ə.si/" },
+        { "word": "elderly", "partOfSpeech": "adjective", "mm": "သက်ကြီးရွယ်အိုဖြစ်သော", "phonetic": "/ˈel.dəl.i/" },
+        { "word": "balance", "partOfSpeech": "noun", "mm": "မျှတမှု / ဟန်ချက်", "phonetic": "/ˈbæl.əns/" },
+        { "word": "gradually", "partOfSpeech": "adverb", "mm": "တဖြည်းဖြည်းချင်း", "phonetic": "/ˈɡrædʒ.u.ə.li/" }
+      ]
+    },
+    {
+      "id": "b1-u2-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Benefits for Shop Owners",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "According to Paragraph 2, how do shop owners benefit from digital payments?",
+      "promptMm": "စာပိုဒ် (၂) အရ ဆိုင်ရှင်တွေက ဒစ်ဂျစ်တယ်ငွေပေးချေမှုကနေ ဘယ်လိုအကျိုးကျေးဇူး ရကြသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "They never have to pay taxes." },
+        { "id": "b", "textEn": "They do not have to worry about running out of small change." },
+        { "id": "c", "textEn": "They can charge higher prices for QR payments." },
+        { "id": "d", "textEn": "They get free mobile phones." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Digital payments remove the hassle of keeping small change on hand.",
+      "feedbackMm": "မှန်ပါတယ်။ အကြွေပြတ်မှာ မပူရတော့တဲ့ အကျိုးကျေးဇူး ရကြပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Author's Conclusion",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Read Paragraph 4 and decide if the statement is True or False.",
+      "promptMm": "စာပိုဒ် (၄) ကို ဖတ်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "excerptEn": "Although digital payments will gradually take a bigger role, going 100% cashless is not realistic yet.",
+      "statementEn": "The writer believes cities should ban cash immediately and go 100% cashless.",
+      "statementMm": "စာရေးသူက မြို့ကြီးတွေမှာ ငွေသားကို ချက်ချင်းပိတ်ပင်ပြီး ၁၀၀% ငွေသားမဲ့စနစ် သွားသင့်တယ်လို့ ယုံကြည်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The writer argues that going 100% cashless is not realistic yet and recommends keeping both options open.",
+      "feedbackMm": "မှားပါတယ်။ ၁၀၀% ငွေသားမဲ့စနစ်က လက်တွေ့မကျသေးဘဲ နည်းလမ်းနှစ်မျိုးလုံး ဖွင့်ထားတာက အမျှတဆုံးလို့ ဆိုထားပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Practical Drawbacks",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၃)",
+      "promptEn": "Which of the following is NOT mentioned as a drawback of mobile payments in Paragraph 3?",
+      "promptMm": "စာပိုဒ် (၃) မှာ မိုဘိုင်းငွေပေးချေမှုရဲ့ အားနည်းချက်အဖြစ် မဖော်ပြထားတဲ့အချက်က ဘယ်ဟာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Depending on reliable internet and phone battery" },
+        { "id": "b", "textEn": "Worrying about privacy or sending money to the wrong account" },
+        { "id": "c", "textEn": "Elderly shoppers feeling safer with cash" },
+        { "id": "d", "textEn": "Banknotes tearing too easily in the rain" }
+      ],
+      "correctOptionId": "d",
+      "feedbackEn": "Spot on! Tearing banknotes is never mentioned in the article.",
+      "feedbackMm": "မှန်ပါတယ်။ မိုးရွာရင် ငွေစက္ကူပြဲတာအကြောင်း ဆောင်းပါးမှာ မပါပါဘူး။"
+    },
+    {
+      "id": "b1-u2-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4 (Typed)",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၄ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Type two vocabulary words from the article to complete this summary.",
+      "promptMm": "ဆောင်းပါးထဲက ဝေါဟာရ (၂) လုံးကို ရိုက်ထည့်ပြီး အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Mobile wallets depend on a ",
+        " internet connection, so keeping both cash and QR is the healthiest ",
+        "."
+      ],
+      "correctAnswers": ["reliable", "balance"],
+      "hintMm": "'စိတ်ချအားကိုးရသော' (r နဲ့စ) နဲ့ 'မျှတမှု' (b နဲ့စ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great reading! Both 'reliable' and 'balance' fit the context accurately.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'reliable' နဲ့ 'balance' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Supporters argue that... / Critics point out that...",
+          "mm": "ထောက်ခံသူများက ... ဟုဆိုကြသည် / ဝေဖန်သူများက ... ဟုထောက်ပြကြသည်"
+        },
+        {
+          "en": "Despite growing popularity, ...",
+          "mm": "လူသုံးများလာသော်လည်း ..."
+        },
+        {
+          "en": "In my view, the healthiest balance is...",
+          "mm": "ကျွန်တော့်အမြင်အရ အမျှတဆုံးအဖြေမှာ ..."
+        }
+      ],
+      "closingNoteEn": "Next, write your own balanced B1 opinion paragraph!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ကိုယ်တိုင် မျှတတဲ့ B1 အမြင်စာပိုဒ်တစ်ပိုဒ် ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

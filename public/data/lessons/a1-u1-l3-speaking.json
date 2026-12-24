@@ -1,0 +1,146 @@
+{
+  "lessonId": "a1-u1-l3",
+  "unitId": "a1-u1",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Greetings & Introductions: Speaking & Shadowing",
+  "titleMm": "နှုတ်ဆက်ခြင်းနှင့် မိတ်ဆက်ခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u1-l4",
+  "slides": [
+    {
+      "id": "a1-u1-l3-s1",
+      "type": "intro",
+      "titleEn": "Speak With Natural Rhythm",
+      "titleMm": "သဘာဝကျသော အသံအနိမ့်အမြင့်ဖြင့် ပြောဆိုခြင်း",
+      "scenarioEn": "Practice introducing yourself clearly so anyone can understand you right away.",
+      "scenarioMm": "ဘယ်သူမဆို ချက်ချင်းနားလည်နိုင်အောင် မိမိကိုယ်ကို ရှင်းလင်းစွာ မိတ်ဆက်လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Stress the key words in polite greetings and complete a mini roleplay.",
+      "goalMm": "အဓိကစကားလုံးများကို အသံဖိပြောပြီး စကားပြောအတို လေ့ကျင့်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u1-l3-s2",
+      "type": "speaking_model",
+      "targetPhrase": "Nice to meet you!",
+      "syllables": [
+        {
+          "text": "NICE",
+          "stressed": true
+        },
+        {
+          "text": "to",
+          "stressed": false
+        },
+        {
+          "text": "MEET",
+          "stressed": true
+        },
+        {
+          "text": "you",
+          "stressed": false
+        }
+      ],
+      "mmPhonetic": "နိုက်စ် တူ မိ-ချူး",
+      "meaningMm": "တွေ့ရတာ ဝမ်းသာပါတယ်",
+      "usageTipMm": "NICE နဲ့ MEET ကို ခပ်ရှင်းရှင်း အသံဖိပြောပြီး to နဲ့ you ကို ပေါ့ပေါ့လေး ပြောပါ။"
+    },
+    {
+      "id": "a1-u1-l3-s3",
+      "type": "speaking_shadowing",
+      "promptEn": "Listen to the native rhythm, then record yourself saying it aloud.",
+      "promptMm": "မူရင်းအသံကို နားထောင်ပြီး မိမိအသံဖြင့် အသံသွင်းကာ ပြန်နားထောင်ကြည့်ပါ။",
+      "targetText": "Hello! My name is Lin, and I am from Yangon.",
+      "mmPhonetic": "ဟယ်လို! မိုင် နိမ်းမ် အစ်စ် လင်း၊ အန် အိုင်းမ် ဖရွမ် ရန်ကုန်။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u1-l3-s4",
+      "type": "speaking_roleplay",
+      "partnerName": "Alex",
+      "partnerLineEn": "Hi there! Welcome to the club. What is your name?",
+      "partnerLineMm": "ဟိုင်း! ကလပ်ကနေ ကြိုဆိုပါတယ်။ မင်းနာမည် ဘယ်လိုခေါ်လဲ။",
+      "userPromptEn": "Say hello, tell Alex your name, and say 'Nice to meet you!'",
+      "userPromptMm": "နှုတ်ဆက်ပြီး မိမိနာမည်ပြောပါ၊ ပြီးရင် 'Nice to meet you!' လို့ ထည့်ပြောပါ။",
+      "expectedKeywords": [
+        "hello",
+        "name",
+        "nice",
+        "meet"
+      ]
+    },
+    {
+      "id": "a1-u1-l3-s5",
+      "type": "mcq",
+      "promptEn": "Which words should you stress in 'How are you today?'",
+      "promptMm": "'How are you today?' မှာ ဘယ်စကားလုံးတွေကို အဓိက အသံဖိပြောသင့်လဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "HOW and toDAY",
+          "textMm": "HOW နဲ့ toDAY ကို အသံဖိပြောမယ်"
+        },
+        {
+          "id": "b",
+          "textEn": "Only 'are'",
+          "textMm": "'are' တစ်လုံးတည်းကို ဖိပြောမယ်"
+        },
+        {
+          "id": "c",
+          "textEn": "Whisper every word equally",
+          "textMm": "စကားလုံးအားလုံးကို တစ်သံတည်း ပြောမယ်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Content words (HOW, toDAY) carry the stress, making your English sound warm and natural.",
+      "feedbackMm": "အဓိပ္ပာယ်အဓိကပါတဲ့ HOW နဲ့ toDAY ကို အသံဖိပြောရင် ပိုပြီးသဘာဝကျပါတယ်။"
+    },
+    {
+      "id": "a1-u1-l3-s6",
+      "type": "word_order",
+      "promptEn": "Arrange this polite question to ask someone's name.",
+      "promptMm": "တစ်ဖက်လူရဲ့ နာမည်ကို ယဉ်ကျေးစွာ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မင်းနာမည် ဘယ်လိုခေါ်လဲ။",
+      "scrambledWords": [
+        "name?",
+        "your",
+        "is",
+        "What"
+      ],
+      "correctOrder": [
+        "What",
+        "is",
+        "your",
+        "name?"
+      ],
+      "feedbackEn": "Perfect! 'What is your name?' (or 'What's your name?') is clear and polite.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'What is your name?' လို့ မေးနိုင်ပါတယ်။",
+      "srsSeed": {
+        "term": "What is your name?",
+        "meaningMm": "မင်းနာမည် ဘယ်လိုခေါ်လဲ",
+        "exampleEn": "Hello, what is your name?"
+      }
+    },
+    {
+      "id": "a1-u1-l3-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the polite response.",
+      "promptMm": "ယဉ်ကျေးသော အဖြေဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "I am fine, ",
+        " you!"
+      ],
+      "correctAnswers": [
+        "thank"
+      ],
+      "wordBank": [
+        "thank",
+        "hello",
+        "meet"
+      ],
+      "hintMm": "ကျေးဇူးတင်ပါတယ် ဆိုတဲ့စကားလုံးကို ရွေးပါ။",
+      "feedbackEn": "'I am fine, thank you!' is a classic, friendly answer to 'How are you?'.",
+      "feedbackMm": "နေကောင်းလားလို့ မေးတဲ့အခါ 'I am fine, thank you!' လို့ ယဉ်ကျေးစွာ ပြန်ဖြေနိုင်ပါတယ်။"
+    }
+  ]
+}

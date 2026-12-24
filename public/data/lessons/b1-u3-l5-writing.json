@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u3-l5",
+  "unitId": "b1-u3",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Career Goals & Job Interviews: Sentence Writing",
+  "titleMm": "အလုပ်အကိုင်ရည်မှန်းချက်များနှင့် အင်တာဗျူးဖြေဆိုခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u3-l6",
+  "slides": [
+    {
+      "id": "b1-u3-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing a Strong Career Pitch",
+      "titleMm": "ထိရောက်သော ကိုယ်ရေးမိတ်ဆက်စာပိုဒ် ရေးသားခြင်း",
+      "scenarioEn": "A frequent error in English resumes and interviews is writing 'I am working here since 3 years.' Let's lock in the exact Present Perfect Continuous structure and write a confident 4-sentence career bio.",
+      "scenarioMm": "အင်္ဂလိပ် CV နဲ့ အင်တာဗျူးတွေမှာ 'I am working here since 3 years' လို့ မှားရေးတတ်ကြပါတယ်။ မှန်ကန်တဲ့ Present Perfect Continuous ပုံစံကို လေ့ကျင့်ပြီး စာကြောင်း (၄) ကြောင်းပါ career bio တစ်ခု ရေးကြပါမယ်။",
+      "goalEn": "Fix tense/preposition errors and write a 4-sentence 'Tell me about yourself' pitch.",
+      "goalMm": "ကာလနှင့် for/since အမှားများကို ပြင်ဆင်ပြီး စာကြောင်း (၄) ကြောင်းပါ အင်တာဗျူးမိတ်ဆက်စာပိုဒ် ရေးသားမည်။"
+    },
+    {
+      "id": "b1-u3-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Fixing 'am working since' -> 'have been working for'",
+      "titleMm": "အလုပ်သက်တမ်းပြောရာတွင် ကာလနှင့် for/since အမှန်သုံးခြင်း",
+      "patternTitleEn": "Subject + have/has been + V-ing + for/since + Time",
+      "patternTitleMm": "ကတ္တား + have/has been + V-ing + for/since + အချိန်",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော်", "role": "subject" },
+        { "label": "Place/Field", "textMm": "ဒီကုမ္ပဏီမှာ", "role": "object" },
+        { "label": "Duration", "textMm": "သုံးနှစ်ကြာ", "role": "time" },
+        { "label": "Ongoing Verb", "textMm": "အလုပ်လုပ်နေပါပြီ", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "I", "role": "subject" },
+        { "label": "Ongoing Verb", "textEn": "have been working", "role": "verb" },
+        { "label": "Place/Field", "textEn": "at this company", "role": "object" },
+        { "label": "for + Duration", "textEn": "for three years.", "role": "time" }
+      ],
+      "noteMm": "'am working ... since 3 years' လို့ မရေးပါနဲ့။ အတိတ်ကစပြီး အခုထိဆက်လုပ်နေရင် 'have been + V-ing' ကို သုံးပြီး ကြာချိန် (3 years) ရှေ့မှာ 'for' ထည့်ပါ။"
+    },
+    {
+      "id": "b1-u3-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Describing Ongoing Growth",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁) — ဆက်လက်တိုးတက်နေသော စွမ်းရည်",
+      "promptEn": "Arrange the words to describe an ongoing skill you've been building.",
+      "promptMm": "ဆက်လက်တိုးတက်အောင် လေ့ကျင့်နေတဲ့ စွမ်းရည်အကြောင်း ဝါကျစီပါ။",
+      "meaningMm": "ကျွန်တော် မနှစ်ကတည်းက ဒေတာခွဲခြမ်းစိတ်ဖြာမှုစွမ်းရည်ကို တိုးတက်အောင် လေ့ကျင့်နေပါတယ်။",
+      "scrambledWords": ["since", "been", "my", "I", "improving", "data", "have", "skills", "last", "year."],
+      "correctOrder": ["I", "have", "been", "improving", "my", "data", "skills", "since", "last", "year."],
+      "feedbackEn": "Clean B1 sentence! 'I have been improving... since last year.'",
+      "feedbackMm": "ဝါကျအစီအစဉ်နဲ့ ကာလအသုံးအနှုန်း အရမ်းမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Cover Letter Phrasing",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂) — Cover Letter အသုံးအနှုန်း",
+      "promptEn": "Choose the right words to complete this professional closing.",
+      "promptMm": "ပရော်ဖက်ရှင်နယ် အဆုံးသတ်ဝါကျဖြစ်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I would welcome the ",
+        " to ",
+        " with your regional design team."
+      ],
+      "correctAnswers": ["opportunity", "collaborate"],
+      "wordBank": ["opportunity", "collaborate", "candidate", "promote"],
+      "hintMm": "'အခွင့်အလမ်း' (opportunity) နဲ့ 'ပူးပေါင်းလုပ်ဆောင်သည်' (collaborate) ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! 'welcome the opportunity to collaborate' sounds polished and enthusiastic.",
+      "feedbackMm": "မှန်ပါတယ်။ 'welcome the opportunity to collaborate' က အလုပ်လျှောက်လွှာတွေမှာ အရမ်းကောင်းတဲ့ စကားစုပါ။"
+    },
+    {
+      "id": "b1-u3-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Tense & Preposition",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃) — ကိုယ်တိုင်ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two missing words (verb + preposition) to complete the sentence.",
+      "promptMm": "လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "She has ",
+        " leading the sales team ",
+        " 2024."
+      ],
+      "correctAnswers": ["been", "since"],
+      "hintMm": "'has ___ leading' (been) နဲ့ စတင်တဲ့နှစ် 2024 ရှေ့မှာ 'since' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent! 'has been leading ... since 2024' is 100% accurate.",
+      "feedbackMm": "တော်လိုက်တာ။ 'been' နဲ့ 'since' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: 'Tell Me About Yourself' Pitch",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — အင်တာဗျူး ကိုယ်ရေးမိတ်ဆက်",
+      "promptEn": "Write a 4-sentence self-introduction for a job interview or LinkedIn bio. Include: (1) what you 'have been' doing with 'for' or 'since', (2) your main responsibility or a recent achievement, (3) one key strength, and (4) the new challenge or goal you are looking for next.",
+      "promptMm": "အင်တာဗျူး သို့မဟုတ် LinkedIn bio အတွက် စာကြောင်း (၄) ကြောင်းပါ ကိုယ်ရေးမိတ်ဆက်ရေးပါ။ (၁) 'have been + V-ing' နှင့် 'for/since'၊ (၂) အဓိကတာဝန် သို့မဟုတ် အောင်မြင်မှု၊ (၃) အားသာချက်တစ်ခု၊ (၄) နောက်ထပ်ရှာဖွေနေသော စိန်ခေါ်မှု/ရည်မှန်းချက် ထည့်ရေးပါ။",
+      "minWords": 30,
+      "placeholderEn": "I have been working / studying... My main responsibility is... My biggest strength is... Next, I'm looking for...",
+      "requiredKeywords": ["have been", "strength"],
+      "selfCheckItems": [
+        {
+          "en": "I used 'have been + V-ing' with 'for' (duration) or 'since' (start point).",
+          "mm": "'have been + V-ing' ကို 'for' သို့မဟုတ် 'since' နှင့် မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "I described a clear responsibility or achievement plus one key strength.",
+          "mm": "တာဝန်/အောင်မြင်မှုနှင့် အားသာချက်တစ်ခုကို ရှင်းလင်းစွာ ဖော်ပြထားသည်။"
+        },
+        {
+          "en": "I ended with a positive future career goal or challenge.",
+          "mm": "အပြုသဘောဆောင်သော အနာဂတ်ရည်မှန်းချက်ဖြင့် အဆုံးသတ်ထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "I have been working as a graphic designer for three years, and since 2024 I have also been leading UI projects for mobile apps. My main responsibility is collaborating with developers to deliver clean, user-friendly screens on time. My biggest strength is staying calm and adaptable when client requirements change suddenly. Next, I'm looking for a new challenge where I can mentor junior designers and grow into a product design lead.",
+      "modelAnswerMm": "ကျွန်တော် ဂရပ်ဖစ်ဒီဇိုင်နာအဖြစ် အလုပ်လုပ်နေတာ သုံးနှစ်ရှိပါပြီ၊ ၂၀၂၄ ကတည်းက မိုဘိုင်း app တွေအတွက် UI ပရောဂျက်တွေကိုပါ ဦးဆောင်နေပါတယ်။ အဓိကတာဝန်က developer တွေနဲ့ ပူးပေါင်းပြီး သပ်ရပ်လွယ်ကူတဲ့ screen တွေကို အချိန်မီပြီးစီးအောင် လုပ်ပေးရတာပါ။ ကျွန်တော့်အကြီးဆုံးအားသာချက်က client လိုအပ်ချက် ရုတ်တရက်ပြောင်းလဲတဲ့အခါ တည်တည်ငြိမ်ငြိမ် အလိုက်သင့်ပြောင်းလဲနိုင်တာပါ။ နောက်တစ်ဆင့်အနေနဲ့ ဂျူနီယာဒီဇိုင်နာတွေကို လမ်းညွှန်ပေးပြီး product design lead ဖြစ်လာနိုင်မယ့် စိန်ခေါ်မှုအသစ်တစ်ခု ရှာဖွေနေပါတယ်။",
+      "feedbackEn": "Strong career pitch! Compare your verb tenses and structure with the model answer.",
+      "feedbackMm": "အင်တာဗျူးမိတ်ဆက်စာပိုဒ် အရမ်းကောင်းပါတယ်။ နမူနာအဖြေနဲ့ တိုက်စစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u3-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I have been working/studying ... for [duration] / since [start point].",
+          "mm": "အတိတ်မှယခုအထိ ဆက်လက်လုပ်ကိုင်နေသော အတွေ့အကြုံ"
+        },
+        {
+          "en": "My main responsibility is... / My biggest strength is...",
+          "mm": "အဓိကတာဝန်နှင့် အားသာချက် ဖော်ပြခြင်း"
+        },
+        {
+          "en": "I'm looking for a new challenge where I can...",
+          "mm": "အနာဂတ်တိုးတက်မှု ရည်မှန်းချက် ဖော်ပြခြင်း"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 3 Boss Quiz? Score 80%+ to master Career Goals & Job Interviews!",
+      "closingNoteMm": "B1 Unit 3 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက်ရအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

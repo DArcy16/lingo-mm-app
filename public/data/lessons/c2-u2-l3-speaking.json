@@ -1,0 +1,205 @@
+{
+  "lessonId": "c2-u2-l3",
+  "unitId": "c2-u2",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Cross-Cultural Synthesis: Speaking & Shadowing",
+  "titleMm": "ယဉ်ကျေးမှုစုံ ပေါင်းစပ်နားလည်မှု — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u2-l4",
+  "slides": [
+    {
+      "id": "c2-u2-l3-s1",
+      "type": "intro",
+      "titleEn": "Mediating Across Cultures with Calm Precision",
+      "titleMm": "ယဉ်ကျေးမှုများကြား တည်ငြိမ်တိကျစွာ ပေါင်းကူးပြောဆိုခြင်း",
+      "scenarioEn": "As a bilingual C2 communicator, you are often the bridge in the room—explaining local pragmatics to international partners without sounding defensive, and translating blunt feedback for local teams without losing urgency.",
+      "scenarioMm": "ဘာသာစကားနှစ်မျိုးကျွမ်းကျင်သော C2 ပြောဆိုသူတစ်ဦးအနေဖြင့် သင်သည် အစည်းအဝေးခန်းအတွင်း ပေါင်းကူးတံတား ဖြစ်လေ့ရှိသည်။ နိုင်ငံတကာမိတ်ဖက်များအား ဒေသဓလေ့ကို ခုခံကာကွယ်သည့်ဟန်မပေါ်ဘဲ ရှင်းပြနိုင်သကဲ့သို့ ပြတ်သားသော တုံ့ပြန်ချက်များကိုလည်း အရေးကြီးမှုမလျော့စေဘဲ မျှဝေနိုင်ရမည်။",
+      "goalEn": "Deliver non-defensive reframing, neutral contrasts, and 'Only when' inversion at 1.1x native pace.",
+      "goalMm": "1.1x မြန်နှုန်းဖြင့် ဘက်မလိုက်သော နှိုင်းယှဉ်ရှင်းလင်းချက်နှင့် 'Only when' inversion တို့ကို သဘာဝကျစွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "c2-u2-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C2 Cross-Cultural Bridge Model",
+      "titleMm": "C2 ယဉ်ကျေးမှုပေါင်းကူး စံပြဝါကျ",
+      "targetPhrase": "Far from signaling evasion, high-context deference often preserves relational harmony while delicate terms are negotiated.",
+      "syllables": "Far from SIG-nal-ing e-VA-sion, | high-CON-text DEF-er-ence | OF-ten pre-SERVES re-LA-tion-al HAR-mo-ny | while DEL-i-cate terms are ne-GO-ti-a-ted.",
+      "mmPhonetic": "ဖား ဖရွမ် ဆစ်ဂ်-နယ်လ်-လင်း အီ-ဗေး-ရှင်း | ဟိုင်း-ကွန်-တက်စ် ဒက်ဖ်-ဖရန့် | အော့ဖ်-တန် ပရီ-ဇာ့ဗ်စ် ရီ-လေး-ရှင်-နယ်လ် ဟာ-မို-နီ | ဝှိုင်းလ် ဒယ်လ်-လီ-ကိတ် ထမ်းစ် အာ နီ-ဂို-ရှီ-အေး-တက်ဒ်",
+      "meaningMm": "ရှောင်လွှဲခြင်းကို ပြသသည်မှာ လုံးဝမဟုတ်ဘဲ အရိပ်အမြွက်အခြေပြု ရိုသေလေးစားမှုသည် သိမ်မွေ့သော စည်းကမ်းချက်များကို ညှိနှိုင်းနေစဉ် ဆက်ဆံရေးသဟဇာတဖြစ်မှုကို ထိန်းသိမ်းပေးလေ့ရှိသည်။",
+      "usageTipMm": "'evasion' အပြီးတွင် ခဏရပ်ကာ တည်ငြိမ်သော ရှင်းလင်းပြောဆိုဟန်ဖြင့် ဆက်ပြောခြင်းက ခုခံကာကွယ်သည့်လေသံ မပေါ်စေဘဲ ယုံကြည်မှုကို မြှင့်တင်ပေးသည်။"
+    },
+    {
+      "id": "c2-u2-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 1: Neutral Cultural Contrast",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — ဘက်မလိုက်သော ယဉ်ကျေးမှုနှိုင်းယှဉ်ချက်",
+      "promptEn": "Keep your tone even and analytical, stressing 'explicit candor' and 'relational warmth'.",
+      "promptMm": "တည်ငြိမ်သုံးသပ်သော လေသံဖြင့် 'explicit candor' နှင့် 'relational warmth' တို့ကို ဖိထွက်လိုက်ဆိုပါ။",
+      "targetText": "Whereas low-context partners equate explicit candor with respect, high-context interlocutors often express that same respect through relational warmth.",
+      "mmPhonetic": "ဝှဲ-အက်စ် လိုး-ကွန်-တက်စ် ပါ့တ်-နာစ် အီ-ကွိတ် အစ်ခ်-စပလစ်-ဆစ် ကန်-ဒါ ဝစ်သ် ရီ-စပက် | ဟိုင်း-ကွန်-တက်စ် အင်-တာ-လော့ခ်-ယူ-တာစ် အော့ဖ်-တန် အစ်ခ်-စပရက်စ် သက် ဆိမ်း ရီ-စပက် သရူး ရီ-လေး-ရှင်-နယ်လ် ဝေါ့မ်သ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u2-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 2: 'Only when' Inversion",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — 'Only when' Inversion",
+      "promptEn": "Lift your intonation slightly on 'aloud' before landing firmly on 'can genuine calibration begin'.",
+      "promptMm": "'aloud' တွင် အသံအနည်းငယ်တင်ပြီး 'can genuine calibration begin' ကို ပြတ်သားတည်ငြိမ်စွာ ပိတ်သိမ်းလိုက်ဆိုပါ။",
+      "targetText": "Only when both teams make their unspoken pragmatics explicit aloud can genuine cross-cultural calibration begin.",
+      "mmPhonetic": "အုန်း-လီ ဝှန် ဘို့သ် ထီးမ်စ် မိတ်ခ် သဲ အန်-စပိုး-ကန် ပရက်ဂ်-မက်-တစ်ခ်စ် အစ်ခ်-စပလစ်-ဆစ် အ-လောက်ဒ် | ကန် ဂျန်-ညူ-အင် ခရော့စ်-ကယ်လ်-ချာ-ရယ်လ် ကယ်လ်-လီ-ဘရေး-ရှင်း ဘီ-ဂင်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u2-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Reframing Indirect Feedback for a European Partner",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ — ဥရောပမိတ်ဖက်အား သွယ်ဝိုက်တုံ့ပြန်ချက်ကို ရှင်းပြခြင်း",
+      "partnerName": "Mr. Henrik Lind",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Whenever the Yangon engineers say a target is 'a bit tight,' I worry they aren't being transparent with us. Why not just say no?",
+      "partnerLineMm": "ရန်ကုန်က အင်ဂျင်နီယာတွေ 'အချိန်နည်းနည်းကျပ်တယ်' လို့ ပြောတိုင်း ကျွန်တော်တို့ကို ပွင့်ပွင့်လင်းလင်း မပြောဘူးလားလို့ စိုးရိမ်မိတယ်။ မဖြစ်နိုင်ဘူးလို့ တိုက်ရိုက်ဘာလို့မပြောတာလဲ။",
+      "userPromptEn": "Reframe the engineering team's response using 'Far from...' and explain high-context pragmatics calmly without blaming either culture.",
+      "userPromptMm": "'Far from...' ကို အသုံးပြု၍ မည်သည့်ယဉ်ကျေးမှုကိုမျှ အပြစ်မတင်ဘဲ အင်ဂျင်နီယာအဖွဲ့၏ high-context pragmatics ကို တည်ငြိမ်စွာ ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "far from",
+        "high-context",
+        "pragmatics",
+        "calibration",
+        "respect"
+      ]
+    },
+    {
+      "id": "c2-u2-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Proposing Operational Syncretism",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ — လက်တွေ့ယဉ်ကျေးမှုပေါင်းစပ်မှု အဆိုပြုခြင်း",
+      "partnerName": "Daw Zin Mar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our cross-border product team is split between Berlin and Yangon. How should we structure our weekly reviews so neither side feels steamrolled or unheard?",
+      "partnerLineMm": "ကျွန်မတို့ရဲ့ ထုတ်ကုန်အဖွဲ့က ဘာလင်နဲ့ ရန်ကုန် နှစ်နေရာခွဲနေတယ်။ ဘယ်ဘက်ကမှ ဖိအားပေးခံရတာ ဒါမှမဟုတ် အသံမကြားရတာမျိုး မဖြစ်အောင် အပတ်စဉ်သုံးသပ်ပွဲကို ဘယ်လိုစီစဉ်သင့်လဲ။",
+      "userPromptEn": "Use 'Whereas...' and 'Only when...' inversion to propose a hybrid routine combining written directness with relational check-ins.",
+      "userPromptMm": "'Whereas...' နှင့် 'Only when...' inversion တို့ကို သုံး၍ စာဖြင့်တိကျစွာ တင်ပြခြင်းနှင့် ဆက်ဆံရေးနွေးထွေးသော ဆွေးနွေးမှုတို့ကို ပေါင်းစပ်သည့် နည်းလမ်းအဆိုပြုပါ။",
+      "expectedKeywords": [
+        "whereas",
+        "only when",
+        "syncretism",
+        "calibration",
+        "interlocutor"
+      ]
+    },
+    {
+      "id": "c2-u2-l3-s7",
+      "type": "mcq",
+      "titleEn": "Diplomatic Mediation Register",
+      "titleMm": "ယဉ်ကျေးမှုညှိနှိုင်းရေး လေသံစစ်ဆေးခြင်း",
+      "promptEn": "Which spoken explanation best bridges a cross-cultural disagreement without stereotyping either side?",
+      "promptMm": "မည်သည့်ဘက်ကိုမျှ တစ်ဖက်သတ်မဆန်ဘဲ ယဉ်ကျေးမှုသဘောထားကွဲလွဲမှုကို အကောင်းဆုံးပေါင်းကူးရှင်းပြသည့် စကားရပ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Western managers are always too aggressive, while Asian teams never speak up.",
+          "textMm": "အနောက်တိုင်းမန်နေဂျာတွေက အမြဲတမ်းရန်လိုပြီး အာရှအဖွဲ့တွေက ဘယ်တော့မှ မပြောရဲကြဘူး။"
+        },
+        {
+          "id": "b",
+          "textEn": "Whereas one norm signals respect through directness, the other signals it through face-saving restraint—so let's align our shared cues.",
+          "textMm": "ဓလေ့တစ်ခုက တိုက်ရိုက်ပြောဆိုခြင်းဖြင့် လေးစားမှုကိုပြပြီး နောက်တစ်ခုက မျက်နှာထိန်းသိမ်းခြင်းဖြင့် ပြသတာကြောင့် နှစ်ဖက်နားလည်မယ့် အချက်ပြပုံစံကို ညှိယူကြရအောင်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Everyone just needs to forget their own culture and follow headquarters rules.",
+          "textMm": "လူတိုင်း ကိုယ့်ယဉ်ကျေးမှုကို မေ့လိုက်ပြီး ရုံးချုပ်စည်းကမ်းအတိုင်းပဲ လိုက်နာသင့်တယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Culture does not affect business communication at all as long as everyone knows English.",
+          "textMm": "လူတိုင်း အင်္ဂလိပ်စကားတတ်နေသရွေ့ ယဉ်ကျေးမှုက စီးပွားရေးဆက်သွယ်ရေးအပေါ် လုံးဝသက်ရောက်မှုမရှိပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on—framing both norms as different expressions of respect avoids stereotyping and invites immediate calibration.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ဓလေ့နှစ်ခုလုံးကို လေးစားမှုဖော်ပြပုံ မတူညီခြင်းအဖြစ် တင်ပြခြင်းက တစ်ဖက်သတ်စွဲမှတ်မှုကို ရှောင်ရှားပြီး ချိန်ညှိမှုကို ဖိတ်ခေါ်ပေးသည်။"
+    },
+    {
+      "id": "c2-u2-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Cross-Cultural Concepts to Pragmatic Meaning",
+      "titleMm": "ယဉ်ကျေးမှုစုံ သဘောတရားများနှင့် လက်တွေ့အနက် တွဲစပ်ခြင်း",
+      "promptEn": "Match each C2 term to its practical role in intercultural communication.",
+      "promptMm": "C2 ဝေါဟာရတစ်ခုစီကို ယဉ်ကျေးမှုစုံ ဆက်သွယ်ရေးရှိ လက်တွေ့အခန်းကဏ္ဍနှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "idiomatic rendering",
+          "rightMm": "စကားလုံးတိုက်ရိုက်မဟုတ်ဘဲ သဘာဝကျသော အနက်ပြန်ဆိုခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "pragmatic calibration",
+          "rightMm": "မတူညီသော ဆက်သွယ်ရေးအချက်ပြများကို နှစ်ဖက်နားလည်အောင် ချိန်ညှိခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "operational syncretism",
+          "rightMm": "မတူညီသော ယဉ်ကျေးမှုလုပ်ထုံးလုပ်နည်းများကို လက်တွေ့ပေါင်းစပ်ခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "high-context cue",
+          "rightMm": "တိုက်ရိုက်မပြောဘဲ လေသံနှင့် ရပ်တန့်ချိန်ဖြင့် အချက်ပြခြင်း"
+        }
+      ],
+      "feedbackEn": "Accurate mapping across all four intercultural concepts.",
+      "feedbackMm": "သဘောတရား ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u2-l3-s9",
+      "type": "word_order",
+      "titleEn": "Construct a Spoken 'Only when' Inversion",
+      "titleMm": "'Only when' Inversion ပြောဆိုမှုဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Order the segments to build a polished C2 spoken conclusion.",
+      "promptMm": "အဆင့်မြင့် C2 ပြောဆိုမှု နိဂုံးချုပ်ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့၏ စကားပြောဖက်များ၏ မပြောဘဲထားသော ဘာသာစကားအသုံးချပုံကို နားလည်မှသာ ယဉ်ကျေးမှုစုံ ပေါင်းစပ်မှု အောင်မြင်နိုင်မည်ဖြစ်သည်။",
+      "scrambledWords": [
+        "can genuine syncretism",
+        "Only when we decode",
+        "our interlocutors' pragmatics",
+        "take root."
+      ],
+      "correctOrder": [
+        "Only when we decode",
+        "our interlocutors' pragmatics",
+        "can genuine syncretism",
+        "take root."
+      ],
+      "feedbackEn": "Clean inversion ('Only when we decode ... can genuine syncretism take root').",
+      "feedbackMm": "သဒ္ဒါနှင့် စည်းချက်နှစ်မျိုးလုံး ပြည့်စုံသော inversion ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Far from signaling evasion, ...",
+          "mm": "ရှောင်လွှဲခြင်းကို ပြသသည်မဟုတ်ဘဲ..."
+        },
+        {
+          "en": "Whereas low-context partners..., high-context interlocutors...",
+          "mm": "တိုက်ရိုက်ဆက်သွယ်ရေးမိတ်ဖက်များက... ချိန်တွင် အရိပ်အမြွက်အခြေပြု စကားပြောဖက်များက..."
+        },
+        {
+          "en": "Only when both sides..., can calibration begin.",
+          "mm": "နှစ်ဖက်စလုံး...မှသာ ချိန်ညှိမှုစတင်နိုင်မည်။"
+        }
+      ],
+      "closingNoteEn": "Next, you will read an academic strategy article on pragmatic calibration and code-switching in global partnerships.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် နိုင်ငံတကာမိတ်ဖက်လုပ်ငန်းများရှိ ယဉ်ကျေးမှုချိန်ညှိခြင်းနှင့် code-switching ဆိုင်ရာ ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

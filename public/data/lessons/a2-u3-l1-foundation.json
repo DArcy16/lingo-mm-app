@@ -1,0 +1,205 @@
+{
+  "lessonId": "a2-u3-l1",
+  "unitId": "a2-u3",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Shopping & Services: Foundation & Core Vocab",
+  "titleMm": "ဈေးဝယ်ခြင်းနှင့် ဝန်ဆောင်မှုများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u3-l2",
+  "slides": [
+    {
+      "id": "a2-u3-l1-s1",
+      "type": "intro",
+      "titleEn": "Smart Shopping & Services",
+      "titleMm": "ဈေးဝယ်ခြင်းနှင့် ဝန်ဆောင်မှုအသုံးအနှုန်းများ",
+      "scenarioEn": "Whether you are trying on clothes at a mall, asking for a discount, or exchanging an online order, these A2 words and patterns help you shop with ease.",
+      "scenarioMm": "ရှော့ပင်းမောလ်မှာ အဝတ်အစားစမ်းဝတ်တာဖြစ်ဖြစ်၊ လျှော့ဈေးမေးတာဖြစ်ဖြစ်၊ အွန်လိုင်းကမှာထားတဲ့ပစ္စည်း ပြန်လဲတာဖြစ်ဖြစ် အလွယ်တကူပြောနိုင်ဖို့ ဝေါဟာရတွေနဲ့ ဝါကျပုံစံတွေကို လေ့လာကြရအောင်။",
+      "goalEn": "Use shopping & service vocabulary and express fit or value with 'too + adj' and 'not + adj + enough'.",
+      "goalMm": "ဈေးဝယ်နဲ့ ဝန်ဆောင်မှုဝေါဟာရတွေကို သုံးတတ်ပြီး 'too + adj' နဲ့ 'not + adj + enough' ကို မှန်ကန်စွာ သုံးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "receipt", "mm": "ပြေစာ / ဘောက်ချာ", "phonetic": "ရီ-ဆိ(တ်)" },
+        { "word": "exchange", "mm": "ပစ္စည်းပြန်လဲသည်", "phonetic": "အစ်ခ်စ်-ချိန်းဂျ်" },
+        { "word": "discount", "mm": "လျှော့ဈေး", "phonetic": "ဒစ်စ်-ကောင့်" },
+        { "word": "delivery", "mm": "ပို့ဆောင်မှု", "phonetic": "ဒီ-လစ်-ဗာ-ရီ" }
+      ]
+    },
+    {
+      "id": "a2-u3-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Shopping & Customer Service",
+      "titleMm": "ဈေးဝယ်နှင့် ဝန်ဆောင်မှု ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "receipt",
+          "partOfSpeech": "noun",
+          "phonetic": "/rɪˈsiːt/",
+          "mm": "ပြေစာ / ဘောက်ချာ",
+          "exampleEn": "Please keep your receipt if you want to exchange it.",
+          "exampleMm": "ပစ္စည်းပြန်လဲချင်ရင် ပြေစာလေး သိမ်းထားပေးပါ။"
+        },
+        {
+          "id": "v2",
+          "word": "exchange",
+          "partOfSpeech": "verb / noun",
+          "phonetic": "/ɪksˈtʃeɪndʒ/",
+          "mm": "အစားထိုးပြန်လဲသည်",
+          "exampleEn": "Could I exchange this shirt for a larger size?",
+          "exampleMm": "ဒီရှပ်အင်္ကျီကို ဆိုက်ပိုကြီးတာတစ်ထည်နဲ့ ပြန်လဲလို့ရမလား?"
+        },
+        {
+          "id": "v3",
+          "word": "refund",
+          "partOfSpeech": "noun / verb",
+          "phonetic": "/ˈriː.fʌnd/",
+          "mm": "ငွေပြန်အမ်းခြင်း",
+          "exampleEn": "They gave me a full refund for the damaged bag.",
+          "exampleMm": "ပျက်စီးနေတဲ့အိတ်အတွက် သူတို့ ငွေအပြည့်ပြန်အမ်းပေးခဲ့တယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "discount",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈdɪs.kaʊnt/",
+          "mm": "လျှော့ဈေး",
+          "exampleEn": "There is a twenty percent discount today.",
+          "exampleMm": "ဒီနေ့ ၂၀ ရာခိုင်နှုန်း လျှော့ဈေးရှိတယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "size",
+          "partOfSpeech": "noun",
+          "phonetic": "/saɪz/",
+          "mm": "အရွယ်အစား / ဆိုက်",
+          "exampleEn": "Do you have these sneakers in size 41?",
+          "exampleMm": "ဒီဖိနပ် ဆိုက် ၄၁ ရှိပါသလား?"
+        },
+        {
+          "id": "v6",
+          "word": "fitting room",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈfɪt.ɪŋ ruːm/",
+          "mm": "အဝတ်အစားစမ်းဝတ်ခန်း",
+          "exampleEn": "Excuse me, where is the fitting room?",
+          "exampleMm": "တစ်ဆိတ်လောက်၊ အဝတ်စမ်းဝတ်ခန်း ဘယ်နားမှာလဲ?"
+        },
+        {
+          "id": "v7",
+          "word": "delivery",
+          "partOfSpeech": "noun",
+          "phonetic": "/dɪˈlɪv.ər.i/",
+          "mm": "အိမ်အရောက်ပို့ဆောင်မှု",
+          "exampleEn": "Online delivery takes two days to Mandalay.",
+          "exampleMm": "အွန်လိုင်းပို့ဆောင်မှုက မန္တလေးကို နှစ်ရက်ကြာပါတယ်။"
+        },
+        {
+          "id": "v8",
+          "word": "customer service",
+          "partOfSpeech": "noun phrase",
+          "phonetic": "/ˌkʌs.tə.mər ˈsɜː.vɪs/",
+          "mm": "ဖောက်သည်ဝန်ဆောင်မှု",
+          "exampleEn": "This shop has very helpful customer service.",
+          "exampleMm": "ဒီဆိုင်က ဖောက်သည်ဝန်ဆောင်မှု အရမ်းကောင်းတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "'too + Adjective' vs. 'not + Adjective + enough'",
+      "titleMm": "'too + Adjective' နှင့် 'not + Adjective + enough' သုံးနည်း",
+      "ruleTitleEn": "Saying Something Doesn't Fit Right",
+      "ruleTitleMm": "အရွယ်အစား သို့မဟုတ် ဈေးနှုန်း အဆင်မပြေကြောင်း ပြောပြခြင်း",
+      "explanationEn": "'too' comes BEFORE an adjective (too small = သေးလွန်းတယ်). 'enough' comes AFTER an adjective (not big enough = လုံလောက်အောင်မကြီးဘူး). Notice the opposite positions!",
+      "explanationMm": "'too' က နာမဝိသေသနရဲ့ အရှေ့မှာနေပါတယ် (too small = သေးလွန်းတယ်)။ 'enough' ကတော့ နာမဝိသေသနရဲ့ အနောက်မှာနေပါတယ် (not big enough = လုံလောက်အောင်မကြီးဘူး)။ နေရာချင်းပြောင်းပြန်ဖြစ်တာကို သတိထားပါ!",
+      "formula": "too + Adjective  |  not + Adjective + enough",
+      "examples": [
+        {
+          "en": "This jacket is too tight for me.",
+          "mm": "ဒီဂျာကင်က ကျွန်တော့်အတွက် ကျပ်လွန်းတယ်။",
+          "highlight": "too tight"
+        },
+        {
+          "en": "These shoes are not big enough.",
+          "mm": "ဒီဖိနပ်တွေက လုံလောက်အောင် မကြီးဘူး။",
+          "highlight": "not big enough"
+        },
+        {
+          "en": "The bag is affordable enough for my budget.",
+          "mm": "ဒီအိတ်က ကျွန်တော့်ဘတ်ဂျက်နဲ့ တတ်နိုင်လောက်တဲ့ဈေး ဖြစ်တယ်။",
+          "highlight": "affordable enough"
+        }
+      ]
+    },
+    {
+      "id": "a2-u3-l1-s4",
+      "type": "match_pairs",
+      "titleEn": "Match Shopping Terms",
+      "titleMm": "ဈေးဝယ်ဝေါဟာရများ တွဲပါ",
+      "promptEn": "Match each English shopping word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဈေးဝယ်ဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "receipt", "rightText": "ပြေစာ / ဘောက်ချာ", "audioText": "receipt" },
+        { "id": "p2", "leftText": "exchange", "rightText": "အစားထိုးပြန်လဲသည်", "audioText": "exchange" },
+        { "id": "p3", "leftText": "refund", "rightText": "ငွေပြန်အမ်းခြင်း", "audioText": "refund" },
+        { "id": "p4", "leftText": "fitting room", "rightText": "အဝတ်စမ်းဝတ်ခန်း", "audioText": "fitting room" },
+        { "id": "p5", "leftText": "delivery", "rightText": "ပို့ဆောင်မှု", "audioText": "delivery" }
+      ],
+      "feedbackEn": "Awesome! You know all five practical shopping and service terms.",
+      "feedbackMm": "တော်လိုက်တာ! လက်တွေ့သုံး ဈေးဝယ်နဲ့ ဝန်ဆောင်မှုဝေါဟာရ ၅ လုံးစလုံး မှန်အောင်တွဲနိုင်ခဲ့တယ်။",
+      "srsSeed": {
+        "term": "exchange",
+        "meaningMm": "အစားထိုးပြန်လဲသည်",
+        "exampleEn": "Could I exchange this shirt for a larger size?"
+      }
+    },
+    {
+      "id": "a2-u3-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Using 'too' Correctly",
+      "titleMm": "'too' ကို မှန်ကန်စွာ ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence to say the jacket is tighter than you want.",
+      "promptMm": "ဂျာကင်က ကျပ်လွန်းတယ်လို့ ပြောတဲ့ဝါကျမှန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["This jacket is ", " tight for me. Do you have a medium?"],
+      "correctAnswers": ["too"],
+      "wordBank": ["too", "enough", "many"],
+      "hintMm": "'tight' (ကျပ်သော) ရဲ့ အရှေ့မှာ '...လွန်းတယ်' ဆိုတဲ့စကားလုံး ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'too' goes before the adjective: 'too tight'.",
+      "feedbackMm": "မှန်ပါတယ်! 'too' ကို နာမဝိသေသနရှေ့မှာထားပြီး 'too tight' (ကျပ်လွန်းတယ်) လို့ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "too tight",
+        "meaningMm": "ကျပ်လွန်းသော",
+        "exampleEn": "This jacket is too tight for me."
+      }
+    },
+    {
+      "id": "a2-u3-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an 'enough' Sentence",
+      "titleMm": "'enough' ဝါကျ စီပါ",
+      "promptEn": "Tap the tiles in order. Remember where 'enough' goes!",
+      "promptMm": "'enough' ကို ဘယ်နေရာမှာထားရမလဲ သတိထားပြီး ဝါကျစီပါ။",
+      "meaningMm": "ဒီဖိနပ်တွေက ကျွန်တော့်အတွက် လုံလောက်အောင် မကြီးဘူး။",
+      "scrambledWords": ["for me.", "big enough", "are not", "These shoes"],
+      "correctOrder": ["These shoes", "are not", "big enough", "for me."],
+      "feedbackEn": "Correct! 'enough' always comes AFTER the adjective ('big enough').",
+      "feedbackMm": "မှန်ပါတယ်! 'enough' ကို နာမဝိသေသနနောက်မှာထားပြီး 'big enough' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l1-s7",
+      "type": "recap",
+      "titleEn": "Lesson 1 Cheat Sheet",
+      "titleMm": "သင်ခန်းစာ (၁) အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "receipt / exchange / refund / discount", "mm": "ပြေစာ / ပြန်လဲ / ငွေပြန်အမ်း / လျှော့ဈေး" },
+        { "en": "fitting room / size / delivery", "mm": "အဝတ်စမ်းဝတ်ခန်း / ဆိုက် / ပို့ဆောင်မှု" },
+        { "en": "This jacket is too tight.", "mm": "ဒီဂျာကင်က ကျပ်လွန်းတယ်။ (too + adj)" },
+        { "en": "These shoes are not big enough.", "mm": "ဒီဖိနပ်တွေက လုံလောက်အောင် မကြီးဘူး။ (adj + enough)" }
+      ],
+      "closingNoteEn": "Next, listen to a real shopping dialogue at a clothing store in Yangon!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်က အဝတ်အစားဆိုင်တစ်ဆိုင်မှာ ပြောဆိုပုံကို နားထောင်ကြမယ်!"
+    }
+  ]
+}

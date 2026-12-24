@@ -1,0 +1,183 @@
+{
+  "lessonId": "b2-u5-l4",
+  "unitId": "b2-u5",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "Cooling Concrete Cities: How Green Infrastructure Pays for Itself",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — ကွန်ကရစ်မြို့ကြီးများကို အေးမြစေခြင်း — စိမ်းလန်းအခြေခံအဆောက်အအုံက ဘာကြောင့် ရေရှည်အကျိုးရှိသနည်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u5-l5",
+  "slides": [
+    {
+      "id": "b2-u5-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading an Urban Economics & Climate Essay",
+      "titleMm": "မြို့ပြစီးပွားရေးနှင့် ရာသီဥတုဆိုင်ရာ ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Critics often treat shade trees and permeable streets as decorative luxuries cities cannot afford. Read this B2 report from ASEAN Urban Futures Quarterly to see why green upgrades actually lower long-term public costs.",
+      "scenarioMm": "အရိပ်ရသစ်ပင်များနှင့် မိုးရေစုပ်ယူနိုင်သော လမ်းခင်းပြားများကို မြို့ကြီးများအတွက် အပိုကုန်ကျစရိတ်ဟု ဝေဖန်တတ်ကြပါသည်။ စိမ်းလန်းအဆင့်မြှင့်တင်မှုများက ရေရှည်ကုန်ကျစရိတ်ကို မည်သို့လျှော့ချပေးနိုင်သနည်း ဖတ်ရှုလေ့လာပါ။",
+      "goalEn": "Follow economic-environmental cause-and-effect arguments and master 6 urban-design terms.",
+      "goalMm": "စီးပွားရေးနှင့် သဘာဝပတ်ဝန်းကျင် ဆက်စပ်သုံးသပ်ချက်များကို နားလည်ပြီး မြို့ပြဒီဇိုင်း ဝေါဟာရ (၆) လုံးကို ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "b2-u5-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Cooling Concrete Cities: How Green Infrastructure Pays for Itself",
+      "titleMm": "ကွန်ကရစ်မြို့ကြီးများကို အေးမြစေခြင်း — စိမ်းလန်းအခြေခံအဆောက်အအုံက ဘာကြောင့် ရေရှည်အကျိုးရှိသနည်း",
+      "format": "article",
+      "senderOrAuthor": "ASEAN Urban Futures Quarterly",
+      "paragraphs": [
+        "Across rapidly growing Southeast Asian cities, dense concrete towers and dark paved roads absorb solar radiation all day and release it slowly at night. This urban heat island effect can leave downtown districts four to six degrees Celsius warmer than surrounding rural areas, driving up electricity demand as households run air conditioners around the clock.",
+        "When power grids strain during April heatwaves, the hidden cost of neglecting nature becomes unmistakable. Yet restoring a connected urban tree canopy and installing permeable sidewalks—surfaces that allow rainwater to filter into the soil rather than pooling on streets—simultaneously tackle both heat and seasonal flooding.",
+        "Far from being a luxury expense, green infrastructure often pays for itself within a decade. Retrofitting public buildings with reflective roofs and exterior shading cuts peak cooling bills dramatically, while shaded commercial streets attract more foot traffic for local shops even during midday hours.",
+        "To accelerate adoption, forward-thinking municipalities pair public tree-planting drives with tax incentives for private developers who preserve green courtyards. When cities stop treating nature as decoration and start treating it as essential infrastructure, neighborhoods become both cooler and more economically resilient."
+      ],
+      "glossary": [
+        {
+          "word": "heat island",
+          "mm": "ကွန်ကရစ်နှင့် ကတ္တရာများကြောင့် မြို့ပြဧရိယာက ကျေးလက်ထက် သိသိသာသာ ပိုပူနေသည့် ဖြစ်စဉ်"
+        },
+        {
+          "word": "canopy",
+          "mm": "လမ်းမပေါ်အရိပ်မိုးပေးထားသော သစ်ပင်အုပ်အမိုး"
+        },
+        {
+          "word": "permeable",
+          "mm": "မိုးရေစိမ့်ဝင်စုပ်ယူနိုင်သော"
+        },
+        {
+          "word": "retrofitting",
+          "mm": "ရှိပြီးသား အဆောက်အအုံများတွင် စွမ်းအင်ချွေတာသည့် နည်းပညာအသစ်များ ပြန်လည်တပ်ဆင်ခြင်း"
+        },
+        {
+          "word": "incentive",
+          "mm": "ပါဝင်ဆောင်ရွက်လာအောင် အားပေးသည့် မက်လုံး (ဥပမာ- အခွန်လျှော့ပေါ့မှု)"
+        },
+        {
+          "word": "exacerbate",
+          "mm": "ရှိပြီးသားပြဿနာကို ပိုမိုဆိုးရွားစေသည်"
+        }
+      ]
+    },
+    {
+      "id": "b2-u5-l4-s3",
+      "type": "mcq",
+      "titleEn": "Understand the Urban Heat Island Effect",
+      "titleMm": "မြို့ပြအပူကျွန်းဖြစ်စဉ် (Heat Island) ကို စစ်ဆေးပါ",
+      "promptEn": "According to paragraph 1, why can downtown districts be 4–6°C warmer than nearby rural areas?",
+      "promptMm": "ပထမစာပိုဒ်အရ မြို့လယ်ခေါင်ဧရိယာများသည် အနီးအနားကျေးလက်များထက် ၄ မှ ၆ ဒီဂရီစင်တီဂရိတ် ပိုပူရခြင်းမှာ ဘာကြောင့်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Rural areas receive significantly less sunlight in April.",
+          "textMm": "ဧပြီလတွင် ကျေးလက်ဒေသများက နေရောင်ခြည်နည်းပါးသောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Concrete buildings and dark roads absorb heat all day and release it slowly at night.",
+          "textMm": "ကွန်ကရစ်တိုက်များနှင့် ကတ္တရာလမ်းအနက်များက တစ်နေ့လုံးအပူစုပ်ယူပြီး ညဘက်တွင် ဖြည်းဖြည်းချင်းပြန်ထုတ်သောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Municipal offices prohibit opening windows in summer.",
+          "textMm": "နွေရာသီတွင် ပြတင်းပေါက်မဖွင့်ရန် စည်ပင်က တားမြစ်ထားသောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Permeable sidewalks trap hot air underground.",
+          "textMm": "မိုးရေစုပ်ယူနိုင်သော လူသွားလမ်းများက မြေအောက်တွင် လေပူများ ပိတ်လှောင်ထားသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Dense concrete and dark asphalt store heat throughout the day and radiate it back at night.",
+      "feedbackMm": "မှန်ပါတယ်။ ကွန်ကရစ်နဲ့ ကတ္တရာလမ်းအနက်တွေက တစ်နေ့လုံးနေပူစုပ်ထားပြီး ညဘက်မှာ ပြန်ထုတ်ပေးတာကြောင့် မြို့တွင်းပိုပူရတာပါ။"
+    },
+    {
+      "id": "b2-u5-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Commercial Impact of Shade",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — အရိပ်ရလမ်းများ၏ စီးပွားရေးအကျိုးသက်ရောက်မှု",
+      "promptEn": "Read the excerpt and decide whether the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "excerptEn": "Retrofitting public buildings with reflective roofs and exterior shading cuts peak cooling bills dramatically, while shaded commercial streets attract more foot traffic for local shops even during midday hours.",
+      "statementEn": "Shaded commercial streets tend to hurt local shops by reducing midday foot traffic.",
+      "statementMm": "အရိပ်ရစီးပွားရေးလမ်းများသည် နေ့လယ်ပိုင်း ဈေးဝယ်သူအသွားအလာကို လျော့ကျစေသဖြင့် ဒေသခံဆိုင်များကို ထိခိုက်စေတတ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The article states the exact opposite—shaded commercial streets attract more foot traffic even at midday.",
+      "feedbackMm": "မှားပါတယ်။ အရိပ်ရလမ်းတွေက နေ့လယ်ခင်းအချိန်မှာတောင် ဒေသခံဆိုင်တွေအတွက် ဈေးဝယ်သူအသွားအလာ ပိုများစေတယ်လို့ ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l4-s5",
+      "type": "mcq",
+      "titleEn": "Dual Benefit Check",
+      "titleMm": "နှစ်မျိုးအကျိုးကျေးဇူး စစ်ဆေးခြင်း",
+      "promptEn": "How do permeable sidewalks help cities during monsoon season?",
+      "promptMm": "မိုးရာသီတွင် မိုးရေစုပ်ယူနိုင်သော လူသွားလမ်းများ (permeable sidewalks) က မြို့ကြီးများကို မည်သို့ကူညီပေးသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "They allow rainwater to filter into the soil instead of pooling on streets.",
+          "textMm": "လမ်းမပေါ်ရေဝပ်နေမည့်အစား မိုးရေကို မြေကြီးထဲသို့ စိမ့်ဝင်စေသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "They generate solar electricity from raindrops.",
+          "textMm": "မိုးရေစက်များမှ ဆိုလာလျှပ်စစ်ထုတ်လုပ်ပေးသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "They replace the need for public bus lanes.",
+          "textMm": "အများပြည်သူ ဘတ်စ်ကားလမ်းကြောင်းများ မလိုအပ်တော့စေသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "They eliminate air-conditioning use completely.",
+          "textMm": "အဲယားကွန်းအသုံးပြုမှုကို လုံးဝပျောက်ကွယ်စေသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Filtering rainwater into the soil reduces street pooling and eases pressure on storm drains.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ မိုးရေကို မြေကြီးထဲစိမ့်ဝင်စေခြင်းက လမ်းပေါ်ရေဝပ်တာနဲ့ ရေကြီးတာကို သက်သာစေပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Policy Vocabulary in Context",
+      "titleMm": "စာသားအတွင်းမှ မူဝါဒဝေါဟာရ ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing noun from paragraph 4 meaning 'a reward or tax break that encourages action'.",
+      "promptMm": "စတုတ္ထစာပိုဒ်ထဲမှ 'ပါဝင်ဆောင်ရွက်လာအောင် အားပေးသည့် မက်လုံးများ' ဟု အဓိပ္ပာယ်ရသော နာမ် (အများကိန်း) ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Forward-thinking municipalities offer tax ",
+        " for private developers who preserve green courtyards."
+      ],
+      "correctAnswers": [
+        "incentives"
+      ],
+      "hintMm": "i- ဖြင့်စသော နာမ်အများကိန်း (incentives) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Nailed it! 'Tax incentives' is a high-frequency B2/C1 collocation in urban policy and business.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'tax incentives' (အခွန်လျှော့ပေါ့မက်လုံးများ) ဆိုတာ မူဝါဒနဲ့ စီးပွားရေးဆောင်းပါးတွေမှာ အလွန်အသုံးများပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "urban heat island / tree canopy",
+          "mm": "မြို့ပြအပူကျွန်းဖြစ်စဉ် / သစ်ပင်အုပ်အမိုး"
+        },
+        {
+          "en": "permeable sidewalks / retrofitting",
+          "mm": "မိုးရေစုပ်ယူနိုင်သော လူသွားလမ်း / အဆောက်အအုံအဟောင်း ပြန်လည်အဆင့်မြှင့်တင်ခြင်း"
+        },
+        {
+          "en": "tax incentives for private developers",
+          "mm": "ပုဂ္ဂလိကဆောက်လုပ်ရေးလုပ်ငန်းရှင်များအတွက် အခွန်မက်လုံးများ"
+        }
+      ],
+      "closingNoteEn": "Next, write a concise B2 community sustainability proposal linking root causes to measurable green impact.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ အကြောင်းရင်းနဲ့ လက်တွေ့အကျိုးသက်ရောက်မှုကို ချိတ်ဆက်ထားတဲ့ B2 ရပ်ရွာရေရှည်တည်တံ့ရေး အဆိုပြုစာတိုတစ်စောင် ရေးသားကြပါမယ်။"
+    }
+  ]
+}

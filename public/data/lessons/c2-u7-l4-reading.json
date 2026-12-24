@@ -1,0 +1,186 @@
+{
+  "lessonId": "c2-u7-l4",
+  "unitId": "c2-u7",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "Scientific Synthesis, Peer Review & Frontier Research: Reading Comprehension",
+  "titleMm": "သိပ္ပံနည်းကျ ပေါင်းစပ်သုံးသပ်မှု၊ သုတေသနစိစစ်ချက်နှင့် ရှေ့ပြေးသုတေသန — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u7-l5",
+  "slides": [
+    {
+      "id": "c2-u7-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Meta-Science & Peer-Review Essays",
+      "titleMm": "သိပ္ပံနည်းစနစ်ဆိုင်ရာ ဝေဖန်သုံးသပ်ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a commentary from Frontier Research Review examining how publication bias, pre-registration, and statistical power govern what counts as durable scientific consensus.",
+      "scenarioMm": "ထုတ်ဝေမှုဘက်လိုက်မှု၊ ကြိုတင်မှတ်ပုံတင်ခြင်းနှင့် စာရင်းအင်းအင်အားတို့က ခိုင်မာသော သိပ္ပံသဘောတူညီချက်ကို မည်သို့ပုံဖော်ကြောင်း ဆွေးနွေးသည့် ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Analyze publication bias, pre-registration, longitudinal studies, and statistical power in a C2 essay.",
+      "goalMm": "C2 ဆောင်းပါးအတွင်းရှိ publication bias၊ pre-registration၊ longitudinal လေ့လာမှုနှင့် statistical power တို့ကို ခွဲခြမ်းစိတ်ဖြာနိုင်မည်။"
+    },
+    {
+      "id": "c2-u7-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Rebuilding Scientific Consensus: Beyond the Single Headline Study",
+      "titleMm": "သိပ္ပံသဘောတူညီချက် ပြန်လည်တည်ဆောက်ခြင်း — သတင်းခေါင်းစီးတစ်ခုတည်းထက် ကျော်လွန်၍",
+      "format": "article",
+      "senderOrAuthor": "Dr. Ko Ko Latt — Frontier Research Review",
+      "paragraphs": [
+        "Public confidence in science falters whenever dramatic single-study headlines reverse a year later. Yet the root cause is rarely fraud; more often, it reflects publication bias—journals preferentially printing eye-catching positive results while quietly shelving null findings. Underpowered trials amplify the distortion, mistaking random noise for breakthrough signal.",
+        "To restore reproducibility, frontier disciplines now embrace pre-registration: locking hypotheses and analytic plans in a public registry before examining raw outcomes. Consistent with this reform, longitudinal cohort studies and multi-site meta-analyses increasingly outweigh isolated lab flashes. Granular open datasets allow independent teams to test confounding factors and verify whether an apparent anomaly holds across contexts.",
+        "Notwithstanding the friction these safeguards add to academic publishing, cumulative truth requires patience over spectacle. It remains to be seen whether funding agencies will reward replication as generously as novelty—yet only when verification earns equal prestige does scientific consensus truly endure."
+      ],
+      "glossary": [
+        {
+          "word": "publication bias",
+          "mm": "အပြုသဘောဆောင်ထူးခြားရလဒ်များကိုသာ ဦးစားပေးထုတ်ဝေပြီး ရလဒ်မထွက်သောလေ့လာမှုများကို ချန်လှပ်မှု"
+        },
+        {
+          "word": "pre-registration",
+          "mm": "အချက်အလက်မစစ်ဆေးမီ သုတေသနအဆိုပြုချက်နှင့် ခွဲခြမ်းနည်းလမ်းကို ကြိုတင်တရားဝင်မှတ်ပုံတင်ခြင်း"
+        },
+        {
+          "word": "null finding",
+          "mm": "အကျိုးသက်ရောက်မှု သို့မဟုတ် ကွာခြားမှု မတွေ့ရှိရကြောင်း ပြသသည့် သုတေသနရလဒ်"
+        },
+        {
+          "word": "longitudinal",
+          "mm": "တူညီသောအုပ်စုကို နှစ်ရှည်ကြာအောင် အဆင့်ဆင့်စောင့်ကြည့်လေ့လာသော"
+        },
+        {
+          "word": "statistical power",
+          "mm": "စာရင်းအင်းအရ တကယ့်အကျိုးသက်ရောက်မှုကို မှန်ကန်စွာ ရှာဖွေနိုင်စွမ်း"
+        },
+        {
+          "word": "consensus",
+          "mm": "ပညာရှင်အများစု အထောက်အထားအပေါ်အခြေခံ၍ လက်ခံသဘောတူထားမှု"
+        }
+      ]
+    },
+    {
+      "id": "c2-u7-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: Root Cause of Reversals",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၁ — ရလဒ်ပြောင်းပြန်ဖြစ်ရသည့် အဓိကအကြောင်းရင်း",
+      "promptEn": "What does Dr. Ko Ko Latt identify as the most frequent cause behind reversing headline studies?",
+      "promptMm": "သတင်းခေါင်းစီးတင်လေ့လာမှုများ ပြောင်းပြန်ဖြစ်ရခြင်း၏ အဓိကအကြောင်းရင်းအဖြစ် ဒေါက်တာကိုကိုလတ်က မည်သည့်အချက်ကို ထောက်ပြထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Publication bias combined with underpowered trials, rather than outright fraud",
+          "textMm": "လိမ်လည်မှုထက် ထုတ်ဝေမှုဘက်လိုက်မှုနှင့် စာရင်းအင်းအင်အားနည်းပါးသော စမ်းသပ်မှုများ ပေါင်းစပ်နေခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Mandatory pre-registration of hypotheses before data collection",
+          "textMm": "အချက်အလက်မစုဆောင်းမီ အဆိုပြုချက်များကို ကြိုတင်မှတ်ပုံတင်ခိုင်းခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Excessive reliance on large longitudinal cohort studies",
+          "textMm": "ကြီးမားသော နှစ်ရှည်လေ့လာခံအုပ်စုများကို အလွန်အကျွံအားကိုးခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Publishing too many null findings in prominent journals",
+          "textMm": "ထိပ်တန်းဂျာနယ်များတွင် ရလဒ်မထွက်သောလေ့လာမှုများ အလွန်အကျွံထုတ်ဝေခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—publication bias shelving null findings creates misleading headline noise.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ရလဒ်မထွက်သောလေ့လာမှုများကို ချန်လှပ်ထားခြင်းနှင့် အင်အားနည်းစမ်းသပ်မှုများက လွဲမှားသောခေါင်းစီးများကို ဖြစ်စေသည်။"
+    },
+    {
+      "id": "c2-u7-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Purpose of Pre-Registration",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၂ — Pre-registration ၏ ရည်ရွယ်ချက်",
+      "promptEn": "Evaluate this statement against paragraph 2.",
+      "promptMm": "အပိုဒ် ၂ နှင့် နှိုင်းယှဉ်၍ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "excerptEn": "To restore reproducibility, frontier disciplines now embrace pre-registration: locking hypotheses and analytic plans in a public registry before examining raw outcomes.",
+      "statementEn": "Pre-registration allows researchers to redesign their main hypothesis after inspecting all raw results.",
+      "statementMm": "Pre-registration သည် ရလဒ်အားလုံးကို ကြည့်ရှုပြီးမှ အဓိကအဆိုပြုချက်ကို ပြန်လည်ပြောင်းလဲခွင့် ပြုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Pre-registration locks hypotheses and analytic plans *before* examining raw outcomes.",
+      "feedbackMm": "မှားပါသည်။ ရလဒ်များကို မကြည့်မီကတည်းက အဆိုပြုချက်နှင့် ခွဲခြမ်းနည်းလမ်းကို ကြိုတင်သတ်မှတ်မှတ်ပုံတင်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Funding Incentives",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၃ — ရန်ပုံငွေဆုလာဘ်စနစ်",
+      "promptEn": "What open question does the author leave in the final sentence?",
+      "promptMm": "နောက်ဆုံးဝါကျတွင် စာရေးသူက မည်သည့်မဖြေရှင်းရသေးသော မေးခွန်းကို ချန်ထားခဲ့သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Whether funding agencies will reward replication as generously as novelty",
+          "textMm": "ရန်ပုံငွေအဖွဲ့အစည်းများက ပြန်လည်စမ်းသပ်အတည်ပြုမှုကို အသစ်တီထွင်မှုနည်းတူ ဆုလာဘ်ပေးမည်၊ မပေးမည်"
+        },
+        {
+          "id": "b",
+          "textEn": "Whether open datasets should be banned globally",
+          "textMm": "ပွင့်လင်းအချက်အလက်များကို ကမ္ဘာတစ်ဝန်း ပိတ်ပင်သင့်၊ မသင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Whether null findings should remain permanently hidden",
+          "textMm": "ရလဒ်မထွက်သောလေ့လာမှုများကို အမြဲဖုံးကွယ်ထားသင့်၊ မသင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Whether journals should eliminate peer review altogether",
+          "textMm": "ဂျာနယ်များက သုတေသနစိစစ်မှုကို လုံးဝဖျက်သိမ်းသင့်၊ မသင့်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact—enduring consensus depends on verification earning prestige equal to novelty.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — စိစစ်အတည်ပြုမှုကို အသစ်တီထွင်မှုနည်းတူ တန်ဖိုးထားမှသာ သိပ္ပံသဘောတူညီချက် ခိုင်မာမည်ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Lexical Synthesis",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ၄ — ဝေါဟာရပေါင်းစပ်ဖြည့်သွင်းခြင်း",
+      "promptEn": "Complete the summary sentence using exact terms from the essay.",
+      "promptMm": "ဆောင်းပါးမှ စကားလုံးအတိအကျများဖြင့် အနှစ်ချုပ်ဝါကျကို ဖြည့်သွင်းပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Countering ",
+        " bias requires public ",
+        " and giving replication equal weight in building scientific ",
+        "."
+      ],
+      "correctAnswers": [
+        "publication",
+        "pre-registration",
+        "consensus"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ထုတ်ဝေမှုဘက်လိုက်မှု / ကြိုတင်မှတ်ပုံတင်ခြင်း / သဘောတူညီချက်",
+      "feedbackEn": "Well done—all three meta-science terms are accurately synthesized.",
+      "feedbackMm": "ကောင်းမွန်ပါသည် — သိပ္ပံနည်းစနစ်ဝေါဟာရ ၃ ခုလုံးကို တိကျစွာ ပေါင်းစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u7-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "publication bias & null findings",
+          "mm": "ထုတ်ဝေမှုဘက်လိုက်မှု နှင့် ရလဒ်မထွက်သောလေ့လာမှုများ"
+        },
+        {
+          "en": "pre-registration before examining outcomes",
+          "mm": "ရလဒ်မကြည့်မီ ကြိုတင်မှတ်ပုံတင်ခြင်း"
+        },
+        {
+          "en": "replication = equal prestige to novelty",
+          "mm": "ပြန်လည်အတည်ပြုမှုသည် အသစ်တီထွင်မှုနည်းတူ အရေးကြီးသည်"
+        }
+      ],
+      "closingNoteEn": "Next, you will write a 60+ word C2 peer-review synthesis balancing valid signal with methodological caveats.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ခိုင်မာသောအချက်နှင့် နည်းစနစ်ကန့်သတ်ချက်များကို ချိန်ညှိသည့် စကားလုံး ၆၀ ကျော်ပါ C2 သုတေသနစိစစ်ချက် ရေးသားပါမည်။"
+    }
+  ]
+}

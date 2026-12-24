@@ -1,0 +1,209 @@
+{
+  "lessonId": "b2-u9-l3",
+  "unitId": "b2-u9",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Explaining Pivots & Product Iterations",
+  "titleMm": "ထုတ်ကုန်ပြောင်းလဲတိုးတက်မှုနှင့် Pivot များကို ရှင်းလင်းပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u9-l4",
+  "slides": [
+    {
+      "id": "b2-u9-l3-s1",
+      "type": "intro",
+      "titleEn": "Framing Product Changes with Confidence",
+      "titleMm": "ထုတ်ကုန်ပြောင်းလဲမှုများကို ယုံကြည်မှုရှိရှိ ရှင်းပြပြောဆိုခြင်း",
+      "scenarioEn": "When investors, managers, or users ask why a launch date shifted or why a feature changed, B2 speakers don't sound apologetic—they explain the pivot as a smart response to real evidence.",
+      "scenarioMm": "ရင်းနှီးမြှုပ်နှံသူတွေ၊ မန်နေဂျာတွေနဲ့ အသုံးပြုသူတွေက ဖြန့်ချိရက် ဘာလို့ရွှေ့တာလဲ၊ အင်္ဂါရပ် ဘာလို့ပြောင်းတာလဲ မေးလာတဲ့အခါ အားနာတောင်းပန်နေမယ့်အစား လက်တွေ့အချက်အလက်အရ ပိုကောင်းအောင်ပြောင်းလိုက်ကြောင်း ယုံကြည်မှုရှိရှိ ရှင်းပြတတ်ဖို့ လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Master Future-in-the-Past framing, 1.0x shadowing, and two realistic product/startup roleplays.",
+      "goalMm": "Future-in-the-Past ပြောဆိုပုံ၊ 1.0x အသံတုလေ့ကျင့်ခန်းနှင့် ထုတ်ကုန်/Startup Roleplay (၂) ခုကို လေ့ကျင့်ရန်။"
+    },
+    {
+      "id": "b2-u9-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "The Confident Pivot Model",
+      "titleMm": "ယုံကြည်မှုရှိသော Pivot ရှင်းပြပုံ စံပြဝါကျ",
+      "targetPhrase": "We were going to target everyone, but early feedback showed a much stronger niche.",
+      "syllables": [
+        "We were GO-ing",
+        "to TAR-get EV-ery-one,",
+        "but EAR-ly FEED-back",
+        "showed a much STRON-ger",
+        "NICHE."
+      ],
+      "mmPhonetic": "ဝီ ဝဲ ဂိုး-အင်း တူ တား-ဂက်တ် အက်ဗ်-ရီ-ဝမ်း၊ ဘတ် အား-လီ ဖိဒ်-ဘက်ခ် ရှိုးဒ် အ မတ်ချ် စထရောင်း-ဂါ နိရှ်။",
+      "meaningMm": "ကျွန်တော်တို့ လူတိုင်းကို ဦးတည်ဖို့စီစဉ်ခဲ့ပေမယ့် အစောပိုင်းတုံ့ပြန်ချက်တွေအရ ပိုမိုအားကောင်းတဲ့ သီးသန့်ဈေးကွက်တစ်ခု တွေ့ရှိခဲ့ရတယ်။",
+      "usageTipMm": "'EV-ery-one' နဲ့ 'NICHE' ကို ဆန့်ကျင်ဘက်အဖြစ် ဖိထွက်ပေးခြင်းက ပြောင်းလဲမှုရဲ့အကြောင်းရင်းကို ချက်ချင်းထင်ရှားစေပါတယ်။"
+    },
+    {
+      "id": "b2-u9-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Pitching a Scalable Model with 'Whereby'",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — 'Whereby' ဖြင့် စီးပွားရေးပုံစံ ရှင်းပြခြင်း",
+      "promptEn": "Shadow at 1.0x speed, keeping 'whereby' smooth and unhurried.",
+      "promptMm": "'whereby' ကို ချောမွေ့တည်ငြိမ်စွာ ထွက်ဆိုပြီး 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "We built a scalable portal whereby clients set a quarterly budget and automate monthly deliveries.",
+      "mmPhonetic": "ဝီ ဘစ်လ်တ် အ စကေးလ်-လ-ဘယ်လ် ပေါ-တယ်လ် ဝဲ-ဘိုင် ကလိုင်း-ယန့်စ် ဆက်တ် အ ကွာ-တ-လီ ဘတ်ဂျက်တ် အန် အော-တို-မိတ် မန့်သ်-လီ ဒီ-လစ်-ဗ-ရီးစ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u9-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Showing Data-Driven Iteration",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ဒေတာအခြေပြု ပြင်ဆင်တိုးတက်မှု ပြောဆိုခြင်း",
+      "promptEn": "Emphasize 'iterate' and 'traction' clearly.",
+      "promptMm": "'iterate' နှင့် 'traction' ကို ပြတ်ပြတ်သားသား ဖိထွက်၍ လိုက်ဆိုပါ။",
+      "targetText": "Because we shipped a small prototype early, we could iterate quickly and prove real traction before scaling.",
+      "mmPhonetic": "ဘီ-ခေါ့စ် ဝီ ရှစ်ပ်တ် အ စမောလ် ပရို-တို-တိုက်ပ် အား-လီ၊ ဝီ ခွတ်ဒ် အစ်တ်-တ-ရိတ် ကွစ်ခ်-လီ အန် ပရူးဗ် ရီး-ယယ်လ် ထရက်ခ်-ရှင် ဘီ-ဖော စကေးလ်-လင်း။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u9-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Explaining a Three-Week Launch Delay",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၁) — ဖြန့်ချိရက် သုံးပတ်ရွှေ့ရခြင်းကို ရှင်းပြခြင်း",
+      "partnerName": "Ko Sai",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Hey, wasn't the app supposed to launch this Friday? Why are we pushing the public release back by three weeks?",
+      "partnerLineMm": "ဟေး၊ အက်ပ်က ဒီသောကြာနေ့ ဖြန့်ချိဖို့ စီစဉ်ထားတာမဟုတ်လား။ အများပြည်သူဖြန့်ချိမယ့်ရက်ကို ဘာလို့ သုံးပတ်နောက်ဆုတ်လိုက်တာလဲ။",
+      "userPromptEn": "Explain calmly using 'was supposed to' / 'were going to' that prototype testing revealed onboarding friction, so taking three weeks to iterate will improve retention.",
+      "userPromptMm": "နမူနာစမ်းသပ်မှုအရ အသုံးပြုသူစတင်ဝင်ရောက်ရာတွင် အခက်အခဲအချို့တွေ့ရ၍ သုံးပတ်ပြန်ပြင်ခြင်းက ရေရှည်အသုံးပြုမှုကို ပိုကောင်းစေမည်ဖြစ်ကြောင်း ကိုစိုင်းကို ယုံကြည်မှုရှိရှိ ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "prototype",
+        "iterate",
+        "supposed to",
+        "feedback"
+      ]
+    },
+    {
+      "id": "b2-u9-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Defending a Niche Strategy",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၂) — သီးသန့်ဈေးကွက်ဗျူဟာကို ရှင်းပြကာကွယ်ခြင်း",
+      "partnerName": "Ma Cherry",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "If we focus only on Myanmar learners and corporate teams instead of a global generic app, won't our market be too small?",
+      "partnerLineMm": "တစ်ကမ္ဘာလုံးအတွက် သာမန်အက်ပ်လုပ်မယ့်အစား မြန်မာသင်ယူသူတွေနဲ့ ကုမ္ပဏီအဖွဲ့တွေကိုပဲ ဦးတည်ရင် ဈေးကွက်က သေးလွန်းမနေဘူးလား။",
+      "userPromptEn": "Explain that winning a focused niche builds stronger early traction and retention, creating a scalable base before expanding.",
+      "userPromptMm": "တိကျတဲ့ သီးသန့်ဈေးကွက် (niche) မှာ အရင်အောင်မြင်အောင်လုပ်ခြင်းက တိုးတက်မှုအရှိန် (traction) ပိုကောင်းစေပြီး နောက်ပိုင်းတိုးချဲ့ဖို့ ခိုင်မာတဲ့အခြေခံဖြစ်စေကြောင်း မချယ်ရီကို ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "niche",
+        "traction",
+        "scalable",
+        "retention"
+      ]
+    },
+    {
+      "id": "b2-u9-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Strongest Founder Update",
+      "titleMm": "အထိရောက်ဆုံး တည်ထောင်သူအစီရင်ခံစကားကို ရွေးပါ",
+      "promptEn": "An investor asks why you dropped two features from your original roadmap. Which answer sounds most B2-confident?",
+      "promptMm": "မူလအစီအစဉ်ထဲက အင်္ဂါရပ်နှစ်ခုကို ဘာကြောင့်ဖြုတ်လိုက်သနည်းဟု ရင်းနှီးမြှုပ်နှံသူက မေးပါသည်။ မည်သည့်အဖြေက အယုံကြည်ရဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Sorry, we ran out of time and just gave up on them.",
+          "textMm": "တောင်းပန်ပါတယ်၊ အချိန်မလောက်လို့ လက်လျှော့လိုက်တာပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "We were going to build both features, but prototype testing showed users got far more value from faster onboarding, so we pivoted our sprint there.",
+          "textMm": "နှစ်ခုစလုံးဆောက်ဖို့ စီစဉ်ခဲ့ပေမယ့် နမူနာစမ်းသပ်မှုအရ အသုံးပြုသူတွေက မြန်ဆန်တဲ့စတင်အသုံးပြုမှုကို ပိုတန်ဖိုးထားကြောင်းတွေ့ရလို့ အဲဒီဘက်ကို ဦးစားပေးပြောင်းလိုက်တာပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Nobody ever follows a roadmap anyway.",
+          "textMm": "ဘယ်သူမှ မူလအစီအစဉ်အတိုင်း မလုပ်ကြပါဘူး။"
+        },
+        {
+          "id": "d",
+          "textEn": "We forgot why we added those features in the first place.",
+          "textMm": "အဲဒီအင်္ဂါရပ်တွေ အစက ဘာလို့ထည့်ထားမှန်းတောင် မေ့သွားပြီ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Investors love disciplined pivots backed by prototype testing evidence.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ နမူနာစမ်းသပ်မှုအချက်အလက်အပေါ်အခြေခံပြီး ဗျူဟာမြောက်ပြောင်းလဲပြနိုင်တာကို ရင်းနှီးမြှုပ်နှံသူတွေက သဘောကျကြပါတယ်။"
+    },
+    {
+      "id": "b2-u9-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Startup Phrases to Their Purpose",
+      "titleMm": "Startup စကားစုများနှင့် ၎င်းတို့၏ ရည်ရွယ်ချက်ကို တွဲပါ",
+      "promptEn": "Pair each spoken phrase with its role in a product pitch or debrief.",
+      "promptMm": "စကားစုတစ်ခုစီကို ထုတ်ကုန်တင်ဆက်မှုအတွင်း ၎င်း၏အခန်းကဏ္ဍနှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "We were going to launch in June, but…",
+          "right": "Explain an evidence-based schedule pivot"
+        },
+        {
+          "id": "p2",
+          "left": "a portal whereby clients automate…",
+          "right": "Describe a scalable product workflow"
+        },
+        {
+          "id": "p3",
+          "left": "We spotted an unexpected niche…",
+          "right": "Introduce a focused target market"
+        },
+        {
+          "id": "p4",
+          "left": "We gained real traction in four weeks.",
+          "right": "Prove early user adoption and demand"
+        }
+      ],
+      "feedbackEn": "Four for four! These phrases let you speak fluently in any product review or pitch meeting.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ ထုတ်ကုန်သုံးသပ်ပွဲနဲ့ တင်ဆက်ပွဲတိုင်းမှာ ဒီစကားစုတွေကို သွက်လက်စွာ သုံးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u9-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a Spoken 'Whereby' Pitch Line",
+      "titleMm": "'Whereby' ဖြင့် တင်ဆက်မှုဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the chunks to describe a clean digital subscription model.",
+      "promptMm": "ဒစ်ဂျစ်တယ်စာရင်းသွင်းစနစ်ကို ရှင်းလင်းစွာဖော်ပြသည့် ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ အသုံးပြုသူများ လစဉ်ပို့ဆောင်မှုကို အလိုအလျောက်ချိန်ထားနိုင်သည့် ပေါ်တယ်တစ်ခု တည်ဆောက်ခဲ့ပါတယ်။",
+      "scrambledWords": [
+        "schedule monthly boxes.",
+        "whereby offices",
+        "We built",
+        "a simple portal"
+      ],
+      "correctOrder": [
+        "We built",
+        "a simple portal",
+        "whereby offices",
+        "schedule monthly boxes."
+      ],
+      "feedbackEn": "Crisp and polished! 'Whereby' packs a whole process description into one smooth clause.",
+      "feedbackMm": "သပ်ရပ်ရှင်းလင်းပါတယ်။ 'whereby' ကိုသုံးပြီး လုပ်ငန်းစဉ်တစ်ခုလုံးကို ဝါကျတစ်ကြောင်းတည်းနဲ့ ချောမွေ့စွာ ရှင်းပြနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u9-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "We were going to…, but early feedback showed…",
+          "mm": "…လုပ်ဖို့စီစဉ်ခဲ့ပေမယ့် အစောပိုင်းတုံ့ပြန်ချက်အရ…"
+        },
+        {
+          "en": "a scalable portal whereby…",
+          "mm": "…လုပ်ဆောင်နိုင်သည့် တိုးချဲ့နိုင်စွမ်းရှိသော ပေါ်တယ်"
+        },
+        {
+          "en": "iterate quickly and prove real traction",
+          "mm": "မြန်မြန်ဆန်ဆန် ပြင်ဆင်တိုးတက်စေပြီး တကယ့်တိုးတက်မှုအရှိန်ကို သက်သေပြသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read an insightful product essay on why shipping small and validating assumptions beats building in secret.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ လျှို့ဝှက်ပြီးအကြာကြီးတည်ဆောက်နေမယ့်အစား အသေးစားနဲ့စတင်ပြီး မြန်မြန်စမ်းသပ်ခြင်းက ဘာကြောင့်ပိုအောင်မြင်သလဲဆိုတဲ့ ဆောင်းပါးကို ဖတ်ရှုကြပါမယ်။"
+    }
+  ]
+}

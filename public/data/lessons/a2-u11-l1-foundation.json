@@ -1,0 +1,202 @@
+{
+  "lessonId": "a2-u11-l1",
+  "unitId": "a2-u11",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Invitations, Requests & Polite Offers: Foundation & Core Vocab",
+  "titleMm": "ဖိတ်ခေါ်ခြင်း၊ တောင်းဆိုခြင်းနှင့် ကမ်းလှမ်းခြင်း — အခြေခံဝေါဟာရနှင့် သဒ္ဒါ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u11-l2",
+  "slides": [
+    {
+      "id": "a2-u11-l1-s1",
+      "type": "intro",
+      "titleEn": "Warm & Polite Everyday English",
+      "titleMm": "ယဉ်ကျေးပျူငှာသော နေ့စဉ်အင်္ဂလိပ်စကား",
+      "scenarioEn": "You want to invite a friend to dinner, ask a coworker for a small favor, and offer to help carry heavy bags. Using the right modal verbs makes you sound friendly and natural.",
+      "scenarioMm": "သူငယ်ချင်းကို ညစာစားဖိတ်ချင်တာ၊ လုပ်ဖော်ကိုင်ဖက်ကို အကူအညီနည်းနည်း တောင်းချင်တာနဲ့ လေးတဲ့အိတ်တွေ ကူသယ်ပေးဖို့ ကမ်းလှမ်းချင်တဲ့အခါ မှန်ကန်တဲ့ modal verbs တွေကို သုံးတတ်ရင် ယဉ်ကျေးပြီး သဘာဝကျပါတယ်။",
+      "goalEn": "Learn 6 key polite-social words and master Would you like, Could you, and Shall I/we.",
+      "goalMm": "လူမှုရေးသုံး ဝေါဟာရ (၆) လုံးနှင့် Would you like, Could you, Shall I/we သုံးနည်းကို ကျွမ်းကျင်စွာ တတ်မြောက်မည်။",
+      "previewWords": [
+        { "word": "invite", "mm": "ဖိတ်ခေါ်သည်", "phonetic": "/ɪnˈvaɪt/" },
+        { "word": "favor", "mm": "အကူအညီ", "phonetic": "/ˈfeɪ.vər/" },
+        { "word": "available", "mm": "အားလပ်သော / ရနိုင်သော", "phonetic": "/əˈveɪ.lə.bəl/" }
+      ]
+    },
+    {
+      "id": "a2-u11-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Social & Politeness Vocabulary",
+      "titleMm": "ဖိတ်ခေါ်ခြင်းနှင့် ယဉ်ကျေးမှုဆိုင်ရာ အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v-invite",
+          "word": "invite",
+          "partOfSpeech": "verb",
+          "phonetic": "/ɪnˈvaɪt/",
+          "mm": "ဖိတ်ခေါ်သည်",
+          "exampleEn": "We want to invite you to our housewarming dinner.",
+          "exampleMm": "ကျွန်တော်တို့ အိမ်တက်ညစာစားပွဲကို မင်းကို ဖိတ်ချင်ပါတယ်။"
+        },
+        {
+          "id": "v-favor",
+          "word": "favor",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈfeɪ.vər/",
+          "mm": "အကူအညီ (တစ်ခုခုကူညီပေးခြင်း)",
+          "exampleEn": "Could you do me a quick favor and hold this box?",
+          "exampleMm": "တစ်ခုလောက် ကူညီပြီး ဒီသေတ္တာလေး ခဏကိုင်ပေးလို့ရမလား။"
+        },
+        {
+          "id": "v-afraid",
+          "word": "afraid",
+          "partOfSpeech": "adjective",
+          "phonetic": "/əˈfreɪd/",
+          "mm": "စိတ်မကောင်းစွာဖြင့် (ယဉ်ကျေးစွာ ငြင်းရာတွင်သုံး)",
+          "exampleEn": "I'm afraid I can't join you tonight.",
+          "exampleMm": "ဒီညတော့ လိုက်လို့မရနိုင်လို့ စိတ်မကောင်းပါဘူးနော်။"
+        },
+        {
+          "id": "v-available",
+          "word": "available",
+          "partOfSpeech": "adjective",
+          "phonetic": "/əˈveɪ.lə.bəl/",
+          "mm": "အားလပ်သော / အချိန်ရသော",
+          "exampleEn": "Are you available for coffee this Saturday afternoon?",
+          "exampleMm": "ဒီစနေနေ့ မွန်းလွဲပိုင်း ကော်ဖီသောက်ဖို့ အားလား။"
+        },
+        {
+          "id": "v-treat",
+          "word": "treat",
+          "partOfSpeech": "verb",
+          "phonetic": "/triːt/",
+          "mm": "ဒကာခံသည် / ကျွေးမွေးဧည့်ခံသည်",
+          "exampleEn": "It's my birthday, so let me treat you to lunch!",
+          "exampleMm": "ငါ့မွေးနေ့မို့ နေ့လယ်စာ ငါဒကာခံမယ်နော်။"
+        },
+        {
+          "id": "v-mind",
+          "word": "mind",
+          "partOfSpeech": "verb",
+          "phonetic": "/maɪnd/",
+          "mm": "စိတ်အနှောင့်အယှက်ဖြစ်သည် / ကန့်ကွက်သည်",
+          "exampleEn": "Do you mind if I open the window?",
+          "exampleMm": "ပြတင်းပေါက်ဖွင့်ရင် စိတ်အနှောင့်အယှက်ဖြစ်မလား။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u11-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Polite Invitations, Requests & Offers",
+      "titleMm": "ယဉ်ကျေးစွာ ဖိတ်ခေါ်ခြင်း၊ တောင်းဆိုခြင်းနှင့် ကမ်းလှမ်းခြင်း",
+      "ruleTitleEn": "Would you like / Could you / Shall I & Shall we",
+      "ruleTitleMm": "Would you like / Could you / Shall I & Shall we သုံးနည်း",
+      "explanationEn": "Use 'Would you like + to V / Noun?' to invite or offer politely. Use 'Could you + V1?' to make a polite request. Use 'Shall I + V1?' to offer help and 'Shall we + V1?' to make a friendly suggestion.",
+      "explanationMm": "ဖိတ်ခေါ်တာ ဒါမှမဟုတ် တစ်ခုခုကမ်းလှမ်းတာအတွက် 'Would you like + to V / Noun?' ကို သုံးပါ။ ယဉ်ကျေးစွာ အကူအညီတောင်းဖို့ 'Could you + V1?' ကို သုံးပါ။ ကိုယ်တိုင်ကူညီဖို့ ကမ်းလှမ်းရင် 'Shall I + V1?' နဲ့ အတူတူလုပ်ဖို့ အကြံပြုရင် 'Shall we + V1?' ကို သုံးပါ။",
+      "formula": "Would you like to + V1? | Could you + V1? | Shall I/we + V1?",
+      "examples": [
+        {
+          "en": "Would you like to come to my sister's wedding?",
+          "mm": "ကျွန်တော့်အစ်မ မင်္ဂလာဆောင်ကို လာချင်ပါသလား။",
+          "highlight": "Would you like to"
+        },
+        {
+          "en": "Could you pass me the menu, please?",
+          "mm": "မီနူးစာအုပ်လေး ကျေးဇူးပြုပြီး ကမ်းပေးလို့ရမလား။",
+          "highlight": "Could you"
+        },
+        {
+          "en": "Shall I carry your bag? / Shall we order now?",
+          "mm": "အိတ်ကူသယ်ပေးရမလား။ / အခုပဲ အစားအသောက် မှာလိုက်ကြမလား။",
+          "highlight": "Shall I / Shall we"
+        }
+      ]
+    },
+    {
+      "id": "a2-u11-l1-s4",
+      "type": "mcq",
+      "titleEn": "Check the Polite Modal",
+      "titleMm": "မှန်ကန်သော ယဉ်ကျေးသုံးစကားကို ရွေးပါ",
+      "promptEn": "You want to invite your friend to join you for tea. Which sentence is grammatically correct and polite?",
+      "promptMm": "သူငယ်ချင်းကို လက်ဖက်ရည်အတူသောက်ဖို့ ဖိတ်ချင်ပါတယ်။ ဘယ်ဝါကျက သဒ္ဒါမှန်ပြီး ယဉ်ကျေးသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Would you like to join us for tea?" },
+        { "id": "b", "textEn": "Would you like join us for tea?" },
+        { "id": "c", "textEn": "Could you like to join us for tea?" },
+        { "id": "d", "textEn": "Do you want that you join us for tea?" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great job! Always use 'Would you like + to + V1' when inviting someone to do an activity.",
+      "feedbackMm": "မှန်ပါတယ်။ တစ်ခုခုလုပ်ဖို့ ဖိတ်ခေါ်တဲ့အခါ 'Would you like + to + V1' ကို အမြဲသုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "Would you like to...?",
+        "meaningMm": "...လုပ်ချင်ပါသလား (ယဉ်ကျေးစွာ ဖိတ်ခေါ်ခြင်း)",
+        "exampleEn": "Would you like to join us for tea?"
+      }
+    },
+    {
+      "id": "a2-u11-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Offer & Request",
+      "titleMm": "ကမ်းလှမ်းချက်နှင့် တောင်းဆိုချက်ကို ဖြည့်ပါ",
+      "promptEn": "Choose the right words to make a polite offer and a polite request.",
+      "promptMm": "ယဉ်ကျေးစွာ ကမ်းလှမ်းခြင်းနှင့် တောင်းဆိုခြင်းဖြစ်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "",
+        " I call a taxi for you, or ",
+        " you prefer to walk?"
+      ],
+      "correctAnswers": ["Shall", "would"],
+      "wordBank": ["Shall", "would", "Could", "mind"],
+      "hintMm": "ကိုယ်တိုင်ကူညီဖို့ ကမ်းလှမ်းရင် 'Shall I...?' ကို သုံးပြီး ဆန္ဒမေးရင် 'would you prefer' ကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'Shall I call a taxi?' offers help, and 'would you prefer' politely asks their preference.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'Shall I...?' က ကူညီဖို့ ကမ်းလှမ်းတာဖြစ်ပြီး 'would you prefer' က သူ့ဆန္ဒကို ယဉ်ကျေးစွာ မေးတာပါ။"
+    },
+    {
+      "id": "a2-u11-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Polite Favor Request",
+      "titleMm": "ယဉ်ကျေးသော အကူအညီတောင်းဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to ask a friend for a small favor.",
+      "promptMm": "သူငယ်ချင်းကို အကူအညီတစ်ခု ယဉ်ကျေးစွာ တောင်းဖို့ စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ကျွန်တော့်ကို တစ်ခုလောက် ကူညီပြီး ဒီဓာတ်ပုံလေး ရိုက်ပေးလို့ရမလား။",
+      "scrambledWords": ["photo?", "take", "you", "Could", "a", "favor", "and", "do", "me", "this"],
+      "correctOrder": ["Could", "you", "do", "me", "a", "favor", "and", "take", "this", "photo?"],
+      "feedbackEn": "Excellent! 'Could you do me a favor and...' is one of the most natural ways to ask for help.",
+      "feedbackMm": "တော်လိုက်တာ။ 'Could you do me a favor and...' က အကူအညီတောင်းရာမှာ အသုံးအများဆုံးနဲ့ သဘာဝအကျဆုံး ပုံစံပါ။",
+      "srsSeed": {
+        "term": "do someone a favor",
+        "meaningMm": "တစ်စုံတစ်ယောက်ကို အကူအညီပေးသည်",
+        "exampleEn": "Could you do me a favor and take this photo?"
+      }
+    },
+    {
+      "id": "a2-u11-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Would you like to + V1? / Would you like + Noun?",
+          "mm": "ယဉ်ကျေးစွာ ဖိတ်ခေါ်ခြင်း / ကမ်းလှမ်းခြင်း"
+        },
+        {
+          "en": "Could you + V1, please?",
+          "mm": "ယဉ်ကျေးစွာ အကူအညီတောင်းခြင်း"
+        },
+        {
+          "en": "Shall I + V1? (Offer) / Shall we + V1? (Suggestion)",
+          "mm": "ကူညီရန် ကမ်းလှမ်းခြင်း / အတူလုပ်ရန် အကြံပြုခြင်း"
+        },
+        {
+          "en": "I'm afraid I can't... / Are you available...?",
+          "mm": "ယဉ်ကျေးစွာ ငြင်းဆိုခြင်း / အားမအား မေးခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, you'll hear colleagues using these exact phrases to plan a farewell dinner.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လုပ်ဖော်ကိုင်ဖက်တွေ နှုတ်ဆက်ညစာစားပွဲ စီစဉ်ရင်း ဒီစကားလုံးတွေ သုံးတာကို နားထောင်လေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

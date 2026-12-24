@@ -1,0 +1,226 @@
+{
+  "lessonId": "c2-u5-l2",
+  "unitId": "c2-u5",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "High-Stakes Diplomacy, Arbitration & Treaty Craft: Listening Practice",
+  "titleMm": "အဆင့်မြင့် သံတမန်ရေးရာ၊ ခုံသမာဓိစီရင်ခြင်းနှင့် စာချုပ်ရေးဆွဲမှုအတတ်ပညာ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u5-l3",
+  "slides": [
+    {
+      "id": "c2-u5-l2-s1",
+      "type": "intro",
+      "titleEn": "Breaking a Treaty Deadlock in Arbitration",
+      "titleMm": "ခုံသမာဓိဆွေးနွေးပွဲတွင် စာချုပ်လိပ်ခဲတည်းလည်းဖြစ်မှုကို ဖြေရှင်းခြင်း",
+      "scenarioEn": "Listen to lead arbitrator Mr. David Chen, Ambassador Daw Hlaing, and legal counsel U Kyaw Min negotiate an interim cross-border river-corridor agreement at 1.1x native pace.",
+      "scenarioMm": "ဦးဆောင်ခုံသမာဓိ Mr. David Chen၊ သံအမတ်ကြီး ဒေါ်လှိုင်နှင့် ဥပဒေအကြံပေး ဦးကျော်မင်းတို့က နယ်စပ်ဖြတ်ကျော် မြစ်ကြောင်းကုန်သွယ်ရေး ယာယီသဘောတူညီချက် ညှိနှိုင်းနေမှုကို 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါ။",
+      "goalEn": "Track legal reserve clauses, ratification risks, and constructive ambiguity at 1.1x native speed.",
+      "goalMm": "1.1x မြန်နှုန်းတွင် ဥပဒေကာကွယ်စကားရပ်များ၊ အတည်ပြုမှုအန္တရာယ်နှင့် constructive ambiguity တို့ကို တိကျစွာ နားလည်နိုင်မည်။"
+    },
+    {
+      "id": "c2-u5-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Tracking the Compromise Architecture",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ညှိနှိုင်းသဘောတူညီမှု ဖွဲ့စည်းပုံ",
+      "speechRate": 1.1,
+      "contextHintEn": "Listen for how Ambassador Hlaing protects sovereignty while agreeing to a unified toll.",
+      "contextHintMm": "သံအမတ်ကြီး ဒေါ်လှိုင်သည် အချုပ်အခြာအာဏာကို ကာကွယ်ရင်း တစ်ပြေးညီဖြတ်သန်းခကို မည်သို့လက်ခံကြောင်း အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Mr. David Chen",
+          "gender": "male",
+          "en": "Thank you both for returning to the arbitration table. We have faced a four-month deadlock over transit tolls along the shared river corridor. Ambassador Hlaing, where does your delegation see room to move?",
+          "mm": "ခုံသမာဓိစားပွဲဝိုင်းကို ပြန်လည်တက်ရောက်ပေးကြတဲ့အတွက် နှစ်ဖက်စလုံးကို ကျေးဇူးတင်ပါတယ်။ မျှဝေသုံးစွဲနေတဲ့ မြစ်ကြောင်းကုန်သွယ်ရေး လမ်းကြောင်းဖြတ်သန်းခကိစ္စမှာ လေးလကြာ လိပ်ခဲတည်းလည်းဖြစ်နေပါတယ်။ သံအမတ်ကြီး ဒေါ်လှိုင်၊ ခင်ဗျားတို့ကိုယ်စားလှယ်အဖွဲ့ဘက်က ဘယ်နေရာမှာ ညှိနှိုင်းနိုင်မယ်လို့ မြင်ပါသလဲ။"
+        },
+        {
+          "speaker": "Ambassador Daw Hlaing",
+          "gender": "female",
+          "en": "Without prejudice to our long-standing sovereignty over the lower delta, we are prepared to accept a unified electronic toll—subject to verified reciprocity at upstream customs posts.",
+          "mm": "မြစ်ဝကျွန်းပေါ်အောက်ပိုင်းအပေါ် ကျွန်မတို့၏ ရေရှည်အချုပ်အခြာအာဏာကို မထိခိုက်စေဘဲ မြစ်ညာပိုင်းအကောက်ခွန်ဂိတ်များတွင် အတည်ပြုထားသော အပြန်အလှန်အကျိုးပြုမှုအပေါ် မူတည်၍ တစ်ပြေးညီ အီလက်ထရွန်နစ်ဖြတ်သန်းခစနစ်ကို လက်ခံရန် အသင့်ရှိပါတယ်။"
+        },
+        {
+          "speaker": "U Kyaw Min",
+          "gender": "male",
+          "en": "That is a constructive opening. Were either parliament to delay ratifying the customs annex, however, shippers would face overlapping levies again. We need an interim safeguard clause.",
+          "mm": "အပြုသဘောဆောင်တဲ့ စတင်မှုပါပဲ။ သို့သော်လည်း ဘယ်လွှတ်တော်ကမဆို အကောက်ခွန်နောက်ဆက်တွဲစာချုပ်ကို အတည်ပြုဖို့ နှောင့်နှေးမယ်ဆိုရင် သင်္ဘောလုပ်ငန်းရှင်တွေ ထပ်ဆင့်အခွန်တွေနဲ့ ပြန်ကြုံရနိုင်ပါတယ်။ ကြားဖြတ်အကာအကွယ်ပုဒ်မတစ်ခု လိုအပ်ပါတယ်။"
+        },
+        {
+          "speaker": "Mr. David Chen",
+          "gender": "male",
+          "en": "Precisely. We can draft a twelve-month provisional protocol—binding during ratification—and announce the framework in tonight's joint communique.",
+          "mm": "တိကျမှန်ကန်ပါတယ်။ တရားဝင်အတည်ပြုနေစဉ်ကာလအတွင်း စည်းနှောင်မှုရှိမယ့် ၁၂ လ ယာယီသဘောတူညီချက်တစ်ခု ရေးဆွဲပြီး ဒီညပူးတွဲကြေညာချက်မှာ မူဘောင်ကို ထုတ်ပြန်နိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Ambassador Daw Hlaing",
+          "gender": "female",
+          "en": "Agreed—provided the communique employs measured constructive ambiguity on permanent boundary lines while remaining crystal-clear on toll enforcement.",
+          "mm": "သဘောတူပါတယ် — ပူးတွဲကြေညာချက်က အမြဲတမ်းနယ်နိမိတ်မျဉ်းကိစ္စမှာ ချိန်ညှိထားတဲ့ constructive ambiguity ကိုသုံးပြီး ဖြတ်သန်းခကောက်ခံမှုအပိုင်းမှာတော့ ရှင်းလင်းပြတ်သားနေမယ်ဆိုရင် လက်ခံနိုင်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u5-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Transcript & Diplomatic Markers",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စာသားနှင့် သံတမန်ရေးရာ အချက်ပြများ",
+      "speechRate": 1.1,
+      "contextHintEn": "Follow 'Without prejudice to', 'subject to', and 'Were either parliament to delay'.",
+      "contextHintMm": "'Without prejudice to'၊ 'subject to' နှင့် 'Were either parliament to delay' တည်ဆောက်ပုံများကို လိုက်လံကြည့်ရှုပါ။",
+      "transcript": [
+        {
+          "speaker": "Mr. David Chen",
+          "gender": "male",
+          "en": "Thank you both for returning to the arbitration table. We have faced a four-month deadlock over transit tolls along the shared river corridor. Ambassador Hlaing, where does your delegation see room to move?",
+          "mm": "ခုံသမာဓိစားပွဲဝိုင်းကို ပြန်လည်တက်ရောက်ပေးကြတဲ့အတွက် နှစ်ဖက်စလုံးကို ကျေးဇူးတင်ပါတယ်။ မျှဝေသုံးစွဲနေတဲ့ မြစ်ကြောင်းကုန်သွယ်ရေး လမ်းကြောင်းဖြတ်သန်းခကိစ္စမှာ လေးလကြာ လိပ်ခဲတည်းလည်းဖြစ်နေပါတယ်။ သံအမတ်ကြီး ဒေါ်လှိုင်၊ ခင်ဗျားတို့ကိုယ်စားလှယ်အဖွဲ့ဘက်က ဘယ်နေရာမှာ ညှိနှိုင်းနိုင်မယ်လို့ မြင်ပါသလဲ။"
+        },
+        {
+          "speaker": "Ambassador Daw Hlaing",
+          "gender": "female",
+          "en": "Without prejudice to our long-standing sovereignty over the lower delta, we are prepared to accept a unified electronic toll—subject to verified reciprocity at upstream customs posts.",
+          "mm": "မြစ်ဝကျွန်းပေါ်အောက်ပိုင်းအပေါ် ကျွန်မတို့၏ ရေရှည်အချုပ်အခြာအာဏာကို မထိခိုက်စေဘဲ မြစ်ညာပိုင်းအကောက်ခွန်ဂိတ်များတွင် အတည်ပြုထားသော အပြန်အလှန်အကျိုးပြုမှုအပေါ် မူတည်၍ တစ်ပြေးညီ အီလက်ထရွန်နစ်ဖြတ်သန်းခစနစ်ကို လက်ခံရန် အသင့်ရှိပါတယ်။"
+        },
+        {
+          "speaker": "U Kyaw Min",
+          "gender": "male",
+          "en": "That is a constructive opening. Were either parliament to delay ratifying the customs annex, however, shippers would face overlapping levies again. We need an interim safeguard clause.",
+          "mm": "အပြုသဘောဆောင်တဲ့ စတင်မှုပါပဲ။ သို့သော်လည်း ဘယ်လွှတ်တော်ကမဆို အကောက်ခွန်နောက်ဆက်တွဲစာချုပ်ကို အတည်ပြုဖို့ နှောင့်နှေးမယ်ဆိုရင် သင်္ဘောလုပ်ငန်းရှင်တွေ ထပ်ဆင့်အခွန်တွေနဲ့ ပြန်ကြုံရနိုင်ပါတယ်။ ကြားဖြတ်အကာအကွယ်ပုဒ်မတစ်ခု လိုအပ်ပါတယ်။"
+        },
+        {
+          "speaker": "Mr. David Chen",
+          "gender": "male",
+          "en": "Precisely. We can draft a twelve-month provisional protocol—binding during ratification—and announce the framework in tonight's joint communique.",
+          "mm": "တိကျမှန်ကန်ပါတယ်။ တရားဝင်အတည်ပြုနေစဉ်ကာလအတွင်း စည်းနှောင်မှုရှိမယ့် ၁၂ လ ယာယီသဘောတူညီချက်တစ်ခု ရေးဆွဲပြီး ဒီညပူးတွဲကြေညာချက်မှာ မူဘောင်ကို ထုတ်ပြန်နိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Ambassador Daw Hlaing",
+          "gender": "female",
+          "en": "Agreed—provided the communique employs measured constructive ambiguity on permanent boundary lines while remaining crystal-clear on toll enforcement.",
+          "mm": "သဘောတူပါတယ် — ပူးတွဲကြေညာချက်က အမြဲတမ်းနယ်နိမိတ်မျဉ်းကိစ္စမှာ ချိန်ညှိထားတဲ့ constructive ambiguity ကိုသုံးပြီး ဖြတ်သန်းခကောက်ခံမှုအပိုင်းမှာတော့ ရှင်းလင်းပြတ်သားနေမယ်ဆိုရင် လက်ခံနိုင်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u5-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Pronunciation Tip: Silent 'g', French Stress & '-ity' Shifts",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်လမ်းညွှန် — ဖျောက်အသံနှင့် ပြင်သစ်မူရင်းအသံထွက်",
+      "focusSound": "Silent 'g' in 'SOV-er-eign-ty', /keɪ/ in 'com-mu-ni-QUE', and 'rec-i-PROC-i-ty'",
+      "tipEn": "Never pronounce the 'g' in 'sovereignty' (/ˈsɒvrənti/ — 'SOV-rən-tee'). For French-origin 'communique', end cleanly with /keɪ/ ('kə-MYOO-ni-kay'). In 'reciprocity', shift stress to the third syllable: 'res-i-PROS-i-tee'.",
+      "tipMm": "'sovereignty' တွင် 'g' အသံကို လုံးဝမထွက်ဘဲ 'ဆော့ဗ်-ရန်-တီ' ဟုထွက်ပါ။ ပြင်သစ်မူရင်း 'communique' ကို အဆုံးသတ် 'ကေး' (/keɪ/) ဖြင့် 'က-မျူး-နီ-ကေး' ဟုထွက်ပါ။ 'reciprocity' တွင် တတိယအသံ ('PROS') ကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "sovereignty",
+          "ipa": "/ˈsɒvrənti/",
+          "mmGuide": "ဆော့ဗ်-ရန်-တီ ('g' အသံဖျောက်ထားပါ)"
+        },
+        {
+          "word": "communique",
+          "ipa": "/kəˈmjuːnɪkeɪ/",
+          "mmGuide": "က-မျူး-နီ-ကေး (အဆုံးသတ် 'ကေး' ဖြင့်ထွက်ပါ)"
+        },
+        {
+          "word": "reciprocity",
+          "ipa": "/ˌresɪˈprɒsəti/",
+          "mmGuide": "ရက်စ်-ဆီ-ပရော့စ်-ဆ-တီ ('ပရော့စ်' ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c2-u5-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Conditional Concession",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၁ — စည်းကမ်းချက်ပါသော လိုက်လျောမှု",
+      "promptEn": "What condition did Ambassador Daw Hlaing attach to accepting a unified electronic toll?",
+      "promptMm": "သံအမတ်ကြီး ဒေါ်လှိုင်သည် တစ်ပြေးညီ အီလက်ထရွန်နစ်ဖြတ်သန်းခကို လက်ခံရာတွင် မည်သည့်စည်းကမ်းချက် တွဲဖက်ခဲ့သနည်း။",
+      "audioText": "Without prejudice to our long-standing sovereignty over the lower delta, we are prepared to accept a unified electronic toll—subject to verified reciprocity at upstream customs posts.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Verified reciprocity at upstream customs posts, without prejudicing delta sovereignty",
+          "textMm": "မြစ်ဝကျွန်းပေါ်အချုပ်အခြာအာဏာကို မထိခိုက်စေဘဲ မြစ်ညာပိုင်းအကောက်ခွန်ဂိတ်များတွင် အတည်ပြုထားသော အပြန်အလှန်အကျိုးပြုမှုရှိရန်"
+        },
+        {
+          "id": "b",
+          "textEn": "Immediate suspension of all international arbitration hearings",
+          "textMm": "နိုင်ငံတကာခုံသမာဓိကြားနာမှုအားလုံးကို ချက်ချင်းရပ်ဆိုင်းရန်"
+        },
+        {
+          "id": "c",
+          "textEn": "Permanent redrawing of the maritime boundary before midnight",
+          "textMm": "သန်းခေါင်မတိုင်မီ ပင်လယ်ရေကြောင်းနယ်နိမိတ်ကို အမြဲတမ်းပြန်လည်ရေးဆွဲရန်"
+        },
+        {
+          "id": "d",
+          "textEn": "Eliminating electronic tolling across the entire river corridor",
+          "textMm": "မြစ်ကြောင်းတစ်လျှောက်လုံးတွင် အီလက်ထရွန်နစ်ဖြတ်သန်းခစနစ်ကို ဖျက်သိမ်းရန်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact—she paired a sovereignty reserve clause ('without prejudice to') with a reciprocity precondition ('subject to').",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — အချုပ်အခြာအာဏာကာကွယ်စကားရပ်နှင့် အပြန်အလှန်အကျိုးပြုမှု ကြိုတင်စည်းကမ်းချက်ကို တွဲဖက်သုံးခဲ့သည်။"
+    },
+    {
+      "id": "c2-u5-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Where Clarity vs. Ambiguity Belongs",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၂ — ရှင်းလင်းမှုနှင့် Ambiguity နေရာခွဲခြားခြင်း",
+      "promptEn": "Decide whether the statement matches Ambassador Hlaing's final condition.",
+      "promptMm": "အောက်ပါဝါကျသည် သံအမတ်ကြီး ဒေါ်လှိုင်၏ နောက်ဆုံးစည်းကမ်းချက်နှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "audioText": "Agreed—provided the communique employs measured constructive ambiguity on permanent boundary lines while remaining crystal-clear on toll enforcement.",
+      "statementEn": "Ambassador Hlaing wanted the communique to be deliberately vague about how tolls would be enforced.",
+      "statementMm": "သံအမတ်ကြီး ဒေါ်လှိုင်က ဖြတ်သန်းခကောက်ခံမှုနည်းလမ်းကို ပူးတွဲကြေညာချက်တွင် တမင်ဝေဝါးထားစေလိုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. She wanted constructive ambiguity only on permanent boundary lines, while remaining 'crystal-clear on toll enforcement.'",
+      "feedbackMm": "မှားပါသည်။ အမြဲတမ်းနယ်နိမိတ်မျဉ်းကိစ္စတွင်သာ constructive ambiguity သုံးပြီး ဖြတ်သန်းခကောက်ခံမှုတွင် ရှင်းလင်းပြတ်သားစေလိုခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u5-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capturing the Ratification Contingency",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၃ — အတည်ပြုမှုနှောင့်နှေးခြင်းဆိုင်ရာ ဝါကျဖြည့်သွင်းခြင်း",
+      "promptEn": "Listen to U Kyaw Min's warning and type the exact missing words.",
+      "promptMm": "ဦးကျော်မင်း၏ သတိပေးချက်ကို နားထောင်ပြီး ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "audioText": "Were either parliament to delay ratifying the customs annex, however, shippers would face overlapping levies again.",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " either parliament to delay ",
+        " the customs annex, shippers ",
+        " face overlapping levies again."
+      ],
+      "correctAnswers": [
+        "Were",
+        "ratifying",
+        "would"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Were (formal inversion) / တရားဝင်အတည်ပြုခြင်း (V-ing) / would",
+      "feedbackEn": "Exact—'Were either parliament to delay ratifying..., shippers would face...'.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — Formal conditional inversion ကို တိကျစွာ ဖမ်းယူနိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u5-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Without prejudice to sovereignty",
+          "mm": "အချုပ်အခြာအာဏာကို မထိခိုက်စေဘဲ"
+        },
+        {
+          "en": "subject to verified reciprocity",
+          "mm": "အတည်ပြုထားသော အပြန်အလှန်အကျိုးပြုမှုအပေါ် မူတည်၍"
+        },
+        {
+          "en": "provisional protocol & joint communique",
+          "mm": "ယာယီသဘောတူညီချက် နှင့် ပူးတွဲကြေညာချက်"
+        }
+      ],
+      "closingNoteEn": "Next, you will practice delivering treaty reserve clauses and arbitration compromises aloud at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် စာချုပ်ကာကွယ်စကားရပ်များနှင့် ခုံသမာဓိညှိနှိုင်းချက်များကို 1.1x မြန်နှုန်းဖြင့် ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

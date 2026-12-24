@@ -1,0 +1,223 @@
+{
+  "lessonId": "c2-u12-l1",
+  "unitId": "c2-u12",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Capstone Synthesis: Oratory, Thought Leadership & Mastery: Foundation & Core Vocab",
+  "titleMm": "နိဂုံးချုပ်ပေါင်းစပ်မှု — မိန့်ခွန်းပြောကြားခြင်း၊ အတွေးအခေါ်ဦးဆောင်မှုနှင့် အဆင့်မြင့်ကျွမ်းကျင်မှု — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u12-l2",
+  "slides": [
+    {
+      "id": "c2-u12-l1-s1",
+      "type": "intro",
+      "titleEn": "Commanding Thought Leadership",
+      "titleMm": "အတွေးအခေါ်ဦးဆောင်မှုနှင့် မိန့်ခွန်းကျွမ်းကျင်မှု",
+      "scenarioEn": "True C2 mastery is not ornamental complexity—it is synthesis, restraint, and the ability to move a diverse room with clarity and conviction.",
+      "scenarioMm": "စစ်မှန်သော C2 ကျွမ်းကျင်မှုသည် အပေါ်ယံစကားလုံးအလှဆင်ခြင်းမဟုတ်ဘဲ အတွေးအခေါ်များကို ပေါင်းစပ်သုံးသပ်နိုင်စွမ်း၊ ထိန်းချုပ်တည်ငြိမ်မှုနှင့် မတူကွဲပြားသော ပရိသတ်ကို ရှင်းလင်းယုံကြည်ချက်ရှိစွာ စွဲဆောင်နိုင်စွမ်း ဖြစ်ပါသည်။",
+      "goalEn": "Master 6 capstone rhetoric terms and three signature structures: Whether… or…, Not least because, and Rarely, if ever.",
+      "goalMm": "အဓိက နှုတ်မှုစွမ်းရည်ဝေါဟာရ ၆ လုံးနှင့် Whether… or…၊ Not least because၊ Rarely, if ever သဒ္ဒါပုံစံ ၃ ခုကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        {
+          "en": "synthesis",
+          "mm": "ပေါင်းစပ်သုံးသပ်မှု"
+        },
+        {
+          "en": "articulate",
+          "mm": "ရှင်းလင်းပြတ်သားစွာ ဖော်ပြသည်"
+        },
+        {
+          "en": "eloquence",
+          "mm": "နှုတ်မှုအတတ်"
+        },
+        {
+          "en": "gravitas",
+          "mm": "တည်ငြိမ်လေးနက်သော ဩဇာသဘာဝ"
+        }
+      ]
+    },
+    {
+      "id": "c2-u12-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Capstone Oratory Lexicon",
+      "titleMm": "နိဂုံးချုပ် မိန့်ခွန်းနှင့် ဦးဆောင်မှုဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "synthesis",
+          "ipa": "/ˈsɪnθəsɪs/",
+          "mm": "ပေါင်းစပ်သုံးသပ်မှု",
+          "partOfSpeech": "noun",
+          "exampleEn": "Effective leadership demands the synthesis of empirical evidence, ethics, and lived human experience.",
+          "exampleMm": "ထိရောက်သော ဦးဆောင်မှုသည် လက်တွေ့အထောက်အထား၊ ကျင့်ဝတ်နှင့် လူသားအတွေ့အကြုံတို့ကို ပေါင်းစပ်သုံးသပ်နိုင်စွမ်း လိုအပ်သည်။"
+        },
+        {
+          "en": "articulate",
+          "ipa": "/ɑːˈtɪkjuleɪt/",
+          "mm": "ရှင်းလင်းပြတ်သားစွာ ဖော်ပြသည်",
+          "partOfSpeech": "verb",
+          "exampleEn": "She can articulate complex trade-offs without diluting the core dilemma.",
+          "exampleMm": "သူမသည် အဓိကအကျပ်အတည်းကို အနှစ်သာရမလျော့စေဘဲ ရှုပ်ထွေးသော အပေးအယူများကို ရှင်းလင်းပြတ်သားစွာ ဖော်ပြနိုင်သည်။"
+        },
+        {
+          "en": "nuance",
+          "ipa": "/ˈnjuːɑːns/",
+          "mm": "သိမ်မွေ့သော အဓိပ္ပာယ်ခြားနားချက်",
+          "partOfSpeech": "noun",
+          "exampleEn": "Respecting nuance prevents polarized debate from flattening real disagreements into slogans.",
+          "exampleMm": "သိမ်မွေ့သော ခြားနားချက်များကို လေးစားခြင်းဖြင့် သဘောထားကွဲလွဲမှုများကို ဆောင်ပုဒ်သက်သက်အဖြစ် လျှော့ချပစ်ခြင်းမှ ကာကွယ်နိုင်သည်။"
+        },
+        {
+          "en": "eloquence",
+          "ipa": "/ˈeləkwəns/",
+          "mm": "နှုတ်မှုအတတ် / စကားပြောဆွဲဆောင်နိုင်စွမ်း",
+          "partOfSpeech": "noun",
+          "exampleEn": "Lasting eloquence stems from precise thought rather than inflated vocabulary.",
+          "exampleMm": "ရေရှည်စွဲမြဲသော စကားပြောဆွဲဆောင်မှုသည် စကားလုံးအကြီးကြီးများထက် တိကျသောအတွေးအခေါ်မှ ပေါက်ဖွားလာသည်။"
+        },
+        {
+          "en": "gravitas",
+          "ipa": "/ˈɡrævɪtæs/",
+          "mm": "တည်ငြိမ်လေးနက်သော ဩဇာသဘာဝ",
+          "partOfSpeech": "noun",
+          "exampleEn": "Her quiet pause before answering lent unmistakable gravitas to the closing statement.",
+          "exampleMm": "မဖြေကြားမီ သူမ၏ တည်ငြိမ်စွာ ခေတ္တရပ်တန့်လိုက်မှုက နိဂုံးချုပ်စကားကို ထင်ရှားသော ဩဇာသဘာဝ ပေါ်လွင်စေခဲ့သည်။"
+        },
+        {
+          "en": "perseverance",
+          "ipa": "/ˌpɜːsɪˈvɪərəns/",
+          "mm": "ဇွဲလုံ့လ / မဆုတ်မနစ်ကြိုးပမ်းမှု",
+          "partOfSpeech": "noun",
+          "exampleEn": "Mastering a second language to C2 fluency rewards quiet daily perseverance far more than bursts of speed.",
+          "exampleMm": "ဒုတိယဘာသာစကားကို C2 အဆင့်အထိ ကျွမ်းကျင်အောင် လေ့လာရာတွင် တစ်ခဏတာ အရှိန်မြှင့်ခြင်းထက် နေ့စဉ်မဆုတ်မနစ် ဇွဲလုံ့လရှိခြင်းက ပိုမိုအကျိုးဖြစ်ထွန်းစေသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u12-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Signature Keynote Structures",
+      "titleMm": "အဓိက မိန့်ခွန်းဆိုင်ရာ သဒ္ဒါပုံစံ ၃ ခု",
+      "ruleTitleEn": "Synthesis, Decisive Emphasis & Measured Inversion",
+      "ruleTitleMm": "ပေါင်းစပ်ခြင်း၊ အဆုံးအဖြတ်အချက်ပြခြင်းနှင့် တည်ငြိမ်သော ပြောင်းပြန်စီခြင်း",
+      "explanationEn": "Use 'Whether [A] or [B], it falls to [group] to...' to bridge opposing tensions into a call to action. Use 'Not least because + clause' to elevate your strongest reason. Use 'Rarely, if ever, + auxiliary + subject + verb' to deliver authoritative closing wisdom.",
+      "explanationMm": "ဆန့်ကျင်ဘက်အခြေအနေများကို ပေါင်းစပ်ပြီး လုပ်ဆောင်ရန် တိုက်တွန်းရာတွင် 'Whether [A] or [B], it falls to...'၊ အခိုင်မာဆုံးအကြောင်းရင်းကို မြှင့်တင်ပြရန် 'Not least because + ဝါကျ' နှင့် တည်ငြိမ်လေးနက်သော နိဂုံးချုပ်စကားပြောရန် 'Rarely, if ever, + ကြိယာ + ကတ္တား + ကြိယာ' တို့ကို သုံးပါ။",
+      "formula": "Whether [A] or [B], it falls to us to [C], not least because [D]. Rarely, if ever, does [E].",
+      "examples": [
+        {
+          "en": "Whether we debate law, health, or AI, it falls to leaders to safeguard dignity.",
+          "mm": "ဥပဒေ၊ ကျန်းမာရေး သို့မဟုတ် AI အကြောင်း ဆွေးနွေးသည်ဖြစ်စေ လူ့ဂုဏ်သိက္ခာကို ကာကွယ်စောင့်ရှောက်ရန်မှာ ခေါင်းဆောင်များ၏ တာဝန်ဖြစ်သည်။"
+        },
+        {
+          "en": "Clarity matters across cultures, not least because jargon conceals weak assumptions.",
+          "mm": "ယဉ်ကျေးမှုအသီးသီးအကြား ရှင်းလင်းပြတ်သားမှု အရေးကြီးပါသည်၊ အထူးသဖြင့် နည်းပညာစကားလုံးများက အားနည်းသောယူဆချက်များကို ဖုံးကွယ်တတ်သောကြောင့်ဖြစ်သည်။"
+        },
+        {
+          "en": "Rarely, if ever, does durable change arise from slogans alone.",
+          "mm": "ရေရှည်တည်တံ့သော အပြောင်းအလဲသည် ဆောင်ပုဒ်များသက်သက်မှ ပေါ်ပေါက်လာလေ့ မရှိသလောက် နည်းပါးပါသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u12-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Exact Rhetoric Term",
+      "titleMm": "အသင့်တော်ဆုံး နှုတ်မှုဝေါဟာရကို ရွေးပါ",
+      "promptEn": "Which noun describes quiet seriousness, dignity, and weight of presence in a speaker?",
+      "promptMm": "ပြောဆိုသူတစ်ဦး၏ တည်ငြိမ်လေးနက်မှု၊ ဂုဏ်သိက္ခာနှင့် ဩဇာသဘာဝကို မည်သည့်နာမ်ဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "gravitas"
+        },
+        {
+          "id": "b",
+          "text": "synthesis"
+        },
+        {
+          "id": "c",
+          "text": "nuance"
+        },
+        {
+          "id": "d",
+          "text": "perseverance"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Gravitas reflects earned composure and authority.",
+      "feedbackMm": "မှန်ပါတယ်။ Gravitas သည် တည်ငြိမ်လေးနက်သော ဩဇာသဘာဝကို ဆိုလိုပါသည်။",
+      "srsSeed": true
+    },
+    {
+      "id": "c2-u12-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Keynote Connectors",
+      "titleMm": "မိန့်ခွန်းချိတ်ဆက်စကားစု ဖြည့်ပါ",
+      "promptEn": "Complete the capstone remark with the exact formal phrases.",
+      "promptMm": "နိဂုံးချုပ်ဝါကျကို မှန်ကန်သော တရားဝင်စကားစုများဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Fluency endures through daily practice, ",
+        " true mastery requires both ",
+        " and perseverance."
+      ],
+      "correctAnswers": [
+        "not least because",
+        "nuance"
+      ],
+      "hintMm": "'not least because' နှင့် 'nuance' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Crisp capstone phrasing.",
+      "feedbackMm": "အလွန်ပြတ်သားကောင်းမွန်သော နိဂုံးချုပ်အသုံးအနှုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l1-s6",
+      "type": "word_order",
+      "titleEn": "Measured Inversion",
+      "titleMm": "တည်ငြိမ်သော ပြောင်းပြန်စီဝါကျ",
+      "promptEn": "Arrange the segments into an authoritative keynote line.",
+      "promptMm": "ဩဇာညောင်းသော မိန့်ခွန်းဝါကျ ဖြစ်အောင် စီပါ။",
+      "meaningMm": "ရေရှည်တည်တံ့သော ယုံကြည်မှုသည် ဆောင်ပုဒ်များသက်သက်မှ ပေါ်ပေါက်လာလေ့ မရှိသလောက် နည်းပါးပါသည်။",
+      "scrambledWords": [
+        "durable trust",
+        "Rarely, if ever,",
+        "from slogans alone.",
+        "does",
+        "emerge"
+      ],
+      "correctOrder": [
+        "Rarely, if ever,",
+        "does",
+        "durable trust",
+        "emerge",
+        "from slogans alone."
+      ],
+      "feedbackEn": "Spot on. 'Rarely, if ever,' triggers clean auxiliary inversion.",
+      "feedbackMm": "'Rarely, if ever,' နောက်တွင် 'does' ဖြင့် ပြောင်းပြန်စီထားပုံ အတိအကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l1-s7",
+      "type": "recap",
+      "titleEn": "Capstone Foundation Cheat Sheet",
+      "titleMm": "နိဂုံးချုပ် အခြေခံ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Whether [A] or [B], it falls to us...",
+          "mm": "A ဖြစ်စေ B ဖြစ်စေ ကျွန်ုပ်တို့တာဝန်ဖြစ်သည်"
+        },
+        {
+          "en": "not least because + [clause]",
+          "mm": "အထူးသဖြင့် ...သောကြောင့်"
+        },
+        {
+          "en": "Rarely, if ever, does...",
+          "mm": "...လေ့မရှိသလောက် နည်းပါးသည်"
+        },
+        {
+          "en": "eloquence & gravitas",
+          "mm": "နှုတ်မှုအတတ် နှင့် တည်ငြိမ်လေးနက်သော ဩဇာ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-speaker summit closing panel at rapid keynote pace (1.1x).",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် ညီလာခံပိတ်ပွဲ ဆွေးနွေးခန်းကို 1.1x အမြန်နှုန်းဖြင့် နားထောင်ရပါမည်။"
+    }
+  ]
+}

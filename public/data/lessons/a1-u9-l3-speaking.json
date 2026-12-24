@@ -1,0 +1,160 @@
+{
+  "lessonId": "a1-u9-l3",
+  "unitId": "a1-u9",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Hobbies & Free Time: Speaking & Shadowing",
+  "titleMm": "ဝါသနာနှင့် အားလပ်ချိန် — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u9-l4",
+  "slides": [
+    {
+      "id": "a1-u9-l3-s1",
+      "type": "intro",
+      "titleEn": "Share Your Hobbies",
+      "titleMm": "ကိုယ့်ဝါသနာကို ပြောပြကြမယ်",
+      "scenarioEn": "Practice natural rhythm when asking and answering about hobbies, then try two short roleplays with friends.",
+      "scenarioMm": "ဝါသနာအကြောင်း အမေးအဖြေလုပ်တဲ့အခါ သဘာဝကျတဲ့ အသံဖိအားနဲ့ ပြောတတ်အောင် လေ့ကျင့်ပြီး Roleplay နှစ်ခု စမ်းပြောကြည့်ရအောင်။",
+      "goalEn": "Ask 'What do you do in your free time?' and answer smoothly about your hobbies.",
+      "goalMm": "'What do you do in your free time?' လို့ မေးတတ်ပြီး ကိုယ့်ဝါသနာအကြောင်း သွက်သွက်လက်လက် ဖြေတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "listening", "mm": "နားထောင်ခြင်း", "phonetic": "လစ်(စ)-နင်" },
+        { "word": "free time", "mm": "အားလပ်ချိန်", "phonetic": "ဖရီး တိုင်းမ်" },
+        { "word": "guitar", "mm": "ဂစ်တာ", "phonetic": "ဂစ်-တာ" }
+      ]
+    },
+    {
+      "id": "a1-u9-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံဖိအား လေ့ကျင့်ခြင်း",
+      "targetPhrase": "I like listening to music.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "like", "stressed": false },
+        { "text": "LIS", "stressed": true },
+        { "text": "ten", "stressed": false },
+        { "text": "ing", "stressed": false },
+        { "text": "to", "stressed": false },
+        { "text": "MU", "stressed": true },
+        { "text": "sic", "stressed": false }
+      ],
+      "mmPhonetic": "အိုင် လိုက်ခ် လစ်(စ)-နင် တူ မြူး-ဇစ်",
+      "meaningMm": "ကျွန်တော် သီချင်းနားထောင်ရတာ ကြိုက်တယ်။",
+      "usageTipMm": "'listening' မှာ 't' အသံကို မထွက်ပါနဲ့ ('လစ်-စ-နင်')။ 'LIS' နဲ့ 'MU' နှစ်နေရာကို အဓိကဖိပြောပါ။"
+    },
+    {
+      "id": "a1-u9-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Asking About Free Time",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁)",
+      "promptEn": "Listen to the friendly question, then repeat with a smooth rhythm.",
+      "promptMm": "ဖော်ရွေတဲ့ မေးခွန်းလေးကို နားထောင်ပြီး စည်းချက်အတိုင်း လိုက်ပြောကြည့်ပါ။",
+      "targetText": "What do you do in your free time?",
+      "mmPhonetic": "ဝှပ် ဒူ ယူ ဒူ အင် ယော(ရ်) ဖရီး တိုင်းမ်?",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u9-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Talking About Weekends",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂)",
+      "promptEn": "Stress 'love', 'reading', and 'weekend'. Repeat aloud!",
+      "promptMm": "'love'၊ 'reading' နဲ့ 'weekend' ကို ဖိပြီး အသံကျယ်ကျယ် လိုက်ပြောပါ။",
+      "targetText": "I love reading books on the weekend.",
+      "mmPhonetic": "အိုင် လဗ် ရိဒ်-ဒင် ဘွတ်ခ်(စ်) အွန် သယ် ဝိခ်အန့်ဒ်",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u9-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Your Hobbies",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၁)",
+      "partnerName": "Chloe",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "What are your hobbies?",
+      "partnerLineMm": "မင်းရဲ့ ဝါသနာတွေက ဘာတွေလဲ?",
+      "userPromptEn": "I like listening to music and playing football.",
+      "userPromptMm": "ကျွန်တော် သီချင်းနားထောင်ရတာနဲ့ ဘောလုံးကန်ရတာ ကြိုက်ပါတယ်။",
+      "expectedKeywords": ["music", "football"]
+    },
+    {
+      "id": "a1-u9-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Cooking on Weekends",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၂)",
+      "partnerName": "Liam",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Do you like cooking on weekends?",
+      "partnerLineMm": "ပိတ်ရက်တွေမှာ ဟင်းချက်ရတာ ကြိုက်လား?",
+      "userPromptEn": "Yes, I love cooking for my family.",
+      "userPromptMm": "ဟုတ်၊ မိသားစုအတွက် ဟင်းချက်ပေးရတာ အရမ်းကြိုက်ပါတယ်။",
+      "expectedKeywords": ["love", "cooking", "family"]
+    },
+    {
+      "id": "a1-u9-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Natural Reply",
+      "titleMm": "သဘာဝကျတဲ့ အဖြေကို ရွေးပါ",
+      "promptEn": "A new classmate asks: 'What do you do in your free time?' Which reply sounds most natural?",
+      "promptMm": "အတန်းဖော်အသစ်က 'What do you do in your free time?' လို့မေးရင် ဘယ်အဖြေက အသဘာဝအကျဆုံးလဲ?",
+      "options": [
+        { "id": "a", "textEn": "I like watching movies and reading books.", "textMm": "ကျွန်တော် ရုပ်ရှင်ကြည့်ရတာနဲ့ စာအုပ်ဖတ်ရတာ ကြိုက်တယ်။" },
+        { "id": "b", "textEn": "Yes, I am five o'clock.", "textMm": "ဟုတ်၊ ငါက ငါးနာရီပါ။" },
+        { "id": "c", "textEn": "There is a kitchen.", "textMm": "မီးဖိုချောင်တစ်ခု ရှိတယ်။" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Natural and friendly! 'I like + Verb-ing' is the easiest way to answer.",
+      "feedbackMm": "သဘာဝကျပြီး ဖော်ရွေပါတယ်! 'I like + Verb-ing' နဲ့ ဖြေတာ အလွယ်ဆုံးနဲ့ အမှန်ကန်ဆုံးပါ။"
+    },
+    {
+      "id": "a1-u9-l3-s8",
+      "type": "word_order",
+      "titleEn": "Ask a Yes/No Hobby Question",
+      "titleMm": "မေးခွန်းဝါကျ စီပါ",
+      "promptEn": "Put the words in order to ask if someone likes playing the guitar.",
+      "promptMm": "ဂစ်တာတီးရတာ ကြိုက်လားလို့ မေးတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မင်း ဂစ်တာတီးရတာ ကြိုက်လား?",
+      "scrambledWords": ["playing", "Do", "the guitar?", "you like"],
+      "correctOrder": ["Do", "you like", "playing", "the guitar?"],
+      "feedbackEn": "Spot on! Start Yes/No hobby questions with 'Do you like + Verb-ing...?'",
+      "feedbackMm": "မှန်ပါတယ်! ကြိုက်လားလို့ မေးချင်ရင် 'Do you like + Verb-ing...?' နဲ့ စမေးရပါတယ်။",
+      "srsSeed": {
+        "term": "Do you like playing the guitar?",
+        "meaningMm": "ဂစ်တာတီးရတာ ကြိုက်လား?",
+        "exampleEn": "Do you like playing the guitar?"
+      }
+    },
+    {
+      "id": "a1-u9-l3-s9",
+      "type": "fill_blank",
+      "titleEn": "Complete the Sentence",
+      "titleMm": "ဝါကျဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Choose the right word to complete the sentence.",
+      "promptMm": "ဝါကျမှန်အောင် ကွက်လပ်ထဲမှာ မှန်တဲ့စကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["In my free time, I ", " drawing pictures."],
+      "correctAnswers": ["love"],
+      "wordBank": ["love", "loves", "loving"],
+      "hintMm": "'I' နဲ့တွဲရင် '-s' မထည့်ရပါဘူး။",
+      "feedbackEn": "Correct! With 'I', use 'love' (no '-s').",
+      "feedbackMm": "မှန်ပါတယ်! 'I' နဲ့တွဲတဲ့အခါ '-s' မပါတဲ့ 'love' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u9-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "What do you do in your free time?", "mm": "အားလပ်ချိန်မှာ ဘာလုပ်ဖြစ်လဲ?" },
+        { "en": "I like LIS-ten-ing to MU-sic.", "mm": "ကျွန်တော် သီချင်းနားထောင်ရတာ ကြိုက်တယ်။" },
+        { "en": "Do you like playing the guitar?", "mm": "ဂစ်တာတီးရတာ ကြိုက်လား?" },
+        { "en": "Yes, I love cooking for my family.", "mm": "ဟုတ်၊ မိသားစုအတွက် ဟင်းချက်ပေးရတာ အရမ်းကြိုက်တယ်။" }
+      ],
+      "closingNoteEn": "Great speaking! Next, read a short article about weekend hobbies in Yangon.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ရန်ကုန်က ပိတ်ရက်ဝါသနာအကြောင်း ဆောင်းပါးတိုလေး ဖတ်ကြည့်ရအောင်။"
+    }
+  ]
+}

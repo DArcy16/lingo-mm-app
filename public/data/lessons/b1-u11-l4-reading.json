@@ -1,0 +1,160 @@
+{
+  "lessonId": "b1-u11-l4",
+  "unitId": "b1-u11",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Email: New Office Move-In Checklist",
+  "titleMm": "အီးမေးလ်ဖတ်ရှုခြင်း — ရုံးခန်းအသစ် ပြောင်းရွှေ့ရေး စစ်ဆေးစာရင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u11-l5",
+  "slides": [
+    {
+      "id": "b1-u11-l4-s1",
+      "type": "intro",
+      "titleEn": "Tracking Vendor Tasks in Workplace Emails",
+      "titleMm": "လုပ်ငန်းခွင်အီးမေးလ်များတွင် ဝန်ဆောင်မှုအခြေအနေ ဖတ်ရှုစစ်ဆေးခြင်း",
+      "scenarioEn": "Before moving into a renovated office on Kabar Aye Pagoda Road, Admin Manager Daw Zin Mar emails the team a status update on everything they have already had done—and what still needs to be done.",
+      "scenarioMm": "ကမ္ဘာအေးဘုရားလမ်းပေါ်က ပြန်လည်ပြုပြင်ထားတဲ့ ရုံးခန်းအသစ်ကို မပြောင်းရွှေ့ခင် စီမံခန့်ခွဲရေးမန်နေဂျာ ဒေါ်ဇင်မာက ပြီးစီးသွားတဲ့လုပ်ငန်းတွေနဲ့ ကျန်နေသေးတဲ့လုပ်ငန်းတွေအကြောင်း အဖွဲ့ဆီ အီးမေးလ်ပို့ထားပါတယ်။",
+      "goalEn": "Track completed vs. pending causative tasks across tenses in a workplace email.",
+      "goalMm": "လုပ်ငန်းခွင်အီးမေးလ်ထဲက ပြီးစီးပြီးသား Causative အလုပ်တွေနဲ့ ကျန်နေသေးတဲ့အလုပ်တွေကို တိတိကျကျ ခွဲခြားဖတ်ရှုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u11-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Subject: Kabar Aye Office — Pre-Move Status Update",
+      "titleMm": "ခေါင်းစဉ် — ကမ္ဘာအေးရုံးခန်းအသစ် ပြောင်းရွှေ့ရေး အခြေအနေ အကြောင်းကြားချက်",
+      "format": "email",
+      "senderOrAuthor": "Daw Zin Mar — Admin Manager, Yangon",
+      "paragraphs": [
+        "Hi everyone, we are almost ready to move into our newly renovated space next Monday! Over the past two weeks, our contractor finished the partitions, and we have already had the fiber internet installed and the backup inverter tested.",
+        "Tomorrow morning, we are having our main company signage mounted near the elevator, and IT will get all twenty workstations inspected for power safety. Please send any final desk-layout requests to me by 4 p.m. today.",
+        "One last reminder: Finance still needs to get the final contractor invoice approved before Friday's handover. Once that's signed off, we'll have the movers deliver our labeled boxes on Saturday morning."
+      ],
+      "glossary": [
+        {
+          "word": "renovated",
+          "partOfSpeech": "adjective",
+          "mm": "ပြန်လည်ပြုပြင်မွမ်းမံထားသော",
+          "phonetic": "/ˈren.ə.veɪ.tɪd/"
+        },
+        {
+          "word": "contractor",
+          "partOfSpeech": "noun",
+          "mm": "ကန်ထရိုက်တာ / လုပ်ငန်းတာဝန်ခံကုမ္ပဏီ",
+          "phonetic": "/kənˈtræk.tər/"
+        },
+        {
+          "word": "signage",
+          "partOfSpeech": "noun",
+          "mm": "ဆိုင်းဘုတ် / လမ်းညွှန်အမှတ်အသား",
+          "phonetic": "/ˈsaɪ.nɪdʒ/"
+        },
+        {
+          "word": "inspect",
+          "partOfSpeech": "verb",
+          "mm": "သေချာစွာ စစ်ဆေးသည်",
+          "phonetic": "/ɪnˈspekt/"
+        },
+        {
+          "word": "invoice",
+          "partOfSpeech": "noun",
+          "mm": "ငွေတောင်းခံလွှာ",
+          "phonetic": "/ˈɪn.vɔɪs/"
+        },
+        {
+          "word": "handover",
+          "partOfSpeech": "noun",
+          "mm": "လွှဲပြောင်းပေးအပ်ခြင်း",
+          "phonetic": "/ˈhændˌəʊ.vər/"
+        }
+      ]
+    },
+    {
+      "id": "b1-u11-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check: Already Completed",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — ပြီးစီးပြီးသား လုပ်ငန်းများ",
+      "promptEn": "Which two tasks have ALREADY been completed?",
+      "promptMm": "ဘယ်အလုပ်နှစ်ခုက ပြီးစီးပြီးသွားပြီလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Mounting the signage and delivering the labeled boxes" },
+        { "id": "b", "textEn": "Installing fiber internet and testing the backup inverter" },
+        { "id": "c", "textEn": "Approving the final invoice and inspecting the workstations" },
+        { "id": "d", "textEn": "Completing Friday's handover and unpacking boxes" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'we have already had the fiber internet installed and the backup inverter tested.'",
+      "feedbackMm": "မှန်ပါတယ်။ ဖိုက်ဘာအင်တာနက် တပ်ဆင်တာနဲ့ အရန်အင်ဗာတာ စမ်းသပ်တာ နှစ်ခုက ပြီးစီးပြီးသွားပါပြီ။"
+    },
+    {
+      "id": "b1-u11-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Box Delivery Timing",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ပစ္စည်းပုံးပို့မည့်အချိန်",
+      "promptEn": "Check the excerpt and decide if the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "excerptEn": "One last reminder: Finance still needs to get the final contractor invoice approved before Friday's handover. Once that's signed off, we'll have the movers deliver our labeled boxes on Saturday morning.",
+      "statementEn": "The movers will deliver the labeled boxes on Saturday morning after the handover.",
+      "statementMm": "သောကြာနေ့ လွှဲပြောင်းပေးအပ်မှုအပြီး စနေနေ့မနက်မှာ ပစ္စည်းသယ်အဖွဲ့က ပုံးတွေကို ပို့ပေးမည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Once the invoice is approved for Friday's handover, the movers will deliver the boxes on Saturday morning.",
+      "feedbackMm": "မှန်ပါတယ်။ သောကြာနေ့ လွှဲပြောင်းပေးအပ်မှုပြီးနောက် စနေနေ့မနက်မှာ ပုံးတွေကို ပို့ပေးမှာပါ။"
+    },
+    {
+      "id": "b1-u11-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check: Tomorrow Morning's Schedule",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — မနက်ဖြန်မနက် အစီအစဉ်",
+      "promptEn": "What is IT arranging tomorrow morning?",
+      "promptMm": "မနက်ဖြန်မနက်မှာ IT ဌာနက ဘာစီစဉ်ထားသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Getting all twenty workstations inspected for power safety" },
+        { "id": "b", "textEn": "Building office partitions" },
+        { "id": "c", "textEn": "Signing off on the contractor invoice" },
+        { "id": "d", "textEn": "Labeling boxes for the movers" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'IT will get all twenty workstations inspected for power safety.'",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ အလုပ်စားပွဲ ၂၀ စလုံးရဲ့ လျှပ်စစ်ဘေးကင်းရေးကို စစ်ဆေးခိုင်းမှာ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Recall the Causative V3",
+      "titleMm": "Causative V3 ကြိယာ ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Type the exact V3 word used in the email for the final contractor invoice.",
+      "promptMm": "နောက်ဆုံးကန်ထရိုက်တာ ငွေတောင်းခံလွှာအတွက် အီးမေးလ်ထဲသုံးထားတဲ့ V3 စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Finance still needs to get the final contractor invoice ",
+        " before Friday's handover."
+      ],
+      "correctAnswers": ["approved"],
+      "hintMm": "အတည်ပြုခွင့်ပြုသည် ('approve') ရဲ့ V3 ပုံစံပါ။",
+      "feedbackEn": "Exact! 'get the final contractor invoice approved' is a super common business causative phrase.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'get the invoice approved' က လုပ်ငန်းခွင်မှာ အသုံးအများဆုံး Causative စကားစုတစ်ခုပါ။"
+    },
+    {
+      "id": "b1-u11-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Notice Present Perfect causative: 'we have already had the internet installed' (done!).",
+          "mm": "ပြီးစီးပြီးသားအတွက် Present Perfect Causative ('have already had... installed') ကို သတိထားဖတ်ပါ။"
+        },
+        {
+          "en": "Notice active causative with a named person: 'have the movers deliver...' (have + person + V1!).",
+          "mm": "လုပ်မယ့်သူနာမည်ထည့်ရင် 'have + person + V1' ('have the movers deliver') လို့ သုံးတာကို သတိပြုပါ။"
+        },
+        {
+          "en": "Key vocabulary: renovated, contractor, signage, inspect, invoice, handover.",
+          "mm": "အဓိကဝေါဟာရများ — renovated, contractor, signage, inspect, invoice, handover"
+        }
+      ],
+      "closingNoteEn": "Next, you'll write your own pre-event or pre-trip service checklist update in Lesson 5!",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ မှာ ခရီးမထွက်ခင် ဒါမှမဟုတ် ပွဲမတိုင်ခင် ပြင်ဆင်ပြီး/ကျန် စစ်ဆေးစာရင်း အကြောင်းကြားစာတို ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

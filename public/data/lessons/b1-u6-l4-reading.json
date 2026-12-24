@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u6-l4",
+  "unitId": "b1-u6",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Reporting Conversations & Updates: Reading Comprehension",
+  "titleMm": "စကားပြောများနှင့် အကြောင်းကြားချက်များကို ပြန်လည်ပြောပြခြင်း — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "b1-u6-l5",
+  "slides": [
+    {
+      "id": "b1-u6-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Call Summary Email",
+      "titleMm": "ဖုန်းခေါ်ဆိုမှု အကျဉ်းချုပ်အီးမေးလ် ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a concise summary email from Min Thu reporting what an overseas representative said during a partner call in Bangkok. Tap highlighted words to check their meanings.",
+      "scenarioMm": "ဘန်ကောက်မိတ်ဖက်ကုမ္ပဏီ ကိုယ်စားလှယ်နဲ့ ဖုန်းပြောအပြီး မင်းသူ ပေးပို့တဲ့ အကျဉ်းချုပ်အီးမေးလ်ကို ဖတ်ပါ။",
+      "goalEn": "Distinguish confirmed facts, conditional promises, and action items in reported workplace prose.",
+      "goalMm": "တစ်ဆင့်တင်ပြထားသော အီးမေးလ်ထဲမှ အတည်ပြုချက်၊ ကတိနှင့် လုပ်ဆောင်ရမည့်အချက်များကို ခွဲခြားနားလည်မည်။"
+    },
+    {
+      "id": "b1-u6-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Subject: Summary of Call with Bangkok Partner",
+      "titleMm": "ခေါင်းစဉ် — ဘန်ကောက်မိတ်ဖက်နှင့် ဖုန်းခေါ်ဆိုမှု အကျဉ်းချုပ်",
+      "format": "email",
+      "senderOrAuthor": "From: Min Thu <minthu@deltaexports.mm> • To: Operations Team",
+      "paragraphs": [
+        {
+          "en": "Hi team, Here is a quick summary of my call this morning with Somchai, the sales representative from our Bangkok distribution partner.",
+          "mm": "ဟိုင်း အဖွဲ့သားတို့ရေ — ဒီမနက် ဘန်ကောက်ဖြန့်ဖြူးရေးမိတ်ဖက်ကုမ္ပဏီရဲ့ အရောင်းကိုယ်စားလှယ် Somchai နဲ့ ဖုန်းပြောခဲ့တာကို အကျဉ်းချုပ် တင်ပြလိုက်ပါတယ်။"
+        },
+        {
+          "en": "First, Somchai told me that our August tea samples had arrived in excellent condition and that their retail buyers loved the new eco-friendly boxes. He mentioned that they wanted to increase their next order from 500 to 800 cartons.",
+          "mm": "ပထမဆုံးအနေနဲ့ ဩဂုတ်လကပို့လိုက်တဲ့ လက်ဖက်ခြောက်နမူနာတွေ အကောင်းဆုံးအခြေအနေနဲ့ ရောက်ရှိခဲ့ပြီး လက်လီဝယ်ယူသူတွေက သဘာဝပတ်ဝန်းကျင်နဲ့ကိုက်ညီတဲ့ ဘူးအသစ်တွေကို အရမ်းသဘောကျကြတယ်လို့ Somchai က ပြောပါတယ်။ နောက်တစ်ကြိမ်အော်ဒါကို ကတ်တွန် ၅၀၀ ကနေ ၈၀၀ အထိ တိုးမှာချင်တယ်လို့လည်း ထည့်ပြောသွားပါတယ်။"
+        },
+        {
+          "en": "However, he warned us that regional shipping costs had risen by eight percent this month. He asked if we could offer a small volume discount on the larger order, and he promised to guarantee payment within fifteen days of delivery.",
+          "mm": "ဒါပေမဲ့ ဒီလထဲမှာ ဒေသတွင်းသင်္ဘောတင်ခတွေ ၈ ရာခိုင်နှုန်းတက်သွားကြောင်း သူက သတိပေးပါတယ်။ အော်ဒါပမာဏပိုများလာတဲ့အတွက် လျှော့ဈေးနည်းနည်း ပေးနိုင်မလား မေးမြန်းခဲ့ပြီး ပစ္စည်းရောက်ပြီး ၁၅ ရက်အတွင်း ငွေရှင်းပေးမယ်လို့ အာမခံကတိပေးခဲ့ပါတယ်။"
+        },
+        {
+          "en": "Finally, he reminded me to send the updated export certificates before next Wednesday so there would be no delay at customs. Please let me know your thoughts on the discount before I reply tomorrow. Best, Min Thu",
+          "mm": "နောက်ဆုံးအနေနဲ့ အကောက်ခွန်မှာ နှောင့်နှေးမှုမရှိအောင် နောက်တစ်ပတ်ဗုဒ္ဓဟူးနေ့မတိုင်ခင် ပြင်ဆင်ပြီးသား ပို့ကုန်လက်မှတ်တွေ ပို့ပေးဖို့ သတိပေးသွားပါတယ်။ မနက်ဖြန် ကျွန်တော်အကြောင်းမပြန်ခင် လျှော့ဈေးနဲ့ပတ်သက်ပြီး အမြင်လေးတွေ ပြောပြပေးပါဦး။ မင်းသူ"
+        }
+      ],
+      "glossary": [
+        { "word": "summary", "partOfSpeech": "noun", "mm": "အကျဉ်းချုပ်", "phonetic": "/ˈsʌm.ər.i/" },
+        { "word": "representative", "partOfSpeech": "noun", "mm": "ကိုယ်စားလှယ်", "phonetic": "/ˌrep.rɪˈzen.tə.tɪv/" },
+        { "word": "shipping", "partOfSpeech": "noun", "mm": "ကုန်စည်ပို့ဆောင်ရေး / သင်္ဘောတင်ပို့မှု", "phonetic": "/ˈʃɪp.ɪŋ/" },
+        { "word": "discount", "partOfSpeech": "noun", "mm": "လျှော့ဈေး", "phonetic": "/ˈdɪs.kaʊnt/" },
+        { "word": "guarantee", "partOfSpeech": "verb", "mm": "အာမခံသည်", "phonetic": "/ˌɡær.ənˈtiː/" },
+        { "word": "delay", "partOfSpeech": "noun / verb", "mm": "နှောင့်နှေးကြန့်ကြာမှု", "phonetic": "/dɪˈleɪ/" }
+      ]
+    },
+    {
+      "id": "b1-u6-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Order Size",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "How many cartons does the Bangkok partner want to order next?",
+      "promptMm": "ဘန်ကောက်မိတ်ဖက်က နောက်တစ်ကြိမ်အော်ဒါအတွက် ကတ်တွန်ဘယ်နှစ်ပုံး မှာချင်တာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "500 cartons" },
+        { "id": "b", "textEn": "800 cartons" },
+        { "id": "c", "textEn": "80 cartons" },
+        { "id": "d", "textEn": "1,500 cartons" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Somchai mentioned increasing the next order from 500 to 800 cartons.",
+      "feedbackMm": "မှန်ပါတယ်။ ၅၀၀ ကနေ ၈၀၀ အထိ တိုးမှာချင်တယ်လို့ ပြောသွားတာပါ။"
+    },
+    {
+      "id": "b1-u6-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Payment Promise",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Read Paragraph 3 and decide if the statement is True or False.",
+      "promptMm": "စာပိုဒ် (၃) ကို ဖတ်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "excerptEn": "He promised to guarantee payment within fifteen days of delivery.",
+      "statementEn": "Somchai promised to pay within fifteen days of delivery.",
+      "statementMm": "Somchai က ပစ္စည်းရောက်ပြီး ၁၅ ရက်အတွင်း ငွေရှင်းပေးမယ်လို့ ကတိပေးခဲ့သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! He promised to guarantee payment within fifteen days of delivery.",
+      "feedbackMm": "မှန်ပါတယ်။ ပစ္စည်းရောက်ပြီး ၁၅ ရက်အတွင်း ငွေရှင်းပေးမယ်လို့ အာမခံကတိပေးခဲ့ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Customs Deadline",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၃)",
+      "promptEn": "Why did Somchai remind Min Thu to send the export certificates before next Wednesday?",
+      "promptMm": "နောက်တစ်ပတ် ဗုဒ္ဓဟူးနေ့မတိုင်ခင် ပို့ကုန်လက်မှတ်တွေပို့ဖို့ Somchai ဘာကြောင့် သတိပေးခဲ့တာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "To get a bigger discount" },
+        { "id": "b", "textEn": "So there would be no delay at customs" },
+        { "id": "c", "textEn": "Because the August samples were damaged" },
+        { "id": "d", "textEn": "Because he is going on holiday on Thursday" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Sending them early avoids any delay at customs.",
+      "feedbackMm": "မှန်ပါတယ်။ အကောက်ခွန်မှာ နှောင့်နှေးကြန့်ကြာမှုမရှိအောင် ကြိုတင်ပို့ခိုင်းတာပါ။"
+    },
+    {
+      "id": "b1-u6-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4 (Typed)",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၄ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Type two vocabulary words from the email to complete this summary.",
+      "promptMm": "အီးမေးလ်ထဲက ဝေါဟာရ (၂) လုံးကို ရိုက်ထည့်ပြီး အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Because regional ",
+        " costs rose by eight percent, Somchai asked for a small volume ",
+        "."
+      ],
+      "correctAnswers": ["shipping", "discount"],
+      "hintMm": "'ကုန်စည်ပို့ဆောင်ရေး/သင်္ဘောတင်ခ' (s နဲ့စ) နဲ့ 'လျှော့ဈေး' (d နဲ့စ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great reading! Both 'shipping' and 'discount' fit the trade context accurately.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'shipping' နဲ့ 'discount' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Here is a quick summary of my call with...",
+          "mm": "...နှင့် ဖုန်းပြောခဲ့သည့် အကျဉ်းချုပ်ဖြစ်ပါသည်။"
+        },
+        {
+          "en": "He warned us that... / asked if we could... / promised to...",
+          "mm": "သတိပေးခဲ့ / မေးမြန်းခဲ့ / ကတိပေးခဲ့သည်"
+        },
+        {
+          "en": "He reminded me to send... so there would be no delay.",
+          "mm": "နှောင့်နှေးမှုမရှိအောင် ... ပို့ပေးဖို့ သတိပေးသွားသည်။"
+        }
+      ],
+      "closingNoteEn": "Next, write your own concise call debrief using Reported Speech!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ကိုယ်တိုင် Reported Speech ကိုသုံးပြီး ဖုန်းခေါ်ဆိုမှုအကျဉ်းချုပ် ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

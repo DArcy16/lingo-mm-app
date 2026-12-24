@@ -1,0 +1,235 @@
+{
+  "lessonId": "b1-u12-l1",
+  "unitId": "b1-u12",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Future Continuous, Future Perfect & Time Clauses",
+  "titleMm": "အနာဂတ်ကာလ နှစ်မျိုးနှင့် အချိန်ပြဝါကျများ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u12-l2",
+  "slides": [
+    {
+      "id": "b1-u12-l1-s1",
+      "type": "intro",
+      "titleEn": "Future Plans, Deadlines & Milestones",
+      "titleMm": "အနာဂတ်အစီအစဉ်များ၊ သတ်မှတ်ရက်များနှင့် မှတ်တိုင်များ",
+      "scenarioEn": "In your final B1 unit, level up from basic 'will' and 'going to' so you can describe what you will be doing at an exact future moment—and what you will have completed by a deadline.",
+      "scenarioMm": "B1 ရဲ့ နောက်ဆုံး Unit မှာ သာမန် 'will / going to' ထက်တစ်ဆင့်မြှင့်ပြီး အနာဂတ်အချိန်အတိအကျတစ်ခုမှာ လုပ်နေမယ့်အရာနဲ့ သတ်မှတ်ရက်မတိုင်ခင် ပြီးစီးထားမယ့် မှတ်တိုင်တွေကို တိတိကျကျ ပြောတတ်အောင် လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Use Future Continuous (will be + V-ing), Future Perfect (will have + V3), and Present Simple in future time clauses.",
+      "goalMm": "Future Continuous, Future Perfect နဲ့ အနာဂတ်အချိန်ပြဝါကျတွေမှာ Present Simple ကို မှန်ကန်စွာ အသုံးပြုတတ်စေရန်။",
+      "previewWords": [
+        "milestone",
+        "deadline",
+        "finalize",
+        "wrap up",
+        "schedule",
+        "on track"
+      ]
+    },
+    {
+      "id": "b1-u12-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Key Planning & Milestone Vocabulary",
+      "titleMm": "စီမံကိန်းနှင့် သတ်မှတ်ရက် အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "milestone",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈmaɪl.stəʊn/",
+          "mm": "အရေးကြီးသော မှတ်တိုင် / အဆင့်",
+          "exampleEn": "Finishing CEFR B1 is a major milestone in your English journey.",
+          "exampleMm": "CEFR B1 ပြီးဆုံးသွားတာဟာ သင့်အင်္ဂလိပ်စာခရီးလမ်းရဲ့ အရေးကြီးတဲ့ မှတ်တိုင်တစ်ခုပါ။"
+        },
+        {
+          "id": "v2",
+          "word": "deadline",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈded.laɪn/",
+          "mm": "နောက်ဆုံးသတ်မှတ်ရက် / အချိန်",
+          "exampleEn": "We will have submitted every form before Friday's deadline.",
+          "exampleMm": "သောကြာနေ့ နောက်ဆုံးသတ်မှတ်ချိန်မတိုင်ခင် ဖောင်အားလုံး တင်ပြီးသား ဖြစ်နေပါမယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "finalize",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈfaɪ.nə.laɪz/",
+          "mm": "အပြီးသတ်အတည်ပြုသည်",
+          "exampleEn": "By noon, the team will have finalized the launch budget.",
+          "exampleMm": "မွန်းတည့်အချိန်လောက်မှာ အဖွဲ့က ဘတ်ဂျက်ကို အပြီးသတ်အတည်ပြုပြီးသား ဖြစ်နေလိမ့်မယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "wrap up",
+          "partOfSpeech": "phrasal verb",
+          "phonetic": "/ræp ʌp/",
+          "mm": "အဆုံးသတ်သည် / လက်စသတ်သည်",
+          "exampleEn": "We'll be wrapping up the client workshop around 4 p.m.",
+          "exampleMm": "ညနေ ၄ နာရီဝန်းကျင်မှာ ဖောက်သည် workshop ကို လက်စသတ်နေကြပါလိမ့်မယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "schedule",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈʃed.juːl/",
+          "mm": "အချိန်ဇယား",
+          "exampleEn": "As soon as the schedule arrives, I'll share it with everyone.",
+          "exampleMm": "အချိန်ဇယား ရောက်လာတာနဲ့ အားလုံးဆီ မျှဝေပေးပါမယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "on track",
+          "partOfSpeech": "idiom",
+          "phonetic": "/ɒn træk/",
+          "mm": "သတ်မှတ်အစီအစဉ်အတိုင်း ချောမွေ့နေသော",
+          "exampleEn": "We are right on track to finish the app by December.",
+          "exampleMm": "ဒီဇင်ဘာလအမီ အက်ပ်ကို ပြီးစီးဖို့ သတ်မှတ်အစီအစဉ်အတိုင်း ချောမွေ့နေပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "In Progress vs. Completed in the Future",
+      "titleMm": "အနာဂတ်တွင် လုပ်နေဆဲနှင့် ပြီးစီးပြီးသား ခွဲခြားခြင်း",
+      "ruleTitleEn": "will be + V-ing  vs.  will have + V3  +  Time Clauses",
+      "ruleTitleMm": "Future Continuous, Future Perfect နှင့် Time Clauses စည်းမျဉ်းများ",
+      "explanationEn": "Use Future Continuous ('will be + V-ing') for an action IN PROGRESS at a specific future time ('At 10 a.m. tomorrow, I'll be flying to Bangkok'). Use Future Perfect ('will have + V3') for an action COMPLETED BEFORE a future deadline ('By Friday, we will have finished'). In time clauses ('by the time', 'as soon as', 'when', 'until'), ALWAYS use Present Simple—NEVER 'will'.",
+      "explanationMm": "အနာဂတ်အချိန်အတိအကျတစ်ခုမှာ လုပ်ဆောင်နေဆဲဖြစ်မယ့်အရာအတွက် Future Continuous ('will be + V-ing') ကို သုံးပါ။ အနာဂတ်သတ်မှတ်ချိန်မတိုင်ခင် ပြီးစီးထားမယ့်အရာအတွက် Future Perfect ('will have + V3') ကို သုံးပါ။ 'by the time', 'as soon as', 'when', 'until' စတဲ့ အချိန်ပြဝါကျတွေထဲမှာ အမြဲတမ်း Present Simple ကိုပဲ သုံးရပြီး 'will' ကို ဘယ်တော့မှ မထည့်ရပါ။",
+      "formula": "At [time], S + will be + V-ing   |   By [time], S + will have + V3   |   By the time + Present Simple",
+      "examples": [
+        {
+          "en": "This time tomorrow, I'll be presenting our project in Yangon.",
+          "mm": "မနက်ဖြန် ဒီအချိန်မှာ ကျွန်တော် ရန်ကုန်မှာ စီမံကိန်းတင်ဆက်နေလိမ့်မယ်။",
+          "highlight": "'ll be presenting"
+        },
+        {
+          "en": "By next Friday, we will have completed all user testing.",
+          "mm": "နောက်သောကြာနေ့အမီ အသုံးပြုသူစမ်းသပ်မှုအားလုံး ပြီးစီးထားပြီးသား ဖြစ်နေပါလိမ့်မယ်။",
+          "highlight": "will have completed"
+        },
+        {
+          "en": "By the time the client arrives, we will have set up the room.",
+          "mm": "ဖောက်သည် ရောက်လာတဲ့အချိန်မှာ ကျွန်တော်တို့ အခန်းကို ပြင်ဆင်ပြီးသား ဖြစ်နေပါမယ်။",
+          "highlight": "arrives ... will have set up"
+        },
+        {
+          "en": "As soon as the file finishes uploading, I'll send you the link.",
+          "mm": "ဖိုင်တင်ပြီးသွားတာနဲ့ လင့်ခ်ကို ချက်ချင်းပို့ပေးပါမယ်။",
+          "highlight": "As soon as ... finishes"
+        }
+      ]
+    },
+    {
+      "id": "b1-u12-l1-s4",
+      "type": "mcq",
+      "titleEn": "Future Time Clause Rule",
+      "titleMm": "အနာဂတ် အချိန်ပြဝါကျ စည်းမျဉ်းစစ်ဆေးခြင်း",
+      "promptEn": "Complete the sentence: 'By the time our flight ___, the hotel shuttle will already be waiting.'",
+      "promptMm": "ဝါကျကို ဖြည့်စွက်ပါ — 'By the time our flight ___, the hotel shuttle will already be waiting.'",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "will land"
+        },
+        {
+          "id": "b",
+          "textEn": "lands"
+        },
+        {
+          "id": "c",
+          "textEn": "will have landed"
+        },
+        {
+          "id": "d",
+          "textEn": "landed"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! After 'by the time' (talking about the future), always use Present Simple ('lands'), never 'will land'.",
+      "feedbackMm": "မှန်ပါတယ်။ အနာဂတ်အကြောင်းပြောတဲ့ 'by the time' နောက်မှာ 'will' မထည့်ဘဲ Present Simple ('lands') ကိုပဲ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "By the time + Present Simple, will have + V3",
+        "meaningMm": "...အချိန်ရောက်တဲ့အခါ ...ပြီးစီးထားပြီးသား ဖြစ်နေလိမ့်မယ်",
+        "exampleEn": "By the time our flight lands, the hotel shuttle will already be waiting."
+      }
+    },
+    {
+      "id": "b1-u12-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Type the Future Perfect Auxiliary",
+      "titleMm": "Future Perfect အကူကြိယာ ရိုက်ထည့်ပါ",
+      "promptEn": "Type two words ('will have') to show this task will be finished before the deadline.",
+      "promptMm": "သတ်မှတ်ချိန်မတိုင်ခင် ပြီးစီးထားမယ့်အကြောင်း ပြဖို့ စကားလုံးနှစ်လုံး ('will have') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "By 6 p.m. tonight, I ",
+        " reviewed every slide in the deck."
+      ],
+      "correctAnswers": [
+        "will have"
+      ],
+      "hintMm": "'By + အနာဂတ်အချိန်' နဲ့ တွဲသုံးတဲ့ Future Perfect အကူကြိယာ နှစ်လုံးပါ။",
+      "feedbackEn": "Spot on! 'By [future time]' is a classic signal for 'will have + V3'.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'By + အနာဂတ်အချိန်' ကို တွေ့ရင် 'will have + V3' နဲ့ တွဲသုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Future Continuous Sentence",
+      "titleMm": "Future Continuous ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to describe what will be happening at 9 a.m. tomorrow.",
+      "promptMm": "မနက်ဖြန် မနက် ၉ နာရီမှာ လုပ်နေမယ့်အရာကို ဖော်ပြနိုင်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "မနက်ဖြန် မနက် ၉ နာရီမှာ ကျွန်တော်တို့ ဖောက်သည်အသစ်နဲ့ တွေ့ဆုံနေကြလိမ့်မယ်။",
+      "scrambledWords": [
+        "meeting",
+        "tomorrow,",
+        "At",
+        "be",
+        "the",
+        "we",
+        "9 a.m.",
+        "will",
+        "new",
+        "client."
+      ],
+      "correctOrder": [
+        "At",
+        "9 a.m.",
+        "tomorrow,",
+        "we",
+        "will",
+        "be",
+        "meeting",
+        "the",
+        "new",
+        "client."
+      ],
+      "feedbackEn": "Clean structure! Specific future time ('At 9 a.m. tomorrow,') + 'will be + V-ing'.",
+      "feedbackMm": "ဖွဲ့စည်းပုံ မှန်ကန်သပ်ရပ်ပါတယ်။ အနာဂတ်အချိန်အတိအကျနဲ့ 'will be + V-ing' ကို တွဲသုံးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "At [future time] → Future Continuous: will be + V-ing (in progress)",
+          "mm": "အနာဂတ်အချိန်အတိအကျ → will be + V-ing (လုပ်နေဆဲဖြစ်လိမ့်မယ်)"
+        },
+        {
+          "en": "By [future deadline] → Future Perfect: will have + V3 (already completed)",
+          "mm": "သတ်မှတ်ရက်အမီ → will have + V3 (ပြီးစီးထားပြီးသား ဖြစ်နေလိမ့်မယ်)"
+        },
+        {
+          "en": "Time clauses (by the time / as soon as / when / until) use Present Simple—NEVER 'will'.",
+          "mm": "by the time / as soon as / when / until နောက်မှာ Present Simple ကိုသာ သုံးပါ ('will' မထည့်ရ)။"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a Yangon product team mapping out their launch week milestones at 1.0x speed!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်က product အဖွဲ့တစ်ဖွဲ့ launch week အစီအစဉ်တွေ ဆွေးနွေးနေတာ နားထောင်ပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "lessonId": "b2-u12-l2",
+  "unitId": "b2-u12",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Regional Summit Consensus Roundtable",
+  "titleMm": "ဒေသတွင်းထိပ်သီးဆွေးနွေးပွဲ ဘုံသဘောတူညီချက်ညှိနှိုင်းခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u12-l3",
+  "slides": [
+    {
+      "id": "b2-u12-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to High-Level Diplomacy",
+      "titleMm": "အဆင့်မြင့် သံတမန်ရေးရာညှိနှိုင်းမှုကို နားထောင်ခြင်း",
+      "scenarioEn": "Listen to Daw Thida Win (Summit Chair), U Min Khant (Regional Policy Advisor), and Ma May Thu (Community Delegate) finalizing a regional framework.",
+      "scenarioMm": "ဒေသတွင်းမူဘောင်တစ်ခုကို အပြီးသတ်ညှိနှိုင်းနေသည့် ဒေါ်သီတာဝင်း (ထိပ်သီးဆွေးနွေးပွဲဥက္ကဋ္ဌ)၊ ဦးမင်းခန့် (မူဝါဒအကြံပေး) နှင့် မမေသူ (ရပ်ရွာကိုယ်စားလှယ်) တို့၏ ဆွေးနွေးခန်းကို နားထောင်ပါ။",
+      "goalEn": "Follow past lessons learned, contingency proposals, and executive decisions at 1.0x speed.",
+      "goalMm": "1.0x အမြန်နှုန်းတွင် အတိတ်သင်ခန်းစာများ၊ အရန်အစီအစဉ်အဆိုပြုချက်နှင့် အပြီးသတ်ဆုံးဖြတ်ချက်များကို ဖမ်းယူနားလည်ရန်။"
+    },
+    {
+      "id": "b2-u12-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Contingency Plan",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - အရန်အစီအစဉ်ကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for what went wrong last year and what backup plan Ma May Thu proposes.",
+      "contextHintMm": "မနှစ်က ဘာအမှားဖြစ်ခဲ့သလဲနှင့် မမေသူက မည်သည့်အရန်အစီအစဉ် အဆိုပြုသလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Thida Win",
+          "gender": "female",
+          "en": "Thank you all for joining this final roundtable. Our mandate is clear: we need a pragmatic framework for regional digital skills and climate resilience before the summit closes.",
+          "mm": "ဒီနောက်ဆုံး စားပွဲဝိုင်းဆွေးနွေးပွဲကို တက်ရောက်ပေးကြတဲ့အတွက် ကျေးဇူးတင်ပါတယ်။ ကျွန်မတို့ရဲ့ တာဝန်ပေးအပ်ချက်က ရှင်းပါတယ်—ထိပ်သီးအစည်းအဝေး မပြီးခင် ဒေသတွင်း ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှုနဲ့ ရာသီဥတုကြံ့ကြံ့ခံနိုင်စွမ်းအတွက် လက်တွေ့ကျတဲ့ မူဘောင်တစ်ခု ရဖို့လိုပါတယ်။"
+        },
+        {
+          "speaker": "U Min Khant",
+          "gender": "male",
+          "en": "Had we consulted rural educators earlier last year, we would have avoided several costly bottlenecks. This time, it is imperative that every local stakeholder help shape the pilot.",
+          "mm": "မနှစ်ကသာ ကျေးလက်ပညာရေးဝန်ထမ်းတွေနဲ့ စောစောတိုင်ပင်ခဲ့မယ်ဆိုရင် ကုန်ကျစရိတ်များတဲ့ အတားအဆီးတချို့ကို ရှောင်ရှားနိုင်ခဲ့မှာပါ။ ဒီတစ်ခါတော့ ဒေသခံပါဝင်ပတ်သက်သူတိုင်း ရှေ့ပြေးစီမံကိန်းပုံဖော်ရာမှာ ပါဝင်ဖို့ မဖြစ်မနေလိုအပ်ပါတယ်။"
+        },
+        {
+          "speaker": "Ma May Thu",
+          "gender": "female",
+          "en": "I completely support that. Should cross-border grant funding be delayed in the first quarter, our community hubs can start with low-bandwidth offline training modules.",
+          "mm": "အဲဒါကို လုံးဝထောက်ခံပါတယ်။ ပထမသုံးလပတ်မှာ နယ်စပ်ဖြတ်ကျော်ထောက်ပံ့ကြေး နှောင့်နှေးခဲ့သည်ရှိသော် ကျွန်မတို့ရဲ့ ရပ်ရွာစင်တာတွေက အင်တာနက်မလိုတဲ့ အော့ဖ်လိုင်းသင်တန်းပစ္စည်းတွေနဲ့ စတင်နိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Daw Thida Win",
+          "gender": "female",
+          "en": "That kind of quiet diplomacy and pragmatic planning is exactly how we build lasting consensus. Let's include the offline contingency clause in our joint communiqué.",
+          "mm": "အဲဒီလို တည်ငြိမ်တဲ့ သံတမန်ရေးရာကျွမ်းကျင်မှုနဲ့ လက်တွေ့ကျတဲ့အစီအစဉ်က ရေရှည်တည်တံ့တဲ့ ဘုံသဘောတူညီချက် တည်ဆောက်ဖို့ အကောင်းဆုံးပါပဲ။ ပူးတွဲထုတ်ပြန်ချက်ထဲမှာ အော့ဖ်လိုင်းအရန်အစီအစဉ်အချက်ကို ထည့်သွင်းလိုက်ကြရအောင်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u12-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Inverted Conditionals & Subjunctive",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - Inverted Conditionals နှင့် Subjunctive",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice 'Had we consulted…', 'It is imperative that every local stakeholder help…', and 'Should… be delayed…'.",
+      "contextHintMm": "'Had we consulted…' ၊ 'It is imperative that every local stakeholder help…' နှင့် 'Should… be delayed…' သုံးသွားပုံများကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Thida Win",
+          "gender": "female",
+          "en": "Thank you all for joining this final roundtable. Our mandate is clear: we need a pragmatic framework for regional digital skills and climate resilience before the summit closes.",
+          "mm": "ဒီနောက်ဆုံး စားပွဲဝိုင်းဆွေးနွေးပွဲကို တက်ရောက်ပေးကြတဲ့အတွက် ကျေးဇူးတင်ပါတယ်။ ကျွန်မတို့ရဲ့ တာဝန်ပေးအပ်ချက်က ရှင်းပါတယ်—ထိပ်သီးအစည်းအဝေး မပြီးခင် ဒေသတွင်း ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှုနဲ့ ရာသီဥတုကြံ့ကြံ့ခံနိုင်စွမ်းအတွက် လက်တွေ့ကျတဲ့ မူဘောင်တစ်ခု ရဖို့လိုပါတယ်။"
+        },
+        {
+          "speaker": "U Min Khant",
+          "gender": "male",
+          "en": "Had we consulted rural educators earlier last year, we would have avoided several costly bottlenecks. This time, it is imperative that every local stakeholder help shape the pilot.",
+          "mm": "မနှစ်ကသာ ကျေးလက်ပညာရေးဝန်ထမ်းတွေနဲ့ စောစောတိုင်ပင်ခဲ့မယ်ဆိုရင် ကုန်ကျစရိတ်များတဲ့ အတားအဆီးတချို့ကို ရှောင်ရှားနိုင်ခဲ့မှာပါ။ ဒီတစ်ခါတော့ ဒေသခံပါဝင်ပတ်သက်သူတိုင်း ရှေ့ပြေးစီမံကိန်းပုံဖော်ရာမှာ ပါဝင်ဖို့ မဖြစ်မနေလိုအပ်ပါတယ်။"
+        },
+        {
+          "speaker": "Ma May Thu",
+          "gender": "female",
+          "en": "I completely support that. Should cross-border grant funding be delayed in the first quarter, our community hubs can start with low-bandwidth offline training modules.",
+          "mm": "အဲဒါကို လုံးဝထောက်ခံပါတယ်။ ပထမသုံးလပတ်မှာ နယ်စပ်ဖြတ်ကျော်ထောက်ပံ့ကြေး နှောင့်နှေးခဲ့သည်ရှိသော် ကျွန်မတို့ရဲ့ ရပ်ရွာစင်တာတွေက အင်တာနက်မလိုတဲ့ အော့ဖ်လိုင်းသင်တန်းပစ္စည်းတွေနဲ့ စတင်နိုင်ပါတယ်။"
+        },
+        {
+          "speaker": "Daw Thida Win",
+          "gender": "female",
+          "en": "That kind of quiet diplomacy and pragmatic planning is exactly how we build lasting consensus. Let's include the offline contingency clause in our joint communiqué.",
+          "mm": "အဲဒီလို တည်ငြိမ်တဲ့ သံတမန်ရေးရာကျွမ်းကျင်မှုနဲ့ လက်တွေ့ကျတဲ့အစီအစဉ်က ရေရှည်တည်တံ့တဲ့ ဘုံသဘောတူညီချက် တည်ဆောက်ဖို့ အကောင်းဆုံးပါပဲ။ ပူးတွဲထုတ်ပြန်ချက်ထဲမှာ အော့ဖ်လိုင်းအရန်အစီအစဉ်အချက်ကို ထည့်သွင်းလိုက်ကြရအောင်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u12-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Executive Stress & Smooth Rhythm",
+      "titleMm": "အဆင့်မြင့်ဝေါဟာရ ဖိသံနှင့် ချောမွေ့သောစည်းချက်",
+      "focusSound": "Stress in 'consensus', 'diplomacy', & 'resilience'",
+      "tipEn": "In all three executive nouns, place clear primary stress on the second syllable: con-SEN-sus, di-PLO-ma-cy, and re-SIL-ience. Keeping the first syllable light makes your delivery sound calm and authoritative.",
+      "tipMm": "ဒီအဆင့်မြင့်နာမ် ၃ လုံးစလုံးတွင် ဒုတိယဝဏ္ဏကို ဖိထွက်ရသည်—con-SEN-sus ၊ di-PLO-ma-cy ၊ re-SIL-ience။ ပထမဝဏ္ဏကို ပေါ့ပေါ့ပါးပါးထွက်ပါက တည်ငြိမ်ခံ့ညားသောလေသံ ရရှိမည်။",
+      "examples": [
+        {
+          "word": "consensus",
+          "ipa": "/kənˈsen.səs/",
+          "mmGuide": "ကန်-ဆန့်-ဆက်စ်"
+        },
+        {
+          "word": "diplomacy",
+          "ipa": "/dɪˈpləʊ.mə.si/",
+          "mmGuide": "ဒီ-ပလိုး-မ-ဆီ"
+        },
+        {
+          "word": "resilience",
+          "ipa": "/rɪˈzɪl.jəns/",
+          "mmGuide": "ရီ-ဇီးလ်-ယန့်စ်"
+        }
+      ]
+    },
+    {
+      "id": "b2-u12-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Past Lesson Learned",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - အတိတ်သင်ခန်းစာ",
+      "promptEn": "According to U Min Khant, how could last year's costly bottlenecks have been avoided?",
+      "promptMm": "ဦးမင်းခန့်၏အဆိုအရ မနှစ်က ကုန်ကျစရိတ်များသော အတားအဆီးများကို ဘယ်လိုရှောင်ရှားနိုင်ခဲ့မည်နည်း။",
+      "audioText": "Had we consulted rural educators earlier last year, we would have avoided several costly bottlenecks. This time, it is imperative that every local stakeholder help shape the pilot.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "By canceling the regional summit completely",
+          "textMm": "ဒေသတွင်းထိပ်သီးဆွေးနွေးပွဲကို လုံးဝဖျက်သိမ်းခြင်းဖြင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "By consulting rural educators earlier in the process",
+          "textMm": "ကျေးလက်ပညာရေးဝန်ထမ်းများနှင့် စောစောစီးစီး တိုင်ပင်ဆွေးနွေးခြင်းဖြင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "By doubling the cross-border grant budget",
+          "textMm": "နယ်စပ်ဖြတ်ကျော်ထောက်ပံ့ကြေးကို နှစ်ဆတိုးခြင်းဖြင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "By replacing local stakeholders with outside consultants",
+          "textMm": "ဒေသခံပါဝင်ပတ်သက်သူများအစား ပြင်ပအတိုင်ပင်ခံများ ထားခြင်းဖြင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Had we consulted rural educators earlier' tells us early local consultation would have prevented those bottlenecks.",
+      "feedbackMm": "မှန်ပါတယ်။ ကျေးလက်ပညာရေးဝန်ထမ်းများနှင့် စောစောတိုင်ပင်ခဲ့လျှင် အတားအဆီးများကို ရှောင်ရှားနိုင်ခဲ့မည်ဟု ပြောထားသည်။"
+    },
+    {
+      "id": "b2-u12-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check: Backup Plan",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - အရန်အစီအစဉ်",
+      "promptEn": "Listen to Ma May Thu and decide if the statement is True or False.",
+      "promptMm": "မမေသူ၏ စကားကို နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "Should cross-border grant funding be delayed in the first quarter, our community hubs can start with low-bandwidth offline training modules.",
+      "statementEn": "If cross-border grant funding is delayed, the community hubs will have to wait until next year to begin training.",
+      "statementMm": "နယ်စပ်ဖြတ်ကျော်ထောက်ပံ့ကြေး နှောင့်နှေးပါက ရပ်ရွာစင်တာများသည် သင်တန်းစတင်ရန် နောက်နှစ်အထိ စောင့်ရမည်ဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She proposes starting immediately with low-bandwidth offline training modules as a pragmatic contingency.",
+      "feedbackMm": "မှားပါတယ်။ ထောက်ပံ့ကြေးနှောင့်နှေးသော်လည်း အော့ဖ်လိုင်းသင်တန်းပစ္စည်းများဖြင့် စတင်နိုင်ကြောင်း အဆိုပြုထားသည်။"
+    },
+    {
+      "id": "b2-u12-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Detail: Building Agreement",
+      "titleMm": "နားထောင်မှုအသေးစိတ် - ဘုံသဘောတူညီချက်",
+      "promptEn": "Listen to Daw Thida Win and type the exact noun she uses for lasting shared agreement.",
+      "promptMm": "ဒေါ်သီတာဝင်း၏ စကားကို နားထောင်ပြီး ရေရှည်တည်တံ့သော ဘုံသဘောတူညီချက်အတွက် သုံးသွားသည့် နာမ်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "That kind of quiet diplomacy and pragmatic planning is exactly how we build lasting consensus.",
+      "mode": "type",
+      "sentenceParts": [
+        "Quiet diplomacy and pragmatic planning help build lasting ",
+        "."
+      ],
+      "correctAnswers": [
+        "consensus"
+      ],
+      "hintMm": "ဘုံသဘောတူညီချက် (c... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'Build lasting consensus' is a high-frequency leadership collocation.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'build lasting consensus' သည် ခေါင်းဆောင်မှုဆိုင်ရာ အသုံးများသော တွဲဖက်ဝေါဟာရဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u12-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Had we consulted..., we would have avoided...",
+          "mm": "... နဲ့သာ စောစောတိုင်ပင်ခဲ့ရင် ... ကို ရှောင်ရှားနိုင်ခဲ့မှာပါ"
+        },
+        {
+          "en": "Should funding be delayed, we can start with...",
+          "mm": "ရန်ပုံငွေ နှောင့်နှေးခဲ့သည်ရှိသော် ... ဖြင့် စတင်နိုင်ပါသည်"
+        },
+        {
+          "en": "build lasting consensus",
+          "mm": "ရေရှည်တည်တံ့သော ဘုံသဘောတူညီချက် တည်ဆောက်သည်"
+        }
+      ],
+      "closingNoteEn": "Next, step up to the mic and practice speaking with calm executive diplomacy in Lesson 3.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ တွင် တည်ငြိမ်သော ခေါင်းဆောင်မှုနှင့် သံတမန်ရေးရာလေသံဖြင့် ပြောဆိုလေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

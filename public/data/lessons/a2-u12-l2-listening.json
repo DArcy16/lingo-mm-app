@@ -1,0 +1,218 @@
+{
+  "lessonId": "a2-u12-l2",
+  "unitId": "a2-u12",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Past Habits, Childhood & Life Changes: Listening Practice",
+  "titleMm": "ငယ်ဘဝအလေ့အထများနှင့် ဘဝအပြောင်းအလဲများ — အကြားစွမ်းရည် လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u12-l3",
+  "slides": [
+    {
+      "id": "a2-u12-l2-s1",
+      "type": "intro",
+      "titleEn": "Catching Up at a Tea Shop",
+      "titleMm": "လက်ဖက်ရည်ဆိုင်မှာ ငယ်သူငယ်ချင်းများ ပြန်တွေ့ခြင်း",
+      "scenarioEn": "Ko Htet, Ei Mon, and Ei Mon's younger brother Lin Latt are chatting at a tea shop in Yangon. Listen to how their old neighborhood and daily habits have changed over the last ten years.",
+      "scenarioMm": "ကိုထက်၊ အိမွန်နဲ့ အိမွန်ရဲ့မောင်လေး လင်းလတ်တို့ ရန်ကုန်လက်ဖက်ရည်ဆိုင်တစ်ဆိုင်မှာ စကားပြောနေကြပါတယ်။ လွန်ခဲ့တဲ့ ဆယ်နှစ်အတွင်း သူတို့ရပ်ကွက်နဲ့ အလေ့အထတွေ ဘယ်လိုပြောင်းလဲသွားသလဲ နားထောင်ကြည့်ပါ။",
+      "goalEn": "Hear how 'used to' sounds in fast speech and catch past-vs-present contrasts.",
+      "goalMm": "စကားပြောထဲမှာ 'used to' အသံထွက်ပုံနဲ့ အတိတ်-ပစ္စုပ္ပန် နှိုင်းယှဉ်ချက်တွေကို ဖမ်းယူနားလည်မည်။"
+    },
+    {
+      "id": "a2-u12-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Changes",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အပြောင်းအလဲများကို ဖမ်းယူပါ",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen for what used to be across the street and what Ko Htet used to do every weekend.",
+      "contextHintMm": "လမ်းတစ်ဖက်မှာ အရင်က ဘာရှိခဲ့ဖူးသလဲနဲ့ ကိုထက် အရင်က စနေတနင်္ဂနွေတိုင်း ဘာလုပ်လေ့ရှိသလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ei Mon",
+          "gender": "female",
+          "en": "Wow, this street looks completely different now! There used to be a quiet bookstore right across the road.",
+          "mm": "ဝိုး၊ ဒီလမ်းက အခု လုံးဝပြောင်းလဲသွားပြီနော်။ လမ်းတစ်ဖက်မှာ အရင်က တိတ်ဆိတ်တဲ့ စာအုပ်ဆိုင်လေးတစ်ဆိုင် ရှိခဲ့ဖူးတယ်။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "I remember that! We used to buy comic books there every Saturday after tuition class.",
+          "mm": "ငါမှတ်မိသေးတယ်။ ကျူရှင်ပြီးတိုင်း စနေနေ့တိုင်း အဲဒီမှာ ကာတွန်းစာအုပ်တွေ ဝယ်လေ့ရှိခဲ့ကြတာလေ။"
+        },
+        {
+          "speaker": "Lin Latt",
+          "gender": "male",
+          "en": "Really? Now it's a huge coffee chain and a busy mini-mart. Did you guys use to walk everywhere around here?",
+          "mm": "တကယ်လား။ အခုတော့ ကော်ဖီဆိုင်ကြီးနဲ့ လူစည်တဲ့ မီနီမတ် ဖြစ်နေပြီ။ အစ်ကိုတို့ အရင်က ဒီနားတစ်ဝိုက် ဘယ်သွားသွား လမ်းပဲလျှောက်ခဲ့ကြတာလား။"
+        },
+        {
+          "speaker": "Ei Mon",
+          "gender": "female",
+          "en": "Yes! There didn't use to be so much traffic, so we rode our bicycles everywhere.",
+          "mm": "ဟုတ်တယ်။ အရင်က ကားတွေ ဒီလောက်မကျပ်ခဲ့တော့ ဘယ်သွားသွား စက်ဘီးပဲ စီးသွားကြတာ။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "And I didn't use to drink tea at all—only cold orange juice! Now I can't start my morning without a cup of hot tea.",
+          "mm": "ပြီးတော့ ငါအရင်က လက်ဖက်ရည် လုံးဝမသောက်ခဲ့ဘူး—လိမ္မော်ရည်အေးအေးလေးပဲ သောက်တာ။ အခုတော့ မနက်တိုင်း လက်ဖက်ရည်ပူပူတစ်ခွက် မသောက်ရရင် မနေနိုင်တော့ဘူး။"
+        },
+        {
+          "speaker": "Lin Latt",
+          "gender": "male",
+          "en": "Haha, people really change! I guess I should enjoy my student life while it lasts.",
+          "mm": "ဟားဟား၊ လူတွေ တကယ်ပြောင်းလဲသွားကြတာပဲ။ ကျွန်တော်လည်း ကျောင်းသားဘဝလေး ရှိနေတုန်း ပျော်ပျော်နေရမယ်ထင်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u12-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Read Along & Notice 'used to'",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနှင့်တွဲ၍ 'used to' အသုံးအနှုန်းများကို လေ့လာပါ",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice 'There used to be...' and 'There didn't use to be...' for describing how places looked in the past.",
+      "contextHintMm": "နေရာတွေ အရင်ကဘယ်လိုရှိခဲ့သလဲ ပြောတဲ့အခါ 'There used to be...' နဲ့ 'There didn't use to be...' သုံးသွားပုံကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ei Mon",
+          "gender": "female",
+          "en": "Wow, this street looks completely different now! There used to be a quiet bookstore right across the road.",
+          "mm": "ဝိုး၊ ဒီလမ်းက အခု လုံးဝပြောင်းလဲသွားပြီနော်။ လမ်းတစ်ဖက်မှာ အရင်က တိတ်ဆိတ်တဲ့ စာအုပ်ဆိုင်လေးတစ်ဆိုင် ရှိခဲ့ဖူးတယ်။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "I remember that! We used to buy comic books there every Saturday after tuition class.",
+          "mm": "ငါမှတ်မိသေးတယ်။ ကျူရှင်ပြီးတိုင်း စနေနေ့တိုင်း အဲဒီမှာ ကာတွန်းစာအုပ်တွေ ဝယ်လေ့ရှိခဲ့ကြတာလေ။"
+        },
+        {
+          "speaker": "Lin Latt",
+          "gender": "male",
+          "en": "Really? Now it's a huge coffee chain and a busy mini-mart. Did you guys use to walk everywhere around here?",
+          "mm": "တကယ်လား။ အခုတော့ ကော်ဖီဆိုင်ကြီးနဲ့ လူစည်တဲ့ မီနီမတ် ဖြစ်နေပြီ။ အစ်ကိုတို့ အရင်က ဒီနားတစ်ဝိုက် ဘယ်သွားသွား လမ်းပဲလျှောက်ခဲ့ကြတာလား။"
+        },
+        {
+          "speaker": "Ei Mon",
+          "gender": "female",
+          "en": "Yes! There didn't use to be so much traffic, so we rode our bicycles everywhere.",
+          "mm": "ဟုတ်တယ်။ အရင်က ကားတွေ ဒီလောက်မကျပ်ခဲ့တော့ ဘယ်သွားသွား စက်ဘီးပဲ စီးသွားကြတာ။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "gender": "male",
+          "en": "And I didn't use to drink tea at all—only cold orange juice! Now I can't start my morning without a cup of hot tea.",
+          "mm": "ပြီးတော့ ငါအရင်က လက်ဖက်ရည် လုံးဝမသောက်ခဲ့ဘူး—လိမ္မော်ရည်အေးအေးလေးပဲ သောက်တာ။ အခုတော့ မနက်တိုင်း လက်ဖက်ရည်ပူပူတစ်ခွက် မသောက်ရရင် မနေနိုင်တော့ဘူး။"
+        },
+        {
+          "speaker": "Lin Latt",
+          "gender": "male",
+          "en": "Haha, people really change! I guess I should enjoy my student life while it lasts.",
+          "mm": "ဟားဟား၊ လူတွေ တကယ်ပြောင်းလဲသွားကြတာပဲ။ ကျွန်တော်လည်း ကျောင်းသားဘဝလေး ရှိနေတုန်း ပျော်ပျော်နေရမယ်ထင်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u12-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "How to Pronounce 'used to'",
+      "titleMm": "'used to' ကို မှန်ကန်စွာ အသံထွက်နည်း",
+      "focusSound": "used to -> /ˈjuːs.tə/ (voiceless /s/, blended /t/)",
+      "tipEn": "Do NOT pronounce 'used to' as 'yoozd too'. When 'used' is followed by 'to' for past habits, the 's' becomes a sharp /s/ sound and the 'd' blends into 'to'—sounding like 'YOOS-tuh'!",
+      "tipMm": "အတိတ်အလေ့အထပြ 'used to' ကို 'ယူးဇ်ဒ် တူး' လို့ ခွဲမထွက်ရပါဘူး။ 's' ကို လေသံစစ်စစ် /s/ နဲ့ထွက်ပြီး 'd' နဲ့ 'to' ကို ပေါင်းလိုက်တာကြောင့် 'ယူးစ်-တ' (/ˈjuːs.tə/) လို့ တစ်ဆက်တည်း ထွက်ပါတယ်။",
+      "examples": [
+        {
+          "text": "I used to live here.",
+          "mmPhonetic": "အိုင် ယူးစ်-တ လစ်ဗ် ဟီးယား။",
+          "noteMm": "'used to' ကို 'ယူးစ်-တ' လို့ ပေါ့ပေါ့ပါးပါး ဆက်ထွက်ပါ။"
+        },
+        {
+          "text": "There used to be a park.",
+          "mmPhonetic": "သဲ ယူးစ်-တ ဘီ အ ပါ့ခ်။",
+          "noteMm": "'There used to be' ကို တစ်တွဲတည်း မြန်မြန်ပြောလေ့ရှိပါတယ်။"
+        },
+        {
+          "text": "I didn't use to like it.",
+          "mmPhonetic": "အိုင် ဒစ်ဒန့် ယူးစ်-တ လိုက်ခ် အစ်တ်။",
+          "noteMm": "အပြောမှာ 'used to' နဲ့ 'use to' က အသံထွက် လုံးဝတူတူပါပဲ။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u12-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "အကြားစွမ်းရည် စစ်ဆေးချက် (၁)",
+      "promptEn": "What used to be across the road ten years ago?",
+      "promptMm": "လွန်ခဲ့တဲ့ ဆယ်နှစ်က လမ်းတစ်ဖက်မှာ ဘာရှိခဲ့ဖူးသလဲ။",
+      "audioText": "Wow, this street looks completely different now! There used to be a quiet bookstore right across the road.",
+      "options": [
+        { "id": "a", "textEn": "A huge coffee chain" },
+        { "id": "b", "textEn": "A quiet bookstore" },
+        { "id": "c", "textEn": "A busy mini-mart" },
+        { "id": "d", "textEn": "A tuition center" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! There used to be a quiet bookstore, and now it's a coffee chain and mini-mart.",
+      "feedbackMm": "မှန်ပါတယ်။ အရင်က တိတ်ဆိတ်တဲ့ စာအုပ်ဆိုင်လေး ရှိခဲ့ဖူးပြီး အခုမှ ကော်ဖီဆိုင်နဲ့ မီနီမတ် ဖြစ်သွားတာပါ။"
+    },
+    {
+      "id": "a2-u12-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "အကြားစွမ်းရည် စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Ko Htet and decide if the statement is True or False.",
+      "promptMm": "ကိုထက်ပြောတာကို နားထောင်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "audioText": "And I didn't use to drink tea at all—only cold orange juice! Now I can't start my morning without a cup of hot tea.",
+      "statementEn": "Ko Htet used to drink hot tea every morning when he was younger.",
+      "statementMm": "ကိုထက်က ငယ်ငယ်တုန်းက မနက်တိုင်း လက်ဖက်ရည်ပူပူ သောက်လေ့ရှိခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He didn't use to drink tea at all—he only drank cold orange juice. He drinks hot tea NOW.",
+      "feedbackMm": "မှားပါတယ်။ အရင်က လက်ဖက်ရည် လုံးဝမသောက်ခဲ့ဘဲ လိမ္မော်ရည်အေးပဲ သောက်ခဲ့တာပါ။ အခုမှ လက်ဖက်ရည်ပူပူ သောက်တာပါ။"
+    },
+    {
+      "id": "a2-u12-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "အကြားစွမ်းရည် စစ်ဆေးချက် (၃)",
+      "promptEn": "Listen to Ei Mon and fill in the missing words.",
+      "promptMm": "အိမွန်ပြောတာကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "Yes! There didn't use to be so much traffic, so we rode our bicycles everywhere.",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "There didn't ",
+        " to be so much ",
+        ", so we rode our bicycles everywhere."
+      ],
+      "correctAnswers": ["use", "traffic"],
+      "wordBank": ["use", "used", "traffic", "books"],
+      "hintMm": "'didn't' နောက်မှာ '-d' မပါတဲ့ 'use' နဲ့ ယာဉ်ကြောကျပ်တည်းမှု (traffic) ကို ရွေးပါ။",
+      "feedbackEn": "Well done! 'There didn't use to be so much traffic' is a natural way to describe how a city has changed.",
+      "feedbackMm": "မှန်ပါတယ်။ မြို့တစ်မြို့ ပြောင်းလဲသွားပုံကို ပြောတဲ့အခါ 'There didn't use to be...' က အရမ်းသဘာဝကျပါတယ်။"
+    },
+    {
+      "id": "a2-u12-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "အကြားစွမ်းရည် အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "There used to be a quiet bookstore here.",
+          "mm": "ဒီမှာ အရင်က တိတ်ဆိတ်တဲ့ စာအုပ်ဆိုင်တစ်ဆိုင် ရှိခဲ့ဖူးတယ်။"
+        },
+        {
+          "en": "There didn't use to be so much traffic.",
+          "mm": "အရင်က ကားတွေ ဒီလောက်မကျပ်ခဲ့ဘူး။"
+        },
+        {
+          "en": "Pronunciation: used to / use to -> /ˈjuːs.tə/ (ယူးစ်-တ)",
+          "mm": "အသံထွက် — 'used to' ရော 'use to' ပါ 'ယူးစ်-တ' လို့ တူတူထွက်ပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Now let's practice speaking about your own childhood and life changes!",
+      "closingNoteMm": "အခု ကိုယ့်ရဲ့ ငယ်ဘဝနဲ့ ဘဝအပြောင်းအလဲတွေအကြောင်း အသံထွက်ပြောလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

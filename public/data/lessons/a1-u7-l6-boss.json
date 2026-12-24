@@ -1,0 +1,233 @@
+{
+  "lessonId": "a1-u7-l6",
+  "unitId": "a1-u7",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Weather & Seasons: Unit Boss Quiz",
+  "titleMm": "ရာသီဥတုနှင့် ဥတုများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u8-l1",
+  "slides": [
+    {
+      "id": "a1-u7-l6-s1",
+      "type": "mcq",
+      "promptEn": "Choose the correct weather sentence.",
+      "promptMm": "မှန်ကန်သော ရာသီဥတုဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It is cloudy and windy today.",
+          "textMm": "It is cloudy and windy today."
+        },
+        {
+          "id": "b",
+          "textEn": "Is cloudy and windy today.",
+          "textMm": "Is cloudy and windy today."
+        },
+        {
+          "id": "c",
+          "textEn": "They is cloudy today.",
+          "textMm": "They is cloudy today."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Always start weather descriptions with 'It is...'.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ရာသီဥတုပြောတိုင်း 'It is...' နဲ့ စရပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l6-s2",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the question to ask about the weather.",
+      "promptMm": "ရာသီဥတုမေးတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "What is the ",
+        " like in Bagan today?"
+      ],
+      "correctAnswers": [
+        "weather"
+      ],
+      "wordBank": [
+        "weather",
+        "umbrella",
+        "jacket"
+      ],
+      "hintMm": "ရာသီဥတု ဆိုတဲ့စကားလုံးကို ရွေးပါ။",
+      "feedbackEn": "Spot on! 'What is the weather like in [city]?'",
+      "feedbackMm": "မှန်ပါတယ်။ 'What is the weather like...?' လို့ မေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l6-s3",
+      "type": "mcq",
+      "promptEn": "Listen to the audio. What does Ko Lin tell Hannah to bring for Kalaw?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး ကလောအတွက် ဘာယူသွားဖို့ ကိုလင်းပြောလဲ ရွေးပါ။",
+      "audioText": "Yes, and bring a warm jacket for Kalaw! In April, it is way too hot for long walks.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A warm jacket",
+          "textMm": "အနွေးထည်တစ်ထည်"
+        },
+        {
+          "id": "b",
+          "textEn": "Sunglasses",
+          "textMm": "နေကာမျက်မှန်"
+        },
+        {
+          "id": "c",
+          "textEn": "A swimsuit",
+          "textMm": "ရေကူးဝတ်စုံ"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! He recommends bringing a warm jacket for Kalaw.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ ကလောအတွက် အနွေးထည် (a warm jacket) ယူသွားဖို့ ပြောတာပါ။"
+    },
+    {
+      "id": "a1-u7-l6-s4",
+      "type": "word_order",
+      "promptEn": "Put the words in the right order to describe today's rain.",
+      "promptMm": "အခုအပြင်မှာ မိုးရွာနေတယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "အခုအပြင်မှာ မိုးရွာနေတယ်။",
+      "scrambledWords": [
+        "now.",
+        "right",
+        "outside",
+        "raining",
+        "is",
+        "It"
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "raining",
+        "outside",
+        "right",
+        "now."
+      ],
+      "feedbackEn": "Perfect! 'It is raining outside right now.'",
+      "feedbackMm": "ဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l6-s5",
+      "type": "match_pairs",
+      "promptEn": "Match each weather word with its Myanmar meaning.",
+      "promptMm": "ရာသီဥတုစကားလုံးများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "sunny",
+          "rightText": "နေသာသော",
+          "audioText": "sunny"
+        },
+        {
+          "id": "b2",
+          "leftText": "rainy",
+          "rightText": "မိုးရွာသော",
+          "audioText": "rainy"
+        },
+        {
+          "id": "b3",
+          "leftText": "cool",
+          "rightText": "အေးမြသော",
+          "audioText": "cool"
+        },
+        {
+          "id": "b4",
+          "leftText": "dry",
+          "rightText": "ခြောက်သွေ့သော",
+          "audioText": "dry"
+        }
+      ],
+      "feedbackEn": "All four pairs matched accurately!",
+      "feedbackMm": "လေးတွဲလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l6-s6",
+      "type": "true_false",
+      "promptEn": "Read the guide excerpt and decide: True or False?",
+      "promptMm": "စာပိုဒ်လေးကို ဖတ်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "excerptEn": "From March to May, it is the hot season, and temperatures in Mandalay can reach 40°C.",
+      "statementEn": "Mandalay is very cold in April.",
+      "statementMm": "မန္တလေးက ဧပြီလမှာ အရမ်းအေးတယ်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! March to May is the hot season, reaching up to 40°C in Mandalay.",
+      "feedbackMm": "မှားပါတယ်။ မတ်လကနေ မေလအထိက နွေရာသီဖြစ်ပြီး အရမ်းပူပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l6-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete this practical rainy-day tip.",
+      "promptMm": "မိုးရွာနေ့အတွက် သတိပေးစာကြောင်းကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Don't forget to bring your ",
+        " when it is cloudy."
+      ],
+      "correctAnswers": [
+        "umbrella"
+      ],
+      "wordBank": [
+        "umbrella",
+        "season",
+        "sunny"
+      ],
+      "hintMm": "မိုးအုံ့ရင် ယူသွားသင့်တဲ့ ထီး (umbrella) ကို ရွေးပါ။",
+      "feedbackEn": "Correct! Always pack an umbrella when the sky looks cloudy.",
+      "feedbackMm": "မှန်ပါတယ်။ မိုးအုံ့နေရင် ထီး (umbrella) ယူသွားဖို့ မမေ့ပါနဲ့။"
+    },
+    {
+      "id": "a1-u7-l6-s8",
+      "type": "word_order",
+      "promptEn": "Arrange the words to say which season you like best.",
+      "promptMm": "ကျွန်တော့်အကြိုက်ဆုံးရာသီက ဆောင်းရာသီပါ ဆိုတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "ကျွန်တော့်အကြိုက်ဆုံးရာသီက ဆောင်းရာသီပါ။",
+      "scrambledWords": [
+        "season.",
+        "cool",
+        "the",
+        "is",
+        "season",
+        "favorite",
+        "My"
+      ],
+      "correctOrder": [
+        "My",
+        "favorite",
+        "season",
+        "is",
+        "the",
+        "cool",
+        "season."
+      ],
+      "feedbackEn": "Awesome! Natural and clear English.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u7-l6-s9",
+      "type": "short_answer",
+      "promptEn": "Final Boss Challenge: Write 2 sentences describing today's weather and giving one clothing/umbrella tip.",
+      "promptMm": "နောက်ဆုံးစိန်ခေါ်မှု — ဒီနေ့ရာသီဥတုနဲ့ အပြင်ထွက်ရင် ဘာဆောင်သွားသင့်လဲဆိုတာ ဝါကျ ၂ ကြောင်း ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "Example: It is rainy and windy today. Please bring your umbrella when you go out.",
+      "requiredKeywords": [
+        "It is"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'It is...' for the weather",
+          "mm": "ရာသီဥတုပြောဖို့ 'It is...' ကို သုံးထားတယ်"
+        },
+        {
+          "en": "Included a helpful tip (umbrella, jacket, water)",
+          "mm": "ထီး၊ အနွေးထည် စတဲ့ အသုံးဝင်တဲ့အကြံပြုချက် ထည့်ရေးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "It is cloudy and rainy in Yangon today. Don't forget to bring your umbrella when you go out!",
+      "modelAnswerMm": "ဒီနေ့ ရန်ကုန်မှာ မိုးအုံ့ပြီး မိုးရွာနေတယ်။ အပြင်ထွက်ရင် ထီးယူသွားဖို့ မမေ့နဲ့နော်!",
+      "feedbackEn": "Unit 7 Boss Quiz complete! You're ready for Unit 8: Home & Rooms.",
+      "feedbackMm": "အခန်း (၇) Boss Quiz ပြီးဆုံးပါပြီ! အခန်း (၈) ကို ဆက်လေ့လာဖို့ အဆင်သင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

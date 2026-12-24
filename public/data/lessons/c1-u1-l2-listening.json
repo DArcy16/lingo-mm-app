@@ -1,0 +1,210 @@
+{
+  "lessonId": "c1-u1-l2",
+  "unitId": "c1-u1",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Breaking a Joint-Venture Deadlock",
+  "titleMm": "ပူးပေါင်းလုပ်ငန်းစာချုပ် တင်းမာမှုကို ဖြေရှင်းညှိနှိုင်းခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u1-l3",
+  "slides": [
+    {
+      "id": "c1-u1-l2-s1",
+      "type": "intro",
+      "titleEn": "C1 Boardroom Negotiation Audio",
+      "titleMm": "C1 အဆင့် ဘုတ်အဖွဲ့ညှိနှိုင်းဆွေးနွေးခန်း",
+      "scenarioEn": "Listen to Daw Swe Zin (COO), U Kyaw Moe (Managing Partner), and Ko Thant Zin (Finance Director) navigating a tough exclusivity impasse at natural 1.05x C1 speed.",
+      "scenarioMm": "ဒေါ်ဆွေဇင် (COO)၊ ဦးကျော်မိုး (မိတ်ဖက်ဒါရိုက်တာ) နှင့် ကိုသန့်ဇင် (ဘဏ္ဍာရေးဒါရိုက်တာ) တို့က သီးသန့်လုပ်ပိုင်ခွင့်တင်းမာမှုကို 1.05x အမြန်နှုန်းဖြင့် ညှိနှိုင်းဖြေရှင်းနေပုံကို နားထောင်ပါ။",
+      "goalEn": "Track implicit preconditions, conditional trade-offs, and diplomatic pivots without missing subtle caveats.",
+      "goalMm": "တိုက်ရိုက်မပြောသော ကြိုတင်သတ်မှတ်ချက်များ၊ စမ်းသပ်အပေးအယူများနှင့် သံတမန်ရေးရာအကွေ့အပြောင်းများကို တိကျစွာဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u1-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Follow the Shift in Leverage",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - ညှိနှိုင်းမှုအပြောင်းအလဲကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Track why the original 5-year clause failed, what trade-off Ko Thant Zin floats, and U Kyaw Moe's caveat.",
+      "contextHintMm": "မူလငါးနှစ်စာချုပ် ဘာကြောင့်မဖြစ်နိုင်သလဲ၊ ကိုသန့်ဇင် ဘာအပေးအယူကမ်းလှမ်းသလဲနှင့် ဦးကျော်မိုး၏ ချွင်းချက်ကို ဖမ်းယူပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Swe Zin",
+          "gender": "female",
+          "en": "Let's be candid—our talks have hit an impasse on regional exclusivity. By no means are we questioning your distribution strength, U Kyaw Moe, but a five-year lock-in is commercially untenable for us.",
+          "mm": "ပွင့်ပွင့်လင်းလင်းပြောရရင် ဒေသတွင်းသီးသန့်လုပ်ပိုင်ခွင့်ကိစ္စမှာ ဆွေးနွေးပွဲက ရပ်တန့်နေပါတယ်။ ဦးကျော်မိုးတို့ရဲ့ ဖြန့်ချိရေးအင်အားကို သံသယဝင်တာ လုံးဝမဟုတ်ပေမဲ့ ငါးနှစ်သီးသန့်ချုပ်နှောင်မှုက ကျွန်မတို့အတွက် စီးပွားရေးအရ လက်ခံဖို့မဖြစ်နိုင်ပါဘူး။"
+        },
+        {
+          "speaker": "U Kyaw Moe",
+          "gender": "male",
+          "en": "Be that as it may, we're investing heavily in cold-chain warehouses upfront. Without exclusivity, we lose our primary leverage to justify that capital expenditure to our board.",
+          "mm": "အဲဒီလိုဖြစ်ပေမဲ့လည်း ကျွန်တော်တို့ဘက်က အအေးခန်းဂိုဒေါင်တွေအတွက် ကြိုတင်ရင်းနှီးမြှုပ်နှံမှု အများကြီးလုပ်နေရတာပါ။ သီးသန့်လုပ်ပိုင်ခွင့်မရှိရင် ဘုတ်အဖွဲ့ကို အဲဒီကုန်ကျစရိတ်အတွက် ရှင်းပြဖို့ အဓိကအားသာချက် ပျောက်သွားမယ်။"
+        },
+        {
+          "speaker": "Ko Thant Zin",
+          "gender": "male",
+          "en": "Were we to grant two years of exclusivity tied to clear quarterly volume targets, would your board consider reciprocity on faster 30-day settlement terms?",
+          "mm": "တိကျတဲ့ သုံးလပတ်အရေအတွက်ပစ်မှတ်တွေနဲ့ ချိတ်ဆက်ပြီး နှစ်နှစ်သီးသန့်လုပ်ပိုင်ခွင့်သာ ပေးခဲ့မယ်ဆိုရင် ခင်ဗျားတို့ဘုတ်အဖွဲ့ဘက်က ရက် ၃၀ အတွင်း ငွေရှင်းပေးတဲ့ အပြန်အလှန်အပေးအယူကို စဉ်းစားပေးနိုင်မလား။"
+        },
+        {
+          "speaker": "U Kyaw Moe",
+          "gender": "male",
+          "en": "Now that's a concession worth taking back to the board. Not until finance reviews the cash-flow model can I confirm thirty days, but this breaks the deadlock.",
+          "mm": "အခုကမ်းလှမ်းချက်ကတော့ ဘုတ်အဖွဲ့ဆီ ပြန်တင်ပြဖို့ ထိုက်တန်ပါတယ်။ ဘဏ္ဍာရေးအဖွဲ့က ငွေသားစီးဆင်းမှုပုံစံကို မစစ်ဆေးရသေးမချင်း ရက်သုံးဆယ်ကို အတည်မပြုနိုင်သေးပေမဲ့ ဒီအချက်က တင်းမာမှုကို ဖြေလျှော့ပေးလိုက်ပါပြီ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: C1 Syntax & Diplomatic Pivots",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - C1 သဒ္ဒါနှင့် အကွေ့အပြောင်းများ",
+      "speechRate": 1.05,
+      "contextHintEn": "Notice 'By no means are we…', 'Be that as it may', 'Were we to grant…', and 'Not until… can I confirm…'.",
+      "contextHintMm": "'By no means are we…' ၊ 'Be that as it may' ၊ 'Were we to grant…' နှင့် 'Not until… can I confirm…' အသုံးအနှုန်းများကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Swe Zin",
+          "gender": "female",
+          "en": "Let's be candid—our talks have hit an impasse on regional exclusivity. By no means are we questioning your distribution strength, U Kyaw Moe, but a five-year lock-in is commercially untenable for us.",
+          "mm": "ပွင့်ပွင့်လင်းလင်းပြောရရင် ဒေသတွင်းသီးသန့်လုပ်ပိုင်ခွင့်ကိစ္စမှာ ဆွေးနွေးပွဲက ရပ်တန့်နေပါတယ်။ ဦးကျော်မိုးတို့ရဲ့ ဖြန့်ချိရေးအင်အားကို သံသယဝင်တာ လုံးဝမဟုတ်ပေမဲ့ ငါးနှစ်သီးသန့်ချုပ်နှောင်မှုက ကျွန်မတို့အတွက် စီးပွားရေးအရ လက်ခံဖို့မဖြစ်နိုင်ပါဘူး။"
+        },
+        {
+          "speaker": "U Kyaw Moe",
+          "gender": "male",
+          "en": "Be that as it may, we're investing heavily in cold-chain warehouses upfront. Without exclusivity, we lose our primary leverage to justify that capital expenditure to our board.",
+          "mm": "အဲဒီလိုဖြစ်ပေမဲ့လည်း ကျွန်တော်တို့ဘက်က အအေးခန်းဂိုဒေါင်တွေအတွက် ကြိုတင်ရင်းနှီးမြှုပ်နှံမှု အများကြီးလုပ်နေရတာပါ။ သီးသန့်လုပ်ပိုင်ခွင့်မရှိရင် ဘုတ်အဖွဲ့ကို အဲဒီကုန်ကျစရိတ်အတွက် ရှင်းပြဖို့ အဓိကအားသာချက် ပျောက်သွားမယ်။"
+        },
+        {
+          "speaker": "Ko Thant Zin",
+          "gender": "male",
+          "en": "Were we to grant two years of exclusivity tied to clear quarterly volume targets, would your board consider reciprocity on faster 30-day settlement terms?",
+          "mm": "တိကျတဲ့ သုံးလပတ်အရေအတွက်ပစ်မှတ်တွေနဲ့ ချိတ်ဆက်ပြီး နှစ်နှစ်သီးသန့်လုပ်ပိုင်ခွင့်သာ ပေးခဲ့မယ်ဆိုရင် ခင်ဗျားတို့ဘုတ်အဖွဲ့ဘက်က ရက် ၃၀ အတွင်း ငွေရှင်းပေးတဲ့ အပြန်အလှန်အပေးအယူကို စဉ်းစားပေးနိုင်မလား။"
+        },
+        {
+          "speaker": "U Kyaw Moe",
+          "gender": "male",
+          "en": "Now that's a concession worth taking back to the board. Not until finance reviews the cash-flow model can I confirm thirty days, but this breaks the deadlock.",
+          "mm": "အခုကမ်းလှမ်းချက်ကတော့ ဘုတ်အဖွဲ့ဆီ ပြန်တင်ပြဖို့ ထိုက်တန်ပါတယ်။ ဘဏ္ဍာရေးအဖွဲ့က ငွေသားစီးဆင်းမှုပုံစံကို မစစ်ဆေးရသေးမချင်း ရက်သုံးဆယ်ကို အတည်မပြုနိုင်သေးပေမဲ့ ဒီအချက်က တင်းမာမှုကို ဖြေလျှော့ပေးလိုက်ပါပြီ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "C1 Stress Shifts in Negotiation Nouns",
+      "titleMm": "ညှိနှိုင်းရေးဝေါဟာရများ၏ C1 အဆင့် ဖိသံအပြောင်းအလဲ",
+      "focusSound": "Stress in 'reciprocity', 'untenable', & soft /ʃ/ in 'concession'",
+      "tipEn": "In 'reciprocity', the main stress lands on the third syllable (re-ci-PRO-ci-ty /ˌres.ɪˈprɒs.ə.ti/). In 'untenable', stress the second syllable (un-TEN-a-ble). In 'concession', pronounce '-ss-' as a smooth /ʃ/ (con-CE-shun).",
+      "tipMm": "'reciprocity' တွင် တတိယဝဏ္ဏ (-PRO-) ကို ဖိထွက်ပါ။ 'untenable' တွင် ဒုတိယဝဏ္ဏ (-TEN-) ကို ဖိထွက်ပြီး 'concession' တွင် '-ss-' ကို ချောမွေ့သော 'ရှ်' (/ʃ/) အသံထွက်ပါ။",
+      "examples": [
+        {
+          "word": "reciprocity",
+          "ipa": "/ˌres.ɪˈprɒs.ə.ti/",
+          "mmGuide": "ရက်-ဆီ-ပရော့-ဆ-တီ"
+        },
+        {
+          "word": "untenable",
+          "ipa": "/ʌnˈten.ə.bəl/",
+          "mmGuide": "အန်-တဲန်-န-ဘယ်လ်"
+        },
+        {
+          "word": "concession",
+          "ipa": "/kənˈseʃ.ən/",
+          "mmGuide": "ကန်-ဆက်-ရှင်"
+        }
+      ]
+    },
+    {
+      "id": "c1-u1-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: The Proposed Trade-Off",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - အဆိုပြုထားသော အပေးအယူ",
+      "promptEn": "What exact trade-off does Ko Thant Zin propose to break the impasse?",
+      "promptMm": "တင်းမာမှုကို ဖြေရှင်းရန် ကိုသန့်ဇင်က မည်သည့်အပေးအယူကို အဆိုပြုသနည်း။",
+      "audioText": "Were we to grant two years of exclusivity tied to clear quarterly volume targets, would your board consider reciprocity on faster 30-day settlement terms?",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Five years of exclusivity in exchange for free warehouse storage",
+          "textMm": "အခမဲ့ဂိုဒေါင်သိမ်းဆည်းခွင့်အတွက် ငါးနှစ်သီးသန့်လုပ်ပိုင်ခွင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Two years of volume-linked exclusivity in exchange for 30-day payment terms",
+          "textMm": "အရေအတွက်ပစ်မှတ်နှင့်ချိတ်ဆက်သော နှစ်နှစ်သီးသန့်လုပ်ပိုင်ခွင့်နှင့် ရက် ၃၀ ငွေရှင်းစနစ် အပြန်အလှန်လဲလှယ်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Zero exclusivity in exchange for a 20% price discount",
+          "textMm": "၂၀% ဈေးလျှော့မှုအတွက် သီးသန့်လုပ်ပိုင်ခွင့် လုံးဝဖျက်သိမ်းခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Extending payment terms to 90 days with no volume targets",
+          "textMm": "အရေအတွက်ပစ်မှတ်မပါဘဲ ငွေရှင်းချိန် ရက် ၉၀ တိုးပေးခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! He pairs two years of volume-tied exclusivity with faster 30-day settlement terms.",
+      "feedbackMm": "မှန်ပါတယ်။ အရေအတွက်ပစ်မှတ်နှင့်ချိတ်ဆက်သော နှစ်နှစ်သီးသန့်လုပ်ပိုင်ခွင့်နှင့် ရက် ၃၀ ငွေရှင်းစနစ်ကို အပြန်အလှန်အပေးအယူအဖြစ် ကမ်းလှမ်းခဲ့သည်။"
+    },
+    {
+      "id": "c1-u1-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check: Reading the Caveat",
+      "titleMm": "နားထောင်မှုစစ်ဆေးခြင်း - ချွင်းချက်ကို ဖမ်းယူခြင်း",
+      "promptEn": "Listen to U Kyaw Moe's closing response and decide if the statement is True or False.",
+      "promptMm": "ဦးကျော်မိုး၏ နောက်ဆုံးတုံ့ပြန်ချက်ကို နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "Now that's a concession worth taking back to the board. Not until finance reviews the cash-flow model can I confirm thirty days, but this breaks the deadlock.",
+      "statementEn": "U Kyaw Moe immediately signs off on the 30-day settlement terms during the meeting.",
+      "statementMm": "ဦးကျော်မိုးက အစည်းအဝေးအတွင်းမှာပင် ရက် ၃၀ ငွေရှင်းစနစ်ကို ချက်ချင်းအတည်ပြုပေးလိုက်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He explicitly sets a precondition: 'Not until finance reviews the cash-flow model can I confirm thirty days.'",
+      "feedbackMm": "မှားပါတယ်။ ဘဏ္ဍာရေးအဖွဲ့က ငွေသားစီးဆင်းမှုပုံစံကို မစစ်ဆေးမချင်း အတည်မပြုနိုင်သေးကြောင်း ချွင်းချက်ထားပြောသွားသည်။"
+    },
+    {
+      "id": "c1-u1-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Detail: Diplomatic Pivot",
+      "titleMm": "နားထောင်မှုအသေးစိတ် - သံတမန်ရေးရာအကွေ့အပြောင်း",
+      "promptEn": "Listen to U Kyaw Moe and type the missing word in his formal concession phrase.",
+      "promptMm": "ဦးကျော်မိုး၏ တရားဝင်စကားခံအသုံးအနှုန်းတွင် ပျောက်နေသော စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "Be that as it may, we're investing heavily in cold-chain warehouses upfront.",
+      "mode": "type",
+      "sentenceParts": [
+        "Be that as it ",
+        ", we're investing heavily in cold-chain warehouses upfront."
+      ],
+      "correctAnswers": [
+        "may"
+      ],
+      "hintMm": "ပုံသေ C1 အသုံးအနှုန်း: Be that as it m...",
+      "feedbackEn": "Spot on! 'Be that as it may' means 'Even if that is true, here is the countervailing reality.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Be that as it may' သည် တစ်ဖက်လူ၏အချက်ကို အသိအမှတ်ပြုပြီး မိမိဘက်ကအချက်ကို ညင်သာစွာပြန်တင်ရာတွင် သုံးသည်။"
+    },
+    {
+      "id": "c1-u1-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "By no means are we questioning...",
+          "mm": "... ကို သံသယဝင်နေတာ လုံးဝမဟုတ်ပါဘူး"
+        },
+        {
+          "en": "Be that as it may, ...",
+          "mm": "အဲဒီလိုဖြစ်ပေမဲ့လည်း ..."
+        },
+        {
+          "en": "Not until finance reviews... can I confirm...",
+          "mm": "ဘဏ္ဍာရေးအဖွဲ့က မစစ်ဆေးမချင်း အတည်မပြုနိုင်သေးပါဘူး"
+        }
+      ],
+      "closingNoteEn": "Next, take the lead in C1 executive speaking drills and high-stakes roleplays.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၃ တွင် C1 အဆင့် အမှုဆောင်ညှိနှိုင်းစကားပြောများကို ကိုယ်တိုင်လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

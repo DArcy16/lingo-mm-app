@@ -1,0 +1,196 @@
+{
+  "lessonId": "a2-u5-l1",
+  "unitId": "a2-u5",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Technology & Comparisons: Foundation & Core Vocab",
+  "titleMm": "နည်းပညာနှင့် နှိုင်းယှဉ်ပြောဆိုခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u5-l2",
+  "slides": [
+    {
+      "id": "a2-u5-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to A2 Unit 5",
+      "titleMm": "A2 အခန်း ၅ မှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "You want to upgrade your old phone or laptop and compare battery life, storage, and Wi-Fi speed before buying.",
+      "scenarioMm": "ဖုန်း ဒါမှမဟုတ် လက်ပ်တော့ အသစ်လဲချင်တဲ့အခါ ဘက်ထရီခံနိုင်အား၊ သိုလှောင်မှုပမာဏနဲ့ Wi-Fi မြန်နှုန်းတွေကို နှိုင်းယှဉ်ပြောဆိုတတ်ဖို့ လိုအပ်ပါတယ်။",
+      "goalEn": "Learn 6 everyday tech words and master comparatives (-er / more ... than) and superlatives (the -est / the most ...).",
+      "goalMm": "နေ့စဉ်သုံး နည်းပညာဝေါဟာရ ၆ လုံးနဲ့ အရာနှစ်ခုနှိုင်းယှဉ်တဲ့ (-er / more ... than)၊ အကောင်းဆုံးဖော်ပြတဲ့ (the -est / the most ...) သဒ္ဒါပုံစံတွေကို လေ့လာပါမယ်။",
+      "previewWords": [
+        { "word": "battery", "mm": "ဘက်ထရီ", "phonetic": "/ˈbæt.ər.i/" },
+        { "word": "storage", "mm": "သိုလှောင်မှုပမာဏ", "phonetic": "/ˈstɔːr.ɪdʒ/" },
+        { "word": "reliable", "mm": "စိတ်ချရသော", "phonetic": "/rɪˈlaɪ.ə.bəl/" },
+        { "word": "lightweight", "mm": "ပေါ့ပါးသော", "phonetic": "/ˈlaɪt.weɪt/" }
+      ]
+    },
+    {
+      "id": "a2-u5-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Everyday Tech Vocabulary",
+      "titleMm": "နေ့စဉ်သုံး နည်းပညာ ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "battery",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbæt.ər.i/",
+          "mm": "ဘက်ထရီ",
+          "exampleEn": "This new phone has a stronger battery than my old one.",
+          "exampleMm": "ဒီဖုန်းအသစ်က ကျွန်တော့်ဖုန်းအဟောင်းထက် ဘက်ထရီပိုခံပါတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "storage",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈstɔːr.ɪdʒ/",
+          "mm": "သိုလှောင်မှုပမာဏ (Storage)",
+          "exampleEn": "I need more storage for my photos and study videos.",
+          "exampleMm": "ဓာတ်ပုံတွေနဲ့ စာလေ့လာတဲ့ဗီဒီယိုတွေအတွက် storage ပိုများဖို့ လိုပါတယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "reliable",
+          "partOfSpeech": "adjective",
+          "phonetic": "/rɪˈlaɪ.ə.bəl/",
+          "mm": "စိတ်ချရသော / ယုံကြည်အားထားရသော",
+          "exampleEn": "Fiber internet is more reliable than mobile data for online classes.",
+          "exampleMm": "အွန်လိုင်းအတန်းတွေအတွက် ဖိုင်ဘာအင်တာနက်က မိုဘိုင်းဒေတာထက် ပိုစိတ်ချရပါတယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "lightweight",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈlaɪt.weɪt/",
+          "mm": "ပေါ့ပါးသော",
+          "exampleEn": "A lightweight laptop is easier to carry to campus.",
+          "exampleMm": "ပေါ့ပါးတဲ့ လက်ပ်တော့က ကျောင်းကိုသယ်သွားရတာ ပိုလွယ်ပါတယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "upgrade",
+          "partOfSpeech": "verb / noun",
+          "phonetic": "/ˈʌp.ɡreɪd/",
+          "mm": "အဆင့်မြှင့်တင်သည် / အသစ်လဲသည်",
+          "exampleEn": "She plans to upgrade her laptop before the new semester.",
+          "exampleMm": "သူမက စာသင်နှစ်အသစ်မစခင် လက်ပ်တော့အသစ်လဲဖို့ စီစဉ်ထားပါတယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "connection",
+          "partOfSpeech": "noun",
+          "phonetic": "/kəˈnek.ʃən/",
+          "mm": "အင်တာနက်လိုင်း / ချိတ်ဆက်မှု",
+          "exampleEn": "The Wi-Fi connection in this cafe is the fastest in town.",
+          "exampleMm": "ဒီကော်ဖီဆိုင်က Wi-Fi လိုင်းက မြို့ထဲမှာ အမြန်ဆုံးပါပဲ။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Comparatives & Superlatives",
+      "titleMm": "နှိုင်းယှဉ်ခြင်း (Comparatives) နှင့် အသာလွန်ဆုံး (Superlatives)",
+      "ruleTitleEn": "-er / more ... than  vs  the -est / the most ...",
+      "ruleTitleMm": "နှစ်ခုနှိုင်းယှဉ် (-er / more ... than) နှင့် အားလုံးထဲအသာဆုံး (the -est / the most ...)",
+      "explanationEn": "For short adjectives (1 syllable), add '-er + than' to compare two things, and 'the + -est' for the top one. For longer adjectives (2+ syllables like reliable, expensive), use 'more ... than' and 'the most ...'. Watch irregulars: good → better / the best; bad → worse / the worst.",
+      "explanationMm": "အသံတိုတဲ့ နာမဝိသေသနတွေ (fast, light, cheap) မှာ နှစ်ခုနှိုင်းယှဉ်ရင် '-er + than'၊ အသာဆုံးဆိုရင် 'the + -est' ထည့်ပါ။ အသံရှည်တဲ့စကားလုံးတွေ (reliable, expensive) မှာတော့ 'more ... than' နဲ့ 'the most ...' ကို သုံးပါ။ ခြွင်းချက်တွေဖြစ်တဲ့ good → better / the best နဲ့ bad → worse / the worst ကို မှတ်ထားပါ။",
+      "formula": "A + is + (adj-er / more adj) + than + B   |   A + is + the (adj-est / most adj)",
+      "examples": [
+        {
+          "en": "This tablet is lighter than my old laptop.",
+          "mm": "ဒီတက်ဘလက်က ကျွန်တော့်လက်ပ်တော့အဟောင်းထက် ပိုပေါ့ပါတယ်။",
+          "highlight": "lighter than"
+        },
+        {
+          "en": "Model B is more reliable than Model A.",
+          "mm": "မော်ဒယ် B က မော်ဒယ် A ထက် ပိုစိတ်ချရပါတယ်။",
+          "highlight": "more reliable than"
+        },
+        {
+          "en": "This is the fastest Wi-Fi connection in the office.",
+          "mm": "ဒါက ရုံးထဲမှာ အမြန်ဆုံး Wi-Fi လိုင်းပါ။",
+          "highlight": "the fastest"
+        },
+        {
+          "en": "Which phone has the best battery life?",
+          "mm": "ဘယ်ဖုန်းက ဘက်ထရီခံနိုင်အား အကောင်းဆုံးလဲ။",
+          "highlight": "the best"
+        }
+      ]
+    },
+    {
+      "id": "a2-u5-l1-s4",
+      "type": "mcq",
+      "titleEn": "Quick Check: Long Adjective Comparison",
+      "titleMm": "အမြန်စစ်ဆေးချက် — အသံရှည် နာမဝိသေသန နှိုင်းယှဉ်ခြင်း",
+      "promptEn": "Choose the grammatically correct sentence comparing two internet plans.",
+      "promptMm": "အင်တာနက်ပလန်နှစ်ခုကို နှိုင်းယှဉ်ထားတဲ့ သဒ္ဒါမှန်ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "Fiber Wi-Fi is more reliable than mobile data.", "textMm": "ဖိုင်ဘာ Wi-Fi က မိုဘိုင်းဒေတာထက် ပိုစိတ်ချရတယ်။" },
+        { "id": "b", "textEn": "Fiber Wi-Fi is reliabler than mobile data.", "textMm": "သဒ္ဒါမှား (reliabler မရှိ)" },
+        { "id": "c", "textEn": "Fiber Wi-Fi is more reliable then mobile data.", "textMm": "စာလုံးပေါင်းမှား (then မဟုတ် than)" },
+        { "id": "d", "textEn": "Fiber Wi-Fi is most reliable than mobile data.", "textMm": "သဒ္ဒါမှား (most + than မတွဲ)" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Long adjectives like 'reliable' take 'more ... than' (not '-er' and not 'then').",
+      "feedbackMm": "မှန်ပါတယ်! 'reliable' လို အသံရှည်စကားလုံးတွေမှာ 'more ... than' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "more reliable than",
+        "meaningMm": "...ထက် ပိုစိတ်ချရသော",
+        "exampleEn": "Fiber Wi-Fi is more reliable than mobile data."
+      }
+    },
+    {
+      "id": "a2-u5-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Compare Two Phones",
+      "titleMm": "ဖုန်းနှစ်လုံးကို နှိုင်းယှဉ်ဖြည့်ပါ",
+      "promptEn": "Fill in the blanks with the correct comparative and superlative forms.",
+      "promptMm": "သင့်တော်တဲ့ နှိုင်းယှဉ်ပုံစံနဲ့ အသာလွန်ဆုံးပုံစံကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "The Nova phone is ",
+        " than the Mini phone, and it has ",
+        " battery in our shop."
+      ],
+      "correctAnswers": ["faster", "the best"],
+      "wordBank": ["faster", "fastest", "the best", "better"],
+      "hintMm": "နှစ်ခုနှိုင်းယှဉ် (faster than) + ဆိုင်ထဲမှာ အကောင်းဆုံး (the best)",
+      "feedbackEn": "Awesome! 'faster than' compares two phones, and 'the best' picks the #1 in the shop.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! နှစ်ခုနှိုင်းယှဉ်လို့ 'faster than' နဲ့ ဆိုင်ထဲအကောင်းဆုံးမို့ 'the best' ပါ။",
+      "srsSeed": {
+        "term": "the best",
+        "meaningMm": "အကောင်းဆုံး",
+        "exampleEn": "It has the best battery in our shop."
+      }
+    },
+    {
+      "id": "a2-u5-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Comparison Sentence",
+      "titleMm": "နှိုင်းယှဉ်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to compare two laptops.",
+      "promptMm": "လက်ပ်တော့နှစ်လုံးကို နှိုင်းယှဉ်တဲ့ဝါကျ မှန်ကန်အောင် စီပါ။",
+      "meaningMm": "ဒီလက်ပ်တော့က ကျွန်တော့်အဟောင်းထက် ပိုပေါ့တယ်။",
+      "scrambledWords": ["old", "lighter", "laptop", "This", "is", "than", "my", "one."],
+      "correctOrder": ["This", "laptop", "is", "lighter", "than", "my", "old", "one."],
+      "feedbackEn": "Clean English order: Subject + is + comparative (lighter) + than + object.",
+      "feedbackMm": "အင်္ဂလိပ်ဝါကျစီစဉ်ပုံ အရမ်းမှန်ပါတယ်! This laptop is lighter than my old one."
+    },
+    {
+      "id": "a2-u5-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "Short adj: faster than / the fastest", "mm": "အသံတို — ...ထက် ပိုမြန် / အမြန်ဆုံး" },
+        { "en": "Long adj: more reliable than / the most reliable", "mm": "အသံရှည် — ...ထက် ပိုစိတ်ချရ / စိတ်အချရဆုံး" },
+        { "en": "Irregular: good → better → the best", "mm": "ခြွင်းချက် — ကောင်း → ပိုကောင်း → အကောင်းဆုံး" },
+        { "en": "Irregular: bad → worse → the worst", "mm": "ခြွင်းချက် — ဆိုး → ပိုဆိုး → အဆိုးဆုံး" }
+      ],
+      "closingNoteEn": "Next in Lesson 2: Listen to friends comparing laptops at a tech shop in Yangon!",
+      "closingNoteMm": "သင်ခန်းစာ ၂ မှာ ရန်ကုန်က ကွန်ပျူတာဆိုင်မှာ လက်ပ်တော့နှိုင်းယှဉ်ဝယ်တဲ့ စကားဝိုင်းကို နားထောင်ကြည့်ကြမယ်!"
+    }
+  ]
+}

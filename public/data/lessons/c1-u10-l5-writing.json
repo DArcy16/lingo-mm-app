@@ -1,0 +1,164 @@
+{
+  "lessonId": "c1-u10-l5",
+  "unitId": "c1-u10",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Writing a C1 Cultural Criticism Review",
+  "titleMm": "C1 အဆင့် ယဉ်ကျေးမှုဝေဖန်ရေး ဆောင်းပါးတို ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u10-l6",
+  "slides": [
+    {
+      "id": "c1-u10-l5-s1",
+      "type": "intro",
+      "titleEn": "Crafting Insightful Literary & Film Criticism",
+      "titleMm": "နက်နဲထက်မြက်သော စာပေနှင့် ရုပ်ရှင်ဝေဖန်ချက် ရေးသားခြင်း",
+      "scenarioEn": "A regional arts journal has invited you to write a concise critical review of a minimalist realist film that uses visual juxtaposition and an open ending.",
+      "scenarioMm": "ဒေသတွင်း အနုပညာဂျာနယ်တစ်စောင်က ရုပ်ပိုင်းဆိုင်ရာ ယှဉ်တွဲဖော်ပြမှုနှင့် အတွေးချန်ဇာတ်သိမ်းကို အသုံးပြုထားသည့် သရုပ်မှန်ရုပ်ရှင်တစ်ကားအပေါ် ဝေဖန်သုံးသပ်ချက်တိုတစ်ပုဒ် ရေးသားပေးရန် ဖိတ်ခေါ်ထားပါသည်။",
+      "goalEn": "Write a 50+ word C1 critical review combining 'However + Adj + S + may + V', 'Rather than merely + V-ing', and 'It is precisely… that'.",
+      "goalMm": "'However + Adj + S + may + V'၊ 'Rather than merely + V-ing' နှင့် 'It is precisely… that' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၅၀ နှင့်အထက်ပါဝင်သော C1 ဝေဖန်သုံးသပ်ချက်တစ်ပုဒ် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u10-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C1 Cultural Review Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ C1 ယဉ်ကျေးမှုဝေဖန်ရေး ပုံစံ",
+      "patternTitleEn": "Concede Surface (However + Adj) → Reframe Craft (Rather than merely) → Pinpoint Power (It is precisely… that)",
+      "patternTitleMm": "အပေါ်ယံလိုက်လျော (However + Adj) → အနုပညာပုံဖော်မှုသုံးသပ် (Rather than merely) → အဓိကစွမ်းအားထောက်ပြ (It is precisely… that)",
+      "burmeseOrderBlocks": [
+        "၁။ 'However + Adj + S + may appear' ဖြင့် လက်ရာ၏ အပေါ်ယံရိုးရှင်းပုံကို အသိအမှတ်ပြု အစပျိုးပါ",
+        "၂။ 'Rather than merely + V-ing' သုံး၍ ဒါရိုက်တာ/စာရေးဆရာက ပုံစံခွက်ဟောင်းများကို မည်သို့ပြောင်းပြန်လှန်ပြီး ယှဉ်တွဲဖော်ပြထားကြောင်း သုံးသပ်ပါ",
+        "၃။ 'It is precisely [X] that…' ဖြင့် ဇာတ်သိမ်း၏ မရေရာမှု သို့မဟုတ် အနုစိတ်အဓိပ္ပာယ်က ပရိသတ်စိတ်ထဲ စွဲကျန်စေကြောင်း အဆုံးသတ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. However understated [the film/novel] may appear on the surface, it rewards close attention.",
+        "2. Rather than merely repeating clichés, the director juxtaposes [A] with [B] to subvert expectations.",
+        "3. Ultimately, it is precisely [its moral ambiguity / layered subtext] that earns genuine catharsis."
+      ],
+      "noteMm": "ဝေဖန်ရေးဆောင်းပါးတွင် ဇာတ်လမ်းအကျဉ်းကို အရှည်ကြီးပြန်ပြောခြင်း (plot summary) ထက် 'မည်သို့ဖန်တီးထားပြီး မည်သို့အကျိုးသက်ရောက်စေသနည်း' ဟူသော အနုပညာသုံးသပ်ချက်ကို ဦးစားပေးရေးသားပါ။"
+    },
+    {
+      "id": "c1-u10-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Conceding Surface Simplicity",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၁ - အပေါ်ယံရိုးရှင်းမှုကို လိုက်လျောအစပျိုးခြင်း",
+      "promptEn": "Assemble the opening sentence using the concessive 'However + adjective' pattern.",
+      "promptMm": "'However + နာမဝိသေသန' ပုံစံကိုသုံး၍ အဖွင့်ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ဇာတ်အိမ်သည် မည်မျှပင် တည်ငြိမ်ရိုးရှင်းပုံပေါ်စေကာမူ ရုပ်ရှင်သည် မြို့ပြပြောင်းလဲမှု၏ ထက်မြက်သော ပုံဆောင်ဇာတ်လမ်းအဖြစ် လုပ်ဆောင်နေသည်။",
+      "scrambledWords": [
+        "the plot may appear,",
+        "as a sharp urban allegory.",
+        "However quiet",
+        "the film operates"
+      ],
+      "correctOrder": [
+        "However quiet",
+        "the plot may appear,",
+        "the film operates",
+        "as a sharp urban allegory."
+      ],
+      "feedbackEn": "Elegant critical opener!",
+      "feedbackMm": "စာပေ/ရုပ်ရှင်ဝေဖန်ရေး အဖွင့်ဝါကျ အလွန်လှပသပ်ရပ်ပါသည်။"
+    },
+    {
+      "id": "c1-u10-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Analyzing Artistic Technique",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၂ - အနုပညာဖန်တီးမှုနည်းစနစ်ကို သုံးသပ်ခြင်း",
+      "promptEn": "Select the exact words from the bank to analyze visual craft.",
+      "promptMm": "ရုပ်ပိုင်းဆိုင်ရာ ဖန်တီးမှုနည်းစနစ်ကို သုံးသပ်ရန် စကားလုံးများကို ရွေးဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "Rather than ",
+        " copying melodrama, the director ",
+        " serene courtyards with neon traffic to ",
+        " viewer expectations."
+      ],
+      "correctAnswers": [
+        "merely",
+        "juxtaposes",
+        "subvert"
+      ],
+      "wordBank": [
+        "merely",
+        "juxtaposes",
+        "subvert",
+        "canon",
+        "dichotomy"
+      ],
+      "hintMm": "...ရုံမျှမက (merely)၊ ယှဉ်တွဲဖော်ပြသည် (juxtaposes) နှင့် ပြောင်းပြန်လှန်သည် (subvert) တို့ကို အစဉ်လိုက် ရွေးပါ။",
+      "feedbackEn": "Rich, precise critical prose!",
+      "feedbackMm": "ဝေဖန်ရေးအသုံးအနှုန်းများ အလွန်တိကျကြွယ်ဝပါသည်။"
+    },
+    {
+      "id": "c1-u10-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Pinpointing Emotional Impact",
+      "titleMm": "လမ်းညွှန်ရေးသားမှု ၃ - စိတ်ခံစားမှုသက်ရောက်ပုံကို အတိအကျထောက်ပြခြင်း",
+      "promptEn": "Type the two missing words to complete the pinpoint cleft closing.",
+      "promptMm": "အလေးပေး Cleft အဆုံးသတ်ဝါကျ ပြည့်စုံစေရန် စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Ultimately, it is ",
+        " this productive ",
+        " that turns passive viewers into active interpreters."
+      ],
+      "correctAnswers": [
+        "precisely",
+        "ambiguity"
+      ],
+      "hintMm": "'အတိအကျ' (p...) နှင့် 'အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှု/မရေရာမှု' (a...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Polished and compelling! Ready for the full 50+ word critical review.",
+      "feedbackMm": "သပ်ရပ်ပြီး ဆွဲဆောင်မှုရှိပါသည်။ စကားလုံး ၅၀+ ဝေဖန်ရေးဆောင်းပါးတိုရေးရန် အဆင်သင့်ဖြစ်ပါပြီ။"
+    },
+    {
+      "id": "c1-u10-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: C1 Cultural Criticism Review (50+ Words)",
+      "titleMm": "လွတ်လပ်စွာရေးသားခြင်း - C1 ယဉ်ကျေးမှုဝေဖန်ရေး ဆောင်းပါးတို (စကားလုံး ၅၀+)",
+      "promptEn": "Write a 50+ word critical review of a film or novel (real or imagined). Concede a surface impression with 'However + Adj + S + may + V', analyze the creator's craft with 'Rather than merely + V-ing', and pinpoint its lasting effect with 'It is precisely… that'.",
+      "promptMm": "ရုပ်ရှင် သို့မဟုတ် ဝတ္ထုတစ်ပုဒ်အပေါ် စကားလုံး ၅၀ နှင့်အထက် ဝေဖန်သုံးသပ်ချက်တိုတစ်ပုဒ် ရေးပါ။ 'However + Adj + S + may + V'၊ 'Rather than merely + V-ing' နှင့် 'It is precisely… that' တို့ကို ထည့်သွင်းအသုံးပြုပါ။",
+      "minWords": 50,
+      "placeholderEn": "However minimalist the film may appear on first viewing...",
+      "requiredKeywords": [
+        "however",
+        "rather than merely",
+        "precisely",
+        "ambiguity",
+        "nuance"
+      ],
+      "selfCheckItems": [
+        "Opened with accurate 'However + adjective + subject + verb' word order",
+        "Elevated analysis beyond plot summary using 'Rather than merely + V-ing'",
+        "Pinpointed the work's lasting impact using 'It is precisely [X] that…'",
+        "Integrated at least two Unit 10 critical terms (e.g., ambiguity, nuance, subvert, juxtapose, allegory, subtext) in 50+ words"
+      ],
+      "modelAnswerEn": "However minimalist 'River of Lanterns' may appear on first viewing, it operates as a piercing allegory of generational change. Rather than merely illustrating the original novel's plot, the director juxtaposes quiet riverside courtyards with roaring construction sites to subvert sentimental melodrama. Layered subtext preserves the emotional nuance of every unspoken pause. Ultimately, it is precisely the closing scene's moral ambiguity that earns honest catharsis and keeps audiences debating long after leaving the cinema.",
+      "modelAnswerMm": "'River of Lanterns' ရုပ်ရှင်သည် ပထမအကြိမ်ကြည့်ရှုရာတွင် မည်မျှပင် ရိုးရှင်းတည်ငြိမ်ပုံပေါ်စေကာမူ မျိုးဆက်ပြောင်းလဲမှုကို ထိုးဖောက်မြင်စေသည့် ပုံဆောင်ဇာတ်လမ်းတစ်ပုဒ်အဖြစ် လုပ်ဆောင်နေပါသည်။ မူရင်းဝတ္ထု၏ ဇာတ်လမ်းကို ရိုးရိုးပုံဖော်ပြရုံမျှမကဘဲ ဒါရိုက်တာသည် စိတ်ခံစားမှုအပေါ်ယံဆွဲဆောင်သော ဒရာမာပုံစံခွက်များကို ပြောင်းပြန်လှန်ရန် တိတ်ဆိတ်သော မြစ်ကမ်းဘေးရင်ပြင်များနှင့် ဆူညံနေသော ဆောက်လုပ်ရေးလုပ်ငန်းခွင်များကို ယှဉ်တွဲပြသထားသည်။ အလွှာလိုက်မြှုပ်ကွယ်ထားသော ဆိုလိုရင်း (subtext) များက စကားမပြောဘဲ ရပ်တန့်နေသည့် အခိုက်အတန့်တိုင်း၏ သိမ်မွေ့သော ခံစားချက်အနုစိတ်များကို ထိန်းသိမ်းပေးထားသည်။ နောက်ဆုံးတွင် အဆုံးသတ်ဇာတ်ဝင်ခန်း၏ ကိုယ်ကျင့်တရားဆိုင်ရာ အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှုသည်သာလျှင် ရိုးသားသော စိတ်ခံစားမှုသန့်စင်ခြင်းကို ရရှိစေပြီး ရုပ်ရှင်ရုံမှထွက်လာပြီးနောက်တိုင် ပရိသတ်များကို ဆက်လက်ဆွေးနွေးနေစေခြင်းဖြစ်သည်။",
+      "feedbackEn": "Publication-ready C1 criticism! Compare your review with the model answer to check 'However + Adj' order and thematic focus.",
+      "feedbackMm": "ဂျာနယ်တွင် ထုတ်ဝေနိုင်သည့်အဆင့် C1 ဝေဖန်ရေးအရေးအသား ဖြစ်ပါသည်။ 'However + Adj' စီစဉ်ပုံနှင့် အဓိကသုံးသပ်ချက်ဦးတည်မှုကို စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "c1-u10-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Complete",
+      "titleMm": "အရေးသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Move 1: However [Adj] [S] may appear, …",
+          "mm": "အဆင့် ၁ - အပေါ်ယံအမြင်ကို လိုက်လျောအစပျိုး"
+        },
+        {
+          "en": "Move 2: Rather than merely [V-ing], [creator] juxtaposes/subverts…",
+          "mm": "အဆင့် ၂ - ဇာတ်လမ်းအကျဉ်းထက် ဖန်တီးမှုနည်းစနစ်ကို သုံးသပ်"
+        },
+        {
+          "en": "Move 3: It is precisely [ambiguity/subtext] that…",
+          "mm": "အဆင့် ၃ - အဓိကစွမ်းအားကို Cleft ဖြင့် အတိအကျထောက်ပြ"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C1 Unit 10 Boss Quiz! Score at least 80% across 9 mixed-skill challenges to master this unit.",
+      "closingNoteMm": "C1 Unit 10 Boss Quiz အတွက် အဆင်သင့်ဖြစ်ပါပြီ။ ကျွမ်းကျင်မှုစုံ စိန်ခေါ်မှု ၉ ခုတွင် အနည်းဆုံး ၈၀% ရရှိအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

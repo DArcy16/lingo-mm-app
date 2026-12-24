@@ -1,0 +1,217 @@
+{
+  "lessonId": "b1-u1-l2",
+  "unitId": "b1-u1",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Work Meetings & Emails: Listening Practice",
+  "titleMm": "အလုပ်အစည်းအဝေးနှင့် အီးမေးလ်များ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u1-l3",
+  "slides": [
+    {
+      "id": "b1-u1-l2-s1",
+      "type": "intro",
+      "titleEn": "Weekly Product Sync",
+      "titleMm": "အပတ်စဉ် ပရောဂျက်အစည်းအဝေး",
+      "scenarioEn": "Thida (Project Manager), Min Khant (Lead Developer), and Rachel (Client Lead) are on a Monday morning sync call. Notice the natural B1 speaking pace (1.0x) as they discuss deadlines and follow-up emails.",
+      "scenarioMm": "သီတာ၊ မင်းခန့်နဲ့ Rachel တို့ တနင်္လာမနက် အလုပ်အစည်းအဝေး လုပ်နေကြပါတယ်။ B1 ပုံမှန်စကားပြောနှုန်း (1.0x) နဲ့ deadline တွေနဲ့ follow-up အီးမေးလ်အကြောင်း ဆွေးနွေးတာကို နားထောင်ပါ။",
+      "goalEn": "Follow a normal-speed 3-person workplace meeting and extract action items and dates.",
+      "goalMm": "ပုံမှန်စကားပြောနှုန်းဖြင့် လုပ်ငန်းခွင်အစည်းအဝေးကို နားထောင်ပြီး လုပ်ဆောင်ရမည့်အချက်များနှင့် ရက်စွဲများကို ဖမ်းယူမည်။"
+    },
+    {
+      "id": "b1-u1-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Action Items",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကဆုံးဖြတ်ချက်များကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for what needs to be rescheduled and who will email the client.",
+      "contextHintMm": "ဘယ်အစီအစဉ်ကို ရက်ရွှေ့ရမလဲနဲ့ client ဆီ ဘယ်သူအီးမေးလ်ပို့မလဲ အာရုံစိုက်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Thida",
+          "gender": "female",
+          "en": "Morning everyone! Thanks for joining on time. First on today's agenda is the client demo scheduled for Wednesday.",
+          "mm": "မင်္ဂလာမနက်ခင်းပါ အားလုံးပဲ။ အချိန်မှန်တက်ပေးလို့ ကျေးဇူးပါ။ ဒီနေ့ agenda ရဲ့ ပထမဆုံးအချက်က ဗုဒ္ဓဟူးနေ့ စီစဉ်ထားတဲ့ client demo အကြောင်းပါ။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Actually, we ran into a small bug in the payment screen. I was wondering if we could reschedule the demo to Thursday afternoon.",
+          "mm": "တကယ်တော့ payment screen မှာ bug အသေးလေးတစ်ခု တွေ့ထားပါတယ်။ demo ကို ကြာသပတေးနေ့ မွန်းလွဲပိုင်း ပြန်ရွှေ့လို့ရမလား သိချင်လို့ပါ။"
+        },
+        {
+          "speaker": "Rachel",
+          "gender": "female",
+          "en": "That shouldn't be a problem, as long as we give them early notice. Could you let me know what time the fix will be tested?",
+          "mm": "ကြိုတင်အကြောင်းကြားပေးရင် ပြဿနာမရှိလောက်ပါဘူး။ ပြင်ဆင်မှုကို ဘယ်အချိန် စမ်းသပ်ပြီးမလဲ ပြောပြပေးလို့ရမလား။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "We'll finish testing by Wednesday at 4 PM, so Thursday at 2 PM is completely safe.",
+          "mm": "ဗုဒ္ဓဟူးနေ့ ညနေ ၄ နာရီမတိုင်ခင် စမ်းသပ်မှုပြီးမှာမို့ ကြာသပတေးနေ့ နေ့လယ် ၂ နာရီက လုံးဝစိတ်ချရပါတယ်။"
+        },
+        {
+          "speaker": "Rachel",
+          "gender": "female",
+          "en": "Great. I'll send a polite follow-up email to the client right after this call and confirm the new time.",
+          "mm": "ကောင်းပါပြီ။ ဒီအစည်းအဝေးပြီးတာနဲ့ client ဆီ ယဉ်ကျေးတဲ့ follow-up အီးမေးလ်ပို့ပြီး အချိန်အသစ်ကို အတည်ပြုလိုက်ပါမယ်။"
+        },
+        {
+          "speaker": "Thida",
+          "gender": "female",
+          "en": "Thanks, Rachel! Would you mind attaching the updated timeline to that email as well?",
+          "mm": "ကျေးဇူးပါ Rachel ရေ။ ပြင်ဆင်ပြီးသား timeline ဖိုင်လေးကိုပါ အဲဒီအီးမေးလ်မှာ ပူးတွဲပေးပို့လို့ရမလား။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Review Key Phrases",
+      "titleMm": "ဒုတိယအကြိမ် — လုပ်ငန်းခွင်သုံး စကားစုများကို လေ့လာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice workplace expressions like 'ran into a small bug', 'give them early notice', and 'First on today's agenda'.",
+      "contextHintMm": "'ran into a small bug' (ပြဿနာအသေးလေး ကြုံတွေ့သည်) နဲ့ 'give early notice' (ကြိုတင်အကြောင်းကြားသည်) တို့ကို မှတ်သားပါ။",
+      "transcript": [
+        {
+          "speaker": "Thida",
+          "gender": "female",
+          "en": "Morning everyone! Thanks for joining on time. First on today's agenda is the client demo scheduled for Wednesday.",
+          "mm": "မင်္ဂလာမနက်ခင်းပါ အားလုံးပဲ။ အချိန်မှန်တက်ပေးလို့ ကျေးဇူးပါ။ ဒီနေ့ agenda ရဲ့ ပထမဆုံးအချက်က ဗုဒ္ဓဟူးနေ့ စီစဉ်ထားတဲ့ client demo အကြောင်းပါ။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Actually, we ran into a small bug in the payment screen. I was wondering if we could reschedule the demo to Thursday afternoon.",
+          "mm": "တကယ်တော့ payment screen မှာ bug အသေးလေးတစ်ခု တွေ့ထားပါတယ်။ demo ကို ကြာသပတေးနေ့ မွန်းလွဲပိုင်း ပြန်ရွှေ့လို့ရမလား သိချင်လို့ပါ။"
+        },
+        {
+          "speaker": "Rachel",
+          "gender": "female",
+          "en": "That shouldn't be a problem, as long as we give them early notice. Could you let me know what time the fix will be tested?",
+          "mm": "ကြိုတင်အကြောင်းကြားပေးရင် ပြဿနာမရှိလောက်ပါဘူး။ ပြင်ဆင်မှုကို ဘယ်အချိန် စမ်းသပ်ပြီးမလဲ ပြောပြပေးလို့ရမလား။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "We'll finish testing by Wednesday at 4 PM, so Thursday at 2 PM is completely safe.",
+          "mm": "ဗုဒ္ဓဟူးနေ့ ညနေ ၄ နာရီမတိုင်ခင် စမ်းသပ်မှုပြီးမှာမို့ ကြာသပတေးနေ့ နေ့လယ် ၂ နာရီက လုံးဝစိတ်ချရပါတယ်။"
+        },
+        {
+          "speaker": "Rachel",
+          "gender": "female",
+          "en": "Great. I'll send a polite follow-up email to the client right after this call and confirm the new time.",
+          "mm": "ကောင်းပါပြီ။ ဒီအစည်းအဝေးပြီးတာနဲ့ client ဆီ ယဉ်ကျေးတဲ့ follow-up အီးမေးလ်ပို့ပြီး အချိန်အသစ်ကို အတည်ပြုလိုက်ပါမယ်။"
+        },
+        {
+          "speaker": "Thida",
+          "gender": "female",
+          "en": "Thanks, Rachel! Would you mind attaching the updated timeline to that email as well?",
+          "mm": "ကျေးဇူးပါ Rachel ရေ။ ပြင်ဆင်ပြီးသား timeline ဖိုင်လေးကိုပါ အဲဒီအီးမေးလ်မှာ ပူးတွဲပေးပို့လို့ရမလား။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Word Stress in Business Vocabulary",
+      "titleMm": "လုပ်ငန်းခွင်သုံး စကားလုံးများ၏ အလေးပေးအသံထွက် (Word Stress)",
+      "focusSound": "Stress on 2nd syllable (a-GEN-da, con-FIRM, at-TACH, re-SCHED-ule)",
+      "tipEn": "In many two- and three-syllable workplace verbs and nouns, the stress falls on the SECOND syllable, making the first syllable very short and light.",
+      "tipMm": "ရုံးသုံးဝေါဟာရအများစုမှာ ဒုတိယအသံ (2nd syllable) ကို အလေးပေးဖိထွက်ရပြီး ပထမအသံကို ခပ်တိုတိုပေါ့ပေါ့ပဲ ထွက်ရပါတယ်။",
+      "examples": [
+        {
+          "text": "a-GEN-da",
+          "mmPhonetic": "အ-ဂျန်း-ဒါ",
+          "noteMm": "'GEN' ကို အလေးပေးပါ။"
+        },
+        {
+          "text": "re-SCHED-ule",
+          "mmPhonetic": "ရီ-ရှက်-ဂျူးလ် / ရီ-စကက်-ဂျူးလ်",
+          "noteMm": "UK (ရှက်ဂျူးလ်) နှင့် US (စကက်ဂျူးလ်) နှစ်မျိုးလုံး မှန်ပါတယ်။"
+        },
+        {
+          "text": "con-FIRM / at-TACH",
+          "mmPhonetic": "ခန်-ဖားမ် / အ-တက်ချ်",
+          "noteMm": "ဒုတိယအသံကို ရှင်းရှင်းလင်းလင်း ဖိထွက်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Why does Min Khant want to reschedule the client demo?",
+      "promptMm": "မင်းခန့်က client demo ကို ဘာကြောင့် ရက်ရွှေ့ချင်တာလဲ။",
+      "audioText": "Actually, we ran into a small bug in the payment screen. I was wondering if we could reschedule the demo to Thursday afternoon.",
+      "options": [
+        { "id": "a", "textEn": "The client is unavailable on Wednesday." },
+        { "id": "b", "textEn": "They found a small bug in the payment screen." },
+        { "id": "c", "textEn": "The slides are not translated yet." },
+        { "id": "d", "textEn": "Rachel is out of the office on Wednesday." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Ran into a small bug' means they unexpectedly encountered a technical issue.",
+      "feedbackMm": "မှန်ပါတယ်။ Payment screen မှာ bug အသေးလေးတစ်ခု ကြုံတွေ့ထားလို့ ရက်ရွှေ့ချင်တာပါ။"
+    },
+    {
+      "id": "b1-u1-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "နားထောင်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "audioText": "We'll finish testing by Wednesday at 4 PM, so Thursday at 2 PM is completely safe.",
+      "statementEn": "Min Khant's team will finish testing on Thursday morning.",
+      "statementMm": "မင်းခန့်တို့အဖွဲ့က ကြာသပတေးနေ့မနက်မှာ စမ်းသပ်မှုပြီးစီးမည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! They will finish testing by Wednesday at 4 PM.",
+      "feedbackMm": "မှားပါတယ်။ ဗုဒ္ဓဟူးနေ့ ညနေ ၄ နာရီအပြီး စမ်းသပ်မှာ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3 (Typed)",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Listen to Thida's request and type the two missing words.",
+      "promptMm": "သီတာ့တောင်းဆိုချက်ကို နားထောင်ပြီး လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "Thanks, Rachel! Would you mind attaching the updated timeline to that email as well?",
+      "mode": "type",
+      "sentenceParts": [
+        "Would you mind ",
+        " the updated ",
+        " to that email as well?"
+      ],
+      "correctAnswers": ["attaching", "timeline"],
+      "hintMm": "ပူးတွဲပေးပို့ခြင်း (V-ing) နဲ့ အချိန်ဇယား (timeline) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp listening! 'attaching the updated timeline' is a classic B1 email phrase.",
+      "feedbackMm": "အကြားစွမ်းရည် အရမ်းကောင်းပါတယ်။ 'attaching the updated timeline' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "First on today's agenda is...",
+          "mm": "ဒီနေ့အစည်းအဝေးရဲ့ ပထမဆုံးအချက်က..."
+        },
+        {
+          "en": "We ran into a small bug / issue.",
+          "mm": "ပြဿနာအသေးလေးတစ်ခု ကြုံတွေ့နေရပါတယ်။"
+        },
+        {
+          "en": "I'll send a follow-up email and confirm the new time.",
+          "mm": "နောက်ဆက်တွဲအီးမေးလ်ပို့ပြီး အချိန်အသစ်ကို အတည်ပြုလိုက်ပါမယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, practice speaking smoothly in workplace stand-ups and calls!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ အလုပ်အစည်းအဝေးတွေထဲမှာ ယုံကြည်မှုရှိရှိ ပြောဆိုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "lessonId": "a1-u2-l5",
+  "unitId": "a1-u2",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Family & Friends: Sentence Writing",
+  "titleMm": "မိသားစုနှင့် သူငယ်ချင်းများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u2-l6",
+  "slides": [
+    {
+      "id": "a1-u2-l5-s1",
+      "type": "intro",
+      "titleEn": "Write About Your Family & Friends",
+      "titleMm": "မိသားစုနှင့် သူငယ်ချင်းများအကြောင်း ဝါကျရေးခြင်း",
+      "scenarioEn": "Flip Burmese SOV order into smooth English SVO sentences using have/has and adjectives.",
+      "scenarioMm": "မြန်မာလို 'ကတ္တား + ကံ + ကြိယာ' အစီအစဉ်ကနေ အင်္ဂလိပ်လို 'ကတ္တား + ကြိယာ + ကံ' ပုံစံအဖြစ် မှန်မှန်ကန်ကန် ရေးတတ်အောင် လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Assemble 2 guided sentences and write a short 3-sentence paragraph about your own circle.",
+      "goalMm": "လမ်းညွှန်ဝါကျ ၂ ခု တည်ဆောက်ပြီး ကိုယ့်မိသားစုနဲ့ သူငယ်ချင်းအကြောင်း စာပိုဒ်တိုလေး ရေးနိုင်မည်။"
+    },
+    {
+      "id": "a1-u2-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese SOV → English SVO with 'have'",
+      "titleMm": "မြန်မာ SOV မှ အင်္ဂလိပ် SVO သို့ ပြောင်းရေးနည်း",
+      "patternTitleEn": "Put 'have / has' right after the Subject",
+      "patternTitleMm": "'have / has' ကို ကတ္တားနောက်က ချက်ချင်းထားပါ",
+      "burmeseOrderBlocks": [
+        {
+          "label": "Subject",
+          "textMm": "ကျွန်တော့်မှာ",
+          "role": "subject"
+        },
+        {
+          "label": "Object",
+          "textMm": "ညီမလေးတစ်ယောက်",
+          "role": "object"
+        },
+        {
+          "label": "Verb",
+          "textMm": "ရှိတယ်",
+          "role": "verb"
+        }
+      ],
+      "englishOrderBlocks": [
+        {
+          "label": "Subject",
+          "textEn": "I",
+          "role": "subject"
+        },
+        {
+          "label": "Verb",
+          "textEn": "have",
+          "role": "verb"
+        },
+        {
+          "label": "Object",
+          "textEn": "a younger sister.",
+          "role": "object"
+        }
+      ],
+      "noteMm": "မြန်မာလိုမှာ 'ရှိတယ်' က ဝါကျအဆုံးမှာ နေပေမဲ့ အင်္ဂလိပ်လိုမှာတော့ Subject (I/He/She) ပြီးတာနဲ့ Verb (have/has) ကို ချက်ချင်းထားပြီးမှ မိသားစုဝင်ကို ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l5-s3",
+      "type": "word_order",
+      "promptEn": "Guided Builder 1: Arrange the tiles in English SVO order.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၁) — အင်္ဂလိပ် SVO အစီအစဉ်အတိုင်း စီပါ။",
+      "meaningMm": "ကျွန်တော့်မှာ အစ်ကိုတစ်ယောက် ရှိတယ်။",
+      "scrambledWords": [
+        "brother.",
+        "older",
+        "one",
+        "have",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "one",
+        "older",
+        "brother."
+      ],
+      "feedbackEn": "Clean SVO structure! Subject (I) → Verb (have) → Object (one older brother).",
+      "feedbackMm": "ဝါကျတည်ဆောက်ပုံ မှန်ကန်ပါတယ်။ I → have → one older brother အစီအစဉ်အတိုင်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l5-s4",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Guided Builder 2: Fill in the missing words to describe a family.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၂) — ကွက်လပ်များကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "sentenceParts": [
+        "My ",
+        " live in Yangon, and my best friend ",
+        " very kind."
+      ],
+      "correctAnswers": [
+        "parents",
+        "is"
+      ],
+      "wordBank": [
+        "parents",
+        "is",
+        "has",
+        "am"
+      ],
+      "hintMm": "မိဘများ (parents) နဲ့ သူငယ်ချင်းတစ်ယောက်အတွက် 'is' ကို ရွေးပါ။",
+      "feedbackEn": "Awesome! 'My parents live...' (plural) and 'my best friend is...' (singular).",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'parents' က အများကိန်းဖြစ်ပြီး 'best friend' က အနည်းကိန်းဖြစ်လို့ 'is' နဲ့ တွဲရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l5-s4b",
+      "type": "mcq",
+      "promptEn": "Spot the clean English sentence (Subject + Verb + Object).",
+      "promptMm": "အင်္ဂလိပ် SVO ဝါကျတည်ဆောက်ပုံ အမှန်ကန်ဆုံးစာကြောင်းကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I a younger sister have.",
+          "textMm": "I a younger sister have."
+        },
+        {
+          "id": "b",
+          "textEn": "I have a younger sister.",
+          "textMm": "I have a younger sister."
+        },
+        {
+          "id": "c",
+          "textEn": "Have I a younger sister.",
+          "textMm": "Have I a younger sister."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Keep the verb 'have' right after 'I'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'I' နောက်မှာ ကြိယာ 'have' ကို ချက်ချင်းထားရပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l5-s5",
+      "type": "short_answer",
+      "promptEn": "Write 2–3 short sentences about your family and your best friend.",
+      "promptMm": "သင့်မိသားစုနဲ့ အချစ်ဆုံးသူငယ်ချင်းအကြောင်း အင်္ဂလိပ်ဝါကျ ၂–၃ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 12,
+      "placeholderEn": "Example: I live with my family in Yangon. I have one older brother. My best friend is very kind...",
+      "requiredKeywords": [
+        "family",
+        "have",
+        "friend"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'have' or 'has' right after the subject",
+          "mm": "ကတ္တားနောက်မှာ have သို့မဟုတ် has ကို မှန်ကန်စွာ သုံးထားတယ်"
+        },
+        {
+          "en": "Mentioned at least one family member",
+          "mm": "မိသားစုဝင် အနည်းဆုံးတစ်ဦးအကြောင်း ထည့်ရေးထားတယ်"
+        },
+        {
+          "en": "Described a friend using an adjective (kind, funny, nice)",
+          "mm": "သူငယ်ချင်းကို ဝိသေသတစ်ခု (kind, funny) နဲ့ ဖော်ပြထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "I have a small, happy family in Mandalay. I have one older brother, and my parents are very kind. My best friend is Su Su, and she is really funny.",
+      "modelAnswerMm": "ကျွန်တော့်မှာ မန္တလေးမှာ ပျော်ရွှင်တဲ့ မိသားစုလေး ရှိပါတယ်။ အစ်ကိုတစ်ယောက်ရှိပြီး မိဘတွေက အရမ်းကြင်နာတတ်ပါတယ်။ ကျွန်တော့်အချစ်ဆုံးသူငယ်ချင်းက စုစုဖြစ်ပြီး သူက တကယ်ရယ်စရာကောင်းပါတယ်။",
+      "feedbackEn": "Great writing! Comparing your sentences with the model answer helps lock in natural phrasing.",
+      "feedbackMm": "ရေးသားမှု ကောင်းမွန်ပါတယ်။ နမူနာအဖြေလေးနဲ့ တိုက်ကြည့်ပြီး ပိုသဘာဝကျတဲ့ စကားစုလေးတွေ မှတ်ထားလိုက်ပါ။"
+    },
+    {
+      "id": "a1-u2-l5-s6",
+      "type": "recap",
+      "titleEn": "Writing Mastered!",
+      "titleMm": "ဝါကျရေးသားခြင်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "I have + [family member].",
+          "mm": "ကျွန်တော့်မှာ [မိသားစုဝင်] ရှိတယ်။"
+        },
+        {
+          "en": "My parents live in [city].",
+          "mm": "ကျွန်တော့်မိဘတွေက [မြို့] မှာ နေကြတယ်။"
+        },
+        {
+          "en": "My best friend is [adjective].",
+          "mm": "ကျွန်တော့်အချစ်ဆုံးသူငယ်ချင်းက [ဝိသေသ] ဖြစ်တယ်။"
+        }
+      ],
+      "closingNoteEn": "You're ready for the Unit 2 Boss Quiz! Score 80%+ to unlock Unit 3: Daily Routines & Time.",
+      "closingNoteMm": "အခန်း (၂) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပါပြီ! ၈၀% အထက်ရရင် အခန်း (၃) ပွင့်သွားပါမယ်။"
+    }
+  ]
+}

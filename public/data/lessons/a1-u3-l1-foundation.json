@@ -1,0 +1,247 @@
+{
+  "lessonId": "a1-u3-l1",
+  "unitId": "a1-u3",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Daily Routines & Time: Foundation & Core Vocab",
+  "titleMm": "နေ့စဉ်လုပ်ငန်းစဉ်နှင့် အချိန် — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u3-l2",
+  "slides": [
+    {
+      "id": "a1-u3-l1-s1",
+      "type": "intro",
+      "titleEn": "Talk About Your Day",
+      "titleMm": "သင့်တစ်နေ့တာအကြောင်း ပြောဆိုခြင်း",
+      "scenarioEn": "Learn everyday routine verbs and how to tell the time so you can share your daily schedule smoothly.",
+      "scenarioMm": "မနက်အိပ်ရာထချိန်ကနေ ညအိပ်ရာဝင်ချိန်အထိ နေ့စဉ်လုပ်ငန်းစဉ်တွေနဲ့ အချိန်ပြောနည်းကို ရိုးရှင်းစွာ လေ့လာပါမယ်။",
+      "goalEn": "Master 6 daily routine phrases plus Present Simple (-s) and 'at' for clock times.",
+      "goalMm": "နေ့စဉ်သုံး ကြိယာစကားစု ၆ ခု၊ Present Simple (-s) နဲ့ နာရီအချိန်ရှေ့က 'at' သုံးနည်းကို ကျွမ်းကျင်စွာ သုံးနိုင်မည်။",
+      "previewWords": [
+        {
+          "word": "wake up",
+          "mm": "အိပ်ရာထသည်",
+          "phonetic": "/weɪk ʌp/"
+        },
+        {
+          "word": "eat breakfast",
+          "mm": "မနက်စာစားသည်",
+          "phonetic": "/iːt ˈbrek.fəst/"
+        },
+        {
+          "word": "go to work",
+          "mm": "အလုပ်သွားသည်",
+          "phonetic": "/ɡəʊ tuː wɜːk/"
+        },
+        {
+          "word": "go to bed",
+          "mm": "အိပ်ရာဝင်သည်",
+          "phonetic": "/ɡəʊ tuː bed/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Daily Routine Action Cards",
+      "titleMm": "နေ့စဉ်လုပ်ငန်းစဉ် ဝေါဟာရကတ်များ",
+      "cards": [
+        {
+          "id": "v-wake-up",
+          "word": "wake up",
+          "partOfSpeech": "phrasal verb",
+          "phonetic": "/weɪk ʌp/",
+          "mm": "အိပ်ရာနိုးသည် / ထသည်",
+          "exampleEn": "I wake up at 6:30 every morning.",
+          "exampleMm": "ကျွန်တော် မနက်တိုင်း ၆ နာရီခွဲမှာ အိပ်ရာထတယ်။"
+        },
+        {
+          "id": "v-brush-teeth",
+          "word": "brush my teeth",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/brʌʃ maɪ tiːθ/",
+          "mm": "သွားတိုက်သည်",
+          "exampleEn": "I brush my teeth after breakfast.",
+          "exampleMm": "မနက်စာစားပြီးရင် သွားတိုက်တယ်။"
+        },
+        {
+          "id": "v-eat-breakfast",
+          "word": "eat breakfast",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/iːt ˈbrek.fəst/",
+          "mm": "မနက်စာစားသည်",
+          "exampleEn": "We eat breakfast at 7 o'clock.",
+          "exampleMm": "ကျွန်တော်တို့ ၇ နာရီမှာ မနက်စာစားကြတယ်။"
+        },
+        {
+          "id": "v-go-to-work",
+          "word": "go to work",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/ɡəʊ tuː wɜːk/",
+          "mm": "အလုပ်သွားသည်",
+          "exampleEn": "She goes to work by bus at 8:00.",
+          "exampleMm": "သူမက မနက် ၈ နာရီမှာ ဘတ်စ်ကားနဲ့ အလုပ်သွားတယ်။"
+        },
+        {
+          "id": "v-take-a-rest",
+          "word": "take a rest",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/teɪk ə rest/",
+          "mm": "ခဏနားသည်",
+          "exampleEn": "In the evening, I take a short rest.",
+          "exampleMm": "ညနေပိုင်းမှာ ကျွန်တော် ခဏနားလေ့ရှိတယ်။"
+        },
+        {
+          "id": "v-go-to-bed",
+          "word": "go to bed",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/ɡəʊ tuː bed/",
+          "mm": "အိပ်ရာဝင်သည်",
+          "exampleEn": "I usually go to bed at 10:30.",
+          "exampleMm": "ကျွန်တော် ပုံမှန်အားဖြင့် ည ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Present Simple & Time Prepositions",
+      "titleMm": "နေ့စဉ်အလေ့အကျင့် ကြိယာ (-s) နှင့် အချိန်ဝိဘတ်များ",
+      "ruleTitleEn": "Use 'at' for clock times + add '-s' for He / She",
+      "ruleTitleMm": "နာရီအချိန်ရှေ့မှာ 'at' သုံးပြီး He/She နဲ့ဆို ကြိယာနောက် '-s' ထည့်ပါ",
+      "explanationEn": "Use 'at' before exact clock times (at 6:30, at 8 o'clock) and 'in' for parts of the day (in the morning, in the evening). For he/she/it, add -s or -es to the verb (wakes, eats, goes).",
+      "explanationMm": "တိကျတဲ့ နာရီအချိန်ရှေ့မှာ 'at' (at 7:00) ကို သုံးပြီး မနက်/ညနေ အပိုင်းအခြားတွေအတွက် 'in' (in the morning) ကို သုံးရပါတယ်။ He/She အတွက် ကြိယာနောက်မှာ -s / -es (wakes, goes) ထည့်ဖို့ မမေ့ပါနဲ့။",
+      "formula": "I wake up at 6:30  |  She wakes up at 7:00",
+      "examples": [
+        {
+          "en": "I wake up at 6:30 in the morning.",
+          "mm": "ကျွန်တော် မနက် ၆ နာရီခွဲမှာ အိပ်ရာထတယ်။",
+          "highlight": "at 6:30"
+        },
+        {
+          "en": "He starts work at 9 o'clock.",
+          "mm": "သူက မနက် ၉ နာရီမှာ အလုပ်စတယ်။",
+          "highlight": "starts"
+        },
+        {
+          "en": "She goes to bed at 10:30.",
+          "mm": "သူမက ည ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တယ်။",
+          "highlight": "goes"
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l1-s4",
+      "type": "match_pairs",
+      "promptEn": "Match each English daily routine phrase with its Myanmar meaning.",
+      "promptMm": "နေ့စဉ်လုပ်ငန်းစဉ် အင်္ဂလိပ်စကားစုများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "wake up",
+          "rightText": "အိပ်ရာထသည်",
+          "audioText": "wake up"
+        },
+        {
+          "id": "p2",
+          "leftText": "eat breakfast",
+          "rightText": "မနက်စာစားသည်",
+          "audioText": "eat breakfast"
+        },
+        {
+          "id": "p3",
+          "leftText": "take a rest",
+          "rightText": "ခဏနားသည်",
+          "audioText": "take a rest"
+        },
+        {
+          "id": "p4",
+          "leftText": "go to bed",
+          "rightText": "အိပ်ရာဝင်သည်",
+          "audioText": "go to bed"
+        }
+      ],
+      "feedbackEn": "Great match! You now have the core verbs to describe your whole day.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ တစ်နေ့တာလုပ်ငန်းစဉ်ပြောဖို့ အဓိကကြိယာတွေကို မှတ်မိသွားပါပြီ။",
+      "srsSeed": {
+        "term": "wake up / go to bed",
+        "meaningMm": "အိပ်ရာထသည် / အိပ်ရာဝင်သည်",
+        "exampleEn": "I wake up at 6:30 and go to bed at 10:30."
+      }
+    },
+    {
+      "id": "a1-u3-l1-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Choose the right time preposition for a clock time.",
+      "promptMm": "နာရီအချိန်ရှေ့မှာ မှန်ကန်တဲ့စကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "I eat breakfast ",
+        " 7:15 every morning."
+      ],
+      "correctAnswers": [
+        "at"
+      ],
+      "wordBank": [
+        "at",
+        "in",
+        "on"
+      ],
+      "hintMm": "တိကျတဲ့ နာရီအချိန် (7:15) ရှေ့မှာ အမြဲတမ်း 'at' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! Always pair exact clock times with 'at' (at 7:15).",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ နာရီအချိန်တိတိကျကျရှေ့မှာ 'at' ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l1-s6",
+      "type": "mcq",
+      "promptEn": "Which sentence is grammatically correct for 'He'?",
+      "promptMm": "'He' နဲ့ တွဲသုံးတဲ့ မှန်ကန်သောဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "He wake up at 6 o'clock.",
+          "textMm": "He wake up at 6 o'clock."
+        },
+        {
+          "id": "b",
+          "textEn": "He wakes up at 6 o'clock.",
+          "textMm": "He wakes up at 6 o'clock."
+        },
+        {
+          "id": "c",
+          "textEn": "He waking up at 6 o'clock.",
+          "textMm": "He waking up at 6 o'clock."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Yes! With He/She/It in Present Simple, add '-s' to the verb: 'He wakes up'.",
+      "feedbackMm": "မှန်ပါတယ်။ He/She နဲ့ နေ့စဉ်လုပ်ငန်းစဉ်ပြောတဲ့အခါ ကြိယာနောက် '-s' ထည့်ပြီး 'He wakes up' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l1-s7",
+      "type": "recap",
+      "titleEn": "Routine Basics Unlocked!",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "I wake up at 6:30 in the morning.",
+          "mm": "ကျွန်တော် မနက် ၆ နာရီခွဲမှာ အိပ်ရာထတယ်။"
+        },
+        {
+          "en": "She goes to work at 8 o'clock.",
+          "mm": "သူမက မနက် ၈ နာရီမှာ အလုပ်သွားတယ်။"
+        },
+        {
+          "en": "In the evening, I take a rest.",
+          "mm": "ညနေပိုင်းမှာ ကျွန်တော် ခဏနားတယ်။"
+        },
+        {
+          "en": "I go to bed at 10:30.",
+          "mm": "ကျွန်တော် ည ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တယ်။"
+        }
+      ],
+      "closingNoteEn": "Next up: listen to three coworkers comparing their morning and evening routines!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လုပ်ဖော်ကိုင်ဖက်သုံးယောက်ရဲ့ တစ်နေ့တာအချိန်ဇယား စကားဝိုင်းကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

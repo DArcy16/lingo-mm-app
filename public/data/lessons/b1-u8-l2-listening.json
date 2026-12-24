@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u8-l2",
+  "unitId": "b1-u8",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Troubleshooting a Missing Invoice",
+  "titleMm": "ပျောက်နေသော ငွေတောင်းခံလွှာ ပြဿနာရှာဖွေခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u8-l3",
+  "slides": [
+    {
+      "id": "b1-u8-l2-s1",
+      "type": "intro",
+      "titleEn": "Following Clues in Real Time",
+      "titleMm": "ပြဿနာဖြေရှင်းစဉ် အထောက်အထားများကို နားထောင်ဖမ်းယူခြင်း",
+      "scenarioEn": "Thiri and Wai Yan notice a client's invoice email bounced right before the 3 p.m. cutoff. They call IT support specialist Htet Aung to track down the root cause.",
+      "scenarioMm": "သီရိနဲ့ ဝေယံတို့က ညနေ ၃ နာရီ နောက်ဆုံးအချိန်မတိုင်ခင် ဖောက်သည်ဆီပို့တဲ့ ငွေတောင်းခံလွှာအီးမေးလ် ပြန်ကန်လာတာကို တွေ့လိုက်လို့ IT ပညာရှင် ထက်အောင်ကို ဖုန်းဆက်ပြီး အကြောင်းရင်း ရှာနေကြပါတယ်။",
+      "goalEn": "Recognize reduced past modals ('must have', 'might have', 'can't have') at natural 1.0x speed.",
+      "goalMm": "ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် ပြောသော အတိတ်ခန့်မှန်းချက် Modals ('must have', 'might have', 'can't have') များကို နားလည်ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u8-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Why Did the Email Bounce?",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အီးမေးလ် ဘာကြောင့် ပြန်ကန်လာသလဲ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for what they rule out ('can't be') and what they conclude ('must have').",
+      "contextHintMm": "ဘယ်အချက်ကို မဖြစ်နိုင်ဘူးလို့ ပယ်ချပြီး ဘယ်အချက်ကို အကြောင်းရင်းအဖြစ် ကောက်ချက်ချလဲ နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Thiri",
+          "gender": "female",
+          "en": "Wai Yan, the invoice we sent to Apex Trading just bounced back. Could our mail server be down?",
+          "mm": "ဝေယံရေ၊ Apex Trading ဆီ ပို့လိုက်တဲ့ ငွေတောင်းခံလွှာ ပြန်ကန်လာပြီ။ ကျွန်မတို့ မေးလ်ဆာဗာ ပျက်နေတာများလား။"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "It can't be the mail server—my other three emails went through two minutes ago.",
+          "mm": "မေးလ်ဆာဗာတော့ မဖြစ်နိုင်ဘူး — ကျွန်တော့်ရဲ့ တခြားအီးမေးလ် သုံးစောင် လွန်ခဲ့တဲ့ နှစ်မိနစ်ကပဲ ရောက်သွားတယ်။"
+        },
+        {
+          "speaker": "Htet Aung",
+          "gender": "male",
+          "en": "Let me check the error log. Hmm, it says 'file size exceeded.' You might have attached the uncompressed scan.",
+          "mm": "error log ကို ကျွန်တော် စစ်ကြည့်လိုက်မယ်။ အင်း — 'file size exceeded' လို့ ပြနေတယ်။ ဖိုင်ဆိုဒ်မချုံ့ထားတဲ့ စကင်ဖိုင်ကို တွဲပို့မိတာ ဖြစ်နိုင်တယ်။"
+        },
+        {
+          "speaker": "Thiri",
+          "gender": "female",
+          "en": "Oh no! That file is 32 megabytes. I must have picked the wrong PDF from my downloads folder.",
+          "mm": "ဟာ — အဲဒီဖိုင်က ၃၂ မီဂါဘိုက်တောင် ရှိတာ။ Downloads ဖိုလ်ဒါထဲက ဖိုင်မှားရွေးမိတာ ဖြစ်ရမယ်။"
+        },
+        {
+          "speaker": "Htet Aung",
+          "gender": "male",
+          "en": "Easy fix. Compress it under five megabytes and resend it—they can't have closed billing yet because it's only 2:40.",
+          "mm": "ဖြေရှင်းရတာ လွယ်ပါတယ်။ ၅ မီဂါဘိုက်အောက် ချုံ့ပြီး ပြန်ပို့လိုက်ပါ — အခု ၂ နာရီ ၄၀ ပဲ ရှိသေးတော့ သူတို့ ငွေစာရင်း မပိတ်သေးတာ သေချာတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u8-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Every Deduction",
+      "titleMm": "စာသားနှင့်တွဲ၍ နားထောင်ခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice how 'have' shrinks to a quick /əv/ sound in 'might have', 'must have', and 'can't have'.",
+      "contextHintMm": "'might have', 'must have', 'can't have' တို့မှာ 'have' ကို /əv/ (အဗ်) လို့ တိုတိုလေး ထွက်သွားတာ သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Thiri",
+          "gender": "female",
+          "en": "Wai Yan, the invoice we sent to Apex Trading just bounced back. Could our mail server be down?",
+          "mm": "ဝေယံရေ၊ Apex Trading ဆီ ပို့လိုက်တဲ့ ငွေတောင်းခံလွှာ ပြန်ကန်လာပြီ။ ကျွန်မတို့ မေးလ်ဆာဗာ ပျက်နေတာများလား။"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "It can't be the mail server—my other three emails went through two minutes ago.",
+          "mm": "မေးလ်ဆာဗာတော့ မဖြစ်နိုင်ဘူး — ကျွန်တော့်ရဲ့ တခြားအီးမေးလ် သုံးစောင် လွန်ခဲ့တဲ့ နှစ်မိနစ်ကပဲ ရောက်သွားတယ်။"
+        },
+        {
+          "speaker": "Htet Aung",
+          "gender": "male",
+          "en": "Let me check the error log. Hmm, it says 'file size exceeded.' You might have attached the uncompressed scan.",
+          "mm": "error log ကို ကျွန်တော် စစ်ကြည့်လိုက်မယ်။ အင်း — 'file size exceeded' လို့ ပြနေတယ်။ ဖိုင်ဆိုဒ်မချုံ့ထားတဲ့ စကင်ဖိုင်ကို တွဲပို့မိတာ ဖြစ်နိုင်တယ်။"
+        },
+        {
+          "speaker": "Thiri",
+          "gender": "female",
+          "en": "Oh no! That file is 32 megabytes. I must have picked the wrong PDF from my downloads folder.",
+          "mm": "ဟာ — အဲဒီဖိုင်က ၃၂ မီဂါဘိုက်တောင် ရှိတာ။ Downloads ဖိုလ်ဒါထဲက ဖိုင်မှားရွေးမိတာ ဖြစ်ရမယ်။"
+        },
+        {
+          "speaker": "Htet Aung",
+          "gender": "male",
+          "en": "Easy fix. Compress it under five megabytes and resend it—they can't have closed billing yet because it's only 2:40.",
+          "mm": "ဖြေရှင်းရတာ လွယ်ပါတယ်။ ၅ မီဂါဘိုက်အောက် ချုံ့ပြီး ပြန်ပို့လိုက်ပါ — အခု ၂ နာရီ ၄၀ ပဲ ရှိသေးတော့ သူတို့ ငွေစာရင်း မပိတ်သေးတာ သေချာတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u8-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Reduced 'have' (/əv/)",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်မှတ်ချက် — တိုတောင်းသော 'have' (/əv/)",
+      "focusSound": "must have /ˈmʌstəv/ • might have /ˈmaɪtəv/",
+      "tipEn": "In fast natural English, 'have' inside past modals is almost never pronounced with a clear /h/. Speakers blend it into the modal as a soft /əv/: 'must have' sounds like 'must-əv' and 'might have' sounds like 'might-əv'.",
+      "tipMm": "ပုံမှန်မြန်မြန်ပြောတဲ့ အင်္ဂလိပ်စကားမှာ past modal ထဲက 'have' ကို /h/ သံအပြည့် မထွက်ပါဘူး။ ရှေ့က modal နဲ့ ပေါင်းပြီး /əv/ (အဗ်) လို့ ပျော့ပျော့လေး ဆက်ထွက်ပါတယ် — 'must have' ကို 'မတ်စ်တဗ်'၊ 'might have' ကို 'မိုက်တဗ်' လို့ ကြားရတတ်ပါတယ်။",
+      "examples": [
+        {
+          "text": "I must have picked the wrong PDF.",
+          "mmPhonetic": "အိုင် မတ်စ်တဗ် ပစ်ခ်တ် သ ရောင်း ပီဒီအက်ဖ်",
+          "noteMm": "'must have' ကို တစ်ဆက်တည်း မတ်စ်တဗ် လို့ ဖမ်းနားထောင်ပါ"
+        },
+        {
+          "text": "You might have attached the large scan.",
+          "mmPhonetic": "ယူ မိုက်တဗ် အတက်ချ်တ် သ လာ့ချ် စကင်",
+          "noteMm": "'might have' ကို မိုက်တဗ် လို့ တိုတိုလေး ဆက်ရွတ်ပါတယ်"
+        }
+      ]
+    },
+    {
+      "id": "b1-u8-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Ruling Out a Cause",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် — အကြောင်းရင်းပယ်ချခြင်း",
+      "promptEn": "Why is Wai Yan sure the mail server is NOT the problem?",
+      "promptMm": "မေးလ်ဆာဗာ ပြဿနာမဟုတ်ဘူးလို့ ဝေယံ ဘာကြောင့် သေချာနေသလဲ။",
+      "audioText": "It can't be the mail server—my other three emails went through two minutes ago.",
+      "options": [
+        { "id": "a", "textEn": "IT already restarted the server this morning." },
+        { "id": "b", "textEn": "Three of his other emails were delivered two minutes ago." },
+        { "id": "c", "textEn": "Apex Trading called to confirm they received it." },
+        { "id": "d", "textEn": "The office Wi-Fi is disconnected." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! His three emails going through proves the server 'can't be' down.",
+      "feedbackMm": "မှန်ပါတယ်။ သူ့အီးမေးလ် သုံးစောင် လွန်ခဲ့တဲ့ နှစ်မိနစ်ကပဲ ရောက်သွားတာမို့ မေးလ်ဆာဗာ ပျက်နေတာ မဖြစ်နိုင်ဘူးလို့ ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u8-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Billing Deadline",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ငွေစာရင်းပိတ်ချိန်",
+      "promptEn": "Listen to Htet Aung and decide if the statement is true or false.",
+      "promptMm": "ထက်အောင်ရဲ့ စကားကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Compress it under five megabytes and resend it—they can't have closed billing yet because it's only 2:40.",
+      "statementEn": "Htet Aung believes Apex Trading has already closed billing for the day.",
+      "statementMm": "Apex Trading က ဒီနေ့အတွက် ငွေစာရင်း ပိတ်သွားပြီလို့ ထက်အောင် ယူဆထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'they can't have closed billing yet' means he is sure billing is still open.",
+      "feedbackMm": "မှားပါတယ်။ 'they can't have closed billing yet' ဆိုတာ ငွေစာရင်း မပိတ်သေးတာ သေချာတယ်လို့ ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u8-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listen & Type the Past Modal",
+      "titleMm": "နားထောင်ပြီး အတိတ်ခန့်မှန်းချက် Modal ကို ရိုက်ထည့်ပါ",
+      "promptEn": "Listen closely to the reduced 'have' and type the two missing words.",
+      "promptMm": "တိုတိုလေး ထွက်သွားတဲ့ 'have' သံကို ဂရုစိုက်နားထောင်ပြီး စကားလုံးနှစ်လုံး ရိုက်ထည့်ပါ။",
+      "audioText": "I must have picked the wrong PDF from my downloads folder.",
+      "mode": "type",
+      "sentenceParts": [
+        "I ",
+        " picked the wrong PDF from my downloads folder."
+      ],
+      "correctAnswers": ["must have"],
+      "hintMm": "သေချာသလောက် ခန့်မှန်းတဲ့ အတိတ်ပုံစံ (စကားလုံး ၂ လုံး) ပါ။",
+      "feedbackEn": "Great ears! Even though 'must have' blends into /ˈmʌstəv/, you caught both words accurately.",
+      "feedbackMm": "နားအရမ်းပါးပါတယ်။ 'must have' ကို မတ်စ်တဗ် လို့ တစ်ဆက်တည်းထွက်ပေမဲ့ မှန်ကန်စွာ ဖမ်းမိပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်ခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Catch reduced 'have' (/əv/) in must have, might have, and can't have.",
+          "mm": "must have, might have, can't have တို့ထဲက တိုတောင်းတဲ့ /əv/ သံကို ဖမ်းနားထောင်ပါ။"
+        },
+        {
+          "en": "'can't be / can't have' rules out an impossible cause based on evidence.",
+          "mm": "'can't be / can't have' ဟာ အထောက်အထားအရ မဖြစ်နိုင်တဲ့အကြောင်းရင်းကို ပယ်ချရာမှာ သုံးပါတယ်။"
+        },
+        {
+          "en": "Pay attention to 'because' or dash clues right after a deduction—they explain the speaker's proof.",
+          "mm": "ခန့်မှန်းချက်နောက်က အထောက်အထားဝါကျကို နားထောင်ရင် ပြောသူ ဘာကြောင့် သေချာနေလဲ ရှင်းရှင်းလင်းလင်း သိနိုင်ပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Now let's practice speaking logical deductions out loud in Lesson 3!",
+      "closingNoteMm": "အခု သင်ခန်းစာ ၃ မှာ ခန့်မှန်းသုံးသပ်ချက်တွေကို အသံထွက်ပြောဆို လေ့ကျင့်ကြရအောင်။"
+    }
+  ]
+}

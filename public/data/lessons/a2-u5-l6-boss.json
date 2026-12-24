@@ -1,0 +1,273 @@
+{
+  "lessonId": "a2-u5-l6",
+  "unitId": "a2-u5",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Technology & Comparisons: Unit Boss Quiz",
+  "titleMm": "နည်းပညာနှင့် နှိုင်းယှဉ်ပြောဆိုခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u6-l1",
+  "slides": [
+    {
+      "id": "a2-u5-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Tech Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — နည်းပညာဝေါဟာရ",
+      "promptEn": "Your phone is full of photos and videos. What do you need more of?",
+      "promptMm": "ဖုန်းထဲမှာ ဓာတ်ပုံနဲ့ ဗီဒီယိုတွေ ပြည့်နေပြီဆိုရင် ဘာပိုများဖို့ လိုသလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Storage",
+          "textMm": "သိုလှောင်မှုပမာဏ (Storage)"
+        },
+        {
+          "id": "b",
+          "textEn": "Speakers",
+          "textMm": "စပီကာများ"
+        },
+        {
+          "id": "c",
+          "textEn": "Lightweight",
+          "textMm": "ပေါ့ပါးသော"
+        },
+        {
+          "id": "d",
+          "textEn": "Browsing",
+          "textMm": "အင်တာနက်ကြည့်ရှုခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'Storage' is the space for saving files, photos, and videos.",
+      "feedbackMm": "မှန်ပါတယ်! ဓာတ်ပုံနဲ့ ဗီဒီယိုတွေ သိမ်းဖို့နေရာကို 'storage' လို့ ခေါ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Comparative & Superlative",
+      "titleMm": "စိန်ခေါ်မှု ၂ — နှိုင်းယှဉ်ပုံစံနှင့် အသာလွန်ဆုံးပုံစံ",
+      "promptEn": "Complete the sentence with the right comparison forms.",
+      "promptMm": "မှန်ကန်တဲ့ နှိုင်းယှဉ်ပုံစံတွေနဲ့ ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Fiber Wi-Fi is ",
+        " reliable than mobile data, and it is ",
+        " choice for online classes."
+      ],
+      "correctAnswers": [
+        "more",
+        "the best"
+      ],
+      "wordBank": [
+        "more",
+        "most",
+        "the best",
+        "better"
+      ],
+      "hintMm": "ပိုစိတ်ချရ (more reliable) + အကောင်းဆုံးရွေးချယ်မှု (the best choice)",
+      "feedbackEn": "Spot on! 'more reliable than' + 'the best choice'.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'more reliable than' နဲ့ 'the best choice' ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 3: Listening — Laptop Comparison",
+      "titleMm": "စိန်ခေါ်မှု ၃ — နားထောင်မှု (လက်ပ်တော့ နှိုင်းယှဉ်ချက်)",
+      "promptEn": "Listen to the advisor. Why does he recommend the WorkPro 15 for video editing?",
+      "promptMm": "အကြံပေးပြောတာကို နားထောင်ပါ။ ဗီဒီယိုတည်းဖြတ်ဖို့ WorkPro 15 ကို ဘာကြောင့် ညွှန်းသလဲ။",
+      "audioText": "The WorkPro 15 is faster and has twice the storage, so it is much better for video editing.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It is cheaper and lighter",
+          "textMm": "ဈေးပိုသက်သာပြီး ပိုပေါ့လို့"
+        },
+        {
+          "id": "b",
+          "textEn": "It is faster and has twice the storage",
+          "textMm": "ပိုမြန်ပြီး storage နှစ်ဆပိုများလို့"
+        },
+        {
+          "id": "c",
+          "textEn": "It has a smaller screen",
+          "textMm": "မျက်နှာပြင်ပိုသေးလို့"
+        },
+        {
+          "id": "d",
+          "textEn": "It has the longest battery",
+          "textMm": "ဘက်ထရီအခံဆုံးဖြစ်လို့"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Great listening! 'faster and has twice the storage.'",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! ပိုမြန်ပြီး storage နှစ်ဆပိုများလို့ပါ။"
+    },
+    {
+      "id": "a2-u5-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Listening — Battery Life",
+      "titleMm": "စိန်ခေါ်မှု ၄ — နားထောင်မှု (ဘက်ထရီခံနိုင်အား)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "The LiteBook 13 is the lightest model at 1.1 kilograms, and its battery lasts up to fourteen hours.",
+      "statementEn": "The LiteBook 13 weighs 1.1 kg and can run for up to 14 hours on one charge.",
+      "statementMm": "LiteBook 13 က ၁.၁ ကီလိုဂရမ်လေးပြီး ဘက်ထရီ ၁၄ နာရီအထိ ခံပါတယ်။",
+      "excerptEn": "1.1 kilograms, and its battery lasts up to fourteen hours.",
+      "correctAnswer": true,
+      "feedbackEn": "True! Both the weight (1.1 kg) and battery life (up to 14 hours) match.",
+      "feedbackMm": "မှန်ပါတယ်! အလေးချိန် ၁.၁ ကီလိုဂရမ်နဲ့ ဘက်ထရီ ၁၄ နာရီအထိ ခံတာ နှစ်ခုလုံး ကိုက်ညီပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 5: Correct English Comparison Order",
+      "titleMm": "စိန်ခေါ်မှု ၅ — အင်္ဂလိပ်နှိုင်းယှဉ်ဝါကျ စီပါ",
+      "promptEn": "Put the words in order to compare two internet connections.",
+      "promptMm": "အင်တာနက်လိုင်းနှစ်ခုကို နှိုင်းယှဉ်တဲ့ဝါကျ မှန်အောင် စီပါ။",
+      "meaningMm": "ဒီကော်ဖီဆိုင်က Wi-Fi က ငါ့အိမ်က Wi-Fi ထက် ပိုမြန်တယ်။",
+      "scrambledWords": [
+        "Wi-Fi",
+        "my",
+        "This",
+        "faster",
+        "home",
+        "is",
+        "than",
+        "Wi-Fi."
+      ],
+      "correctOrder": [
+        "This",
+        "Wi-Fi",
+        "is",
+        "faster",
+        "than",
+        "my",
+        "home",
+        "Wi-Fi."
+      ],
+      "feedbackEn": "Clean SVO comparison: This Wi-Fi is faster than my home Wi-Fi.",
+      "feedbackMm": "အင်္ဂလိပ်နှိုင်းယှဉ်ဝါကျ စီစဉ်ပုံ အရမ်းမှန်ပါတယ်!"
+    },
+    {
+      "id": "a2-u5-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 6: Irregular & Long Superlatives",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသာလွန်ဆုံးပုံစံ တွဲပါ",
+      "promptEn": "Match each adjective to its correct superlative form.",
+      "promptMm": "နာမဝိသေသနတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အသာလွန်ဆုံးပုံစံနဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "good",
+          "rightText": "the best"
+        },
+        {
+          "id": "m2",
+          "leftText": "bad",
+          "rightText": "the worst"
+        },
+        {
+          "id": "m3",
+          "leftText": "heavy",
+          "rightText": "the heaviest"
+        },
+        {
+          "id": "m4",
+          "leftText": "expensive",
+          "rightText": "the most expensive"
+        }
+      ],
+      "feedbackEn": "4/4! You've mastered all superlative patterns.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! အသာလွန်ဆုံးပုံစံအားလုံးကို ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u5-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 7: Spot the Common Trap",
+      "titleMm": "စိန်ခေါ်မှု ၇ — အဖြစ်များတဲ့ သဒ္ဒါအမှားကို ရှောင်ပါ",
+      "promptEn": "Which sentence is 100% grammatically correct?",
+      "promptMm": "သဒ္ဒါ ၁၀၀% မှန်ကန်တဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "My new phone is more lighter than my old one.",
+          "textMm": "more + -er နှစ်ထပ်မှား"
+        },
+        {
+          "id": "b",
+          "textEn": "My new phone is lighter then my old one.",
+          "textMm": "then စာလုံးပေါင်းမှား"
+        },
+        {
+          "id": "c",
+          "textEn": "My new phone is lighter than my old one.",
+          "textMm": "ကျွန်တော့်ဖုန်းအသစ်က အဟောင်းထက် ပိုပေါ့တယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "My new phone is the lighter than my old one.",
+          "textMm": "the + lighter + than မှား"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! 'lighter than' — simple, clean, and error-free.",
+      "feedbackMm": "မှန်ပါတယ်! 'lighter than' က အမှားမရှိဘဲ အရှင်းလင်းဆုံးပါ။"
+    },
+    {
+      "id": "a2-u5-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 8: Tech Upgrade Plan",
+      "titleMm": "စိန်ခေါ်မှု ၈ — စက်အသစ်လဲမည့် အစီအစဉ်",
+      "promptEn": "Fill in the blanks with the right vocabulary and comparison word.",
+      "promptMm": "သင့်တော်တဲ့ ဝေါဟာရနဲ့ နှိုင်းယှဉ်စကားလုံးကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I want to ",
+        " my phone because its battery is ",
+        " than last year."
+      ],
+      "correctAnswers": [
+        "upgrade",
+        "worse"
+      ],
+      "wordBank": [
+        "upgrade",
+        "connection",
+        "worse",
+        "worst"
+      ],
+      "hintMm": "အသစ်လဲချင်တယ် (upgrade) + မနှစ်ကထက် ပိုဆိုးလာတယ် (worse than)",
+      "feedbackEn": "Great! 'upgrade my phone' + 'worse than last year'.",
+      "feedbackMm": "တော်လိုက်တာ! 'upgrade' (အသစ်လဲသည်) နဲ့ 'worse than' (ပိုဆိုးလာသည်) ပါ။"
+    },
+    {
+      "id": "a2-u5-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Challenge 9: Compare Two Devices",
+      "titleMm": "စိန်ခေါ်မှု ၉ — စက်ပစ္စည်းနှစ်ခု နှိုင်းယှဉ်ရေးသားပါ",
+      "promptEn": "Write 2 sentences comparing two devices or apps you use (e.g., phone vs laptop, or two chat apps). Include one comparative ('-er / more ... than') and one superlative ('the -est / the most ...').",
+      "promptMm": "ကိုယ်သုံးနေတဲ့ စက်ပစ္စည်း ဒါမှမဟုတ် အက်ပ် ၂ ခုကို နှိုင်းယှဉ်ပြီး စာကြောင်း ၂ ကြောင်း ရေးပါ။ နှိုင်းယှဉ်ပုံစံ ('-er / more ... than') ၁ ခုနဲ့ အသာလွန်ဆုံးပုံစံ ('the -est / the most ...') ၁ ခု ထည့်ရေးပါ။",
+      "minWords": 12,
+      "placeholderEn": "My laptop is faster than my phone, and...",
+      "requiredKeywords": [
+        "than",
+        "the"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Included one comparative with 'than'",
+          "mm": "'than' ပါတဲ့ နှိုင်းယှဉ်ပုံစံ ၁ ခု ထည့်ထားသလား"
+        },
+        {
+          "en": "Included one superlative starting with 'the'",
+          "mm": "'the' နဲ့စတဲ့ အသာလွန်ဆုံးပုံစံ ၁ ခု ထည့်ထားသလား"
+        }
+      ],
+      "modelAnswerEn": "My laptop is faster and more comfortable for typing than my phone. However, my phone is the most convenient device for listening to English lessons on the go.",
+      "modelAnswerMm": "ကျွန်တော့်လက်ပ်တော့က ဖုန်းထက် စာရိုက်ရတာ ပိုမြန်ပြီး ပိုသက်သောင့်သက်သာရှိပါတယ်။ ဒါပေမဲ့ သွားရင်းလာရင်း အင်္ဂလိပ်စာသင်ခန်းစာ နားထောင်ဖို့တော့ ဖုန်းက အဆင်အပြေဆုံးပစ္စည်းပါပဲ။",
+      "feedbackEn": "Unit 5 Boss Quiz complete! You can now compare gadgets, apps, and services smoothly in English.",
+      "feedbackMm": "အခန်း ၅ Boss Quiz ပြီးဆုံးပါပြီ! အခုဆို စက်ပစ္စည်းတွေ၊ အက်ပ်တွေနဲ့ ဝန်ဆောင်မှုတွေကို အင်္ဂလိပ်လို ချောချောမွေ့မွေ့ နှိုင်းယှဉ်ပြောဆိုနိုင်ပါပြီ။"
+    }
+  ]
+}

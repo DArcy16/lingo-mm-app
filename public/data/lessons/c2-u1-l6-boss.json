@@ -1,0 +1,256 @@
+{
+  "lessonId": "c2-u1-l6",
+  "unitId": "c2-u1",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Nuance, Tone & Rhetoric: Unit Boss Quiz",
+  "titleMm": "အနုစိတ်အဓိပ္ပာယ်၊ လေသံနှင့် စကားအလှ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u2-l1",
+  "slides": [
+    {
+      "id": "c2-u1-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Lexical Precision",
+      "titleMm": "စိန်ခေါ်မှု ၁ — ဝေါဟာရ တိကျမှု",
+      "promptEn": "Which word describes a sharp, incisive critique that cuts directly to the core flaw of an argument?",
+      "promptMm": "ငြင်းချက်တစ်ခု၏ အဓိကအားနည်းချက်ကို ထိထိမိမိ ပြတ်သားစွာ ထောက်ပြနိုင်သော ဝေဖန်ချက်ကို ဖော်ပြသည့် စကားလုံးမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "equivocal",
+          "textMm": "အဓိပ္ပာယ်နှစ်ခွထွက်သော"
+        },
+        {
+          "id": "b",
+          "textEn": "trenchant",
+          "textMm": "ထက်မြက်ပြတ်သားသော"
+        },
+        {
+          "id": "c",
+          "textEn": "euphemistic",
+          "textMm": "ယဉ်ကျေးအောင် လှည့်ပတ်ပြောသော"
+        },
+        {
+          "id": "d",
+          "textEn": "benign",
+          "textMm": "အန္တရာယ်ကင်းသော"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "'Trenchant' captures incisive, razor-sharp analytical clarity.",
+      "feedbackMm": "'Trenchant' သည် ထက်မြက်ပြတ်သားပြီး အနှစ်သာရကို ထိမိသော ဝေဖန်ချက်ကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u1-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Concessive Fronting",
+      "titleMm": "စိန်ခေါ်မှု ၂ — Concessive Fronting ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the missing words to form a grammatical C2 concessive fronted clause.",
+      "promptMm": "C2 concessive fronting ဝါကျမှန်ကန်စေရန် ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Persuasive ",
+        " the speaker's ",
+        " was, the audience detected an ",
+        " subtext."
+      ],
+      "correctAnswers": [
+        "though",
+        "cadence",
+        "equivocal"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...သော်ငြားလည်း / စကားစည်းချက် / မပြတ်မသားနှစ်ခွဖြစ်သော",
+      "feedbackEn": "Exact—'Persuasive though the speaker's cadence was, the audience detected an equivocal subtext.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — စည်းချက်၊ သဒ္ဒါနှင့် ဝေါဟာရ ၃ မျိုးလုံး ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u1-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Antithetical Syntax",
+      "titleMm": "စိန်ခေါ်မှု ၃ — Antithesis ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the clauses to create balanced antithetical parallelism.",
+      "promptMm": "ညီမျှသော antithesis ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "အမှားကို ယဉ်ကျေးစကားဖြင့် ဖုံးကွယ်ခြင်းသည် ယုံကြည်မှုကို တိုက်စားစေပြီး ပွင့်လင်းစွာ ဝန်ခံခြင်းကမူ တည်ကြည်လေးနက်မှုကို ပြန်လည်တည်ဆောက်ပေးသည်။",
+      "scrambledWords": [
+        "is to erode trust;",
+        "To disguise error",
+        "is to rebuild gravitas.",
+        "behind euphemism",
+        "to admit it candidly"
+      ],
+      "correctOrder": [
+        "To disguise error",
+        "behind euphemism",
+        "is to erode trust;",
+        "to admit it candidly",
+        "is to rebuild gravitas."
+      ],
+      "feedbackEn": "Masterful parallelism—the semicolon balances two symmetrical infinitive clauses.",
+      "feedbackMm": "အလွန်ကောင်းမွန်သော နှိုင်းယှဉ်တည်ဆောက်ပုံဖြစ်သည် — semicolon က ဝါကျနှစ်ပိုင်းကို ဟန်ချက်ညီစွာ ချိန်ညှိပေးသည်။"
+    },
+    {
+      "id": "c2-u1-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Litotes vs. Doublespeak",
+      "titleMm": "စိန်ခေါ်မှု ၄ — Litotes နှင့် Doublespeak ခွဲခြားခြင်း",
+      "promptEn": "Decide whether this rhetorical distinction is true or false.",
+      "promptMm": "အောက်ပါ စကားအလှဆိုင်ရာ ခွဲခြားချက် မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "statementEn": "Litotes and bureaucratic doublespeak serve the exact same purpose: both are designed to hide accountability from informed readers.",
+      "statementMm": "Litotes နှင့် ဗျူရိုကရက်တစ် doublespeak တို့သည် အတူတူပင်ဖြစ်ပြီး စာဖတ်သူများထံမှ တာဝန်ခံမှုကို ဖုံးကွယ်ရန် ရည်ရွယ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Litotes sharpens a serious point through cool restraint, whereas doublespeak obscures accountability.",
+      "feedbackMm": "မှားပါသည်။ Litotes သည် ထိန်းချုပ်ဟန်ဖြင့် အဓိပ္ပာယ်ကို ထက်မြက်စေပြီး doublespeak ကသာ တာဝန်ခံမှုကို ဖုံးကွယ်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u1-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: C2 Rhetoric Mapping",
+      "titleMm": "စိန်ခေါ်မှု ၅ — C2 စကားအလှ တွဲစပ်ခြင်း",
+      "promptEn": "Match each rhetorical term with its precise Myanmar explanation.",
+      "promptMm": "စကားအလှဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာရှင်းလင်းချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "subtext",
+          "rightMm": "စကားအောက်က ဖုံးကွယ်ထားသော အတွင်းသဘော"
+        },
+        {
+          "id": "m2",
+          "leftEn": "understatement",
+          "rightMm": "တမင်လျှော့ပြော၍ ထိရောက်မှုယူခြင်း"
+        },
+        {
+          "id": "m3",
+          "leftEn": "gravitas",
+          "rightMm": "တည်ကြည်လေးနက်မှုနှင့် ဩဇာတိက္ကမ"
+        },
+        {
+          "id": "m4",
+          "leftEn": "hedging",
+          "rightMm": "ပြတ်ပြတ်သားသားမဖြစ်အောင် ရှောင်လွှဲကာကွယ်ပြောဆိုခြင်း"
+        }
+      ],
+      "feedbackEn": "All four terms accurately mapped.",
+      "feedbackMm": "ဝေါဟာရ ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u1-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Audio Subtext Inference",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသံဖိုင်မှ အတွင်းသဘော ဖော်ထုတ်ခြင်း",
+      "promptEn": "Listen to the diplomat's remark and identify the intended subtext.",
+      "promptMm": "သံတမန်၏ ပြောကြားချက်ကို နားထောင်ပြီး ရည်ရွယ်ထားသော အတွင်းသဘောကို ရွေးချယ်ပါ။",
+      "audioText": "While we appreciate our counterparts' ambitious draft, several clauses are not altogether compatible with our statutory commitments.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The delegation is ready to sign the draft immediately without revisions.",
+          "textMm": "ကိုယ်စားလှယ်အဖွဲ့သည် ပြင်ဆင်ချက်မလိုဘဲ မူကြမ်းကို ချက်ချင်းလက်မှတ်ထိုးရန် အသင့်ဖြစ်နေသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Key provisions violate legal obligations and must be rewritten before agreement is possible.",
+          "textMm": "အဓိကအချက်များသည် ဥပဒေတာဝန်များနှင့် မကိုက်ညီသဖြင့် သဘောတူညီချက်မရမီ ပြန်လည်ရေးဆွဲရမည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The speaker has not yet read the draft thoroughly.",
+          "textMm": "ပြောသူသည် မူကြမ်းကို သေချာမဖတ်ရသေးပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "All statutory commitments have been waived for this summit.",
+          "textMm": "ဤထိပ်သီးအစည်းအဝေးအတွက် ဥပဒေတာဝန်အားလုံးကို ပယ်ဖျက်လိုက်ပြီဖြစ်သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "'Not altogether compatible with our statutory commitments' is classic diplomatic litotes signaling a firm legal red line.",
+      "feedbackMm": "'Not altogether compatible' ဟူသော litotes သည် ဥပဒေအရ လက်မခံနိုင်သော အနီရောင်မျဉ်းကို ယဉ်ကျေးစွာ အသိပေးလိုက်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u1-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Diplomatic Litotes Production",
+      "titleMm": "စိန်ခေါ်မှု ၇ — သံတမန် Litotes ရေးသားခြင်း",
+      "promptEn": "Complete the sentence using the exact litotes and vocabulary from this unit.",
+      "promptMm": "ဤအခန်းမှ litotes နှင့် ဝေါဟာရအတိအကျများဖြင့် ဝါကျကို ဖြည့်သွင်းပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "The governance lapse is ",
+        " ",
+        ", and hiding it behind a corporate ",
+        " is ",
+        " persuasive."
+      ],
+      "correctAnswers": [
+        "not",
+        "insignificant",
+        "euphemism",
+        "hardly"
+      ],
+      "hintMm": "အရိပ်အမြွက် — သေးငယ်ခြင်းမရှိသော (not insignificant) / ယဉ်ကျေးစကား / လုံးဝမဟုတ်သော (hardly)",
+      "feedbackEn": "Flawless C2 control of litotes and register.",
+      "feedbackMm": "Litotes နှင့် လေသံအဆင့်အတန်းကို အပြစ်အနာအဆာမရှိ ထိန်းချုပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u1-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Pronunciation & Prosody",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အသံထွက်နှင့် လေယူလေသိမ်း",
+      "promptEn": "Which pronunciation and prosodic pairing is accurate for C2 delivery?",
+      "promptMm": "C2 အဆင့် ပြောဆိုမှုအတွက် မှန်ကန်သော အသံထွက်နှင့် လေယူလေသိမ်းတွဲစပ်မှုမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "'euphemism' starts with /juː/ ('YOO-fuh-miz-um'), and 'equivocal' stresses the second syllable ('e-QUIV-o-cal').",
+          "textMm": "'euphemism' ကို /juː/ (ယူး) ဖြင့်စပြီး 'equivocal' တွင် ဒုတိယအသံ ('QUIV') ကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "'euphemism' starts with /uː/ ('OO-fuh-miz-um'), and 'equivocal' stresses the final syllable.",
+          "textMm": "'euphemism' ကို /uː/ (အူ) ဖြင့်စပြီး 'equivocal' တွင် နောက်ဆုံးအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "'trenchant' stresses the second syllable and drops the 't' sound.",
+          "textMm": "'trenchant' တွင် ဒုတိယအသံကို ဖိထွက်ပြီး 't' အသံကို ဖျောက်ထားသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Diplomatic litotes should always be shouted at maximum speed without pausing.",
+          "textMm": "သံတမန် litotes ကို ရပ်တန့်ခြင်းမရှိဘဲ အမြန်ဆုံး အော်ပြောရမည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—'/ˈjuːfəmɪzəm/' and '/ɪˈkwɪvəkl/' paired with measured pauses deliver crisp C2 authority.",
+      "feedbackMm": "မှန်ကန်ပါသည် — တိကျသော အသံထွက်နှင့် တည်ငြိမ်သော ရပ်တန့်ချိန်တို့က C2 အဆင့် ဩဇာကို ဖြစ်ပေါ်စေသည်။"
+    },
+    {
+      "id": "c2-u1-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Capstone Rhetorical Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ — အထွတ်အထိပ် စကားအလှ ပေါင်းစပ်ခြင်း",
+      "promptEn": "Order the segments to produce a final C2 synthesis combining fronting and antithesis.",
+      "promptMm": "Concessive fronting နှင့် antithesis ကို ပေါင်းစပ်ထားသော နောက်ဆုံး C2 ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ဤနည်းစနစ်များသည် သိမ်မွေ့သော်ငြားလည်း စစ်မှန်သော ဆွဲဆောင်နိုင်စွမ်းသည် အလွန်အကျွံချီးမွမ်းမှုအပေါ်သာမက တိကျသော ထိန်းချုပ်ပြောဆိုမှုအပေါ် မူတည်သည်။",
+      "scrambledWords": [
+        "these devices appear,",
+        "Subtle though",
+        "rests not merely on",
+        "lasting persuasion",
+        "eloquence, but on disciplined restraint."
+      ],
+      "correctOrder": [
+        "Subtle though",
+        "these devices appear,",
+        "lasting persuasion",
+        "rests not merely on",
+        "eloquence, but on disciplined restraint."
+      ],
+      "feedbackEn": "Outstanding—you have mastered CEFR C2 Unit 1 and unlocked C2 Unit 2: Cross-Cultural Synthesis!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါသည် — CEFR C2 Unit 1 ကို အောင်မြင်စွာ ပြီးမြောက်ပြီး C2 Unit 2 (Cross-Cultural Synthesis) ကို ဖွင့်လှစ်လိုက်ပါပြီ။"
+    }
+  ]
+}

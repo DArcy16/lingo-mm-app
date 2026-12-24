@@ -1,0 +1,205 @@
+{
+  "lessonId": "a1-u1-l6",
+  "unitId": "a1-u1",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Greetings & Introductions: Unit 1 Boss Quiz",
+  "titleMm": "နှုတ်ဆက်ခြင်းနှင့် မိတ်ဆက်ခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u2-l1",
+  "slides": [
+    {
+      "id": "a1-u1-l6-q1",
+      "type": "mcq",
+      "promptEn": "Choose the most polite morning greeting.",
+      "promptMm": "မနက်ခင်းအတွက် အယဉ်ကျေးဆုံး နှုတ်ဆက်စကားကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Good morning!",
+          "textMm": "မင်္ဂလာနံနက်ခင်းပါ"
+        },
+        {
+          "id": "b",
+          "textEn": "Good night!",
+          "textMm": "ကောင်းသောညပါ (အိပ်ခါနီး)"
+        },
+        {
+          "id": "c",
+          "textEn": "See you yesterday!",
+          "textMm": "မနေ့က တွေ့မယ်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "'Good morning!' is used to greet people before noon.",
+      "feedbackMm": "မွန်းတည့်မတိုင်ခင် နှုတ်ဆက်ရန် 'Good morning!' ကို သုံးပါသည်။"
+    },
+    {
+      "id": "a1-u1-l6-q2",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Pick the right 'to be' verb.",
+      "promptMm": "မှန်ကန်သော ကြိယာကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "She ",
+        " a teacher from Mandalay."
+      ],
+      "correctAnswers": [
+        "is"
+      ],
+      "wordBank": [
+        "am",
+        "is",
+        "are"
+      ],
+      "feedbackEn": "Use 'is' with He, She, or It.",
+      "feedbackMm": "He / She / It နဲ့တွဲတဲ့အခါ 'is' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "She is ...",
+        "meaningMm": "သူမက ... ဖြစ်ပါတယ်",
+        "exampleEn": "She is a teacher."
+      }
+    },
+    {
+      "id": "a1-u1-l6-q3",
+      "type": "word_order",
+      "promptEn": "Build the greeting sentence in natural English order.",
+      "promptMm": "သဘာဝကျသော အင်္ဂလိပ်ဝါကျအစီအစဉ်ဖြင့် စီပါ။",
+      "meaningMm": "တွေ့ရတာ ဝမ်းသာပါတယ်။",
+      "scrambledWords": [
+        "you!",
+        "meet",
+        "to",
+        "Nice"
+      ],
+      "correctOrder": [
+        "Nice",
+        "to",
+        "meet",
+        "you!"
+      ],
+      "feedbackEn": "'Nice to meet you!' is the go-to phrase when meeting someone for the first time.",
+      "feedbackMm": "ပထမဆုံးအကြိမ် တွေ့ဆုံတဲ့အခါ 'Nice to meet you!' လို့ ပြောပါတယ်။"
+    },
+    {
+      "id": "a1-u1-l6-q4",
+      "type": "match_pairs",
+      "promptEn": "Match every phrase to its Burmese meaning.",
+      "promptMm": "စကားစုတိုင်းကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "feedbackEn": "Spot on! You've mastered Unit 1's core phrases.",
+      "feedbackMm": "အတိအကျ မှန်ကန်ပါတယ်။ Unit 1 ရဲ့ အဓိကစကားစုတွေကို ပိုင်နိုင်သွားပါပြီ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "What is your name?",
+          "rightText": "မင်းနာမည် ဘယ်လိုခေါ်လဲ",
+          "audioText": "What is your name?"
+        },
+        {
+          "id": "b2",
+          "leftText": "Where are you from?",
+          "rightText": "ဘယ်ကလာတာလဲ",
+          "audioText": "Where are you from?"
+        },
+        {
+          "id": "b3",
+          "leftText": "I am a student",
+          "rightText": "ကျွန်တော် ကျောင်းသားပါ",
+          "audioText": "I am a student"
+        },
+        {
+          "id": "b4",
+          "leftText": "See you tomorrow",
+          "rightText": "မနက်ဖြန် တွေ့မယ်",
+          "audioText": "See you tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l6-q5",
+      "type": "true_false",
+      "promptEn": "Check this grammar rule: True or False?",
+      "promptMm": "အောက်ပါ သဒ္ဒါစည်းမျဉ်း မှန်/မှား စစ်ဆေးပါ။",
+      "statementEn": "In English, 'I am from Yangon' puts the verb BEFORE the city.",
+      "statementMm": "အင်္ဂလိပ်လို 'I am from Yangon' မှာ ကြိယာကို မြို့နာမည်ရဲ့ ရှေ့မှာ ထားပါတယ်။",
+      "excerptEn": "I (Subject) + am (Verb) + from Yangon (Place)",
+      "correctAnswer": true,
+      "feedbackEn": "True! English uses SVO order—verb right after the subject.",
+      "feedbackMm": "မှန်ပါတယ်။ အင်္ဂလိပ်စာမှာ SVO စနစ်အတိုင်း ကြိယာကို ကတ္တားနောက်မှာ ချက်ချင်းထားပါတယ်။"
+    },
+    {
+      "id": "a1-u1-l6-q6",
+      "type": "mcq",
+      "promptEn": "Listen to the audio and pick the city mentioned.",
+      "promptMm": "အသံကို နားထောင်ပြီး ပြောသွားတဲ့ မြို့အမည်ကို ရွေးပါ။",
+      "audioText": "Hello! My name is Ko Htet. I am from Taunggyi.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Taunggyi",
+          "textMm": "တောင်ကြီး"
+        },
+        {
+          "id": "b",
+          "textEn": "Bago",
+          "textMm": "ပဲခူး"
+        },
+        {
+          "id": "c",
+          "textEn": "Yangon",
+          "textMm": "ရန်ကုန်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great ear! He said 'I am from Taunggyi.'",
+      "feedbackMm": "နားထောင်မှု ကောင်းပါတယ်။ 'I am from Taunggyi' လို့ ပြောသွားတာပါ။"
+    },
+    {
+      "id": "a1-u1-l6-q7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the polite reply.",
+      "promptMm": "ယဉ်ကျေးသော အဖြေကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Nice to meet you, ",
+        "!"
+      ],
+      "correctAnswers": [
+        "too"
+      ],
+      "wordBank": [
+        "too",
+        "from",
+        "am"
+      ],
+      "feedbackEn": "Adding 'too' means 'likewise / me as well'.",
+      "feedbackMm": "'too' ထည့်လိုက်ရင် 'ကျွန်တော်လည်း ထပ်တူဝမ်းသာပါတယ်' လို့ အဓိပ္ပာယ်ရပါတယ်။"
+    },
+    {
+      "id": "a1-u1-l6-q8",
+      "type": "word_order",
+      "promptEn": "Final Boss Challenge: Build the full introduction.",
+      "promptMm": "နောက်ဆုံးစိန်ခေါ်မှု — မိတ်ဆက်ဝါကျအပြည့်အစုံကို စီပါ။",
+      "meaningMm": "ကျွန်တော်က ပဲခူးက ကျောင်းသားတစ်ယောက်ပါ။",
+      "scrambledWords": [
+        "Bago.",
+        "from",
+        "student",
+        "a",
+        "am",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "a",
+        "student",
+        "from",
+        "Bago."
+      ],
+      "feedbackEn": "Flawless! 'I am a student from Bago.' — Unit 1 mastered!",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'I am a student from Bago.' — Unit 1 ကို အောင်မြင်စွာ ကျော်ဖြတ်နိုင်ပါပြီ။"
+    }
+  ]
+}

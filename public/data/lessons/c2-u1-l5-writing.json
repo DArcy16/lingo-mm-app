@@ -1,0 +1,169 @@
+{
+  "lessonId": "c2-u1-l5",
+  "unitId": "c2-u1",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Nuance, Tone & Rhetoric: Sentence Writing",
+  "titleMm": "အနုစိတ်အဓိပ္ပာယ်၊ လေသံနှင့် စကားအလှ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u1-l6",
+  "slides": [
+    {
+      "id": "c2-u1-l5-s1",
+      "type": "intro",
+      "titleEn": "Crafting a C2 Editorial Commentary",
+      "titleMm": "C2 အဆင့် အယ်ဒီတာ့သုံးသပ်ချက် ရေးသားခြင်း",
+      "scenarioEn": "A major regional utility just issued a glossy press release calling its sudden 25% tariff hike a 'consumer-aligned sustainability adjustment.' Your job is to write a razor-sharp yet diplomatic editorial paragraph.",
+      "scenarioMm": "ဒေသတွင်း အကြီးစားလျှပ်စစ်ကုမ္ပဏီတစ်ခုက ရုတ်တရက် ၂၅ ရာခိုင်နှုန်း နှုန်းထားတိုးမြှင့်မှုကို 'စားသုံးသူနှင့်ကိုက်ညီသော ရေရှည်တည်တံ့ရေးချိန်ညှိမှု' ဟု ထုတ်ပြန်ခဲ့သည်။ သင်သည် ထက်မြက်သော်လည်း သံတမန်ဆန်သော အယ်ဒီတာ့သုံးသပ်ချက်တစ်ပိုဒ် ရေးသားရပါမည်။",
+      "goalEn": "Compose a cohesive 60+ word C2 commentary combining concessive fronting, litotes, and antithetical cadence.",
+      "goalMm": "Concessive fronting၊ litotes နှင့် antithesis စည်းချက်တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါသော C2 သုံးသပ်ချက်တစ်ပိုဒ် ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "c2-u1-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C2 Rhetorical Critique Blueprint",
+      "titleMm": "C2 အဆင့် စကားအလှ ဝေဖန်သုံးသပ်မှု ၃ ဆင့်ပုံစံ",
+      "patternTitleEn": "Concede (Fronted Clause) → Critique (Litotes) → Seal (Antithetical Cadence)",
+      "patternTitleMm": "အသိအမှတ်ပြု (Fronted Clause) → ထိန်းချုပ်ဝေဖန် (Litotes) → နှိုင်းယှဉ်ပိတ်သိမ်း (Antithesis)",
+      "burmeseOrderBlocks": [
+        "၁။ ထုတ်ပြန်ချက်က ချောမွေ့သော်ငြားလည်း (Concessive fronting)",
+        "၂။ ယဉ်ကျေးစကားနောက်က အတွင်းသဘောက စိတ်ချဖွယ်လုံးဝမရှိပါ (Litotes)",
+        "၃။ ယုံကြည်မှုသည် မပြတ်မသားစကားထက် ပြတ်သားပွင့်လင်းမှုအပေါ် မူတည်သည် (Antithesis)"
+      ],
+      "englishOrderBlocks": [
+        "1. [Adj] though [subject + verb], ...",
+        "2. ... its [euphemism/subtext] is [not insignificant / hardly reassuring].",
+        "3. [Trust/Credibility] rests not merely on [X], but on [Y]."
+      ],
+      "noteMm": "မြန်မာဘာသာတွင် ဝေဖန်ချက်ကို တိုက်ရိုက်စတင်တတ်သော်လည်း အဆင့်မြင့် အင်္ဂလိပ်အယ်ဒီတာ့အာဘော်တွင် ဦးစွာအားသာချက်ကို concessive fronting ဖြင့် ချိန်ညှိပြီးမှ litotes နှင့် antithesis ဖြင့် ပိတ်သိမ်းခြင်းက စာဖတ်သူကို ပိုမိုဆွဲဆောင်နိုင်သည်။"
+    },
+    {
+      "id": "c2-u1-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Opening with Concessive Fronting",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — Concessive Fronting ဖြင့် စတင်ခြင်း",
+      "promptEn": "Assemble Move 1 to acknowledge the utility's polished presentation before pivoting.",
+      "promptMm": "ကုမ္ပဏီ၏ ချောမွေ့သော တင်ပြပုံကို ဦးစွာအသိအမှတ်ပြုပြီး ဝေဖန်ချက်သို့ ကူးပြောင်းသည့် ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "ကုမ္ပဏီ၏ သတင်းထုတ်ပြန်ချက်သည် ကျွမ်းကျင်စွာ ရေးသားထားသော်ငြားလည်း ၎င်း၏ အဓိကယဉ်ကျေးစကားက နှုန်းထားတိုးမြှင့်မှု၏ အတွင်းသဘောကို မဖုံးကွယ်နိုင်ပါ။",
+      "scrambledWords": [
+        "the utility's press release was,",
+        "Deftly drafted",
+        "its centerpiece euphemism",
+        "though",
+        "cannot obscure the tariff hike's subtext."
+      ],
+      "correctOrder": [
+        "Deftly drafted",
+        "though",
+        "the utility's press release was,",
+        "its centerpiece euphemism",
+        "cannot obscure the tariff hike's subtext."
+      ],
+      "feedbackEn": "Clean C2 opening—'Deftly drafted though...' concedes craft while immediately exposing the euphemism.",
+      "feedbackMm": "အဆင့်မြင့်သော စတင်ပုံဖြစ်သည် — 'Deftly drafted though...' က အရေးအသားကောင်းမွန်မှုကို အသိအမှတ်ပြုရင်း ယဉ်ကျေးစကားကို ချက်ချင်းဖော်ထုတ်လိုက်သည်။"
+    },
+    {
+      "id": "c2-u1-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Sharpening with Litotes",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — Litotes ဖြင့် ထက်မြက်စေခြင်း",
+      "promptEn": "Select the exact words to build a cool, authoritative understatement.",
+      "promptMm": "တည်ငြိမ်ဩဇာရှိသော လျှော့ပြောဝါကျဖြစ်အောင် စကားလုံးများ ရွေးချယ်ဖြည့်သွင်းပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "For households already facing rising food costs, a twenty-five-percent surcharge is ",
+        " ",
+        ", and calling it an 'alignment' is ",
+        " reassuring."
+      ],
+      "correctAnswers": [
+        "not",
+        "insignificant",
+        "hardly"
+      ],
+      "wordBank": [
+        "not",
+        "insignificant",
+        "hardly",
+        "totally",
+        "slightly"
+      ],
+      "hintMm": "အရိပ်အမြွက် — သေးငယ်ခြင်းမရှိသော (not insignificant) / စိတ်ချဖွယ်လုံးဝမရှိသော (hardly)",
+      "feedbackEn": "Paired litotes ('not insignificant' + 'hardly reassuring') delivers devastating critique in a calm editorial register.",
+      "feedbackMm": "Litotes နှစ်ခုတွဲဖက်အသုံးပြုခြင်းက တည်ငြိမ်သော အယ်ဒီတာ့လေသံဖြင့် ထိမိပြတ်သားသော ဝေဖန်မှုကို ဖန်တီးပေးသည်။"
+    },
+    {
+      "id": "c2-u1-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Closing with Antithetical Cadence",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — Antithesis စည်းချက်ဖြင့် ပိတ်သိမ်းခြင်း",
+      "promptEn": "Type the missing words to complete the parallel closing sentence.",
+      "promptMm": "နှိုင်းယှဉ်ပိတ်သိမ်းဝါကျ ပြည့်စုံစေရန် လိုအပ်သောစကားလုံးများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Public trust is sustained ",
+        " ",
+        " by equivocal phrasing, ",
+        " by trenchant candor."
+      ],
+      "correctAnswers": [
+        "not",
+        "merely",
+        "but"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...အားဖြင့်သာမက ...အားဖြင့်ပါ (not merely ... but)",
+      "feedbackEn": "Crisp symmetry—'not merely by equivocal phrasing, but by trenchant candor' gives the commentary lasting cadence.",
+      "feedbackMm": "စည်းချက်ညီမျှပြီး မှတ်မိလွယ်သော ပိတ်သိမ်းဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u1-l5-s6",
+      "type": "short_answer",
+      "titleEn": "C2 Free-Write: Editorial Commentary (60+ Words)",
+      "titleMm": "C2 ကိုယ်တိုင်ရေးသားခြင်း — အယ်ဒီတာ့သုံးသပ်ချက် (စကားလုံး ၆၀ နှင့်အထက်)",
+      "promptEn": "Write a 60+ word editorial paragraph critiquing an institution's use of corporate euphemisms to mask an unpopular policy change. Include (1) concessive fronting ('Adj + though...'), (2) litotes ('not insignificant' or 'hardly'), and (3) an antithetical closing ('not merely... but...' or parallel infinitives).",
+      "promptMm": "လူကြိုက်မများသော မူဝါဒအပြောင်းအလဲတစ်ခုကို ကော်ပိုရိတ်ယဉ်ကျေးစကားများဖြင့် ဖုံးကွယ်ထုတ်ပြန်သည့် အဖွဲ့အစည်းတစ်ခုကို ဝေဖန်သော စကားလုံး ၆၀ နှင့်အထက် အယ်ဒီတာ့သုံးသပ်ချက်တစ်ပိုဒ် ရေးသားပါ။ (၁) Concessive fronting၊ (၂) Litotes နှင့် (၃) Antithesis ပိတ်သိမ်းချက်တို့ ပါဝင်ရမည်။",
+      "minWords": 60,
+      "placeholderEn": "Polished though the company's announcement was, its reliance on corporate euphemisms...",
+      "requiredKeywords": [
+        "though",
+        "not",
+        "euphemism",
+        "subtext",
+        "but"
+      ],
+      "selfCheckItems": [
+        "Opened with concessive fronting (e.g., 'Polished though the statement was, ...')",
+        "Used litotes or disciplined understatement ('not insignificant', 'hardly reassuring')",
+        "Distinguished evasive euphemism/doublespeak from genuine candor",
+        "Closed with balanced antithetical cadence ('not merely ... but ...' or parallel clauses)",
+        "Reached at least 60 words in a cohesive, formal C2 register"
+      ],
+      "modelAnswerEn": "Polished though the utility's announcement was, its centerpiece euphemism—calling a twenty-five-percent tariff hike a 'sustainability alignment'—cannot disguise an unmistakable subtext. For households already navigating tight budgets, the financial burden is not insignificant, and framing it in equivocal prose is hardly reassuring. To conceal painful trade-offs behind doublespeak is to invite cynicism; to explain them with trenchant candor is to earn durable respect. Ultimately, institutional gravitas rests not merely on soothing cadence, but on accountable clarity.",
+      "modelAnswerMm": "လျှပ်စစ်ကုမ္ပဏီ၏ ထုတ်ပြန်ချက်သည် ချောမွေ့သေသပ်သော်ငြားလည်း ၂၅ ရာခိုင်နှုန်း နှုန်းထားတိုးမြှင့်မှုကို 'ရေရှည်တည်တံ့ရေး ချိန်ညှိမှု' ဟု အဓိကယဉ်ကျေးစကားဖြင့် သုံးနှုန်းခြင်းက ထင်ရှားသော အတွင်းသဘောကို ဖုံးကွယ်နိုင်မည်မဟုတ်ပါ။ ကျပ်တည်းသော ဘတ်ဂျက်ဖြင့် ရုန်းကန်နေရသည့် အိမ်ထောင်စုများအတွက် ငွေကြေးဝန်ထုပ်ဝန်ပိုးသည် သေးငယ်သောကိစ္စမဟုတ်သကဲ့သို့ မပြတ်မသား စကားလုံးများဖြင့် ဖော်ပြခြင်းကလည်း စိတ်ချဖွယ်လုံးဝမရှိပါ။ နာကျင်ဖွယ် အပေးအယူများကို လှည့်ပတ်စကားများနောက်တွင် ဖုံးကွယ်ခြင်းသည် မယုံကြည်မှုကို ဖိတ်ခေါ်ခြင်းဖြစ်ပြီး ထက်မြက်ပွင့်လင်းစွာ ရှင်းပြခြင်းကသာ ရေရှည်တည်တံ့သော လေးစားမှုကို ရရှိစေသည်။ အဆုံးတွင် အဖွဲ့အစည်း၏ တည်ကြည်လေးနက်မှုသည် နားဝင်ချိုသော စည်းချက်အပေါ်သာမက တာဝန်ခံမှုရှိသော ရှင်းလင်းပြတ်သားမှုအပေါ် မူတည်နေပါသည်။",
+      "feedbackEn": "Strong C2 editorial craft: concessive fronting, paired litotes, and dual antithesis work together to project quiet authority.",
+      "feedbackMm": "အဆင့်မြင့် C2 အယ်ဒီတာ့အရေးအသားဖြစ်သည် — Concessive fronting၊ litotes နှင့် antithesis တို့ကို ဟန်ချက်ညီစွာ ပေါင်းစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u1-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Adj + though + S + V, ...",
+          "mm": "အားသာချက်ကို အသိအမှတ်ပြု၍ စတင်ခြင်း"
+        },
+        {
+          "en": "Move 2: not insignificant / hardly reassuring",
+          "mm": "တည်ငြိမ်သော litotes ဖြင့် ဝေဖန်ခြင်း"
+        },
+        {
+          "en": "Move 3: not merely X, but Y",
+          "mm": "စည်းချက်ညီ antithesis ဖြင့် ပိတ်သိမ်းခြင်း"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C2 Unit 1 Boss Quiz (80% pass threshold) to unlock Unit 2: Cross-Cultural Synthesis.",
+      "closingNoteMm": "Unit 2 (Cross-Cultural Synthesis) ကို ဖွင့်လှစ်ရန် C2 Unit 1 အခန်းဆုံး စစ်ဆေးမှု (အောင်မှတ် ၈၀%) အတွက် အသင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

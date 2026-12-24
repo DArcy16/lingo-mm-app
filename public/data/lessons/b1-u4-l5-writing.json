@@ -1,0 +1,144 @@
+{
+  "lessonId": "b1-u4-l5",
+  "unitId": "b1-u4",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Imaginary Scenarios & Tough Choices: Sentence Writing",
+  "titleMm": "စိတ်ကူးယဉ်အခြေအနေများနှင့် ခက်ခဲသောရွေးချယ်မှုများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u4-l6",
+  "slides": [
+    {
+      "id": "b1-u4-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Clear Hypothetical Advice",
+      "titleMm": "ရှင်းလင်းသော စိတ်ကူးယဉ်အကြံပေးဝါကျများ ရေးသားခြင်း",
+      "scenarioEn": "The #1 B1 conditional mistake is putting 'would' in BOTH halves of the sentence ('If I would have..., I would...'). Let's master the clean split: Past Simple in the 'If' clause, 'would/could/might' in the result clause.",
+      "scenarioMm": "B1 conditional ရေးရာမှာ အဖြစ်အများဆုံးအမှားက ဝါကျနှစ်ခြမ်းလုံးမှာ 'would' ထည့်မိတာပါ။ 'If' ဝါကျမှာ Past Simple၊ ရလဒ်ဝါကျမှာ 'would/could/might' ခွဲရေးနည်းကို လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Build error-free Second Conditional sentences and write a 4-sentence advice message.",
+      "goalMm": "အမှားကင်းသော Second Conditional ဝါကျများ တည်ဆောက်ပြီး စာကြောင်း (၄) ကြောင်းပါ အကြံပေးစာ ရေးသားမည်။"
+    },
+    {
+      "id": "b1-u4-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Keeping 'would' Out of the 'If' Clause",
+      "titleMm": "'If' ဝါကျထဲတွင် 'would' မထည့်ဘဲ မှန်ကန်စွာရေးနည်း",
+      "patternTitleEn": "If + S + Past Simple (V2), S + would / could / might + V1",
+      "patternTitleMm": "If + ကတ္တား + V2, ကတ္တား + would / could / might + V1",
+      "burmeseOrderBlocks": [
+        { "label": "Condition", "textMm": "သူတို့သာ", "role": "subject" },
+        { "label": "Action", "textMm": "အိမ်စရိတ်ထည့်ပေး", "role": "object" },
+        { "label": "If-Marker", "textMm": "မယ်ဆိုရင်", "role": "other" },
+        { "label": "Result", "textMm": "ငါ အလုပ်ကိုလက်ခံမယ်", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "If + Subject", "textEn": "If they", "role": "subject" },
+        { "label": "Past Simple (NO would!)", "textEn": "included housing,", "role": "object" },
+        { "label": "Result Subject + would", "textEn": "I would", "role": "other" },
+        { "label": "Base Verb (V1)", "textEn": "accept the job.", "role": "verb" }
+      ],
+      "noteMm": "သတိပြုရန် — 'If they would include housing' လို့ လုံးဝမရေးပါနဲ့။ 'If they included housing, I would accept the job.' လို့ပဲ ရေးရပါမယ်။"
+    },
+    {
+      "id": "b1-u4-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Giving Practical Advice",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁) — လက်တွေ့ကျသော အကြံဉာဏ်ပေးခြင်း",
+      "promptEn": "Arrange the words to give advice about checking savings first.",
+      "promptMm": "စုငွေကို အရင်စစ်ကြည့်ဖို့ အကြံပေးတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "ငါသာ မင်းနေရာမှာဆိုရင် အလုပ်မထွက်ခင် ငါ့စုငွေကို အရင်စစ်ကြည့်မယ်။",
+      "scrambledWords": ["before", "were", "my", "I'd", "If", "savings", "you,", "I", "check", "quitting."],
+      "correctOrder": ["If", "I", "were", "you,", "I'd", "check", "my", "savings", "before", "quitting."],
+      "feedbackEn": "Spot on! 'If I were you, I'd + V1' is crisp and natural.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'If I were you, I'd check my savings before quitting.' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Possibility vs. Ability",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂) — ဖြစ်နိုင်ခြေနှင့် စွမ်းဆောင်နိုင်မှု",
+      "promptEn": "Choose the right words to complete this Second Conditional sentence.",
+      "promptMm": "Second Conditional ဝါကျဖြစ်အောင် မှန်ကန်တဲ့ စကားလုံးတွေ ရွေးပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "If I ",
+        " fluent in Japanese, I ",
+        " apply for the Tokyo internship."
+      ],
+      "correctAnswers": ["were", "could"],
+      "wordBank": ["were", "would be", "could", "will"],
+      "hintMm": "'If' ဝါကျမှာ 'were' ('would be' မဟုတ်) နဲ့ 'လျှောက်နိုင်မယ်' (could) ကို ရွေးပါ။",
+      "feedbackEn": "Great! 'If I were fluent..., I could apply...' avoids the double-'would' trap.",
+      "feedbackMm": "မှန်ပါတယ်။ 'If I were..., I could...' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Verb Forms",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃) — ကိုယ်တိုင်ရိုက်ထည့်ပါ",
+      "promptEn": "Type the correct verb forms for 'know' (Past Simple) and 'regret' (after 'might').",
+      "promptMm": "'know' ၏ Past Simple ပုံစံနှင့် 'might' နောက်မှ 'regret' ၏ ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "If he ",
+        " the long-term benefits, he might not ",
+        " taking the risk."
+      ],
+      "correctAnswers": ["knew", "regret"],
+      "hintMm": "'know' ရဲ့ V2 က 'knew' ဖြစ်ပြီး 'might not' နောက်မှာ V1 (regret) လိုက်ရပါတယ်။",
+      "feedbackEn": "Excellent! 'If he knew..., he might not regret...' is clean B1 grammar.",
+      "feedbackMm": "တော်လိုက်တာ။ 'knew' နဲ့ 'regret' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u4-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Advice for a Friend's Dilemma",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — သူငယ်ချင်း၏ အကျပ်အတည်းအတွက် အကြံပေးစာ",
+      "promptEn": "Your friend is choosing between staying in a safe local job or moving abroad for a 1-year scholarship. Write a 4-sentence advice message. Include: (1) 'If I were you, I would...', (2) one Second Conditional ('If you + V2, you would/could/might...'), (3) one practical check (e.g., savings or long-term goals), and (4) an encouraging closing.",
+      "promptMm": "စိတ်ချရတဲ့ဒီကအလုပ်မှာ ဆက်နေမလား၊ နိုင်ငံခြားတစ်နှစ်ပညာသင်ဆု သွားမလား ဝေခွဲရခက်နေတဲ့ သူငယ်ချင်းဆီ စာကြောင်း (၄) ကြောင်းပါ အကြံပေးစာရေးပါ။ (၁) 'If I were you, I would...'၊ (၂) Second Conditional ဝါကျတစ်ကြောင်း၊ (၃) လက်တွေ့စစ်ဆေးသင့်တဲ့အချက်တစ်ခု၊ (၄) အားပေးတဲ့အဆုံးသတ် ထည့်ရေးပါ။",
+      "minWords": 30,
+      "placeholderEn": "Hi! If I were you, I would... If you took the scholarship, you could...",
+      "requiredKeywords": ["If I were you", "would"],
+      "selfCheckItems": [
+        {
+          "en": "I used 'If I were you, I would...' (or 'I'd...') correctly.",
+          "mm": "'If I were you, I would...' ကို မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "I did NOT put 'would' inside any 'If' clause.",
+          "mm": "'If' ဝါကျထဲတွင် 'would' မထည့်ဘဲ Past Simple သာ သုံးထားသည်။"
+        },
+        {
+          "en": "I included a practical consideration and a warm closing.",
+          "mm": "လက်တွေ့စဉ်းစားသင့်သည့်အချက်နှင့် နွေးထွေးသော အားပေးစကား ထည့်ထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Hi! I know this is a tough dilemma, so take a deep breath before deciding. If I were you, I would accept the one-year scholarship abroad. If you took this chance, you could gain international experience and build a strong network for your long-term career. Just check that your savings cover your first few months, and remember I'll support whatever you choose!",
+      "modelAnswerMm": "ဟိုင်း၊ ဒါက တကယ်ဝေခွဲရခက်တဲ့ အခြေအနေမှန်းသိလို့ မဆုံးဖြတ်ခင် အသက်ပြင်းပြင်းရှူပြီး အေးဆေးစဉ်းစားပါဦး။ ငါသာ မင်းနေရာမှာဆိုရင် နိုင်ငံခြားတစ်နှစ်ပညာသင်ဆုကို လက်ခံလိုက်မယ်။ ဒီအခွင့်အရေးကို ယူလိုက်ရင် နိုင်ငံတကာအတွေ့အကြုံရပြီး ရေရှည်အလုပ်အကိုင်အတွက် ကွန်ရက်ကောင်းတစ်ခု တည်ဆောက်နိုင်မှာပါ။ ပထမလအနည်းငယ်အတွက် စုငွေလုံလောက်မလောက်ပဲ စစ်ကြည့်လိုက်ပါ၊ ဘယ်ဟာပဲရွေးရွေး ငါအမြဲအားပေးနေမယ်နော်။",
+      "feedbackEn": "Thoughtful B1 advice! Double-check that every 'If' clause uses Past Simple.",
+      "feedbackMm": "B1 အကြံပေးစာ အရမ်းကောင်းပါတယ်။ 'If' ဝါကျတိုင်းမှာ Past Simple သုံးထားမထား ပြန်စစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u4-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "If + S + V2, S + would / could / might + V1",
+          "mm": "'If' ဝါကျထဲတွင် 'would' လုံးဝမထည့်ရ"
+        },
+        {
+          "en": "If I were you, I'd + V1...",
+          "mm": "စာနာနားလည်စွာ အကြံဉာဏ်ပေးခြင်း"
+        },
+        {
+          "en": "I wouldn't ... unless + S + V2",
+          "mm": "...မဟုတ်ဘူးဆိုရင် ...မလုပ်ဘူး"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 4 Boss Quiz? Score 80%+ to master Second Conditionals!",
+      "closingNoteMm": "B1 Unit 4 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက်ရအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "lessonId": "a2-u8-l4",
+  "unitId": "a2-u8",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Rules, Signs & Conditions: Reading Comprehension",
+  "titleMm": "စည်းကမ်းများ၊ ဆိုင်းဘုတ်များနှင့် အခြေအနေပြဝါကျများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u8-l5",
+  "slides": [
+    {
+      "id": "a2-u8-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Public Signs & House Rules",
+      "titleMm": "အများသုံးဆိုင်းဘုတ်နှင့် စည်းကမ်းချက်များ ဖတ်ရှုခြင်း",
+      "scenarioEn": "Before settling into your desk at Mandalay Co-Working Hub, you scan the wall notice listing access hours, quiet-zone rules, and visitor policies.",
+      "scenarioMm": "Mandalay Co-Working Hub မှာ စတင်အလုပ်မလုပ်ခင် နံရံမှာကပ်ထားတဲ့ ဖွင့်ချိန်၊ တိတ်ဆိတ်ဇုန်စည်းကမ်းနဲ့ ဧည့်သည်မူဝါဒ ဆိုင်းဘုတ်ကို ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Read a real-world rules notice, tap 6 highlighted terms, and verify what is required, banned, or optional.",
+      "goalMm": "စည်းကမ်းသတိပေးစာကို ဖတ်ပြီး မျဉ်းသားထားတဲ့ ဝေါဟာရ ၆ လုံးကို နှိပ်ကြည့်ကာ လုပ်ရမယ့်အချက်၊ တားမြစ်ချက်နဲ့ ရွေးချယ်ခွင့်တွေကို စစ်ဆေးပါမယ်။"
+    },
+    {
+      "id": "a2-u8-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Mandalay Co-Working Hub — House Rules",
+      "titleMm": "Mandalay Co-Working Hub — အသုံးပြုသူ စည်းကမ်းချက်များ",
+      "format": "sign",
+      "senderOrAuthor": "Hub Management Team",
+      "paragraphs": [
+        {
+          "en": "1. Access & Guests: Opening hours are 8:00 AM to 9:00 PM daily. Members must scan their keycards at the main entrance. If you invite a guest for a short meeting, they must register at the front desk and wear a visitor badge.",
+          "mm": "၁။ ဝင်ထွက်ခွင့်နှင့် ဧည့်သည် — နေ့စဉ် မနက် ၈:၀၀ မှ ည ၉:၀၀ အထိ ဖွင့်ပါသည်။ အသင်းဝင်များသည် ပင်မဝင်ပေါက်တွင် ကတ်စကန်ဖတ်ရမည်။ အစည်းအဝေးအတွက် ဧည့်သည်ခေါ်လာပါက ရှေ့ကောင်တာတွင် စာရင်းသွင်းပြီး ဧည့်သည်ကတ် တပ်ဆင်ရမည်။"
+        },
+        {
+          "en": "2. Quiet Zone & Calls: Please keep all phones on silent mode in the quiet zone. Smoking and hot meals are strictly prohibited at desks. If you need to join an online call, please move to a phone booth or the lounge.",
+          "mm": "၂။ တိတ်ဆိတ်ဇုန်နှင့် ဖုန်းခေါ်ဆိုမှု — တိတ်ဆိတ်ဇုန်အတွင်း ဖုန်းအားလုံးကို အသံပိတ်ထားပေးပါ။ စားပွဲများတွင် ဆေးလိပ်သောက်ခြင်းနှင့် အစားအစာပူပူများ စားသုံးခြင်းကို တင်းကျပ်စွာ တားမြစ်ထားပါသည်။ အွန်လိုင်းဖုန်းပြောလိုပါက ဖုန်းခန်း သို့မဟုတ် နားနေခန်းသို့ ရွှေ့ပြောပေးပါ။"
+        },
+        {
+          "en": "3. Lockers & Belongings: You don't have to carry your laptop home every evening—members can rent a personal locker for 10,000 kyats a month. However, if you leave items overnight on open desks, staff will move them to the Lost & Found counter.",
+          "mm": "၃။ လော့ကာနှင့် ပစ္စည်းများ — ညနေတိုင်း လက်ပ်တော့ကို အိမ်ပြန်သယ်သွားရန် မလိုပါ၊ တစ်လ ၁၀,၀၀၀ ကျပ်ဖြင့် ကိုယ်ပိုင်လော့ကာ ငှားရမ်းနိုင်ပါသည်။ သို့သော် စားပွဲပေါ်တွင် ပစ္စည်းများ ညအိပ်ထားခဲ့ပါက ဝန်ထမ်းများက ပစ္စည်းပျောက်ရှာဖွေရေးကောင်တာသို့ ရွှေ့ထားပါမည်။"
+        },
+        {
+          "en": "4. Safety First: Never block the emergency exits. If the fire alarm rings, leave your belongings behind and exit calmly via the green stairs.",
+          "mm": "၄။ ဘေးကင်းရေး ဦးစားပေး — အရေးပေါ်ထွက်ပေါက်များကို လုံးဝမပိတ်ဆို့ပါနှင့်။ မီးဘေးအချက်ပေးခေါင်းလောင်းမြည်ပါက ပစ္စည်းများထားခဲ့ပြီး အစိမ်းရောင်လှေကားမှ တည်ငြိမ်စွာ ထွက်ခွာပါ။"
+        }
+      ],
+      "glossary": [
+        { "word": "badge", "partOfSpeech": "noun", "mm": "ရင်ထိုးကတ် / ဝင်ခွင့်ကတ်", "phonetic": "/bædʒ/" },
+        { "word": "lounge", "partOfSpeech": "noun", "mm": "နားနေခန်း", "phonetic": "/laʊndʒ/" },
+        { "word": "belongings", "partOfSpeech": "noun (plural)", "mm": "ကိုယ်ပိုင်ပစ္စည်းများ", "phonetic": "/bɪˈlɔːŋ.ɪŋz/" },
+        { "word": "overnight", "partOfSpeech": "adverb", "mm": "တစ်ညလုံး / ညအိပ်", "phonetic": "/ˌoʊ.vərˈnaɪt/" },
+        { "word": "alarm", "partOfSpeech": "noun", "mm": "အချက်ပေးခေါင်းလောင်း", "phonetic": "/əˈlɑːrm/" },
+        { "word": "calmly", "partOfSpeech": "adverb", "mm": "တည်ငြိမ်စွာ", "phonetic": "/ˈkɑːm.li/" }
+      ]
+    },
+    {
+      "id": "a2-u8-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Overnight Items",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၁ — စားပွဲပေါ် ညအိပ်ကျန်ခဲ့သောပစ္စည်း",
+      "promptEn": "What will staff do if you leave your belongings overnight on an open desk?",
+      "promptMm": "စားပွဲပေါ်မှာ ပစ္စည်းတွေ ညအိပ်ထားခဲ့ရင် ဝန်ထမ်းတွေက ဘာလုပ်မလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Lock them in a free locker", "textMm": "အခမဲ့လော့ကာထဲ သိမ်းပေးမယ်" },
+        { "id": "b", "textEn": "Move them to the Lost & Found counter", "textMm": "Lost & Found ကောင်တာကို ရွှေ့ထားမယ်" },
+        { "id": "c", "textEn": "Charge a 10,000-kyat fine", "textMm": "ဒဏ်ငွေ ၁၀,၀၀၀ ကျပ် ကောက်မယ်" },
+        { "id": "d", "textEn": "Leave them on the desk until morning", "textMm": "မနက်အထိ စားပွဲပေါ်မှာပဲ ထားပေးမယ်" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Staff will move overnight items on open desks to the Lost & Found counter.",
+      "feedbackMm": "မှန်ပါတယ်! ဝန်ထမ်းတွေက Lost & Found ကောင်တာကို ရွှေ့ထားပေးပါလိမ့်မယ်။"
+    },
+    {
+      "id": "a2-u8-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Guest Policy",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၂ — ဧည့်သည်မူဝါဒ",
+      "promptEn": "Based on the sign, is this statement True or False?",
+      "promptMm": "ဆိုင်းဘုတ်အရ အောက်ပါအချက် မှန်သလား၊ မှားသလား။",
+      "statementEn": "Guests invited for a short meeting must register at the front desk and wear a visitor badge.",
+      "statementMm": "အစည်းအဝေးအတွက် ဖိတ်ခေါ်ထားတဲ့ ဧည့်သည်တွေက ရှေ့ကောင်တာမှာ စာရင်းသွင်းပြီး ဧည့်သည်ကတ် တပ်ရပါမယ်။",
+      "excerptEn": "If you invite a guest for a short meeting, they must register at the front desk and wear a visitor badge.",
+      "correctAnswer": true,
+      "feedbackEn": "True! Both registering at the front desk and wearing a visitor badge are required.",
+      "feedbackMm": "မှန်ပါတယ်! ရှေ့ကောင်တာမှာ စာရင်းသွင်းရမှာဖြစ်သလို ဧည့်သည်ကတ်လည်း တပ်ဆင်ရပါမယ်။"
+    },
+    {
+      "id": "a2-u8-l4-s5",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 3: Safety & Lockers",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၃ — ဘေးကင်းရေးနှင့် လော့ကာ",
+      "promptEn": "Complete the summary using details from the house rules.",
+      "promptMm": "စည်းကမ်းချက်တွေထဲက အချက်အလက်တွေနဲ့ အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Members can rent a locker for 10,000 kyats a month, and if the fire ",
+        " rings, everyone must exit ",
+        " via the green stairs."
+      ],
+      "correctAnswers": ["alarm", "calmly"],
+      "wordBank": ["alarm", "badge", "calmly", "overnight"],
+      "hintMm": "မီးဘေးအချက်ပေးခေါင်းလောင်း (alarm) + တည်ငြိမ်စွာ (calmly)",
+      "feedbackEn": "Spot on! 'fire alarm' + 'exit calmly via the green stairs'.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'fire alarm' နဲ့ 'calmly' ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u8-l4-s6",
+      "type": "match_pairs",
+      "titleEn": "Reading Check 4: Glossary Match",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၄ — ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each word from the notice to its Myanmar meaning.",
+      "promptMm": "သတိပေးစာထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "g1", "leftText": "belongings", "rightText": "ကိုယ်ပိုင်ပစ္စည်းများ" },
+        { "id": "g2", "leftText": "lounge", "rightText": "နားနေခန်း" },
+        { "id": "g3", "leftText": "overnight", "rightText": "တစ်ညလုံး / ညအိပ်" },
+        { "id": "g4", "leftText": "badge", "rightText": "ရင်ထိုးကတ် / ဝင်ခွင့်ကတ်" }
+      ],
+      "feedbackEn": "Awesome! These words show up on hotel, office, and airport signs everywhere.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! ဒီဝေါဟာရတွေက ဟိုတယ်၊ ရုံးနဲ့ လေဆိပ်ဆိုင်းဘုတ်တိုင်းလိုလိုမှာ တွေ့ရလေ့ရှိပါတယ်။"
+    },
+    {
+      "id": "a2-u8-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "Strictly prohibited = mustn't do", "mm": "တင်းကျပ်စွာ တားမြစ်ထားသည်" },
+        { "en": "You don't have to carry your laptop home.", "mm": "အိမ်ပြန်သယ်သွားဖို့ မလိုပါ။" },
+        { "en": "If you leave items overnight, staff will move them.", "mm": "ညအိပ်ထားခဲ့ရင် ဝန်ထမ်းတွေက ရွှေ့ထားမယ်။" },
+        { "en": "Exit calmly via the green stairs.", "mm": "အစိမ်းရောင်လှေကားမှ တည်ငြိမ်စွာ ထွက်ခွာပါ။" }
+      ],
+      "closingNoteEn": "Next in Lesson 5: Write your own clear rules and helpful 'If...' tips!",
+      "closingNoteMm": "သင်ခန်းစာ ၅ မှာ ရှင်းလင်းတဲ့ စည်းကမ်းချက်တွေနဲ့ 'If...' အကြံပြုချက်တွေ ကိုယ်တိုင်ရေးကြည့်ကြမယ်!"
+    }
+  ]
+}

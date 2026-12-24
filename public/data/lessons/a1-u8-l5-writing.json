@@ -1,0 +1,125 @@
+{
+  "lessonId": "a1-u8-l5",
+  "unitId": "a1-u8",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Home & Rooms: Sentence Writing",
+  "titleMm": "အိမ်နှင့် အခန်းများ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u8-l6",
+  "slides": [
+    {
+      "id": "a1-u8-l5-s1",
+      "type": "intro",
+      "titleEn": "Write About Your Home",
+      "titleMm": "ကိုယ့်အိမ်အကြောင်း ရေးသားခြင်း",
+      "scenarioEn": "In Myanmar, we put the room first and 'ရှိတယ်' at the end. In English, we start with 'There is / There are' and put the room at the end!",
+      "scenarioMm": "မြန်မာလိုပြောရင် နေရာကို အရှေ့ဆုံးမှာထားပြီး 'ရှိတယ်' ကို နောက်ဆုံးမှာ ထားလေ့ရှိပါတယ်။ အင်္ဂလိပ်လိုမှာတော့ 'There is / There are' နဲ့ စပြီး နေရာကို နောက်ဆုံးမှာ ထားရပါတယ်။",
+      "goalEn": "Build clear 'There is / There are' sentences and write a short paragraph about your home.",
+      "goalMm": "'There is / There are' ဝါကျတွေကို စနစ်တကျတည်ဆောက်ပြီး ကိုယ့်အိမ်အကြောင်း စာတိုလေး ရေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "desk", "mm": "စာကြည့်စားပွဲ", "phonetic": "ဒက်စ်ခ်" },
+        { "word": "around", "mm": "ပတ်ပတ်လည်မှာ", "phonetic": "အရောင်းဒ်" },
+        { "word": "favorite", "mm": "အကြိုက်ဆုံး", "phonetic": "ဖေဗရစ်" }
+      ]
+    },
+    {
+      "id": "a1-u8-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English Word Order",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် ဝါကျအစီအစဉ် ကွာခြားချက်",
+      "patternTitleEn": "Put 'There is / There are' First!",
+      "patternTitleMm": "'There is / There are' ကို အရှေ့ဆုံးမှာ ထားပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Place", "textMm": "ကျွန်တော့်အိပ်ခန်းထဲမှာ", "role": "other" },
+        { "label": "Thing", "textMm": "ပြတင်းပေါက်တစ်ခု", "role": "object" },
+        { "label": "Verb", "textMm": "ရှိတယ်။", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "There + Verb", "textEn": "There is", "role": "verb" },
+        { "label": "Thing", "textEn": "a window", "role": "object" },
+        { "label": "Place", "textEn": "in my bedroom.", "role": "other" }
+      ],
+      "noteMm": "အင်္ဂလိပ်ဝါကျမှာ 'ရှိတယ်' (There is/are) ကို အရှေ့ဆုံးထား၊ ပြီးမှ ပစ္စည်း (a window)၊ ပြီးမှ နေရာ (in my bedroom) ကို နောက်ဆုံးထားရေးပါ။"
+    },
+    {
+      "id": "a1-u8-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁)",
+      "promptEn": "Put the words in English order: There is + Thing + Place.",
+      "promptMm": "'There is + ပစ္စည်း + နေရာ' အစီအစဉ်အတိုင်း ဝါကျစီပါ။",
+      "meaningMm": "ကျွန်တော့်အိပ်ခန်းထဲမှာ စာကြည့်စားပွဲတစ်လုံး ရှိတယ်။",
+      "scrambledWords": ["in my bedroom.", "a desk", "is", "There"],
+      "correctOrder": ["There", "is", "a desk", "in my bedroom."],
+      "feedbackEn": "Clean English order! 'There is' + 'a desk' + 'in my bedroom.'",
+      "feedbackMm": "အစီအစဉ်အရမ်းမှန်ပါတယ်! 'There is' + 'a desk' + 'in my bedroom.' လို့ ရေးရပါတယ်။",
+      "srsSeed": {
+        "term": "There is a desk in my bedroom.",
+        "meaningMm": "ကျွန်တော့်အိပ်ခန်းထဲမှာ စာကြည့်စားပွဲတစ်လုံး ရှိတယ်။",
+        "exampleEn": "There is a desk in my bedroom."
+      }
+    },
+    {
+      "id": "a1-u8-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂)",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank to match the plural noun 'four chairs'.",
+      "promptMm": "'four chairs' (ကုလားထိုင်လေးလုံး) နဲ့ ကိုက်ညီတဲ့စကားလုံးကို ဖြည့်ပါ။",
+      "sentenceParts": ["There ", " four chairs around the table."],
+      "correctAnswers": ["are"],
+      "wordBank": ["are", "is", "be"],
+      "hintMm": "ကုလားထိုင်လေးလုံး (အများ) မို့လို့ 'are' လား 'is' လား?",
+      "feedbackEn": "Well done! 'four chairs' is plural, so 'There are' is correct.",
+      "feedbackMm": "မှန်ပါတယ်! 'four chairs' က အများမို့လို့ 'There are' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l5-s5",
+      "type": "word_order",
+      "titleEn": "Guided Builder 3",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃)",
+      "promptEn": "Arrange the words to describe where the kitchen is.",
+      "promptMm": "မီးဖိုချောင် ဘယ်နားမှာရှိလဲ ပြောတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မီးဖိုချောင်က ဧည့်ခန်းဘေးမှာ ရှိတယ်။",
+      "scrambledWords": ["next to", "The kitchen", "the living room.", "is"],
+      "correctOrder": ["The kitchen", "is", "next to", "the living room."],
+      "feedbackEn": "Great! Subject ('The kitchen') + 'is' + location ('next to the living room').",
+      "feedbackMm": "အရမ်းကောင်းတယ်! ကတ္တား ('The kitchen') + 'is' + တည်နေရာ ('next to the living room') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u8-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Describe Your Home",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — သင့်အိမ်အကြောင်း",
+      "promptEn": "Write 2–3 short sentences about your home or favorite room. Use 'There is' or 'There are' and 'in'.",
+      "promptMm": "သင့်အိမ် သို့မဟုတ် အကြိုက်ဆုံးအခန်းအကြောင်း ဝါကျတို ၂–၃ ကြောင်း ရေးကြည့်ပါ။ 'There is/are' နဲ့ 'in' ကို ထည့်သုံးပါ။",
+      "minWords": 10,
+      "placeholderEn": "My favorite room is my bedroom. There is a bed and a desk in my room...",
+      "requiredKeywords": ["there", "room", "in"],
+      "selfCheckItems": [
+        { "en": "I used 'There is' for singular or 'There are' for plural.", "mm": "တစ်ခုတည်းအတွက် 'There is' သို့မဟုတ် အများအတွက် 'There are' ကို မှန်ကန်စွာ သုံးထားတယ်။" },
+        { "en": "I named at least one room and one piece of furniture.", "mm": "အခန်းတစ်ခန်းနဲ့ ပရိဘောဂတစ်ခု အနည်းဆုံး ထည့်ရေးထားတယ်။" },
+        { "en": "I put the place (e.g., 'in my bedroom') at the end.", "mm": "နေရာ (ဥပမာ 'in my bedroom') ကို ဝါကျနောက်ဆုံးမှာ ထားရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "My favorite room is my bedroom. There is a big window and a small desk in my room. It is very quiet and clean.",
+      "modelAnswerMm": "ကျွန်တော့်အကြိုက်ဆုံးအခန်းက အိပ်ခန်းပါ။ ကျွန်တော့်အခန်းထဲမှာ ပြတင်းပေါက်အကြီးကြီးတစ်ခုနဲ့ စာကြည့်စားပွဲသေးသေးလေးတစ်လုံး ရှိတယ်။ အရမ်းတိတ်ဆိတ်ပြီး သန့်ရှင်းပါတယ်။",
+      "feedbackEn": "Awesome writing! Compare your sentences with the model answer to check word order.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! နမူနာအဖြေလေးနဲ့ ယှဉ်ကြည့်ပြီး ဝါကျအစီအစဉ်ကို ပြန်စစ်ကြည့်ပါဦး။"
+    },
+    {
+      "id": "a1-u8-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "There is + a/an + singular + in...", "mm": "...ထဲမှာ ...တစ်ခု ရှိတယ်။" },
+        { "en": "There are + plural + in/around...", "mm": "...ထဲမှာ/ပတ်ပတ်လည်မှာ ...တွေ ရှိတယ်။" },
+        { "en": "The kitchen is next to the living room.", "mm": "မီးဖိုချောင်က ဧည့်ခန်းဘေးမှာ ရှိတယ်။" }
+      ],
+      "closingNoteEn": "You are ready for the Unit 8 Boss Quiz! Score 80% or higher to unlock Unit 9.",
+      "closingNoteMm": "အခန်း (၈) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်နေပါပြီ! ၈၀% နဲ့အထက်ရအောင် ဖြေပြီး အခန်း (၉) ကို ဖွင့်လိုက်ကြရအောင်။"
+    }
+  ]
+}

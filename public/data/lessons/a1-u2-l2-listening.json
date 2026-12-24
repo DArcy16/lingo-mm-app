@@ -1,0 +1,229 @@
+{
+  "lessonId": "a1-u2-l2",
+  "unitId": "a1-u2",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Family & Friends: Listening Practice",
+  "titleMm": "မိသားစုနှင့် သူငယ်ချင်းများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u2-l3",
+  "slides": [
+    {
+      "id": "a1-u2-l2-s1",
+      "type": "intro",
+      "titleEn": "Family Photo at the Café",
+      "titleMm": "ကော်ဖီဆိုင်က မိသားစုဓာတ်ပုံ စကားဝိုင်း",
+      "scenarioEn": "May shows her friend Sarah a family photo, and her brother Ko Min joins the conversation.",
+      "scenarioMm": "မေက သူ့သူငယ်ချင်း ဆာရာကို မိသားစုဓာတ်ပုံပြနေတုန်း အစ်ကိုဖြစ်သူ ကိုမင်းပါ ဝင်စကားပြောတဲ့ အခန်းလေးကို နားထောင်ပါမယ်။",
+      "goalEn": "Catch family roles, jobs, and simple descriptions in a slow, clear 3-speaker dialogue.",
+      "goalMm": "လူသုံးယောက် စကားပြောထဲက မိသားစုဝင်တွေ၊ အလုပ်အကိုင်နဲ့ ဝိသေသလေးတွေကို ဖမ်းနားထောင်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u2-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Big Picture",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အကြောင်းအရာအကျဉ်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen without looking at the text first. Who is Ko Min, and who does Sarah have in her family?",
+      "contextHintMm": "စာသားကို မကြည့်ဘဲ အရင်နားထောင်ကြည့်ပါ။ ကိုမင်းက ဘာအလုပ်လုပ်လဲ၊ ဆာရာမှာ ဘယ်မောင်နှမ ရှိလဲဆိုတာ မှတ်ထားပါ။",
+      "transcript": [
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "Look, Sarah! This is a photo of my family in Mandalay.",
+          "mm": "ကြည့်ပါဦး ဆာရာ! ဒါက မန္တလေးက ငါ့မိသားစုဓာတ်ပုံလေ။"
+        },
+        {
+          "speaker": "Sarah",
+          "gender": "female",
+          "en": "Oh, what a lovely photo! Who is the tall man next to your mother?",
+          "mm": "အိုး ချစ်စရာကောင်းတဲ့ ဓာတ်ပုံလေး! မင်းအမေဘေးက အရပ်ရှည်ရှည်အမျိုးသားက ဘယ်သူလဲ။"
+        },
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "That is my older brother, Ko Min. He is a teacher.",
+          "mm": "အဲဒါ ငါ့အစ်ကို ကိုမင်းလေ။ သူက ကျောင်းဆရာတစ်ယောက်ပါ။"
+        },
+        {
+          "speaker": "Ko Min",
+          "gender": "male",
+          "en": "Hi Sarah! Nice to meet you. Do you have any brothers or sisters?",
+          "mm": "ဟိုင်း ဆာရာ! တွေ့ရတာ ဝမ်းသာပါတယ်။ မင်းမှာရော မောင်နှမတွေ ရှိလား။"
+        },
+        {
+          "speaker": "Sarah",
+          "gender": "female",
+          "en": "Yes, I have one younger sister. She is very funny and loves cooking.",
+          "mm": "ဟုတ်ကဲ့၊ ကျွန်မမှာ ညီမလေးတစ်ယောက် ရှိတယ်။ သူက အရမ်းရယ်စရာကောင်းပြီး ဟင်းချက်ရတာ ကြိုက်တယ်။"
+        },
+        {
+          "speaker": "Ko Min",
+          "gender": "male",
+          "en": "That sounds wonderful! Our parents also love cooking together on weekends.",
+          "mm": "တကယ်ကောင်းတာပဲ! ကျွန်တော်တို့မိဘတွေလည်း စနေ၊ တနင်္ဂနွေဆို အတူတူဟင်းချက်ရတာ ကြိုက်ကြတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Tap Any Line",
+      "titleMm": "စာသားနှင့်တွဲဖက် နားထောင်ခြင်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Follow the color-coded speakers and tap any line to replay that voice.",
+      "contextHintMm": "အရောင်ခွဲပြထားတဲ့ စကားပြောသူတွေကို ကြည့်ပြီး လိုချင်တဲ့စာကြောင်းကို နှိပ်ကာ ထပ်ခါထပ်ခါ နားထောင်နိုင်ပါတယ်။",
+      "transcript": [
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "Look, Sarah! This is a photo of my family in Mandalay.",
+          "mm": "ကြည့်ပါဦး ဆာရာ! ဒါက မန္တလေးက ငါ့မိသားစုဓာတ်ပုံလေ။"
+        },
+        {
+          "speaker": "Sarah",
+          "gender": "female",
+          "en": "Oh, what a lovely photo! Who is the tall man next to your mother?",
+          "mm": "အိုး ချစ်စရာကောင်းတဲ့ ဓာတ်ပုံလေး! မင်းအမေဘေးက အရပ်ရှည်ရှည်အမျိုးသားက ဘယ်သူလဲ။"
+        },
+        {
+          "speaker": "May",
+          "gender": "female",
+          "en": "That is my older brother, Ko Min. He is a teacher.",
+          "mm": "အဲဒါ ငါ့အစ်ကို ကိုမင်းလေ။ သူက ကျောင်းဆရာတစ်ယောက်ပါ။"
+        },
+        {
+          "speaker": "Ko Min",
+          "gender": "male",
+          "en": "Hi Sarah! Nice to meet you. Do you have any brothers or sisters?",
+          "mm": "ဟိုင်း ဆာရာ! တွေ့ရတာ ဝမ်းသာပါတယ်။ မင်းမှာရော မောင်နှမတွေ ရှိလား။"
+        },
+        {
+          "speaker": "Sarah",
+          "gender": "female",
+          "en": "Yes, I have one younger sister. She is very funny and loves cooking.",
+          "mm": "ဟုတ်ကဲ့၊ ကျွန်မမှာ ညီမလေးတစ်ယောက် ရှိတယ်။ သူက အရမ်းရယ်စရာကောင်းပြီး ဟင်းချက်ရတာ ကြိုက်တယ်။"
+        },
+        {
+          "speaker": "Ko Min",
+          "gender": "male",
+          "en": "That sounds wonderful! Our parents also love cooking together on weekends.",
+          "mm": "တကယ်ကောင်းတာပဲ! ကျွန်တော်တို့မိဘတွေလည်း စနေ၊ တနင်္ဂနွေဆို အတူတူဟင်းချက်ရတာ ကြိုက်ကြတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Soft 'th' in Family Words",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်အကြံပြုချက် — 'th' အသံ",
+      "focusSound": "Voiced 'th' (/ð/) in mother, father, brother",
+      "tipEn": "In mother, father, and brother, the 'th' is a soft vibrating sound. Gently touch the tip of your tongue between your teeth instead of making a hard 'd' sound.",
+      "tipMm": "mother, father, brother ထဲက 'th' ကို 'ဒ' သံမာမာကြီးမထွက်ဘဲ လျှာဖျားလေးကို သွားကြားမှာ ဖွဖွလေးထိပြီး လေသံတုန်တုန်လေး ထွက်ပေးရင် အသံပိုကြည်လင်ပြီး နားထောင်လို့ ကောင်းပါတယ်။",
+      "examples": [
+        {
+          "text": "mother",
+          "mmPhonetic": "မား-သား (လျှာဖျားဖွဖွ)",
+          "noteMm": "'မားဒါး' လို့ မာမာမထွက်ပါနဲ့"
+        },
+        {
+          "text": "father",
+          "mmPhonetic": "ဖား-သား (လျှာဖျားဖွဖွ)",
+          "noteMm": "f အသံကို အောက်နှုတ်ခမ်းကိုက်ပြီး ထွက်ပါ"
+        },
+        {
+          "text": "brother",
+          "mmPhonetic": "ဘရား-သား (လျှာဖျားဖွဖွ)",
+          "noteMm": "br ကို တစ်ဆက်တည်း ပေါင်းထွက်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u2-l2-s5",
+      "type": "mcq",
+      "promptEn": "Listen to the clip. What is Ko Min's job?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး ကိုမင်းရဲ့ အလုပ်အကိုင်ကို ရွေးပါ။",
+      "audioText": "That is my older brother, Ko Min. He is a teacher.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "He is a doctor.",
+          "textMm": "ဆရာဝန်တစ်ယောက်"
+        },
+        {
+          "id": "b",
+          "textEn": "He is a teacher.",
+          "textMm": "ကျောင်းဆရာတစ်ယောက်"
+        },
+        {
+          "id": "c",
+          "textEn": "He is a student.",
+          "textMm": "ကျောင်းသားတစ်ယောက်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! May clearly says, 'He is a teacher.'",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ မေက 'He is a teacher.' လို့ ရှင်းရှင်းလင်းလင်း ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l2-s6",
+      "type": "true_false",
+      "promptEn": "Listen and decide: Is this statement True or False?",
+      "promptMm": "အသံနားထောင်ပြီး ဒီစာကြောင်း မှန်လား မှားလား ရွေးပါ။",
+      "audioText": "Yes, I have one younger sister. She is very funny and loves cooking.",
+      "statementEn": "Sarah has two older brothers.",
+      "statementMm": "ဆာရာမှာ အစ်ကိုနှစ်ယောက် ရှိတယ်။",
+      "excerptEn": "I have one younger sister.",
+      "correctAnswer": false,
+      "feedbackEn": "False! Sarah says she has one younger sister, not two older brothers.",
+      "feedbackMm": "မှားပါတယ်။ ဆာရာက သူမမှာ ညီမလေးတစ်ယောက်ပဲ ရှိတယ်လို့ ပြောထားပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l2-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Listen closely and complete what Ko Min says about his parents.",
+      "promptMm": "အသံကို သေချာနားထောင်ပြီး ကိုမင်းပြောတဲ့စာကြောင်းကို ဖြည့်ပါ။",
+      "audioText": "Our parents also love cooking together on weekends.",
+      "sentenceParts": [
+        "Our parents also love ",
+        " together on weekends."
+      ],
+      "correctAnswers": [
+        "cooking"
+      ],
+      "wordBank": [
+        "cooking",
+        "running",
+        "driving"
+      ],
+      "hintMm": "ဟင်းချက်ခြင်း ဆိုတဲ့စကားလုံးကို ရွေးပါ။",
+      "feedbackEn": "Nice ears! 'cooking together on weekends' means sharing family time in the kitchen.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ 'cooking together' ဆိုတာ အတူတူ ဟင်းချက်တာကို ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "a1-u2-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Sharp!",
+      "titleMm": "နားထောင်မှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Who is the tall man next to your mother?",
+          "mm": "မင်းအမေဘေးက အရပ်ရှည်ရှည်အမျိုးသားက ဘယ်သူလဲ။"
+        },
+        {
+          "en": "Do you have any brothers or sisters?",
+          "mm": "မင်းမှာ မောင်နှမတွေ ရှိလား။"
+        },
+        {
+          "en": "She is very funny and loves cooking.",
+          "mm": "သူက အရမ်းရယ်စရာကောင်းပြီး ဟင်းချက်ရတာ ကြိုက်တယ်။"
+        }
+      ],
+      "closingNoteEn": "Ready to speak? Next you'll shadow and roleplay talking about your own family and best friend.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာတော့ ကိုယ်တိုင်အသံထွက်ပြီး မိသားစုနဲ့ သူငယ်ချင်းအကြောင်း စကားပြောလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

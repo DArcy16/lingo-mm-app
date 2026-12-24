@@ -1,0 +1,176 @@
+{
+  "lessonId": "c2-u12-l4",
+  "unitId": "c2-u12",
+  "level": "C2",
+  "skill": "reading",
+  "titleEn": "Capstone Synthesis: Oratory, Thought Leadership & Mastery: Reading Comprehension",
+  "titleMm": "နိဂုံးချုပ်ပေါင်းစပ်မှု — မိန့်ခွန်းပြောကြားခြင်း၊ အတွေးအခေါ်ဦးဆောင်မှုနှင့် အဆင့်မြင့်ကျွမ်းကျင်မှု — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "c2-u12-l5",
+  "slides": [
+    {
+      "id": "c2-u12-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading the Capstone Essay",
+      "titleMm": "နိဂုံးချုပ် ဆောင်းပါးဖတ်ရှုခြင်း",
+      "scenarioEn": "Read Prof. Hlaing Win's reflection on why enduring influence rests on rhetorical restraint, honest counterarguments, and cadence.",
+      "scenarioMm": "ရေရှည်တည်တံ့သော လွှမ်းမိုးမှုသည် နှုတ်မှုထိန်းချုပ်ခြင်း၊ ရိုးသားသောဆန့်ကျင်ဘက်အမြင်များနှင့် စည်းချက်ညီသောအသုံးအနှုန်းတို့အပေါ် မည်သို့မူတည်ကြောင်း ပါမောက္ခလှိုင်ဝင်း၏ ဆောင်းပါးကို ဖတ်ရှုပါ။",
+      "goalEn": "Synthesize the author's craft principles and master 6 capstone glossary terms.",
+      "goalMm": "စာရေးသူ၏ ရေးသားမှုအနုပညာမူများကို ပေါင်းစပ်နားလည်ပြီး အဓိကဝေါဟာရ ၆ လုံးကို လေ့လာရန်။"
+    },
+    {
+      "id": "c2-u12-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "The Craft of Clear Conviction",
+      "titleMm": "ရှင်းလင်းသော ယုံကြည်ချက်၏ အနုပညာ",
+      "format": "essay",
+      "senderOrAuthor": "Prof. Hlaing Win, Senior Rhetoric Fellow",
+      "paragraphs": [
+        "Rarely, if ever, does inflated prose persuade a skeptical audience. What earns lasting credibility is rhetorical restraint: choosing the exact noun, honoring the strongest counterargument, and cutting every phrase that exists merely to impress.",
+        "Whether you are drafting a treaty, advising a clinic, or auditing an algorithm, clarity serves as ethical stewardship of the listener's attention. Controlled cadence—knowing when to shorten a sentence—gives complex synthesis breathing room.",
+        "Across twelve units, you have practiced turning vocabulary into judgment. Carry that perseverance forward, not least because thoughtful communication remains humanity's most durable bridge across difference."
+      ],
+      "glossary": [
+        {
+          "word": "clarity",
+          "mm": "ရှင်းလင်းပြတ်သားမှု"
+        },
+        {
+          "word": "rhetorical restraint",
+          "mm": "အပိုစကားလုံးမသုံးဘဲ ထိန်းချုပ်ပြောဆိုရေးသားမှု"
+        },
+        {
+          "word": "counterargument",
+          "mm": "ဆန့်ကျင်ဘက်အမြင် / ချေပချက်"
+        },
+        {
+          "word": "cadence",
+          "mm": "စကားပြော/အရေးအသား စည်းချက်"
+        },
+        {
+          "word": "credibility",
+          "mm": "ယုံကြည်စိတ်ချရမှု"
+        },
+        {
+          "word": "stewardship",
+          "mm": "တာဝန်ယူစီမံထိန်းသိမ်းမှု"
+        }
+      ]
+    },
+    {
+      "id": "c2-u12-l4-s3",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 1: Source of Credibility",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၁ — ယုံကြည်စိတ်ချရမှု၏ အရင်းအမြစ်",
+      "promptEn": "What earns lasting credibility according to Paragraph 1?",
+      "promptMm": "စာပိုဒ် ၁ အရ ရေရှည်ယုံကြည်စိတ်ချရမှုကို မည်သည့်အရာက ရရှိစေသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rhetorical restraint, exact word choice, and honoring the strongest counterargument."
+        },
+        {
+          "id": "b",
+          "text": "Using the longest possible vocabulary to intimidate skeptics."
+        },
+        {
+          "id": "c",
+          "text": "Ignoring opposing views completely."
+        },
+        {
+          "id": "d",
+          "text": "Adding decorative phrases purely to impress readers."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact. Precision and intellectual honesty outperform inflated prose every time.",
+      "feedbackMm": "မှန်ပါတယ်။ တိကျသောအသုံးအနှုန်းနှင့် ဆန့်ကျင်ဘက်အမြင်ကို ရိုးသားစွာထည့်သွင်းစဉ်းစားခြင်းက အပေါ်ယံစကားလုံးများထက် ပိုမိုယုံကြည်စိတ်ချရပါသည်။"
+    },
+    {
+      "id": "c2-u12-l4-s4",
+      "type": "true_false",
+      "titleEn": "Comprehension Check 2: Controlled Cadence",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၂ — ထိန်းချုပ်ထားသော စည်းချက်",
+      "promptEn": "Evaluate the statement against Paragraph 2.",
+      "promptMm": "စာပိုဒ် ၂ နှင့် တိုက်ဆိုင်စစ်ဆေးပါ။",
+      "excerptEn": "Controlled cadence—knowing when to shorten a sentence—gives complex synthesis breathing room.",
+      "statementEn": "Shortening a sentence at the right moment helps listeners absorb complex ideas.",
+      "statementMm": "သင့်တော်သည့်အချိန်တွင် ဝါကျကို တိုအောင်ဖြတ်ပေးခြင်းက ရှုပ်ထွေးသော အတွေးအခေါ်များကို နားလည်စေရန် အထောက်အကူပြုသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True. Variety in sentence length gives dense synthesis breathing room.",
+      "feedbackMm": "မှန်ပါတယ်။ ဝါကျအတိုအရှည် ချိန်ညှိပေးခြင်းဖြင့် အတွေးအခေါ်လေးနက်မှုကို ရှင်းလင်းစွာ စုပ်ယူနိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u12-l4-s5",
+      "type": "mcq",
+      "titleEn": "Comprehension Check 3: Meaning of 'rhetorical restraint'",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၃ — 'rhetorical restraint' ၏ အဓိပ္ပာယ်",
+      "promptEn": "In this essay, 'rhetorical restraint' means:",
+      "promptMm": "ဤဆောင်းပါးတွင် 'rhetorical restraint' ဆိုသည်မှာ မည်သည့်အဓိပ္ပာယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "trimming excess wording so every remaining phrase carries real weight"
+        },
+        {
+          "id": "b",
+          "text": "refusing to speak in public meetings"
+        },
+        {
+          "id": "c",
+          "text": "repeating the same slogan ten times"
+        },
+        {
+          "id": "d",
+          "text": "avoiding all evidence and citations"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Restraint makes every sentence sharper.",
+      "feedbackMm": "မှန်ပါတယ်။ အပိုစကားလုံးများကို ဖြတ်တောက်ပြီး စကားလုံးတိုင်းကို အနှစ်သာရပြည့်စေခြင်း ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u12-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Comprehension Check 4: Final Essay Line",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် ၄ — ဆောင်းပါးနိဂုံး ဖြည့်ပါ",
+      "promptEn": "Complete the closing sentence from Paragraph 3.",
+      "promptMm": "စာပိုဒ် ၃ ၏ နိဂုံးချုပ်ဝါကျကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Carry that ",
+        " forward, ",
+        " thoughtful communication remains humanity's most durable bridge."
+      ],
+      "correctAnswers": [
+        "perseverance",
+        "not least because"
+      ],
+      "hintMm": "'perseverance' နှင့် 'not least because' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Spot on.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "rhetorical restraint",
+          "mm": "ထိန်းချုပ်ပြောဆိုရေးသားမှု"
+        },
+        {
+          "en": "controlled cadence",
+          "mm": "ထိန်းချုပ်ထားသော စည်းချက်"
+        },
+        {
+          "en": "honor the strongest counterargument",
+          "mm": "အခိုင်မာဆုံး ဆန့်ကျင်ဘက်အမြင်ကို လေးစားထည့်သွင်းခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, write your final 60+ word C2 Capstone Keynote statement.",
+      "closingNoteMm": "နောက်တစ်ဆင့်တွင် စကားလုံး ၆၀ ကျော်ပါသော C2 နိဂုံးချုပ်မိန့်ခွန်းစာတိုကို ရေးသားရပါမည်။"
+    }
+  ]
+}

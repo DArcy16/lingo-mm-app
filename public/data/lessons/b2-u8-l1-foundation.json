@@ -1,0 +1,221 @@
+{
+  "lessonId": "b2-u8-l1",
+  "unitId": "b2-u8",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Cross-Cultural Vocab & Adaptation Grammar",
+  "titleMm": "ယဉ်ကျေးမှုဆိုင်ရာ ဝေါဟာရများနှင့် လိုက်လျောညီထွေဖြစ်မှု သဒ္ဒါ",
+  "xpReward": 20,
+  "nextLessonId": "b2-u8-l2",
+  "slides": [
+    {
+      "id": "b2-u8-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to Culture, Global Travel & Cross-Cultural Etiquette",
+      "titleMm": "ယဉ်ကျေးမှု၊ နိုင်ငံတကာခရီးသွားလာခြင်းနှင့် ဆက်ဆံရေးကျင့်ဝတ် သင်ခန်းစာမှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Working with international clients or traveling abroad involves far more than language—it requires reading unspoken etiquette, adapting to new feedback styles, and avoiding misunderstandings.",
+      "scenarioMm": "နိုင်ငံတကာဖောက်သည်များနှင့် အလုပ်တွဲလုပ်ခြင်း သို့မဟုတ် ပြည်ပခရီးသွားခြင်းတို့တွင် ဘာသာစကားသာမက မပြောဘဲသိရမည့် ဆက်ဆံရေးကျင့်ဝတ်များနှင့် မတူညီသောတုံ့ပြန်ပုံများကို နားလည်လိုက်လျောညီထွေဖြစ်ဖို့ အရေးကြီးပါသည်။",
+      "goalEn": "Master 6 cross-cultural terms plus 'be/get used to + V-ing' and emphatic negative inversion (Rarely do… / Little did I realize…).",
+      "goalMm": "ယဉ်ကျေးမှုဆက်ဆံရေး ဝေါဟာရ (၆) လုံး၊ 'be/get used to + V-ing' နှင့် အလေးပေး Inversion (Rarely do… / Little did I realize…) သဒ္ဒါပုံစံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "etiquette",
+        "nuance",
+        "hierarchy",
+        "directness",
+        "misconstrue",
+        "adaptable"
+      ]
+    },
+    {
+      "id": "b2-u8-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Cross-Cultural Terms",
+      "titleMm": "နိုင်ငံတကာဆက်ဆံရေးအတွက် မရှိမဖြစ် ဝေါဟာရ (၆) လုံး",
+      "cards": [
+        {
+          "id": "b2-u8-v1",
+          "word": "etiquette",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈet.ɪ.ket/",
+          "mm": "လူမှုရေးနှင့် လုပ်ငန်းခွင် ယဉ်ကျေးမှုကျင့်ဝတ်",
+          "exampleEn": "Learning basic dining and meeting etiquette shows genuine respect to local hosts.",
+          "exampleMm": "အခြေခံစားသောက်မှုနှင့် အစည်းအဝေးကျင့်ဝတ်များကို လေ့လာထားခြင်းက ဒေသခံအိမ်ရှင်များအပေါ် စစ်မှန်သောလေးစားမှုကို ပြသသည်။"
+        },
+        {
+          "id": "b2-u8-v2",
+          "word": "nuance",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈnjuː.ɑːns/",
+          "mm": "သိမ်မွေ့သော အဓိပ္ပာယ်ကွဲပြားချက် သို့မဟုတ် လေသံအနုစိတ်",
+          "exampleEn": "Tone and facial expression carry subtle nuance that plain text messages often miss.",
+          "exampleMm": "လေသံနှင့် မျက်နှာအမူအရာတို့တွင် စာသားသက်သက်ဖြင့် မဖမ်းမိနိုင်သော သိမ်မွေ့သည့်အနုစိတ်အဓိပ္ပာယ်များ ပါဝင်သည်။"
+        },
+        {
+          "id": "b2-u8-v3",
+          "word": "hierarchy",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈhaɪə.rɑː.ki/",
+          "mm": "ရာထူး သို့မဟုတ် အသက်အရွယ်အလိုက် အဆင့်အတန်းစီစဉ်မှု",
+          "exampleEn": "In cultures with strong workplace hierarchy, senior leaders usually speak first.",
+          "exampleMm": "လုပ်ငန်းခွင်အဆင့်အတန်းကို အလေးထားသော ယဉ်ကျေးမှုများတွင် အကြီးတန်းခေါင်းဆောင်များက အရင်ဆုံးပြောလေ့ရှိသည်။"
+        },
+        {
+          "id": "b2-u8-v4",
+          "word": "directness",
+          "partOfSpeech": "noun",
+          "phonetic": "/daɪˈrekt.nəs/",
+          "mm": "ကွယ်ဝှက်မနေဘဲ ပွင့်ပွင့်လင်းလင်း တိုက်ရိုက်ပြောဆိုမှု",
+          "exampleEn": "Dutch directness is meant to save time, not to offend colleagues.",
+          "exampleMm": "ဒတ်ချ်လူမျိုးတို့၏ တိုက်ရိုက်ပြောဆိုမှုသည် လုပ်ဖော်ကိုင်ဖက်ကို စော်ကားရန်မဟုတ်ဘဲ အချိန်ကုန်သက်သာစေရန် ရည်ရွယ်သည်။"
+        },
+        {
+          "id": "b2-u8-v5",
+          "word": "misconstrue",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌmɪs.kənˈstruː/",
+          "mm": "အဓိပ္ပာယ် သို့မဟုတ် ရည်ရွယ်ချက်ကို လွဲမှားကောက်ယူသည်",
+          "exampleEn": "Polite silence in a meeting is sometimes misconstrued as full agreement.",
+          "exampleMm": "အစည်းအဝေးတွင် ယဉ်ကျေးစွာတိတ်ဆိတ်နေခြင်းကို တစ်ခါတစ်ရံ အပြည့်အဝသဘောတူသည်ဟု လွဲမှားကောက်ယူတတ်ကြသည်။"
+        },
+        {
+          "id": "b2-u8-v6",
+          "word": "adaptable",
+          "partOfSpeech": "adjective",
+          "phonetic": "/əˈdæp.tə.bəl/",
+          "mm": "အခြေအနေအသစ်နှင့် လိုက်လျောညီထွေ ပြောင်းလဲနေထိုင်နိုင်သော",
+          "exampleEn": "Global teams thrive when members stay curious and adaptable across norms.",
+          "exampleMm": "အဖွဲ့ဝင်များက စူးစမ်းလိုစိတ်ရှိပြီး မတူညီသောဓလေ့များနှင့် လိုက်လျောညီထွေနေထိုင်နိုင်သောအခါ နိုင်ငံတကာအဖွဲ့များ အောင်မြင်ကြသည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u8-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "'Get Used To + V-ing' & Emphatic Negative Inversion",
+      "titleMm": "'Get Used To + V-ing' နှင့် အလေးပေး Inversion သဒ္ဒါပုံစံ",
+      "ruleTitleEn": "Describing Adaptation & Surprising Cultural Insights",
+      "ruleTitleMm": "အသားကျလာမှုနှင့် အံ့ဩဖွယ်ယဉ်ကျေးမှုအတွေ့အကြုံများကို ဖော်ပြခြင်း",
+      "explanationEn": "Never confuse 'used to + V1' (past habit) with 'be/get used to + V-ing / noun' (becoming accustomed to something new). For dramatic emphasis in storytelling or analysis, place a negative/restrictive adverbial ('Rarely', 'Little', 'Only after…') at the start and invert the auxiliary and subject like a question!",
+      "explanationMm": "အတိတ်အလေ့အကျင့် 'used to + V1' နှင့် အသစ်တစ်ခုကို အသားကျလာသည့် 'be/get used to + V-ing / noun' ကို မရောထွေးပါနှင့်။ အလေးအနက်ထားပြောလိုသည့်အခါ 'Rarely', 'Little', 'Only after…' တို့ကို ဝါကျအစတွင်ထားပြီး မေးခွန်းပုံစံအတိုင်း အကူကြိယာကို ကတ္တားရှေ့သို့ ပြောင်းထည့် (Inversion) နိုင်ပါသည်။",
+      "formula": "be / get used to + V-ing / Noun  |  Rarely / Little / Only after… + Auxiliary (do/did/have) + Subject + Verb",
+      "examples": [
+        {
+          "en": "It took me months to get used to giving direct feedback to senior managers.",
+          "mm": "အကြီးတန်းမန်နေဂျာတွေကို တိုက်ရိုက်အကြံပြုချက်ပေးရတာနဲ့ အသားကျဖို့ ကျွန်တော်လပေါင်းများစွာ အချိန်ယူခဲ့ရတယ်။"
+        },
+        {
+          "en": "Rarely do visitors realize how much unspoken nuance shapes a polite 'maybe'.",
+          "mm": "ယဉ်ကျေးစွာပြောလိုက်တဲ့ 'maybe' တစ်လုံးနောက်ကွယ်မှာ သိမ်မွေ့တဲ့အဓိပ္ပာယ် ဘယ်လောက်ပါနေလဲဆိုတာ ဧည့်သည်တွေ သတိထားမိခဲပါတယ်။"
+        },
+        {
+          "en": "Little did I know that arriving ten minutes early was expected in Tokyo.",
+          "mm": "တိုကျိုမှာ ၁၀ မိနစ်စောရောက်ရမယ်ဆိုတာ ကျွန်တော်လုံးဝမသိခဲ့ပါဘူး။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u8-l1-s4",
+      "type": "mcq",
+      "titleEn": "Master 'Get Used To + V-ing'",
+      "titleMm": "'Get Used To + V-ing' မှန်ကန်သောဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence correctly expresses becoming accustomed to a new communication style?",
+      "promptMm": "ဆက်သွယ်ရေးပုံစံအသစ်တစ်ခုနှင့် အသားကျလာကြောင်း မှန်ကန်စွာဖော်ပြထားသည့် ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "She quickly got used to work across three time zones.",
+          "textMm": "She quickly got used to work across three time zones."
+        },
+        {
+          "id": "b",
+          "textEn": "She quickly got used to working across three time zones.",
+          "textMm": "သူမသည် အချိန်ဇုန်သုံးခုကြား အလုပ်လုပ်ခြင်းနှင့် အမြန်အသားကျသွားခဲ့သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "She quickly used to working across three time zones.",
+          "textMm": "She quickly used to working across three time zones."
+        },
+        {
+          "id": "d",
+          "textEn": "She is get used to working across three time zones.",
+          "textMm": "She is get used to working across three time zones."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Here 'to' is a preposition, so 'get used to' is always followed by a noun or gerund ('working').",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ဒီနေရာမှာ 'to' က ဝိဘတ်ဖြစ်လို့ 'get used to' နောက်မှာ V-ing (working) ကိုသာ သုံးရပါတယ်။",
+      "srsSeed": {
+        "word": "misconstrue",
+        "mm": "အဓိပ္ပာယ် သို့မဟုတ် ရည်ရွယ်ချက်ကို လွဲမှားကောက်ယူသည်",
+        "exampleEn": "Polite silence in a meeting is sometimes misconstrued as full agreement."
+      }
+    },
+    {
+      "id": "b2-u8-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Apply Negative Inversion",
+      "titleMm": "Negative Inversion ဝါကျဖြည့်စွက်ပါ",
+      "promptEn": "Type the two missing words to invert the sentence after 'Little'.",
+      "promptMm": "'Little' နောက်တွင် Inversion ပုံစံမှန်ကန်အောင် လိုအပ်သော စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Little ",
+        " ",
+        " realize how differently cultures interpret a quiet meeting room."
+      ],
+      "correctAnswers": [
+        "did",
+        "I"
+      ],
+      "hintMm": "အတိတ်ကာလအတွက် 'did + I' (မေးခွန်းပုံစံအစီအစဉ်) ကို သုံးပါ။",
+      "feedbackEn": "Exact! 'Little did I realize…' is a vivid, natural B2/C1 expression for an unexpected discovery.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Little did I realize…' ဆိုတာ ထင်မှတ်မထားတဲ့အတွေ့အကြုံကို အလေးပေးပြောတဲ့ B2/C1 အသုံးအနှုန်းပါ။"
+    },
+    {
+      "id": "b2-u8-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an Inverted Cultural Insight",
+      "titleMm": "Inversion ယဉ်ကျေးမှုအမြင်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the chunks into a sharp B2 sentence starting with 'Rarely'.",
+      "promptMm": "'Rarely' ဖြင့်စသော B2 Inversion ဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "ပထမဆုံးအကြိမ် ခရီးသွားသူများသည် လေသံအနုစိတ်များကို ချက်ချင်းသတိထားမိခဲပါသည်။",
+      "scrambledWords": [
+        "spot subtle nuances",
+        "first-time visitors",
+        "Rarely do",
+        "right away."
+      ],
+      "correctOrder": [
+        "Rarely do",
+        "first-time visitors",
+        "spot subtle nuances",
+        "right away."
+      ],
+      "feedbackEn": "Polished and emphatic! 'Rarely do + subject + V1' elevates your analytical writing and speaking.",
+      "feedbackMm": "သပ်ရပ်ပြီး အလေးအနက်ရှိပါတယ်။ 'Rarely do + subject + V1' ကို မှန်ကန်စွာ အသုံးပြုနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u8-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "etiquette / nuance / hierarchy",
+          "mm": "ဆက်ဆံရေးကျင့်ဝတ် / သိမ်မွေ့သောအနုစိတ် / အဆင့်အတန်းစီစဉ်မှု"
+        },
+        {
+          "en": "be / get used to + V-ing",
+          "mm": "…ခြင်းနှင့် အသားကျနေသည် / အသားကျလာသည်"
+        },
+        {
+          "en": "Rarely do… / Little did I realize…",
+          "mm": "…ခဲပါသည် / …မှန်း လုံးဝမသိခဲ့ပါဘူး"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a Yangon-Amsterdam-Tokyo team unpack a real cross-cultural feedback misunderstanding.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ရန်ကုန်၊ အမ်စတာဒမ်နဲ့ တိုကျိုက အဖွဲ့ဝင် (၃) ဦး ယဉ်ကျေးမှုဆိုင်ရာ နားလည်မှုလွဲမှားမှုကို ဘယ်လိုဖြေရှင်းကြလဲ နားထောင်ကြပါမယ်။"
+    }
+  ]
+}

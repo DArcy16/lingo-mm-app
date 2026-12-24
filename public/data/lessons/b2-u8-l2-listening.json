@@ -1,0 +1,231 @@
+{
+  "lessonId": "b2-u8-l2",
+  "unitId": "b2-u8",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Working Across Time Zones & Cultures",
+  "titleMm": "ယဉ်ကျေးမှုနှင့် အချိန်ဇုန်မတူသော အဖွဲ့များကြား လုပ်ကိုင်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u8-l3",
+  "slides": [
+    {
+      "id": "b2-u8-l2-s1",
+      "type": "intro",
+      "titleEn": "Decoding Direct vs. Indirect Feedback",
+      "titleMm": "တိုက်ရိုက်နှင့် သွယ်ဝိုက်အကြံပြုချက်များကို နားလည်ခြင်း",
+      "scenarioEn": "Yangon project manager Ma Zin, Amsterdam product lead Lars, and Tokyo partner Kenji debrief after a tense call where Dutch bluntness collided with polite Asian indirectness.",
+      "scenarioMm": "ရန်ကုန်မှ ပရောဂျက်မန်နေဂျာ မဇင်၊ အမ်စတာဒမ်မှ ထုတ်ကုန်ခေါင်းဆောင် Lars နှင့် တိုကျိုမှ မိတ်ဖက် Kenji တို့ တိုက်ရိုက်ပြောဆိုမှုနှင့် ယဉ်ကျေးစွာသွယ်ဝိုက်ပြောဆိုမှုကြား နားလည်မှုလွဲမှားခဲ့ပုံကို ပြန်လည်ဆွေးနွေးနေကြပါသည်။",
+      "goalEn": "Follow nuanced cultural reflections, 'get used to + V-ing', and negative inversions at natural 1.0x speed.",
+      "goalMm": "သဘာဝအမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုသော ယဉ်ကျေးမှုကွဲပြားချက်များနှင့် အဖွဲ့လိုက်ညှိနှိုင်းချက်များကို နားလည်ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u8-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Two Misunderstandings",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — နားလည်မှုလွဲမှားချက် (၂) ခုကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Focus on how Lars's directness was read and how Kenji's polite silence was misconstrued.",
+      "contextHintMm": "Lars ၏ တိုက်ရိုက်ပြောဆိုမှုနှင့် Kenji ၏ ယဉ်ကျေးစွာတိတ်ဆိတ်မှုတို့ကို မည်သို့လွဲမှားနားလည်ခဲ့ကြသနည်း အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Zin",
+          "gender": "female",
+          "en": "Before we close our retrospective, I think it's worth talking openly about communication styles. Little did I realize how differently our three offices handle disagreement.",
+          "mm": "ပြန်လည်သုံးသပ်ပွဲ မပိတ်ခင် ဆက်သွယ်ရေးပုံစံတွေအကြောင်း ပွင့်ပွင့်လင်းလင်းပြောကြရင် ကောင်းမယ်ထင်တယ်။ ကျွန်မတို့ရုံးသုံးရုံးက သဘောထားကွဲလွဲမှုကို ဒီလောက်ကွဲပြားစွာ ကိုင်တွယ်ကြမှန်း အစကမသိခဲ့ဘူး။"
+        },
+        {
+          "speaker": "Lars",
+          "gender": "male",
+          "en": "I'm glad you brought that up, Ma Zin. In Amsterdam, I'm used to saying 'This layout doesn't work' right away—we see directness as helpful, not personal.",
+          "mm": "အဲဒီအကြောင်း ထုတ်ပြောပေးလို့ ဝမ်းသာပါတယ် မဇင်။ အမ်စတာဒမ်မှာတော့ 'ဒီဒီဇိုင်းအဆင်မပြေဘူး' လို့ ချက်ချင်းပြောတာနဲ့ အသားကျနေတာ—တိုက်ရိုက်ပြောတာကို ပုဂ္ဂိုလ်ရေးတိုက်ခိုက်တာမဟုတ်ဘဲ ကူညီတာလို့ မြင်ကြတယ်။"
+        },
+        {
+          "speaker": "Kenji",
+          "gender": "male",
+          "en": "Whereas in Tokyo, we protect team harmony and hierarchy. When I said 'That timeline might be somewhat difficult,' I meant it wasn't feasible—yet Lars misconstrued my soft tone as a yes.",
+          "mm": "တိုကျိုမှာကျတော့ အဖွဲ့လိုက်သဟဇာတဖြစ်မှုနဲ့ အဆင့်အတန်းလေးစားမှုကို ထိန်းသိမ်းကြတယ်။ ကျွန်တော်က 'ဒီအချိန်ဇယား နည်းနည်းခက်ခဲနိုင်တယ်' လို့ပြောတာ လက်တွေ့မဖြစ်နိုင်ဘူးလို့ ဆိုလိုတာ—ဒါပေမဲ့ Lars က ကျွန်တော့်လေသံပျော့တာကို သဘောတူတယ်လို့ လွဲမှားကောက်ယူသွားတယ်။"
+        },
+        {
+          "speaker": "Ma Zin",
+          "gender": "female",
+          "en": "Exactly the same in Yangon! Rarely do junior team members interrupt a senior lead during a live call, so polite silence shouldn't be mistaken for full approval.",
+          "mm": "ရန်ကုန်မှာလည်း အတူတူပါပဲ! အစည်းအဝေးတိုက်ရိုက်ပြောနေတုန်း ဂျူနီယာဝန်ထမ်းတွေက အကြီးတန်းခေါင်းဆောင်ကို ဖြတ်ပြောခဲလို့ ယဉ်ကျေးစွာတိတ်ဆိတ်နေတာကို အပြည့်အဝထောက်ခံတယ်လို့ မထင်သင့်ပါဘူး။"
+        },
+        {
+          "speaker": "Lars",
+          "gender": "male",
+          "en": "That explains so much. I can definitely get used to softening my critique and pausing to invite quieter voices before we lock in a decision.",
+          "mm": "အခုမှ အများကြီးရှင်းသွားတော့တယ်။ ကျွန်တော် ဝေဖန်ချက်ကို ပိုပျော့ပျောင်းအောင်ပြောပြီး ဆုံးဖြတ်ချက်မချခင် တိတ်နေသူတွေရဲ့အမြင်ကို မေးမြန်းတတ်အောင် သေချာပေါက် လေ့ကျင့်အသားကျအောင်လုပ်ပါမယ်။"
+        },
+        {
+          "speaker": "Kenji",
+          "gender": "male",
+          "en": "And on our side, we'll follow up every call with a brief written recap stating clear red, yellow, or green status so no nuance gets lost.",
+          "mm": "ကျွန်တော်တို့ဘက်ကလည်း ဖုန်းခေါ်ဆိုမှုတိုင်းအပြီးမှာ အနီ၊ အဝါ၊ အစိမ်း အခြေအနေရှင်းရှင်းလင်းလင်းပါတဲ့ စာတိုအနှစ်ချုပ် ပို့ပေးပါမယ်—ဒါဆို ဘယ်အနုစိတ်အဓိပ္ပာယ်မှ လွတ်မသွားတော့ဘူးပေါ့။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u8-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot the Adaptation & Inversion Cues",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — Adaptation နှင့် Inversion စကားစုများကို ရှာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for 'Little did I realize', 'I'm used to saying', 'Rarely do junior team members', and 'get used to softening'.",
+      "contextHintMm": "'Little did I realize'၊ 'I'm used to saying'၊ 'Rarely do junior team members' နှင့် 'get used to softening' တို့ကို သတိပြုနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Zin",
+          "gender": "female",
+          "en": "Before we close our retrospective, I think it's worth talking openly about communication styles. Little did I realize how differently our three offices handle disagreement.",
+          "mm": "ပြန်လည်သုံးသပ်ပွဲ မပိတ်ခင် ဆက်သွယ်ရေးပုံစံတွေအကြောင်း ပွင့်ပွင့်လင်းလင်းပြောကြရင် ကောင်းမယ်ထင်တယ်။ ကျွန်မတို့ရုံးသုံးရုံးက သဘောထားကွဲလွဲမှုကို ဒီလောက်ကွဲပြားစွာ ကိုင်တွယ်ကြမှန်း အစကမသိခဲ့ဘူး။"
+        },
+        {
+          "speaker": "Lars",
+          "gender": "male",
+          "en": "I'm glad you brought that up, Ma Zin. In Amsterdam, I'm used to saying 'This layout doesn't work' right away—we see directness as helpful, not personal.",
+          "mm": "အဲဒီအကြောင်း ထုတ်ပြောပေးလို့ ဝမ်းသာပါတယ် မဇင်။ အမ်စတာဒမ်မှာတော့ 'ဒီဒီဇိုင်းအဆင်မပြေဘူး' လို့ ချက်ချင်းပြောတာနဲ့ အသားကျနေတာ—တိုက်ရိုက်ပြောတာကို ပုဂ္ဂိုလ်ရေးတိုက်ခိုက်တာမဟုတ်ဘဲ ကူညီတာလို့ မြင်ကြတယ်။"
+        },
+        {
+          "speaker": "Kenji",
+          "gender": "male",
+          "en": "Whereas in Tokyo, we protect team harmony and hierarchy. When I said 'That timeline might be somewhat difficult,' I meant it wasn't feasible—yet Lars misconstrued my soft tone as a yes.",
+          "mm": "တိုကျိုမှာကျတော့ အဖွဲ့လိုက်သဟဇာတဖြစ်မှုနဲ့ အဆင့်အတန်းလေးစားမှုကို ထိန်းသိမ်းကြတယ်။ ကျွန်တော်က 'ဒီအချိန်ဇယား နည်းနည်းခက်ခဲနိုင်တယ်' လို့ပြောတာ လက်တွေ့မဖြစ်နိုင်ဘူးလို့ ဆိုလိုတာ—ဒါပေမဲ့ Lars က ကျွန်တော့်လေသံပျော့တာကို သဘောတူတယ်လို့ လွဲမှားကောက်ယူသွားတယ်။"
+        },
+        {
+          "speaker": "Ma Zin",
+          "gender": "female",
+          "en": "Exactly the same in Yangon! Rarely do junior team members interrupt a senior lead during a live call, so polite silence shouldn't be mistaken for full approval.",
+          "mm": "ရန်ကုန်မှာလည်း အတူတူပါပဲ! အစည်းအဝေးတိုက်ရိုက်ပြောနေတုန်း ဂျူနီယာဝန်ထမ်းတွေက အကြီးတန်းခေါင်းဆောင်ကို ဖြတ်ပြောခဲလို့ ယဉ်ကျေးစွာတိတ်ဆိတ်နေတာကို အပြည့်အဝထောက်ခံတယ်လို့ မထင်သင့်ပါဘူး။"
+        },
+        {
+          "speaker": "Lars",
+          "gender": "male",
+          "en": "That explains so much. I can definitely get used to softening my critique and pausing to invite quieter voices before we lock in a decision.",
+          "mm": "အခုမှ အများကြီးရှင်းသွားတော့တယ်။ ကျွန်တော် ဝေဖန်ချက်ကို ပိုပျော့ပျောင်းအောင်ပြောပြီး ဆုံးဖြတ်ချက်မချခင် တိတ်နေသူတွေရဲ့အမြင်ကို မေးမြန်းတတ်အောင် သေချာပေါက် လေ့ကျင့်အသားကျအောင်လုပ်ပါမယ်။"
+        },
+        {
+          "speaker": "Kenji",
+          "gender": "male",
+          "en": "And on our side, we'll follow up every call with a brief written recap stating clear red, yellow, or green status so no nuance gets lost.",
+          "mm": "ကျွန်တော်တို့ဘက်ကလည်း ဖုန်းခေါ်ဆိုမှုတိုင်းအပြီးမှာ အနီ၊ အဝါ၊ အစိမ်း အခြေအနေရှင်းရှင်းလင်းလင်းပါတဲ့ စာတိုအနှစ်ချုပ် ပို့ပေးပါမယ်—ဒါဆို ဘယ်အနုစိတ်အဓိပ္ပာယ်မှ လွတ်မသွားတော့ဘူးပေါ့။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u8-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Tricky Borrowed Words in Cross-Cultural English",
+      "titleMm": "အသံထွက်လေ့ကျင့်ချက် — ယဉ်ကျေးမှုဆိုင်ရာ ဝေါဟာရများ၏ အသံထွက်",
+      "focusSound": "ET-i-quette, HI-er-ar-chy (ch = /k/), and NU-ance",
+      "tipEn": "Several cultural words come from French or Greek, so their spelling can fool learners: 'etiquette' ends in /-ket/ (not 'cute'), 'hierarchy' has a hard /k/ sound in '-chy', and 'nuance' stresses the first syllable.",
+      "tipMm": "ယဉ်ကျေးမှုဆိုင်ရာ စကားလုံးအချို့ဟာ ပြင်သစ်နဲ့ ဂရိဘာသာကနေ ဆင်းသက်လာလို့ စာလုံးပေါင်းနဲ့ အသံထွက် ကွာခြားတတ်ပါတယ်။ 'etiquette' ကို အက်-တီ-ကက်တ်၊ 'hierarchy' မှာ -chy ကို 'ကီ' အသံထွက်ပါ။",
+      "examples": [
+        {
+          "en": "ET-i-quette (/ˈet.ɪ.ket/)",
+          "mm": "အက်-တီ-ကက်တ် (နောက်ဆုံး -quette ကို 'ကက်တ်' ထွက်ပါ)"
+        },
+        {
+          "en": "HI-er-ar-chy (/ˈhaɪə.rɑː.ki/)",
+          "mm": "ဟိုင်း-ယ-ရာ-ကီ (chy ကို 'ကီ' ထွက်ပါ)"
+        },
+        {
+          "en": "NU-ance (/ˈnjuː.ɑːns/)",
+          "mm": "နျူး-အန့်စ် (NU ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "b2-u8-l2-s5",
+      "type": "mcq",
+      "titleEn": "Decode Kenji's Remark",
+      "titleMm": "Kenji ၏ ဆိုလိုရင်းကို စစ်ဆေးပါ",
+      "promptEn": "What did Kenji actually mean when he said, 'That timeline might be somewhat difficult'?",
+      "promptMm": "Kenji က 'ဒီအချိန်ဇယား နည်းနည်းခက်ခဲနိုင်တယ်' ဟု ပြောလိုက်သောအခါ သူအမှန်တကယ် ဘာကိုဆိုလိုခဲ့သနည်း။",
+      "audioText": "When I said 'That timeline might be somewhat difficult,' I meant it wasn't feasible—yet Lars misconstrued my soft tone as a yes.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "He agreed completely and could finish early.",
+          "textMm": "အပြည့်အဝသဘောတူပြီး စောစောပြီးနိုင်သည်ဟု ဆိုလိုသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "He meant the timeline was not feasible, expressed indirectly to keep harmony.",
+          "textMm": "အဖွဲ့လိုက်သဟဇာတဖြစ်မှုကို ထိန်းသိမ်းရင်း အချိန်ဇယားမှာ လက်တွေ့မဖြစ်နိုင်ကြောင်း သွယ်ဝိုက်ပြောခြင်းဖြစ်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "He wanted to cancel the entire partnership.",
+          "textMm": "မိတ်ဖက်ဆက်ဆံရေးတစ်ခုလုံး ဖျက်သိမ်းလိုခြင်းဖြစ်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "He hadn't read the project schedule yet.",
+          "textMm": "ပရောဂျက်အချိန်ဇယားကို မဖတ်ရသေးခြင်းဖြစ်သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! In high-context cultures, 'somewhat difficult' is often a polite, indirect 'no'.",
+      "feedbackMm": "မှန်ပါတယ်။ High-context ယဉ်ကျေးမှုတွေမှာ 'somewhat difficult' ဆိုတာ ယဉ်ကျေးစွာ သွယ်ဝိုက်ငြင်းဆိုတာပါ။"
+    },
+    {
+      "id": "b2-u8-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Written Follow-Up Solution",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — စာတိုအနှစ်ချုပ် ဖြေရှင်းနည်း",
+      "promptEn": "Listen to Kenji's closing proposal and decide whether the statement is true or false.",
+      "promptMm": "Kenji ၏ နိဂုံးချုပ်အကြံပြုချက်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "audioText": "And on our side, we'll follow up every call with a brief written recap stating clear red, yellow, or green status so no nuance gets lost.",
+      "statementEn": "Kenji suggests using a clear red, yellow, or green status in written recaps after every call.",
+      "statementMm": "ဖုန်းခေါ်ဆိုမှုတိုင်းအပြီး စာတိုအနှစ်ချုပ်တွင် အနီ၊ အဝါ၊ အစိမ်း အခြေအနေရှင်းရှင်းလင်းလင်း ထည့်သွင်းရန် Kenji က အကြံပြုသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Color-coded written recaps bridge indirect spoken nuance and clear operational alignment.",
+      "feedbackMm": "မှန်ပါတယ်။ အရောင်ခွဲခြားဖော်ပြတဲ့ စာတိုအနှစ်ချုပ်က သွယ်ဝိုက်ပြောဆိုမှုနဲ့ တိကျတဲ့အလုပ်သဘောတူညီချက်ကို ပေါင်းကူးပေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u8-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Exact Verb Recall",
+      "titleMm": "ကြားလိုက်ရသော ကြိယာကို ပြန်လည်ဖြည့်စွက်ပါ",
+      "promptEn": "Listen and type the exact verb Kenji uses meaning 'misinterpreted' (Past Simple).",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး 'လွဲမှားကောက်ယူခဲ့သည်' ဟု အဓိပ္ပာယ်ရသော Kenji သုံးလိုက်သည့် ကြိယာ (Past Simple) ကို ရိုက်ထည့်ပါ။",
+      "audioText": "When I said 'That timeline might be somewhat difficult,' I meant it wasn't feasible—yet Lars misconstrued my soft tone as a yes.",
+      "mode": "type",
+      "sentenceParts": [
+        "Lars ",
+        " my soft tone as a yes."
+      ],
+      "correctAnswers": [
+        "misconstrued"
+      ],
+      "hintMm": "misconstrue ၏ Past Simple (misconstrued) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Misconstrued X as Y' is a sharp B2/C1 collocation for cross-cultural communication.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'misconstrued X as Y' ဆိုတာ တစ်ခုကို အခြားတစ်ခုအဖြစ် လွဲမှားကောက်ယူတာကို ဖော်ပြတဲ့ B2/C1 အသုံးပါ။"
+    },
+    {
+      "id": "b2-u8-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "see directness as helpful, not personal",
+          "mm": "တိုက်ရိုက်ပြောဆိုမှုကို ပုဂ္ဂိုလ်ရေးမဟုတ်ဘဲ ကူညီမှုအဖြစ် မြင်သည်"
+        },
+        {
+          "en": "misconstrued my soft tone as a yes",
+          "mm": "ကျွန်တော့်လေသံပျော့တာကို သဘောတူတယ်လို့ လွဲမှားကောက်ယူသွားသည်"
+        },
+        {
+          "en": "get used to softening my critique",
+          "mm": "ဝေဖန်ချက်ကို ပိုပျော့ပျောင်းအောင်ပြောတတ်ဖို့ အသားကျအောင်လုပ်သည်"
+        }
+      ],
+      "closingNoteEn": "Now let's practice explaining cultural etiquette and bridging feedback styles out loud.",
+      "closingNoteMm": "အခုတော့ ယဉ်ကျေးမှုကျင့်ဝတ်တွေကို ရှင်းပြပြီး မတူညီတဲ့ဆက်ဆံရေးပုံစံတွေကို ညှိနှိုင်းပြောဆိုတတ်အောင် လေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

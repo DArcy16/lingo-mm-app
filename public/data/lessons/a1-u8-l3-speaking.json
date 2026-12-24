@@ -1,0 +1,158 @@
+{
+  "lessonId": "a1-u8-l3",
+  "unitId": "a1-u8",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Home & Rooms: Speaking & Shadowing",
+  "titleMm": "အိမ်နှင့် အခန်းများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u8-l4",
+  "slides": [
+    {
+      "id": "a1-u8-l3-s1",
+      "type": "intro",
+      "titleEn": "Talk About Your Home",
+      "titleMm": "ကိုယ့်အိမ်အကြောင်း ပြောပြမယ်",
+      "scenarioEn": "Now it's your turn to speak! Practice clear rhythm and answer questions about your apartment and rooms.",
+      "scenarioMm": "အခု သင့်အလှည့်ပါ! အသံဖိအားနဲ့ စည်းချက်မှန်အောင် လေ့ကျင့်ပြီး ကိုယ့်အိမ်နဲ့ အခန်းတွေအကြောင်း သဘာဝကျကျ ဖြေတတ်အောင် လေ့ကျင့်ကြမယ်။",
+      "goalEn": "Describe your rooms aloud and answer simple questions in a roleplay.",
+      "goalMm": "ကိုယ့်အခန်းတွေအကြောင်း အသံထွက်ပြောပြီး အမေးအဖြေ Roleplay မှာ ယုံကြည်မှုရှိရှိ ပြန်ဖြေနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "balcony", "mm": "ဝရန်တာ", "phonetic": "ဘယ်လ်-က-နီ" },
+        { "word": "chair", "mm": "ကုလားထိုင်", "phonetic": "ချဲ(ရ်)" },
+        { "word": "small table", "mm": "စားပွဲသေးသေးလေး", "phonetic": "စမောလ် တေဘယ်လ်" }
+      ]
+    },
+    {
+      "id": "a1-u8-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံဖိအား လေ့ကျင့်ခြင်း",
+      "targetPhrase": "There is a balcony.",
+      "syllables": [
+        { "text": "There", "stressed": false },
+        { "text": "is", "stressed": false },
+        { "text": "a", "stressed": false },
+        { "text": "BAL", "stressed": true },
+        { "text": "co", "stressed": false },
+        { "text": "ny", "stressed": false }
+      ],
+      "mmPhonetic": "သဲ(ရ်) အစ်(စ်) အ ဘယ်လ်-က-နီ",
+      "meaningMm": "ဝရန်တာတစ်ခု ရှိတယ်။",
+      "usageTipMm": "'balcony' မှာ ပထမအသံ 'BAL' ကို ဖိပြီး ကျန်တဲ့ '-co-ny' ကို ပေါ့ပေါ့လေး ထွက်ပါ။"
+    },
+    {
+      "id": "a1-u8-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Your Bedroom",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁)",
+      "promptEn": "Listen once, then repeat smoothly at the same pace.",
+      "promptMm": "တစ်ခေါက်နားထောင်ပြီး အသံအမြန်နှုန်းအတိုင်း လိုက်ပြောကြည့်ပါ။",
+      "targetText": "My bedroom has a big window.",
+      "mmPhonetic": "မိုင် ဘက်ဒ်ရွမ်း ဟက်(စ်) အ ဘစ်ဂ် ဝင်းဒိုး",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u8-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: The Kitchen",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂)",
+      "promptEn": "Notice the '-s' sound at the end of 'chairs'. Repeat clearly!",
+      "promptMm": "'chairs' ရဲ့ အဆုံး 's' အသံလေးကို ဂရုစိုက်ပြီး ကြည်ကြည်လင်လင် လိုက်ပြောပါ။",
+      "targetText": "There are two chairs in the kitchen.",
+      "mmPhonetic": "သဲ(ရ်) အာ တူး ချဲ(စ်) အင် သယ် ကစ်ချင်",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u8-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: How Many Bedrooms?",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၁)",
+      "partnerName": "Emma",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "How many bedrooms are in your apartment?",
+      "partnerLineMm": "မင်းတိုက်ခန်းမှာ အိပ်ခန်း ဘယ်နှခန်းရှိလဲ?",
+      "userPromptEn": "There are two bedrooms in my apartment.",
+      "userPromptMm": "ကျွန်တော့်တိုက်ခန်းမှာ အိပ်ခန်းနှစ်ခန်း ရှိပါတယ်။",
+      "expectedKeywords": ["two", "bedrooms", "apartment"]
+    },
+    {
+      "id": "a1-u8-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Inside the Living Room",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၂)",
+      "partnerName": "Daniel",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "What is in your living room?",
+      "partnerLineMm": "မင်းတို့ဧည့်ခန်းထဲမှာ ဘာတွေရှိလဲ?",
+      "userPromptEn": "There is a sofa and a small table.",
+      "userPromptMm": "ဆိုဖာတစ်လုံးနဲ့ စားပွဲသေးသေးလေးတစ်လုံး ရှိပါတယ်။",
+      "expectedKeywords": ["sofa", "table"]
+    },
+    {
+      "id": "a1-u8-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Natural Reply",
+      "titleMm": "သဘာဝကျတဲ့ အဖြေကို ရွေးပါ",
+      "promptEn": "Your friend asks: 'Is your bedroom quiet?' What is the best reply?",
+      "promptMm": "သူငယ်ချင်းက 'Is your bedroom quiet?' (မင်းအိပ်ခန်းက တိတ်ဆိတ်လား?) လို့မေးရင် ဘယ်လိုပြန်ဖြေမလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Yes, it is very quiet and clean.", "textMm": "ဟုတ်တယ်၊ အရမ်းတိတ်ဆိတ်ပြီး သန့်ရှင်းတယ်။" },
+        { "id": "b", "textEn": "There are two kitchens.", "textMm": "မီးဖိုချောင်နှစ်ခု ရှိတယ်။" },
+        { "id": "c", "textEn": "Yes, I am a sofa.", "textMm": "ဟုတ်တယ်၊ ငါက ဆိုဖာပါ။" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Natural and clear! You answered directly using 'it is'.",
+      "feedbackMm": "အရမ်းသဘာဝကျပါတယ်! အခန်းကို ရည်ညွှန်းတဲ့အခါ 'it is' နဲ့ တိုက်ရိုက်ပြန်ဖြေနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l3-s8",
+      "type": "word_order",
+      "titleEn": "Ask a Question",
+      "titleMm": "မေးခွန်းဝါကျ စီပါ",
+      "promptEn": "Arrange the words to ask if an apartment has a balcony.",
+      "promptMm": "တိုက်ခန်းမှာ ဝရန်တာရှိလားလို့ မေးတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မင်းတိုက်ခန်းမှာ ဝရန်တာ ရှိလား?",
+      "scrambledWords": ["a balcony", "in your apartment?", "there", "Is"],
+      "correctOrder": ["Is", "there", "a balcony", "in your apartment?"],
+      "feedbackEn": "Great job! For questions, flip 'There is' to 'Is there...?'",
+      "feedbackMm": "တော်လိုက်တာ! မေးခွန်းမေးတဲ့အခါ 'There is' ကို ပြောင်းပြန်လှန်ပြီး 'Is there...?' လို့ မေးရပါတယ်။",
+      "srsSeed": {
+        "term": "Is there a balcony?",
+        "meaningMm": "ဝရန်တာ ရှိလား?",
+        "exampleEn": "Is there a balcony in your apartment?"
+      }
+    },
+    {
+      "id": "a1-u8-l3-s9",
+      "type": "fill_blank",
+      "titleEn": "Complete the Room Description",
+      "titleMm": "အခန်းအကြောင်း ပြောဆိုမှု ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Choose the right word to complete the spoken sentence.",
+      "promptMm": "ပြောဆိုတဲ့ဝါကျမှန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["There ", " three chairs in the dining area."],
+      "correctAnswers": ["are"],
+      "wordBank": ["are", "is", "has"],
+      "hintMm": "'three chairs' က ၃ လုံး (အများ) ဖြစ်ပါတယ်။",
+      "feedbackEn": "Correct! Use 'There are' before plural nouns like 'three chairs'.",
+      "feedbackMm": "မှန်ပါတယ်! 'three chairs' လို အများနာမ်ရှေ့မှာ 'There are' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u8-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "There is a BAL-co-ny.", "mm": "ဝရန်တာတစ်ခု ရှိတယ်။" },
+        { "en": "My bedroom has a big window.", "mm": "ကျွန်တော့်အိပ်ခန်းမှာ ပြတင်းပေါက်အကြီးကြီး ရှိတယ်။" },
+        { "en": "Is there a balcony in your apartment?", "mm": "မင်းတိုက်ခန်းမှာ ဝရန်တာ ရှိလား?" },
+        { "en": "There is a sofa and a small table.", "mm": "ဆိုဖာတစ်လုံးနဲ့ စားပွဲသေးသေးလေးတစ်လုံး ရှိတယ်။" }
+      ],
+      "closingNoteEn": "Awesome speaking practice! Next, read a real chat message about a new home.",
+      "closingNoteMm": "ပြောဆိုမှုလေ့ကျင့်ခန်း ပြီးသွားပြီ! နောက်သင်ခန်းစာမှာ အိမ်အသစ်အကြောင်း Chat message လေး ဖတ်ကြည့်ရအောင်။"
+    }
+  ]
+}

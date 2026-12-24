@@ -1,0 +1,183 @@
+{
+  "lessonId": "b2-u7-l4",
+  "unitId": "b2-u7",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "Why Constant Availability Hurts Both Health and Output",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — အချိန်ပြည့်အသင့်ရှိနေခြင်းက ကျန်းမာရေးရော အလုပ်ရလဒ်ကိုပါ ဘာကြောင့် ထိခိုက်စေသနည်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u7-l5",
+  "slides": [
+    {
+      "id": "b2-u7-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading an Organizational Psychology Feature",
+      "titleMm": "လုပ်ငန်းခွင်စိတ်ပညာနှင့် ကျန်းမာရေးဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Many teams confuse fast midnight replies with high performance. Read this B2 feature from Modern Workplace & Health Review to see what neuroscience says about rest, detachment, and real productivity.",
+      "scenarioMm": "အဖွဲ့အများစုက ညသန်းခေါင်မှာ မြန်မြန်စာပြန်နိုင်တာကို စွမ်းဆောင်ရည်ကောင်းတယ်လို့ ထင်မှတ်မှားတတ်ကြပါတယ်။ အနားယူခြင်းနဲ့ အမှန်တကယ်အလုပ်ဖြစ်ထွန်းမှုအကြောင်း ဒီ B2 ဆောင်းပါးမှာ ဖတ်ရှုလေ့လာပါ။",
+      "goalEn": "Analyze psychological cause-and-effect evidence and master 6 workplace-health terms.",
+      "goalMm": "စိတ်ပညာနှင့် ကျန်းမာရေးဆိုင်ရာ အထောက်အထားများကို ဖတ်ရှုနားလည်ပြီး ဝေါဟာရ (၆) လုံးကို ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "b2-u7-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Why Constant Availability Hurts Both Health and Output",
+      "titleMm": "အချိန်ပြည့်အသင့်ရှိနေခြင်းက ကျန်းမာရေးရော အလုပ်ရလဒ်ကိုပါ ဘာကြောင့် ထိခိုက်စေသနည်း",
+      "format": "article",
+      "senderOrAuthor": "Modern Workplace & Health Review",
+      "paragraphs": [
+        "In hybrid workplaces, the boundary between office hours and personal rest has grown razor-thin. Many employees glance at chat notifications during dinner or answer quick emails before bed, assuming that constant availability proves dedication. Yet occupational health studies show that this habit triggers chronic low-grade stress even when total hours worked barely change.",
+        "The reason lies in how the human brain recovers. Deep creative problem-solving depends on true psychological detachment—periods when your mind completely steps away from work demands. Without real detachment, cognitive overload accumulates quietly, resulting in slower decision-making, more careless errors, and persistent daytime fatigue.",
+        "Forward-looking companies therefore treat recovery as a performance system rather than a personal perk. They shift routine updates to asynchronous tools, insist that managers avoid late-night pings unless an outage occurs, and train leads to delegate evenly before workloads peak.",
+        "When teams adopt proactive rest norms, the payoff is measurable: fewer sick days, higher retention, and sharper focus during core hours. Sustainable excellence is not built on endless availability; it is built on protecting the stamina that makes great work possible."
+      ],
+      "glossary": [
+        {
+          "word": "detachment",
+          "mm": "အလုပ်အတွေးများမှ စိတ်ကို လုံးဝခွာထုတ်အနားပေးခြင်း"
+        },
+        {
+          "word": "cognitive",
+          "mm": "ဦးနှောက်၏ တွေးခေါ်မှု၊ မှတ်ဉာဏ်နှင့် ဆုံးဖြတ်နိုင်စွမ်းဆိုင်ရာ"
+        },
+        {
+          "word": "overload",
+          "mm": "ခံနိုင်ရည်ထက် ကျော်လွန်သော ဝန်ပိမှု"
+        },
+        {
+          "word": "fatigue",
+          "mm": "စိတ်ရောကိုယ်ပါ ပြင်းထန်စွာ ပင်ပန်းနွမ်းနယ်မှု"
+        },
+        {
+          "word": "asynchronous",
+          "mm": "တစ်ပြိုင်နက်တည်း ချက်ချင်းပြန်ဖြေရန်မလိုဘဲ မိမိအဆင်ပြေချိန်တွင် တုံ့ပြန်နိုင်သော"
+        },
+        {
+          "word": "proactive",
+          "mm": "ပြဿနာမဖြစ်မီ ကြိုတင်ကာကွယ်ဆောင်ရွက်သော"
+        }
+      ]
+    },
+    {
+      "id": "b2-u7-l4-s3",
+      "type": "mcq",
+      "titleEn": "Why Psychological Detachment Matters",
+      "titleMm": "စိတ်ကို အလုပ်မှခွာထုတ်အနားပေးခြင်း၏ အရေးပါမှု",
+      "promptEn": "According to paragraph 2, what happens when employees do not get true psychological detachment from work?",
+      "promptMm": "ဒုတိယစာပိုဒ်အရ ဝန်ထမ်းများ အလုပ်မှစိတ်ကို လုံးဝခွာထုတ်အနားမယူနိုင်သောအခါ ဘာဖြစ်တတ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Their creative problem-solving speed doubles overnight.",
+          "textMm": "ဖန်တီးမှုပြဿနာဖြေရှင်းနိုင်စွမ်း ညတွင်းချင်း နှစ်ဆတက်လာသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Cognitive overload builds up, causing slower decisions, more errors, and daytime fatigue.",
+          "textMm": "ဦးနှောက်ဝန်ပိမှု စုပုံလာပြီး ဆုံးဖြတ်ချက်နှေးကွေးခြင်း၊ အမှားများခြင်းနှင့် နေ့ဘက်ပင်ပန်းနွမ်းနယ်ခြင်းတို့ ဖြစ်စေသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "They stop receiving asynchronous updates.",
+          "textMm": "Asynchronous အစီရင်ခံချက်များ မရရှိတော့ပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Their total working hours drop sharply.",
+          "textMm": "စုစုပေါင်းအလုပ်ချိန် သိသိသာသာ လျော့ကျသွားသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Without true mental detachment, cognitive overload quietly undermines speed, accuracy, and energy.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ စိတ်ကို အလုပ်ကနေ တကယ်ခွာထုတ်အနားမပေးနိုင်ရင် ဦးနှောက်ဝန်ပိပြီး ဆုံးဖြတ်ချက်နှေးတာနဲ့ အမှားများတာတွေ ဖြစ်လာပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: How Leading Companies View Recovery",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — ဦးဆောင်ကုမ္ပဏီများ၏ အနားယူမှုအပေါ်အမြင်",
+      "promptEn": "Read the excerpt and decide whether the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "excerptEn": "Forward-looking companies therefore treat recovery as a performance system rather than a personal perk.",
+      "statementEn": "Forward-looking companies view employee rest primarily as an optional personal perk rather than part of high performance.",
+      "statementMm": "အမြော်အမြင်ရှိသော ကုမ္ပဏီများသည် ဝန်ထမ်းအနားယူခြင်းကို စွမ်းဆောင်ရည်စနစ်အစား ရွေးချယ်ခွင့်သက်သက် အပိုခံစားခွင့်အဖြစ်သာ သဘောထားကြသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The excerpt states the exact opposite: they treat recovery as a performance system rather than a personal perk.",
+      "feedbackMm": "မှားပါတယ်။ အနားယူခြင်းကို အပိုခံစားခွင့်သက်သက်မဟုတ်ဘဲ စွမ်းဆောင်ရည်မြှင့်တင်ရေးစနစ်တစ်ခုအဖြစ် သဘောထားကြတယ်လို့ ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l4-s5",
+      "type": "mcq",
+      "titleEn": "Subjunctive in Action",
+      "titleMm": "စာသားအတွင်းမှ Subjunctive အသုံးအနှုန်း",
+      "promptEn": "In paragraph 3, why does the author write 'insist that managers avoid' (and not 'avoided')?",
+      "promptMm": "တတိယစာပိုဒ်တွင် စာရေးသူက ဘာကြောင့် 'insist that managers avoid' ဟု မူရင်းကြိယာပုံစံဖြင့် ရေးထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because 'insist that' takes the formal subjunctive base verb to express a strong policy rule.",
+          "textMm": "'insist that' နောက်တွင် ခိုင်မာသောမူဝါဒကိုဖော်ပြရန် တရားဝင် Subjunctive မူရင်းကြိယာကို သုံးသောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Because the action already finished last year.",
+          "textMm": "လုပ်ရပ်မှာ မနှစ်ကတည်းက ပြီးဆုံးသွားသောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Because 'avoid' is an irregular noun.",
+          "textMm": "'avoid' မှာ နာမ်တစ်ခုဖြစ်သောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Because managers are allowed to message anytime.",
+          "textMm": "မန်နေဂျာများ အချိန်မရွေး မက်ဆေ့ချ်ပို့ခွင့်ရှိသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! Verbs of strong policy ('insist', 'recommend', 'require') trigger the subjunctive base form.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ ခိုင်မာတဲ့မူဝါဒအကြံပြုကြိယာတွေနောက်မှာ Subjunctive မူရင်းကြိယာကို သုံးပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Key Workplace Term in Context",
+      "titleMm": "စာသားအတွင်းမှ အဓိကဝေါဟာရ ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing adjective from paragraph 4 meaning 'acting in advance to prevent a problem before it happens'.",
+      "promptMm": "စတုတ္ထစာပိုဒ်ထဲမှ 'ပြဿနာမဖြစ်မီ ကြိုတင်ကာကွယ်ဆောင်ရွက်သော' ဟု အဓိပ္ပာယ်ရသော နာမဝိသေသနကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "When teams adopt ",
+        " rest norms, they see fewer sick days and sharper focus."
+      ],
+      "correctAnswers": [
+        "proactive"
+      ],
+      "hintMm": "p- ဖြင့်စသော နာမဝိသေသန (proactive) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Nailed it! 'Proactive' is one of the most useful B2/C1 adjectives in leadership and health.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'proactive' ဆိုတာ ပြဿနာဖြစ်မှလိုက်ရှင်းတာမဟုတ်ဘဲ ကြိုတင်ကာကွယ်ဆောင်ရွက်တာကို ခေါ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "psychological detachment / cognitive overload",
+          "mm": "စိတ်ကိုအလုပ်မှခွာထုတ်အနားပေးခြင်း / ဦးနှောက်ဝန်ပိမှု"
+        },
+        {
+          "en": "asynchronous tools / proactive rest norms",
+          "mm": "တစ်ပြိုင်နက်ပြန်ဖြေရန်မလိုသောစနစ် / ကြိုတင်ကာကွယ်အနားယူမှုစည်းကမ်း"
+        },
+        {
+          "en": "treat recovery as a performance system",
+          "mm": "အနားယူခြင်းကို စွမ်းဆောင်ရည်စနစ်တစ်ခုအဖြစ် သဘောထားသည်"
+        }
+      ],
+      "closingNoteEn": "Next, write a concise B2 team well-being charter proposal combining subjunctive policy rules with clear business benefits.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ Subjunctive မူဝါဒစည်းကမ်းတွေနဲ့ လုပ်ငန်းအကျိုးကျေးဇူးကို တွဲဖက်ထားတဲ့ B2 အဖွဲ့လိုက်ကျန်းမာရေးစည်းကမ်းမူကြမ်း ရေးသားကြပါမယ်။"
+    }
+  ]
+}

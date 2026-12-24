@@ -1,0 +1,226 @@
+{
+  "lessonId": "c2-u2-l2",
+  "unitId": "c2-u2",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Cross-Cultural Synthesis: Listening Practice",
+  "titleMm": "ယဉ်ကျေးမှုစုံ ပေါင်းစပ်နားလည်မှု — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u2-l3",
+  "slides": [
+    {
+      "id": "c2-u2-l2-s1",
+      "type": "intro",
+      "titleEn": "Mediating a High-Context vs. Low-Context Breakdown",
+      "titleMm": "High-Context နှင့် Low-Context ယဉ်ကျေးမှုလွဲချော်မှုကို ညှိနှိုင်းနားထောင်ခြင်း",
+      "scenarioEn": "Listen to ASEAN mediator Daw Myat Noe, Nordic operations director Mr. Henrik Lind, and Yangon partner U Phyo Wai dissect how shared English fluency still masked opposite pragmatic rules.",
+      "scenarioMm": "အာဆီယံညှိနှိုင်းရေးမှူး ဒေါ်မြတ်နိုး၊ နော်ဒစ်လုပ်ငန်းဒါရိုက်တာ Mr. Henrik Lind နှင့် ရန်ကုန်မိတ်ဖက် ဦးဖြိုးဝေတို့က အင်္ဂလိပ်စကားကျွမ်းကျင်ပါလျက်နှင့် ယဉ်ကျေးမှုလွဲချော်ခဲ့ပုံကို ဆွေးနွေးသည်အား နားထောင်ပါ။",
+      "goalEn": "Identify pragmatic cues, cultural reframing, and operational syncretism at 1.1x native speed.",
+      "goalMm": "1.1x မြန်နှုန်းတွင် ဘာသာစကားအသုံးချမှုအချက်ပြများ၊ ယဉ်ကျေးမှုအမြင်ပြောင်းမှုနှင့် လက်တွေ့ပေါင်းစပ်ဖြေရှင်းနည်းတို့ကို ဖော်ထုတ်နိုင်မည်။"
+    },
+    {
+      "id": "c2-u2-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Unpacking the Misunderstanding",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အထင်လွဲမှု၏ အရင်းအမြစ်",
+      "speechRate": 1.1,
+      "contextHintEn": "Listen for what 'a little challenging' meant to U Phyo Wai versus how Henrik interpreted it.",
+      "contextHintMm": "'a little challenging' ဟူသော စကားကို ဦးဖြိုးဝေက မည်သို့ရည်ရွယ်ပြီး Henrik က မည်သို့နားလည်သွားသည်ကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Myat Noe",
+          "gender": "female",
+          "en": "Let's unpack why last month's Yangon–Copenhagen logistics meeting nearly stalled—despite both teams speaking fluent English. Henrik, how did the exchange feel from your side?",
+          "mm": "နှစ်ဖက်စလုံး အင်္ဂလိပ်စကား ကျွမ်းကျင်စွာ ပြောနိုင်ပါလျက်နဲ့ ပြီးခဲ့တဲ့လ ရန်ကုန်-ကိုပင်ဟေဂင် ထောက်ပံ့ပို့ဆောင်ရေး အစည်းအဝေး ဘာကြောင့် ရပ်တန့်လုနီးပါး ဖြစ်သွားလဲဆိုတာ သုံးသပ်ကြည့်ရအောင်။ Henrik၊ ခင်ဗျားဘက်က ဘယ်လိုခံစားခဲ့ရလဲ။"
+        },
+        {
+          "speaker": "Mr. Henrik Lind",
+          "gender": "male",
+          "en": "Candidly, I misread the pragmatics completely. When U Phyo Wai's team said the delivery window might be 'a little challenging,' I took it as a minor scheduling tweak. In Copenhagen, if a deadline is impossible, you say so flatly.",
+          "mm": "ပွင့်ပွင့်လင်းလင်းပြောရရင် ကျွန်တော်က pragmatics ကို လုံးဝအထင်လွဲသွားတာပါ။ ဦးဖြိုးဝေတို့အဖွဲ့က ပို့ဆောင်ချိန်ဟာ 'နည်းနည်းစိန်ခေါ်မှုရှိနိုင်တယ်' လို့ ပြောတော့ အသေးစားအချိန်ညှိမှုလောက်ပဲ ထင်လိုက်တယ်။ ကိုပင်ဟေဂင်မှာတော့ မဖြစ်နိုင်ဘူးဆိုရင် တိုက်ရိုက်ပဲပြောကြတာပါ။"
+        },
+        {
+          "speaker": "U Phyo Wai",
+          "gender": "male",
+          "en": "And from our side, Henrik's blunt counter-proposal initially felt startling. Far from being evasive, our indirect phrasing reflected Myanmar 'ah-nar-de'—preserving face for senior guests while signaling a serious port bottleneck.",
+          "mm": "ကျွန်တော်တို့ဘက်ကကြည့်တော့လည်း Henrik ရဲ့ တိုက်ရိုက်တုံ့ပြန်ချက်က အစပိုင်းမှာ အတော်လန့်သွားစေတယ်။ ရှောင်လွှဲချင်တာ လုံးဝမဟုတ်ဘဲ မြန်မာ့ 'အားနာခြင်း' ဓလေ့အရ အကြီးအကဲဧည့်သည်တွေ မျက်နှာမပျက်စေဘဲ ဆိပ်ကမ်းအခက်အခဲကြီးကို အချက်ပြလိုက်တာပါ။"
+        },
+        {
+          "speaker": "Daw Myat Noe",
+          "gender": "female",
+          "en": "That is classic high-context versus low-context friction. Whereas Nordic business culture foregrounds explicit candor as a sign of respect, Myanmar high-context norms privilege relational warmth and indirect face-saving.",
+          "mm": "ဒါဟာ high-context နဲ့ low-context ယဉ်ကျေးမှုနှစ်ခုကြားက ထုံးစံအတိုင်း ပွတ်တိုက်မှုပါပဲ။ နော်ဒစ်စီးပွားရေးယဉ်ကျေးမှုက ပွင့်လင်းတိုက်ရိုက်ပြောဆိုခြင်းကို လေးစားမှုအဖြစ် ရှေ့တန်းတင်ချိန်မှာ မြန်မာ့ high-context ဓလေ့က ဆက်ဆံရေးနွေးထွေးမှုနဲ့ မျက်နှာထိန်းသိမ်းမှုကို ဦးစားပေးပါတယ်။"
+        },
+        {
+          "speaker": "Mr. Henrik Lind",
+          "gender": "male",
+          "en": "Only when we named those unspoken rules aloud did our calibration click. Now we pair a written feasibility check with an informal tea-table debrief—true operational syncretism.",
+          "mm": "မပြောဘဲထားတဲ့ စည်းမျဉ်းတွေကို အသံထွက်ဖွင့်ပြောလိုက်မှပဲ ကျွန်တော်တို့ရဲ့ ချိန်ညှိမှုက အဆင်ပြေသွားတာပါ။ အခုဆိုရင် စာနဲ့တိကျစွာ စစ်ဆေးမှုကို အလွတ်သဘော လက်ဖက်ရည်ဝိုင်းဆွေးနွေးမှုနဲ့ တွဲဖက်လုပ်ဆောင်နေပါပြီ — တကယ့်လက်တွေ့ ယဉ်ကျေးမှုပေါင်းစပ်မှုပါပဲ။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u2-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Transcript & Pragmatic Analysis",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စာသားနှင့် ယဉ်ကျေးမှုခွဲခြမ်းစိတ်ဖြာချက်",
+      "speechRate": 1.1,
+      "contextHintEn": "Notice how Daw Myat Noe uses 'Whereas...' neutrally and Henrik closes with 'Only when...' inversion.",
+      "contextHintMm": "ဒေါ်မြတ်နိုး၏ ဘက်မလိုက်သော 'Whereas...' နှိုင်းယှဉ်ပုံနှင့် Henrik ၏ 'Only when...' inversion ပိတ်သိမ်းပုံကို လိုက်လံကြည့်ရှုပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Myat Noe",
+          "gender": "female",
+          "en": "Let's unpack why last month's Yangon–Copenhagen logistics meeting nearly stalled—despite both teams speaking fluent English. Henrik, how did the exchange feel from your side?",
+          "mm": "နှစ်ဖက်စလုံး အင်္ဂလိပ်စကား ကျွမ်းကျင်စွာ ပြောနိုင်ပါလျက်နဲ့ ပြီးခဲ့တဲ့လ ရန်ကုန်-ကိုပင်ဟေဂင် ထောက်ပံ့ပို့ဆောင်ရေး အစည်းအဝေး ဘာကြောင့် ရပ်တန့်လုနီးပါး ဖြစ်သွားလဲဆိုတာ သုံးသပ်ကြည့်ရအောင်။ Henrik၊ ခင်ဗျားဘက်က ဘယ်လိုခံစားခဲ့ရလဲ။"
+        },
+        {
+          "speaker": "Mr. Henrik Lind",
+          "gender": "male",
+          "en": "Candidly, I misread the pragmatics completely. When U Phyo Wai's team said the delivery window might be 'a little challenging,' I took it as a minor scheduling tweak. In Copenhagen, if a deadline is impossible, you say so flatly.",
+          "mm": "ပွင့်ပွင့်လင်းလင်းပြောရရင် ကျွန်တော်က pragmatics ကို လုံးဝအထင်လွဲသွားတာပါ။ ဦးဖြိုးဝေတို့အဖွဲ့က ပို့ဆောင်ချိန်ဟာ 'နည်းနည်းစိန်ခေါ်မှုရှိနိုင်တယ်' လို့ ပြောတော့ အသေးစားအချိန်ညှိမှုလောက်ပဲ ထင်လိုက်တယ်။ ကိုပင်ဟေဂင်မှာတော့ မဖြစ်နိုင်ဘူးဆိုရင် တိုက်ရိုက်ပဲပြောကြတာပါ။"
+        },
+        {
+          "speaker": "U Phyo Wai",
+          "gender": "male",
+          "en": "And from our side, Henrik's blunt counter-proposal initially felt startling. Far from being evasive, our indirect phrasing reflected Myanmar 'ah-nar-de'—preserving face for senior guests while signaling a serious port bottleneck.",
+          "mm": "ကျွန်တော်တို့ဘက်ကကြည့်တော့လည်း Henrik ရဲ့ တိုက်ရိုက်တုံ့ပြန်ချက်က အစပိုင်းမှာ အတော်လန့်သွားစေတယ်။ ရှောင်လွှဲချင်တာ လုံးဝမဟုတ်ဘဲ မြန်မာ့ 'အားနာခြင်း' ဓလေ့အရ အကြီးအကဲဧည့်သည်တွေ မျက်နှာမပျက်စေဘဲ ဆိပ်ကမ်းအခက်အခဲကြီးကို အချက်ပြလိုက်တာပါ။"
+        },
+        {
+          "speaker": "Daw Myat Noe",
+          "gender": "female",
+          "en": "That is classic high-context versus low-context friction. Whereas Nordic business culture foregrounds explicit candor as a sign of respect, Myanmar high-context norms privilege relational warmth and indirect face-saving.",
+          "mm": "ဒါဟာ high-context နဲ့ low-context ယဉ်ကျေးမှုနှစ်ခုကြားက ထုံးစံအတိုင်း ပွတ်တိုက်မှုပါပဲ။ နော်ဒစ်စီးပွားရေးယဉ်ကျေးမှုက ပွင့်လင်းတိုက်ရိုက်ပြောဆိုခြင်းကို လေးစားမှုအဖြစ် ရှေ့တန်းတင်ချိန်မှာ မြန်မာ့ high-context ဓလေ့က ဆက်ဆံရေးနွေးထွေးမှုနဲ့ မျက်နှာထိန်းသိမ်းမှုကို ဦးစားပေးပါတယ်။"
+        },
+        {
+          "speaker": "Mr. Henrik Lind",
+          "gender": "male",
+          "en": "Only when we named those unspoken rules aloud did our calibration click. Now we pair a written feasibility check with an informal tea-table debrief—true operational syncretism.",
+          "mm": "မပြောဘဲထားတဲ့ စည်းမျဉ်းတွေကို အသံထွက်ဖွင့်ပြောလိုက်မှပဲ ကျွန်တော်တို့ရဲ့ ချိန်ညှိမှုက အဆင်ပြေသွားတာပါ။ အခုဆိုရင် စာနဲ့တိကျစွာ စစ်ဆေးမှုကို အလွတ်သဘော လက်ဖက်ရည်ဝိုင်းဆွေးနွေးမှုနဲ့ တွဲဖက်လုပ်ဆောင်နေပါပြီ — တကယ့်လက်တွေ့ ယဉ်ကျေးမှုပေါင်းစပ်မှုပါပဲ။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u2-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Pronunciation Tip: Multi-Syllable Stress & /ŋk/ Clusters",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်လမ်းညွှန် — ဗျည်းတွဲနှင့် အသံဖိထွက်မှု",
+      "focusSound": "Stress in 'in-ter-LOC-u-tor', 'id-i-o-MAT-ic', and /ŋk/ in 'SYN-cre-tism'",
+      "tipEn": "Long Latinate words in C2 discourse shift stress sharply: hit the third syllable in 'in-ter-LOC-u-tor' and 'id-i-o-MAT-ic'. In 'syncretism', pronounce the first syllable with a nasal /ŋk/ ('SING-krə-tiz-əm'), not 'sin-cre-tism'.",
+      "tipMm": "C2 အဆင့် ရှည်လျားသော ဝေါဟာရများတွင် အသံဖိထွက်ရမည့်နေရာ တိကျရန်အရေးကြီးသည်။ 'in-ter-LOC-u-tor' နှင့် 'id-i-o-MAT-ic' တို့တွင် တတိယအသံကို ဖိထွက်ပါ။ 'syncretism' ကို 'ဆင်-ခရက်-တစ်ဇမ်' ထက် 'ဆင်းဂ်-ခရ-တစ်ဇမ်' (/ˈsɪŋkrətɪzəm/) ဟု နှာသံတွဲဖြင့် ထွက်ပါ။",
+      "examples": [
+        {
+          "word": "interlocutor",
+          "ipa": "/ˌɪntərˈlɒkjətər/",
+          "mmGuide": "အင်-တာ-လော့ခ်-ယူ-တာ ('လော့ခ်' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "syncretism",
+          "ipa": "/ˈsɪŋkrətɪzəm/",
+          "mmGuide": "ဆင်းဂ်-ခရ-တစ်-ဇမ် ('ဆင်းဂ်' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "idiomatic",
+          "ipa": "/ˌɪdiəˈmætɪk/",
+          "mmGuide": "အစ်-ဒီ-အို-မက်-တစ်ခ် ('မက်' ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c2-u2-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Decoding the Pragmatic Gap",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၁ — ဘာသာစကားအသုံးချမှု ကွာဟချက်",
+      "promptEn": "Why did Henrik initially treat the phrase 'a little challenging' as a minor issue?",
+      "promptMm": "Henrik သည် 'a little challenging' ဟူသော စကားကို အစပိုင်းတွင် အသေးစားပြဿနာဟု အဘယ်ကြောင့် ယူဆခဲ့သနည်း။",
+      "audioText": "When U Phyo Wai's team said the delivery window might be a little challenging, I took it as a minor scheduling tweak. In Copenhagen, if a deadline is impossible, you say so flatly.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because U Phyo Wai's team lacked sufficient English vocabulary to explain port delays",
+          "textMm": "ဦးဖြိုးဝေတို့အဖွဲ့တွင် ဆိပ်ကမ်းကြန့်ကြာမှုကို ရှင်းပြရန် အင်္ဂလိပ်ဝေါဟာရ မလုံလောက်သောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because his low-context Nordic norm expects impossible deadlines to be stated flatly",
+          "textMm": "သူ၏ တိုက်ရိုက်ဆက်သွယ်ရေး နော်ဒစ်ဓလေ့အရ မဖြစ်နိုင်သောအရာကို တိုက်ရိုက်ပြောမည်ဟု မျှော်လင့်ထားသောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because the port bottleneck had already been cleared before the meeting began",
+          "textMm": "အစည်းအဝေးမစမီကတည်းက ဆိပ်ကမ်းအခက်အခဲ ပြီးဆုံးသွားပြီဖြစ်သောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because Daw Myat Noe mistranslated the delivery timetable",
+          "textMm": "ဒေါ်မြတ်နိုးက ပို့ဆောင်ချိန်ဇယားကို မှားယွင်းဘာသာပြန်ခဲ့သောကြောင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exactly—Henrik interpreted a high-context soft refusal literally through his low-context Nordic expectations.",
+      "feedbackMm": "မှန်ကန်ပါသည် — Henrik သည် မြန်မာ့ high-context သွယ်ဝိုက်ငြင်းဆိုမှုကို ၎င်း၏ တိုက်ရိုက်ဆက်သွယ်ရေး စံနှုန်းဖြင့် တိုက်ရိုက်အဓိပ္ပာယ်ကောက်မိခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Evaluating the Operational Solution",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၂ — လက်တွေ့ဖြေရှင်းနည်းကို စစ်ဆေးခြင်း",
+      "promptEn": "Decide whether the statement matches Henrik's closing solution.",
+      "promptMm": "အောက်ပါဝါကျသည် Henrik ၏ နိဂုံးချုပ်ဖြေရှင်းနည်းနှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "audioText": "Now we pair a written feasibility check with an informal tea-table debrief—true operational syncretism.",
+      "statementEn": "The joint venture resolved its friction by abandoning informal conversations and relying exclusively on formal written checklists.",
+      "statementMm": "ဖက်စပ်လုပ်ငန်းသည် အလွတ်သဘောဆွေးနွေးမှုများကို စွန့်လွှတ်ပြီး တရားဝင်စာရွက်စာတမ်း စစ်ဆေးချက်များကိုသာ သီးသန့်အားကိုးခြင်းဖြင့် ပြဿနာကို ဖြေရှင်းခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. They synthesized both norms—pairing a written feasibility check with an informal tea-table debrief.",
+      "feedbackMm": "မှားပါသည်။ ၎င်းတို့သည် စာဖြင့်တိကျစွာစစ်ဆေးမှုနှင့် အလွတ်သဘော လက်ဖက်ရည်ဝိုင်းဆွေးနွေးမှု နှစ်ခုလုံးကို ပေါင်းစပ်အသုံးပြုခဲ့ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u2-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capturing the Inversion",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၃ — Inversion ဝါကျကို ဖြည့်သွင်းခြင်း",
+      "promptEn": "Listen to Henrik's insight and type the exact missing words.",
+      "promptMm": "Henrik ၏ သုံးသပ်ချက်ကို နားထောင်ပြီး ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "audioText": "Only when we named those unspoken rules aloud did our calibration click.",
+      "mode": "type",
+      "sentenceParts": [
+        "Only when we named those ",
+        " rules aloud ",
+        " our ",
+        " click."
+      ],
+      "correctAnswers": [
+        "unspoken",
+        "did",
+        "calibration"
+      ],
+      "hintMm": "အရိပ်အမြွက် — မပြောဘဲထားသော / inversion ကြိယာအကူ (past) / ချိန်ညှိမှု",
+      "feedbackEn": "Exact—'unspoken', 'did', and 'calibration' capture the exact turning point in the dialogue.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — 'unspoken'၊ 'did' နှင့် 'calibration' တို့က ဆွေးနွေးပွဲ၏ အလှည့်အပြောင်းကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u2-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "high-context deference ('ah-nar-de')",
+          "mm": "အားနာခြင်းနှင့် မျက်နှာထိန်းသိမ်းမှု အခြေပြု ဆက်သွယ်ရေး"
+        },
+        {
+          "en": "explicit candor vs. indirect face-saving",
+          "mm": "တိုက်ရိုက်ပွင့်လင်းမှု နှင့် သွယ်ဝိုက်မျက်နှာထိန်းသိမ်းမှု"
+        },
+        {
+          "en": "operational syncretism",
+          "mm": "လက်တွေ့လုပ်ငန်းခွင် ယဉ်ကျေးမှုပေါင်းစပ်မှု"
+        }
+      ],
+      "closingNoteEn": "Next, you will practice articulating cross-cultural reframing and mediation aloud at 1.1x pace.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ယဉ်ကျေးမှုစုံ အမြင်ပြောင်းရှင်းလင်းမှုနှင့် ညှိနှိုင်းပြောဆိုမှုကို 1.1x မြန်နှုန်းဖြင့် ကိုယ်တိုင်လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

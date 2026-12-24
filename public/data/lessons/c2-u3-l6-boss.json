@@ -1,0 +1,254 @@
+{
+  "lessonId": "c2-u3-l6",
+  "unitId": "c2-u3",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Epistemology, Critical Inquiry & Evidence Evaluation: Unit Boss Quiz",
+  "titleMm": "အသိပညာသီအိုရီ၊ ဝေဖန်ပိုင်းခြားစုံစမ်းမှုနှင့် အထောက်အထားဆန်းစစ်ခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u4-l1",
+  "slides": [
+    {
+      "id": "c2-u3-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Core Epistemic Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — အဓိကဝေါဟာရ",
+      "promptEn": "Which adjective describes a scientific or policy hypothesis structured so that counter-evidence could actually prove it wrong?",
+      "promptMm": "ဆန့်ကျင်ဘက်အထောက်အထားဖြင့် လက်တွေ့မှားကြောင်း သက်သေပြနိုင်အောင် တည်ဆောက်ထားသော အဆိုပြုချက်ကို မည်သည့်စကားလုံးဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "anecdotal",
+          "textMm": "ကိုယ်တွေ့ပုံပြင်အခြေပြုသော"
+        },
+        {
+          "id": "b",
+          "textEn": "falsifiable",
+          "textMm": "မှားကြောင်းသက်သေပြနိုင်သော"
+        },
+        {
+          "id": "c",
+          "textEn": "heuristic",
+          "textMm": "အမြန်ဆုံးဖြတ်နည်းဖြစ်သော"
+        },
+        {
+          "id": "d",
+          "textEn": "orthodox",
+          "textMm": "အစဉ်အလာယုံကြည်ချက်ဖြစ်သော"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "'Falsifiable' means a claim can be meaningfully tested and refuted by empirical observation.",
+      "feedbackMm": "'Falsifiable' သည် လက်တွေ့အချက်အလက်ဖြင့် စမ်းသပ်၍ မှားကြောင်းငြင်းပယ်နိုင်သည့် သဘောသဘာဝကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u3-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Inverted Counterfactual",
+      "titleMm": "စိန်ခေါ်မှု ၂ — Inverted Counterfactual ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the missing words to complete this C2 counterfactual sentence.",
+      "promptMm": "C2 counterfactual ဝါကျ ပြည့်စုံစေရန် ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Had it not ",
+        " for independent ",
+        ", that logical ",
+        " would have passed into policy."
+      ],
+      "correctAnswers": [
+        "been",
+        "triangulation",
+        "fallacy"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Had it not been / ဘက်စုံတိုက်ဆိုင်အတည်ပြုမှု / ယုတ္တိဗေဒအမှား",
+      "feedbackEn": "Exact—clean counterfactual inversion and precise epistemic diction.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — သဒ္ဒါနှင့် C2 ဝေါဟာရ ၃ မျိုးလုံး ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u3-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Grounding Epistemic Caution",
+      "titleMm": "စိန်ခေါ်မှု ၃ — 'Not least because' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the segments to produce a sharp C2 methodological verdict.",
+      "promptMm": "ထက်မြက်သော C2 နည်းစနစ်သုံးသပ်ချက်ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ထိုခန့်မှန်းချက်သည် သတိကြီးစွာချဉ်းကပ်ရန် လိုအပ်ပြီး အဓိကအားဖြင့် လက်တွေ့အချက်အလက်အခြေခံမှု မရှိသောကြောင့်ဖြစ်သည်။",
+      "scrambledWords": [
+        "lacks empirical grounding.",
+        "The forecast",
+        "not least because",
+        "warrants caution,",
+        "it"
+      ],
+      "correctOrder": [
+        "The forecast",
+        "warrants caution,",
+        "not least because",
+        "it",
+        "lacks empirical grounding."
+      ],
+      "feedbackEn": "Spot on—crisp structure spotlighting the decisive weakness.",
+      "feedbackMm": "မှန်ကန်ပါသည် — အဓိကအားနည်းချက်ကို မီးမောင်းထိုးပြသည့် တိကျသောဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u3-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Evaluating Epistemic Humility",
+      "titleMm": "စိန်ခေါ်မှု ၄ — Epistemic Humility အကဲဖြတ်ခြင်း",
+      "promptEn": "Decide whether this statement accurately reflects C2 critical inquiry.",
+      "promptMm": "အောက်ပါအဆိုသည် C2 ဝေဖန်ပိုင်းခြားစုံစမ်းမှုနှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "statementEn": "Practicing epistemic humility means acknowledging uncertainty honestly where evidence is incomplete rather than exaggerating certainty.",
+      "statementMm": "အသိပညာဆိုင်ရာ နှိမ့်ချမှုကို ကျင့်သုံးခြင်းဆိုသည်မှာ အထောက်အထားမပြည့်စုံသည့်နေရာတွင် သေချာမှုကို အလွန်အကျွံမချဲ့ဘဲ မသေချာမှုကို ရိုးသားစွာ အသိအမှတ်ပြုခြင်းဖြစ်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True—epistemic humility is institutional armor that guards against overconfidence and error.",
+      "feedbackMm": "မှန်ပါသည်။ ၎င်းသည် မလိုအပ်သော ယုံကြည်မှုလွန်ကဲခြင်းနှင့် အမှားများမှ ကာကွယ်ပေးသည့် အကာအကွယ်ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u3-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Bias & Inquiry Mapping",
+      "titleMm": "စိန်ခေါ်မှု ၅ — ဘက်လိုက်မှုနှင့် စုံစမ်းမှု တွဲစပ်ခြင်း",
+      "promptEn": "Match each concept to its accurate Myanmar explanation.",
+      "promptMm": "သဘောတရားတစ်ခုစီကို တိကျသော မြန်မာရှင်းလင်းချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "confirmation bias",
+          "rightMm": "မိမိယုံကြည်ချက်ကို ထောက်ခံသည့်အချက်ကိုသာ ရွေးချယ်အလေးပေးမှု"
+        },
+        {
+          "id": "m2",
+          "leftEn": "survivorship bias",
+          "rightMm": "ကျရှုံးသူများကို ချန်လှပ်၍ အောင်မြင်ကျန်ရစ်သူကိုသာ သုံးသပ်မှု"
+        },
+        {
+          "id": "m3",
+          "leftEn": "corroborate",
+          "rightMm": "သီးခြားအထောက်အထားဖြင့် ထပ်လောင်းအတည်ပြုသည်"
+        },
+        {
+          "id": "m4",
+          "leftEn": "orthodoxy",
+          "rightMm": "မေးခွန်းမထုတ်ဘဲ လက်ခံကျင့်သုံးသော အစဉ်အလာယုံကြည်ချက်"
+        }
+      ],
+      "feedbackEn": "All four concepts accurately mapped.",
+      "feedbackMm": "သဘောတရား ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u3-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Audio Audit Inference",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသံဖိုင်မှ စိစစ်ချက် ဖော်ထုတ်ခြင်း",
+      "promptEn": "Listen to the reviewer's remark and identify the flaw being flagged.",
+      "promptMm": "သုံးသပ်သူ၏ ပြောကြားချက်ကို နားထောင်ပြီး ထောက်ပြထားသော အားနည်းချက်ကို ရွေးချယ်ပါ။",
+      "audioText": "We surveyed only the firms still operating after three years and concluded that the grant eliminated bankruptcy risk.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Survivorship bias",
+          "textMm": "ရှင်သန်ကျန်ရစ်သူကိုသာ ကြည့်သော ဘက်လိုက်မှု"
+        },
+        {
+          "id": "b",
+          "textEn": "Perfect counterfactual control",
+          "textMm": "ပြည့်စုံသော counterfactual ထိန်းချုပ်မှု"
+        },
+        {
+          "id": "c",
+          "textEn": "Independent triangulation",
+          "textMm": "လွတ်လပ်သော ဘက်စုံတိုက်ဆိုင်အတည်ပြုမှု"
+        },
+        {
+          "id": "d",
+          "textEn": "Epistemic humility",
+          "textMm": "အသိပညာဆိုင်ရာ နှိမ့်ချမှု"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—ignoring firms that closed creates textbook survivorship bias.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ပိတ်သိမ်းသွားသော လုပ်ငန်းများကို ချန်လှပ်ထားခြင်းသည် survivorship bias ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u3-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Calibrated Certainty Production",
+      "titleMm": "စိန်ခေါ်မှု ၇ — သေချာမှုချိန်ညှိဝါကျ ရေးသားခြင်း",
+      "promptEn": "Type the exact words to complete the C2 hedged conclusion.",
+      "promptMm": "C2 သေချာမှုချိန်ညှိ နိဂုံးချုပ်ဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Until external datasets ",
+        " the finding, it would be ",
+        " to conclude that ",
+        " evidence is complete."
+      ],
+      "correctAnswers": [
+        "corroborate",
+        "premature",
+        "empirical"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ထပ်လောင်းအတည်ပြု / စောလွန်းသော / လက်တွေ့အချက်အလက်အခြေပြု",
+      "feedbackEn": "Flawless C2 epistemic hedging.",
+      "feedbackMm": "အပြစ်အနာအဆာမရှိသော C2 epistemic hedging ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u3-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Pronunciation & Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အသံထွက်နှင့် အသံဖိထွက်မှု စစ်ဆေးခြင်း",
+      "promptEn": "Which stress pattern is accurate for these C2 inquiry terms?",
+      "promptMm": "ဤ C2 စုံစမ်းစစ်ဆေးမှု ဝေါဟာရများအတွက် မှန်ကန်သော အသံဖိထွက်ပုံစံမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "'ep-i-STE-mic' (3rd syllable), 'cor-ROB-o-rate' (2nd syllable), and 'heu-RIS-tic' with initial /hj/ glide.",
+          "textMm": "'ep-i-STE-mic' ('STE' ဖိထွက်)၊ 'cor-ROB-o-rate' ('ROB' ဖိထွက်) နှင့် 'heu-RIS-tic' (/hj/ ဖြင့် 'RIS' ဖိထွက်)။"
+        },
+        {
+          "id": "b",
+          "textEn": "'EP-i-ste-mic' (1st syllable) and 'COR-ro-bo-rate' (1st syllable).",
+          "textMm": "စကားလုံးနှစ်ခုလုံးတွင် ပထမအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "'heu-ris-TIC' with a silent 'h' and final-syllable stress.",
+          "textMm": "'heu-ris-TIC' တွင် 'h' အသံကို ဖျောက်ပြီး နောက်ဆုံးအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "'cor-ro-bo-RATE' with equal stress on all four syllables.",
+          "textMm": "အသံ ၄ ခုလုံးကို အညီအမျှ ဖိထွက်သည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—'/ˌepɪˈstiːmɪk/', '/kəˈrɒbəreɪt/', and '/hjʊəˈrɪstɪk/'.",
+      "feedbackMm": "မှန်ကန်ပါသည် — အသံထွက်နှင့် အသံဖိထွက်ပုံစံ ၃ ခုလုံး တိကျမှန်ကန်ပါသည်။"
+    },
+    {
+      "id": "c2-u3-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Capstone Epistemic Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ — အထွတ်အထိပ် အသိပညာဆန်းစစ်မှု ပေါင်းစပ်ဝါကျ",
+      "promptEn": "Order the segments to build a final C2 reflection on critical inquiry.",
+      "promptMm": "ဝေဖန်ပိုင်းခြားစုံစမ်းမှုဆိုင်ရာ နောက်ဆုံး C2 ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ထပ်လောင်းအတည်ပြုထားသော လက်တွေ့အချက်အလက်များ မရှိမချင်း ရဲတင်းသောအဆိုပြုချက်တိုင်းကို မေးခွန်းထုတ်စိစစ်သင့်သည်။",
+      "scrambledWords": [
+        "corroborated empirical data,",
+        "Until independent teams supply",
+        "should remain open",
+        "to falsifiable testing.",
+        "every bold claim"
+      ],
+      "correctOrder": [
+        "Until independent teams supply",
+        "corroborated empirical data,",
+        "every bold claim",
+        "should remain open",
+        "to falsifiable testing."
+      ],
+      "feedbackEn": "Outstanding—you have mastered CEFR C2 Unit 3: Epistemology, Critical Inquiry & Evidence Evaluation!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါသည် — CEFR C2 Unit 3 ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

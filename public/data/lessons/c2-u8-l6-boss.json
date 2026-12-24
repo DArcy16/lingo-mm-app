@@ -1,0 +1,250 @@
+{
+  "lessonId": "c2-u8-l6",
+  "unitId": "c2-u8",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Economic Strategy, Institutions & Long-Run Growth: Unit Boss Quiz",
+  "titleMm": "စီးပွားရေးမဟာဗျူဟာ၊ အဖွဲ့အစည်းများနှင့် ရေရှည်ဖွံ့ဖြိုးတိုးတက်မှု — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u9-l1",
+  "slides": [
+    {
+      "id": "c2-u8-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Institutional Economics Term",
+      "titleMm": "စိန်ခေါ်မှု ၁ — အဖွဲ့အစည်းဆိုင်ရာ စီးပွားရေးဝေါဟာရ",
+      "promptEn": "Which term describes capturing wealth through political favoritism or monopoly privilege rather than creating new economic value?",
+      "promptMm": "တန်ဖိုးအသစ်မထုတ်လုပ်ဘဲ နိုင်ငံရေးအခွင့်ထူး သို့မဟုတ် လက်ဝါးကြီးအုပ်မှုဖြင့် အကျိုးအမြတ်ရှာဖွေခြင်းကို မည်သို့ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "rent-seeking",
+          "textMm": "rent-seeking (အခွင့်ထူးအမြတ်ရှာမှု)"
+        },
+        {
+          "id": "b",
+          "textEn": "endogenous innovation",
+          "textMm": "စနစ်အတွင်းပိုင်း ဆန်းသစ်တီထွင်မှု"
+        },
+        {
+          "id": "c",
+          "textEn": "fiscal headroom",
+          "textMm": "ဘဏ္ဍာရေးအခန်းအနား"
+        },
+        {
+          "id": "d",
+          "textEn": "comparative advantage",
+          "textMm": "နှိုင်းယှဉ်အားသာချက်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "'Rent-seeking' extracts wealth without adding productive output.",
+      "feedbackMm": "'Rent-seeking' သည် ထုတ်လုပ်မှုတန်ဖိုးအသစ်မတိုးဘဲ အခွင့်ထူးဖြင့် အမြတ်ထုတ်ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Hard Constraint Syntax",
+      "titleMm": "စိန်ခေါ်မှု ၂ — 'No amount of' ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact words to complete this strategic warning.",
+      "promptMm": "မဟာဗျူဟာသတိပေးချက် ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "No ",
+        " of short-term subsidy can compensate for eroded ",
+        " or distorted capital ",
+        "."
+      ],
+      "correctAnswers": [
+        "amount",
+        "credibility",
+        "allocation"
+      ],
+      "hintMm": "အရိပ်အမြွက် — No amount of / ယုံကြည်စိတ်ချမှု / ခွဲဝေချထားခြင်း",
+      "feedbackEn": "Exact—crisp C2 constraint phrasing.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — သဒ္ဒါနှင့် ဝေါဟာရ ၃ မျိုးလုံး ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u8-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Grounding Policy Recommendations",
+      "titleMm": "စိန်ခေါ်မှု ၃ — 'In light of' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Order the segments to build a clear strategic policy shift.",
+      "promptMm": "ရှင်းလင်းသော မဟာဗျူဟာမူဝါဒဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "တိုးပွားလာသော ဆိပ်ကမ်းအဟန့်အတားများအရ ဦးစားပေးမှုများသည် ရေရှည်အခြေခံအဆောက်အဦဘက်သို့ ကူးပြောင်းရမည်။",
+      "scrambledWords": [
+        "must shift toward infrastructure.",
+        "In light of rising",
+        "priorities",
+        "port bottlenecks,"
+      ],
+      "correctOrder": [
+        "In light of rising",
+        "port bottlenecks,",
+        "priorities",
+        "must shift toward infrastructure."
+      ],
+      "feedbackEn": "Clean policy framing linking evidence directly to action.",
+      "feedbackMm": "အချက်အလက်နှင့် လုပ်ဆောင်ချက်ကို တိုက်ရိုက်ချိတ်ဆက်ထားသော ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Negative Externalities",
+      "titleMm": "စိန်ခေါ်မှု ၄ — ပြင်ပဆိုးကျိုးများ",
+      "promptEn": "Evaluate this statement based on the unit's economic principles.",
+      "promptMm": "ဤအခန်း၏ စီးပွားရေးသဘောတရားများအရ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "statementEn": "Unpriced pollution imposes negative externalities that shift real cleanup costs onto communities outside the transaction.",
+      "statementMm": "တန်ဖိုးမသတ်မှတ်ထားသော ညစ်ညမ်းမှုများသည် သန့်ရှင်းရေးကုန်ကျစရိတ်များကို အရောင်းအဝယ်ပြင်ပရှိ လူ့အဖွဲ့အစည်းများအပေါ် ပုံချသည့် ပြင်ပဆိုးကျိုးများ ဖြစ်စေသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True—unpriced externalities distort true economic costs and penalize third parties.",
+      "feedbackMm": "မှန်ပါသည်။ တန်ဖိုးမသတ်မှတ်ထားသော ပြင်ပဆိုးကျိုးများက ပြင်ပလူ့အဖွဲ့အစည်းများကို နစ်နာစေသည်။"
+    },
+    {
+      "id": "c2-u8-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Economics Glossary Check",
+      "titleMm": "စိန်ခေါ်မှု ၅ — စီးပွားရေးဝေါဟာရ တွဲစပ်ခြင်း",
+      "promptEn": "Match each C2 economics term to its accurate Myanmar meaning.",
+      "promptMm": "C2 စီးပွားရေးဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာအနက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "endogenous",
+          "rightMm": "စနစ်အတွင်းပိုင်းမှ အလိုအလျောက်ဖြစ်ပေါ်သော"
+        },
+        {
+          "id": "m2",
+          "leftEn": "fiscal headroom",
+          "rightMm": "ကြွေးမြီမပိဘဲ သုံးစွဲရင်းနှီးမြှုပ်နှံနိုင်သေးသော ဘဏ္ဍာရေးအခန်းအနား"
+        },
+        {
+          "id": "m3",
+          "leftEn": "bottleneck",
+          "rightMm": "တစ်ခုလုံး၏ တိုးတက်မှုကို ပိတ်ဆို့နှေးကွေးစေသော အဟန့်အတား"
+        },
+        {
+          "id": "m4",
+          "leftEn": "incentive",
+          "rightMm": "လုပ်ငန်းနှင့်လူကို လှုံ့ဆော်တွန်းအားပေးသည့် မက်လုံး"
+        }
+      ],
+      "feedbackEn": "All four terms accurately mapped.",
+      "feedbackMm": "ဝေါဟာရ ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u8-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Audio Policy Inference",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသံဖိုင်မှ မူဝါဒသုံးသပ်ချက် ဖော်ထုတ်ခြင်း",
+      "promptEn": "Listen to the economist's remark and identify the risk being flagged.",
+      "promptMm": "စီးပွားရေးပညာရှင်၏ ပြောကြားချက်ကို နားထောင်ပြီး မည်သည့်အန္တရာယ်ကို ထောက်ပြနေကြောင်း ရွေးချယ်ပါ။",
+      "audioText": "Paying exporters strictly by tonnage rather than value-added encourages factories to ship low-margin bulk goods instead of upgrading.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Perverse incentives distorting upgrading",
+          "textMm": "အဆင့်မြှင့်တင်မှုကို လွဲချော်စေသော လွဲမှားသည့်မက်လုံးများ"
+        },
+        {
+          "id": "b",
+          "textEn": "Equitable contract enforcement",
+          "textMm": "တရားမျှတသော စာချုပ်ဥပဒေစိုးမိုးမှု"
+        },
+        {
+          "id": "c",
+          "textEn": "Protected fiscal headroom",
+          "textMm": "ထိန်းသိမ်းထားသော ဘဏ္ဍာရေးအခန်းအနား"
+        },
+        {
+          "id": "d",
+          "textEn": "Honest externality pricing",
+          "textMm": "ရိုးသားသော ပြင်ပဆိုးကျိုးတန်ဖိုးသတ်မှတ်မှု"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—rewarding raw tonnage over value-added creates a classic perverse incentive.",
+      "feedbackMm": "မှန်ကန်ပါသည် — တန်ဖိုးမြှင့်တင်မှုအစား အလေးချိန်ပမာဏကိုသာ ဆုချခြင်းသည် perverse incentive ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Candid Caveat Production",
+      "titleMm": "စိန်ခေါ်မှု ၇ — 'At the risk of' ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact words to complete the candid policy conclusion.",
+      "promptMm": "ပွင့်လင်းသော မူဝါဒနိဂုံးချုပ်ဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "At the ",
+        " of oversimplifying, long-run growth rests on ",
+        " institutions and evolving ",
+        " advantage."
+      ],
+      "correctAnswers": [
+        "risk",
+        "credible",
+        "comparative"
+      ],
+      "hintMm": "အရိပ်အမြွက် — At the risk of / ယုံကြည်စိတ်ချရသော / နှိုင်းယှဉ်အားသာချက်",
+      "feedbackEn": "Flawless C2 strategic-economics phrasing.",
+      "feedbackMm": "အပြစ်အနာအဆာမရှိသော C2 စီးပွားရေးအရေးအသားဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အသံဖိထွက်မှု စစ်ဆေးခြင်း",
+      "promptEn": "Which stress pattern is accurate for these C2 economics terms?",
+      "promptMm": "ဤ C2 စီးပွားရေးဝေါဟာရများအတွက် မှန်ကန်သော အသံဖိထွက်ပုံစံမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "'en-DOG-e-nous' (2nd syllable), 'ex-ter-NAL-i-ties' ('-NAL-'), and 'al-lo-CA-tion' ('-CA-').",
+          "textMm": "'en-DOG-e-nous' ('DOG' ဖိထွက်)၊ 'ex-ter-NAL-i-ties' ('NAL' ဖိထွက်) နှင့် 'al-lo-CA-tion' ('CA' ဖိထွက်)။"
+        },
+        {
+          "id": "b",
+          "textEn": "'EN-do-ge-nous' and 'AL-lo-ca-tion' (both 1st syllable).",
+          "textMm": "စကားလုံးနှစ်ခုလုံးတွင် ပထမအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "'ex-ter-na-li-TIES' with primary stress on the final syllable.",
+          "textMm": "'externalities' တွင် နောက်ဆုံးအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "'en-do-GE-nous' with equal stress across all four syllables.",
+          "textMm": "အသံ ၄ ခုလုံးကို အညီအမျှ ဖိထွက်သည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—'/enˈdɒdʒənəs/', '/ˌekstəˈnælətiz/', and '/ˌæləˈkeɪʃn/'.",
+      "feedbackMm": "မှန်ကန်ပါသည် — စီးပွားရေးဝေါဟာရ ၃ ခုလုံး၏ အသံဖိထွက်မှု တိကျမှန်ကန်ပါသည်။"
+    },
+    {
+      "id": "c2-u8-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Capstone Economic Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ — အထွတ်အထိပ် စီးပွားရေးပေါင်းစပ်ဝါကျ",
+      "promptEn": "Order the segments to produce a final C2 insight on durable prosperity.",
+      "promptMm": "ရေရှည်သာယာဝပြောမှုဆိုင်ရာ နောက်ဆုံး C2 ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ယုံကြည်စိတ်ချရသော အဖွဲ့အစည်းများသည် သတိထားစုဆောင်းထားသောငွေများကို ရေရှည်တည်တံ့သော ရင်းနှီးမြှုပ်နှံမှုအဖြစ် ပြောင်းလဲပေးသည်။",
+      "scrambledWords": [
+        "convert cautious savings",
+        "Credible institutions",
+        "investment.",
+        "into long-horizon"
+      ],
+      "correctOrder": [
+        "Credible institutions",
+        "convert cautious savings",
+        "into long-horizon",
+        "investment."
+      ],
+      "feedbackEn": "Outstanding—you have mastered CEFR C2 Unit 8: Economic Strategy, Institutions & Long-Run Growth!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါသည် — CEFR C2 Unit 8 ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

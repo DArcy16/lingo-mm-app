@@ -1,0 +1,234 @@
+{
+  "lessonId": "c2-u12-l6",
+  "unitId": "c2-u12",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Capstone Synthesis: Oratory, Thought Leadership & Mastery: Unit Boss Quiz",
+  "titleMm": "နိဂုံးချုပ်ပေါင်းစပ်မှု — မိန့်ခွန်းပြောကြားခြင်း၊ အတွေးအခေါ်ဦးဆောင်မှုနှင့် အဆင့်မြင့်ကျွမ်းကျင်မှု — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": null,
+  "slides": [
+    {
+      "id": "c2-u12-l6-s1",
+      "type": "mcq",
+      "titleEn": "Q1: Core Lexicon",
+      "titleMm": "မေးခွန်း ၁ — အဓိကဝေါဟာရ",
+      "promptEn": "Which noun means combining separate ideas, evidence, and perspectives into a coherent whole?",
+      "promptMm": "မတူညီသော အတွေးအခေါ်၊ အထောက်အထားနှင့် ရှုထောင့်များကို ပေါင်းစပ်သုံးသပ်ခြင်းကို မည်သည့်နာမ်ဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "synthesis"
+        },
+        {
+          "id": "b",
+          "text": "opacity"
+        },
+        {
+          "id": "c",
+          "text": "cadence"
+        },
+        {
+          "id": "d",
+          "text": "gravitas"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Synthesis sits at the heart of C2 thought leadership.",
+      "feedbackMm": "မှန်ပါတယ်။ Synthesis သည် C2 အဆင့် အတွေးအခေါ်ဦးဆောင်မှု၏ အဓိကအနှစ်သာရ ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u12-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Q2: Capstone Connectors",
+      "titleMm": "မေးခွန်း ၂ — နိဂုံးချုပ် ချိတ်ဆက်စကားစုများ",
+      "promptEn": "Type the two signature phrases that complete the sentence.",
+      "promptMm": "ဝါကျကို မှန်ကန်သော စကားစုနှစ်ခုဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " does inflated prose convince skeptics, ",
+        " clarity earns real trust."
+      ],
+      "correctAnswers": [
+        "Rarely, if ever,",
+        "not least because"
+      ],
+      "hintMm": "'Rarely, if ever,' နှင့် 'not least because' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Spot on.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l6-s3",
+      "type": "word_order",
+      "titleEn": "Q3: Keynote Syntax",
+      "titleMm": "မေးခွန်း ၃ — မိန့်ခွန်းဝါကျတည်ဆောက်မှု",
+      "promptEn": "Arrange the words into a polished capstone line.",
+      "promptMm": "တည်ငြိမ်လေးနက်သော နိဂုံးချုပ်ဝါကျ ဖြစ်အောင် စီပါ။",
+      "meaningMm": "ဥပဒေ သို့မဟုတ် သိပ္ပံနယ်ပယ်တွင် ဦးဆောင်သည်ဖြစ်စေ သိမ်မွေ့သောအမြင်ကို ထိန်းသိမ်းရန်မှာ ကျွန်ုပ်တို့တာဝန်ဖြစ်သည်။",
+      "scrambledWords": [
+        "it falls to us",
+        "to preserve nuance.",
+        "in law or science,",
+        "Whether we lead"
+      ],
+      "correctOrder": [
+        "Whether we lead",
+        "in law or science,",
+        "it falls to us",
+        "to preserve nuance."
+      ],
+      "feedbackEn": "Balanced, idiomatic keynote syntax.",
+      "feedbackMm": "အလွန်ပြေပြစ်ပြီး ဩဇာညောင်းသော မိန့်ခွန်းဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l6-s4",
+      "type": "true_false",
+      "titleEn": "Q4: Reading Verification",
+      "titleMm": "မေးခွန်း ၄ — ဖတ်ရှုနားလည်မှု စစ်ဆေးချက်",
+      "promptEn": "Evaluate against Prof. Hlaing Win's essay.",
+      "promptMm": "ပါမောက္ခလှိုင်ဝင်း၏ ဆောင်းပါးအရ မှန်/မမှန် ဆုံးဖြတ်ပါ။",
+      "statementEn": "Honoring the strongest counterargument weakens a speaker's credibility.",
+      "statementMm": "အခိုင်မာဆုံး ဆန့်ကျင်ဘက်အမြင်ကို ရိုးသားစွာ ထည့်သွင်းစဉ်းစားခြင်းက ပြောဆိုသူ၏ ယုံကြည်စိတ်ချရမှုကို အားနည်းစေသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Honoring counterarguments builds lasting credibility.",
+      "feedbackMm": "မှားပါတယ်။ ဆန့်ကျင်ဘက်အမြင်ကို လေးစားထည့်သွင်းခြင်းက ယုံကြည်စိတ်ချရမှုကို ပိုမိုခိုင်မာစေပါသည်။"
+    },
+    {
+      "id": "c2-u12-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Q5: Final Glossary Match",
+      "titleMm": "မေးခွန်း ၅ — နောက်ဆုံး ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each capstone term to its Burmese equivalent.",
+      "promptMm": "နိဂုံးချုပ်ဝေါဟာရများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "cadence",
+          "rightMm": "စကားပြော/အရေးအသား စည်းချက်"
+        },
+        {
+          "id": "p2",
+          "leftEn": "rhetorical restraint",
+          "rightMm": "အပိုစကားလုံးမသုံးဘဲ ထိန်းချုပ်ပြောဆိုရေးသားမှု"
+        },
+        {
+          "id": "p3",
+          "leftEn": "gravitas",
+          "rightMm": "တည်ငြိမ်လေးနက်သော ဩဇာသဘာဝ"
+        },
+        {
+          "id": "p4",
+          "leftEn": "perseverance",
+          "rightMm": "ဇွဲလုံ့လ"
+        }
+      ],
+      "feedbackEn": "All four matched accurately.",
+      "feedbackMm": "၄ ခုလုံး အတိအကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l6-s6",
+      "type": "mcq",
+      "titleEn": "Q6: Listening Recall",
+      "titleMm": "မေးခွန်း ၆ — နားထောင်မှု ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Listen to Daw Lin Latt and identify what turns fluency into genuine thought leadership.",
+      "promptMm": "ဒေါ်လင်းလက်၏ စကားကို နားထောင်ပြီး ဘာသာစကားကျွမ်းကျင်မှုကို အတွေးအခေါ်ဦးဆောင်မှုအဖြစ် ပြောင်းလဲပေးသည့် အရာကို ရွေးပါ။",
+      "audioText": "And that synthesis—pairing global precision with authentic local voice—is what turns fluency into genuine thought leadership.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pairing global precision with an authentic local voice."
+        },
+        {
+          "id": "b",
+          "text": "Replacing local nuance with rigid slogans."
+        },
+        {
+          "id": "c",
+          "text": "Speaking as quickly as possible without pausing."
+        },
+        {
+          "id": "d",
+          "text": "Using technical jargon with non-specialists."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact recall.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Q7: Final Vocabulary Precision",
+      "titleMm": "မေးခွန်း ၇ — နောက်ဆုံး ဝေါဟာရတိကျမှု",
+      "promptEn": "Type the verb meaning 'to express complex ideas clearly and coherently'.",
+      "promptMm": "ရှုပ်ထွေးသော အတွေးအခေါ်များကို ရှင်းလင်းပြတ်သားစွာ ဖော်ပြသည်ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Great leaders ",
+        " difficult trade-offs without hiding the risks."
+      ],
+      "correctAnswers": [
+        "articulate"
+      ],
+      "hintMm": "'a' နှင့် စသော ကြိယာကို ဖြည့်ပါ။",
+      "feedbackEn": "Exact.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l6-s8",
+      "type": "mcq",
+      "titleEn": "Q8: C2 Register Mastery",
+      "titleMm": "မေးခွန်း ၈ — C2 အဆင့် အသုံးအနှုန်းကျွမ်းကျင်မှု",
+      "promptEn": "Which sentence best exemplifies C2 clarity and conviction?",
+      "promptMm": "မည်သည့်ဝါကျသည် C2 အဆင့် ရှင်းလင်းမှုနှင့် ယုံကြည်ချက်ကို အကောင်းဆုံး ပြသသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether in law, science, or ethics, clear judgment matters not least because jargon conceals uncertainty."
+        },
+        {
+          "id": "b",
+          "text": "Always use super huge words so nobody understands your weak points."
+        },
+        {
+          "id": "c",
+          "text": "Never pause when speaking because silence looks confusing."
+        },
+        {
+          "id": "d",
+          "text": "Real mastery means ignoring nuance forever."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Measured, sharp, and authoritative.",
+      "feedbackMm": "တည်ငြိမ်၊ ပြတ်သားပြီး ဩဇာညောင်းသော အသုံးအနှုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u12-l6-s9",
+      "type": "word_order",
+      "titleEn": "Q9: Grand Finale Synthesis",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးပေါင်းစပ်ဝါကျ",
+      "promptEn": "Assemble the final line of the Lingo MM A1–C2 curriculum.",
+      "promptMm": "Lingo MM A1–C2 သင်ရိုးတစ်ခုလုံး၏ နောက်ဆုံးဝါကျကို အစီအစဉ်တကျ စီပါ။",
+      "meaningMm": "ရှင်းလင်းသော အတွေးအခေါ်နှင့် ဇွဲလုံ့လတို့သည် မတူကွဲပြားသော ကမ္ဘာကြီးအကြား တာရှည်ခံသော တံတားများ တည်ဆောက်ပေးသည်။",
+      "scrambledWords": [
+        "durable bridges",
+        "build",
+        "across difference.",
+        "and perseverance",
+        "Clear thought"
+      ],
+      "correctOrder": [
+        "Clear thought",
+        "and perseverance",
+        "build",
+        "durable bridges",
+        "across difference."
+      ],
+      "feedbackEn": "Congratulations! You have completed all 12 units of CEFR C2 and all 72 units of Lingo MM!",
+      "feedbackMm": "ဂုဏ်ယူပါတယ်။ CEFR C2 အခန်း ၁၂ ခန်းလုံးနှင့် Lingo MM သင်ရိုးတစ်ခုလုံး (အခန်း ၇၂ ခန်း) ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

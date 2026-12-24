@@ -1,0 +1,165 @@
+{
+  "lessonId": "c1-u5-l5",
+  "unitId": "c1-u5",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Writing a C1 Supply-Chain Risk Brief",
+  "titleMm": "C1 အဆင့် ထောက်ပံ့ရေးကွင်းဆက် အန္တရာယ်အစီရင်ခံစာတို ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u5-l6",
+  "slides": [
+    {
+      "id": "c1-u5-l5-s1",
+      "type": "intro",
+      "titleEn": "Briefing the Board on Trade Volatility",
+      "titleMm": "ကုန်သွယ်ရေးမတည်ငြိမ်မှုအကြောင်း ဘုတ်အဖွဲ့ထံ အစီရင်ခံရေးသားခြင်း",
+      "scenarioEn": "Your regional manufacturing firm currently buys 90% of its packaging from a single overseas port. Draft a sharp C1 Supply-Chain Risk Brief persuading the board to approve regional diversification and buffer inventory.",
+      "scenarioMm": "သင့်ဒေသတွင်းထုတ်လုပ်ရေးကုမ္ပဏီသည် ထုပ်ပိုးပစ္စည်း ၉၀% ကို ပြည်ပဆိပ်ကမ်းတစ်ခုတည်းမှ ဝယ်ယူနေသည်။ ဒေသတွင်းပေးသွင်းသူဖြန့်ကြက်မှုနှင့် အရန်ကုန်လက်ကျန်ထားရှိရေးကို ဘုတ်အဖွဲ့က ခွင့်ပြုအောင် C1 အန္တရာယ်အစီရင်ခံစာတိုတစ်စောင် ရေးသားတင်ပြပါ။",
+      "goalEn": "Write a 50+ word C1 Risk Brief using 'With + N + V-ing', 'Coupled with…', and 'Notwithstanding…'.",
+      "goalMm": "'With + N + V-ing' ၊ 'Coupled with…' နှင့် 'Notwithstanding…' တို့ပါဝင်သော စကားလုံး ၅၀+ ရှိ C1 အန္တရာယ်အစီရင်ခံစာတို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u5-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Step C1 Supply-Chain Risk Brief Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့် C1 ထောက်ပံ့ရေးကွင်းဆက် အစီရင်ခံစာပုံစံ",
+      "patternTitleEn": "Macro Trigger ('With…') → Compounding Pressures ('Coupled with…') → Resilient Recommendation ('Notwithstanding…')",
+      "patternTitleMm": "ကမ္ဘာ့လားရာအခြေအနေ ('With…') → ပေါင်းစပ်ဖိအားများ ('Coupled with…') → ကြံ့ကြံ့ခံနိုင်မည့်အကြံပြုချက် ('Notwithstanding…')",
+      "burmeseOrderBlocks": [
+        "၁။ With + N + V-ing သုံး၍ လက်ရှိဆိပ်ကမ်း သို့မဟုတ် အကောက်ခွန်အခြေအနေကို တင်ပြပါ",
+        "၂။ Coupled with… ဖြင့် ငွေလဲနှုန်းမတည်ငြိမ်မှုကြောင့် တစ်နေရာတည်းမှီခိုမှု အန္တရာယ်များကြောင်း ပြပါ",
+        "၃။ Notwithstanding… ဖြင့် ရေတိုကုန်ကျစရိတ်ထက် ဖြန့်ကြက်မှုနှင့် အရန်စနစ်က ပိုတန်ဖိုးရှိကြောင်း အကြံပြုပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Macro Trigger: With regional maritime chokepoints facing renewed bottlenecks, single-port sourcing threatens Q4 output.",
+        "2. Compounding Risk: Coupled with currency volatility and abrupt tariff shifts, relying on one vendor leaves margins overly exposed.",
+        "3. Recommendation: Notwithstanding a four-percent upfront cost premium, diversifying suppliers across ASEAN builds essential redundancy."
+      ],
+      "noteMm": "ဘုတ်အဖွဲ့အစီရင်ခံစာတွင် ဝါကျတစ်ကြောင်းချင်းစီကို အဓိပ္ပာယ်သိပ်သည်းစွာ ဖွဲ့စည်းပြီး ရေတိုကုန်ကျစရိတ်ကို အန္တရာယ်ကာကွယ်ရေးအာမခံအဖြစ် ပုံဖော်ရေးသားပါ။"
+    },
+    {
+      "id": "c1-u5-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Absolute Clause Opening",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၁ - Absolute Clause အဖွင့်ဝါကျ",
+      "promptEn": "Order the words to write a dense macro-trade opening.",
+      "promptMm": "ကျစ်လျစ်သော ကုန်သွယ်ရေးအဖွင့်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ရေကြောင်းပို့ဆောင်ခများ မြင့်တက်လာခြင်းနှင့်အတူ ဒေသတွင်းအနီးဝန်းကျင်ထုတ်လုပ်မှုက အရှိန်အဟုန်ရလာနေသည်။",
+      "scrambledWords": [
+        "freight",
+        "gaining",
+        "nearshoring",
+        "With",
+        "rates",
+        "momentum.",
+        "surging,",
+        "is"
+      ],
+      "correctOrder": [
+        "With",
+        "freight",
+        "rates",
+        "surging,",
+        "nearshoring",
+        "is",
+        "gaining",
+        "momentum."
+      ],
+      "feedbackEn": "Crisp and authoritative—peak Economist-style opening!",
+      "feedbackMm": "ကျစ်လျစ်ခံ့ညားသော C1 အဖွင့်ဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Framing Redundancy",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၂ - အရန်စနစ်လိုအပ်ချက် ဖော်ပြခြင်း",
+      "promptEn": "Tap the right words to complete this board recommendation.",
+      "promptMm": "ဘုတ်အဖွဲ့အကြံပြုချက်ဝါကျ ပြည့်စုံစေရန် မှန်ကန်သောစကားလုံးများ နှိပ်ပါ။",
+      "mode": "tap",
+      "sentenceParts": [
+        "To shield production from maritime ",
+        ", we recommend qualifying a second supplier to build deliberate ",
+        "."
+      ],
+      "correctAnswers": [
+        "chokepoints",
+        "redundancy"
+      ],
+      "wordBank": [
+        "chokepoints",
+        "redundancy",
+        "allegations",
+        "heuristics"
+      ],
+      "hintMm": "ပိတ်ဆို့လမ်းကျဉ်းနေရာများ (chokepoints) နှင့် အရန်စနစ် (redundancy) ကို ရွေးပါ။",
+      "feedbackEn": "Exact C1 supply-chain register!",
+      "feedbackMm": "C1 ထောက်ပံ့ရေးကွင်းဆက်အဆင့် တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Compounding Pressures",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၃ - ပေါင်းစပ်ဖိအားဖော်ပြခြင်း",
+      "promptEn": "Type the missing past participle to introduce a compounding factor.",
+      "promptMm": "ပေါင်းစပ်အကြောင်းရင်းတစ်ခုကို မိတ်ဆက်သည့် V3 စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " with rising protectionism, port delays have forced exporters to rethink lean inventory."
+      ],
+      "correctAnswers": [
+        "Coupled"
+      ],
+      "hintMm": "C... with + noun",
+      "feedbackEn": "Spot on! 'Coupled with + noun' neatly pairs two simultaneous macro pressures.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Draft a C1 Supply-Chain Risk Brief",
+      "titleMm": "C1 ထောက်ပံ့ရေးကွင်းဆက် အန္တရာယ်အစီရင်ခံစာတို ရေးသားပါ",
+      "promptEn": "Write a 50+ word Supply-Chain Risk Brief urging a regional board to diversify suppliers and add buffer stock. Use at least two C1 linkers ('With + N + V-ing', 'Coupled with…', or 'Notwithstanding…') and include 'volatility', 'bottleneck', and 'diversify'.",
+      "promptMm": "ဒေသတွင်းဘုတ်အဖွဲ့ထံ ပေးသွင်းသူများဖြန့်ကြက်ရန်နှင့် အရန်ကုန်လက်ကျန်ထားရှိရန် တိုက်တွန်းသည့် စကားလုံး ၅၀ အထက်ရှိ C1 အန္တရာယ်အစီရင်ခံစာတို ရေးသားပါ။ C1 ဆက်စပ်ပုံစံ အနည်းဆုံးနှစ်မျိုး ('With + N + V-ing' ၊ 'Coupled with…' သို့မဟုတ် 'Notwithstanding…') နှင့် 'volatility' ၊ 'bottleneck' ၊ 'diversify' တို့ ထည့်သွင်းရေးသားပါ။",
+      "minWords": 50,
+      "placeholderEn": "With regional shipping lanes facing renewed bottlenecks, our reliance on a single supplier...",
+      "requiredKeywords": [
+        "volatility",
+        "bottleneck",
+        "diversify"
+      ],
+      "selfCheckItems": [
+        "Used at least two C1 syntactic linkers ('With + N + V-ing', 'Coupled with…', 'Notwithstanding…')",
+        "Addressed both external trade risks and the upfront cost trade-off",
+        "Included 'volatility', 'bottleneck', and 'diversify' naturally",
+        "Wrote at least 50 concise, boardroom-ready words"
+      ],
+      "modelAnswerEn": "With regional maritime lanes facing persistent bottleneck delays, relying on a single overseas port has left Q4 production dangerously exposed. Coupled with currency volatility and sudden tariff adjustments, lean just-in-time inventory no longer protects our margins. Notwithstanding a four-percent upfront cost premium, we recommend qualifying secondary ASEAN vendors to diversify procurement and holding three weeks of local buffer stock—treating deliberate redundancy as vital insurance against future global shocks.",
+      "modelAnswerMm": "ဒေသတွင်းရေကြောင်းလမ်းကြောင်းများ ဆက်တိုက်ပိတ်ဆို့နှောင့်နှေးမှုများနှင့် ရင်ဆိုင်နေရခြင်းနှင့်အတူ ပြည်ပဆိပ်ကမ်းတစ်ခုတည်းကိုသာ မှီခိုနေခြင်းက စတုတ္ထသုံးလပတ်ထုတ်လုပ်မှုကို အန္တရာယ်ကြီးမားစွာ ကြုံတွေ့စေနေသည်။ ငွေလဲနှုန်းမတည်ငြိမ်မှုနှင့် ရုတ်တရက်အကောက်ခွန်ပြောင်းလဲမှုများနှင့် ပေါင်းစပ်လိုက်သောအခါ လိုမှမှာသည့်စနစ်က ကျွန်ုပ်တို့၏အမြတ်အစွန်းကို မကာကွယ်နိုင်တော့ပေ။ ကနဦးကုန်ကျစရိတ် ၄ ရာခိုင်နှုန်း ပိုကုန်ကျနိုင်သော်ငြားလည်း ဝယ်ယူရေးကိုဖြန့်ကြက်ရန် အာဆီယံအရန်ပေးသွင်းသူများ ချိတ်ဆက်ထားရန်နှင့် ပြည်တွင်းတွင် သုံးပတ်စာ အရန်ကုန်လက်ကျန်ထားရှိရန်—အရန်စနစ်ကို အနာဂတ်ကမ္ဘာ့ဂယက်များအတွက် မရှိမဖြစ်အာမခံအဖြစ် သတ်မှတ်ဆောင်ရွက်ရန် အကြံပြုအပ်ပါသည်။",
+      "feedbackEn": "Boardroom-ready C1 prose! Dense, logical, and persuasively framed around risk-adjusted resilience.",
+      "feedbackMm": "ဘုတ်အဖွဲ့အဆင့် C1 အစီရင်ခံစာ အလွန်ကောင်းမွန်ပါတယ်။ ကျစ်လျစ်ခိုင်မာပြီး ဆွဲဆောင်မှုအပြည့်ရှိပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "စာရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "With maritime lanes facing persistent bottlenecks...",
+          "mm": "ရေကြောင်းလမ်းကြောင်းများ ဆက်တိုက်ပိတ်ဆို့မှုကြုံနေရခြင်းနှင့်အတူ ..."
+        },
+        {
+          "en": "Coupled with currency volatility and sudden tariffs...",
+          "mm": "ငွေလဲနှုန်းမတည်ငြိမ်မှုနှင့် ရုတ်တရက်အကောက်ခွန်များနှင့် ပေါင်းစပ်လိုက်သောအခါ ..."
+        },
+        {
+          "en": "Notwithstanding a 4% upfront premium, diversifying builds redundancy.",
+          "mm": "ကနဦး ၄% ပိုကုန်ကျသော်ငြားလည်း ဖြန့်ကြက်ထားခြင်းက အရန်စနစ်ကို တည်ဆောက်ပေးသည်"
+        }
+      ],
+      "closingNoteEn": "Ready for the C1 Unit 5 Boss Challenge? Score 80%+ to master Geopolitics, Trade & Supply Chains!",
+      "closingNoteMm": "C1 Unit 5 Boss Challenge အတွက် အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက် ရယူလိုက်ပါ!"
+    }
+  ]
+}

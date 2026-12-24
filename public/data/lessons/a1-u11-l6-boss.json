@@ -1,0 +1,156 @@
+{
+  "lessonId": "a1-u11-l6",
+  "unitId": "a1-u11",
+  "level": "A1",
+  "skill": "boss_quiz",
+  "titleEn": "Health & Feelings: Unit Boss Quiz",
+  "titleMm": "ကျန်းမာရေးနှင့် ခံစားချက်များ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a1-u12-l1",
+  "slides": [
+    {
+      "id": "a1-u11-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Feelings Vocabulary",
+      "titleMm": "စစ်ဆေးချက် (၁) — ခံစားချက်ဝေါဟာရ",
+      "promptEn": "You walked in the hot sun and want a glass of cold water. How do you feel?",
+      "promptMm": "နေပူထဲ လမ်းလျှောက်ပြီး ရေအေးတစ်ခွက် သောက်ချင်နေရင် ဘယ်လိုခံစားနေရတာလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Thirsty", "textMm": "ရေဆာနေတယ်" },
+        { "id": "b", "textEn": "Happy", "textMm": "ပျော်နေတယ်" },
+        { "id": "c", "textEn": "Sleepy", "textMm": "အိပ်ငိုက်နေတယ်" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! When you need water, you feel thirsty.",
+      "feedbackMm": "မှန်ပါတယ်! ရေသောက်ချင်နေတာကို 'thirsty' (ရေဆာသော) လို့ ခေါ်ပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Grammar Check ('have' vs 'has')",
+      "titleMm": "စစ်ဆေးချက် (၂) — သဒ္ဒါ ('have' နှင့် 'has')",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence about your little brother (he).",
+      "promptMm": "ညီလေး (he) အကြောင်း ဝါကျမှန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["My little brother ", " a fever today."],
+      "correctAnswers": ["has"],
+      "wordBank": ["has", "have", "am"],
+      "hintMm": "'My little brother' က 'he' (တစ်ဦးတည်း) ဖြစ်ပါတယ်။",
+      "feedbackEn": "Spot on! Use 'has' with 'he / she / my little brother'.",
+      "feedbackMm": "မှန်ပါတယ်! တစ်ဦးတည်း (he/she) နဲ့တွဲတဲ့အခါ 'has' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Q3: Listening Check",
+      "titleMm": "စစ်ဆေးချက် (၃) — နားထောင်မှု",
+      "promptEn": "Listen to the audio. Where did the speaker buy cold medicine?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ စကားပြောသူက အအေးမိသက်သာဆေးကို ဘယ်ကဝယ်ခဲ့သလဲ?",
+      "audioText": "I stopped by the pharmacy near my house and bought some cold medicine and warm ginger tea for you.",
+      "options": [
+        { "id": "a", "textEn": "At the pharmacy near their house", "textMm": "အိမ်နားက ဆေးဆိုင်မှာ" },
+        { "id": "b", "textEn": "At a primary school", "textMm": "မူလတန်းကျောင်းမှာ" },
+        { "id": "c", "textEn": "At Kandawgyi Park", "textMm": "ကန်တော်ကြီးပန်းခြံမှာ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! They bought cold medicine at the pharmacy near their house.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းတယ်! အိမ်နားက ဆေးဆိုင် (pharmacy) မှာ ဝယ်ခဲ့တာပါ။"
+    },
+    {
+      "id": "a1-u11-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: True or False",
+      "titleMm": "စစ်ဆေးချက် (၄) — မှန်/မှား",
+      "promptEn": "Listen carefully and decide if the statement is True or False.",
+      "promptMm": "သေချာနားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "I had a headache yesterday, but after a good night's sleep, I feel much better today.",
+      "statementEn": "The speaker still has a bad headache today.",
+      "statementMm": "စကားပြောသူက ဒီနေ့လည်း ခေါင်းအရမ်းကိုက်နေတုန်းပဲ။",
+      "excerptEn": "I had a headache yesterday, but after a good night's sleep, I feel much better today.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—they had a headache yesterday, and today they feel much better.",
+      "feedbackMm": "မှန်ပါတယ်! မနေ့က ခေါင်းကိုက်ခဲ့ပေမဲ့ ဒီနေ့တော့ အများကြီးသက်သာနေပြီ (feel much better) လို့ ပြောသွားတာပါ။"
+    },
+    {
+      "id": "a1-u11-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Q5: Word Order",
+      "titleMm": "စစ်ဆေးချက် (၅) — ဝါကျစီခြင်း",
+      "promptEn": "Put the words in the correct English order.",
+      "promptMm": "အင်္ဂလိပ်ဝါကျ အစီအစဉ်မှန်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ဒီနေ့ ကျွန်တော် ခေါင်းကိုက်နေတယ်။",
+      "scrambledWords": ["today.", "a headache", "I", "have"],
+      "correctOrder": ["I", "have", "a headache", "today."],
+      "feedbackEn": "Perfect! 'I' + 'have' + 'a headache' + 'today.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! 'I' + 'have' + 'a headache' + 'today.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u11-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Q6: Vocabulary Match",
+      "titleMm": "စစ်ဆေးချက် (၆) — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "hungry", "rightText": "ဗိုက်ဆာသော", "audioText": "hungry" },
+        { "id": "p2", "leftText": "tired", "rightText": "ပင်ပန်းသော", "audioText": "tired" },
+        { "id": "p3", "leftText": "medicine", "rightText": "ဆေးဝါး", "audioText": "medicine" },
+        { "id": "p4", "leftText": "pharmacy", "rightText": "ဆေးဆိုင်", "audioText": "pharmacy" },
+        { "id": "p5", "leftText": "sore throat", "rightText": "လည်ချောင်းနာခြင်း", "audioText": "sore throat" }
+      ],
+      "feedbackEn": "Awesome! You matched all 5 health and feeling words.",
+      "feedbackMm": "တော်လိုက်တာ! ကျန်းမာရေးနဲ့ ခံစားချက်ဝေါဟာရ ၅ လုံးစလုံး မှန်အောင်တွဲနိုင်ခဲ့တယ်။"
+    },
+    {
+      "id": "a1-u11-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Q7: Natural Conversation",
+      "titleMm": "စစ်ဆေးချက် (၇) — စကားပြော",
+      "promptEn": "Which sentence is grammatically correct in English?",
+      "promptMm": "အောက်ပါဝါကျတွေထဲက သဒ္ဒါအမှန်ကန်ဆုံး ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "I have a fever and I feel tired.", "textMm": "ကျွန်တော် ဖျားနေပြီး ပင်ပန်းနေတယ်။" },
+        { "id": "b", "textEn": "I am fever and I have tired.", "textMm": "သဒ္ဒါမမှန်ပါ" },
+        { "id": "c", "textEn": "I feel a fever.", "textMm": "သဒ္ဒါမမှန်ပါ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Use 'have + a fever' (noun) and 'feel + tired' (adjective).",
+      "feedbackMm": "မှန်ပါတယ်! ဝေဒနာအတွက် 'have a fever' နဲ့ ခံစားချက်အတွက် 'feel tired' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Q8: Caring Response",
+      "titleMm": "စစ်ဆေးချက် (၈) — ဂရုစိုက်စကား",
+      "mode": "wordbank",
+      "promptEn": "Complete the kind message to a sick friend.",
+      "promptMm": "နေမကောင်းဖြစ်နေတဲ့ သူငယ်ချင်းကို ပြောတဲ့ ဂရုစိုက်စကားကို ဖြည့်ပါ။",
+      "sentenceParts": ["Hope you feel ", " soon!"],
+      "correctAnswers": ["better"],
+      "wordBank": ["better", "hungry", "sick"],
+      "hintMm": "မြန်မြန်နေကောင်းပါစေ / ပိုသက်သာလာပါစေ...",
+      "feedbackEn": "Warm and accurate! 'Hope you feel better soon!'",
+      "feedbackMm": "မှန်ပါတယ်! 'Hope you feel better soon!' (မြန်မြန်သက်သာလာပါစေ) လို့ ပြောလေ့ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u11-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Q9: Mini Writing Challenge",
+      "titleMm": "စစ်ဆေးချက် (၉) — စာတိုရေးသားခြင်း",
+      "promptEn": "Write 1–2 sentences about how you feel today or what you do to stay healthy. Use 'feel' or 'am'.",
+      "promptMm": "ဒီနေ့ သင်ဘယ်လိုခံစားရလဲ (သို့) ကျန်းမာအောင် ဘာလုပ်လေ့ရှိလဲ 'feel' သို့မဟုတ် 'am' သုံးပြီး ဝါကျ ၁–၂ ကြောင်း ရေးပါ။",
+      "minWords": 8,
+      "placeholderEn": "I feel happy and healthy today. I drink lots of water and get enough rest.",
+      "requiredKeywords": ["feel"],
+      "selfCheckItems": [
+        { "en": "I used 'feel' or 'am' with an adjective.", "mm": "'feel' သို့မဟုတ် 'am' ကို နာမဝိသေသနနဲ့ မှန်ကန်စွာ တွဲသုံးထားတယ်။" },
+        { "en": "My sentences follow clear English word order.", "mm": "အင်္ဂလိပ်ဝါကျအစီအစဉ် မှန်ကန်စွာ ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "I feel happy and healthy today. I drink lots of water and sleep early every night.",
+      "modelAnswerMm": "ဒီနေ့ ကျွန်တော် ပျော်ရွှင်ပြီး ကျန်းမာနေပါတယ်။ ရေများများသောက်ပြီး ညတိုင်း စောစောအိပ်ပါတယ်။",
+      "feedbackEn": "Congratulations on finishing the Unit 11 Boss Quiz!",
+      "feedbackMm": "အခန်း (၁၁) Boss Quiz ပြီးဆုံးသွားတဲ့အတွက် ဂုဏ်ယူပါတယ်!"
+    }
+  ]
+}

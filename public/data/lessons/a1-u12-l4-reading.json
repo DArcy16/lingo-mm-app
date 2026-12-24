@@ -1,0 +1,137 @@
+{
+  "lessonId": "a1-u12-l4",
+  "unitId": "a1-u12",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Plans & Weekend Trips: Reading Comprehension",
+  "titleMm": "အစီအစဉ်များနှင့် စနေတနင်္ဂနွေ ခရီးစဉ်များ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u12-l5",
+  "slides": [
+    {
+      "id": "a1-u12-l4-s1",
+      "type": "intro",
+      "titleEn": "Ngwesaung Beach Itinerary",
+      "titleMm": "ငွေဆောင်ကမ်းခြေ ခရီးစဉ်ဇယား",
+      "scenarioEn": "Read this group chat itinerary for a 2-day weekend trip from Yangon to Ngwesaung Beach. Tap highlighted words to check their Myanmar meanings.",
+      "scenarioMm": "ရန်ကုန်ကနေ ငွေဆောင်ကမ်းခြေကို ၂ ရက်တာ ပိတ်ရက်ခရီးသွားမယ့် Group Chat ခရီးစဉ်ဇယားလေးကို ဖတ်ကြည့်ပါ။ အရောင်တင်ထားတဲ့ စကားလုံးတွေကို နှိပ်ပြီး အဓိပ္ပာယ်ကြည့်နိုင်ပါတယ်။",
+      "goalEn": "Read a simple trip itinerary and locate times, activities, and return plans.",
+      "goalMm": "ခရီးစဉ်ဇယားတိုလေးကို ဖတ်ပြီး ထွက်ချိန်၊ အစီအစဉ်နဲ့ ပြန်ချိန်တွေကို မှန်ကန်စွာ ရှာဖွေနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "itinerary", "mm": "ခရီးစဉ်ဇယား", "phonetic": "အိုင်တင်နရီ" },
+        { "word": "check in", "mm": "ဟိုတယ်အခန်းဝင်သည်", "phonetic": "ချက်ခ် အင်" },
+        { "word": "sunset", "mm": "နေဝင်ချိန်", "phonetic": "ဆန်းဆက်" }
+      ]
+    },
+    {
+      "id": "a1-u12-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Weekend Trip Group Chat",
+      "titleMm": "ပိတ်ရက်ခရီးစဉ် Group Chat",
+      "format": "chat",
+      "senderOrAuthor": "Su Myat (Trip Organizer)",
+      "paragraphs": [
+        {
+          "en": "Hi team! Here is our simple itinerary for Ngwesaung Beach this weekend. On Saturday, our express bus is going to leave Yangon at 6:00 AM, so please arrive 15 minutes early.",
+          "mm": "ဟိုင်း အားလုံးပဲ! ဒီပိတ်ရက် ငွေဆောင်ကမ်းခြေအတွက် ရိုးရှင်းတဲ့ ခရီးစဉ်ဇယားလေးပါ။ စနေနေ့မှာ အဝေးပြေးကားက ရန်ကုန်ကနေ မနက် ၆ နာရီထွက်မှာမို့လို့ ၁၅ မိနစ်ကြိုရောက်ပေးကြပါနော်။"
+        },
+        {
+          "en": "We are going to check in at our beachfront hotel around noon. In the afternoon, we are going to swim, walk on the beach, and watch the sunset together. For dinner, we are going to eat fresh seafood!",
+          "mm": "နေ့လယ်လောက်ကျရင် ကမ်းခြေရှေ့က ဟိုတယ်မှာ အခန်းဝင် (check in) ကြမယ်။ ညနေပိုင်းမှာ ရေကူး၊ ကမ်းခြေမှာလမ်းလျှောက်ပြီး နေဝင်ချိန်ကို အတူကြည့်ကြမယ်။ ညစာကိုတော့ လတ်ဆတ်တဲ့ ပင်လယ်စာ စားကြမယ်!"
+        },
+        {
+          "en": "On Sunday morning, everyone can relax or buy souvenirs. Our bus is going to return to Yangon at 2:00 PM. Don't forget your sunglasses and sunscreen!",
+          "mm": "တနင်္ဂနွေမနက်ပိုင်းမှာတော့ အေးအေးဆေးဆေးအနားယူတာဖြစ်ဖြစ်၊ အမှတ်တရလက်ဆောင်ဝယ်တာဖြစ်ဖြစ် လုပ်နိုင်ပါတယ်။ နေ့လယ် ၂ နာရီမှာ ရန်ကုန်ကို ကားပြန်ထွက်ပါမယ်။ နေကာမျက်မှန်နဲ့ နေလောင်ကာခရင်မ် မမေ့ကြနဲ့နော်!"
+        }
+      ],
+      "glossary": [
+        { "word": "itinerary", "partOfSpeech": "noun", "mm": "ခရီးစဉ်ဇယား", "phonetic": "/aɪˈtɪn.ər.ər.i/" },
+        { "word": "express bus", "partOfSpeech": "noun", "mm": "အဝေးပြေးကား", "phonetic": "/ɪkˈspres bʌs/" },
+        { "word": "check in", "partOfSpeech": "verb phrase", "mm": "ဟိုတယ်အခန်းဝင်သည်", "phonetic": "/tʃek ɪn/" },
+        { "word": "sunset", "partOfSpeech": "noun", "mm": "နေဝင်ချိန်", "phonetic": "/ˈsʌn.set/" },
+        { "word": "seafood", "partOfSpeech": "noun", "mm": "ပင်လယ်စာ", "phonetic": "/ˈsiː.fuːd/" },
+        { "word": "return", "partOfSpeech": "verb", "mm": "ပြန်လာသည် / ပြန်ထွက်သည်", "phonetic": "/rɪˈtɜːn/" }
+      ]
+    },
+    {
+      "id": "a1-u12-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What time does the express bus leave Yangon on Saturday?",
+      "promptMm": "စနေနေ့မှာ အဝေးပြေးကားက ရန်ကုန်ကနေ ဘယ်အချိန်ထွက်မလဲ?",
+      "options": [
+        { "id": "a", "textEn": "At 6:00 AM", "textMm": "မနက် ၆ နာရီ" },
+        { "id": "b", "textEn": "At 12:00 PM", "textMm": "နေ့လယ် ၁၂ နာရီ" },
+        { "id": "c", "textEn": "At 2:00 PM", "textMm": "နေ့လယ် ၂ နာရီ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! The express bus leaves Yangon at 6:00 AM on Saturday.",
+      "feedbackMm": "မှန်ပါတယ်! စနေနေ့ မနက် ၆ နာရီ (6:00 AM) မှာ ရန်ကုန်ကနေ ထွက်မှာပါ။"
+    },
+    {
+      "id": "a1-u12-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Based on the itinerary, is this statement True or False?",
+      "promptMm": "ခရီးစဉ်ဇယားအရ အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "statementEn": "They are going to eat fresh seafood for Saturday dinner.",
+      "statementMm": "စနေနေ့ညစာကို လတ်ဆတ်တဲ့ ပင်လယ်စာ စားကြမယ်။",
+      "excerptEn": "For dinner, we are going to eat fresh seafood!",
+      "correctAnswer": true,
+      "feedbackEn": "True! Fresh seafood is on the plan for Saturday dinner.",
+      "feedbackMm": "မှန်ပါတယ်! စနေနေ့ညစာအတွက် လတ်ဆတ်တဲ့ ပင်လယ်စာ (fresh seafood) စားဖို့ စီစဉ်ထားပါတယ်။"
+    },
+    {
+      "id": "a1-u12-l4-s5",
+      "type": "match_pairs",
+      "titleEn": "Travel Glossary Match",
+      "titleMm": "ခရီးသွားဝေါဟာရ တွဲစပ်ပါ",
+      "promptEn": "Match each travel word from the chat to its Myanmar meaning.",
+      "promptMm": "Group Chat ထဲက ခရီးသွားဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "itinerary", "rightText": "ခရီးစဉ်ဇယား", "audioText": "itinerary" },
+        { "id": "p2", "leftText": "check in", "rightText": "ဟိုတယ်အခန်းဝင်သည်", "audioText": "check in" },
+        { "id": "p3", "leftText": "sunset", "rightText": "နေဝင်ချိန်", "audioText": "sunset" },
+        { "id": "p4", "leftText": "return", "rightText": "ပြန်လာသည်", "audioText": "return" }
+      ],
+      "feedbackEn": "Awesome! These words are super handy for any trip.",
+      "feedbackMm": "တော်လိုက်တာ! ဒီဝေါဟာရ ၄ လုံးက ဘယ်ခရီးသွားသွား အရမ်းအသုံးဝင်ပါတယ်။",
+      "srsSeed": {
+        "term": "check in",
+        "meaningMm": "ဟိုတယ်အခန်းဝင်သည်",
+        "exampleEn": "We are going to check in at our hotel around noon."
+      }
+    },
+    {
+      "id": "a1-u12-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Summary",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank based on Su Myat's itinerary.",
+      "promptMm": "စုမြတ်ရဲ့ ခရီးစဉ်ဇယားအရ ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["Their bus is going to ", " to Yangon on Sunday at 2:00 PM."],
+      "correctAnswers": ["return"],
+      "wordBank": ["return", "swim", "pack"],
+      "hintMm": "တနင်္ဂနွေ နေ့လယ် ၂ နာရီမှာ ရန်ကုန်ကို... (ပြန်မယ်)",
+      "feedbackEn": "Correct! Their bus is going to return to Yangon on Sunday at 2:00 PM.",
+      "feedbackMm": "မှန်ပါတယ်! တနင်္ဂနွေ နေ့လယ် ၂ နာရီမှာ ရန်ကုန်ကို ပြန်ထွက် (return) မှာပါ။"
+    },
+    {
+      "id": "a1-u12-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "express bus / itinerary", "mm": "အဝေးပြေးကား / ခရီးစဉ်ဇယား" },
+        { "en": "check in at a hotel", "mm": "ဟိုတယ်အခန်းဝင်သည်" },
+        { "en": "watch the sunset / eat fresh seafood", "mm": "နေဝင်ချိန်ကြည့် / ပင်လယ်စာစား" },
+        { "en": "return to Yangon", "mm": "ရန်ကုန်သို့ ပြန်လာသည်" }
+      ],
+      "closingNoteEn": "Well read! Next, practice writing your own weekend trip plans in clear English.",
+      "closingNoteMm": "ဖတ်ရှုနားလည်မှု ကောင်းမွန်ပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်ရဲ့ ပိတ်ရက်ခရီးစဉ်အကြောင်း ဝါကျရေးကြည့်ကြမယ်။"
+    }
+  ]
+}

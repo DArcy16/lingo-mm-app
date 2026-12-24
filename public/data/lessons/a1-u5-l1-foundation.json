@@ -1,0 +1,247 @@
+{
+  "lessonId": "a1-u5-l1",
+  "unitId": "a1-u5",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Numbers, Prices & Shopping: Foundation & Core Vocab",
+  "titleMm": "ကိန်းဂဏန်း၊ ဈေးနှုန်းနှင့် ဈေးဝယ်ခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u5-l2",
+  "slides": [
+    {
+      "id": "a1-u5-l1-s1",
+      "type": "intro",
+      "titleEn": "Shop & Ask Prices Easily",
+      "titleMm": "ဈေးနှုန်းမေးခြင်းနှင့် ဈေးဝယ်ခြင်း",
+      "scenarioEn": "Learn key shopping words, prices, and sizes so you can shop at markets, malls, or online stores with ease.",
+      "scenarioMm": "ဈေးထဲမှာဖြစ်ဖြစ်၊ ရှော့ပင်းမောလ်မှာဖြစ်ဖြစ်၊ အွန်လိုင်းရှော့ပ်မှာဖြစ်ဖြစ် ဈေးနှုန်းမေးတာ၊ ဆိုက်ဒ်မေးတာနဲ့ ငွေရှင်းတာတွေကို လွယ်လွယ်ကူကူ ပြောတတ်အောင် လေ့လာပါမယ်။",
+      "goalEn": "Master 6 shopping phrases plus 'How much is this...?' vs 'How much are these...?'.",
+      "goalMm": "ဈေးဝယ်ဝေါဟာရ ၆ ခုနဲ့ 'How much is this...?' / 'How much are these...?' သုံးနည်းကို ကျွမ်းကျင်စွာ သုံးနိုင်မည်။",
+      "previewWords": [
+        {
+          "word": "how much",
+          "mm": "ဘယ်လောက်လဲ",
+          "phonetic": "/haʊ mʌtʃ/"
+        },
+        {
+          "word": "discount",
+          "mm": "လျှော့ဈေး",
+          "phonetic": "/ˈdɪs.kaʊnt/"
+        },
+        {
+          "word": "try on",
+          "mm": "ဝတ်စမ်းကြည့်သည်",
+          "phonetic": "/traɪ ɒn/"
+        },
+        {
+          "word": "receipt",
+          "mm": "ငွေရှင်းပြေစာ",
+          "phonetic": "/rɪˈsiːt/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Essential Shopping Cards",
+      "titleMm": "အဓိက ဈေးဝယ်ဝေါဟာရကတ်များ",
+      "cards": [
+        {
+          "id": "v-how-much",
+          "word": "how much",
+          "partOfSpeech": "question phrase",
+          "phonetic": "/haʊ mʌtʃ/",
+          "mm": "ဈေးဘယ်လောက်လဲ",
+          "exampleEn": "Excuse me, how much is this jacket?",
+          "exampleMm": "တစ်ဆိတ်လောက် ဒီဂျာကင်က ဘယ်လောက်လဲခင်ဗျာ။"
+        },
+        {
+          "id": "v-size",
+          "word": "size",
+          "partOfSpeech": "noun",
+          "phonetic": "/saɪz/",
+          "mm": "အရွယ်အစား / ဆိုက်ဒ်",
+          "exampleEn": "Do you have this shirt in size medium?",
+          "exampleMm": "ဒီအင်္ကျီကို M ဆိုက်ဒ် ရှိပါသလား။"
+        },
+        {
+          "id": "v-try-on",
+          "word": "try on",
+          "partOfSpeech": "phrasal verb",
+          "phonetic": "/traɪ ɒn/",
+          "mm": "ဝတ်စမ်းကြည့်သည်",
+          "exampleEn": "Can I try on these shoes?",
+          "exampleMm": "ဒီဖိနပ်လေး စီးစမ်းကြည့်လို့ ရမလား။"
+        },
+        {
+          "id": "v-discount",
+          "word": "discount",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈdɪs.kaʊnt/",
+          "mm": "လျှော့ဈေး",
+          "exampleEn": "Is there a discount if I buy two?",
+          "exampleMm": "နှစ်ထည်ဝယ်ရင် လျှော့ဈေးရှိလား။"
+        },
+        {
+          "id": "v-cheap-expensive",
+          "word": "cheap / expensive",
+          "partOfSpeech": "adjectives",
+          "phonetic": "/tʃiːp / ɪkˈspen.sɪv/",
+          "mm": "ဈေးသက်သာသော / ဈေးကြီးသော",
+          "exampleEn": "This bag is nice and cheap, not expensive.",
+          "exampleMm": "ဒီအိတ်က လှပြီး ဈေးလည်းသက်သာတယ်၊ ဈေးမကြီးဘူး။"
+        },
+        {
+          "id": "v-cash-pay",
+          "word": "pay by cash / mobile pay",
+          "partOfSpeech": "verb phrase",
+          "phonetic": "/peɪ baɪ kæʃ/",
+          "mm": "ငွေသား / မိုဘိုင်းပေးဖြင့် ရှင်းသည်",
+          "exampleEn": "Can I pay by mobile pay or cash?",
+          "exampleMm": "မိုဘိုင်းပေး ဒါမှမဟုတ် ငွေသားနဲ့ ရှင်းလို့ရမလား။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "'How much is this...?' vs 'How much are these...?'",
+      "titleMm": "တစ်ခုတည်းနှင့် အများအတွက် ဈေးနှုန်းမေးနည်း",
+      "ruleTitleEn": "Use 'is this' for 1 item; use 'are these' for 2+ items (or pairs)",
+      "ruleTitleMm": "တစ်ခုတည်းအတွက် 'is this'၊ အများ (သို့) တစ်စုံအတွက် 'are these' ကို သုံးပါ",
+      "explanationEn": "Use 'How much is this...?' for one single item (this shirt, this bag). Use 'How much are these...?' for plural items or things that come in pairs (these shoes, these pants, these apples).",
+      "explanationMm": "ပစ္စည်းတစ်ခုတည်း (shirt, bag) ဆိုရင် 'How much is this...?' လို့ မေးပြီး အများကိန်း ဒါမှမဟုတ် အစုံလိုက်ပစ္စည်းတွေ (shoes, pants, apples) ဆိုရင် 'How much are these...?' လို့ မေးရပါတယ်။",
+      "formula": "How much is this [singular]?  |  How much are these [plural]?",
+      "examples": [
+        {
+          "en": "How much is this T-shirt?",
+          "mm": "ဒီတီရှပ်က ဘယ်လောက်လဲ။",
+          "highlight": "is this"
+        },
+        {
+          "en": "How much are these shoes?",
+          "mm": "ဒီဖိနပ်တွေက ဘယ်လောက်လဲ။",
+          "highlight": "are these"
+        },
+        {
+          "en": "It is 15,000 kyats. I will take it!",
+          "mm": "၁၅,၀၀၀ ကျပ်ပါ။ ယူမယ်နော်!",
+          "highlight": "take it"
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l1-s4",
+      "type": "match_pairs",
+      "promptEn": "Match each English shopping word with its natural Myanmar meaning.",
+      "promptMm": "ဈေးဝယ်သုံး အင်္ဂလိပ်စကားလုံးများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "how much",
+          "rightText": "ဘယ်လောက်လဲ",
+          "audioText": "how much"
+        },
+        {
+          "id": "p2",
+          "leftText": "try on",
+          "rightText": "ဝတ်စမ်းကြည့်သည်",
+          "audioText": "try on"
+        },
+        {
+          "id": "p3",
+          "leftText": "discount",
+          "rightText": "လျှော့ဈေး",
+          "audioText": "discount"
+        },
+        {
+          "id": "p4",
+          "leftText": "expensive",
+          "rightText": "ဈေးကြီးသော",
+          "audioText": "expensive"
+        }
+      ],
+      "feedbackEn": "Great match! These four words are super useful at every shop.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဈေးဝယ်ထွက်တိုင်း မဖြစ်မနေသုံးရတဲ့ စကားလုံးလေးလုံးပါ။",
+      "srsSeed": {
+        "term": "try on",
+        "meaningMm": "ဝတ်စမ်းကြည့်သည်",
+        "exampleEn": "Can I try on this jacket?"
+      }
+    },
+    {
+      "id": "a1-u5-l1-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb ('is' or 'are') for a pair of shoes.",
+      "promptMm": "ဖိနပ်တစ်ရန် (these shoes) အတွက် မှန်ကန်သောကြိယာကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": [
+        "Excuse me, how much ",
+        " these shoes?"
+      ],
+      "correctAnswers": [
+        "are"
+      ],
+      "wordBank": [
+        "are",
+        "is",
+        "am"
+      ],
+      "hintMm": "'these shoes' က အများကိန်း (plural) ဖြစ်လို့ 'are' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Spot on! Shoes come in pairs (plural), so we ask 'How much are these shoes?'.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ဖိနပ်က နှစ်ဖက်တစ်စုံ (plural) ဖြစ်တာကြောင့် 'are' နဲ့ တွဲမေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l1-s6",
+      "type": "mcq",
+      "promptEn": "You decide to buy a bag. What is the most natural way to tell the shopkeeper?",
+      "promptMm": "အိတ်တစ်လုံးကို ဝယ်ဖို့ဆုံးဖြတ်လိုက်ရင် ဆိုင်ရှင်ကို ဘယ်လိုပြောတာ အသဘာဝအကျဆုံးလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I will take it, please!",
+          "textMm": "ဒါလေး ယူမယ်နော်!"
+        },
+        {
+          "id": "b",
+          "textEn": "I am bag now.",
+          "textMm": "I am bag now."
+        },
+        {
+          "id": "c",
+          "textEn": "How much take bag?",
+          "textMm": "How much take bag?"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Yes! 'I will take it!' (or 'I'll take it!') is the classic English phrase for 'I'll buy this one.'",
+      "feedbackMm": "မှန်ပါတယ်။ ဝယ်မယ်လို့ ဆုံးဖြတ်လိုက်ရင် 'I'll take it!' (I will take it!) လို့ ပြောလေ့ရှိပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l1-s7",
+      "type": "recap",
+      "titleEn": "Shopping Basics Unlocked!",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "How much is this shirt?",
+          "mm": "ဒီအင်္ကျီက ဘယ်လောက်လဲ။"
+        },
+        {
+          "en": "How much are these shoes?",
+          "mm": "ဒီဖိနပ်တွေက ဘယ်လောက်လဲ။"
+        },
+        {
+          "en": "Do you have this in size medium?",
+          "mm": "ဒါကို M ဆိုက်ဒ် ရှိလား။"
+        },
+        {
+          "en": "I will take it! Can I pay by mobile pay?",
+          "mm": "ယူမယ်နော်! မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလား။"
+        }
+      ],
+      "closingNoteEn": "Next up: listen to friends shopping for a shirt and shoes at a weekend market!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ဈေးဝယ်နေကြတဲ့ စကားဝိုင်းကို နားထောင်လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

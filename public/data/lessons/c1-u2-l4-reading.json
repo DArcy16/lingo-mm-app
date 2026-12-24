@@ -1,0 +1,179 @@
+{
+  "lessonId": "c1-u2-l4",
+  "unitId": "c1-u2",
+  "level": "C1",
+  "skill": "reading",
+  "titleEn": "Beyond Correlation: Methodological Rigor in Policy",
+  "titleMm": "ဆက်စပ်မှုထက်ကျော်လွန်၍ - မူဝါဒသုတေသန၏ နည်းစနစ်ခိုင်မာမှု",
+  "xpReward": 25,
+  "nextLessonId": "c1-u2-l5",
+  "slides": [
+    {
+      "id": "c1-u2-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Dense Policy Prose",
+      "titleMm": "အဆင့်မြင့် မူဝါဒသုတေသနဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Read a methodological essay by Dr. Su Nandar examining why policymakers must distinguish correlation from causation and state caveats clearly before scaling national programs.",
+      "scenarioMm": "နိုင်ငံအဆင့်စီမံကိန်းများ မချဲ့ထွင်မီ ဆက်စပ်မှုနှင့် အကြောင်းအကျိုးကို ခွဲခြားသိမြင်ရန်နှင့် ကန့်သတ်ချက်များကို ပွင့်လင်းစွာဖော်ပြရန် ဘာကြောင့်အရေးကြီးသလဲဆိုသည်ကို ဒေါက်တာစုနန္ဒာ၏ ဆောင်းပါးတွင် ဖတ်ရှုပါ။",
+      "goalEn": "Navigate nominalized C1 prose and master 6 research-literacy terms in context.",
+      "goalMm": "Nominalization များပါဝင်သော C1 ဆောင်းပါးကို ဖတ်ရှုနားလည်ပြီး သုတေသနဝေါဟာရ ၆ လုံးကို ဝါကျအတွင်း ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "c1-u2-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Beyond Correlation: Why Evidence-Based Policy Demands Rigor",
+      "titleMm": "ဆက်စပ်မှုထက်ကျော်လွန်၍ - အထောက်အထားအခြေခံမူဝါဒနှင့် နည်းစနစ်ခိုင်မာမှု",
+      "format": "article",
+      "senderOrAuthor": "Dr. Su Nandar — Public Policy Institute",
+      "paragraphs": [
+        "In an era awash with dashboards and rapid polls, the temptation to equate statistical correlation with proven causation has never been stronger. When two trends rise together—say, tablet distribution and exam scores—advocates frequently declare triumph. Yet rigorous empirical scrutiny often reveals hidden variables, such as parallel teacher training, that actually drove the improvement.",
+        "Equally perilous is the impulse to extrapolate national policy from a narrow pilot. A single-term intervention in an affluent urban district rarely mirrors the logistical realities of remote townships. Without longitudinal tracking across multiple years, officials cannot reliably determine the extent to which initial gains endure once temporary subsidies expire.",
+        "This does not mean governments must wait for unattainable perfection before acting. Rather, transparent policy writing states every methodological caveat upfront. Highlighting the most salient constraints—sample size, seasonal bias, or missing baseline records—strengthens a brief's credibility instead of weakening it.",
+        "Ultimately, sound governance depends on the discipline by which evidence is gathered, hedged, and revised. Policies designed to mitigate deep structural disparities succeed not through bold slogans, but through iterative testing and honest scrutiny."
+      ],
+      "glossary": [
+        {
+          "word": "correlation",
+          "mm": "အတူတကွပြောင်းလဲနေသော ဆက်စပ်မှု"
+        },
+        {
+          "word": "causation",
+          "mm": "တိုက်ရိုက်အကြောင်းအကျိုး ဖြစ်ပေါ်စေမှု"
+        },
+        {
+          "word": "extrapolate",
+          "mm": "လက်ရှိဒေတာအနည်းငယ်မှ ပိုကျယ်ပြန့်သောအခြေအနေသို့ ခန့်မှန်းချဲ့ထွင်သည်"
+        },
+        {
+          "word": "longitudinal",
+          "mm": "ကာလရှည်ကြာစွာ ဆက်တိုက်လေ့လာသော"
+        },
+        {
+          "word": "caveat",
+          "mm": "သတိပြုရမည့် ကန့်သတ်ချက်/ချွင်းချက်"
+        },
+        {
+          "word": "salient",
+          "mm": "အထင်ရှားဆုံးနှင့် အရေးပါဆုံးဖြစ်သော"
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l4-s3",
+      "type": "mcq",
+      "titleEn": "Identifying Hidden Variables",
+      "titleMm": "ဖုံးကွယ်နေသော အကြောင်းရင်းများကို ခွဲခြားခြင်း",
+      "promptEn": "Why does Dr. Su Nandar caution against immediately crediting tablet distribution for higher exam scores?",
+      "promptMm": "စာမေးပွဲရမှတ်မြင့်တက်လာခြင်းကို တက်ဘလက်ဖြန့်ဝေမှုကြောင့်ဟု ချက်ချင်းမသတ်မှတ်ရန် ဒေါက်တာစုနန္ဒာက ဘာကြောင့်သတိပေးထားသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because tablets never improve student engagement",
+          "textMm": "တက်ဘလက်များက ကျောင်းသားစိတ်ဝင်စားမှုကို ဘယ်တော့မှ မတိုးတက်စေသောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because correlation may mask parallel factors such as teacher training that actually drove the gains",
+          "textMm": "ဆက်စပ်မှုသက်သက်က တကယ်တိုးတက်စေသည့် ဆရာသင်တန်းကဲ့သို့ ပူးတွဲအကြောင်းရင်းများကို ဖုံးကွယ်ထားနိုင်သောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because exam scores cannot be measured statistically",
+          "textMm": "စာမေးပွဲရမှတ်များကို စာရင်းအင်းဖြင့် မတိုင်းတာနိုင်သောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because urban schools do not allow dashboards",
+          "textMm": "မြို့ပြကျောင်းများတွင် ဒက်ရှ်ဘုတ်များ ခွင့်မပြုသောကြောင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Correlation alone cannot rule out parallel variables like teacher training.",
+      "feedbackMm": "မှန်ပါတယ်။ ဆက်စပ်မှုတစ်ခုတည်းက ဆရာသင်တန်းကဲ့သို့ ပူးတွဲအကြောင်းရင်းများကို ဖုံးကွယ်ထားနိုင်သောကြောင့်ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u2-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Argument Nuance",
+      "titleMm": "ဆောင်းပါးအနုစိတ်အမြင် စစ်ဆေးခြင်း",
+      "promptEn": "Check the excerpt and decide if the statement is True or False.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးပါ။",
+      "excerptEn": "Highlighting the most salient constraints—sample size, seasonal bias, or missing baseline records—strengthens a brief's credibility instead of weakening it.",
+      "statementEn": "Dr. Su Nandar advises researchers to omit minor data limitations from policy briefs so officials remain confident.",
+      "statementMm": "ဒေါက်တာစုနန္ဒာက တာဝန်ရှိသူများ ယုံကြည်မှုမပျက်စေရန် ဒေတာကန့်သတ်ချက်များကို မူဝါဒအစီရင်ခံစာမှ ချန်လှပ်ထားသင့်ကြောင်း အကြံပြုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She argues the exact opposite: stating salient constraints upfront strengthens credibility.",
+      "feedbackMm": "မှားပါတယ်။ အရေးပါသော ကန့်သတ်ချက်များကို အစကတည်းက ပွင့်လင်းစွာဖော်ပြခြင်းကသာ ယုံကြည်စိတ်ချရမှုကို ပိုမိုခိုင်မာစေကြောင်း ဆိုထားသည်။"
+    },
+    {
+      "id": "c1-u2-l4-s5",
+      "type": "mcq",
+      "titleEn": "C1 Vocabulary in Context",
+      "titleMm": "ဝါကျအတွင်း C1 ဝေါဟာရနားလည်မှု",
+      "promptEn": "In paragraph 2, what does 'longitudinal tracking' refer to?",
+      "promptMm": "စာပိုဒ် ၂ ပါ 'longitudinal tracking' ဆိုသည်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Measuring outcomes repeatedly over an extended period of years",
+          "textMm": "နှစ်ပေါင်းများစွာ ကာလရှည်ကြာစွာ ရလဒ်များကို ဆက်တိုက်တိုင်းတာလေ့လာခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Mapping geographic longitude lines on a satellite map",
+          "textMm": "ဂြိုဟ်တုမြေပုံပေါ်တွင် လောင်ဂျီကျုမျဉ်းများ ဆွဲခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Running a single-week survey in one city",
+          "textMm": "မြို့တစ်မြို့တွင် တစ်ပတ်တည်း စစ်တမ်းကောက်ယူခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Eliminating temporary subsidies immediately",
+          "textMm": "ယာယီထောက်ပံ့ကြေးများကို ချက်ချင်းဖျက်သိမ်းခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Longitudinal research follows the same subjects or indicators across multiple years to see whether effects last.",
+      "feedbackMm": "မှန်ပါတယ်။ ကာလရှည်ကြာစွာ ဆက်တိုက်လေ့လာတိုင်းတာခြင်းကို ဆိုလိုသည်။"
+    },
+    {
+      "id": "c1-u2-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Methodological Principle",
+      "titleMm": "သုတေသနမူဝါဒဝါကျကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type one glossary verb meaning 'to extend conclusions from limited data to a broader population'.",
+      "promptMm": "'ဒေတာအနည်းငယ်မှ ပိုကျယ်ပြန့်သောအခြေအနေသို့ ခန့်မှန်းချဲ့ထွင်သည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ဆောင်းပါးထဲမှ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Policymakers should not ",
+        " national rules from a single urban pilot."
+      ],
+      "correctAnswers": [
+        "extrapolate"
+      ],
+      "hintMm": "extra + polate (e... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Extrapolate from a narrow pilot' is a high-precision C1 academic expression.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "စာဖတ်သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "correlation vs. causation",
+          "mm": "အတူတကွဆက်စပ်မှု နှင့် တိုက်ရိုက်အကြောင်းအကျိုးဖြစ်ပေါ်စေမှု"
+        },
+        {
+          "en": "extrapolate / longitudinal / caveat / salient",
+          "mm": "ခန့်မှန်းချဲ့ထွင်သည် / ကာလရှည်လေ့လာသော / ကန့်သတ်ချက် / အထင်ရှားဆုံး"
+        }
+      ],
+      "closingNoteEn": "Next, craft a publication-grade C1 Policy Brief Abstract in Lesson 5.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၅ တွင် ထုတ်ဝေနိုင်သည့်အဆင့် C1 မူဝါဒအစီရင်ခံစာ အနှစ်ချုပ်တစ်ပုဒ် ရေးသားပါမည်။"
+    }
+  ]
+}

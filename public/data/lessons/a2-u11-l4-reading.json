@@ -1,0 +1,150 @@
+{
+  "lessonId": "a2-u11-l4",
+  "unitId": "a2-u11",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Invitations, Requests & Polite Offers: Reading Comprehension",
+  "titleMm": "ဖိတ်ခေါ်ခြင်း၊ တောင်းဆိုခြင်းနှင့် ကမ်းလှမ်းခြင်း — အဖတ်စွမ်းရည် လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u11-l5",
+  "slides": [
+    {
+      "id": "a2-u11-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Team Lunch Chat",
+      "titleMm": "ရုံးအဖွဲ့သားများ နေ့လယ်စာစားပွဲ Group Chat ဖတ်ခြင်း",
+      "scenarioEn": "Read a short group chat from the Yangon Design Team as they plan a lunch to celebrate finishing a big project. Tap any highlighted word to check its meaning.",
+      "scenarioMm": "ပရောဂျက်ကြီးတစ်ခု ပြီးမြောက်ခြင်းအထိမ်းအမှတ် နေ့လယ်စာစားပွဲ စီစဉ်နေတဲ့ Yangon Design Team ရဲ့ group chat ကို ဖတ်ပါ။ အရောင်ခြယ်ထားတဲ့ စကားလုံးတွေကို နှိပ်ပြီး အဓိပ္ပာယ်ကြည့်နိုင်ပါတယ်။",
+      "goalEn": "Read for specific details, dietary requests, and polite replies in workplace chat.",
+      "goalMm": "လုပ်ငန်းခွင် chat ထဲက အသေးစိတ်အချက်အလက်၊ အစားအသောက်တောင်းဆိုချက်နှင့် ယဉ်ကျေးသောအဖြေများကို နားလည်မည်။"
+    },
+    {
+      "id": "a2-u11-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Yangon Design Team Chat",
+      "titleMm": "ရန်ကုန် ဒီဇိုင်းအဖွဲ့ Group Chat",
+      "format": "chat",
+      "senderOrAuthor": "Yangon Design Team (6 members)",
+      "paragraphs": [
+        {
+          "en": "May (Team Lead): Hi team! To celebrate finishing our app launch, would you all like to have a team lunch this Thursday at 12:30 PM? The company will treat everyone!",
+          "mm": "မေ (အဖွဲ့ခေါင်းဆောင်) — ဟိုင်း အဖွဲ့သားတို့ရေ၊ App launch ပြီးမြောက်တာကို ဂုဏ်ပြုတဲ့အနေနဲ့ ဒီကြာသပတေးနေ့ နေ့လယ် ၁၂:၃၀ မှာ အဖွဲ့လိုက် နေ့လယ်စာစားကြမလား။ ကုမ္ပဏီက ဒကာခံပေးမှာပါ။"
+        },
+        {
+          "en": "Zin Ko: I'd love to! Shall I make a reservation at the Thai restaurant next to our office? They have great curry and vegetarian dishes too.",
+          "mm": "ဇင်ကို — လိုက်ချင်တာပေါ့။ ကျွန်တော် ရုံးဘေးက ထိုင်းစားသောက်ဆိုင်မှာ စားပွဲကြိုတင်ဘွတ်ကင် လုပ်ပေးရမလား။ သူတို့ဆီမှာ ဟင်းတွေရော သက်သတ်လွတ်ဟင်းတွေပါ အရမ်းကောင်းတယ်။"
+        },
+        {
+          "en": "Phyu Phyu: Thanks, Zin Ko! Could you also ask the chef if they can make one dish without peanuts? I'm allergic to peanuts, so I have to be careful.",
+          "mm": "ဖြူဖြူ — ကျေးဇူးပါ ဇင်ကိုရေ။ စားဖိုမှူးကို မြေပဲမပါတဲ့ ဟင်းတစ်ပွဲ လုပ်ပေးလို့ရမလား မေးပေးပါဦးနော်။ ကျွန်မက မြေပဲနဲ့ ဓာတ်မတည့်လို့ ဂရုစိုက်ရတယ်။"
+        },
+        {
+          "en": "Thura: I'm afraid I have a client call until 12:45 PM, so I might be fifteen minutes late. Do you mind if I join you a bit after you start? Please confirm the table number in this chat—I really appreciate it!",
+          "mm": "သူရ — ကျွန်တော်က ၁၂:၄၅ အထိ client ဖုန်းခေါ်ဆိုမှု ရှိနေလို့ ၁၅ မိနစ်လောက် နောက်ကျနိုင်ပါတယ်။ စားနေတုန်း နည်းနည်းနောက်ကျမှ လာပူးပေါင်းရင် အဆင်ပြေမလား။ စားပွဲနံပါတ်လေး ဒီ chat ထဲမှာ အတည်ပြုပေးပါဦးနော်၊ တကယ်ကျေးဇူးတင်ပါတယ်။"
+        }
+      ],
+      "glossary": [
+        { "word": "celebrate", "partOfSpeech": "verb", "mm": "ဂုဏ်ပြုပွဲကျင်းပသည်", "phonetic": "/ˈsel.ə.breɪt/" },
+        { "word": "reservation", "partOfSpeech": "noun", "mm": "ကြိုတင်ဘွတ်ကင်", "phonetic": "/ˌrez.əˈveɪ.ʃən/" },
+        { "word": "vegetarian", "partOfSpeech": "adjective", "mm": "သက်သတ်လွတ်", "phonetic": "/ˌvedʒ.ɪˈteə.ri.ən/" },
+        { "word": "allergic", "partOfSpeech": "adjective", "mm": "ဓာတ်မတည့်သော", "phonetic": "/əˈlɜː.dʒɪk/" },
+        { "word": "confirm", "partOfSpeech": "verb", "mm": "အတည်ပြုသည်", "phonetic": "/kənˈfɜːm/" },
+        { "word": "appreciate", "partOfSpeech": "verb", "mm": "ကျေးဇူးတင်အသိအမှတ်ပြုသည်", "phonetic": "/əˈpriː.ʃi.eɪt/" }
+      ]
+    },
+    {
+      "id": "a2-u11-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Who Is Paying?",
+      "titleMm": "အဖတ်စွမ်းရည် စစ်ဆေးချက် (၁)",
+      "promptEn": "According to May's message, who will pay for the team lunch?",
+      "promptMm": "မေရဲ့ စာအရ အဖွဲ့လိုက် နေ့လယ်စာအတွက် ဘယ်သူက ရှင်းပေးမှာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Each team member will pay for themselves." },
+        { "id": "b", "textEn": "Zin Ko will pay for everyone." },
+        { "id": "c", "textEn": "The company will pay for everyone." },
+        { "id": "d", "textEn": "The client will pay for lunch." }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! 'The company will treat everyone' means the company will pay.",
+      "feedbackMm": "မှန်ပါတယ်။ 'The company will treat everyone' ဆိုတာ ကုမ္ပဏီက ဒကာခံပေးမယ်လို့ ဆိုလိုတာပါ။"
+    },
+    {
+      "id": "a2-u11-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Dietary Request",
+      "titleMm": "အဖတ်စွမ်းရည် စစ်ဆေးချက် (၂)",
+      "promptEn": "Read Phyu Phyu's message and decide if the statement is True or False.",
+      "promptMm": "ဖြူဖြူ့စာကို ကြည့်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "excerptEn": "Could you also ask the chef if they can make one dish without peanuts? I'm allergic to peanuts.",
+      "statementEn": "Phyu Phyu asks for a dish with extra peanuts.",
+      "statementMm": "ဖြူဖြူက မြေပဲပိုထည့်ထားတဲ့ ဟင်းတစ်ပွဲ တောင်းဆိုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She asks for a dish WITHOUT peanuts because she is allergic to them.",
+      "feedbackMm": "မှားပါတယ်။ သူက မြေပဲနဲ့ ဓာတ်မတည့်လို့ မြေပဲမပါတဲ့ (without peanuts) ဟင်းကို တောင်းဆိုတာပါ။"
+    },
+    {
+      "id": "a2-u11-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Thura's Schedule",
+      "titleMm": "အဖတ်စွမ်းရည် စစ်ဆေးချက် (၃)",
+      "promptEn": "Why will Thura arrive late to the restaurant?",
+      "promptMm": "သူရက စားသောက်ဆိုင်ကို ဘာကြောင့် နောက်ကျပြီး ရောက်မှာလဲ။",
+      "options": [
+        { "id": "a", "textEn": "He has to pick up a cake first." },
+        { "id": "b", "textEn": "He has a client call until 12:45 PM." },
+        { "id": "c", "textEn": "He is working from home on Thursday." },
+        { "id": "d", "textEn": "He doesn't know where the restaurant is." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Lunch starts at 12:30 PM, and his client call finishes at 12:45 PM.",
+      "feedbackMm": "မှန်ပါတယ်။ နေ့လယ်စာက ၁၂:၃၀ မှာ စပြီး သူ့ client ဖုန်းခေါ်ဆိုမှုက ၁၂:၄၅ မှ ပြီးမှာမို့ပါ။"
+    },
+    {
+      "id": "a2-u11-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4: Vocabulary in Context",
+      "titleMm": "အဖတ်စွမ်းရည် စစ်ဆေးချက် (၄)",
+      "promptEn": "Complete the summary using words from the chat.",
+      "promptMm": "Chat ထဲက စကားလုံးတွေကို သုံးပြီး အကျဉ်းချုပ်ဝါကျကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Zin Ko offered to make a ",
+        ", and Thura asked the team to ",
+        " the table number."
+      ],
+      "correctAnswers": ["reservation", "confirm"],
+      "wordBank": ["reservation", "confirm", "allergic", "celebrate"],
+      "hintMm": "စားပွဲကြိုတင်ဘွတ်ကင် (reservation) နဲ့ အတည်ပြုပေးဖို့ (confirm) ကို ရွေးပါ။",
+      "feedbackEn": "Great reading! Both 'make a reservation' and 'confirm the table number' are super useful everyday phrases.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'make a reservation' နဲ့ 'confirm' က နေ့စဉ်လုပ်ငန်းခွင်မှာ အမြဲသုံးရတဲ့ စကားလုံးတွေပါ။",
+      "srsSeed": {
+        "term": "make a reservation",
+        "meaningMm": "ကြိုတင်ဘွတ်ကင်လုပ်သည်",
+        "exampleEn": "Shall I make a reservation at the Thai restaurant?"
+      }
+    },
+    {
+      "id": "a2-u11-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "အဖတ်စွမ်းရည် အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "The company will treat everyone.",
+          "mm": "ကုမ္ပဏီက အားလုံးကို ဒကာခံကျွေးမွေးမည်။"
+        },
+        {
+          "en": "Shall I make a reservation?",
+          "mm": "ကျွန်တော် စားပွဲကြိုတင်ဘွတ်ကင် လုပ်ပေးရမလား။"
+        },
+        {
+          "en": "Please confirm... — I really appreciate it!",
+          "mm": "...ကို အတည်ပြုပေးပါဦး — တကယ်ကျေးဇူးတင်ပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Now let's put everything together and write your own polite invitation message!",
+      "closingNoteMm": "အခု ကိုယ်တိုင် ယဉ်ကျေးတဲ့ ဖိတ်ခေါ်စာတစ်စောင် ရေးသားလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

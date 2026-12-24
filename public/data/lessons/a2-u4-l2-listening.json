@@ -1,0 +1,200 @@
+{
+  "lessonId": "a2-u4-l2",
+  "unitId": "a2-u4",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Health, Clinic & Advice: Listening Practice",
+  "titleMm": "ကျန်းမာရေး၊ ဆေးခန်းနှင့် အကြံပေးခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u4-l3",
+  "slides": [
+    {
+      "id": "a2-u4-l2-s1",
+      "type": "intro",
+      "titleEn": "At Shwe Health Clinic",
+      "titleMm": "ရွှေကျန်းမာရေးဆေးခန်းမှာ",
+      "scenarioEn": "Kyaw Zin visits Shwe Health Clinic because he has had a cough and sore throat for three days. Listen to his conversation with Dr. Nandar and Nurse Ei.",
+      "scenarioMm": "ကျော်ဇင်ဟာ ၃ ရက်ဆက်တိုက် ချောင်းဆိုးပြီး လည်ချောင်းနာနေလို့ ရွှေကျန်းမာရေးဆေးခန်းကို လာပြပါတယ်။ ဒေါက်တာနန္ဒာနဲ့ သူနာပြုအိတို့နဲ့ ပြောတဲ့စကားဝိုင်းကို နားထောင်ပါ။",
+      "goalEn": "Catch symptoms, medicine instructions, and what the patient should or doesn't have to do.",
+      "goalMm": "ရောဂါလက္ခဏာတွေ၊ ဆေးသောက်နည်းညွှန်ကြားချက်တွေနဲ့ လုပ်သင့်တာ/မလိုအပ်တာတွေကို နားထောင်ဖမ်းယူနိုင်ဖို့ပါ။"
+    },
+    {
+      "id": "a2-u4-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Focus on the Main Idea",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကအကြောင်းအရာကို ဖမ်းပါ",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen without reading first. How long has Kyaw Zin been sick, and what does the doctor tell him to do?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ကြည့်ပါ။ ကျော်ဇင် နေမကောင်းတာ ဘယ်နှရက်ရှိပြီလဲ၊ ဆရာဝန်က ဘာလုပ်ခိုင်းသလဲ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "Good morning, Kyaw Zin. What symptoms are you having today?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ ကျော်ဇင်။ ဒီနေ့ ဘယ်လိုရောဂါလက္ခဏာတွေ ခံစားနေရလဲ။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "I've had a dry cough and a sore throat for three days. I also feel very tired.",
+          "mm": "ချောင်းခြောက်ဆိုးပြီး လည်ချောင်းနာနေတာ ၃ ရက်ရှိပါပြီ။ ပြီးတော့ အရမ်းလည်း နုံးနေပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "Do you have any medicine allergies? And do you have a high fever?",
+          "mm": "မတည့်တဲ့ဆေး တစ်ခုခုရှိလား။ အဖျားရော အရမ်းတက်လား။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "No allergies, Doctor. My fever is mild, just slightly warm at night.",
+          "mm": "မတည့်တဲ့ဆေး မရှိပါဘူး ဒေါက်တာ။ အဖျားက သိပ်မကြီးပါဘူး၊ ညဘက်ကျ နည်းနည်းပဲ ကိုယ်ပူတာပါ။"
+        },
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "It looks like a mild throat infection. You should drink warm water, get plenty of rest, and you shouldn't drink iced drinks.",
+          "mm": "လည်ချောင်းပိုးနည်းနည်းဝင်တဲ့ပုံပါပဲ။ ရေနွေးသောက်ပြီး များများအနားယူသင့်ပါတယ်၊ ရေခဲရေနဲ့ အအေးတွေတော့ မသောက်သင့်ဘူးနော်။"
+        },
+        {
+          "speaker": "Nurse Ei",
+          "gender": "female",
+          "en": "Here is your prescription. You have to take these tablets twice a day after meals, but you don't have to come back unless your fever gets worse.",
+          "mm": "ဒီမှာ ဆေးညွှန်းပါရှင့်။ ဒီဆေးပြားတွေကို အစာစားပြီး တစ်နေ့နှစ်ကြိမ် မဖြစ်မနေ သောက်ရပါမယ်။ အဖျားပိုမတက်လာဘူးဆိုရင်တော့ ပြန်လာပြဖို့ မလိုပါဘူး။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနဲ့ တွဲပြီး နားထောင်ပါ",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice how Dr. Nandar uses 'should / shouldn't' for advice and Nurse Ei uses 'have to / don't have to' for medicine rules.",
+      "contextHintMm": "ဒေါက်တာနန္ဒာက အကြံပေးဖို့ 'should / shouldn't' သုံးသွားတာနဲ့ သူနာပြုအိက ဆေးသောက်စည်းကမ်းအတွက် 'have to / don't have to' သုံးသွားတာကို သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "Good morning, Kyaw Zin. What symptoms are you having today?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ ကျော်ဇင်။ ဒီနေ့ ဘယ်လိုရောဂါလက္ခဏာတွေ ခံစားနေရလဲ။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "I've had a dry cough and a sore throat for three days. I also feel very tired.",
+          "mm": "ချောင်းခြောက်ဆိုးပြီး လည်ချောင်းနာနေတာ ၃ ရက်ရှိပါပြီ။ ပြီးတော့ အရမ်းလည်း နုံးနေပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "Do you have any medicine allergies? And do you have a high fever?",
+          "mm": "မတည့်တဲ့ဆေး တစ်ခုခုရှိလား။ အဖျားရော အရမ်းတက်လား။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "No allergies, Doctor. My fever is mild, just slightly warm at night.",
+          "mm": "မတည့်တဲ့ဆေး မရှိပါဘူး ဒေါက်တာ။ အဖျားက သိပ်မကြီးပါဘူး၊ ညဘက်ကျ နည်းနည်းပဲ ကိုယ်ပူတာပါ။"
+        },
+        {
+          "speaker": "Dr. Nandar",
+          "gender": "female",
+          "en": "It looks like a mild throat infection. You should drink warm water, get plenty of rest, and you shouldn't drink iced drinks.",
+          "mm": "လည်ချောင်းပိုးနည်းနည်းဝင်တဲ့ပုံပါပဲ။ ရေနွေးသောက်ပြီး များများအနားယူသင့်ပါတယ်၊ ရေခဲရေနဲ့ အအေးတွေတော့ မသောက်သင့်ဘူးနော်။"
+        },
+        {
+          "speaker": "Nurse Ei",
+          "gender": "female",
+          "en": "Here is your prescription. You have to take these tablets twice a day after meals, but you don't have to come back unless your fever gets worse.",
+          "mm": "ဒီမှာ ဆေးညွှန်းပါရှင့်။ ဒီဆေးပြားတွေကို အစာစားပြီး တစ်နေ့နှစ်ကြိမ် မဖြစ်မနေ သောက်ရပါမယ်။ အဖျားပိုမတက်လာဘူးဆိုရင်တော့ ပြန်လာပြဖို့ မလိုပါဘူး။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u4-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Tricky Clinic Spellings",
+      "titleMm": "မြန်မာနားအတွက် အသံထွက်လျှို့ဝှက်ချက် — ဆေးခန်းသုံး စကားလုံးများ",
+      "focusSound": "ph → /f/, gh → /f/, ch → /k/",
+      "tipEn": "Health words often have spellings that don't match how they sound: 'ph' in pharmacy sounds like /f/, 'gh' in cough sounds like /f/, and 'ch' in stomach sounds like /k/.",
+      "tipMm": "ကျန်းမာရေးသုံး အင်္ဂလိပ်စကားလုံးတချို့က စာလုံးပေါင်းနဲ့ အသံထွက် မတူပါဘူး။ pharmacy က ph ကို 'ဖ' အသံ၊ cough က gh ကို 'ဖ' အသံ၊ stomach က ch ကို 'က' အသံ ထွက်ပါတယ်။",
+      "examples": [
+        { "text": "pharmacy", "mmPhonetic": "ဖား-မ-စီ", "noteMm": "ph = /f/ အသံ ('ပ' မဟုတ်)" },
+        { "text": "cough", "mmPhonetic": "ကော့ဖ်", "noteMm": "gh = /f/ အသံ (အဆုံးသတ် 'ဖ်' သံပါ)" },
+        { "text": "stomach", "mmPhonetic": "စတား-မက်ခ်", "noteMm": "ch = /k/ အသံ ('ချ်' မဟုတ်)" },
+        { "text": "prescription", "mmPhonetic": "ပရီ-စခရစ်ပ်-ရှင်", "noteMm": "ဒုတိယအသံ SCRIP ကို ဖိထွက်ပါ" }
+      ]
+    },
+    {
+      "id": "a2-u4-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Symptoms",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — ရောဂါလက္ခဏာ",
+      "promptEn": "Listen to Kyaw Zin again. How long has he had his cough and sore throat?",
+      "promptMm": "ကျော်ဇင်ပြောတာကို ပြန်နားထောင်ပါ။ ချောင်းဆိုးပြီး လည်ချောင်းနာနေတာ ဘယ်လောက်ကြာပြီလဲ။",
+      "audioText": "I've had a dry cough and a sore throat for three days. I also feel very tired.",
+      "options": [
+        { "id": "a", "textEn": "Since this morning", "textMm": "ဒီမနက်ကတည်းက" },
+        { "id": "b", "textEn": "For three days", "textMm": "၃ ရက်ရှိပြီ" },
+        { "id": "c", "textEn": "For two weeks", "textMm": "၂ ပတ်ရှိပြီ" },
+        { "id": "d", "textEn": "For one month", "textMm": "၁ လရှိပြီ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He said, 'for three days.'",
+      "feedbackMm": "မှန်ပါတယ်! 'for three days' (၃ ရက်ရှိပြီ) လို့ ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Follow-up Visit",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — ရက်ချိန်းပြန်ပြရန်",
+      "promptEn": "Listen to Nurse Ei and decide if the statement is True or False.",
+      "promptMm": "သူနာပြုအိ ပြောတာကို နားထောင်ပြီး အောက်ပါအချက် မှန်/မှား ရွေးပါ။",
+      "audioText": "You have to take these tablets twice a day after meals, but you don't have to come back unless your fever gets worse.",
+      "statementEn": "Kyaw Zin has to return to the clinic next week even if he feels better.",
+      "statementMm": "ကျော်ဇင်က သက်သာသွားရင်တောင် နောက်တစ်ပတ်မှာ ဆေးခန်းကို မဖြစ်မနေ ပြန်လာပြရမယ်။",
+      "excerptEn": "You don't have to come back unless your fever gets worse.",
+      "correctAnswer": false,
+      "feedbackEn": "False! Nurse Ei clearly said he doesn't have to come back unless his fever gets worse.",
+      "feedbackMm": "မှားပါတယ်! အဖျားပိုမတက်လာရင် ပြန်လာပြဖို့ မလိုဘူး (don't have to come back) လို့ သူနာပြုအိက ပြောထားပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Medicine Instructions",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — ဆေးသောက်ညွှန်ကြားချက်",
+      "promptEn": "Listen and complete the nurse's instruction.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး သူနာပြုရဲ့ ညွှန်ကြားချက်ကို ဖြည့်ပါ။",
+      "audioText": "You have to take these tablets twice a day after meals.",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "You ",
+        " take these tablets ",
+        " a day after meals."
+      ],
+      "correctAnswers": ["have to", "twice"],
+      "wordBank": ["have to", "don't have to", "twice", "once"],
+      "hintMm": "မဖြစ်မနေ သောက်ရမယ် (have to) + တစ်နေ့ နှစ်ကြိမ် (twice)",
+      "feedbackEn": "Nice catch! 'have to take' + 'twice a day after meals'.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! 'have to take' (သောက်ရမယ်) နဲ့ 'twice a day' (တစ်နေ့နှစ်ကြိမ်) ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "I've had a cough for three days.", "mm": "ချောင်းဆိုးနေတာ ၃ ရက်ရှိပါပြီ။" },
+        { "en": "Do you have any medicine allergies?", "mm": "မတည့်တဲ့ဆေး တစ်ခုခုရှိလား။" },
+        { "en": "Take these tablets twice a day after meals.", "mm": "ဒီဆေးပြားတွေကို အစာစားပြီး တစ်နေ့ ၂ ကြိမ် သောက်ပါ။" },
+        { "en": "cough (/kɒf/), pharmacy (/ˈfɑːr.mə.si/), stomach (/ˈstʌm.ək/)", "mm": "စာလုံးပေါင်းနဲ့ အသံထွက် မတူတဲ့ ဆေးခန်းသုံးစကားလုံးများ" }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, you'll practice talking to a doctor and pharmacist out loud!",
+      "closingNoteMm": "စကားပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ ဆရာဝန်နဲ့ ဆေးဆိုင်ဝန်ထမ်းကို အသံထွက်ပြောကြည့်ကြမယ်!"
+    }
+  ]
+}

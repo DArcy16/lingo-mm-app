@@ -1,0 +1,225 @@
+{
+  "lessonId": "c1-u8-l1",
+  "unitId": "c1-u8",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Macroeconomic Lexicon & Market Projection",
+  "titleMm": "မက်ခရိုစီးပွားရေး ဝေါဟာရများနှင့် ဈေးကွက်ခန့်မှန်းချက် ဝါကျတည်ဆောက်ပုံ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u8-l2",
+  "slides": [
+    {
+      "id": "c1-u8-l1-s1",
+      "type": "intro",
+      "titleEn": "Reading the Pulse of Global Markets",
+      "titleMm": "ကမ္ဘာ့ဘဏ္ဍာရေးဈေးကွက်များ၏ အခြေအနေကို သုံးသပ်ခြင်း",
+      "scenarioEn": "You are preparing a quarterly macroeconomic briefing for institutional investors tracking central-bank rates, currency shifts, and fiscal deficits.",
+      "scenarioMm": "သင်သည် ဗဟိုဘဏ်အတိုးနှုန်းများ၊ ငွေလဲနှုန်းအပြောင်းအလဲများနှင့် ဘတ်ဂျက်လိုငွေများကို စောင့်ကြည့်နေသည့် ရင်းနှီးမြှုပ်နှံသူများအတွက် သုံးလပတ် မက်ခရိုစီးပွားရေး အကျဉ်းချုပ်တစ်ခု ပြင်ဆင်နေပါသည်။",
+      "goalEn": "Master 6 core macroeconomic terms and express proportionate trends, rare risks, and hedged forecasts using 'The more…, the more…', 'Seldom/Rarely + inversion', and 'Barring + N'.",
+      "goalMm": "အဓိက မက်ခရိုစီးပွားရေး ဝေါဟာရ ၆ လုံးကို ကျွမ်းကျင်စွာ အသုံးပြုပြီး 'The + comparative…, the + comparative…'၊ 'Seldom/Rarely' ပြောင်းပြန်ဝါကျနှင့် 'Barring + N' တို့ဖြင့် စီးပွားရေးခန့်မှန်းချက်များကို တိကျစွာ ရေးသားပြောဆိုနိုင်ရန်။",
+      "previewWords": [
+        "inflationary",
+        "liquidity",
+        "fiscal",
+        "austerity",
+        "depreciate",
+        "stagflation"
+      ]
+    },
+    {
+      "id": "c1-u8-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Macroeconomics & Monetary Policy Vocabulary",
+      "titleMm": "အဓိက မက်ခရိုစီးပွားရေးနှင့် ငွေကြေးမူဝါဒ ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "inflationary",
+          "ipa": "/ɪnˈfleɪ.ʃən.ər.i/",
+          "mm": "ငွေကြေးဖောင်းပွမှုကို ဖြစ်စေသော / ကုန်ဈေးနှုန်းမြင့်တက်စေသော",
+          "exampleEn": "Barring a sharp drop in fuel prices, inflationary pressures will linger through next quarter.",
+          "exampleMm": "လောင်စာဆီဈေးနှုန်း သိသိသာသာ ကျဆင်းခြင်းမရှိခဲ့လျှင် ငွေကြေးဖောင်းပွမှုဖိအားများသည် နောက်သုံးလပတ်အထိ ဆက်လက်ရှိနေဦးမည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "liquidity",
+          "ipa": "/lɪˈkwɪd.ə.ti/",
+          "mm": "ငွေဖြစ်လွယ်မှု / ဘဏ်စနစ်အတွင်း ငွေကြေးလည်ပတ်စီးဆင်းမှု",
+          "exampleEn": "The tighter central-bank policy becomes, the scarcer market liquidity tends to be.",
+          "exampleMm": "ဗဟိုဘဏ်၏ ငွေကြေးမူဝါဒ ပိုမိုတင်းကျပ်လာလေလေ ဈေးကွက်အတွင်း ငွေကြေးလည်ပတ်စီးဆင်းမှု ပိုမိုရှားပါးလာလေလေ ဖြစ်တတ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "fiscal",
+          "ipa": "/ˈfɪs.kəl/",
+          "mm": "အစိုးရဘဏ္ဍာရေးနှင့် အခွန်အကောက်ဆိုင်ရာ",
+          "exampleEn": "Monetary tightening works best when aligned with disciplined fiscal spending.",
+          "exampleMm": "ငွေကြေးမူဝါဒ တင်းကျပ်ခြင်းသည် စည်းကမ်းရှိသော အစိုးရဘဏ္ဍာရေးအသုံးစရိတ်နှင့် ဟန်ချက်ညီသည့်အခါ အထိရောက်ဆုံး ဖြစ်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "austerity",
+          "ipa": "/ɔːˈster.ə.ti/",
+          "mm": "အစိုးရအသုံးစရိတ်ကို တင်းကျပ်စွာ ချွေတာလျှော့ချခြင်း",
+          "exampleEn": "Abrupt austerity measures can trim deficits rapidly yet weaken domestic demand.",
+          "exampleMm": "ရုတ်တရက် အသုံးစရိတ်တင်းကျပ်ချွေတာမှုများက ဘတ်ဂျက်လိုငွေကို လျင်မြန်စွာ လျှော့ချနိုင်သော်လည်း ပြည်တွင်းဝယ်လိုအားကို အားနည်းစေနိုင်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "depreciate",
+          "ipa": "/dɪˈpriː.ʃi.eɪt/",
+          "mm": "တန်ဖိုးကျဆင်းသည် (အထူးသဖြင့် ငွေကြေးတန်ဖိုး ကျဆင်းသည်)",
+          "exampleEn": "Emerging-market currencies often depreciate sharply when US Treasury yields climb.",
+          "exampleMm": "အမေရိကန်အစိုးရ ငွေတိုက်စာချုပ်အတိုးနှုန်းများ မြင့်တက်လာသည့်အခါ ဖွံ့ဖြိုးဆဲဈေးကွက် ငွေကြေးများသည် သိသိသာသာ တန်ဖိုးကျဆင်းလေ့ရှိသည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "stagflation",
+          "ipa": "/stæɡˈfleɪ.ʃən/",
+          "mm": "စီးပွားရေးတုံ့ဆိုင်းမှုနှင့် ငွေကြေးဖောင်းပွမှု တစ်ပြိုင်နက်ဖြစ်ပွားခြင်း",
+          "exampleEn": "Seldom have policymakers confronted stagflation without painful trade-offs between jobs and prices.",
+          "exampleMm": "မူဝါဒချမှတ်သူများသည် အလုပ်အကိုင်နှင့် ကုန်ဈေးနှုန်းကြား ခက်ခဲသော ရွေးချယ်မှုများမပါဘဲ စီးပွားရေးတုံ့ဆိုင်းမှုနှင့် ငွေကြေးဖောင်းပွမှု တစ်ပြိုင်နက်ဖြစ်ခြင်းကို ရင်ဆိုင်ဖြေရှင်းနိုင်ခဲပါသည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c1-u8-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Proportionate Trends, Negative Inversion & Hedged Forecasts",
+      "titleMm": "အချိုးကျပြောင်းလဲမှု၊ ပြောင်းပြန်ဝါကျနှင့် ကန့်သတ်ခန့်မှန်းချက် ဝါကျတည်ဆောက်ပုံ",
+      "ruleTitleEn": "The + comp …, the + comp … | Seldom/Rarely + Aux + S + V | Barring + N, …",
+      "ruleTitleMm": "The + comp…, the + comp… (ပို...လေလေ၊ ပို...လေလေ) | Seldom/Rarely + Aux + S + V (...ခဲသည်) | Barring + N (...မဖြစ်ခဲ့လျှင်)",
+      "explanationEn": "Use double comparatives ('The higher rates climb, the heavier debt servicing becomes') to express direct economic relationships. Use fronted 'Seldom' or 'Rarely' + auxiliary + subject ('Rarely does inflation cool overnight') for authoritative emphasis. Use 'Barring + noun phrase' to hedge forecasts against external shocks.",
+      "explanationMm": "စီးပွားရေးဆက်စပ်မှုများကို ဖော်ပြရန် 'The + comparative..., the + comparative...' ('ပို...လေလေ၊ ပို...လေလေ') ကို သုံးသည်။ လေးနက်သော အလေးပေးမှုအတွက် 'Seldom' သို့မဟုတ် 'Rarely' ကို ဝါကျအစတွင်ထားပြီး အကူကြိယာ + ကတ္တား (inversion) ဖြင့် ရေးသည်။ ပြင်ပရိုက်ခတ်မှုများကို ချန်လှပ်ခန့်မှန်းရန် 'Barring + နာမ်စကားစု' ('...မဖြစ်ပေါ်ခဲ့လျှင်') ကို အသုံးပြုသည်။",
+      "formula": "The [comp] …, the [comp] …  |  Seldom / Rarely + [Aux] + [S] + [V]  |  Barring + [Noun], [Forecast]",
+      "examples": [
+        {
+          "en": "The longer inflation persists, the harder it becomes to anchor expectations.",
+          "mm": "ငွေကြေးဖောင်းပွမှု ကြာရှည်လာလေလေ ဈေးနှုန်းမျှော်မှန်းချက်များကို ထိန်းချုပ်ရန် ပိုမိုခက်ခဲလာလေလေ ဖြစ်သည်။"
+        },
+        {
+          "en": "Rarely have emerging economies weathered simultaneous rate hikes and currency drops unscathed.",
+          "mm": "ဖွံ့ဖြိုးဆဲစီးပွားရေးနိုင်ငံများသည် အတိုးနှုန်းမြင့်တက်မှုနှင့် ငွေကြေးတန်ဖိုးကျဆင်းမှု တစ်ပြိုင်နက်ဖြစ်ခြင်းကို ထိခိုက်မှုမရှိဘဲ ကျော်ဖြတ်နိုင်ခဲပါသည်။"
+        },
+        {
+          "en": "Barring a sudden banking liquidity crunch, GDP growth should hold near four percent.",
+          "mm": "ရုတ်တရက် ဘဏ်ငွေကြေးလည်ပတ်မှု ပြတ်လပ်ခြင်းမဖြစ်ပေါ်ခဲ့လျှင် ပြည်တွင်းအသားတင်ထုတ်လုပ်မှု (GDP) တိုးတက်နှုန်းသည် ၄ ရာခိုင်နှုန်းဝန်းကျင်တွင် တည်ငြိမ်နေသင့်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u8-l1-s4",
+      "type": "mcq",
+      "titleEn": "Check 1: Correct Negative Inversion",
+      "titleMm": "စစ်ဆေးချက် ၁ - မှန်ကန်သော ပြောင်းပြန်ဝါကျ ရွေးချယ်ခြင်း",
+      "promptEn": "Which sentence applies negative inversion with 'Seldom' correctly?",
+      "promptMm": "'Seldom' ဖြင့် ပြောင်းပြန်ဝါကျ (inversion) ကို သဒ္ဒါမှန်ကန်စွာ အသုံးပြုထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Seldom central banks cut rates while core inflation is still accelerating.",
+          "textMm": "ဗဟိုဘဏ်များသည်... (အကူကြိယာ 'do' ကျန်ခဲ့သည်)"
+        },
+        {
+          "id": "b",
+          "textEn": "Seldom do central banks cut rates while core inflation is still accelerating.",
+          "textMm": "အခြေခံငွေကြေးဖောင်းပွမှု မြင့်တက်နေဆဲအချိန်တွင် ဗဟိုဘဏ်များက အတိုးနှုန်းလျှော့ချလေ့ ရှားပါးပါသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Seldom does central banks cut rates while core inflation is still accelerating.",
+          "textMm": "ဗဟိုဘဏ်များ (အများကိန်း) ဖြစ်၍ 'does' နှင့် မကိုက်ညီပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Seldom central banks do cut rates while core inflation is still accelerating.",
+          "textMm": "ကတ္တားနှင့် အကူကြိယာ နေရာမပြောင်းထားပါ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Fronted 'Seldom' triggers subject-auxiliary inversion: 'Seldom do central banks cut…'.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ ဝါကျအစ 'Seldom' ၏နောက်တွင် အကူကြိယာ + ကတ္တား ('Seldom do central banks cut…') ဟု ပြောင်းပြန်စီရပါသည်။",
+      "srsSeed": {
+        "en": "barring",
+        "mm": "...မဖြစ်ပေါ်ခဲ့လျှင် / ...မှတစ်ပါး (ခန့်မှန်းချက် ကန့်သတ်ရာတွင်သုံး)",
+        "exampleEn": "Barring an unexpected energy shock, core inflation should stabilize by Q4."
+      }
+    },
+    {
+      "id": "c1-u8-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Check 2: Type the Forecast & Proportion Linkers",
+      "titleMm": "စစ်ဆေးချက် ၂ - ခန့်မှန်းချက်နှင့် အချိုးကျဝါကျ စကားလုံးများ ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two exact words to complete this C1 market-outlook sentence.",
+      "promptMm": "C1 ဈေးကွက်ခန့်မှန်းချက်ဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " a sovereign debt default, the ",
+        " fiscal discipline returns, the faster bond yields will stabilize."
+      ],
+      "correctAnswers": [
+        "Barring",
+        "sooner"
+      ],
+      "hintMm": "ပထမကွက်လပ် '...မဖြစ်ပေါ်ခဲ့လျှင်' (B... စာလုံးကြီးဖြင့်) နှင့် ဒုတိယကွက်လပ် 'ပိုမြန်လေလေ' (s...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp macroeconomic phrasing! 'Barring…' hedges the forecast, and 'the sooner…, the faster…' captures the causal pace.",
+      "feedbackMm": "မက်ခရိုစီးပွားရေး အသုံးအနှုန်း အလွန်တိကျပါသည်။ 'Barring...' ဖြင့် ခန့်မှန်းချက်ကို ကန့်သတ်ပြီး 'the sooner..., the faster...' ဖြင့် အချိုးကျဆက်စပ်မှုကို ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u8-l1-s6",
+      "type": "word_order",
+      "titleEn": "Check 3: Assemble a Double Comparative",
+      "titleMm": "စစ်ဆေးချက် ၃ - အချိုးကျပြောင်းလဲမှု ဝါကျတည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a concise C1 monetary-policy statement.",
+      "promptMm": "စကားစုများကို ကျစ်လျစ်သော C1 ငွေကြေးမူဝါဒ ဝါကျတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "ငွေကြေးလည်ပတ်စီးဆင်းမှု ပိုမိုတင်းကျပ်လာလေလေ အသေးစားလုပ်ငန်းများအတွက် ချေးငွေစရိတ် ပိုမိုမြင့်တက်လာလေလေ ဖြစ်သည်။",
+      "scrambledWords": [
+        "borrowing costs become",
+        "The tighter",
+        "for small businesses.",
+        "the higher",
+        "market liquidity grows,"
+      ],
+      "correctOrder": [
+        "The tighter",
+        "market liquidity grows,",
+        "the higher",
+        "borrowing costs become",
+        "for small businesses."
+      ],
+      "feedbackEn": "Clean parallel structure! Both halves lead with 'The + comparative adjective'.",
+      "feedbackMm": "ဝါကျနှစ်ပိုင်းစလုံး 'The + comparative adjective' ဖြင့် ညီညာသပ်ရပ်စွာ တည်ဆောက်ထားပါသည်။"
+    },
+    {
+      "id": "c1-u8-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Complete",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "inflationary / liquidity / fiscal",
+          "mm": "ငွေကြေးဖောင်းပွစေသော / ငွေဖြစ်လွယ်မှု / အစိုးရဘဏ္ဍာရေးဆိုင်ရာ"
+        },
+        {
+          "en": "austerity / depreciate / stagflation",
+          "mm": "အသုံးစရိတ်တင်းကျပ်ချွေတာခြင်း / တန်ဖိုးကျဆင်းသည် / စီးပွားရေးတုံ့ဆိုင်းငွေဖောင်းပွမှု"
+        },
+        {
+          "en": "The [comp]…, the [comp]…",
+          "mm": "ပို...လေလေ၊ ပို...လေလေ"
+        },
+        {
+          "en": "Seldom / Rarely + Aux + S + V",
+          "mm": "...လေ့ရှားပါးသည် / ...ခဲသည် (ပြောင်းပြန်ဝါကျ)"
+        },
+        {
+          "en": "Barring + Noun, …",
+          "mm": "...မဖြစ်ပေါ်ခဲ့လျှင် / ...မှတစ်ပါး"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-analyst ASEAN Macroeconomic Outlook Briefing discussing rates, FX hedging, and fiscal discipline at 1.05x.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အတိုးနှုန်းများ၊ ငွေလဲနှုန်းကာကွယ်မှုနှင့် ဘဏ္ဍာရေးစည်းကမ်းအကြောင်း ဆွေးနွေးနေသည့် အာဆီယံမက်ခရိုစီးပွားရေး သုံးသပ်ချက်အစည်းအဝေးကို နားထောင်ကြည့်ပါမည်။"
+    }
+  ]
+}

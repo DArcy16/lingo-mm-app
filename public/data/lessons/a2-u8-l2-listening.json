@@ -1,0 +1,188 @@
+{
+  "lessonId": "a2-u8-l2",
+  "unitId": "a2-u8",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Rules, Signs & Conditions: Listening Practice",
+  "titleMm": "စည်းကမ်းများ၊ ဆိုင်းဘုတ်များနှင့် အခြေအနေပြဝါကျများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u8-l3",
+  "slides": [
+    {
+      "id": "a2-u8-l2-s1",
+      "type": "intro",
+      "titleEn": "Co-Working Hub Orientation",
+      "titleMm": "Co-Working Hub စည်းကမ်းရှင်းလင်းပွဲ",
+      "scenarioEn": "Zayar and Pyae Sone are signing up for a month at Mandalay Co-Working Hub. Listen as Staff Ma Aye explains the access rules and what happens if they lose a keycard.",
+      "scenarioMm": "ဇေယျာနဲ့ ပြည့်စုံတို့ဟာ Mandalay Co-Working Hub မှာ တစ်လစာ အသင်းဝင်နေကြပါတယ်။ ဝန်ထမ်းမအေးက ဝင်ထွက်ခွင့်စည်းကမ်းတွေနဲ့ ကတ်ပျောက်ရင် ဘာဖြစ်မလဲဆိုတာ ရှင်းပြတာကို နားထောင်ပါ။",
+      "goalEn": "Distinguish strict bans ('mustn't') from optional perks ('don't have to') and catch 'If...' conditions.",
+      "goalMm": "တင်းကျပ်တဲ့တားမြစ်ချက် ('mustn't') နဲ့ မလိုအပ်တဲ့အချက် ('don't have to') ကို ခွဲခြားပြီး 'If...' အခြေအနေပြဝါကျတွေကို နားထောင်ဖမ်းယူပါမယ်။"
+    },
+    {
+      "id": "a2-u8-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Catch the House Rules",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကစည်းကမ်းတွေကို ဖမ်းပါ",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen without reading first. Where must they take phone calls, and what happens if they lose their keycard?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ ဖုန်းပြောချင်ရင် ဘယ်မှာပြောရမလဲ၊ ကတ်ပျောက်သွားရင် ဘာဖြစ်မလဲ။",
+      "transcript": [
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "Welcome to Mandalay Co-Working Hub! Here are your keycards. Remember, you must scan your card at the main entrance every time you come in.",
+          "mm": "Mandalay Co-Working Hub မှ ကြိုဆိုပါတယ်! ဒီမှာ ဝင်ခွင့်ကတ်တွေပါ။ ဝင်လာတိုင်း ပင်မဝင်ပေါက်မှာ ကတ်ကို မဖြစ်မနေ စကန်ဖတ်ပေးရပါမယ်။"
+        },
+        {
+          "speaker": "Zayar",
+          "gender": "male",
+          "en": "Got it. Can we bring coffee and snacks to our desks?",
+          "mm": "နားလည်ပါပြီ။ စားပွဲတွေဆီ ကော်ဖီနဲ့ မုန့်တွေ ယူသွားလို့ရလား။"
+        },
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "Covered drinks are fine, and you don't have to bring your own mug—we offer free tea and coffee in the pantry. However, you mustn't eat hot meals in the quiet study zone.",
+          "mm": "အဖုံးပါတဲ့အအေး/ကော်ဖီ ယူလို့ရပါတယ်၊ ကိုယ်ပိုင်ခွက်ယူလာဖို့လည်း မလိုပါဘူး — မီးဖိုခန်းမှာ လက်ဖက်ရည်နဲ့ ကော်ဖီ အခမဲ့ရှိပါတယ်။ ဒါပေမဲ့ တိတ်ဆိတ်ဇုန်ထဲမှာတော့ ထမင်းဟင်းလို အစားအစာပူပူတွေ လုံးဝမစားရပါဘူး။"
+        },
+        {
+          "speaker": "Pyae Sone",
+          "gender": "male",
+          "en": "What about Zoom meetings? I have a client call at 3:00 PM.",
+          "mm": "Zoom အစည်းအဝေးတွေကျရော ဘယ်လိုလဲ။ ကျွန်တော် နေ့လယ် ၃ နာရီ ဖောက်သည်နဲ့ ဖုန်းပြောဖို့ရှိလို့ပါ။"
+        },
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "If you need to take a call, you can book one of our soundproof phone booths for free. Also, please keep your keycard safe—if you lose it, you will have to pay a 5,000-kyat replacement fine.",
+          "mm": "ဖုန်းပြောဖို့လိုရင် အသံလုံဖုန်းခန်းလေးတွေကို အခမဲ့ဘွတ်ကင်လုပ်သုံးလို့ရပါတယ်။ ပြီးတော့ ကတ်ကို သေချာသိမ်းထားပါ — ပျောက်သွားရင် ကတ်အသစ်လဲခ ဒဏ်ငွေ ၅,၀၀၀ ကျပ် ပေးရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u8-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနဲ့ တွဲပြီး နားထောင်ပါ",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice 'must scan', 'don't have to bring', 'mustn't eat', and two First Conditional sentences with 'If you...'.",
+      "contextHintMm": "'must scan', 'don't have to bring', 'mustn't eat' နဲ့ 'If you...' ပါတဲ့ အခြေအနေပြဝါကျ ၂ ကြောင်းကို သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "Welcome to Mandalay Co-Working Hub! Here are your keycards. Remember, you must scan your card at the main entrance every time you come in.",
+          "mm": "Mandalay Co-Working Hub မှ ကြိုဆိုပါတယ်! ဒီမှာ ဝင်ခွင့်ကတ်တွေပါ။ ဝင်လာတိုင်း ပင်မဝင်ပေါက်မှာ ကတ်ကို မဖြစ်မနေ စကန်ဖတ်ပေးရပါမယ်။"
+        },
+        {
+          "speaker": "Zayar",
+          "gender": "male",
+          "en": "Got it. Can we bring coffee and snacks to our desks?",
+          "mm": "နားလည်ပါပြီ။ စားပွဲတွေဆီ ကော်ဖီနဲ့ မုန့်တွေ ယူသွားလို့ရလား။"
+        },
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "Covered drinks are fine, and you don't have to bring your own mug—we offer free tea and coffee in the pantry. However, you mustn't eat hot meals in the quiet study zone.",
+          "mm": "အဖုံးပါတဲ့အအေး/ကော်ဖီ ယူလို့ရပါတယ်၊ ကိုယ်ပိုင်ခွက်ယူလာဖို့လည်း မလိုပါဘူး — မီးဖိုခန်းမှာ လက်ဖက်ရည်နဲ့ ကော်ဖီ အခမဲ့ရှိပါတယ်။ ဒါပေမဲ့ တိတ်ဆိတ်ဇုန်ထဲမှာတော့ ထမင်းဟင်းလို အစားအစာပူပူတွေ လုံးဝမစားရပါဘူး။"
+        },
+        {
+          "speaker": "Pyae Sone",
+          "gender": "male",
+          "en": "What about Zoom meetings? I have a client call at 3:00 PM.",
+          "mm": "Zoom အစည်းအဝေးတွေကျရော ဘယ်လိုလဲ။ ကျွန်တော် နေ့လယ် ၃ နာရီ ဖောက်သည်နဲ့ ဖုန်းပြောဖို့ရှိလို့ပါ။"
+        },
+        {
+          "speaker": "Ma Aye",
+          "gender": "female",
+          "en": "If you need to take a call, you can book one of our soundproof phone booths for free. Also, please keep your keycard safe—if you lose it, you will have to pay a 5,000-kyat replacement fine.",
+          "mm": "ဖုန်းပြောဖို့လိုရင် အသံလုံဖုန်းခန်းလေးတွေကို အခမဲ့ဘွတ်ကင်လုပ်သုံးလို့ရပါတယ်။ ပြီးတော့ ကတ်ကို သေချာသိမ်းထားပါ — ပျောက်သွားရင် ကတ်အသစ်လဲခ ဒဏ်ငွေ ၅,၀၀၀ ကျပ် ပေးရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u8-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Silent 't' in 'mustn't'",
+      "titleMm": "မြန်မာနားအတွက် အသံထွက်လျှို့ဝှက်ချက် — 'mustn't' ထဲက အသံမထွက်တဲ့ 't'",
+      "focusSound": "Silent first 't' in mustn't (/ˈmʌs.ənt/)",
+      "tipEn": "In 'mustn't', the first 't' is completely silent—say /ˈmʌs.ənt/ ('MUS-ənt'), never 'must-nt'. Also stress the second syllable in 'pro-HIB-it-ed' and 'e-MER-gen-cy'.",
+      "tipMm": "'mustn't' မှာ ပထမ 't' က လုံးဝအသံမထွက်ပါဘူး — 'မတ်စ်-အန့်တ်' လို့ပဲ ထွက်ပါတယ်။ 'prohibited' နဲ့ 'emergency' တို့မှာလည်း ဒုတိယအသံကို ဖိထွက်ပါ။",
+      "examples": [
+        { "text": "mustn't", "mmPhonetic": "မတ်စ်-အန့်တ်", "noteMm": "ပထမ 't' ကို ချန်ထားပါ" },
+        { "text": "prohibited", "mmPhonetic": "ပရို-ဟစ်-ဘစ်-တက်ဒ်", "noteMm": "ဒုတိယအသံ HIB ကို ဖိထွက်ပါ" },
+        { "text": "emergency", "mmPhonetic": "အီ-မား-ဂျန်-စီ", "noteMm": "ဒုတိယအသံ MER ကို ဖိထွက်ပါ" },
+        { "text": "permission", "mmPhonetic": "ပါ-မစ်-ရှင်", "noteMm": "ဒုတိယအသံ MIS ကို ဖိထွက်ပါ" }
+      ]
+    },
+    {
+      "id": "a2-u8-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Quiet Study Zone Rule",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — တိတ်ဆိတ်ဇုန် စည်းကမ်း",
+      "promptEn": "Listen to Ma Aye again. What is NOT allowed in the quiet study zone?",
+      "promptMm": "မအေးပြောတာကို ပြန်နားထောင်ပါ။ တိတ်ဆိတ်ဇုန်ထဲမှာ ဘာလုပ်ခွင့်မရှိဘူးလဲ။",
+      "audioText": "Covered drinks are fine, and you don't have to bring your own mug. However, you mustn't eat hot meals in the quiet study zone.",
+      "options": [
+        { "id": "a", "textEn": "Drinking covered coffee", "textMm": "အဖုံးပါတဲ့ ကော်ဖီသောက်တာ" },
+        { "id": "b", "textEn": "Eating hot meals", "textMm": "အစားအစာပူပူတွေ စားတာ" },
+        { "id": "c", "textEn": "Using free tea from the pantry", "textMm": "မီးဖိုခန်းက လက်ဖက်ရည်သောက်တာ" },
+        { "id": "d", "textEn": "Bringing a laptop", "textMm": "လက်ပ်တော့ယူလာတာ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Covered drinks are okay, but hot meals are forbidden ('mustn't eat hot meals').",
+      "feedbackMm": "မှန်ပါတယ်! အဖုံးပါတဲ့အအေးရပေမယ့် အစားအစာပူပူတွေ စားခွင့်မရှိပါဘူး။"
+    },
+    {
+      "id": "a2-u8-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Phone Booth Cost",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — ဖုန်းခန်းအသုံးပြုခ",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "If you need to take a call, you can book one of our soundproof phone booths for free.",
+      "statementEn": "Members have to pay an extra fee to use the soundproof phone booths.",
+      "statementMm": "အသင်းဝင်တွေက အသံလုံဖုန်းခန်းသုံးဖို့ ငွေအပိုပေးရပါတယ်။",
+      "excerptEn": "you can book one of our soundproof phone booths for free.",
+      "correctAnswer": false,
+      "feedbackEn": "False! Soundproof phone booths are free to book.",
+      "feedbackMm": "မှားပါတယ်! အသံလုံဖုန်းခန်းတွေကို အခမဲ့ (for free) ဘွတ်ကင်လုပ်သုံးလို့ရပါတယ်။"
+    },
+    {
+      "id": "a2-u8-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Lost Keycard Condition",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — ကတ်ပျောက်ပါက",
+      "promptEn": "Listen and complete the keycard rule.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး ဝင်ခွင့်ကတ်စည်းကမ်းကို ဖြည့်ပါ။",
+      "audioText": "If you lose it, you will have to pay a 5,000-kyat replacement fine.",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "If you ",
+        " your keycard, you ",
+        " have to pay a 5,000-kyat fine."
+      ],
+      "correctAnswers": ["lose", "will"],
+      "wordBank": ["lose", "lost", "will", "won't"],
+      "hintMm": "If + Present Simple (lose) + ရလဒ် (will)",
+      "feedbackEn": "Spot on! 'If you lose it, you will have to pay...'",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'If you lose ... you will have to pay ...' ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u8-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "You must scan your card at the entrance.", "mm": "ဝင်ပေါက်မှာ ကတ်ကို မဖြစ်မနေ စကန်ဖတ်ရမယ်။" },
+        { "en": "You mustn't eat hot meals in the quiet zone.", "mm": "တိတ်ဆိတ်ဇုန်မှာ ထမင်းဟင်း လုံးဝမစားရပါ။" },
+        { "en": "You don't have to bring your own mug.", "mm": "ကိုယ်ပိုင်ခွက် ယူလာဖို့ မလိုပါဘူး။" },
+        { "en": "If you lose it, you will pay a fine.", "mm": "ပျောက်သွားရင် ဒဏ်ငွေပေးရပါမယ်။" }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, practice asking permission and explaining conditions out loud!",
+      "closingNoteMm": "စကားပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ ခွင့်ပြုချက်တောင်းတာနဲ့ အခြေအနေပြဝါကျတွေကို အသံထွက်လေ့ကျင့်ကြမယ်!"
+    }
+  ]
+}

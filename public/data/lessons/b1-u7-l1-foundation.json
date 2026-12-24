@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u7-l1",
+  "unitId": "b1-u7",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Defining & Extra Detail Clauses",
+  "titleMm": "တိကျစွာဖော်ပြသော Relative Clauses များ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u7-l2",
+  "slides": [
+    {
+      "id": "b1-u7-l1-s1",
+      "type": "intro",
+      "titleEn": "Explaining & Describing Clearly",
+      "titleMm": "လူများ၊ နေရာများနှင့် ထုတ်ကုန်များကို တိကျစွာ ဖော်ပြခြင်း",
+      "scenarioEn": "When recommending an app, a café, or a colleague, short disconnected sentences sound choppy. Relative clauses let you combine details smoothly in one clear sentence.",
+      "scenarioMm": "အက်ပ်တစ်ခု၊ ကော်ဖီဆိုင်တစ်ဆိုင် ဒါမှမဟုတ် လုပ်ဖော်ကိုင်ဖက်တစ်ဦးအကြောင်း ညွှန်းဆိုပြောပြတဲ့အခါ ဝါကျတိုလေးတွေ ခွဲပြောမယ့်အစား Relative Clauses တွေနဲ့ ချောချောမွေ့မွေ့ တွဲပြောနိုင်ပါတယ်။",
+      "goalEn": "Use who, which, that, where, and whose to give exact or extra information.",
+      "goalMm": "who, which, that, where နဲ့ whose တို့ကို သုံးပြီး တိကျတဲ့အချက်အလက်နဲ့ အပိုအချက်အလက်တွေ ထည့်ပြောတတ်စေရန်။",
+      "previewWords": [
+        "feature",
+        "reliable",
+        "located",
+        "recommend",
+        "customize",
+        "colleague"
+      ]
+    },
+    {
+      "id": "b1-u7-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Key Describing Vocabulary",
+      "titleMm": "ဖော်ပြရာတွင် သုံးသော အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "feature",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈfiː.tʃər/",
+          "mm": "ထူးခြားချက် / လုပ်ဆောင်ချက်",
+          "exampleEn": "The feature that I use most is offline mode.",
+          "exampleMm": "ကျွန်တော် အသုံးအများဆုံး လုပ်ဆောင်ချက်က အော့ဖ်လိုင်းမုဒ်ပါ။"
+        },
+        {
+          "id": "v2",
+          "word": "reliable",
+          "partOfSpeech": "adjective",
+          "phonetic": "/rɪˈlaɪ.ə.bəl/",
+          "mm": "စိတ်ချရသော / ယုံကြည်အားထားရသော",
+          "exampleEn": "We need a technician who is reliable and fast.",
+          "exampleMm": "စိတ်ချရပြီး မြန်ဆန်တဲ့ စက်ပြင်ဆရာတစ်ယောက် လိုအပ်ပါတယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "located",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ləʊˈkeɪ.tɪd/",
+          "mm": "တည်ရှိသော",
+          "exampleEn": "The studio, which is located in Bahan, opens at 8 a.m.",
+          "exampleMm": "ဗဟန်းမြို့နယ်မှာ တည်ရှိတဲ့ စတူဒီယိုက မနက် ၈ နာရီ ဖွင့်ပါတယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "recommend",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌrek.əˈmend/",
+          "mm": "အကြံပြုသည် / ညွှန်းဆိုသည်",
+          "exampleEn": "This is the café that my sister recommended.",
+          "exampleMm": "ဒါက ကျွန်တော့်အစ်မ ညွှန်းပေးခဲ့တဲ့ ကော်ဖီဆိုင်ပါ။"
+        },
+        {
+          "id": "v5",
+          "word": "customize",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈkʌs.tə.maɪz/",
+          "mm": "စိတ်ကြိုက်ပြင်ဆင်သည်",
+          "exampleEn": "I prefer apps which let users customize the layout.",
+          "exampleMm": "အသုံးပြုသူတွေ စိတ်ကြိုက်ဒီဇိုင်းပြင်နိုင်တဲ့ အက်ပ်တွေကို ပိုကြိုက်ပါတယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "colleague",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈkɒl.iːɡ/",
+          "mm": "လုပ်ဖော်ကိုင်ဖက်",
+          "exampleEn": "She is the colleague whose presentation won first prize.",
+          "exampleMm": "သူမက တင်ဆက်မှု ပထမဆုရခဲ့တဲ့ လုပ်ဖော်ကိုင်ဖက်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u7-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Relative Clauses: Essential vs. Extra Info",
+      "titleMm": "Relative Clauses များ — မရှိမဖြစ် အချက်အလက်နှင့် အပိုအချက်အလက်",
+      "ruleTitleEn": "Defining (No Commas) vs. Non-Defining (With Commas)",
+      "ruleTitleMm": "ကော်မာမပါသော Defining နှင့် ကော်မာပါသော Non-Defining",
+      "explanationEn": "Use defining relative clauses (no commas) to identify WHICH person, thing, or place you mean: who/that (people), which/that (things), where (places), whose (possession). Use non-defining clauses (between commas) to add extra info about something already known—use who or which, NEVER 'that'.",
+      "explanationMm": "ဘယ်သူ၊ ဘယ်အရာ၊ ဘယ်နေရာလဲဆိုတာ တိတိကျကျ ခွဲခြားပြောဖို့ Defining Clause (ကော်မာမပါ) ကို သုံးပါ—လူအတွက် who/that၊ ပစ္စည်းအတွက် which/that၊ နေရာအတွက် where၊ ပိုင်ဆိုင်မှုအတွက် whose ဖြစ်ပါတယ်။ သိပြီးသားအရာတစ်ခုအကြောင်း အပိုအချက်အလက်ထည့်ရင် ကော်မာနှစ်ခုကြားမှာ who သို့မဟုတ် which ကိုသာ သုံးရပြီး 'that' ကို ဘယ်တော့မှ မသုံးရပါ။",
+      "formula": "Noun + who / which / that / where / whose + clause   |   Known Noun, which / who ..., + main verb",
+      "examples": [
+        {
+          "en": "The designer who built our website lives in Mandalay.",
+          "mm": "ကျွန်တော်တို့ ဝဘ်ဆိုက်ကို ဆောက်ပေးတဲ့ ဒီဇိုင်နာက မန္တလေးမှာ နေပါတယ်။",
+          "highlight": "who built our website"
+        },
+        {
+          "en": "That is the shop where I bought my headphones.",
+          "mm": "အဲဒါက ကျွန်တော် နားကြပ်ဝယ်ခဲ့တဲ့ ဆိုင်ပါ။",
+          "highlight": "where I bought"
+        },
+        {
+          "en": "He is the manager whose team finished early.",
+          "mm": "သူက အဖွဲ့သားတွေ စောစောပြီးစီးခဲ့တဲ့ မန်နေဂျာပါ။",
+          "highlight": "whose team"
+        },
+        {
+          "en": "My new laptop, which weighs only 1 kg, is great for travel.",
+          "mm": "၁ ကီလိုဂရမ်ပဲ လေးတဲ့ ကျွန်တော့်လက်ပ်တော့အသစ်က ခရီးသွားဖို့ အရမ်းကောင်းပါတယ်။",
+          "highlight": ", which weighs only 1 kg,"
+        }
+      ]
+    },
+    {
+      "id": "b1-u7-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Right Relative Pronoun",
+      "titleMm": "မှန်ကန်သော Relative Pronoun ကို ရွေးပါ",
+      "promptEn": "Complete the sentence: 'I met a photographer ___ photos were featured in a travel magazine.'",
+      "promptMm": "ဝါကျကို ဖြည့်စွက်ပါ — 'I met a photographer ___ photos were featured in a travel magazine.'",
+      "options": [
+        { "id": "a", "textEn": "who" },
+        { "id": "b", "textEn": "which" },
+        { "id": "c", "textEn": "whose" },
+        { "id": "d", "textEn": "where" }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! 'whose' shows possession ('the photographer's photos').",
+      "feedbackMm": "မှန်ပါတယ်။ ဓာတ်ပုံဆရာရဲ့ ဓာတ်ပုံများ (ပိုင်ဆိုင်မှု) ကို ပြချင်တာမို့ 'whose' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "whose + noun",
+        "meaningMm": "...၏ (ပိုင်ဆိုင်မှုပြ Relative Pronoun)",
+        "exampleEn": "I met a photographer whose photos were featured in a travel magazine."
+      }
+    },
+    {
+      "id": "b1-u7-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Type the Relative Pronoun",
+      "titleMm": "Relative Pronoun ကို ရိုက်ထည့်ပါ",
+      "promptEn": "Type the correct relative pronoun (who / which / where / whose) for this non-defining clause.",
+      "promptMm": "ကော်မာပါတဲ့ Non-Defining Clause အတွက် မှန်ကန်သော Relative Pronoun ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Our downtown office, ",
+        " opened last year, has a rooftop café."
+      ],
+      "correctAnswers": ["which"],
+      "hintMm": "အရာဝတ္ထု/နေရာအကြောင်း ကော်မာကြားမှာ အပိုအချက်အလက်ထည့်ရင် 'that' မသုံးရပါ — 'which' ကို သုံးပါ။",
+      "feedbackEn": "Great job! In non-defining clauses (between commas) referring to a thing or place as the subject, use 'which', never 'that'.",
+      "feedbackMm": "ကောင်းပါတယ်။ ကော်မာကြားမှာ အရာဝတ္ထု/အဆောက်အဦကို Subject အနေနဲ့ အပိုရှင်းပြရင် 'which' ကိုသာ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Clear Description",
+      "titleMm": "တိကျသော ဖော်ပြချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to describe a place clearly.",
+      "promptMm": "နေရာတစ်ခုကို တိကျစွာ ဖော်ပြနိုင်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဒါက ကျွန်တော်တို့အဖွဲ့ စီမံကိန်းအသစ်တွေ စီစဉ်လေ့ရှိတဲ့ နေရာပါ။",
+      "scrambledWords": ["plans", "new", "where", "This", "the", "our", "projects.", "is", "space", "team"],
+      "correctOrder": ["This", "is", "the", "space", "where", "our", "team", "plans", "new", "projects."],
+      "feedbackEn": "Spot on! Place the noun ('the space') first, then follow it with 'where' + subject + verb.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ နေရာနာမ် ('the space') ကို အရင်ထားပြီး 'where' + subject + verb နဲ့ ဆက်ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "who / that → people; which / that → things",
+          "mm": "လူအတွက် who / that ၊ ပစ္စည်းအတွက် which / that"
+        },
+        {
+          "en": "where → places; whose → possession (noun + whose + noun)",
+          "mm": "နေရာအတွက် where ၊ ပိုင်ဆိုင်မှုအတွက် whose"
+        },
+        {
+          "en": "Non-defining (between commas): use who or which — NEVER 'that'",
+          "mm": "ကော်မာကြား အပိုအချက်အလက်အတွက် who သို့မဟုတ် which ကိုသာ သုံးပါ ('that' မသုံးရ)"
+        }
+      ],
+      "closingNoteEn": "Next, you'll listen to colleagues recommending a coworking space and tech gear using relative clauses at natural speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လုပ်ဖော်ကိုင်ဖက်တွေက coworking နေရာနဲ့ နည်းပညာပစ္စည်းတွေအကြောင်း ပုံမှန်အမြန်နှုန်းနဲ့ ညွှန်းဆိုပြောပြတာကို နားထောင်လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

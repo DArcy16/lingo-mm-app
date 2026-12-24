@@ -1,0 +1,199 @@
+{
+  "lessonId": "a1-u6-l3",
+  "unitId": "a1-u6",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Places & Directions: Speaking & Shadowing",
+  "titleMm": "နေရာများနှင့် လမ်းညွှန်ခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u6-l4",
+  "slides": [
+    {
+      "id": "a1-u6-l3-s1",
+      "type": "intro",
+      "titleEn": "Give Clear Walking Directions",
+      "titleMm": "ရှင်းလင်းသော လမ်းညွှန်စကားပြောခြင်း",
+      "scenarioEn": "Practice stressing key landmarks and turn words so anyone can follow your directions on the first try.",
+      "scenarioMm": "အဓိကအကွေ့တွေနဲ့ ထင်ရှားတဲ့နေရာတွေကို အသံဖိပြောပြီး တစ်ဖက်လူ တစ်ခါတည်းနားလည်အောင် လမ်းညွှန်ပြောဆို လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Ask for a place politely and guide a traveler clearly across two roleplay turns.",
+      "goalMm": "နေရာမေးတာနဲ့ လမ်းညွှန်ပေးတာကို စကားပြောအတို ၂ ခုနဲ့ ချောမွေ့စွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u6-l3-s2",
+      "type": "speaking_model",
+      "targetPhrase": "Go straight and turn left!",
+      "syllables": [
+        {
+          "text": "Go",
+          "stressed": false
+        },
+        {
+          "text": "STRAIGHT",
+          "stressed": true
+        },
+        {
+          "text": "and",
+          "stressed": false
+        },
+        {
+          "text": "turn",
+          "stressed": false
+        },
+        {
+          "text": "LEFT!",
+          "stressed": true
+        }
+      ],
+      "mmPhonetic": "ဂိုး စထရိတ်တ် အန် တန်းန် လက်ဖ်တ်!",
+      "meaningMm": "တည့်တည့်သွားပြီး ဘယ်ဘက်ကွေ့ပါ!",
+      "usageTipMm": "STRAIGHT နဲ့ LEFT ကို အဓိကအသံဖိပြောပေးရင် နားထောင်သူက ဘယ်သွားရမလဲ ချက်ချင်းမှတ်မိပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l3-s3",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 1: Practice asking politely where the nearest bus stop is.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၁) — ဘတ်စ်ကားမှတ်တိုင်နေရာ ယဉ်ကျေးစွာမေးတဲ့စာကြောင်းကို လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Excuse me, where is the nearest bus stop, please?",
+      "mmPhonetic": "အိတ်စ်ကျူးစ် မီ၊ ဝဲလ် အစ်စ် သ နီးယားရက်စ်တ် ဘတ်စ် စတော့ပ်၊ ပလိစ်?",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u6-l3-s4",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 2: Practice guiding someone to a café next to the bank.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ကော်ဖီဆိုင်လမ်းညွှန်တဲ့စာကြောင်းကို လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Go straight, turn right at the corner, and it is next to the bank.",
+      "mmPhonetic": "ဂိုး စထရိတ်တ်၊ တန်းန် ရိုက်တ် အက်တ် သ ကော်နာ၊ အန် အစ်တ် အစ်စ် နက်စ်တ် တူ သ ဘန့်ခ်။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u6-l3-s5",
+      "type": "speaking_roleplay",
+      "partnerName": "Lisa (Local)",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hi! You look a little lost. Are you looking for a place nearby?",
+      "partnerLineMm": "ဟိုင်း! လမ်းရှာနေတာလား။ ဒီနားက တစ်နေရာရာကို သွားချင်တာလားရှင့်။",
+      "userPromptEn": "Yes, please! Excuse me, where is the nearest bus stop?",
+      "userPromptMm": "ဟုတ်ကဲ့ အနီးဆုံးဘတ်စ်ကားမှတ်တိုင်က ဘယ်မှာလဲလို့ ယဉ်ကျေးစွာ မေးကြည့်ပါ။",
+      "expectedKeywords": [
+        "where",
+        "bus stop"
+      ]
+    },
+    {
+      "id": "a1-u6-l3-s6",
+      "type": "speaking_roleplay",
+      "partnerName": "Alex (Traveler)",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Excuse me, how do I get to the pharmacy from here?",
+      "partnerLineMm": "တစ်ဆိတ်လောက်ခင်ဗျာ၊ ဒီကနေ ဆေးဆိုင်ကို ဘယ်လိုသွားရမလဲ။",
+      "userPromptEn": "Go straight and turn right at the corner. It is next to the bakery.",
+      "userPromptMm": "တည့်တည့်သွားပြီး လမ်းထောင့်မှာ ညာကွေ့ပါ၊ မုန့်တိုက်ဘေးမှာ ရှိပါတယ်လို့ လမ်းညွှန်ပေးကြည့်ပါ။",
+      "expectedKeywords": [
+        "straight",
+        "right",
+        "next to"
+      ]
+    },
+    {
+      "id": "a1-u6-l3-s7",
+      "type": "mcq",
+      "promptEn": "How do you politely tell someone to keep walking without turning?",
+      "promptMm": "မကွေ့ဘဲ တည့်တည့်ဆက်သွားပါလို့ ဘယ်လိုပြောမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Go straight.",
+          "textMm": "တည့်တည့်သွားပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "Go corner.",
+          "textMm": "Go corner."
+        },
+        {
+          "id": "c",
+          "textEn": "Turn straight.",
+          "textMm": "Turn straight."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Always say 'Go straight' (never 'Turn straight').",
+      "feedbackMm": "မှန်ပါတယ်။ တည့်တည့်သွားတာကို 'Go straight' လို့ပဲ ပြောရပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l3-s8",
+      "type": "word_order",
+      "promptEn": "Arrange the words to give a clear direction at the corner.",
+      "promptMm": "လမ်းထောင့်မှာ ဘယ်ဘက်ကွေ့ပါလို့ ညွှန်တဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "လမ်းထောင့်မှာ ဘယ်ဘက်ကွေ့ပါ။",
+      "scrambledWords": [
+        "corner.",
+        "the",
+        "at",
+        "left",
+        "Turn"
+      ],
+      "correctOrder": [
+        "Turn",
+        "left",
+        "at",
+        "the",
+        "corner."
+      ],
+      "feedbackEn": "Clear and direct! 'Turn left at the corner.'",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'Turn left at the corner.' လို့ ရှင်းရှင်းလင်းလင်း လမ်းညွှန်နိုင်ပါတယ်။",
+      "srsSeed": {
+        "term": "Turn left at the corner.",
+        "meaningMm": "လမ်းထောင့်မှာ ဘယ်ဘက်ကွေ့ပါ",
+        "exampleEn": "Go straight and turn left at the corner."
+      }
+    },
+    {
+      "id": "a1-u6-l3-s9",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the polite way to ask how to reach the park.",
+      "promptMm": "ပန်းခြံကို ဘယ်လိုသွားရမလဲ မေးတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Excuse me, ",
+        " is the park?"
+      ],
+      "correctAnswers": [
+        "where"
+      ],
+      "wordBank": [
+        "where",
+        "what",
+        "when"
+      ],
+      "hintMm": "နေရာမေးတဲ့အခါ 'where' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Right! 'Excuse me, where is the park?'",
+      "feedbackMm": "မှန်ပါတယ်။ နေရာမေးရင် 'where' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u6-l3-s10",
+      "type": "recap",
+      "titleEn": "Direction Speaking Complete!",
+      "titleMm": "ပြောဆိုမှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Excuse me, where is the nearest bus stop?",
+          "mm": "တစ်ဆိတ်လောက် အနီးဆုံးဘတ်စ်ကားမှတ်တိုင်က ဘယ်မှာလဲ။"
+        },
+        {
+          "en": "Go straight and turn right at the corner.",
+          "mm": "တည့်တည့်သွားပြီး လမ်းထောင့်မှာ ညာဘက်ကွေ့ပါ။"
+        },
+        {
+          "en": "It is next to the bakery.",
+          "mm": "မုန့်တိုက်ဘေးမှာ ရှိပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next: read Thuzar's walking directions to her bookstore and tap the glossary words!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ သူဇာပို့ပေးတဲ့ စာအုပ်ဆိုင်လမ်းညွှန် မက်ဆေ့ချ်လေးကို ဖတ်ကြည့်ပါမယ်။"
+    }
+  ]
+}

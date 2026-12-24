@@ -1,0 +1,142 @@
+{
+  "lessonId": "b1-u11-l5",
+  "unitId": "b1-u11",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Writing a Preparation & Service Update",
+  "titleMm": "ကြိုတင်ပြင်ဆင်မှုနှင့် ဝန်ဆောင်မှုအခြေအနေ အကြောင်းကြားစာ ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u11-l6",
+  "slides": [
+    {
+      "id": "b1-u11-l5-s1",
+      "type": "intro",
+      "titleEn": "Putting the Object Before V3",
+      "titleMm": "Object ကို V3 ရှေ့တွင် ထား၍ ရေးသားခြင်း",
+      "scenarioEn": "In Burmese, we often say 'ဖုန်းမှန် လဲခဲ့တယ်' (literally 'replaced my phone screen'), which leads learners to write 'I had replaced my screen.' In English, 'I had replaced' is Past Perfect (you did it yourself)—move the object into the middle: 'I had my screen replaced.'",
+      "scenarioMm": "မြန်မာစာမှာ 'ဖုန်းမှန် လဲခဲ့တယ်' လို့ ပြောလေ့ရှိတာကြောင့် အင်္ဂလိပ်လိုရေးတဲ့အခါ 'I had replaced my screen' လို့ မှားရေးတတ်ပါတယ်။ သူတစ်ပါးကို လုပ်ခိုင်းတာဆိုရင် Object ကို အလယ်မှာထားပြီး 'I had my screen replaced' လို့ ရေးရပါတယ်။",
+      "goalEn": "Write a concise checklist update contrasting completed and upcoming services using have/get + object + V3.",
+      "goalMm": "have/get + object + V3 ကို သုံးပြီး ပြီးစီးပြီးသားနဲ့ ကျန်နေသေးတဲ့ ဝန်ဆောင်မှုအခြေအနေ စာပိုဒ်တို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u11-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese Active Phrasing vs. English Causative",
+      "titleMm": "မြန်မာအသုံးအနှုန်းနှင့် အင်္ဂလိပ် Causative နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "have / get + [Object] + [V3]",
+      "patternTitleMm": "have / get + [Object] + [V3] အစီအစဉ်",
+      "burmeseOrderBlocks": [
+        "[ကျွန်တော် မနေ့က]",
+        "[လက်ပ်တော့ဘက်ထရီ]",
+        "[လဲလှယ်ခိုင်းခဲ့တယ်။]"
+      ],
+      "englishOrderBlocks": [
+        "[I had]",
+        "[my laptop battery]",
+        "[replaced yesterday.]"
+      ],
+      "noteMm": "သတိပြုရန် — 'I had replaced my laptop battery' ဆိုရင် သင်ကိုယ်တိုင် ဝက်အူလှည့်နဲ့ ဖြုတ်လဲတယ်လို့ အဓိပ္ပာယ်ထွက်သွားပါတယ်။ ပညာရှင်ကို လဲခိုင်းတာဆိုရင် Object ကို အလယ်ထားပါ!"
+    },
+    {
+      "id": "b1-u11-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Object in the Middle",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၁ — Object ကို အလယ်တွင်ထားခြင်း",
+      "promptEn": "Put the words in the correct causative order.",
+      "promptMm": "မှန်ကန်တဲ့ Causative အစီအစဉ်အတိုင်း စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်မတို့ မနက်ဖြန် ကားတာယာတွေကို စစ်ဆေးခိုင်းဖို့ လိုတယ်။",
+      "scrambledWords": ["tires", "need", "checked", "our", "We", "get", "car", "to", "tomorrow."],
+      "correctOrder": ["We", "need", "to", "get", "our", "car", "tires", "checked", "tomorrow."],
+      "feedbackEn": "Clean structure! 'need to get' + object ('our car tires') + V3 ('checked').",
+      "feedbackMm": "ဖွဲ့စည်းပုံ မှန်ကန်သပ်ရပ်ပါတယ်။ 'need to get' + object ('our car tires') + V3 ('checked') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u11-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Mix Completed & Upcoming",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၂ — ပြီးစီးပြီးသားနှင့် ကျန်နေသေးသောအလုပ်",
+      "promptEn": "Tap the exact past participles to complete this pre-event update.",
+      "promptMm": "ပွဲမတိုင်ခင် အကြောင်းကြားစာကို ပြည့်စုံအောင် မှန်ကန်သော V3 ကြိယာများ ရွေးထည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "We already had the event banners ",
+        " yesterday, and tomorrow we'll get the sound system ",
+        " at 9 a.m."
+      ],
+      "correctAnswers": ["printed", "installed"],
+      "wordBank": ["printed", "print", "installed", "installing", "install"],
+      "hintMm": "Causative ပုံစံ 'have/get + object + V3' ဖြစ်တာမို့ ကွက်လပ်နှစ်ခုလုံးမှာ V3 ('-ed') ပုံစံပဲ သုံးရပါမယ်။",
+      "feedbackEn": "Spot on! Both blanks take V3 ('printed' and 'installed').",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ ကွက်လပ်နှစ်ခုစလုံးမှာ V3 ('printed', 'installed') ကို မှန်ကန်စွာ ရွေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Present Continuous & Past",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၃ — ကာလပြောင်းလဲရေးသားခြင်း",
+      "promptEn": "Type the missing V3 words for 'renew' and 'translate'.",
+      "promptMm": "'renew' နဲ့ 'translate' တို့ရဲ့ V3 ပုံစံများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "I'm having my passport ",
+        " this week, and I already got my transcripts ",
+        " into English."
+      ],
+      "correctAnswers": ["renewed", "translated"],
+      "hintMm": "V3 ပုံစံတွေဖြစ်တဲ့ 'renewed' နဲ့ 'translated' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent precision! Notice how 'having' (ongoing) and 'got' (past) both pair with V3.",
+      "feedbackMm": "အရမ်းတိကျပါတယ်။ ကာလဘယ်လိုပြောင်းပြောင်း Object နောက်မှာ V3 ပဲ လိုက်ပါတယ်။"
+    },
+    {
+      "id": "b1-u11-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Pre-Trip or Pre-Event Service Update",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — ခရီးစဉ် သို့မဟုတ် ပွဲမတိုင်ခင် ကြိုတင်ပြင်ဆင်မှု အကြောင်းကြားစာ",
+      "promptEn": "Write a short update (30+ words) to a teammate or family member before a trip, wedding, or office move. Mention at least two things you already had done ('had + object + V3') and two things you still need to get done ('need to get + object + V3').",
+      "promptMm": "ခရီးစဉ်၊ မင်္ဂလာဆောင် ဒါမှမဟုတ် ရုံးပြောင်းရွှေ့မှုမတိုင်ခင် အဖွဲ့သား သို့မဟုတ် မိသားစုဝင်ဆီ အနည်းဆုံး စကားလုံး ၃၀ ဖြင့် အကြောင်းကြားစာတို ရေးပါ။ လုပ်ခိုင်းပြီးသွားတာ အနည်းဆုံး ၂ ခု ('had + object + V3') နဲ့ လုပ်ခိုင်းဖို့ကျန်သေးတာ အနည်းဆုံး ၂ ခု ('need to get + object + V3') ပါဝင်ပါစေ။",
+      "minWords": 30,
+      "placeholderEn": "Hi everyone, here is our quick checklist before next week's road trip...",
+      "requiredKeywords": ["had", "get"],
+      "selfCheckItems": [
+        {
+          "en": "I put the object BETWEEN have/get and the V3 (e.g., 'had the car serviced', NOT 'had serviced the car').",
+          "mm": "Object ကို have/get နဲ့ V3 ကြားမှာ မှန်ကန်စွာ ထားရေးထားသည်။"
+        },
+        {
+          "en": "I included at least two completed services and two upcoming services.",
+          "mm": "ပြီးစီးပြီးသား ဝန်ဆောင်မှု ၂ ခုနဲ့ ကျန်နေသေးတဲ့ ဝန်ဆောင်မှု ၂ ခု အနည်းဆုံး ပါဝင်သည်။"
+        },
+        {
+          "en": "Every causative verb uses the correct past participle (V3) form.",
+          "mm": "Causative ကြိယာတိုင်းကို မှန်ကန်သော V3 ပုံစံဖြင့် ရေးထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Hi everyone, here is our quick update before Friday's road trip to Taunggyi. Yesterday, I had the car serviced and got all four tires checked at the garage. I still need to get my camera lens cleaned and have our travel documents printed at the shop tomorrow morning. Once everything is ready, we can leave at 6 a.m. sharp!",
+      "modelAnswerMm": "အားလုံးမင်္ဂလာပါ၊ သောကြာနေ့ တောင်ကြီးကားခရီးစဉ်မတိုင်ခင် ကြိုတင်ပြင်ဆင်မှုအခြေအနေ ပြောပြချင်ပါတယ်။ မနေ့က ဝပ်ရှော့မှာ ကားကို စစ်ဆေးပြုပြင်ခိုင်းပြီး တာယာလေးလုံးစလုံး စစ်ခိုင်းပြီးပါပြီ။ မနက်ဖြန်မနက်ကျရင် ဆိုင်မှာ ကင်မရာမှန်ဘီလူး သန့်ရှင်းရေးလုပ်ခိုင်းဖို့နဲ့ ခရီးသွားစာရွက်စာတမ်းတွေ ပရင့်ထုတ်ခိုင်းဖို့ ကျန်သေးတယ်။ အားလုံးအဆင်သင့်ဖြစ်ရင် မနက် ၆ နာရီအတိ ထွက်နိုင်ပါပြီ။",
+      "feedbackEn": "Clear, organized update! Compare your word order with the model answer to verify every 'have/get + object + V3'.",
+      "feedbackMm": "အရမ်းရှင်းလင်းသပ်ရပ်တဲ့ အကြောင်းကြားစာပါ။ နမူနာအဖြေနဲ့ တိုက်စစ်ပြီး 'have/get + object + V3' အစီအစဉ်တိုင်း မှန်မမှန် စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u11-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Always keep the object in the middle: 'had my phone repaired' (NOT 'had repaired my phone').",
+          "mm": "Object ကို အမြဲအလယ်ထားပါ — 'had my phone repaired' ('had repaired my phone' မဟုတ်)။"
+        },
+        {
+          "en": "Only 'have/get' changes tense; the final action verb stays V3.",
+          "mm": "ကာလပြောင်းရင် 'have/get' ကိုသာ ပြောင်းပြီး နောက်ဆုံးကြိယာကို အမြဲ V3 ထားပါ။"
+        },
+        {
+          "en": "Great for status emails: 'already had X installed' + 'still need to get Y approved'.",
+          "mm": "အလုပ်အကြောင်းကြားစာတွေမှာ 'already had X installed' + 'still need to get Y approved' ပုံစံက အရမ်းအသုံးဝင်ပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 11 Boss Quiz? Score 80%+ to unlock the final unit of B1!",
+      "closingNoteMm": "B1 Unit 11 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နဲ့အထက် ရအောင် ဖြေဆိုပြီး B1 ရဲ့ နောက်ဆုံး Unit ကို ဖွင့်လိုက်ပါ။"
+    }
+  ]
+}

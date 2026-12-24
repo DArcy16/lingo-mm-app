@@ -1,0 +1,227 @@
+{
+  "lessonId": "b2-u11-l1",
+  "unitId": "b2-u11",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Nuanced Critique & Creative Vocabulary",
+  "titleMm": "အနုစိတ်ဝေဖန်သုံးသပ်မှုနှင့် ဖန်တီးမှုဆိုင်ရာ ဝေါဟာရများ",
+  "xpReward": 20,
+  "nextLessonId": "b2-u11-l2",
+  "slides": [
+    {
+      "id": "b2-u11-l1-s1",
+      "type": "intro",
+      "titleEn": "Arts, Media Criticism & Creative Expression",
+      "titleMm": "အနုပညာ၊ မီဒီယာဝေဖန်သုံးသပ်မှုနှင့် ဖန်တီးမှုအနုပညာ",
+      "scenarioEn": "Whether reviewing a film, discussing a gallery exhibition, or giving creative feedback to a designer, B2 speakers go beyond 'good' or 'boring' to deliver balanced, nuanced critique.",
+      "scenarioMm": "ရုပ်ရှင်သုံးသပ်ခြင်း၊ ပန်းချီပြပွဲအကြောင်း ဆွေးနွေးခြင်း သို့မဟုတ် ဒီဇိုင်နာတစ်ဦးကို အကြံပြုခြင်းများတွင် 'ကောင်းတယ်/ပျင်းစရာကြီး' ဟုသာမပြောဘဲ ဘက်စုံမျှတပြီး အနုစိတ်သော ဝေဖန်သုံးသပ်မှုပေးနိုင်ရန် လိုအပ်သည်။",
+      "goalEn": "Learn 6 arts-criticism words and master concessive clauses ('Much as…', 'Compelling though…', 'Far from…').",
+      "goalMm": "အနုပညာဝေဖန်ရေးဝေါဟာရ ၆ လုံးနှင့် ချိန်ညှိဝေဖန်သည့် သဒ္ဒါပုံစံများ ('Much as…', 'Compelling though…', 'Far from…') ကို ကျွမ်းကျင်စွာသုံးတတ်ရန်။",
+      "previewWords": [
+        "nuanced",
+        "evocative",
+        "derivative",
+        "cinematography",
+        "resonance",
+        "pacing"
+      ]
+    },
+    {
+      "id": "b2-u11-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Essential Arts & Media Criticism Words",
+      "titleMm": "အနုပညာနှင့် မီဒီယာဝေဖန်ရေး အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "nuanced",
+          "ipa": "/ˈnjuː.ɑːnst/",
+          "mm": "အနုစိတ်ပြီး ဘက်စုံသိမ်မွေ့သော",
+          "exampleEn": "The actor gave a remarkably nuanced performance rather than playing a simple villain.",
+          "exampleMm": "သရုပ်ဆောင်က ရိုးရိုးလူဆိုးတစ်ယောက်လိုမဟုတ်ဘဲ အလွန်သိမ်မွေ့အနုစိတ်စွာ သရုပ်ဆောင်ပြနိုင်ခဲ့သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "evocative",
+          "ipa": "/ɪˈvɒk.ə.tɪv/",
+          "mm": "ခံစားချက်နှင့် အမှတ်တရများကို နိုးထစေသော",
+          "exampleEn": "The watercolor series is deeply evocative of monsoon evenings in Yangon.",
+          "exampleMm": "ဒီရေဆေးပန်းချီစီးရီးက ရန်ကုန်မိုးရာသီညနေခင်းများရဲ့ ခံစားချက်ကို နက်နက်ရှိုင်းရှိုင်း နိုးထစေသည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "derivative",
+          "ipa": "/dɪˈrɪv.ə.tɪv/",
+          "mm": "မူရင်းမဟုတ်ဘဲ အခြားလက်ရာကို မှီငြမ်းကူးယူထားသော",
+          "exampleEn": "Critics dismissed the sequel as overly derivative of earlier sci-fi hits.",
+          "exampleMm": "ဝေဖန်ရေးသမားများက အဆက်ဇာတ်ကားသည် ယခင်သိပ္ပံဇာတ်ကားများကို အလွန်အကျွံမှီငြမ်းထားသည်ဟု သုံးသပ်ကြသည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "cinematography",
+          "ipa": "/ˌsɪn.ə.məˈtɒɡ.rə.fi/",
+          "mm": "ရုပ်ရှင်ရိုက်ကူးမှုအနုပညာ",
+          "exampleEn": "The film won praise for its natural lighting and breathtaking cinematography.",
+          "exampleMm": "ရုပ်ရှင်သည် သဘာဝအလင်းအမှောင်နှင့် ရင်သပ်ရှုမောဖွယ် ရိုက်ကူးမှုအနုပညာကြောင့် ချီးကျူးခံရသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "resonance",
+          "ipa": "/ˈrez.ən.əns/",
+          "mm": "ရင်ထဲစွဲထင်ကျန်ရစ်မှု / ပဲ့တင်ထပ်ခံစားရမှု",
+          "exampleEn": "A quiet folk song can carry immense emotional resonance across generations.",
+          "exampleMm": "တိတ်ဆိတ်ငြိမ့်ညောင်းသော ရိုးရာသီချင်းတစ်ပုဒ်က မျိုးဆက်အဆက်ဆက် ရင်ထဲစွဲထင်ကျန်ရစ်သော ခံစားချက်ကို ပေးစွမ်းနိုင်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "pacing",
+          "ipa": "/ˈpeɪ.sɪŋ/",
+          "mm": "ဇာတ်လမ်းအရှိန်အဟုန်နှင့် စည်းချက်",
+          "exampleEn": "The novel has a brilliant opening, but its pacing slows down in the middle chapters.",
+          "exampleMm": "ဝတ္ထု၏ အဖွင့်ပိုင်းက အလွန်ကောင်းမွန်သော်လည်း အလယ်ခန်းများတွင် ဇာတ်လမ်းအရှိန်အဟုန် နှေးသွားသည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "b2-u11-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Concessive Clauses for Balanced Critique",
+      "titleMm": "ဘက်စုံမျှတစွာ ဝေဖန်သုံးသပ်ရန် Concessive Clauses",
+      "ruleTitleEn": "'Much as…', 'Adjective + though…', and 'Far from + V-ing'",
+      "ruleTitleMm": "'Much as…' ၊ 'Adjective + though…' နှင့် 'Far from + V-ing' သဒ္ဒါ",
+      "explanationEn": "To express balanced praise and criticism like an experienced reviewer, use 'Much as + S + V' (= Although I really…) or front an adjective before 'though/as' ('Compelling though the plot is…'). Use 'Far from + V-ing/adj' to strongly reject a common assumption.",
+      "explanationMm": "ကျွမ်းကျင်သော ဝေဖန်ရေးသမားတစ်ဦးကဲ့သို့ ချီးကျူးမှုနှင့် အားနည်းချက်ကို မျှတစွာတွဲပြောလိုလျှင် 'Much as + S + V' (... ကို အလွန်သဘောကျသော်လည်း) သို့မဟုတ် 'Adjective + though + S + V' ကို သုံးနိုင်သည်။ အထင်အမြင်တစ်ခုကို ပြတ်ပြတ်သားသား ငြင်းဆိုလိုလျှင် 'Far from + V-ing / adj' (... ဖြစ်ဖို့ဝေးစွ) ကို သုံးပါ။",
+      "formula": "Much as + S + V, ... | Adj + though/as + S + V, ... | Far from + V-ing/adj, ...",
+      "examples": [
+        {
+          "en": "Much as I admired the cinematography, the pacing felt uneven.",
+          "mm": "ရုပ်ရှင်ရိုက်ကူးမှုအနုပညာကို အလွန်သဘောကျသော်လည်း ဇာတ်လမ်းအရှိန်အဟုန်က မညီမညာဖြစ်နေသည်။"
+        },
+        {
+          "en": "Evocative though the soundtrack is, it occasionally overpowers the dialogue.",
+          "mm": "နောက်ခံတေးဂီတက ခံစားချက်ကို နိုးထစေသော်လည်း တစ်ခါတစ်ရံ စကားပြောသံကို လွှမ်းမိုးသွားသည်။"
+        },
+        {
+          "en": "Far from being derivative, the exhibition reimagines traditional craft.",
+          "mm": "အခြားလက်ရာကို ကူးယူထားခြင်းမဟုတ်ဘဲ ပြပွဲက ရိုးရာလက်မှုအနုပညာကို အသစ်တစ်ဖန် ဖန်တီးပုံဖော်ထားသည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u11-l1-s4",
+      "type": "mcq",
+      "titleEn": "Pick the Exact Critical Term",
+      "titleMm": "တိကျသော ဝေဖန်ရေးဝေါဟာရကို ရွေးပါ",
+      "promptEn": "Which adjective describes a film that copies familiar formulas instead of offering original ideas?",
+      "promptMm": "ကိုယ်ပိုင်ဖန်တီးမှုအသစ်မပါဘဲ ရှိပြီးသားပုံစံများကိုသာ မှီငြမ်းကူးယူထားသော ရုပ်ရှင်ကို မည်သည့်စကားလုံးဖြင့် ဖော်ပြသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "evocative",
+          "textMm": "ခံစားချက်ကို နိုးထစေသော"
+        },
+        {
+          "id": "b",
+          "textEn": "nuanced",
+          "textMm": "အနုစိတ်သိမ်မွေ့သော"
+        },
+        {
+          "id": "c",
+          "textEn": "derivative",
+          "textMm": "အခြားလက်ရာကို မှီငြမ်းကူးယူထားသော"
+        },
+        {
+          "id": "d",
+          "textEn": "resonant",
+          "textMm": "ရင်ထဲစွဲထင်ကျန်ရစ်သော"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! 'Derivative' means unoriginal or overly imitated from earlier works.",
+      "feedbackMm": "မှန်ပါတယ်။ 'derivative' ဆိုသည်မှာ ကိုယ်ပိုင်မူရင်းမဟုတ်ဘဲ အခြားလက်ရာများကို အလွန်အကျွံမှီငြမ်းထားခြင်းဖြစ်သည်။",
+      "srsSeed": {
+        "en": "derivative",
+        "mm": "အခြားလက်ရာကို မှီငြမ်းကူးယူထားသော",
+        "exampleEn": "Far from being derivative, the exhibition reimagines traditional craft."
+      }
+    },
+    {
+      "id": "b2-u11-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Concessive Structure",
+      "titleMm": "ချိန်ညှိဝေဖန်သည့် ဝါကျကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing word to complete the 'Far from + V-ing' rejection.",
+      "promptMm": "'Far from + V-ing' ပုံစံပြည့်စုံစေရန် လိုအပ်သော စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Far from ",
+        " predictable, the finale delivered a genuinely moving twist."
+      ],
+      "correctAnswers": [
+        "being"
+      ],
+      "hintMm": "'Far from' နောက်တွင် 'be' ၏ V-ing ပုံစံ (b...) လိုက်ရမည်။",
+      "feedbackEn": "Spot on! 'Far from being + adjective' is an elegant B2 way to dismiss a criticism.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Far from being + adjective' သည် အထင်အမြင်တစ်ခုကို ပြတ်ပြတ်သားသား ချေပရာတွင် အလွန်အသုံးဝင်သည်။"
+    },
+    {
+      "id": "b2-u11-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Fronted Concession",
+      "titleMm": "ရှေ့ထုတ်ချိန်ညှိဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the words to create a nuanced review sentence.",
+      "promptMm": "အနုစိတ်ဝေဖန်သုံးသပ်သည့် ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဇာတ်အိမ်က ဆွဲဆောင်မှုရှိသော်လည်း ဇာတ်သိမ်းပိုင်းက အလျင်စလိုဖြစ်သွားသည်။",
+      "scrambledWords": [
+        "the",
+        "felt",
+        "Compelling",
+        "premise",
+        "rushed.",
+        "though",
+        "ending",
+        "is,",
+        "the"
+      ],
+      "correctOrder": [
+        "Compelling",
+        "though",
+        "the",
+        "premise",
+        "is,",
+        "the",
+        "ending",
+        "felt",
+        "rushed."
+      ],
+      "feedbackEn": "Great control! Putting 'Compelling' right before 'though' gives your critique a sharp editorial rhythm.",
+      "feedbackMm": "ဝါကျစီပုံ အလွန်ကောင်းပါတယ်။ 'Compelling' ကို 'though' ရှေ့ထုတ်လိုက်ခြင်းက ဝေဖန်ရေးဆောင်းပါးအဆင့် အရသာကို ပေးစွမ်းသည်။"
+    },
+    {
+      "id": "b2-u11-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "nuanced / evocative / derivative",
+          "mm": "အနုစိတ်သိမ်မွေ့သော / ခံစားချက်နိုးထစေသော / မှီငြမ်းကူးယူထားသော"
+        },
+        {
+          "en": "cinematography / resonance / pacing",
+          "mm": "ရိုက်ကူးမှုအနုပညာ / ရင်ထဲစွဲထင်မှု / ဇာတ်လမ်းအရှိန်အဟုန်"
+        },
+        {
+          "en": "Much as I admired..., ... | Adj + though + S + V, ...",
+          "mm": "... ကို အလွန်သဘောကျသော်လည်း ..."
+        },
+        {
+          "en": "Far from being + adj, ...",
+          "mm": "... ဖြစ်ဖို့ဝေးစွ၊ ..."
+        }
+      ],
+      "closingNoteEn": "Next, listen to a lively post-screening discussion among a film critic, a visual designer, and a screenwriter.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ရုပ်ရှင်ဝေဖန်ရေးသမား၊ ဒီဇိုင်နာနှင့် ဇာတ်ညွှန်းရေးဆရာတို့၏ ရုပ်ရှင်အပြီး ဆွေးနွေးခန်းကို နားထောင်ကြပါမည်။"
+    }
+  ]
+}

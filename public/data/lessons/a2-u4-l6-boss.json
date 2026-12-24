@@ -1,0 +1,273 @@
+{
+  "lessonId": "a2-u4-l6",
+  "unitId": "a2-u4",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Health, Clinic & Advice: Unit Boss Quiz",
+  "titleMm": "ကျန်းမာရေး၊ ဆေးခန်းနှင့် အကြံပေးခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u5-l1",
+  "slides": [
+    {
+      "id": "a2-u4-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Clinic Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — ဆေးခန်းဝေါဟာရ",
+      "promptEn": "What do you take from the doctor to the pharmacy to buy strong medicine?",
+      "promptMm": "ဆေးဆိုင်မှာ ဆေးဝယ်ဖို့ ဆရာဝန်ဆီက ယူသွားရတဲ့ စာရွက်ကို ဘာခေါ်သလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A symptom",
+          "textMm": "ရောဂါလက္ခဏာ"
+        },
+        {
+          "id": "b",
+          "textEn": "A prescription",
+          "textMm": "ဆရာဝန်ဆေးညွှန်း"
+        },
+        {
+          "id": "c",
+          "textEn": "An allergy",
+          "textMm": "ဓာတ်မတည့်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "A recovery",
+          "textMm": "နာလန်ထူခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! A prescription is the doctor's written order for medicine.",
+      "feedbackMm": "မှန်ပါတယ်! 'prescription' ဆိုတာ ဆရာဝန်ရေးပေးတဲ့ ဆေးညွှန်းပါ။"
+    },
+    {
+      "id": "a2-u4-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Advice vs Rule",
+      "titleMm": "စိန်ခေါ်မှု ၂ — အကြံပေးခြင်းနှင့် စည်းကမ်း",
+      "promptEn": "Complete the clinic instructions accurately.",
+      "promptMm": "ဆေးခန်းညွှန်ကြားချက်ကို မှန်ကန်အောင် ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "You ",
+        " fast for 8 hours before the blood test, and you ",
+        " drink sweet coffee."
+      ],
+      "correctAnswers": [
+        "have to",
+        "shouldn't"
+      ],
+      "wordBank": [
+        "have to",
+        "don't have to",
+        "shouldn't",
+        "should"
+      ],
+      "hintMm": "မဖြစ်မနေ အစာဖြတ်ရမယ် (have to) + ကော်ဖီချို မသောက်သင့်ဘူး (shouldn't)",
+      "feedbackEn": "Well done! Fasting is required ('have to'), and sweet coffee is advised against ('shouldn't').",
+      "feedbackMm": "တော်လိုက်တာ! အစာဖြတ်ဖို့ မဖြစ်မနေလိုလို့ 'have to'၊ ကော်ဖီချိုမသောက်သင့်လို့ 'shouldn't' သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 3: Listening — Pharmacy Instructions",
+      "titleMm": "စိန်ခေါ်မှု ၃ — နားထောင်မှု (ဆေးဆိုင်ညွှန်ကြားချက်)",
+      "promptEn": "Listen to the pharmacist. When should the patient take the tablets?",
+      "promptMm": "ဆေးဆိုင်ဝန်ထမ်းပြောတာကို နားထောင်ပါ။ လူနာက ဆေးပြားတွေကို ဘယ်အချိန် သောက်ရမလဲ။",
+      "audioText": "Please take one tablet twice a day after meals, and finish the whole pack in five days.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Once a day before breakfast",
+          "textMm": "မနက်စာမစားခင် တစ်နေ့ ၁ ကြိမ်"
+        },
+        {
+          "id": "b",
+          "textEn": "Twice a day after meals",
+          "textMm": "အစာစားပြီး တစ်နေ့ ၂ ကြိမ်"
+        },
+        {
+          "id": "c",
+          "textEn": "Only at night before sleeping",
+          "textMm": "ညအိပ်ခါနီးမှသာ"
+        },
+        {
+          "id": "d",
+          "textEn": "Three times a day on an empty stomach",
+          "textMm": "အစာမစားဘဲ တစ်နေ့ ၃ ကြိမ်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Sharp listening! 'One tablet twice a day after meals.'",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! အစာစားပြီး တစ်နေ့ ၂ ကြိမ် (twice a day after meals) ပါ။"
+    },
+    {
+      "id": "a2-u4-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Listening — Clinic Policy",
+      "titleMm": "စိန်ခေါ်မှု ၄ — နားထောင်မှု (ဆေးခန်းစည်းကမ်း)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "You don't have to bring your old paper records, but please arrive fifteen minutes early to register.",
+      "statementEn": "The patient has to bring old paper records to the clinic.",
+      "statementMm": "လူနာက ဆေးခန်းကို စာရွက်မှတ်တမ်းဟောင်းတွေ မဖြစ်မနေ ယူလာရမယ်။",
+      "excerptEn": "You don't have to bring your old paper records.",
+      "correctAnswer": false,
+      "feedbackEn": "False! They explicitly said you don't have to bring old paper records.",
+      "feedbackMm": "မှားပါတယ်! စာရွက်မှတ်တမ်းဟောင်းတွေ ယူလာဖို့ မလိုဘူး (don't have to) လို့ ပြောထားပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 5: Asking About Rules",
+      "titleMm": "စိန်ခေါ်မှု ၅ — မေးခွန်းဝါကျ စီပါ",
+      "promptEn": "Put the words in order to ask if you must fast before the test.",
+      "promptMm": "မစစ်ဆေးခင် အစာဖြတ်ရမလားလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "သွေးမစစ်ခင် ကျွန်တော် အစာဖြတ်ထားရမှာလား။",
+      "scrambledWords": [
+        "fast",
+        "have",
+        "Do",
+        "before",
+        "I",
+        "to",
+        "the",
+        "test?"
+      ],
+      "correctOrder": [
+        "Do",
+        "I",
+        "have",
+        "to",
+        "fast",
+        "before",
+        "the",
+        "test?"
+      ],
+      "feedbackEn": "Spotless question form: Do + I + have to + fast...?",
+      "feedbackMm": "မေးခွန်းပုံစံ အရမ်းမှန်ပါတယ်! Do + I + have to + fast...?"
+    },
+    {
+      "id": "a2-u4-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 6: Clinic Vocabulary Match",
+      "titleMm": "စိန်ခေါ်မှု ၆ — ဆေးခန်းဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each English health term with its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ကျန်းမာရေးဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "symptom",
+          "rightText": "ရောဂါလက္ခဏာ"
+        },
+        {
+          "id": "m2",
+          "leftText": "recover",
+          "rightText": "ပြန်လည်သက်သာလာသည်"
+        },
+        {
+          "id": "m3",
+          "leftText": "allergy",
+          "rightText": "ဓာတ်မတည့်ခြင်း"
+        },
+        {
+          "id": "m4",
+          "leftText": "reschedule",
+          "rightText": "ရက်ချိန်းပြောင်းရွှေ့သည်"
+        }
+      ],
+      "feedbackEn": "Four out of four! Your A2 health vocabulary is solid.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! A2 ကျန်းမာရေးဝေါဟာရတွေ ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u4-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 7: Pronunciation Check",
+      "titleMm": "စိန်ခေါ်မှု ၇ — အသံထွက် စစ်ဆေးချက်",
+      "promptEn": "Which word has a /k/ sound for 'ch'?",
+      "promptMm": "ဘယ်စကားလုံးမှာ 'ch' ကို 'က' (/k/) အသံ ထွက်သလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "checkup",
+          "textMm": "ချက်-ကပ် (/tʃ/)"
+        },
+        {
+          "id": "b",
+          "textEn": "stomach",
+          "textMm": "စတား-မက်ခ် (/k/)"
+        },
+        {
+          "id": "c",
+          "textEn": "lunch",
+          "textMm": "လန့်ချ် (/tʃ/)"
+        },
+        {
+          "id": "d",
+          "textEn": "chair",
+          "textMm": "ချဲ (/tʃ/)"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'stomach' is pronounced /ˈstʌm.ək/ with a /k/ sound at the end.",
+      "feedbackMm": "မှန်ပါတယ်! 'stomach' ရဲ့ အဆုံးသတ် ch ကို 'က' (/k/) အသံ ထွက်ပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 8: Grammar Accuracy",
+      "titleMm": "စိန်ခေါ်မှု ၈ — သဒ္ဒါတိကျမှု",
+      "promptEn": "Fill in the blanks to complete the friendly clinic message.",
+      "promptMm": "ဆေးခန်းမက်ဆေ့ချ်ကို မှန်ကန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "If you feel better tomorrow, you ",
+        " come back, but you ",
+        " still finish your medicine."
+      ],
+      "correctAnswers": [
+        "don't have to",
+        "should"
+      ],
+      "wordBank": [
+        "don't have to",
+        "have to",
+        "should",
+        "shouldn't"
+      ],
+      "hintMm": "ပြန်လာဖို့ မလိုဘူး (don't have to) + ဆေးကုန်အောင် သောက်သင့်တယ် (should)",
+      "feedbackEn": "Excellent! 'don't have to come back' + 'should still finish'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! 'don't have to come back' (ပြန်လာဖို့မလိုဘူး) နဲ့ 'should still finish' (ကုန်အောင်သောက်သင့်တယ်) ပါ။"
+    },
+    {
+      "id": "a2-u4-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Challenge 9: Health Advice Note",
+      "titleMm": "စိန်ခေါ်မှု ၉ — ကျန်းမာရေး အကြံပေးစာ",
+      "promptEn": "Write 2 sentences giving advice to a friend who has a bad cough and fever. Use 'should' and 'don't have to'.",
+      "promptMm": "ချောင်းအရမ်းဆိုးပြီး ဖျားနေတဲ့ သူငယ်ချင်းတစ်ယောက်အတွက် 'should' နဲ့ 'don't have to' ပါအောင် စာကြောင်း ၂ ကြောင်း ရေးပေးပါ။",
+      "minWords": 12,
+      "placeholderEn": "You don't have to go to work today. You should...",
+      "requiredKeywords": [
+        "should",
+        "don't have to"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'should' + base verb for advice",
+          "mm": "အကြံပေးဖို့ 'should' + ကြိယာမူရင်း သုံးထားသလား"
+        },
+        {
+          "en": "Used 'don't have to' correctly",
+          "mm": "'don't have to' ကို မှန်ကန်စွာ သုံးထားသလား"
+        }
+      ],
+      "modelAnswerEn": "You don't have to go to work today. You should rest, drink warm water, and book a clinic appointment if your fever stays high.",
+      "modelAnswerMm": "ဒီနေ့ အလုပ်သွားဖို့ မလိုပါဘူး။ အနားယူသင့်တယ်၊ ရေနွေးသောက်ပြီး အဖျားမကျရင် ဆေးခန်းရက်ချိန်း ယူသင့်တယ်။",
+      "feedbackEn": "Unit 4 Boss Quiz complete! You can now handle clinic visits and health advice with confidence.",
+      "feedbackMm": "အခန်း ၄ Boss Quiz ပြီးဆုံးပါပြီ! အခုဆို ဆေးခန်းသွားတဲ့အခါနဲ့ ကျန်းမာရေးအကြံပေးတဲ့အခါ ယုံကြည်မှုရှိရှိ ပြောဆိုရေးသားနိုင်ပါပြီ။"
+    }
+  ]
+}

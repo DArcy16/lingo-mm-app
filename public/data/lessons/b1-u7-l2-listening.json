@@ -1,0 +1,211 @@
+{
+  "lessonId": "b1-u7-l2",
+  "unitId": "b1-u7",
+  "level": "B1",
+  "skill": "listening",
+  "titleEn": "Recommending a Workspace & Gear",
+  "titleMm": "အလုပ်နေရာနှင့် ပစ္စည်းများ ညွှန်းဆိုခြင်းကို နားထောင်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u7-l3",
+  "slides": [
+    {
+      "id": "b1-u7-l2-s1",
+      "type": "intro",
+      "titleEn": "Catching Key Details in Recommendations",
+      "titleMm": "ညွှန်းဆိုချက်များထဲမှ အဓိကအချက်များကို ဖမ်းယူခြင်း",
+      "scenarioEn": "Su Myat and Ko Phyo visit a new coworking hub in Bahan, where host Min Khant explains the space, the Wi-Fi setup, and the app that manages room bookings.",
+      "scenarioMm": "စုမြတ်နဲ့ ကိုဖြိုးတို့ ဗဟန်းက coworking နေရာအသစ်ကို လာကြည့်ကြပြီး တာဝန်ခံ မင်းခန့်က နေရာအနေအထား၊ Wi-Fi စနစ်နဲ့ အခန်းဘွတ်ကင်လုပ်တဲ့ အက်ပ်အကြောင်း ရှင်းပြနေပါတယ်။",
+      "goalEn": "Follow relative clauses at natural B1 speed (1.0x) to distinguish essential facts from extra details.",
+      "goalMm": "ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် ပြောသော Relative Clauses များမှ အဓိကအချက်နှင့် အပိုအချက်အလက်များကို ခွဲခြားနားထောင်နိုင်ရန်။"
+    },
+    {
+      "id": "b1-u7-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Tour of Bahan Hub",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — Bahan Hub လေ့လာခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for the workspace features, the backup power, and who built the booking app.",
+      "contextHintMm": "အလုပ်နေရာရဲ့ ထူးခြားချက်တွေ၊ အရန်မီးစနစ်နဲ့ ဘွတ်ကင်အက်ပ်ကို ဘယ်သူဆောက်ထားလဲဆိုတာ ဂရုစိုက်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Welcome to Bahan Hub! This is the main lounge where freelancers and small teams usually work.",
+          "mm": "Bahan Hub က ကြိုဆိုပါတယ်။ ဒါက အလွတ်တန်းလုပ်သူတွေနဲ့ အဖွဲ့ငယ်လေးတွေ အလုပ်လုပ်လေ့ရှိတဲ့ အဓိကခန်းမပါ။"
+        },
+        {
+          "speaker": "Su Myat",
+          "gender": "female",
+          "en": "It's super bright. Is this the quiet room that my friend recommended last week?",
+          "mm": "အရမ်းလင်းချင်းတာပဲ။ ဒါက ပြီးခဲ့တဲ့အပတ်က ကျွန်မသူငယ်ချင်း ညွှန်းပေးလိုက်တဲ့ တိတ်ဆိတ်တဲ့အခန်းလား။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Yes, right behind the glass door. Our fiber line, which has a solar battery backup, never drops during calls.",
+          "mm": "ဟုတ်ပါတယ်၊ မှန်တံခါးနောက်မှာပါ။ ဆိုလာဘက်ထရီအရန်စနစ်ပါတဲ့ ကျွန်တော်တို့ရဲ့ ဖိုက်ဘာလိုင်းက ဖုန်းပြောနေတုန်း ဘယ်တော့မှ မပြတ်ပါဘူး။"
+        },
+        {
+          "speaker": "Ko Phyo",
+          "gender": "male",
+          "en": "That's huge for us. And how do we reserve the meeting room?",
+          "mm": "အဲဒါက ကျွန်တော်တို့အတွက် အရမ်းအရေးကြီးတယ်။ အစည်းအဝေးခန်းကို ဘယ်လိုကြိုတင်မှာရမလဲ။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "We use a simple web app that was built by a local developer whose office is right upstairs.",
+          "mm": "အပေါ်ထပ်မှာပဲ ရုံးခန်းရှိတဲ့ ပြည်တွင်း developer တစ်ယောက် ဆောက်ပေးထားတဲ့ ရိုးရှင်းတဲ့ ဝဘ်အက်ပ်ကို သုံးပါတယ်။"
+        },
+        {
+          "speaker": "Su Myat",
+          "gender": "female",
+          "en": "Nice! I love supporting spaces that work with local tech talent.",
+          "mm": "ကောင်းလိုက်တာ။ ပြည်တွင်းနည်းပညာရှင်တွေနဲ့ ပူးပေါင်းလုပ်တဲ့ နေရာတွေကို အားပေးရတာ သဘောကျတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u7-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot the Relative Clauses",
+      "titleMm": "စာသားနှင့်တွဲ၍ နားထောင်ခြင်း",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice how 'where', 'that', ', which ...,', and 'whose' connect ideas without pausing awkwardly.",
+      "contextHintMm": "'where', 'that', ', which ...,' နဲ့ 'whose' တို့က စကားစုတွေကို ဘယ်လိုချောမွေ့အောင် ဆက်ပေးထားလဲ သတိထားနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Welcome to Bahan Hub! This is the main lounge where freelancers and small teams usually work.",
+          "mm": "Bahan Hub က ကြိုဆိုပါတယ်။ ဒါက အလွတ်တန်းလုပ်သူတွေနဲ့ အဖွဲ့ငယ်လေးတွေ အလုပ်လုပ်လေ့ရှိတဲ့ အဓိကခန်းမပါ။"
+        },
+        {
+          "speaker": "Su Myat",
+          "gender": "female",
+          "en": "It's super bright. Is this the quiet room that my friend recommended last week?",
+          "mm": "အရမ်းလင်းချင်းတာပဲ။ ဒါက ပြီးခဲ့တဲ့အပတ်က ကျွန်မသူငယ်ချင်း ညွှန်းပေးလိုက်တဲ့ တိတ်ဆိတ်တဲ့အခန်းလား။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "Yes, right behind the glass door. Our fiber line, which has a solar battery backup, never drops during calls.",
+          "mm": "ဟုတ်ပါတယ်၊ မှန်တံခါးနောက်မှာပါ။ ဆိုလာဘက်ထရီအရန်စနစ်ပါတဲ့ ကျွန်တော်တို့ရဲ့ ဖိုက်ဘာလိုင်းက ဖုန်းပြောနေတုန်း ဘယ်တော့မှ မပြတ်ပါဘူး။"
+        },
+        {
+          "speaker": "Ko Phyo",
+          "gender": "male",
+          "en": "That's huge for us. And how do we reserve the meeting room?",
+          "mm": "အဲဒါက ကျွန်တော်တို့အတွက် အရမ်းအရေးကြီးတယ်။ အစည်းအဝေးခန်းကို ဘယ်လိုကြိုတင်မှာရမလဲ။"
+        },
+        {
+          "speaker": "Min Khant",
+          "gender": "male",
+          "en": "We use a simple web app that was built by a local developer whose office is right upstairs.",
+          "mm": "အပေါ်ထပ်မှာပဲ ရုံးခန်းရှိတဲ့ ပြည်တွင်း developer တစ်ယောက် ဆောက်ပေးထားတဲ့ ရိုးရှင်းတဲ့ ဝဘ်အက်ပ်ကို သုံးပါတယ်။"
+        },
+        {
+          "speaker": "Su Myat",
+          "gender": "female",
+          "en": "Nice! I love supporting spaces that work with local tech talent.",
+          "mm": "ကောင်းလိုက်တာ။ ပြည်တွင်းနည်းပညာရှင်တွေနဲ့ ပူးပေါင်းလုပ်တဲ့ နေရာတွေကို အားပေးရတာ သဘောကျတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u7-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Weak 'that' & Comma Pauses",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်မှတ်ချက် — Weak 'that' နှင့် ကော်မာရပ်နားချက်",
+      "focusSound": "that /ðət/ + comma pauses",
+      "tipEn": "As a relative pronoun, 'that' is unstressed and sounds like a quick /ðət/, NOT a heavy /ðæt/. In non-defining clauses (between commas), speakers drop their pitch slightly and pause briefly before and after the extra detail.",
+      "tipMm": "Relative pronoun အဖြစ် သုံးတဲ့ 'that' ကို အလေးမပေးဘဲ ခပ်ပေါ့ပေါ့ /ðət/ (သတ်) လို့ မြန်မြန်ရွတ်ပါတယ်။ ကော်မာပါတဲ့ အပိုအချက်အလက် (, which ... ,) ကို ပြောတဲ့အခါ အသံနည်းနည်းလျှော့ပြီး ရှေ့နောက် ခဏရပ်နားပြောလေ့ရှိပါတယ်။",
+      "examples": [
+        {
+          "text": "the room that my friend recommended",
+          "mmPhonetic": "သ ရွန်းမ် သတ် မိုင် ဖရန့် ရက်ကမန်းဒစ်",
+          "noteMm": "'that' ကို ခပ်ပေါ့ပေါ့ မြန်မြန်ဆက်ရွတ်ပါ"
+        },
+        {
+          "text": "Our fiber line, which has a solar backup, never drops.",
+          "mmPhonetic": "အာဝါ ဖိုက်ဘာ လိုင်း — ဝှစ်ချ် ဟက်စ် အ ဆိုလာ ဘက်ကပ် — နဲဗား ဒရော့ပ်စ်",
+          "noteMm": "ကော်မာနေရာတွေမှာ ခဏရပ်နားပြီး အသံနိမ့်ပြောပါ"
+        }
+      ]
+    },
+    {
+      "id": "b1-u7-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check: Developer Detail",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် — Developer အကြောင်း",
+      "promptEn": "What did Min Khant say about the developer who built the booking app?",
+      "promptMm": "ဘွတ်ကင်အက်ပ်ကို ဆောက်ပေးတဲ့ developer အကြောင်း မင်းခန့် ဘာပြောခဲ့သလဲ။",
+      "audioText": "We use a simple web app that was built by a local developer whose office is right upstairs.",
+      "options": [
+        { "id": "a", "textEn": "The developer works remotely from Bangkok." },
+        { "id": "b", "textEn": "The developer's office is right upstairs." },
+        { "id": "c", "textEn": "The developer is Ko Phyo's college friend." },
+        { "id": "d", "textEn": "The developer only visits on weekends." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'whose office is right upstairs' tells us where the developer's office is located.",
+      "feedbackMm": "မှန်ပါတယ်။ 'whose office is right upstairs' ဆိုတာ developer ရဲ့ ရုံးခန်းက အပေါ်ထပ်မှာပဲ ရှိတယ်လို့ ပြောတာပါ။"
+    },
+    {
+      "id": "b1-u7-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Internet Reliability",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — အင်တာနက်လိုင်း",
+      "promptEn": "Listen to Min Khant's statement and decide if the sentence below is true or false.",
+      "promptMm": "မင်းခန့်ရဲ့ စကားကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Our fiber line, which has a solar battery backup, never drops during calls.",
+      "statementEn": "The fiber internet relies on a solar battery backup to stay online during calls.",
+      "statementMm": "ဖိုက်ဘာအင်တာနက်လိုင်းက ဖုန်းပြောနေချိန် မပြတ်အောင် ဆိုလာဘက်ထရီအရန်စနစ်ကို အသုံးပြုထားသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! The non-defining clause ', which has a solar battery backup,' adds that key reliability detail.",
+      "feedbackMm": "မှန်ပါတယ်။ ', which has a solar battery backup,' ဆိုတဲ့ အပိုရှင်းပြချက်က ဆိုလာဘက်ထရီအရန်စနစ် ပါကြောင်း ပြောထားပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listen & Type the Missing Connector",
+      "titleMm": "နားထောင်ပြီး လွတ်နေသော စကားဆက်ကို ရိုက်ထည့်ပါ",
+      "promptEn": "Listen carefully and type the exact relative word you hear.",
+      "promptMm": "သေချာနားထောင်ပြီး ကြားရတဲ့ Relative စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "audioText": "This is the main lounge where freelancers and small teams usually work.",
+      "mode": "type",
+      "sentenceParts": [
+        "This is the main lounge ",
+        " freelancers and small teams usually work."
+      ],
+      "correctAnswers": ["where"],
+      "hintMm": "နေရာတစ်ခုမှာ လုပ်ဆောင်တာကို ပြောတဲ့အခါ သုံးတဲ့ စကားလုံးပါ။",
+      "feedbackEn": "Nicely caught! 'where' connects the place ('the main lounge') to what happens there.",
+      "feedbackMm": "မှန်ကန်စွာ ဖမ်းမိပါတယ်။ 'where' က နေရာ ('the main lounge') နဲ့ အဲဒီမှာ လုပ်တဲ့လုပ်ဆောင်ချက်ကို ဆက်ပေးပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်ခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Listen for weak 'that' (/ðət/) linking nouns to descriptions smoothly.",
+          "mm": "နာမ်နဲ့ ဖော်ပြချက်ကို ဆက်ပေးတဲ့ ခပ်ပေါ့ပေါ့ 'that' (/ðət/) သံကို သတိထားနားထောင်ပါ။"
+        },
+        {
+          "en": "Brief pauses + lower pitch signal a non-defining clause (, which ... ,).",
+          "mm": "ခဏရပ်နားပြီး အသံနိမ့်ပြောခြင်းက ကော်မာကြား အပိုအချက်အလက်ကို ညွှန်ပြပါတယ်။"
+        },
+        {
+          "en": "Track 'whose + noun' to know who owns or belongs to the detail mentioned.",
+          "mm": "'whose + noun' ကို နားထောင်ပြီး ဘယ်သူနဲ့သက်ဆိုင်တဲ့ အချက်လဲဆိုတာ ချိတ်ဆက်ပါ။"
+        }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, you'll practice recommending places and colleagues out loud.",
+      "closingNoteMm": "ပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ နေရာတွေနဲ့ လုပ်ဖော်ကိုင်ဖက်တွေအကြောင်း အသံထွက်ညွှန်းဆို လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

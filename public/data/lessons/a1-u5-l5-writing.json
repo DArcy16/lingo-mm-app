@@ -1,0 +1,191 @@
+{
+  "lessonId": "a1-u5-l5",
+  "unitId": "a1-u5",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Numbers, Prices & Shopping: Sentence Writing",
+  "titleMm": "ကိန်းဂဏန်း၊ ဈေးနှုန်းနှင့် ဈေးဝယ်ခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u5-l6",
+  "slides": [
+    {
+      "id": "a1-u5-l5-s1",
+      "type": "intro",
+      "titleEn": "Message an Online Shop Clearly",
+      "titleMm": "အွန်လိုင်းရှော့ပ်သို့ ရှင်းလင်းစွာ မက်ဆေ့ချ်ရေးခြင်း",
+      "scenarioEn": "In Burmese, we put the item first and 'how much' at the end. In English, start with 'How much is/are' right at the front!",
+      "scenarioMm": "မြန်မာလိုမှာ ပစ္စည်းကို အရင်ပြောပြီး 'ဘယ်လောက်လဲ' ကို နောက်ဆုံးထားပေမဲ့ အင်္ဂလိပ်လိုမှာတော့ 'How much is/are' ကို ဝါကျအစမှာ အရင်ထားရေးရပါတယ်။",
+      "goalEn": "Build clean price & size questions and write a short online shopping message.",
+      "goalMm": "ဈေးနှုန်းနဲ့ ဆိုက်ဒ်မေးတဲ့ဝါကျတွေ တည်ဆောက်ပြီး အွန်လိုင်းရှော့ပ်မက်ဆေ့ချ်အတိုလေး ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "a1-u5-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese Item-First → English 'How much'-First",
+      "titleMm": "မြန်မာပစ္စည်းရှေ့ထားပုံစံမှ အင်္ဂလိပ် 'How much' ရှေ့ထားပုံစံသို့",
+      "patternTitleEn": "How much + is / are + [Item]?",
+      "patternTitleMm": "How much + is / are + [ပစ္စည်း]?",
+      "burmeseOrderBlocks": [
+        {
+          "label": "Subject",
+          "textMm": "ဒီအင်္ကျီက",
+          "role": "subject"
+        },
+        {
+          "label": "Question",
+          "textMm": "ဘယ်လောက်",
+          "role": "other"
+        },
+        {
+          "label": "Verb",
+          "textMm": "လဲ",
+          "role": "verb"
+        }
+      ],
+      "englishOrderBlocks": [
+        {
+          "label": "Question",
+          "textEn": "How much",
+          "role": "other"
+        },
+        {
+          "label": "Verb",
+          "textEn": "is",
+          "role": "verb"
+        },
+        {
+          "label": "Subject",
+          "textEn": "this shirt?",
+          "role": "subject"
+        }
+      ],
+      "noteMm": "အင်္ဂလိပ်လို ဈေးမေးရင် 'How much' ကို ရှေ့ဆုံးမှာထားပြီး တစ်ခုတည်းဆို 'is this'၊ အများဆို 'are these' နဲ့ တွဲရေးပါ။"
+    },
+    {
+      "id": "a1-u5-l5-s3",
+      "type": "word_order",
+      "promptEn": "Guided Builder 1: Arrange the tiles to ask the price of a bag.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၁) — အိတ်ဈေးနှုန်းမေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "ဒီအိတ်က ဘယ်လောက်လဲ။",
+      "scrambledWords": [
+        "bag?",
+        "this",
+        "is",
+        "much",
+        "How"
+      ],
+      "correctOrder": [
+        "How",
+        "much",
+        "is",
+        "this",
+        "bag?"
+      ],
+      "feedbackEn": "Clean question order! 'How much is this bag?'",
+      "feedbackMm": "မေးခွန်းဝါကျအစီအစဉ် လုံးဝမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l5-s4",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Guided Builder 2: Complete this message asking about size and payment.",
+      "promptMm": "ဝါကျတည်ဆောက်မှု (၂) — ဆိုက်ဒ်နဲ့ ငွေရှင်းနည်းမေးတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Do you have this in ",
+        " medium, and can I pay by ",
+        "?"
+      ],
+      "correctAnswers": [
+        "size",
+        "cash"
+      ],
+      "wordBank": [
+        "size",
+        "cash",
+        "cheap",
+        "try"
+      ],
+      "hintMm": "အရွယ်အစား (size) နဲ့ ငွေသား (cash) ကို ရွေးပါ။",
+      "feedbackEn": "Awesome! Clear, polite, and easy for any seller to answer.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ ဘယ်ဆိုင်ပဲဖြစ်ဖြစ် ချက်ချင်းနားလည်မယ့် ဝါကျပါ။"
+    },
+    {
+      "id": "a1-u5-l5-s5",
+      "type": "mcq",
+      "promptEn": "Which message asks about the price of shoes correctly?",
+      "promptMm": "ဖိနပ်ဈေးနှုန်းကို မှန်ကန်စွာ မေးထားတဲ့ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "These shoes how much?",
+          "textMm": "These shoes how much?"
+        },
+        {
+          "id": "b",
+          "textEn": "How much are these shoes?",
+          "textMm": "How much are these shoes?"
+        },
+        {
+          "id": "c",
+          "textEn": "How much is these shoes?",
+          "textMm": "How much is these shoes?"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'How much' goes first, and plural 'these shoes' takes 'are'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'How much' ကို ရှေ့ဆုံးထားပြီး အများကိန်း 'these shoes' နဲ့ 'are' ကို တွဲရပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l5-s6",
+      "type": "short_answer",
+      "promptEn": "Write a short 2-sentence message to an online shop asking the price of an item, your size, and how you can pay.",
+      "promptMm": "အွန်လိုင်းရှော့ပ်တစ်ခုဆီ ပစ္စည်းဈေးနှုန်း၊ ကိုယ်လိုချင်တဲ့ဆိုက်ဒ်နဲ့ ငွေရှင်းနည်းမေးတဲ့ ဝါကျ ၂ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 12,
+      "placeholderEn": "Example: Hello! How much is this cotton T-shirt? Do you have it in size medium, and can I pay by KBZPay?",
+      "requiredKeywords": [
+        "How much",
+        "size"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Started the price question with 'How much is/are...?'",
+          "mm": "ဈေးမေးဝါကျကို 'How much is/are...?' နဲ့ စရေးထားတယ်"
+        },
+        {
+          "en": "Asked for a specific size (S, M, L, XL)",
+          "mm": "လိုချင်တဲ့ဆိုက်ဒ်ကို ထည့်မေးထားတယ်"
+        },
+        {
+          "en": "Asked about a payment method (cash / mobile pay)",
+          "mm": "ငွေရှင်းနည်း (cash / mobile pay) ကို ထည့်မေးထားတယ်"
+        }
+      ],
+      "modelAnswerEn": "Hello! How much is this blue T-shirt? Do you have it in size medium, and can I pay by mobile pay?",
+      "modelAnswerMm": "မင်္ဂလာပါ! ဒီအပြာရောင်တီရှပ်က ဘယ်လောက်လဲခင်ဗျာ။ M ဆိုက်ဒ် ရှိလား၊ မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလားခင်ဗျာ။",
+      "feedbackEn": "Great message! Short, polite, and gets all the details you need in one reply.",
+      "feedbackMm": "ရေးသားမှု ကောင်းမွန်ပါတယ်။ တိုတိုရှင်းရှင်းနဲ့ လိုအပ်တဲ့အချက်အလက်အကုန် ပါဝင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u5-l5-s7",
+      "type": "recap",
+      "titleEn": "Shopping Writing Complete!",
+      "titleMm": "ဝါကျရေးသားခြင်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "How much is this [item]?",
+          "mm": "ဒီ[ပစ္စည်း]က ဘယ်လောက်လဲ။"
+        },
+        {
+          "en": "Do you have this in size [S/M/L]?",
+          "mm": "ဒါကို [S/M/L] ဆိုက်ဒ် ရှိလား။"
+        },
+        {
+          "en": "Can I pay by mobile pay?",
+          "mm": "မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလား။"
+        }
+      ],
+      "closingNoteEn": "Ready for the Unit 5 Boss Quiz? Score 80%+ to unlock Unit 6: Places & Directions!",
+      "closingNoteMm": "အခန်း (၅) Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပါပြီ! ၈၀% အထက်ရရင် အခန်း (၆) ပွင့်သွားပါမယ်။"
+    }
+  ]
+}

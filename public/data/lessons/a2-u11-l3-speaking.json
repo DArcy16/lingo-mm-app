@@ -1,0 +1,161 @@
+{
+  "lessonId": "a2-u11-l3",
+  "unitId": "a2-u11",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Invitations, Requests & Polite Offers: Speaking & Shadowing",
+  "titleMm": "ဖိတ်ခေါ်ခြင်း၊ တောင်းဆိုခြင်းနှင့် ကမ်းလှမ်းခြင်း — အပြောနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u11-l4",
+  "slides": [
+    {
+      "id": "a2-u11-l3-s1",
+      "type": "intro",
+      "titleEn": "Sound Warm, Not Bossy",
+      "titleMm": "အမိန့်ပေးသလို မဖြစ်ဘဲ နွေးထွေးယဉ်ကျေးစွာ ပြောဆိုခြင်း",
+      "scenarioEn": "In English, tone and polite openers matter just as much as grammar. Practice soft rising intonation for invitations and gentle refusals.",
+      "scenarioMm": "အင်္ဂလိပ်စကားပြောမှာ သဒ္ဒါမှန်ရုံတင်မကဘဲ လေသံနဲ့ ယဉ်ကျေးတဲ့ အစပျိုးစကားတွေက အရမ်းအရေးကြီးပါတယ်။ ဖိတ်ခေါ်ပုံနဲ့ ညင်သာစွာ ငြင်းပုံတွေကို အသံထွက်လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Practice sentence stress, shadow 2 polite sentences, and complete 2 social roleplays.",
+      "goalMm": "ဝါကျအလေးပေးအသံထွက်၊ shadowing (၂) ခုနှင့် လက်တွေ့စကားပြော roleplay (၂) ခု လေ့ကျင့်မည်။"
+    },
+    {
+      "id": "a2-u11-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Sentence Stress & Intonation Model",
+      "titleMm": "ဝါကျအလေးပေးအသံထွက် ပုံစံ",
+      "targetPhrase": "Would you LIKE to JOIN us for DIN-ner?",
+      "syllables": [
+        { "text": "Would", "stressed": false },
+        { "text": "you", "stressed": false },
+        { "text": "LIKE", "stressed": true },
+        { "text": "to", "stressed": false },
+        { "text": "JOIN", "stressed": true },
+        { "text": "us", "stressed": false },
+        { "text": "for", "stressed": false },
+        { "text": "DIN-", "stressed": true },
+        { "text": "ner?", "stressed": false }
+      ],
+      "mmPhonetic": "ဝုဂျူး လိုက်ခ် တူ ဂျွိုင်းန် အပ်စ် ဖော် ဒင်း-နာ?",
+      "meaningMm": "ကျွန်တော်တို့နဲ့အတူ ညစာလိုက်စားချင်ပါသလား။",
+      "usageTipMm": "Yes/No ဖိတ်ခေါ်မေးခွန်းဖြစ်တဲ့အတွက် ဝါကျအဆုံး 'dinner?' မှာ အသံကို နည်းနည်းလေး မြှင့်ပြီး မေးပေးပါ။"
+    },
+    {
+      "id": "a2-u11-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Polite Request",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — ယဉ်ကျေးစွာ တောင်းဆိုခြင်း",
+      "promptEn": "Listen closely to 'Could you' (/kʊdʒu/) and repeat smoothly.",
+      "promptMm": "'Could you' (ကုဂျူး) အသံဆက်ထွက်ပုံကို သတိထားနားထောင်ပြီး ချောချောမွေ့မွေ့ လိုက်ပြောပါ။",
+      "targetText": "Could you send me the location when you're free?",
+      "mmPhonetic": "ကုဂျူး ဆန့်ဒ် မီ သဲ လိုကေးရှင်း ဝှမ်း ယူအာ ဖရီး?",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u11-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Polite Refusal",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ယဉ်ကျေးစွာ ငြင်းဆိုခြင်း",
+      "promptEn": "Practice declining warmly with a short reason.",
+      "promptMm": "အကြောင်းပြချက်အတိုလေးနဲ့ နွေးနွေးထွေးထွေး ငြင်းဆိုပုံကို လိုက်ပြောလေ့ကျင့်ပါ။",
+      "targetText": "I'd love to, but I'm afraid I have to work late tonight.",
+      "mmPhonetic": "အိုက်ဒ် လဗ် တူး၊ ဘတ် အိုင်းမ် အဖရိတ်ဒ် အိုင် ဟက်ဖ် တူ ဝါ့ခ် လိတ် တူနိုက်။",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u11-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Accepting & Offering to Bring Something",
+      "titleMm": "လက်တွေ့စကားပြော (၁) — ဖိတ်ခေါ်ချက်လက်ခံပြီး တစ်ခုခုယူလာပေးဖို့ ကမ်းလှမ်းခြင်း",
+      "partnerName": "Nandar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hey! Would you like to come over for coffee and board games this Sunday afternoon?",
+      "partnerLineMm": "ဟေး၊ ဒီတနင်္ဂနွေနေ့ မွန်းလွဲပိုင်း အိမ်မှာ ကော်ဖီသောက်ရင်း ဘုတ်ဂိမ်းလာဆော့ချင်လား။",
+      "userPromptEn": "I'd love to! Shall I bring some snacks?",
+      "userPromptMm": "လာချင်တာပေါ့။ မုန့်နည်းနည်း ဝယ်လာပေးရမလား။",
+      "expectedKeywords": ["love", "shall", "bring", "snacks"]
+    },
+    {
+      "id": "a2-u11-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Politely Declining & Suggesting Another Day",
+      "titleMm": "လက်တွေ့စကားပြော (၂) — ယဉ်ကျေးစွာ ငြင်းပြီး နောက်တစ်နေ့ အကြံပြုခြင်း",
+      "partnerName": "Ko Min",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Shall we watch the new movie after work tonight?",
+      "partnerLineMm": "ဒီည အလုပ်ပြီးရင် ရုပ်ရှင်အသစ် သွားကြည့်ကြမလား။",
+      "userPromptEn": "I'm afraid I'm busy tonight. Shall we go on Saturday instead?",
+      "userPromptMm": "ဒီညတော့ မအားလို့ စိတ်မကောင်းပါဘူး။ အဲဒီအစား စနေနေ့ သွားကြမလား။",
+      "expectedKeywords": ["afraid", "busy", "shall", "Saturday"]
+    },
+    {
+      "id": "a2-u11-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Best Polite Response",
+      "titleMm": "အပြောစွမ်းရည် စစ်ဆေးချက် (၁)",
+      "promptEn": "Your colleague asks: 'Shall I print the report for you?' Which reply sounds the most polite and natural?",
+      "promptMm": "လုပ်ဖော်ကိုင်ဖက်က 'Shall I print the report for you?' လို့ မေးရင် ဘယ်အဖြေက အယဉ်ကျေးဆုံးနဲ့ သဘာဝအကျဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Yes, print it fast." },
+        { "id": "b", "textEn": "That would be great, thank you!" },
+        { "id": "c", "textEn": "You must print it now." },
+        { "id": "d", "textEn": "I'm afraid I like it." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Nice! 'That would be great, thank you!' is warm and appreciative.",
+      "feedbackMm": "မှန်ပါတယ်။ 'That would be great, thank you!' က ကမ်းလှမ်းချက်ကို ကျေးဇူးတင်စွာ လက်ခံတဲ့ အကောင်းဆုံးအဖြေပါ။"
+    },
+    {
+      "id": "a2-u11-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Phrases to Functions",
+      "titleMm": "အပြောစွမ်းရည် စစ်ဆေးချက် (၂) — စကားစုနှင့် အသုံးပြုပုံ တွဲပါ",
+      "promptEn": "Match each spoken phrase with its real-life purpose.",
+      "promptMm": "အပြောစကားစုတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အသုံးပြုပုံနဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "Would you like some water?", "rightText": "Offering a drink (သောက်စရာ ကမ်းလှမ်းခြင်း)" },
+        { "id": "p2", "leftText": "Could you speak a bit slower?", "rightText": "Making a polite request (ယဉ်ကျေးစွာ တောင်းဆိုခြင်း)" },
+        { "id": "p3", "leftText": "Shall we split the bill?", "rightText": "Making a suggestion (အကြံပြုခြင်း)" },
+        { "id": "p4", "leftText": "I'm afraid I can't make it.", "rightText": "Declining politely (ယဉ်ကျေးစွာ ငြင်းဆိုခြင်း)" }
+      ],
+      "feedbackEn": "Awesome! Knowing the exact social function of each modal helps you reply smoothly.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ စကားစုတစ်ခုချင်းစီရဲ့ အသုံးဝင်ပုံကို သိထားရင် လက်တွေ့မှာ ချက်ချင်းပြန်ပြောနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Asking Permission Politely",
+      "titleMm": "အပြောစွမ်းရည် စစ်ဆေးချက် (၃)",
+      "promptEn": "Put the words in order to ask politely if you can sit down.",
+      "promptMm": "ထိုင်ခွင့်တောင်းတဲ့ ယဉ်ကျေးဝါကျဖြစ်အောင် စကားလုံးတွေ စီပါ။",
+      "meaningMm": "ကျွန်တော် ဒီမှာထိုင်ရင် စိတ်အနှောင့်အယှက်ဖြစ်မလား။",
+      "scrambledWords": ["sit", "if", "Do", "mind", "I", "you", "here?"],
+      "correctOrder": ["Do", "you", "mind", "if", "I", "sit", "here?"],
+      "feedbackEn": "Perfect! Note that if someone says 'No, not at all' to 'Do you mind?', it means 'Yes, please go ahead!'",
+      "feedbackMm": "မှန်ပါတယ်။ 'Do you mind...?' လို့မေးလို့ 'No, not at all' (စိတ်အနှောင့်အယှက် မဖြစ်ပါဘူး) လို့ ဖြေရင် 'ထိုင်လို့ရပါတယ်' လို့ ဆိုလိုတာပါ။"
+    },
+    {
+      "id": "a2-u11-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "အပြောစွမ်းရည် အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I'd love to! Shall I bring...?",
+          "mm": "လာချင်တာပေါ့။ ... ယူလာပေးရမလား။"
+        },
+        {
+          "en": "I'm afraid I'm busy. Shall we go on Saturday instead?",
+          "mm": "မအားလို့ စိတ်မကောင်းပါဘူး။ အဲဒီအစား စနေနေ့ သွားကြမလား။"
+        },
+        {
+          "en": "Do you mind if I...? -> No, not at all!",
+          "mm": "...လုပ်ရင် စိတ်အနှောင့်အယှက်ဖြစ်မလား -> မဖြစ်ပါဘူး၊ လုပ်ပါ။"
+        }
+      ],
+      "closingNoteEn": "Next up: read a real team chat to see how colleagues coordinate a group lunch.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရုံးအဖွဲ့သားတွေ နေ့လယ်စာစားပွဲ စီစဉ်တဲ့ group chat ကို ဖတ်ရှုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

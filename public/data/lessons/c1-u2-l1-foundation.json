@@ -1,0 +1,227 @@
+{
+  "lessonId": "c1-u2-l1",
+  "unitId": "c1-u2",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Empirical Rigor, Hedging & Nominalization",
+  "titleMm": "သုတေသနတိကျမှု၊ ချိန်ဆဖော်ပြမှုနှင့် နာမ်ပြောင်းဖွဲ့စည်းခြင်း",
+  "xpReward": 20,
+  "nextLessonId": "c1-u2-l2",
+  "slides": [
+    {
+      "id": "c1-u2-l1-s1",
+      "type": "intro",
+      "titleEn": "C1 Unit 2: Academic & Policy Writing",
+      "titleMm": "C1 ယူနစ် ၂ - ပညာရပ်ဆိုင်ရာနှင့် မူဝါဒအရေးအသား",
+      "scenarioEn": "Whether drafting a journal abstract, a grant proposal, or a ministerial policy brief, C1 writers pack dense ideas into nominalized phrases, cite evidence cautiously, and withstand peer scrutiny.",
+      "scenarioMm": "သုတေသနဂျာနယ်အနှစ်ချုပ်၊ ထောက်ပံ့ကြေးအဆိုပြုလွှာ သို့မဟုတ် မူဝါဒအစီရင်ခံစာ ရေးသားရာတွင် C1 အဆင့်ရေးသားသူများသည် နာမ်ပြောင်းဖွဲ့စည်းမှု (Nominalization) နှင့် ချိန်ဆဖော်ပြမှု (Hedging) များကို တိကျစွာအသုံးပြုကြသည်။",
+      "goalEn": "Master 6 academic & policy terms and apply nominalization, formal prepositional relatives, and cautious hedging.",
+      "goalMm": "ပညာရပ်နှင့်မူဝါဒဆိုင်ရာ ဝေါဟာရ ၆ လုံးနှင့် Nominalization ၊ Prepositional Relatives ၊ Academic Hedging တို့ကို ကျွမ်းကျင်စွာသုံးနိုင်ရန်။",
+      "previewWords": [
+        "empirical",
+        "corroborate",
+        "mitigate",
+        "disparity",
+        "methodology",
+        "scrutiny"
+      ]
+    },
+    {
+      "id": "c1-u2-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Academic & Policy Vocabulary",
+      "titleMm": "ပညာရပ်နှင့် မူဝါဒဆိုင်ရာ အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "empirical",
+          "ipa": "/ɪmˈpɪr.ɪ.kəl/",
+          "mm": "လက်တွေ့အချက်အလက်နှင့် သုတေသနအခြေခံသော",
+          "exampleEn": "Policy reforms should rest on empirical evidence rather than anecdotal impressions.",
+          "exampleMm": "မူဝါဒပြုပြင်ပြောင်းလဲမှုများသည် တစ်ဆင့်စကားအထင်အမြင်များထက် လက်တွေ့သုတေသနအထောက်အထားအပေါ် အခြေခံသင့်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "corroborate",
+          "ipa": "/kəˈrɒb.ə.reɪt/",
+          "mm": "အထောက်အထားဖြင့် ထပ်မံအတည်ပြုထောက်ခံသည်",
+          "exampleEn": "Independent household surveys corroborate the regional clinic's findings.",
+          "exampleMm": "သီးခြားအိမ်ထောင်စုစစ်တမ်းများက ဒေသတွင်းဆေးခန်း၏ တွေ့ရှိချက်များကို ထပ်မံအတည်ပြုထောက်ခံပေးသည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "mitigate",
+          "ipa": "/ˈmɪt.ɪ.ɡeɪt/",
+          "mm": "ဆိုးကျိုး/အန္တရာယ်ကို လျော့ပါးသက်သာစေသည်",
+          "exampleEn": "Targeted micro-grants can mitigate the short-term impact of monsoon flooding.",
+          "exampleMm": "ပစ်မှတ်ထားသော အသေးစားထောက်ပံ့ကြေးများက မိုးရာသီရေကြီးမှု၏ ရေတိုဆိုးကျိုးကို လျော့ပါးသက်သာစေနိုင်သည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "disparity",
+          "ipa": "/dɪˈspær.ə.ti/",
+          "mm": "မညီမျှမှု / ကွာဟချက်",
+          "exampleEn": "The report highlights a widening disparity in digital literacy between urban and rural schools.",
+          "exampleMm": "အစီရင်ခံစာက မြို့ပြနှင့်ကျေးလက်ကျောင်းများအကြား ဒစ်ဂျစ်တယ်တတ်မြောက်မှု ကွာဟချက်ကြီးထွားလာကြောင်း ထောက်ပြထားသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "methodology",
+          "ipa": "/ˌmeθ.əˈdɒl.ə.dʒi/",
+          "mm": "သုတေသနနည်းစနစ်",
+          "exampleEn": "Reviewers praised the transparent sampling methodology outlined in Section Two.",
+          "exampleMm": "စိစစ်သုံးသပ်သူများက အပိုင်း ၂ တွင်ဖော်ပြထားသော ပွင့်လင်းမြင်သာသည့် နမူနာကောက်ယူမှုနည်းစနစ်ကို ချီးကျူးခဲ့ကြသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "scrutiny",
+          "ipa": "/ˈskruː.tɪ.ni/",
+          "mm": "အနုစိတ်စိစစ်သုံးသပ်မှု",
+          "exampleEn": "Every public procurement dataset must withstand independent audit scrutiny.",
+          "exampleMm": "အများပြည်သူဝယ်ယူရေးဒေတာတိုင်းသည် သီးခြားစာရင်းစစ်အနုစိတ်စိစစ်မှုကို ခံနိုင်ရည်ရှိရမည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Nominalization, Hedging & Prepositional Relatives",
+      "titleMm": "နာမ်ပြောင်းဖွဲ့စည်းမှု၊ ချိန်ဆဖော်ပြမှုနှင့် Prepositional Relatives",
+      "ruleTitleEn": "Objective Academic Density & Formal Relative Clauses",
+      "ruleTitleMm": "ပညာရပ်ဆိုင်ရာ ကျစ်လျစ်သိပ်သည်းမှုနှင့် တရားဝင်ဆက်စပ်ဝါကျများ",
+      "explanationEn": "C1 academic prose condenses verb clauses into noun phrases (nominalization: 'expanding fiber' → 'the rapid expansion of fiber'), avoids absolute overclaiming through hedging ('cannot be attributed solely to', 'warrants further scrutiny'), and places prepositions before 'which' ('the mechanism by which', 'the extent to which').",
+      "explanationMm": "C1 ပညာရပ်အရေးအသားတွင် ကြိယာဝါကျများကို နာမ်စု (Nominalization) အဖြစ်ကျစ်လျစ်အောင်ဖွဲ့စည်းပြီး 'cannot be attributed solely to' (... တစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်) ကဲ့သို့ ချိန်ဆဖော်ပြသည်။ 'in which', 'by which', 'to which' ကဲ့သို့ Preposition ကို 'which' ရှေ့ထားသုံးခြင်းက စာသားကို ပိုမိုတိကျခံ့ညားစေသည်။",
+      "formula": "the [noun] of X | the extent to which / the mechanism by which | cannot be attributed solely to...",
+      "examples": [
+        {
+          "en": "The uneven allocation of subsidies has widened regional disparities.",
+          "mm": "ထောက်ပံ့ကြေးများ မညီမမျှခွဲဝေမှုက ဒေသတွင်းကွာဟချက်များကို ပိုမိုကျယ်ပြန့်စေခဲ့သည်။"
+        },
+        {
+          "en": "The extent to which offline tools mitigate learning loss warrants further scrutiny.",
+          "mm": "အော့ဖ်လိုင်းသင်ထောက်ကူများက သင်ယူမှုဆုံးရှုံးခြင်းကို မည်မျှအတိုင်းအတာအထိ လျော့ပါးစေနိုင်သလဲဆိုသည်ကို ထပ်မံစိစစ်သုံးသပ်ရန် လိုအပ်သည်။"
+        },
+        {
+          "en": "This disparity cannot be attributed solely to broadband pricing.",
+          "mm": "ဤကွာဟချက်သည် အင်တာနက်ဈေးနှုန်းတစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u2-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Most Precise Academic Verb",
+      "titleMm": "အတိကျဆုံး ပညာရပ်ဆိုင်ရာကြိယာကို ရွေးပါ",
+      "promptEn": "Which verb best fits: 'Satellite imagery appears to ___ the field team's empirical observations.'",
+      "promptMm": "ဝါကျအတွက် အတိကျဆုံးကြိယာကို ရွေးချယ်ပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "corroborate",
+          "textMm": "အထောက်အထားဖြင့် ထပ်မံအတည်ပြုထောက်ခံသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "mitigate",
+          "textMm": "လျော့ပါးသက်သာစေသည်"
+        },
+        {
+          "id": "c",
+          "textEn": "stipulate",
+          "textMm": "စာချုပ်တွင်အတိအကျသတ်မှတ်သည်"
+        },
+        {
+          "id": "d",
+          "textEn": "disparage",
+          "textMm": "နှိမ့်ချပြောဆိုသည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'Corroborate' specifically means confirming or supporting a finding with independent evidence.",
+      "feedbackMm": "မှန်ပါတယ်။ 'corroborate' ဆိုသည်မှာ သီးခြားအထောက်အထားတစ်ခုဖြင့် မူလတွေ့ရှိချက်ကို ထပ်မံအတည်ပြုထောက်ခံခြင်းဖြစ်သည်။",
+      "srsSeed": {
+        "en": "corroborate",
+        "mm": "အထောက်အထားဖြင့် ထပ်မံအတည်ပြုထောက်ခံသည်",
+        "exampleEn": "Independent household surveys corroborate the regional clinic's findings."
+      }
+    },
+    {
+      "id": "c1-u2-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Formal Prepositional Relative",
+      "titleMm": "တရားဝင် Prepositional Relative လေ့ကျင့်ခန်း",
+      "promptEn": "Type the missing preposition to complete this formal academic noun phrase.",
+      "promptMm": "တရားဝင်ပညာရပ်ဆိုင်ရာ နာမ်စုပြည့်စုံစေရန် လိုအပ်သော Preposition ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Further study is needed to measure the extent ",
+        " which mobile clinics reduce maternal health disparities."
+      ],
+      "correctAnswers": [
+        "to"
+      ],
+      "hintMm": "to an extent → the extent ... which (စာလုံး ၂ လုံး)",
+      "feedbackEn": "Exact! Because we say 'to an extent', the formal relative clause is always 'the extent to which'.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'to an extent' မှလာသဖြင့် အမြဲတမ်း 'the extent to which' ဟုသုံးရသည်။"
+    },
+    {
+      "id": "c1-u2-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Hedged Academic Claim",
+      "titleMm": "ချိန်ဆဖော်ပြသော ပညာရပ်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to form a cautious, peer-review-ready claim.",
+      "promptMm": "ပညာရပ်စိစစ်မှုခံနိုင်သော ချိန်ဆဖော်ပြချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဤကွာဟချက်သည် ဝင်ငွေအဆင့်တစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်ပါ။",
+      "scrambledWords": [
+        "be",
+        "to",
+        "solely",
+        "disparity",
+        "levels.",
+        "cannot",
+        "attributed",
+        "This",
+        "income"
+      ],
+      "correctOrder": [
+        "This",
+        "disparity",
+        "cannot",
+        "be",
+        "attributed",
+        "solely",
+        "to",
+        "income",
+        "levels."
+      ],
+      "feedbackEn": "Crisp academic hedging! Avoiding single-cause overclaiming is a hallmark of C1 analytical writing.",
+      "feedbackMm": "ပညာရပ်ဆိုင်ရာ ချိန်ဆဖော်ပြမှု အလွန်တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "empirical / corroborate / methodology",
+          "mm": "လက်တွေ့သုတေသနအခြေခံ / ထပ်မံအတည်ပြုထောက်ခံ / သုတေသနနည်းစနစ်"
+        },
+        {
+          "en": "mitigate / disparity / scrutiny",
+          "mm": "လျော့ပါးသက်သာစေ / ကွာဟချက် / အနုစိတ်စိစစ်သုံးသပ်မှု"
+        },
+        {
+          "en": "the extent to which / the mechanism by which",
+          "mm": "မည်မျှအတိုင်းအတာအထိ / မည်သည့်ယန္တရားဖြင့်"
+        },
+        {
+          "en": "cannot be attributed solely to...",
+          "mm": "... တစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်ပါ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a policy peer-review seminar debating methodology and causal claims at 1.05x speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် သုတေသနနည်းစနစ်နှင့် အကြောင်းအကျိုးဆက်စပ်မှုကို စိစစ်ဆွေးနွေးသည့် မူဝါဒဆွေးနွေးပွဲကို 1.05x အမြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

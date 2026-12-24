@@ -1,0 +1,183 @@
+{
+  "lessonId": "b2-u9-l4",
+  "unitId": "b2-u9",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "Why Great Startups Ship Small and Iterate Fast",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — အောင်မြင်သော Startup များသည် အသေးစားဖြင့်စတင်ပြီး မြန်မြန်ဆန်ဆန် ဘာကြောင့် ပြင်ဆင်တိုးတက်စေသနည်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u9-l5",
+  "slides": [
+    {
+      "id": "b2-u9-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Product-Strategy Feature",
+      "titleMm": "ထုတ်ကုန်ဗျူဟာဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Many first-time builders spend a year polishing features nobody asked for. Read this B2 essay from ASEAN Founders & Product Review to see how bootstrapped teams validate ideas cheaply and fast.",
+      "scenarioMm": "ပထမဆုံးအကြိမ် ထုတ်ကုန်ဖန်တီးသူအများစုဟာ ဘယ်သူမှမတောင်းဆိုတဲ့အင်္ဂါရပ်တွေကို တစ်နှစ်လောက်အချိန်ကုန်ခံ တည်ဆောက်နေတတ်ကြပါတယ်။ ကိုယ်ပိုင်အရင်းအနှီးနဲ့တည်ဆောက်တဲ့အဖွဲ့တွေ ဘယ်လိုမြန်မြန်စမ်းသပ်အတည်ပြုကြလဲ ဒီ B2 ဆောင်းပါးမှာ လေ့လာပါ။",
+      "goalEn": "Analyze lean-product arguments, spot formal relative clauses, and master 6 entrepreneurship terms.",
+      "goalMm": "Lean Product အယူအဆများကို ဖတ်ရှုနားလည်ပြီး စွန့်ဦးတီထွင်ဝေါဟာရ (၆) လုံးကို ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "b2-u9-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Why Great Startups Ship Small and Iterate Fast",
+      "titleMm": "အောင်မြင်သော Startup များသည် အသေးစားဖြင့်စတင်ပြီး မြန်မြန်ဆန်ဆန် ဘာကြောင့် ပြင်ဆင်တိုးတက်စေသနည်း",
+      "format": "article",
+      "senderOrAuthor": "ASEAN Founders & Product Review",
+      "paragraphs": [
+        "First-time founders often fall in love with an ambitious blueprint. They spend nine months building every imaginable feature in secret, convinced that a flawless launch will automatically attract thousands of paying customers. Yet time and again, the product they were going to unveil with fanfare meets polite silence because one untested assumption at the core was wrong.",
+        "Experienced bootstrapped teams reverse that sequence. Instead of betting a whole year on guesswork, they ship a minimum viable prototype in weeks to validate whether a specific niche genuinely cares about the problem. Early launches are rarely polished—and that is the point. Real users immediately reveal points of friction that internal brainstorming would never predict.",
+        "Once a team observes how people actually use the product, every round of iteration becomes surgical. They cut unused menus, simplify signup steps, and measure retention rather than vanity download numbers. Many category leaders started with a modest tool whereby a small group solved one nagging workflow headache before expanding into a scalable platform.",
+        "Shipping small is not about lowering standards; it is about lowering the cost of being wrong. The faster a builder turns assumptions into real-world evidence, the sooner a fragile idea matures into durable traction."
+      ],
+      "glossary": [
+        {
+          "word": "assumption",
+          "mm": "သက်သေမပြရသေးဘဲ မှန်မည်ဟု ကြိုတင်ယူဆထားချက်"
+        },
+        {
+          "word": "bootstrapped",
+          "mm": "ပြင်ပရင်းနှီးမြှုပ်နှံမှုမယူဘဲ ကိုယ်ပိုင်အရင်းအနှီးဖြင့် စတင်တည်ဆောက်သော"
+        },
+        {
+          "word": "minimum viable",
+          "mm": "စမ်းသပ်အတည်ပြုရန် အခြေခံအလိုအပ်ဆုံး အင်္ဂါရပ်များသာပါဝင်သော (MVP)"
+        },
+        {
+          "word": "validate",
+          "mm": "လက်တွေ့အချက်အလက်ဖြင့် မှန်ကန်ကြောင်း စမ်းသပ်အတည်ပြုသည်"
+        },
+        {
+          "word": "friction",
+          "mm": "အသုံးပြုသူကို အခက်အခဲဖြစ်စေပြီး နှောင့်နှေးစေသော အတားအဆီး"
+        },
+        {
+          "word": "retention",
+          "mm": "အသုံးပြုသူများ ဆက်လက်စွဲမြဲစွာ ပြန်လည်အသုံးပြုနေမှုနှုန်း"
+        }
+      ]
+    },
+    {
+      "id": "b2-u9-l4-s3",
+      "type": "mcq",
+      "titleEn": "Why Secret Nine-Month Builds Fail",
+      "titleMm": "လျှို့ဝှက်စွာ ကိုးလကြာတည်ဆောက်မှုများ ကျရှုံးရသည့်အကြောင်းရင်း",
+      "promptEn": "According to paragraph 1, why do ambitious launches built in secret often fail to attract paying customers?",
+      "promptMm": "ပထမစာပိုဒ်အရ လျှို့ဝှက်စွာ ကိုးလကြာတည်ဆောက်ထားသော ထုတ်ကုန်များသည် ဘာကြောင့် ဖောက်သည်မဆွဲဆောင်နိုင်ဖြစ်တတ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because they have too few features at launch.",
+          "textMm": "ဖြန့်ချိချိန်တွင် အင်္ဂါရပ်နည်းလွန်းသောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Because one untested core assumption turns out to be wrong.",
+          "textMm": "စမ်းသပ်မထားသော အဓိကကြိုတင်ယူဆချက်တစ်ခု မှားယွင်းနေတတ်သောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Because bootstrapped teams never run user interviews.",
+          "textMm": "ကိုယ်ပိုင်အရင်းအနှီးအဖွဲ့များက အင်တာဗျူးမလုပ်သောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Because users prefer paying high prices for unfinished tools.",
+          "textMm": "အသုံးပြုသူများက မပြီးပြည့်စုံသေးသောကိရိယာများကို ဈေးကြီးပေးဝယ်လိုသောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Building in secret delays discovering whether your core assumption matches real user demand.",
+      "feedbackMm": "မှန်ပါတယ်။ လျှို့ဝှက်တည်ဆောက်နေတဲ့အခါ အဓိကကြိုတင်ယူဆချက် မှန်မမှန် စောစောမသိနိုင်ဘဲ အချိန်ကုန်သွားတတ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u9-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Shipping Small vs. Quality",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — အသေးစားစတင်ခြင်းနှင့် အရည်အသွေး",
+      "promptEn": "Read the excerpt and decide whether the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "excerptEn": "Shipping small is not about lowering standards; it is about lowering the cost of being wrong.",
+      "statementEn": "The author argues that shipping a small prototype means lowering your product quality standards.",
+      "statementMm": "အသေးစားနမူနာဖြင့် စတင်ဖြန့်ချိခြင်းဆိုသည်မှာ ထုတ်ကုန်အရည်အသွေးစံနှုန်းကို လျှော့ချလိုက်ခြင်းဖြစ်ကြောင်း စာရေးသူက ဆိုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The author explicitly states it is not about lowering standards—it is about lowering the cost of being wrong.",
+      "feedbackMm": "မှားပါတယ်။ အရည်အသွေးစံနှုန်းလျှော့တာမဟုတ်ဘဲ မှားယွင်းခဲ့ရင် ဆုံးရှုံးမှုစရိတ်နည်းအောင် လုပ်တာလို့ အတိအလင်း ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b2-u9-l4-s5",
+      "type": "mcq",
+      "titleEn": "Metrics That Matter",
+      "titleMm": "အရေးကြီးသော တိုင်းတာချက်များ",
+      "promptEn": "In paragraph 3, what metric do experienced product teams prioritize over 'vanity download numbers'?",
+      "promptMm": "တတိယစာပိုဒ်အရ အတွေ့အကြုံရှိသော ထုတ်ကုန်အဖွဲ့များသည် အပေါ်ယံဒေါင်းလုဒ်အရေအတွက်ထက် ဘာကို ပိုမိုတိုင်းတာဦးစားပေးကြသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Retention (whether users keep coming back)",
+          "textMm": "Retention (အသုံးပြုသူများ ဆက်လက်ပြန်လည်အသုံးပြုမှုနှုန်း)"
+        },
+        {
+          "id": "b",
+          "textEn": "The total number of unused menu tabs",
+          "textMm": "အသုံးမပြုသော မီနူးတက်ဘ် အရေအတွက်"
+        },
+        {
+          "id": "c",
+          "textEn": "How many months the team worked in secret",
+          "textMm": "လျှို့ဝှက်တည်ဆောက်ခဲ့သည့် လအရေအတွက်"
+        },
+        {
+          "id": "d",
+          "textEn": "The size of the launch party budget",
+          "textMm": "မိတ်ဆက်ပွဲ ဘတ်ဂျက်ပမာဏ"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Retention proves that users genuinely rely on the product after the novelty fades.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ Retention က အသုံးပြုသူတွေ တကယ်စွဲမြဲစွာ ပြန်သုံးမသုံး သက်သေပြပေးတဲ့ အဓိကတိုင်းတာချက်ပါ။"
+    },
+    {
+      "id": "b2-u9-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Product Verb in Context",
+      "titleMm": "စာသားအတွင်းမှ ထုတ်ကုန်ကြိယာ ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing verb from paragraph 2 meaning 'to prove with real-world evidence that an idea works'.",
+      "promptMm": "ဒုတိယစာပိုဒ်ထဲမှ 'လက်တွေ့အချက်အလက်ဖြင့် စမ်းသပ်အတည်ပြုသည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "They ship a minimum viable prototype in weeks to ",
+        " whether a specific niche genuinely cares."
+      ],
+      "correctAnswers": [
+        "validate"
+      ],
+      "hintMm": "v- ဖြင့်စသော ကြိယာ (validate) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Validate an assumption / idea' is essential B2/C1 product English.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'validate' ဆိုတာ စိတ်ကူးတစ်ခုကို လက်တွေ့အချက်အလက်နဲ့ စမ်းသပ်အတည်ပြုတာပါ။"
+    },
+    {
+      "id": "b2-u9-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "validate an untested assumption",
+          "mm": "စမ်းသပ်မထားသော ကြိုတင်ယူဆချက်ကို လက်တွေ့အတည်ပြုသည်"
+        },
+        {
+          "en": "minimum viable prototype / friction",
+          "mm": "အခြေခံအလိုအပ်ဆုံး နမူနာပုံစံ / အသုံးပြုသူအခက်အခဲအတားအဆီး"
+        },
+        {
+          "en": "measure retention over vanity downloads",
+          "mm": "အပေါ်ယံဒေါင်းလုဒ်ထက် ပြန်လည်အသုံးပြုမှုနှုန်းကို တိုင်းတာသည်"
+        }
+      ],
+      "closingNoteEn": "Next, write a crisp B2 product update explaining a data-driven pivot and scalable new model.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ဒေတာအခြေပြု ထုတ်ကုန်ပြောင်းလဲမှုနဲ့ တိုးချဲ့နိုင်တဲ့စနစ်အသစ်အကြောင်း B2 အကျဉ်းချုပ်တစ်စောင် ရေးသားကြပါမယ်။"
+    }
+  ]
+}

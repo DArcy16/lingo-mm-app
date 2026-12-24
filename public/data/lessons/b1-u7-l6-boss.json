@@ -1,0 +1,256 @@
+{
+  "lessonId": "b1-u7-l6",
+  "unitId": "b1-u7",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 7 Boss Quiz: Clear Descriptions",
+  "titleMm": "Unit 7 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက်",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u8-l1",
+  "slides": [
+    {
+      "id": "b1-u7-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Non-Defining Rule",
+      "titleMm": "မေးခွန်း ၁ — Non-Defining စည်းမျဉ်း",
+      "promptEn": "Which sentence is grammatically correct?",
+      "promptMm": "ဘယ်ဝါကျက သဒ္ဒါမှန်ကန်သလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "My sister, that lives in Mandalay, runs a bakery."
+        },
+        {
+          "id": "b",
+          "textEn": "My sister, who lives in Mandalay, runs a bakery."
+        },
+        {
+          "id": "c",
+          "textEn": "My sister, which lives in Mandalay, runs a bakery."
+        },
+        {
+          "id": "d",
+          "textEn": "My sister, where lives in Mandalay, runs a bakery."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Use 'who' (never 'that' or 'which') for a person in a non-defining clause between commas.",
+      "feedbackMm": "မှန်ပါတယ်။ ကော်မာကြားမှာ လူတစ်ဦးအကြောင်း အပိုပြောရင် 'who' ကိုသာ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Possession",
+      "titleMm": "မေးခွန်း ၂ — ပိုင်ဆိုင်မှုပြ Relative Pronoun",
+      "promptEn": "Type the correct relative pronoun to show possession.",
+      "promptMm": "ပိုင်ဆိုင်မှုကို ပြတဲ့ မှန်ကန်သော Relative Pronoun ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "We hired a developer ",
+        " portfolio impressed the whole team."
+      ],
+      "correctAnswers": [
+        "whose"
+      ],
+      "hintMm": "developer ရဲ့ portfolio ဖြစ်ကြောင်း ပြချင်တာပါ။",
+      "feedbackEn": "Spot on! 'whose portfolio' means 'the developer's portfolio'.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'whose portfolio' က developer ရဲ့ လက်ရာစုစည်းမှုကို ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: English Clause Order",
+      "titleMm": "မေးခွန်း ၃ — အင်္ဂလိပ်ဝါကျအစီအစဉ်",
+      "promptEn": "Arrange the words into a natural defining relative clause sentence.",
+      "promptMm": "သဘာဝကျတဲ့ Defining Relative Clause ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော် နားကြပ်ဝယ်ခဲ့တဲ့ ဆိုင်က အာမခံ တစ်နှစ်ပေးပါတယ်။",
+      "scrambledWords": [
+        "offers",
+        "where",
+        "The",
+        "a",
+        "my",
+        "bought",
+        "one-year",
+        "shop",
+        "I",
+        "headphones",
+        "warranty."
+      ],
+      "correctOrder": [
+        "The",
+        "shop",
+        "where",
+        "I",
+        "bought",
+        "my",
+        "headphones",
+        "offers",
+        "a",
+        "one-year",
+        "warranty."
+      ],
+      "feedbackEn": "Nicely done! Noun ('The shop') + 'where' clause + main verb ('offers').",
+      "feedbackMm": "ကောင်းပါတယ်။ နာမ် ('The shop') + 'where' clause + အဓိကကြိယာ ('offers') အစီအစဉ် မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Double Pronoun Trap",
+      "titleMm": "မေးခွန်း ၄ — နာမ်စားနှစ်ထပ် အမှားစစ်ဆေးခြင်း",
+      "promptEn": "Is this sentence grammatically correct in standard English?",
+      "promptMm": "အောက်ပါဝါကျက စံအင်္ဂလိပ်သဒ္ဒါအရ မှန်ကန်ပါသလား။",
+      "statementEn": "'The laptop that I ordered it yesterday has already arrived.'",
+      "statementMm": "'The laptop that I ordered it yesterday has already arrived.'",
+      "correctAnswer": false,
+      "feedbackEn": "False! Remove 'it'—the correct sentence is 'The laptop that I ordered yesterday has already arrived.'",
+      "feedbackMm": "မှားပါတယ်။ 'it' ကို ဖြုတ်ရပါမယ် — အမှန်က 'The laptop that I ordered yesterday has already arrived.' ပါ။"
+    },
+    {
+      "id": "b1-u7-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Vocabulary & Meaning",
+      "titleMm": "မေးခွန်း ၅ — ဝေါဟာရနှင့် အဓိပ္ပာယ် တွဲခြင်း",
+      "promptEn": "Match each B1 describing word to its meaning.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "reliable",
+          "rightText": "စိတ်ချရသော / ယုံကြည်အားထားရသော"
+        },
+        {
+          "id": "m2",
+          "leftText": "durable",
+          "rightText": "ကြာရှည်ခံသော / ခိုင်ခံ့သော"
+        },
+        {
+          "id": "m3",
+          "leftText": "customize",
+          "rightText": "စိတ်ကြိုက်ပြင်ဆင်သည်"
+        },
+        {
+          "id": "m4",
+          "leftText": "sustainable",
+          "rightText": "ရေရှည်တည်တံ့သော"
+        }
+      ],
+      "feedbackEn": "All four vocabulary terms matched accurately!",
+      "feedbackMm": "ဝေါဟာရ လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Audio Detail Check",
+      "titleMm": "မေးခွန်း ၆ — အသံနားထောင်မှု စစ်ဆေးချက်",
+      "promptEn": "Listen to the description and pick the true statement.",
+      "promptMm": "ဖော်ပြချက်ကို နားထောင်ပြီး မှန်ကန်သော အချက်ကို ရွေးပါ။",
+      "audioText": "Our backup generator, which runs automatically during power cuts, keeps every desk powered.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Staff have to start the generator manually."
+        },
+        {
+          "id": "b",
+          "textEn": "The generator turns on automatically when the power goes out."
+        },
+        {
+          "id": "c",
+          "textEn": "The generator only powers the reception desk."
+        },
+        {
+          "id": "d",
+          "textEn": "The office does not have a backup generator."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! ', which runs automatically during power cuts,' explains how the generator works.",
+      "feedbackMm": "မှန်ပါတယ်။ မီးပျက်တဲ့အခါ အလိုအလျောက် လည်ပတ်ပြီး စားပွဲတိုင်းကို မီးပေးတယ်လို့ ပြောထားပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Non-Defining Thing",
+      "titleMm": "မေးခွန်း ၇ — ကော်မာပါ Non-Defining Clause",
+      "promptEn": "Type the only valid relative pronoun for this non-defining clause.",
+      "promptMm": "ကော်မာပါတဲ့ ဒီ Non-Defining Clause အတွက် မှန်ကန်သော တစ်ခုတည်းသော Relative Pronoun ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Bagan, ",
+        " attracts thousands of visitors every winter, is famous for its ancient temples."
+      ],
+      "correctAnswers": [
+        "which"
+      ],
+      "hintMm": "ကော်မာကြားမှာ နေရာတစ်ခုကို Subject အနေနဲ့ အပိုရှင်းပြရင် 'which' ကို သုံးပါ။",
+      "feedbackEn": "Correct! 'which' acts as the subject of 'attracts' inside the non-defining clause.",
+      "feedbackMm": "မှန်ပါတယ်။ 'attracts' ရဲ့ Subject နေရာမှာ 'which' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Place vs. Thing ('where' vs. 'which')",
+      "titleMm": "မေးခွန်း ၈ — 'where' နှင့် 'which' ခွဲခြားခြင်း",
+      "promptEn": "Choose the right word: 'That's the restaurant ___ serves the best Shan noodles in town.'",
+      "promptMm": "မှန်ကန်သော စကားလုံးရွေးပါ — 'That's the restaurant ___ serves the best Shan noodles in town.'",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "where"
+        },
+        {
+          "id": "b",
+          "textEn": "which"
+        },
+        {
+          "id": "c",
+          "textEn": "who"
+        },
+        {
+          "id": "d",
+          "textEn": "whose"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Sharp catch! Because 'serves' needs a subject ('the restaurant serves'), use 'which' (or 'that'), NOT 'where'.",
+      "feedbackMm": "အရမ်းတော်ပါတယ်။ 'serves' ဆိုတဲ့ ကြိယာအတွက် Subject လိုအပ်တာမို့ 'where' မဟုတ်ဘဲ 'which' (သို့မဟုတ် 'that') ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Final Challenge",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးစိန်ခေါ်မှု",
+      "promptEn": "Assemble this polished B1 sentence using 'whose'.",
+      "promptMm": "'whose' ကို အသုံးပြုပြီး သပ်ရပ်တဲ့ B1 အဆင့် ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "မနေ့က ကျွန်တော်တို့ သွားလည်ခဲ့တဲ့ စတူဒီယိုပိုင်ရှင် ဒီဇိုင်နာက ကြာရှည်ခံတဲ့ အိတ်တွေ ထုတ်လုပ်ပါတယ်။",
+      "scrambledWords": [
+        "durable",
+        "we",
+        "The",
+        "studio",
+        "visited",
+        "whose",
+        "makes",
+        "designer",
+        "yesterday",
+        "bags."
+      ],
+      "correctOrder": [
+        "The",
+        "designer",
+        "whose",
+        "studio",
+        "we",
+        "visited",
+        "yesterday",
+        "makes",
+        "durable",
+        "bags."
+      ],
+      "feedbackEn": "Excellent! 'whose studio we visited yesterday' cleanly modifies 'The designer' before the main verb 'makes'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'whose studio we visited yesterday' က 'The designer' ကို တိကျစွာ ဖော်ပြပြီးမှ အဓိကကြိယာ 'makes' နဲ့ ဆက်ရေးထားပါတယ်။"
+    }
+  ]
+}

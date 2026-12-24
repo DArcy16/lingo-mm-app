@@ -1,0 +1,221 @@
+{
+  "lessonId": "c2-u6-l1",
+  "unitId": "c2-u6",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Literary Stylistics, Irony & Aesthetic Criticism: Foundation & Core Vocab",
+  "titleMm": "စာပေဟန်ပန်ဗေဒ၊ သရော်မှုအနုပညာနှင့် အလှဗေဒဝေဖန်ရေး — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u6-l2",
+  "slides": [
+    {
+      "id": "c2-u6-l1-s1",
+      "type": "intro",
+      "titleEn": "Interpreting Voice, Irony & Aesthetic Craft",
+      "titleMm": "စာပေလေသံ၊ သရော်မှုနှင့် အလှဗေဒအနုပညာကို ခံစားဝေဖန်ခြင်း",
+      "scenarioEn": "At C2 proficiency, reading literature, cinema, or essays means recognizing how syntax itself creates mood. Whether decoding deadpan irony, tracing an extended motif, or critiquing a film's tonal discipline, precision vocabulary elevates taste into rigorous criticism.",
+      "scenarioMm": "C2 အဆင့်တွင် စာပေ၊ ရုပ်ရှင်နှင့် ဆောင်းပါးများကို ဖတ်ရှုဝေဖန်ခြင်းဆိုသည်မှာ ဝါကျတည်ဆောက်ပုံက မည်သို့ခံစားမှုရသကို ဖန်တီးပေးသည်ကို သိမြင်ခြင်းဖြစ်သည်။ တည်ငြိမ်သော သရော်မှု (deadpan irony) နှင့် အထပ်ထပ်ပါဝင်သော နိမိတ်ပုံ (motif) တို့ကို တိကျစွာ ခွဲခြမ်းစိတ်ဖြာနိုင်ရမည်။",
+      "goalEn": "Master 6 literary stylistics terms plus 'Never has + Aux + S', 'What + S + V + is…' pseudo-cleft focus, and 'More than merely…' elevation.",
+      "goalMm": "စာပေဟန်ပန်ဝေါဟာရ ၆ လုံးနှင့်အတူ 'Never has + Aux + S'၊ pseudo-cleft focus နှင့် 'More than merely…' ဝါကျတည်ဆောက်ပုံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်မည်။",
+      "previewWords": [
+        "irony",
+        "juxtaposition",
+        "motif",
+        "evocative",
+        "austere",
+        "pastoral"
+      ]
+    },
+    {
+      "id": "c2-u6-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Stylistics & Aesthetic Vocabulary",
+      "titleMm": "အဓိက စာပေဟန်ပန်နှင့် အလှဗေဒ ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "irony",
+          "ipa": "/ˈaɪrəni/",
+          "mm": "ဆိုလိုရင်းနှင့် ပြောစကား ဆန့်ကျင်ဘက်ဖြစ်နေသော သရော်မှု / ကံကြမ္မာ၏ လှည့်ကွက်",
+          "exampleEn": "The novel's quiet irony lies in celebrating progress while every character grows more isolated.",
+          "exampleMm": "ဝတ္ထု၏ သိမ်မွေ့သော သရော်မှုမှာ တိုးတက်မှုကို ချီးကျူးနေသော်လည်း ဇာတ်ကောင်တိုင်း ပိုမိုအထီးကျန်လာကြခြင်း ဖြစ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "juxtaposition",
+          "ipa": "/ˌdʒʌkstəpəˈzɪʃn/",
+          "mm": "နှိုင်းယှဉ်အားပေါ်လွင်စေရန် မတူညီသောအရာနှစ်ခုကို ယှဉ်တွဲဖော်ပြခြင်း",
+          "exampleEn": "The filmmaker's juxtaposition of neon billboards against crumbling wooden monasteries creates immediate visual tension.",
+          "exampleMm": "ရုပ်ရှင်ဒါရိုက်တာက နီယွန်ကြော်ငြာဘုတ်များနှင့် ပြိုကျပျက်စီးနေသော သစ်သားဘုန်းကြီးကျောင်းများကို ယှဉ်တွဲပြသခြင်းက အမြင်ဆိုင်ရာ တင်းမာမှုကို ချက်ချင်းဖြစ်ပေါ်စေသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "motif",
+          "ipa": "/məʊˈtiːf/",
+          "mm": "ဇာတ်လမ်း သို့မဟုတ် အနုပညာလက်ရာတစ်လျှောက် အထပ်ထပ်ပါဝင်သော အဓိကနိမိတ်ပုံ / အကြောင်းအရာ",
+          "exampleEn": "Throughout the anthology, monsoon rain serves as a recurring motif of memory and renewal.",
+          "exampleMm": "စာအုပ်တစ်အုပ်လုံးတွင် မုတ်သုံမိုးရေသည် အမှတ်တရနှင့် ပြန်လည်ရှင်သန်ခြင်း၏ အထပ်ထပ်ပါဝင်သော နိမိတ်ပုံအဖြစ် ဆောင်ရွက်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "evocative",
+          "ipa": "/ɪˈvɒkətɪv/",
+          "mm": "ခံစားချက်နှင့် အမှတ်တရပုံရိပ်များကို လှုပ်နှိုးနိုးကြားစေသော",
+          "exampleEn": "Her evocative prose captures the scent of damp earth and jasmine before a delta storm.",
+          "exampleMm": "သူမ၏ ခံစားမှုနိုးကြားစေသော စာသားများက မြစ်ဝကျွန်းပေါ်မုန်တိုင်းမတိုင်မီ စိုစွတ်သောမြေနံ့နှင့် စံပယ်ပန်းရနံ့ကို ပုံဖော်ပေးနိုင်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "austere",
+          "ipa": "/ɔːˈstɪə(r)/",
+          "mm": "အပိုအဆာမပါဘဲ ရိုးရှင်းတည်ကြည်လေးနက်သော (စာပေဟန် သို့မဟုတ် ဗိသုကာ)",
+          "exampleEn": "Stripped of sentimentality, the director's austere cinematography lingers long after the credits roll.",
+          "exampleMm": "အလွန်အကျွံ စိတ်ခံစားမှုဖော်ပြခြင်းများကို ဖယ်ရှားထားသော ဒါရိုက်တာ၏ ရိုးရှင်းတည်ကြည်သော ရိုက်ချက်များက ရုပ်ရှင်ပြီးဆုံးသွားသည့်တိုင် ရင်ထဲတွင် ကျန်ရစ်နေစေသည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "pastoral",
+          "ipa": "/ˈpɑːstərəl/",
+          "mm": "ကျေးလက်သဘာဝအလှနှင့် အေးချမ်းမှုကို ပုံဖော်သော (စာပေ/အနုပညာ)",
+          "exampleEn": "The opening chapter evokes a pastoral calm that the sudden industrial encroachment quietly fractures.",
+          "exampleMm": "အဖွင့်အခန်းက အေးချမ်းသော ကျေးလက်အလှကို ပုံဖော်ထားပြီး ရုတ်တရက် စက်မှုဇုန်ဝင်ရောက်လာမှုက ထိုအေးချမ်းမှုကို တိတ်တဆိတ် ဖြိုခွဲလိုက်သည်။",
+          "partOfSpeech": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "c2-u6-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C2 Critical Syntax: Emphatic Inversion, Pseudo-Clefts & Elevation",
+      "titleMm": "C2 ဝေဖန်ရေးသဒ္ဒါ — Emphatic Inversion၊ Pseudo-Cleft နှင့် Elevation",
+      "ruleTitleEn": "Directing the Reader's Aesthetic Attention",
+      "ruleTitleMm": "စာဖတ်သူ၏ အလှဗေဒအာရုံကို တိကျစွာ လမ်းညွှန်ခြင်း",
+      "explanationEn": "Great criticism achieves rhythm and precision using three devices: (1) 'Never/Seldom has + S + V3' adds sweeping critical praise or surprise; (2) 'What [verb phrase] is [focus]' (pseudo-cleft) isolates the single element that gives a work its power; (3) 'More than merely [X], it [Y]' elevates surface description into thematic insight.",
+      "explanationMm": "အဆင့်မြင့် အနုပညာဝေဖန်ရေးတွင် စည်းချက်နှင့် တိကျမှုကို ပုံစံ ၃ မျိုးဖြင့် ဖန်တီးသည် — (၁) 'Never/Seldom has + S + V3' ဖြင့် ထူးခြားသော အောင်မြင်မှု သို့မဟုတ် အံ့ဩဖွယ်စွမ်းပကားကို ဖော်ပြခြင်း၊ (၂) 'What + S + V + is…' (pseudo-cleft) ဖြင့် လက်ရာ၏ အဓိကဆွဲဆောင်အားကို တိကျစွာ မီးမောင်းထိုးပြခြင်း၊ (၃) 'More than merely [X], it [Y]' ဖြင့် အပေါ်ယံဖော်ပြချက်မှ နက်ရှိုင်းသော အတွေးအခေါ်အဆင့်သို့ မြှင့်တင်ခြင်းတို့ဖြစ်သည်။",
+      "formula": "1) Seldom/Never has + [S] + [V3]\n2) What [gives the work its power] is + [focused element]\n3) More than merely + [V-ing/N], [it achieves Y]",
+      "examples": [
+        {
+          "en": "Seldom has contemporary cinema rendered rural melancholy with such austere discipline.",
+          "mm": "ခေတ်သစ်ရုပ်ရှင်လောကတွင် ကျေးလက်လွမ်းဆွတ်မှုကို ဤမျှရိုးရှင်းတည်ကြည်စွာ ပုံဖော်နိုင်ခဲ့သည်မှာ ရှားပါးလှသည်။"
+        },
+        {
+          "en": "What distinguishes the poem is not ornate diction, but its quiet juxtaposition of memory and iron.",
+          "mm": "ဤကဗျာကို ထူးခြားစေသည်မှာ ခမ်းနားသောစကားလုံးများမဟုတ်ဘဲ အမှတ်တရနှင့် သံထည်တို့ကို တိတ်တဆိတ် ယှဉ်တွဲထားခြင်းဖြစ်သည်။"
+        },
+        {
+          "en": "More than merely offering a pastoral escape, the novel interrogates the cost of forgetting.",
+          "mm": "ကျေးလက်အေးချမ်းမှုကို ပေးစွမ်းရုံထက် ကျော်လွန်၍ ဤဝတ္ထုသည် မေ့ပျောက်ခြင်း၏ တန်ဖိုးကို မေးခွန်းထုတ်ထားသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u6-l1-s4",
+      "type": "mcq",
+      "titleEn": "Aesthetic Focus Check",
+      "titleMm": "အလှဗေဒ အာရုံစိုက်မှု စစ်ဆေးခြင်း",
+      "promptEn": "Which sentence uses a pseudo-cleft ('What… is…') accurately to isolate a film's defining stylistic strength?",
+      "promptMm": "ရုပ်ရှင်တစ်ခု၏ အဓိကဟန်ပန်အားသာချက်ကို မီးမောင်းထိုးပြရန် pseudo-cleft ('What… is…') ကို အမှန်ကန်ဆုံးသုံးထားသည့် ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "What sustains the film's quiet tension is its austere juxtaposition of silence and distant traffic.",
+          "textMm": "ရုပ်ရှင်၏ တိတ်ဆိတ်သောတင်းမာမှုကို ထိန်းထားပေးသည်မှာ တိတ်ဆိတ်မှုနှင့် အဝေးမှကားသံတို့ကို ရိုးရှင်းစွာယှဉ်တွဲထားခြင်းဖြစ်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "What sustains the film's tension, it is very exciting and loud.",
+          "textMm": "ရုပ်ရှင်၏တင်းမာမှုကို ထိန်းထားတာက အလွန်စိတ်လှုပ်ရှားစရာကောင်းပြီး ဆူညံသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The film is good what makes it famous everywhere.",
+          "textMm": "ရုပ်ရှင်က ကောင်းပြီး နေရာတိုင်းတွင် နာမည်ကြီးစေသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "What is austere juxtaposition makes cinema quickly.",
+          "textMm": "ရိုးရှင်းသောယှဉ်တွဲမှုက ရုပ်ရှင်ကို မြန်ဆန်စေသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—the pseudo-cleft spotlights the exact formal choice ('austere juxtaposition') that drives the mood.",
+      "feedbackMm": "မှန်ကန်ပါသည် — pseudo-cleft ဝါကျက ရသကို ဖန်တီးပေးသော အနုပညာရွေးချယ်မှုကို တိကျစွာ မီးမောင်းထိုးပြသည်။",
+      "srsSeed": {
+        "en": "What sustains X is Y",
+        "mm": "X ကို ထိန်းထားပေး/ထူးခြားစေသည်မှာ Y ဖြစ်သည် (pseudo-cleft)",
+        "exampleEn": "What sustains the film's quiet tension is its austere juxtaposition of silence and distant traffic."
+      }
+    },
+    {
+      "id": "c2-u6-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Stylistic Lexical Precision",
+      "titleMm": "စာပေဟန်ပန် ဝေါဟာရ ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact C2 terms that complete this literary review.",
+      "promptMm": "စာပေဝေဖန်ချက် ပြည့်စုံစေရန် C2 ဝေါဟာရအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Through ",
+        " imagery and the recurring ",
+        " of a rusted ferry, the story exposes the quiet ",
+        " of modernization."
+      ],
+      "correctAnswers": [
+        "evocative",
+        "motif",
+        "irony"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ခံစားမှုနိုးကြားစေသော / အထပ်ထပ်ပါဝင်သော နိမိတ်ပုံ / သရော်မှု",
+      "feedbackEn": "Exact—'evocative', 'motif', and 'irony' capture both imagery and thematic tension.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤဝေါဟာရ ၃ ခုက ပုံရိပ်ဖော်ဆောင်မှုနှင့် အကြောင်းအရာတင်းမာမှုကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u6-l1-s6",
+      "type": "word_order",
+      "titleEn": "Emphatic Critical Inversion",
+      "titleMm": "Emphatic Inversion ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the segments to build a sweeping C2 critical sentence.",
+      "promptMm": "C2 အဆင့် အနုပညာဝေဖန်ရေးဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ကျေးလက်လွမ်းဆွတ်မှုကို ဤမျှရိုးရှင်းတည်ကြည်စွာ ပုံဖော်နိုင်ခဲ့သည့် ရုပ်ရှင်မှာ ရှားပါးလှသည်။",
+      "scrambledWords": [
+        "with such austere grace.",
+        "a director",
+        "Seldom has",
+        "captured pastoral grief"
+      ],
+      "correctOrder": [
+        "Seldom has",
+        "a director",
+        "captured pastoral grief",
+        "with such austere grace."
+      ],
+      "feedbackEn": "Clean literary inversion—'Seldom has a director captured...' commands immediate reader attention.",
+      "feedbackMm": "စာဖတ်သူ၏အာရုံကို ချက်ချင်းဖမ်းစားနိုင်သော လေးနက်သည့် inversion ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u6-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "irony / juxtaposition / motif",
+          "mm": "သရော်မှု / ယှဉ်တွဲဖော်ပြခြင်း / အထပ်ထပ်ပါဝင်သော နိမိတ်ပုံ"
+        },
+        {
+          "en": "evocative / austere / pastoral",
+          "mm": "ခံစားမှုနိုးကြားစေသော / ရိုးရှင်းတည်ကြည်သော / ကျေးလက်သဘာဝဆိုင်ရာ"
+        },
+        {
+          "en": "Seldom has + S + V3",
+          "mm": "...သည်မှာ ရှားပါးလှသည် (emphatic inversion)"
+        },
+        {
+          "en": "What distinguishes X is Y",
+          "mm": "X ကို ထူးခြားစေသည်မှာ Y ဖြစ်သည် (pseudo-cleft)"
+        }
+      ],
+      "closingNoteEn": "Next, you will listen to a three-speaker literary and film criticism roundtable at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် စာပေနှင့် ရုပ်ရှင်ဝေဖန်ရေး ပညာရှင် ၃ ဦး ဆွေးနွေးပွဲကို 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "lessonId": "b2-u3-l4",
+  "unitId": "b2-u3",
+  "level": "B2",
+  "skill": "reading",
+  "titleEn": "Why the Best Negotiators Focus on Interests, Not Positions",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — အတော်ဆုံးညှိနှိုင်းသူများသည် ရပ်တည်ချက်ထက် အကျိုးစီးပွားကို ဘာကြောင့် အာရုံစိုက်ကြသနည်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u3-l5",
+  "slides": [
+    {
+      "id": "b2-u3-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Business Strategy Essay",
+      "titleMm": "စီးပွားရေးဗျူဟာ ဆောင်းပါး ဖတ်ရှုခြင်း",
+      "scenarioEn": "Two parties arguing over a single number often end up at an impasse. Read this B2 briefing from the Yangon Executive Review to see how uncovering underlying interests unlocks creative trade-offs.",
+      "scenarioMm": "ကိန်းဂဏန်းတစ်ခုတည်းပေါ်မှာ အငြင်းပွားနေတဲ့ နှစ်ဖက်အဖွဲ့အစည်းတွေဟာ မကြာခဏ အကျပ်အတည်းနဲ့ ကြုံရတတ်ပါတယ်။ အခြေခံအကျိုးစီးပွားကို ရှာဖွေခြင်းက ဘယ်လိုလမ်းဖွင့်ပေးနိုင်လဲ ဒီ B2 ဆောင်းပါးမှာ လေ့လာပါ။",
+      "goalEn": "Distinguish 'positions' from 'interests', infer writer intent, and master 6 business-negotiation terms.",
+      "goalMm": "'ရပ်တည်ချက်' နှင့် 'အကျိုးစီးပွား' ခြားနားချက်ကို နားလည်ပြီး စီးပွားရေးညှိနှိုင်းမှု ဝေါဟာရ (၆) လုံးကို ကျွမ်းကျင်စေရန်။"
+    },
+    {
+      "id": "b2-u3-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Why the Best Negotiators Focus on Interests, Not Positions",
+      "titleMm": "အတော်ဆုံးညှိနှိုင်းသူများသည် ရပ်တည်ချက်ထက် အကျိုးစီးပွားကို ဘာကြောင့် အာရုံစိုက်ကြသနည်း",
+      "format": "article",
+      "senderOrAuthor": "Yangon Executive Review",
+      "paragraphs": [
+        "In inexperienced negotiations, both sides open with a fixed position—for example, a buyer demanding a twenty-percent price cut and a seller refusing to budge. When talks stay locked on a single number, every concession feels like a personal defeat, and the conversation quickly slides toward an impasse.",
+        "Seasoned negotiators shift the conversation from stated positions to underlying interests. A position is what someone demands on the surface; an interest is why they need it. A supplier asking for higher prices may actually be worried about unpredictable monthly orders, while a client pushing for a discount may simply need steadier cash flow across quarters.",
+        "Once those interests are visible, smart trade-offs become possible. Instead of haggling endlessly over one figure, a buyer can offer an eighteen-month commitment or faster invoicing as a counteroffer in exchange for price stability. Both sides protect what matters most without sacrificing long-term rapport.",
+        "Had more teams asked 'What problem are you trying to solve?' before defending their opening offer, far fewer partnerships would collapse over avoidable misunderstandings. Preparation is not about memorizing tougher lines; it is about mapping out options that leave both parties stronger."
+      ],
+      "glossary": [
+        {
+          "word": "position",
+          "mm": "အပေါ်ယံ တောင်းဆိုထားသော တရားသေ ရပ်တည်ချက်"
+        },
+        {
+          "word": "impasse",
+          "mm": "ရှေ့မတိုးနိုင်တော့သော အကျပ်အတည်း (deadlock)"
+        },
+        {
+          "word": "underlying",
+          "mm": "အပေါ်ယံအောက်တွင် ရှိနေသော အခြေခံကျသည့်"
+        },
+        {
+          "word": "trade-off",
+          "mm": "တစ်ခုရရန် အခြားတစ်ခုကို မျှတစွာ လဲလှယ်အပေးအယူလုပ်ခြင်း"
+        },
+        {
+          "word": "counteroffer",
+          "mm": "တစ်ဖက်ကမ်းလှမ်းချက်ကို တုံ့ပြန်သည့် တန်ပြန်ကမ်းလှမ်းချက်"
+        },
+        {
+          "word": "rapport",
+          "mm": "နှစ်ဦးနှစ်ဖက် ယုံကြည်ရင်းနှီးသော ဆက်ဆံရေး"
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l4-s3",
+      "type": "mcq",
+      "titleEn": "Positions vs. Interests",
+      "titleMm": "ရပ်တည်ချက်နှင့် အကျိုးစီးပွား ခွဲခြားစစ်ဆေးခြင်း",
+      "promptEn": "According to paragraph 2, what is the key difference between a 'position' and an 'interest'?",
+      "promptMm": "ဒုတိယစာပိုဒ်အရ 'position' နှင့် 'interest' ၏ အဓိကကွာခြားချက်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A position is legal and binding, whereas an interest is informal.",
+          "textMm": "Position သည် ဥပဒေအရ စည်းနှောင်မှုရှိပြီး interest သည် အလွတ်သဘောဖြစ်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "A position is what someone demands on the surface; an interest is why they need it.",
+          "textMm": "Position သည် အပေါ်ယံတောင်းဆိုချက်ဖြစ်ပြီး interest သည် ဘာကြောင့်လိုအပ်သနည်းဟူသော အခြေခံအကြောင်းရင်းဖြစ်သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "A position applies only to buyers, while an interest applies only to sellers.",
+          "textMm": "Position သည် ဝယ်သူအတွက်သာဖြစ်ပြီး interest သည် ရောင်းသူအတွက်သာဖြစ်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "An interest always means lowering the price immediately.",
+          "textMm": "Interest ဆိုသည်မှာ ဈေးနှုန်းချက်ချင်းလျှော့ချခြင်းကို အမြဲဆိုလိုသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Uncovering the 'why' behind a demand opens the door to creative solutions.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ တောင်းဆိုချက်နောက်ကွယ်က 'ဘာကြောင့်လဲ' ဆိုတဲ့ အခြေခံလိုအပ်ချက်ကို သိမှသာ ဖန်တီးမှုရှိတဲ့ အဖြေတွေ ထွက်လာနိုင်တာပါ။"
+    },
+    {
+      "id": "b2-u3-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Preparation Strategy",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — ကြိုတင်ပြင်ဆင်မှု ဗျူဟာ",
+      "promptEn": "Read the excerpt and decide whether the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "excerptEn": "Preparation is not about memorizing tougher lines; it is about mapping out options that leave both parties stronger.",
+      "statementEn": "The author argues that good negotiation preparation mainly means memorizing tougher lines to intimidate the other side.",
+      "statementMm": "ကောင်းမွန်သော ညှိနှိုင်းရေးပြင်ဆင်မှုဆိုသည်မှာ တစ်ဖက်လူကို ဖိအားပေးရန် ပြင်းထန်သောစကားလုံးများ အလွတ်ကျက်ခြင်းဖြစ်ကြောင်း စာရေးသူက ဆိုထားသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The author explicitly rejects memorizing tougher lines and emphasizes mapping out mutually beneficial options.",
+      "feedbackMm": "မှားပါတယ်။ ပြင်းထန်တဲ့စကားတွေ အလွတ်ကျက်တာမဟုတ်ဘဲ နှစ်ဖက်စလုံးအကျိုးရှိမယ့် ရွေးချယ်စရာတွေကို ကြိုတင်စဉ်းစားထားဖို့ စာရေးသူက အလေးပေးထားပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l4-s5",
+      "type": "mcq",
+      "titleEn": "Grammar & Meaning in Context",
+      "titleMm": "စာသားအတွင်းမှ သဒ္ဒါနှင့် အဓိပ္ပာယ်",
+      "promptEn": "In paragraph 4, what does 'Had more teams asked…' mean?",
+      "promptMm": "စတုတ္ထစာပိုဒ်ရှိ 'Had more teams asked…' ၏ အဓိပ္ပာယ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "If more teams had asked… (formal inverted third conditional)",
+          "textMm": "အဖွဲ့တွေပိုပြီး မေးခဲ့ကြမယ်ဆိုရင်… (တရားဝင် Inverted Third Conditional)"
+        },
+        {
+          "id": "b",
+          "textEn": "Did more teams ask…? (a direct yes/no question)",
+          "textMm": "အဖွဲ့တွေပိုပြီး မေးခဲ့ကြသလား…? (တိုက်ရိုက်မေးခွန်း)"
+        },
+        {
+          "id": "c",
+          "textEn": "Because more teams asked… (a confirmed past cause)",
+          "textMm": "အဖွဲ့တွေပိုပြီး မေးခဲ့ကြသောကြောင့်…"
+        },
+        {
+          "id": "d",
+          "textEn": "When more teams ask… (a future time clause)",
+          "textMm": "အဖွဲ့တွေပိုပြီး မေးကြသောအခါ…"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great eye! 'Had + subject + V3' is a formal inverted conditional equivalent to 'If + subject + had + V3'.",
+      "feedbackMm": "အကဲခတ်ကောင်းပါတယ်! 'Had more teams asked…' ဆိုတာ 'If more teams had asked…' နဲ့ အဓိပ္ပာယ်တူတဲ့ တရားဝင် B2/C1 ပုံစံပါ။"
+    },
+    {
+      "id": "b2-u3-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Complete the Key Concept",
+      "titleMm": "အဓိကအယူအဆကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing noun from paragraph 3 meaning 'a trusting, harmonious working relationship'.",
+      "promptMm": "တတိယစာပိုဒ်ထဲမှ 'နှစ်ဦးနှစ်ဖက် ယုံကြည်ရင်းနှီးသော ဆက်ဆံရေး' ဟု အဓိပ္ပာယ်ရသော နာမ်ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Both sides protect what matters most without sacrificing long-term ",
+        "."
+      ],
+      "correctAnswers": [
+        "rapport"
+      ],
+      "hintMm": "r- ဖြင့်စပြီး နောက်ဆုံး -t အသံမထွက်သော စကားလုံး (rapport) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Rapport' (pronounced /ræˈpɔːr/, silent 't') is essential vocabulary for leadership and negotiation.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'rapport' (ရ-ပေါ — နောက်ဆုံး t အသံမထွက်ပါ) ဟာ စီးပွားရေးဆက်ဆံရေးအတွက် အလွန်အသုံးဝင်တဲ့ စကားလုံးပါ။"
+    },
+    {
+      "id": "b2-u3-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "positions vs. underlying interests",
+          "mm": "အပေါ်ယံရပ်တည်ချက် နှင့် အခြေခံအကျိုးစီးပွား"
+        },
+        {
+          "en": "impasse / counteroffer / trade-off",
+          "mm": "အကျပ်အတည်း / တန်ပြန်ကမ်းလှမ်းချက် / မျှတသောအပေးအယူ"
+        },
+        {
+          "en": "Had more teams asked… (= If more teams had asked…)",
+          "mm": "အဖွဲ့တွေပိုပြီး မေးခဲ့ကြမယ်ဆိုရင်…"
+        }
+      ],
+      "closingNoteEn": "Next, apply this framework to write a clear, diplomatic counteroffer email.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ဒီနည်းစနစ်ကို အသုံးချပြီး သံတမန်ဆန်တဲ့ တန်ပြန်ကမ်းလှမ်းချက် အီးမေးလ်တစ်စောင် ရေးသားကြပါမယ်။"
+    }
+  ]
+}

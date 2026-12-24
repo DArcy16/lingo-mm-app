@@ -1,0 +1,268 @@
+{
+  "lessonId": "b2-u10-l6",
+  "unitId": "b2-u10",
+  "level": "B2",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 10 Boss Challenge: Law, Ethics & Digital Privacy",
+  "titleMm": "Unit 10 စိန်ခေါ်မှုစာမေးပွဲ - ဥပဒေ၊ ကျင့်ဝတ်နှင့် ဒစ်ဂျစ်တယ်ကိုယ်ရေးလုံခြုံမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b2-u11-l1",
+  "slides": [
+    {
+      "id": "b2-u10-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Legal Precision",
+      "titleMm": "စိန်ခေါ်မှု ၁ - ဥပဒေဆိုင်ရာ တိကျမှု",
+      "promptEn": "Which sentence uses 'Under no circumstances' with correct B2 inversion?",
+      "promptMm": "'Under no circumstances' ရှေ့နောက်ပြောင်းသဒ္ဒါကို မှန်ကန်စွာသုံးထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Under no circumstances customer passwords should be emailed.",
+          "textMm": "Under no circumstances customer passwords should be emailed."
+        },
+        {
+          "id": "b",
+          "textEn": "Under no circumstances should customer passwords be emailed.",
+          "textMm": "Under no circumstances should customer passwords be emailed."
+        },
+        {
+          "id": "c",
+          "textEn": "Under no circumstances should be emailed customer passwords.",
+          "textMm": "Under no circumstances should be emailed customer passwords."
+        },
+        {
+          "id": "d",
+          "textEn": "Under no circumstances customer passwords must not be emailed.",
+          "textMm": "Under no circumstances customer passwords must not be emailed."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Auxiliary 'should' immediately follows 'Under no circumstances', before the subject 'customer passwords'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Under no circumstances' နောက်တွင် ကြိယာအကူ 'should' က ကတ္တားရှေ့သို့ ချက်ချင်းလိုက်ရသည်။"
+    },
+    {
+      "id": "b2-u10-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Prohibition Grammar",
+      "titleMm": "စိန်ခေါ်မှု ၂ - တားမြစ်ချက်သဒ္ဒါ",
+      "promptEn": "Type the correct verb form after 'prohibited from'.",
+      "promptMm": "'prohibited from' နောက်တွင် လိုက်ရမည့် မှန်ကန်သော ကြိယာပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Third-party vendors are strictly prohibited from ",
+        " user profiles without written consent."
+      ],
+      "correctAnswers": [
+        "storing"
+      ],
+      "hintMm": "store + ing",
+      "feedbackEn": "Spot on! 'Prohibited from' always takes a gerund (V-ing): 'prohibited from storing'.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'prohibited from' နောက်တွင် အမြဲတမ်း V-ing (storing) လိုက်ရသည်။"
+    },
+    {
+      "id": "b2-u10-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Policy Statement",
+      "titleMm": "စိန်ခေါ်မှု ၃ - မူဝါဒဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the words to build a formal breach-notification rule.",
+      "promptMm": "တရားဝင် ဒေတာပေါက်ကြားမှု အကြောင်းကြားရေးစည်းကမ်းဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ဒေတာပေါက်ကြားမှုဖြစ်ပွားပါက သက်ရောက်မှုရှိသော အသုံးပြုသူများကို ချက်ချင်းအကြောင်းကြားရမည်။",
+      "scrambledWords": [
+        "notified",
+        "event",
+        "affected",
+        "be",
+        "the",
+        "a",
+        "must",
+        "In",
+        "breach,",
+        "of",
+        "users",
+        "immediately."
+      ],
+      "correctOrder": [
+        "In",
+        "the",
+        "event",
+        "of",
+        "a",
+        "breach,",
+        "affected",
+        "users",
+        "must",
+        "be",
+        "notified",
+        "immediately."
+      ],
+      "feedbackEn": "Flawless! 'In the event of a breach, affected users must be notified immediately.'",
+      "feedbackMm": "အလွန်တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b2-u10-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Consent Ethics",
+      "titleMm": "စိန်ခေါ်မှု ၄ - သဘောတူညီချက်ကျင့်ဝတ်",
+      "promptEn": "Decide if the following statement aligns with modern digital privacy compliance.",
+      "promptMm": "အောက်ပါဖော်ပြချက်သည် ခေတ်မီဒစ်ဂျစ်တယ်ကိုယ်ရေးလုံခြုံမှု စည်းမျဉ်းနှင့် ကိုက်ညီမှုရှိ/မရှိ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Pre-checking a marketing consent box by default counts as valid explicit opt-in consent.",
+      "statementMm": "မားကတ်တင်းသဘောတူညီချက်အကွက်ကို အလိုအလျောက် ကြိုတင်အမှန်ခြစ်ထားခြင်းသည် တိကျသော ရွေးချယ်သဘောတူညီချက်အဖြစ် အကျုံးဝင်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Explicit opt-in requires an affirmative choice by the user, not a pre-checked box.",
+      "feedbackMm": "မှားပါတယ်။ တိကျသောသဘောတူညီချက်ဖြစ်ရန် အသုံးပြုသူကိုယ်တိုင် ရွေးချယ်အမှန်ခြစ်ပေးရန် လိုအပ်သည်။"
+    },
+    {
+      "id": "b2-u10-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Privacy Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၅ - ကိုယ်ရေးလုံခြုံမှုဝေါဟာရများ",
+      "promptEn": "Match each B2 legal/privacy term to its Myanmar meaning.",
+      "promptMm": "ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "liability",
+          "rightMm": "ဥပဒေအရ တာဝန်ရှိမှု"
+        },
+        {
+          "id": "m2",
+          "leftEn": "anonymize",
+          "rightMm": "မည်သူမည်ဝါဖြစ်ကြောင်း ဖျောက်ဖျက်သည်"
+        },
+        {
+          "id": "m3",
+          "leftEn": "jurisdiction",
+          "rightMm": "တရားစီရင်ပိုင်ခွင့်နယ်မြေ"
+        },
+        {
+          "id": "m4",
+          "leftEn": "accountable",
+          "rightMm": "တာဝန်ယူမှု၊ တာဝန်ခံမှုရှိသော"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်စွာ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u10-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Listening Check",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှုစစ်ဆေးခြင်း",
+      "promptEn": "Listen to the compliance briefing. What is required before sharing analytics with a partner?",
+      "promptMm": "စည်းမျဉ်းရှင်းလင်းချက်ကို နားထောင်ပါ။ မိတ်ဖက်အဖွဲ့အစည်းနှင့် ခွဲခြမ်းစိတ်ဖြာမှုဒေတာမမျှဝေမီ ဘာလုပ်ရန်လိုအပ်သနည်း။",
+      "audioText": "Before any usage analytics leave our servers, all personal identifiers must be anonymized and the partner must sign our compliance agreement.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "User names must be highlighted for accuracy.",
+          "textMm": "တိကျမှုရှိစေရန် အသုံးပြုသူအမည်များကို ထင်ရှားအောင်ပြထားရမည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Personal identifiers must be anonymized and a compliance agreement signed.",
+          "textMm": "ကိုယ်ရေးအမှတ်အသားများကို ဖျောက်ဖျက်ပြီး စည်းမျဉ်းလိုက်နာမှုသဘောတူစာချုပ် လက်မှတ်ထိုးရမည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Users must pay an extra privacy fee.",
+          "textMm": "အသုံးပြုသူများက ကိုယ်ရေးလုံခြုံမှုကြေး ထပ်ဆောင်းပေးရမည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Support staff must email the raw files directly.",
+          "textMm": "ဝန်ဆောင်မှုဝန်ထမ်းများက မူရင်းဖိုင်များကို တိုက်ရိုက်အီးမေးလ်ပို့ရမည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Anonymizing personal identifiers and signing a compliance agreement are both required.",
+      "feedbackMm": "မှန်ပါတယ်။ ကိုယ်ရေးအမှတ်အသားဖျောက်ဖျက်ခြင်းနှင့် စည်းမျဉ်းလိုက်နာမှုစာချုပ် လက်မှတ်ထိုးခြင်း နှစ်မျိုးစလုံး လိုအပ်သည်။"
+    },
+    {
+      "id": "b2-u10-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Core Security Term",
+      "titleMm": "စိန်ခေါ်မှု ၇ - အဓိကလုံခြုံရေးဝေါဟာရ",
+      "promptEn": "Type the security technology that scrambles messages so outsiders cannot read them.",
+      "promptMm": "ပြင်ပလူများ မဖတ်နိုင်စေရန် မက်ဆေ့ချ်များကို ကုဒ်ဝှက်ကာကွယ်ပေးသည့် နည်းပညာစကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "End-to-end ",
+        " protects private messages from unauthorized interception."
+      ],
+      "correctAnswers": [
+        "encryption"
+      ],
+      "hintMm": "ဒေတာကုဒ်ဝှက်ကာကွယ်ခြင်း (e... ဖြင့်စသည်)",
+      "feedbackEn": "Exact! 'End-to-end encryption' keeps data unreadable to anyone without the key.",
+      "feedbackMm": "မှန်ပါတယ်။ 'end-to-end encryption' က သော့မရှိသူများ ဒေတာကို မဖတ်နိုင်စေရန် ကာကွယ်ပေးသည်။"
+    },
+    {
+      "id": "b2-u10-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Diplomatic Pushback",
+      "titleMm": "စိန်ခေါ်မှု ၈ - ယဉ်ကျေးခိုင်မာစွာ ကန့်ကွက်ခြင်း",
+      "promptEn": "Which reply best refuses an unethical data request while keeping teamwork constructive?",
+      "promptMm": "အဖွဲ့လိုက်ပူးပေါင်းဆောင်ရွက်မှု မပျက်စေဘဲ ကျင့်ဝတ်နှင့်မညီသော ဒေတာတောင်းဆိုမှုကို အကောင်းဆုံးငြင်းဆိုနိုင်သည့် အဖြေကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I understand why the campaign needs leads, but we are legally obliged to get explicit consent before sharing contacts.",
+          "textMm": "ကမ်ပိန်းအတွက် ဖောက်သည်အချက်အလက်လိုတာ နားလည်ပါတယ်၊ ဒါပေမဲ့ ဆက်သွယ်ရန်အချက်အလက်မမျှဝေခင် တိကျတဲ့သဘောတူညီချက်ယူဖို့ ဥပဒေအရ တာဝန်ရှိပါတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Stop asking me to break the law every week.",
+          "textMm": "အပတ်တိုင်း ဥပဒေချိုးဖောက်ခိုင်းနေတာ ရပ်လိုက်ပါတော့။"
+        },
+        {
+          "id": "c",
+          "textEn": "Fine, I will send the spreadsheet if you delete it afterward.",
+          "textMm": "ကောင်းပြီ၊ ပြီးရင်ဖျက်ပစ်မယ်ဆိုရင် ပို့ပေးမယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "I don't really care about privacy rules, ask someone else.",
+          "textMm": "ကိုယ်ရေးလုံခြုံမှုစည်းကမ်းတွေ ဂရုမစိုက်ဘူး၊ တခြားလူကို မေးလိုက်ပါ။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Well done! Validating the colleague's goal before citing the legal obligation is firm yet collaborative.",
+      "feedbackMm": "အလွန်ကောင်းပါတယ်။ လုပ်ဖော်ကိုင်ဖက်၏ ရည်ရွယ်ချက်ကို အရင်အသိအမှတ်ပြုပြီးမှ ဥပဒေဆိုင်ရာတာဝန်ကို ရှင်းပြခြင်းက ခိုင်မာပြီး ပူးပေါင်းဆောင်ရွက်မှုရှိစေသည်။"
+    },
+    {
+      "id": "b2-u10-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Holding Platforms Accountable",
+      "titleMm": "စိန်ခေါ်မှု ၉ - ပလက်ဖောင်းများ တာဝန်ခံမှုရှိစေခြင်း",
+      "promptEn": "Order the words to complete this B2 ethics statement.",
+      "promptMm": "B2 အဆင့် ကျင့်ဝတ်ဆိုင်ရာဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကုမ္ပဏီများသည် မိမိတို့၏ ဒေတာကျင့်စဉ်များအတွက် တာဝန်ခံမှုရှိစေသင့်သည်။",
+      "scrambledWords": [
+        "for",
+        "be",
+        "held",
+        "Companies",
+        "practices.",
+        "accountable",
+        "data",
+        "their",
+        "should"
+      ],
+      "correctOrder": [
+        "Companies",
+        "should",
+        "be",
+        "held",
+        "accountable",
+        "for",
+        "their",
+        "data",
+        "practices."
+      ],
+      "feedbackEn": "Excellent finish! 'Be held accountable for' is a powerful B2–C1 collocation for ethics and governance.",
+      "feedbackMm": "အလွန်ကောင်းမွန်သော အဆုံးသတ်ပါ။ 'be held accountable for' သည် ကျင့်ဝတ်နှင့် စီမံခန့်ခွဲမှုဆိုင်ရာ အဆင့်မြင့်အသုံးအနှုန်းဖြစ်သည်။"
+    }
+  ]
+}

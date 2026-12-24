@@ -1,0 +1,246 @@
+{
+  "lessonId": "c1-u8-l6",
+  "unitId": "c1-u8",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 8 Boss Quiz: Macroeconomics & Markets",
+  "titleMm": "Unit 8 Boss Quiz - မက်ခရိုစီးပွားရေးနှင့် ဈေးကွက်များ",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u9-l1",
+  "slides": [
+    {
+      "id": "c1-u8-l6-s1",
+      "type": "mcq",
+      "titleEn": "Challenge 1: Negative Inversion Mastery",
+      "titleMm": "စိန်ခေါ်မှု ၁ - ပြောင်းပြန်ဝါကျ ကျွမ်းကျင်မှု",
+      "promptEn": "Choose the grammatically accurate C1 macroeconomic sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော C1 မက်ခရိုစီးပွားရေး ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Rarely emerging currencies rally during aggressive US rate hikes.",
+          "textMm": "အကူကြိယာ 'do' ကျန်ခဲ့သည်"
+        },
+        {
+          "id": "b",
+          "textEn": "Rarely do emerging currencies rally during aggressive US rate hikes.",
+          "textMm": "အမေရိကန်အတိုးနှုန်း ပြင်းထန်စွာမြှင့်တင်နေချိန်တွင် ဖွံ့ဖြိုးဆဲငွေကြေးများ တန်ဖိုးတက်လေ့ ရှားပါးပါသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Rarely does emerging currencies rally during aggressive US rate hikes.",
+          "textMm": "currencies (အများကိန်း) ဖြစ်၍ 'does' နှင့် မကိုက်ညီပါ"
+        },
+        {
+          "id": "d",
+          "textEn": "Rarely emerging currencies do rally during aggressive US rate hikes.",
+          "textMm": "ကတ္တားနှင့် အကူကြိယာ နေရာမပြောင်းထားပါ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Fronted 'Rarely' + plural auxiliary 'do' + subject 'emerging currencies' + base verb 'rally'.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ ဝါကျအစ 'Rarely' + အများကိန်းအကူကြိယာ 'do' + ကတ္တား 'emerging currencies' + မူရင်းကြိယာ 'rally' ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u8-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Challenge 2: Hedged Forecast & Double Comparative",
+      "titleMm": "စိန်ခေါ်မှု ၂ - ကန့်သတ်ခန့်မှန်းချက်နှင့် အချိုးကျဝါကျ",
+      "promptEn": "Type the two missing words to complete the central-bank outlook.",
+      "promptMm": "ဗဟိုဘဏ်ခန့်မှန်းချက်ဝါကျ ပြည့်စုံစေရန် လိုအပ်သော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " a sudden oil shock, the ",
+        " inflation cools, the sooner rates can pause."
+      ],
+      "correctAnswers": [
+        "Barring",
+        "faster"
+      ],
+      "hintMm": "'...မဖြစ်ပေါ်ခဲ့လျှင်' (B... စာလုံးကြီးဖြင့်) နှင့် 'ပိုမြန်လေလေ' (f...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact C1 forecasting syntax!",
+      "feedbackMm": "C1 ခန့်မှန်းချက် သဒ္ဒါတည်ဆောက်ပုံ အလွန်တိကျပါသည်။"
+    },
+    {
+      "id": "c1-u8-l6-s3",
+      "type": "word_order",
+      "titleEn": "Challenge 3: Build a Proportionate Market Trend",
+      "titleMm": "စိန်ခေါ်မှု ၃ - အချိုးကျဈေးကွက်လမ်းကြောင်း ဝါကျတည်ဆောက်ပါ",
+      "promptEn": "Assemble the C1 capital-markets sentence.",
+      "promptMm": "C1 အရင်းအနှီးဈေးကွက် ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ကမ္ဘာ့ငွေကြေးလည်ပတ်စီးဆင်းမှု ပိုမိုတင်းကျပ်လာလေလေ နိုင်ငံတော်ကြွေးမြီ ပြန်လည်ချေးငှားစရိတ် ပိုမိုမြင့်တက်လာလေလေ ဖြစ်သည်။",
+      "scrambledWords": [
+        "sovereign refinancing costs climb.",
+        "global liquidity gets,",
+        "The tighter",
+        "the higher"
+      ],
+      "correctOrder": [
+        "The tighter",
+        "global liquidity gets,",
+        "the higher",
+        "sovereign refinancing costs climb."
+      ],
+      "feedbackEn": "Crisp parallel comparative!",
+      "feedbackMm": "အချိုးကျပြောင်းလဲမှုဝါကျ အလွန်ကျစ်လျစ်သပ်ရပ်ပါသည်။"
+    },
+    {
+      "id": "c1-u8-l6-s4",
+      "type": "true_false",
+      "titleEn": "Challenge 4: Stagflation Definition",
+      "titleMm": "စိန်ခေါ်မှု ၄ - Stagflation အဓိပ္ပာယ်ဖွင့်ဆိုချက်",
+      "promptEn": "Decide whether the macroeconomic definition below is True or False.",
+      "promptMm": "အောက်ပါ မက်ခရိုစီးပွားရေး အဓိပ္ပာယ်ဖွင့်ဆိုချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "statementEn": "Stagflation describes an economy experiencing stagnant growth alongside persistent high inflation at the same time.",
+      "statementMm": "'Stagflation' ဆိုသည်မှာ စီးပွားရေးတိုးတက်မှု တုံ့ဆိုင်းနေခြင်းနှင့် မြင့်မားသောငွေကြေးဖောင်းပွမှု တစ်ပြိုင်နက်တည်း ဖြစ်ပွားနေသည့် စီးပွားရေးအခြေအနေကို ဆိုလိုသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Combining stagnation and inflation is uniquely difficult for central banks to resolve.",
+      "feedbackMm": "မှန်ပါသည်။ စီးပွားရေးတုံ့ဆိုင်းမှုနှင့် ငွေကြေးဖောင်းပွမှု နှစ်ခုပေါင်းဖြစ်ပွားခြင်းသည် ဗဟိုဘဏ်များအတွက် ဖြေရှင်းရအခက်ခဲဆုံး အခြေအနေဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u8-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Challenge 5: Capital-Markets Lexicon",
+      "titleMm": "စိန်ခေါ်မှု ၅ - အရင်းအနှီးဈေးကွက် ဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each specialized financial term with its Myanmar equivalent.",
+      "promptMm": "အထူးပြု ဘဏ္ဍာရေးဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftEn": "hawkish",
+          "rightMm": "အတိုးနှုန်းမြှင့်တင်ရေးဘက် အားသန်သော"
+        },
+        {
+          "id": "b2",
+          "leftEn": "capital flight",
+          "rightMm": "အရင်းအနှီးများ အလျင်အမြန် ပြည်ပသို့ ထွက်ခွာခြင်း"
+        },
+        {
+          "id": "b3",
+          "leftEn": "austerity",
+          "rightMm": "အစိုးရအသုံးစရိတ် တင်းကျပ်စွာ ချွေတာခြင်း"
+        },
+        {
+          "id": "b4",
+          "leftEn": "hedging",
+          "rightMm": "ငွေလဲနှုန်းအတက်အကျ ဆုံးရှုံးမှုမှ ကြိုတင်ကာကွယ်ခြင်း"
+        }
+      ],
+      "feedbackEn": "All four financial terms mastered!",
+      "feedbackMm": "ဘဏ္ဍာရေးဝေါဟာရ ၄ လုံးလုံးကို ကျွမ်းကျင်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u8-l6-s6",
+      "type": "mcq",
+      "titleEn": "Challenge 6: Listening Forecast Detail",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှု ခန့်မှန်းချက်အသေးစိတ်",
+      "promptEn": "Listen to Daw Ei Mon's Q4 outlook and identify what could allow central banks to pause rate hikes.",
+      "promptMm": "ဒေါ်အိမွန်၏ စတုတ္ထသုံးလပတ် ခန့်မှန်းချက်ကို နားထောင်ပြီး ဗဟိုဘဏ်များ အတိုးနှုန်းတိုးခြင်းကို ခေတ္တရပ်နားနိုင်စေမည့် အခြေအနေကို ရွေးပါ။",
+      "audioText": "Barring a major shipping or oil shock, we expect core inflation to ease by the fourth quarter, giving central banks room to pause hikes.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Core inflation easing by Q4, provided no major shipping or oil shock occurs",
+          "textMm": "ကြီးမားသော ပို့ဆောင်ရေး သို့မဟုတ် ရေနံဈေးရိုက်ခတ်မှု မဖြစ်ပေါ်ဘဲ စတုတ္ထသုံးလပတ်တွင် အခြေခံငွေကြေးဖောင်းပွမှု လျော့ကျလာခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "A major oil shock driving up import bills in Q4",
+          "textMm": "စတုတ္ထသုံးလပတ်တွင် ကြီးမားသော ရေနံဈေးရိုက်ခတ်မှု ဖြစ်ပေါ်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Immediate blunt austerity across all private banks",
+          "textMm": "ပုဂ္ဂလိကဘဏ်အားလုံးတွင် ချက်ချင်းပြင်းထန်သော ချွေတာမှုပြုလုပ်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Canceling all corporate currency hedges",
+          "textMm": "ကုမ္ပဏီငွေလဲနှုန်းအကာအကွယ်အားလုံးကို ဖျက်သိမ်းခြင်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! She hedges the Q4 pause with 'Barring a major shipping or oil shock'.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ ကြီးမားသော ပို့ဆောင်ရေး သို့မဟုတ် ရေနံဈေးရိုက်ခတ်မှု မဖြစ်ပေါ်ခဲ့လျှင် စတုတ္ထသုံးလပတ်တွင် ငွေဖောင်းပွမှုလျော့ကျပြီး အတိုးနှုန်းတိုးခြင်း ခေတ္တရပ်နားနိုင်မည်ဟု ပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c1-u8-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Challenge 7: Complete the Risk Strategy",
+      "titleMm": "စိန်ခေါ်မှု ၇ - အန္တရာယ်ကာကွယ်ရေး မဟာဗျူဟာ ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the two exact words to complete the corporate treasury recommendation.",
+      "promptMm": "ကုမ္ပဏီဘဏ္ဍာရေးအကြံပြုချက်ဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Exporters should build disciplined ",
+        " buffers and lock in currency ",
+        " before debt maturities arrive."
+      ],
+      "correctAnswers": [
+        "fiscal",
+        "hedges"
+      ],
+      "hintMm": "'ဘဏ္ဍာရေးဆိုင်ရာ' (f...) နှင့် 'အကာအကွယ်စာချုပ်များ' (h... အများကိန်း) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Fiscal buffers' and 'currency hedges' are staple C1 corporate-finance collocations.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'fiscal buffers' နှင့် 'currency hedges' သည် C1 ကုမ္ပဏီဘဏ္ဍာရေးအသုံးအနှုန်းများတွင် အဓိကပါဝင်သော တွဲဖက်စကားလုံးများ ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u8-l6-s8",
+      "type": "mcq",
+      "titleEn": "Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အသံဖိအား စစ်ဆေးချက်",
+      "promptEn": "Which syllable carries the primary stress in 'liquidity', 'austerity', and 'depreciate'?",
+      "promptMm": "'liquidity'၊ 'austerity' နှင့် 'depreciate' တို့တွင် အဓိကအသံဖိအား (primary stress) သည် မည်သည့်အသံတွင် ရှိသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "First syllable (LI-quid-i-ty / AU-ster-i-ty / DE-pre-ci-ate)",
+          "textMm": "ပထမအသံ"
+        },
+        {
+          "id": "b",
+          "textEn": "Second syllable (li-QUID-i-ty / au-STER-i-ty / de-PRE-ci-ate)",
+          "textMm": "ဒုတိယအသံ"
+        },
+        {
+          "id": "c",
+          "textEn": "Third syllable (li-quid-I-ty / au-ster-I-ty / de-pre-CI-ate)",
+          "textMm": "တတိယအသံ"
+        },
+        {
+          "id": "d",
+          "textEn": "Final syllable on all three words",
+          "textMm": "စကားလုံးသုံးလုံးလုံး၏ နောက်ဆုံးအသံ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! All three stress the second syllable: li-QUID-i-ty, au-STER-i-ty, de-PRE-ci-ate.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ စကားလုံးသုံးလုံးလုံး ဒုတိယအသံကို ဖိပြောရပါသည်။"
+    },
+    {
+      "id": "c1-u8-l6-s9",
+      "type": "word_order",
+      "titleEn": "Challenge 9: Final Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ - နောက်ဆုံး ပေါင်းစပ်တည်ဆောက်မှု",
+      "promptEn": "Assemble the final C1 macroeconomic statement.",
+      "promptMm": "နောက်ဆုံး C1 မက်ခရိုစီးပွားရေး ဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "မူဝါဒချမှတ်သူများသည် ဟန်ချက်ညီသော ဘဏ္ဍာရေးစည်းကမ်းမရှိဘဲ ငွေကြေးဖောင်းပွမှုကို ထိန်းချုပ်နိုင်ခဲပါသည်။",
+      "scrambledWords": [
+        "curbed inflation",
+        "without coordinated fiscal discipline.",
+        "Seldom",
+        "have policymakers"
+      ],
+      "correctOrder": [
+        "Seldom",
+        "have policymakers",
+        "curbed inflation",
+        "without coordinated fiscal discipline."
+      ],
+      "feedbackEn": "Unit 8 Boss Quiz conquered! You now command C1 macroeconomic and global-markets English with authority.",
+      "feedbackMm": "Unit 8 Boss Quiz ကို အောင်မြင်စွာ ကျော်ဖြတ်နိုင်ခဲ့ပါပြီ။ မက်ခရိုစီးပွားရေးနှင့် ကမ္ဘာ့ဘဏ္ဍာရေးဈေးကွက် အင်္ဂလိပ်စာကို C1 အဆင့် ကျွမ်းကျင်မှုဖြင့် အသုံးပြုနိုင်ပါပြီ။"
+    }
+  ]
+}

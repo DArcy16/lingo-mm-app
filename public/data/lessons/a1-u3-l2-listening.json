@@ -1,0 +1,229 @@
+{
+  "lessonId": "a1-u3-l2",
+  "unitId": "a1-u3",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Daily Routines & Time: Listening Practice",
+  "titleMm": "နေ့စဉ်လုပ်ငန်းစဉ်နှင့် အချိန် — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u3-l3",
+  "slides": [
+    {
+      "id": "a1-u3-l2-s1",
+      "type": "intro",
+      "titleEn": "Morning Chat at the Office",
+      "titleMm": "ရုံးခန်းထဲက မနက်ခင်းစကားဝိုင်း",
+      "scenarioEn": "Nandar, Kyaw, and Emma chat before work about what time they wake up, study, and go to bed.",
+      "scenarioMm": "နန္ဒာ၊ ကျော် နဲ့ အမ်မာတို့ အလုပ်မစခင် ဘယ်နှနာရီ အိပ်ရာထကြလဲ၊ ညနေပိုင်း ဘာလုပ်ကြလဲဆိုတာ စကားပြောနေကြတာကို နားထောင်ပါမယ်။",
+      "goalEn": "Catch exact clock times and daily habits in a clear 3-speaker dialogue.",
+      "goalMm": "လူသုံးယောက် စကားဝိုင်းထဲက နာရီအချိန်တွေနဲ့ နေ့စဉ်အလေ့အကျင့်တွေကို တိတိကျကျ ဖမ်းနားထောင်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u3-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Times",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အချိန်များကို ဖမ်းယူပါ",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen first without opening the transcript. What time does Kyaw wake up, and when does Emma go to bed?",
+      "contextHintMm": "စာသားမဖွင့်ဘဲ အရင်နားထောင်ကြည့်ပါ။ ကျော် ဘယ်နှနာရီထလဲ၊ အမ်မာ ဘယ်နှနာရီအိပ်ရာဝင်လဲ မှတ်ထားပါ။",
+      "transcript": [
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "Good morning, Kyaw! You are here early today. What time do you wake up?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ ကျော်! ဒီနေ့ စောစောရောက်နေပါလား။ မနက်ဘယ်နှနာရီ အိပ်ရာထလဲ။"
+        },
+        {
+          "speaker": "Kyaw",
+          "gender": "male",
+          "en": "I wake up at 6 o'clock every day. I eat breakfast at 6:30 and leave home at 7:15.",
+          "mm": "ငါ နေ့တိုင်း မနက် ၆ နာရီ အိပ်ရာထတယ်။ ၆ နာရီခွဲမှာ မနက်စာစားပြီး ၇ နာရီ ၁၅ မှာ အိမ်ကထွက်တယ်။"
+        },
+        {
+          "speaker": "Emma",
+          "gender": "female",
+          "en": "Wow, 6 o'clock is early! I usually wake up at 7:00 and drink coffee before work.",
+          "mm": "ဝိုး ၆ နာရီဆိုတာ အရမ်းစောတာပဲ! ငါက ပုံမှန် ၇ နာရီမှထပြီး အလုပ်မသွားခင် ကော်ဖီသောက်တယ်။"
+        },
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "What time does our office finish in the evening?",
+          "mm": "ညနေကျရင် ငါတို့ရုံးက ဘယ်နှနာရီ ဆင်းလဲ။"
+        },
+        {
+          "speaker": "Kyaw",
+          "gender": "male",
+          "en": "Work finishes at 5 o'clock. After work, I take a rest and study English at 8:00.",
+          "mm": "ညနေ ၅ နာရီမှာ ရုံးဆင်းတယ်။ အလုပ်ပြီးရင် ခဏနားပြီး ည ၈ နာရီမှာ အင်္ဂလိပ်စာ လေ့ကျင့်တယ်။"
+        },
+        {
+          "speaker": "Emma",
+          "gender": "female",
+          "en": "That is a great habit! I read a book at 9:30 and go to bed at 10:30.",
+          "mm": "တကယ်ကောင်းတဲ့ အလေ့အကျင့်ပဲ! ငါကတော့ ည ၉ နာရီခွဲမှာ စာအုပ်ဖတ်ပြီး ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Follow Every Speaker",
+      "titleMm": "စာသားနှင့်တွဲဖက် နားထောင်ခြင်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Tap any line to replay that speaker's voice at 0.85x, 1x, or 1.1x speed.",
+      "contextHintMm": "လိုချင်တဲ့စာကြောင်းကို နှိပ်ပြီး အနှေးအမြန် ချိန်ညှိကာ ပြန်နားထောင်နိုင်ပါတယ်။",
+      "transcript": [
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "Good morning, Kyaw! You are here early today. What time do you wake up?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ ကျော်! ဒီနေ့ စောစောရောက်နေပါလား။ မနက်ဘယ်နှနာရီ အိပ်ရာထလဲ။"
+        },
+        {
+          "speaker": "Kyaw",
+          "gender": "male",
+          "en": "I wake up at 6 o'clock every day. I eat breakfast at 6:30 and leave home at 7:15.",
+          "mm": "ငါ နေ့တိုင်း မနက် ၆ နာရီ အိပ်ရာထတယ်။ ၆ နာရီခွဲမှာ မနက်စာစားပြီး ၇ နာရီ ၁၅ မှာ အိမ်ကထွက်တယ်။"
+        },
+        {
+          "speaker": "Emma",
+          "gender": "female",
+          "en": "Wow, 6 o'clock is early! I usually wake up at 7:00 and drink coffee before work.",
+          "mm": "ဝိုး ၆ နာရီဆိုတာ အရမ်းစောတာပဲ! ငါက ပုံမှန် ၇ နာရီမှထပြီး အလုပ်မသွားခင် ကော်ဖီသောက်တယ်။"
+        },
+        {
+          "speaker": "Nandar",
+          "gender": "female",
+          "en": "What time does our office finish in the evening?",
+          "mm": "ညနေကျရင် ငါတို့ရုံးက ဘယ်နှနာရီ ဆင်းလဲ။"
+        },
+        {
+          "speaker": "Kyaw",
+          "gender": "male",
+          "en": "Work finishes at 5 o'clock. After work, I take a rest and study English at 8:00.",
+          "mm": "ညနေ ၅ နာရီမှာ ရုံးဆင်းတယ်။ အလုပ်ပြီးရင် ခဏနားပြီး ည ၈ နာရီမှာ အင်္ဂလိပ်စာ လေ့ကျင့်တယ်။"
+        },
+        {
+          "speaker": "Emma",
+          "gender": "female",
+          "en": "That is a great habit! I read a book at 9:30 and go to bed at 10:30.",
+          "mm": "တကယ်ကောင်းတဲ့ အလေ့အကျင့်ပဲ! ငါကတော့ ည ၉ နာရီခွဲမှာ စာအုပ်ဖတ်ပြီး ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Don't Drop the Final '-s'",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်အကြံပြုချက် — နောက်ဆုံး '-s' အသံ",
+      "focusSound": "Final -s / -es (/s/, /z/, /ɪz/) in wakes, starts, finishes",
+      "tipEn": "In English, the tiny '-s' at the end of verbs like wakes, works, and finishes tells listeners you are talking about he/she/it. Give a light, crisp 's' or 'z' air release at the end.",
+      "tipMm": "မြန်မာဘာသာမှာ နောက်ဆုံးအသံပိတ် '-s' မရှိတာကြောင့် wakes, starts, finishes တို့ကို ပြောတဲ့အခါ နောက်ဆုံး 'စ' သံလေး ကျန်ခဲ့တတ်ပါတယ်။ အဆုံးမှာ လေသံတိုးတိုးလေး 'စ်' ထည့်ထွက်ပေးရင် အင်္ဂလိပ်သံ ပိုပီသပါတယ်။",
+      "examples": [
+        {
+          "text": "wakes up",
+          "mmPhonetic": "ဝိတ်က်-စ် အပ်ပ်",
+          "noteMm": "wakes ရဲ့ 's' ကို up နဲ့ ချိတ်ပြီး 'ဝိတ်က်-စပ်ပ်' လို့ ထွက်ကြည့်ပါ"
+        },
+        {
+          "text": "starts",
+          "mmPhonetic": "စတားတ်-စ်",
+          "noteMm": "t နဲ့ s ကို ခပ်ပေါ့ပေါ့လေး ဆက်ထွက်ပါ"
+        },
+        {
+          "text": "finishes",
+          "mmPhonetic": "ဖင်းနစ်-ရှစ်ဇ်",
+          "noteMm": "အဆုံးမှာ '-ရှစ်ဇ်' ဆိုပြီး အသံတစ်သံ ထပ်ပေါင်းပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l2-s5",
+      "type": "mcq",
+      "promptEn": "Listen to Kyaw. What time does he leave home?",
+      "promptMm": "ကျော်ပြောတာကို နားထောင်ပြီး သူအိမ်က ဘယ်နှနာရီထွက်လဲ ရွေးပါ။",
+      "audioText": "I wake up at 6 o'clock every day. I eat breakfast at 6:30 and leave home at 7:15.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "At 6:00",
+          "textMm": "၆ နာရီ"
+        },
+        {
+          "id": "b",
+          "textEn": "At 6:30",
+          "textMm": "၆ နာရီခွဲ"
+        },
+        {
+          "id": "c",
+          "textEn": "At 7:15",
+          "textMm": "၇ နာရီ ၁၅"
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! Kyaw wakes up at 6:00, eats breakfast at 6:30, and leaves home at 7:15.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ကျော်က ၆ နာရီထ၊ ၆ နာရီခွဲမနက်စာစားပြီး ၇ နာရီ ၁၅ မှာ အိမ်ကထွက်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l2-s6",
+      "type": "true_false",
+      "promptEn": "Listen to Kyaw's evening routine. True or False?",
+      "promptMm": "ကျော်ရဲ့ ညနေပိုင်းလုပ်ငန်းစဉ်ကို နားထောင်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "audioText": "Work finishes at 5 o'clock. After work, I take a rest and study English at 8:00.",
+      "statementEn": "Kyaw studies English at 8 o'clock in the evening.",
+      "statementMm": "ကျော်က ည ၈ နာရီမှာ အင်္ဂလိပ်စာ လေ့ကျင့်တယ်။",
+      "excerptEn": "After work, I take a rest and study English at 8:00.",
+      "correctAnswer": true,
+      "feedbackEn": "True! He finishes work at 5:00, rests, and studies English at 8:00.",
+      "feedbackMm": "မှန်ပါတယ်။ ၅ နာရီရုံးဆင်း၊ ခဏနားပြီး ည ၈ နာရီမှာ အင်္ဂလိပ်စာ လေ့ကျင့်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l2-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Listen to Emma and fill in what she does at 9:30.",
+      "promptMm": "အမ်မာပြောတာကို နားထောင်ပြီး ည ၉ နာရီခွဲမှာ သူမဘာလုပ်လဲ ဖြည့်ပါ။",
+      "audioText": "I read a book at 9:30 and go to bed at 10:30.",
+      "sentenceParts": [
+        "I ",
+        " a book at 9:30 and go to bed at 10:30."
+      ],
+      "correctAnswers": [
+        "read"
+      ],
+      "wordBank": [
+        "read",
+        "cook",
+        "drive"
+      ],
+      "hintMm": "စာအုပ်ဖတ်သည် ဆိုတဲ့ ကြိယာကို ရွေးပါ။",
+      "feedbackEn": "Nice listening! Emma reads a book at 9:30 before going to bed at 10:30.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ အမ်မာက ၉ နာရီခွဲမှာ စာအုပ်ဖတ် (read) ပြီး ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l2-s8",
+      "type": "recap",
+      "titleEn": "Time-Listening Complete!",
+      "titleMm": "နားထောင်မှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "What time do you wake up?",
+          "mm": "မနက်ဘယ်နှနာရီ အိပ်ရာထလဲ။"
+        },
+        {
+          "en": "Work finishes at 5 o'clock.",
+          "mm": "ညနေ ၅ နာရီမှာ ရုံးဆင်းတယ်။"
+        },
+        {
+          "en": "I study English at 8:00.",
+          "mm": "ည ၈ နာရီမှာ အင်္ဂလိပ်စာ လေ့ကျင့်တယ်။"
+        }
+      ],
+      "closingNoteEn": "Next: practice speaking your own daily schedule aloud in Speaking & Shadowing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ကိုယ့်ရဲ့တစ်နေ့တာအချိန်ဇယားကို အသံထွက်ပြောဆို လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

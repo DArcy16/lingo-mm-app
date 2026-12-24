@@ -1,0 +1,142 @@
+{
+  "lessonId": "b1-u12-l5",
+  "unitId": "b1-u12",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Writing a Milestone & Goal Plan",
+  "titleMm": "မှတ်တိုင်နှင့် အနာဂတ်ရည်မှန်းချက် အစီအစဉ် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u12-l6",
+  "slides": [
+    {
+      "id": "b1-u12-l5-s1",
+      "type": "intro",
+      "titleEn": "No 'will' Inside Future Time Clauses",
+      "titleMm": "အနာဂတ် အချိန်ပြဝါကျထဲတွင် 'will' မထည့်ဘဲ ရေးသားခြင်း",
+      "scenarioEn": "When writing plans and deadlines in English, the #1 B1 error is writing 'By the time I will finish...' or 'As soon as he will arrive...'. Keep Present Simple in the time clause, and put 'will be / will have' in the main clause.",
+      "scenarioMm": "အင်္ဂလိပ်လို အနာဂတ်အစီအစဉ်တွေ ရေးတဲ့အခါ အဖြစ်အများဆုံးအမှားက 'By the time I will finish...' လို့ 'will' ထည့်မိတာပါ။ အချိန်ပြဝါကျမှာ Present Simple ကိုပဲထားပြီး အဓိကဝါကျမှာမှ 'will be / will have' ကို ရေးရပါတယ်။",
+      "goalEn": "Write a crisp future milestone paragraph combining Future Continuous, Future Perfect, and a clean time clause.",
+      "goalMm": "Future Continuous, Future Perfect နဲ့ အချိန်ပြဝါကျတွေကို တွဲဖက်ပြီး အနာဂတ်မှတ်တိုင် စာပိုဒ်တို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u12-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese Future Markers vs. English Time Clauses",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် အနာဂတ်အချိန်ပြဝါကျ နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "By the time + [Present Simple], S + will have + [V3]",
+      "patternTitleMm": "By the time + [Present Simple], S + will have + [V3] ဖွဲ့စည်းပုံ",
+      "burmeseOrderBlocks": [
+        "[နှစ်ကုန်ရောက်တဲ့အချိန်ကျရင်]",
+        "[ကျွန်တော်]",
+        "[B1 အဆင့် ပြီးစီးထားပြီးသား ဖြစ်နေလိမ့်မယ်။]"
+      ],
+      "englishOrderBlocks": [
+        "[By the time the year ends,]",
+        "[I will have completed]",
+        "[the entire B1 level.]"
+      ],
+      "noteMm": "သတိပြုရန် — 'By the time the year will end' လို့ မရေးရပါ။ 'the year ends' (Present Simple) ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Time Clause + Future Perfect",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၁ — အချိန်ပြဝါကျနှင့် Future Perfect",
+      "promptEn": "Arrange the words to write a clean deadline sentence.",
+      "promptMm": "သပ်ရပ်တဲ့ သတ်မှတ်ရက်ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "မန်နေဂျာ ပြန်ရောက်လာတဲ့အချိန်မှာ ကျွန်တော်တို့ အစီရင်ခံစာ ပြီးစီးထားပြီးသား ဖြစ်နေပါမယ်။",
+      "scrambledWords": ["returns,", "have", "time", "the", "By", "we", "the", "report.", "will", "manager", "the", "finished"],
+      "correctOrder": ["By", "the", "time", "the", "manager", "returns,", "we", "will", "have", "finished", "the", "report."],
+      "feedbackEn": "Clean structure! 'By the time the manager returns,' (Present Simple) + 'we will have finished the report.'",
+      "feedbackMm": "ဖွဲ့စည်းပုံ မှန်ကန်သပ်ရပ်ပါတယ်။ 'returns' (Present Simple) နဲ့ 'will have finished' ကို တွဲရေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Contrast Progress vs. Completion",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၂ — လုပ်နေဆဲနှင့် ပြီးစီးပြီးသား ခွဲရေးခြင်း",
+      "promptEn": "Tap the exact verb forms to complete this project timeline.",
+      "promptMm": "စီမံကိန်းအချိန်ဇယားကို ပြည့်စုံအောင် မှန်ကန်သော ကြိယာပုံစံများ ရွေးထည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "At 10 a.m. tomorrow, our team ",
+        " the new prototype, and by 5 p.m. we ",
+        " all test notes."
+      ],
+      "correctAnswers": ["will be testing", "will have uploaded"],
+      "wordBank": ["will be testing", "will have tested", "will have uploaded", "will be uploading", "upload"],
+      "hintMm": "မနက် ၁၀ နာရီအတိမှာ လုပ်နေဆဲ ('will be testing') ဖြစ်ပြီး ညနေ ၅ နာရီအမီ ပြီးစီးထားမှာ ('will have uploaded') ပါ။",
+      "feedbackEn": "Spot on! 'At 10 a.m.' → Future Continuous; 'by 5 p.m.' → Future Perfect.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ အချိန်အတိအကျအတွက် Future Continuous နဲ့ သတ်မှတ်ချိန်အမီအတွက် Future Perfect ကို မှန်ကန်စွာ ခွဲသုံးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Present Simple in Time Clauses",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၃ — အချိန်ပြဝါကျထဲက Present Simple",
+      "promptEn": "Type the correct Present Simple verb ('arrives') and the Future Perfect V3 ('prepared').",
+      "promptMm": "Present Simple ကြိယာ ('arrives') နဲ့ Future Perfect V3 ('prepared') ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "As soon as the speaker ",
+        ", we will have already ",
+        " the microphone and slides."
+      ],
+      "correctAnswers": ["arrives", "prepared"],
+      "hintMm": "'the speaker' အတွက် Present Simple '-s' ('arrives') နဲ့ 'will have already' နောက်မှာ V3 ('prepared') ပါ။",
+      "feedbackEn": "Excellent precision! Present Simple in the time clause, V3 in Future Perfect.",
+      "feedbackMm": "အရမ်းတိကျပါတယ်။ အချိန်ပြဝါကျမှာ Present Simple နဲ့ Future Perfect မှာ V3 ကို မှန်ကန်စွာ ရေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Your 6-Month Milestone Plan",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — သင့်ရဲ့ ၆ လတာ မှတ်တိုင်အစီအစဉ်",
+      "promptEn": "Write a short paragraph (30+ words) describing your study, career, or project milestones over the next six months. Include at least one Future Continuous ('will be + V-ing'), one Future Perfect ('By ..., I will have + V3'), and one time clause ('by the time' or 'as soon as' + Present Simple).",
+      "promptMm": "လာမယ့် ၆ လအတွင်း သင့်ရဲ့ ပညာရေး၊ အလုပ်အကိုင် ဒါမှမဟုတ် စီမံကိန်းမှတ်တိုင်တွေအကြောင်း အနည်းဆုံး စကားလုံး ၃၀ ဖြင့် စာပိုဒ်တို ရေးပါ။ Future Continuous ('will be + V-ing') ၁ ခု၊ Future Perfect ('By ..., I will have + V3') ၁ ခုနဲ့ Present Simple ပါတဲ့ အချိန်ပြဝါကျ ၁ ခု အနည်းဆုံး ပါဝင်ပါစေ။",
+      "minWords": 30,
+      "placeholderEn": "Over the next six months, I will be working steadily toward B2 English...",
+      "requiredKeywords": ["will be", "will have"],
+      "selfCheckItems": [
+        {
+          "en": "I used Future Continuous ('will be + V-ing') for an ongoing future activity.",
+          "mm": "အနာဂတ်မှာ လုပ်နေဆဲဖြစ်မယ့်အရာအတွက် Future Continuous ('will be + V-ing') ကို သုံးထားသည်။"
+        },
+        {
+          "en": "I used Future Perfect ('will have + V3') with a deadline ('By ...').",
+          "mm": "သတ်မှတ်ရက်အမီ ပြီးစီးထားမယ့် မှတ်တိုင်အတွက် Future Perfect ('will have + V3') ကို သုံးထားသည်။"
+        },
+        {
+          "en": "I used Present Simple (NO 'will') inside my 'by the time' or 'as soon as' clause.",
+          "mm": "'by the time' သို့မဟုတ် 'as soon as' ဝါကျထဲမှာ 'will' မထည့်ဘဲ Present Simple ကိုသာ သုံးထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Over the next six months, I will be practicing speaking for twenty minutes every evening so I can handle workplace meetings smoothly. By the end of next quarter, I will have completed the first half of CEFR B2 and built a stronger portfolio. By the time my annual review arrives, I will have gained the confidence to present our team's roadmap in English.",
+      "modelAnswerMm": "လာမယ့် ၆ လအတွင်း လုပ်ငန်းခွင်အစည်းအဝေးတွေကို ချောချောမွေ့မွေ့ ပြောဆိုနိုင်အောင် ညနေတိုင်း မိနစ် ၂၀ စကားပြောလေ့ကျင့်နေပါလိမ့်မယ်။ နောက်သုံးလပတ်ကုန်အမီ CEFR B2 တစ်ဝက်ပြီးစီးထားပြီး ပိုခိုင်မာတဲ့ portfolio တစ်ခု တည်ဆောက်ပြီးသား ဖြစ်နေပါမယ်။ နှစ်ပတ်လည် အလုပ်သုံးသပ်ချက်အချိန် ရောက်လာတဲ့အခါ အဖွဲ့ရဲ့ လမ်းပြမြေပုံကို အင်္ဂလိပ်လို တင်ပြနိုင်တဲ့ ယုံကြည်မှု ရရှိထားပြီးသား ဖြစ်နေပါလိမ့်မယ်။",
+      "feedbackEn": "Inspiring plan! Compare your time clauses and tenses with the model answer before heading into the final B1 Boss Quiz.",
+      "feedbackMm": "အရမ်းကောင်းတဲ့ အစီအစဉ်ပါ။ နောက်ဆုံး B1 Boss Quiz မဖြေခင် နမူနာအဖြေနဲ့ တိုက်စစ်ကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u12-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "At [future time] → will be + V-ing; By [future deadline] → will have + V3.",
+          "mm": "အချိန်အတိအကျ → will be + V-ing ၊ သတ်မှတ်ရက်အမီ → will have + V3"
+        },
+        {
+          "en": "Never put 'will' after 'by the time', 'as soon as', 'when', or 'until'.",
+          "mm": "'by the time', 'as soon as', 'when', 'until' နောက်မှာ 'will' ကို ဘယ်တော့မှ မထည့်ပါနဲ့။"
+        },
+        {
+          "en": "Combining both future tenses makes roadmaps, resumes, and goal plans sound B2-ready.",
+          "mm": "အနာဂတ်ကာလ နှစ်မျိုးလုံးကို တွဲရေးတတ်ရင် B2 အဆင့်အတွက် အဆင်သင့်ဖြစ်ပါပြီ။"
+        }
+      ],
+      "closingNoteEn": "Time for the final B1 Boss Quiz! Score 80%+ to complete CEFR B1 and unlock CEFR B2!",
+      "closingNoteMm": "CEFR B1 ရဲ့ နောက်ဆုံး Boss Quiz ဖြေဆိုဖို့ အချိန်ရောက်ပါပြီ။ ၈၀% နဲ့အထက် ရအောင် ဖြေဆိုပြီး CEFR B2 ကို ဖွင့်လိုက်ပါ။"
+    }
+  ]
+}

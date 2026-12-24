@@ -1,0 +1,225 @@
+{
+  "lessonId": "c1-u9-l1",
+  "unitId": "c1-u9",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Governance Lexicon & Statutory Precision",
+  "titleMm": "အုပ်ချုပ်ရေး ဝေါဟာရများနှင့် ဥပဒေဆိုင်ရာ တိကျသော ဝါကျတည်ဆောက်ပုံ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u9-l2",
+  "slides": [
+    {
+      "id": "c1-u9-l1-s1",
+      "type": "intro",
+      "titleEn": "The Language of Law & Public Institutions",
+      "titleMm": "ဥပဒေနှင့် အများပြည်သူဆိုင်ရာ အဖွဲ့အစည်းများ၏ ဘာသာစကား",
+      "scenarioEn": "You are advising a municipal governance commission on public-procurement transparency, administrative appeals, and dispute arbitration.",
+      "scenarioMm": "သင်သည် အများပြည်သူဆိုင်ရာ တင်ဒါပွင့်လင်းမြင်သာမှု၊ အုပ်ချုပ်ရေးဆိုင်ရာ အယူခံမှုနှင့် အငြင်းပွားမှုဖြေရှင်းရေးတို့အတွက် မြို့တော်အုပ်ချုပ်ရေးကော်မရှင်အား အကြံပေးနေပါသည်။",
+      "goalEn": "Master 6 core institutional-law terms and build authoritative C1 sentences with 'Pursuant to', 'Not only + inversion', and 'stipulate that + S + V1'.",
+      "goalMm": "အဓိက ဥပဒေနှင့် အုပ်ချုပ်ရေး ဝေါဟာရ ၆ လုံးကို ကျွမ်းကျင်စွာ အသုံးပြုပြီး 'Pursuant to'၊ 'Not only' ပြောင်းပြန်ဝါကျနှင့် 'stipulate that + S + V1' တို့ဖြင့် တိကျခိုင်မာစွာ ရေးသားပြောဆိုနိုင်ရန်။",
+      "previewWords": [
+        "jurisdiction",
+        "statute",
+        "mandate",
+        "arbitration",
+        "legitimacy",
+        "redress"
+      ]
+    },
+    {
+      "id": "c1-u9-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Constitutional & Governance Vocabulary",
+      "titleMm": "အဓိက ဖွဲ့စည်းပုံဥပဒေနှင့် အုပ်ချုပ်ရေး ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "jurisdiction",
+          "ipa": "/ˌdʒʊə.rɪsˈdɪk.ʃən/",
+          "mm": "တရားစီရင်ပိုင်ခွင့် / စီမံခန့်ခွဲပိုင်ခွင့်နယ်ပယ်",
+          "exampleEn": "Commercial disputes crossing regional borders often raise complex questions of legal jurisdiction.",
+          "exampleMm": "ဒေသဖြတ်ကျော် စီးပွားရေးအငြင်းပွားမှုများသည် ရှုပ်ထွေးသော တရားစီရင်ပိုင်ခွင့်နယ်ပယ်ဆိုင်ရာ မေးခွန်းများကို ဖြစ်ပေါ်စေလေ့ရှိသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "statute",
+          "ipa": "/ˈstætʃ.uːt/",
+          "mm": "ပြဋ္ဌာန်းဥပဒေ (လွှတ်တော်က တရားဝင်ပြဋ္ဌာန်းထားသော ဥပဒေ)",
+          "exampleEn": "Pursuant to the procurement statute, every major contract must undergo open competitive bidding.",
+          "exampleMm": "တင်ဒါပြဋ္ဌာန်းဥပဒေနှင့်အညီ အဓိကစာချုပ်တိုင်းသည် ပွင့်လင်းမြင်သာသော ယှဉ်ပြိုင်တင်ဒါစနစ်ကို ဖြတ်သန်းရမည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "mandate",
+          "ipa": "/ˈmæn.deɪt/",
+          "mm": "တရားဝင်လုပ်ပိုင်ခွင့် / ပေးအပ်ထားသော တာဝန်အခွင့်အာဏာ",
+          "exampleEn": "The independent auditor exceeded neither its statutory mandate nor its budget.",
+          "exampleMm": "လွတ်လပ်သော စာရင်းစစ်အဖွဲ့သည် ၎င်း၏ ဥပဒေပါလုပ်ပိုင်ခွင့်ကိုလည်း မကျော်လွန်သကဲ့သို့ ဘတ်ဂျက်ကိုလည်း မကျော်လွန်ခဲ့ပါ။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "arbitration",
+          "ipa": "/ˌɑː.bɪˈtreɪ.ʃən/",
+          "mm": "ကြားဝင်ဖျန်ဖြေဆုံးဖြတ်ခြင်း (တရားရုံးပြင်ပ ကြားနေအဖွဲ့ဖြင့် ဖြေရှင်းခြင်း)",
+          "exampleEn": "Both parties agreed to binding international arbitration to avoid years of courtroom litigation.",
+          "exampleMm": "နှစ်ဖက်စလုံးသည် နှစ်ပေါင်းများစွာကြာမြင့်မည့် တရားရုံးအမှုအခင်းများကို ရှောင်ရှားရန် အတည်ဖြစ်သော နိုင်ငံတကာ ကြားဝင်ဖျန်ဖြေဆုံးဖြတ်ခြင်းကို သဘောတူခဲ့ကြသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "legitimacy",
+          "ipa": "/ləˈdʒɪt.ə.mə.si/",
+          "mm": "တရားဝင်မှု / ပြည်သူလူထု၏ လက်ခံယုံကြည်မှု",
+          "exampleEn": "Institutional legitimacy rests on transparent procedures rather than informal personal favors.",
+          "exampleMm": "အဖွဲ့အစည်းတစ်ခု၏ တရားဝင်မှုနှင့် ယုံကြည်ကိုးစားခံရမှုသည် ပုဂ္ဂိုလ်ရေးမျက်နှာသာပေးမှုထက် ပွင့်လင်းမြင်သာသော လုပ်ထုံးလုပ်နည်းများအပေါ်တွင် အခြေခံပါသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "redress",
+          "ipa": "/rɪˈdres/",
+          "mm": "နစ်နာမှုအတွက် တရားဝင်ကုစားဖြေရှင်းပေးမှု",
+          "exampleEn": "Citizens must have accessible legal channels to seek timely redress for administrative errors.",
+          "exampleMm": "ပြည်သူများသည် အုပ်ချုပ်ရေးဆိုင်ရာ အမှားအယွင်းများအတွက် အချိန်မီ တရားဝင်ကုစားဖြေရှင်းမှု ရယူနိုင်ရန် လွယ်ကူသော ဥပဒေလမ်းကြောင်းများ ရှိရမည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c1-u9-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Statutory Citations, Mandative Subjunctive & 'Not Only' Inversion",
+      "titleMm": "ဥပဒေကိုးကားခြင်း၊ Subjunctive ပြဋ္ဌာန်းချက်နှင့် 'Not Only' ပြောင်းပြန်ဝါကျ",
+      "ruleTitleEn": "Pursuant to + N | stipulate/mandate that + S + V1 | Not only + Aux + S + V, but … also …",
+      "ruleTitleMm": "Pursuant to (...နှင့်အညီ) | stipulate that + S + V1 (...ရန် ပြဋ္ဌာန်းသည်) | Not only + Aux + S + V (...သာမက)",
+      "explanationEn": "Use 'Pursuant to + noun' to ground an action in a specific law or clause. Verbs like 'stipulate', 'mandate', and 'require' take the formal subjunctive ('stipulates that the agency disclose' — bare infinitive, never 'discloses'). Fronted 'Not only' triggers subject-auxiliary inversion to highlight dual institutional benefits.",
+      "explanationMm": "လုပ်ဆောင်ချက်တစ်ခုကို ဥပဒေ သို့မဟုတ် ပုဒ်မတစ်ခုနှင့် ချိတ်ဆက်ကိုးကားရန် 'Pursuant to + နာမ်' ('...နှင့်အညီ') ကို သုံးသည်။ 'stipulate'၊ 'mandate' ကဲ့သို့ ကြိယာများနောက်မှ 'that' ဝါကျပိုင်းတွင် ကြိယာမူရင်း (V1 - s မပါ) ကို သုံးရသည်။ ဝါကျအစ 'Not only' ၏နောက်တွင် အကူကြိယာ + ကတ္တား ပြောင်းပြန်စီ၍ နှစ်ထပ်အကျိုးကျေးဇူးကို အလေးပေးဖော်ပြသည်။",
+      "formula": "Pursuant to [Law/Clause], …  |  stipulate that [S] + [V1]  |  Not only + [Aux] + [S] + [V], but … also …",
+      "examples": [
+        {
+          "en": "Pursuant to Section 14 of the statute, all tender awards must be published within seven days.",
+          "mm": "ပြဋ္ဌာန်းဥပဒေ ပုဒ်မ ၁၄ နှင့်အညီ တင်ဒါရွေးချယ်မှုအားလုံးကို ၇ ရက်အတွင်း ထုတ်ပြန်ကြေညာရမည်။"
+        },
+        {
+          "en": "The charter stipulates that the ombudsman remain independent of municipal departments.",
+          "mm": "ပဋိညာဉ်စာတမ်းတွင် ပြည်သူ့တိုင်ကြားစာစိစစ်ရေးမှူးသည် မြို့တော်ဌာနများမှ လွတ်လပ်စွာ ရပ်တည်ရမည်ဟု ပြဋ္ဌာန်းထားသည်။"
+        },
+        {
+          "en": "Not only does open bidding deter corruption, but it also strengthens institutional legitimacy.",
+          "mm": "ပွင့်လင်းသော တင်ဒါစနစ်သည် အဂတိလိုက်စားမှုကို တားဆီးပေးရုံသာမက အဖွဲ့အစည်း၏ တရားဝင်ယုံကြည်မှုကိုပါ ခိုင်မာစေသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u9-l1-s4",
+      "type": "mcq",
+      "titleEn": "Check 1: Mandative Subjunctive Accuracy",
+      "titleMm": "စစ်ဆေးချက် ၁ - Subjunctive ဥပဒေပြဋ္ဌာန်းချက် တိကျမှု",
+      "promptEn": "Which sentence uses the formal mandative subjunctive correctly after 'stipulates that'?",
+      "promptMm": "'stipulates that' နောက်တွင် တရားဝင် mandative subjunctive ကို သဒ္ဒါမှန်ကန်စွာ အသုံးပြုထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The statute stipulates that every contractor discloses beneficial ownership.",
+          "textMm": "discloses တွင် s ထည့်ထားသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "The statute stipulates that every contractor disclose beneficial ownership.",
+          "textMm": "ကန်ထရိုက်တာတိုင်းသည် အမှန်တကယ်ပိုင်ဆိုင်သူစာရင်းကို ထုတ်ဖော်ပြသရမည်ဟု ပြဋ္ဌာန်းဥပဒေက သတ်မှတ်ထားသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The statute stipulates that every contractor to disclose beneficial ownership.",
+          "textMm": "that နောက်တွင် 'to disclose' မသုံးရ"
+        },
+        {
+          "id": "d",
+          "textEn": "The statute stipulates that every contractor disclosed beneficial ownership.",
+          "textMm": "အတိတ်ကာလ 'disclosed' သုံးထားသည်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! In C1 legal English, 'stipulates that + singular subject + bare infinitive' ('every contractor disclose') is the exact standard.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ C1 ဥပဒေအင်္ဂလိပ်စာတွင် 'stipulates that + အနည်းကိန်းကတ္တား + မူရင်းကြိယာ' ('every contractor disclose' — s မပါ) သည် တိကျသော စံနှုန်းဖြစ်သည်။",
+      "srsSeed": {
+        "en": "pursuant to",
+        "mm": "...နှင့်အညီ / ...အရ (ဥပဒေ၊ ပုဒ်မကို ကိုးကားရာတွင်သုံး)",
+        "exampleEn": "Pursuant to the procurement statute, all tender awards must be published."
+      }
+    },
+    {
+      "id": "c1-u9-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Check 2: Type the Statutory & Inversion Linkers",
+      "titleMm": "စစ်ဆေးချက် ၂ - ဥပဒေကိုးကားမှုနှင့် ပြောင်းပြန်ဝါကျ စကားလုံးများ ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two exact words to complete this formal governance statement.",
+      "promptMm": "တရားဝင် အုပ်ချုပ်ရေးဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " to the administrative code, not only ",
+        " the board hear appeals, but it also grants timely redress."
+      ],
+      "correctAnswers": [
+        "Pursuant",
+        "does"
+      ],
+      "hintMm": "ပထမကွက်လပ် '...နှင့်အညီ' (P... စာလုံးကြီးဖြင့်) နှင့် ဒုတိယကွက်လပ် 'the board' အတွက် အနည်းကိန်းအကူကြိယာ (d...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Clean C1 legal precision! 'Pursuant to' anchors authority, and 'not only does the board hear' applies inversion accurately.",
+      "feedbackMm": "C1 ဥပဒေရေးရာ တိကျမှု အလွန်ကောင်းပါသည်။ 'Pursuant to' ဖြင့် ဥပဒေကိုးကားပြီး 'not only does the board hear' ဖြင့် ပြောင်းပြန်ဝါကျကို မှန်ကန်စွာ သုံးထားသည်။"
+    },
+    {
+      "id": "c1-u9-l1-s6",
+      "type": "word_order",
+      "titleEn": "Check 3: Assemble a 'Not Only' Inverted Clause",
+      "titleMm": "စစ်ဆေးချက် ၃ - 'Not Only' ပြောင်းပြန်ဝါကျ စီစဉ်တည်ဆောက်ပါ",
+      "promptEn": "Arrange the segments into a formal institutional statement.",
+      "promptMm": "စကားစုများကို တရားဝင် အဖွဲ့အစည်းဆိုင်ရာ ဝါကျတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "လွတ်လပ်သော ကြားဝင်ဖျန်ဖြေမှုသည် အငြင်းပွားမှုများကို ပိုမြန်စွာ ဖြေရှင်းပေးရုံသာမက ရင်းနှီးမြှုပ်နှံသူ ယုံကြည်မှုကိုပါ ကာကွယ်ပေးသည်။",
+      "scrambledWords": [
+        "Not only",
+        "but it also",
+        "does independent arbitration",
+        "protects investor confidence.",
+        "resolve disputes faster,"
+      ],
+      "correctOrder": [
+        "Not only",
+        "does independent arbitration",
+        "resolve disputes faster,",
+        "but it also",
+        "protects investor confidence."
+      ],
+      "feedbackEn": "Polished C1 syntax! Notice 'resolve' (bare infinitive after 'does') in the first half and 'protects' in the second.",
+      "feedbackMm": "C1 သဒ္ဒါတည်ဆောက်ပုံ အလွန်သပ်ရပ်ပါသည်။ ပထမအပိုင်းတွင် 'does' နောက်မှ မူရင်းကြိယာ 'resolve' နှင့် ဒုတိယအပိုင်းတွင် 'protects' ကို မှန်ကန်စွာ တွဲဖက်ထားသည်။"
+    },
+    {
+      "id": "c1-u9-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Complete",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "jurisdiction / statute / mandate",
+          "mm": "တရားစီရင်ပိုင်ခွင့် / ပြဋ္ဌာန်းဥပဒေ / တရားဝင်လုပ်ပိုင်ခွင့်"
+        },
+        {
+          "en": "arbitration / legitimacy / redress",
+          "mm": "ကြားဝင်ဖျန်ဖြေဆုံးဖြတ်ခြင်း / တရားဝင်ယုံကြည်မှု / နစ်နာမှုကုစားဖြေရှင်းမှု"
+        },
+        {
+          "en": "Pursuant to [Law/Clause], …",
+          "mm": "...ဥပဒေ/ပုဒ်မနှင့်အညီ..."
+        },
+        {
+          "en": "stipulate / mandate that + S + V1",
+          "mm": "...ရန် ဥပဒေအရ ပြဋ္ဌာန်းသတ်မှတ်သည်"
+        },
+        {
+          "en": "Not only + Aux + S + V, but … also …",
+          "mm": "...ရုံသာမက ...ကိုပါ (ပြောင်းပြန်ဝါကျ)"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-speaker Public Procurement Review Panel examining a municipal contract dispute at 1.05x speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် မြို့တော်အခြေခံအဆောက်အအုံ တင်ဒါအငြင်းပွားမှုတစ်ခုကို စိစစ်နေသည့် အများပြည်သူတင်ဒါစိစစ်ရေးအဖွဲ့၏ ဆွေးနွေးပွဲကို နားထောင်ကြည့်ပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "lessonId": "c1-u6-l2",
+  "unitId": "c1-u6",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Bioethics Committee Review",
+  "titleMm": "ဇီဝကျင့်ဝတ် ကော်မတီ စိစစ်ဆွေးနွေးပွဲ",
+  "xpReward": 25,
+  "nextLessonId": "c1-u6-l3",
+  "slides": [
+    {
+      "id": "c1-u6-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to High-Stakes Scientific Debate",
+      "titleMm": "အရေးကြီးသော သိပ္ပံဆိုင်ရာ ဆွေးနွေးငြင်းခုံမှုကို နားထောင်ခြင်း",
+      "scenarioEn": "Dr. Hnin Wai (Bioethics Chair), Prof. Aung Ko (Lead Researcher), and Dr. Zin Mar (Data Governance) evaluate a clinical AI and gene-therapy pilot.",
+      "scenarioMm": "ဒေါက်တာနှင်းဝေ (ဇီဝကျင့်ဝတ် ဥက္ကဋ္ဌ)၊ ပါမောက္ခအောင်ကို (ဦးဆောင်သုတေသီ) နှင့် ဒေါက်တာဇင်မာ (ဒေတာစီမံခန့်ခွဲမှု ကျွမ်းကျင်သူ) တို့က AI နှင့် မျိုးဗီဇကုထုံး စမ်းသပ်မှုတစ်ခုကို စိစစ်နေကြသည်။",
+      "goalEn": "Track nuanced conditions, concessions, and risk warnings spoken at 1.05x academic meeting speed.",
+      "goalMm": "1.05x ပညာရပ်ဆိုင်ရာ အစည်းအဝေးအမြန်နှုန်းဖြင့် ပြောဆိုသော သိမ်မွေ့သည့် ကန့်သတ်ချက်များ၊ လိုက်လျောမှုများနှင့် အန္တရာယ်သတိပေးချက်များကို ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c1-u6-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Committee's Conditions",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - ကော်မတီ၏ သတ်မှတ်ချက်များကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Listen without reading first. What two requirements must Prof. Aung Ko meet before approval is granted?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ ခွင့်ပြုချက်ရရှိရန် ပါမောက္ခအောင်ကို ဖြည့်ဆည်းရမည့် လိုအပ်ချက် ၂ ခုမှာ အဘယ်နည်း။",
+      "transcript": [
+        {
+          "speaker": "Dr. Hnin Wai",
+          "gender": "female",
+          "en": "Thank you both for presenting the Phase Two findings. The targeted therapy shows impressive efficacy, albeit across a narrow genetic profile.",
+          "mm": "အဆင့် (၂) စမ်းသပ်မှုရလဒ်များကို တင်ပြပေးတဲ့အတွက် နှစ်ဦးစလုံးကို ကျေးဇူးတင်ပါတယ်။ ဒီကုထုံးက မျိုးဗီဇအုပ်စု ကျဉ်းကျဉ်းလေးအတွင်းမှာပဲ ဖြစ်သော်ငြားလည်း အထင်ကြီးစရာကောင်းတဲ့ ထိရောက်မှုစွမ်းအားကို ပြသနေပါတယ်။"
+        },
+        {
+          "speaker": "Prof. Aung Ko",
+          "gender": "male",
+          "en": "Correct, Chair. Our autonomous screening algorithm also cut diagnostic wait times by forty percent, which could save critical weeks for oncology patients.",
+          "mm": "ဟုတ်ပါတယ် ဥက္ကဋ္ဌကြီး။ ကျွန်တော်တို့ရဲ့ ကိုယ်ပိုင်ဆုံးဖြတ်ချက်နဲ့ စိစစ်ပေးတဲ့ အယ်လ်ဂိုရီသမ်ကလည်း ရောဂါရှာဖွေစောင့်ဆိုင်းချိန်ကို ၄၀ ရာခိုင်နှုန်းအထိ လျှော့ချပေးနိုင်ခဲ့တာမို့ ကင်ဆာလူနာတွေအတွက် အရေးကြီးတဲ့ သီတင်းပတ်တွေကို ကယ်တင်ပေးနိုင်မှာပါ။"
+        },
+        {
+          "speaker": "Dr. Zin Mar",
+          "gender": "female",
+          "en": "Speed is compelling, Professor, yet we must proceed cautiously lest an opaque algorithm introduce irreversible diagnostic errors.",
+          "mm": "မြန်ဆန်မှုက ဆွဲဆောင်မှုရှိပါတယ် ပါမောက္ခကြီး၊ ဒါပေမဲ့ ပွင့်လင်းမြင်သာမှုမရှိတဲ့ အယ်လ်ဂိုရီသမ်ကြောင့် နောက်ပြန်လှည့်လို့မရတဲ့ ရောဂါရှာဖွေမှုအမှားတွေ ဖြစ်ပေါ်မလာစေဖို့ ကျွန်မတို့ သတိထားပြီး ရှေ့ဆက်ရပါမယ်။"
+        },
+        {
+          "speaker": "Prof. Aung Ko",
+          "gender": "male",
+          "en": "To clarify, the software never prescribes treatment independently. Every flagged case still requires a senior clinician's sign-off.",
+          "mm": "ရှင်းလင်းအောင် ပြောရရင် ဆော့ဖ်ဝဲက ကုသမှုကို သူ့ဘာသာသူ ညွှန်ကြားတာ မဟုတ်ပါဘူး။ စနစ်က သတိပေးလိုက်တဲ့ လူနာတိုင်းကို အကြီးတန်းဆရာဝန်တစ်ဦးက အတည်ပြုလက်မှတ်ထိုးပေးရဆဲပါ။"
+        },
+        {
+          "speaker": "Dr. Hnin Wai",
+          "gender": "female",
+          "en": "That safeguard helps. Still, our approval remains contingent upon independent data oversight and a plain-language consent form for every patient.",
+          "mm": "အဲဒီအကာအကွယ်က အထောက်အကူပြုပါတယ်။ ဒါပေမဲ့ ကျွန်မတို့ရဲ့ ခွင့်ပြုချက်ကတော့ လွတ်လပ်တဲ့ ဒေတာကြီးကြပ်စစ်ဆေးမှုနဲ့ လူနာတိုင်းအတွက် နားလည်လွယ်တဲ့ ဘာသာစကားနဲ့ ရေးထားတဲ့ သဘောတူခွင့်ပြုချက်ပုံစံ ရှိခြင်းအပေါ်မှာပဲ မူတည်နေပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Zin Mar",
+          "gender": "female",
+          "en": "Agreed. If we bypass transparent consent now, we risk setting a precedent that erodes public trust across the entire health system.",
+          "mm": "သဘောတူပါတယ်။ အခုချိန်မှာ ပွင့်လင်းမြင်သာတဲ့ သဘောတူခွင့်ပြုချက်ကို ကျော်လွှားလိုက်မယ်ဆိုရင် ကျန်းမာရေးစနစ်တစ်ခုလုံးအပေါ် ပြည်သူလူထုရဲ့ ယုံကြည်မှုကို ပျက်ပြားစေမယ့် ရှေ့ပြေးစံနမူနာတစ်ခု ဖြစ်သွားနိုင်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u6-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Trace 'Albeit', 'Lest' & 'Contingent Upon'",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - 'Albeit'၊ 'Lest' နှင့် 'Contingent Upon' တို့ကို လေ့လာပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Follow the bilingual transcript and notice how speakers balance scientific promise with ethical safeguards.",
+      "contextHintMm": "နှစ်ဘာသာ စာသားကို လိုက်ကြည့်ရင်း ပြောဆိုသူများက သိပ္ပံဆိုင်ရာ အလားအလာနှင့် ကျင့်ဝတ်အကာအကွယ်များကို မည်သို့ ချိန်ညှိပြောဆိုသည်ကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Hnin Wai",
+          "gender": "female",
+          "en": "Thank you both for presenting the Phase Two findings. The targeted therapy shows impressive efficacy, albeit across a narrow genetic profile.",
+          "mm": "အဆင့် (၂) စမ်းသပ်မှုရလဒ်များကို တင်ပြပေးတဲ့အတွက် နှစ်ဦးစလုံးကို ကျေးဇူးတင်ပါတယ်။ ဒီကုထုံးက မျိုးဗီဇအုပ်စု ကျဉ်းကျဉ်းလေးအတွင်းမှာပဲ ဖြစ်သော်ငြားလည်း အထင်ကြီးစရာကောင်းတဲ့ ထိရောက်မှုစွမ်းအားကို ပြသနေပါတယ်။"
+        },
+        {
+          "speaker": "Prof. Aung Ko",
+          "gender": "male",
+          "en": "Correct, Chair. Our autonomous screening algorithm also cut diagnostic wait times by forty percent, which could save critical weeks for oncology patients.",
+          "mm": "ဟုတ်ပါတယ် ဥက္ကဋ္ဌကြီး။ ကျွန်တော်တို့ရဲ့ ကိုယ်ပိုင်ဆုံးဖြတ်ချက်နဲ့ စိစစ်ပေးတဲ့ အယ်လ်ဂိုရီသမ်ကလည်း ရောဂါရှာဖွေစောင့်ဆိုင်းချိန်ကို ၄၀ ရာခိုင်နှုန်းအထိ လျှော့ချပေးနိုင်ခဲ့တာမို့ ကင်ဆာလူနာတွေအတွက် အရေးကြီးတဲ့ သီတင်းပတ်တွေကို ကယ်တင်ပေးနိုင်မှာပါ။"
+        },
+        {
+          "speaker": "Dr. Zin Mar",
+          "gender": "female",
+          "en": "Speed is compelling, Professor, yet we must proceed cautiously lest an opaque algorithm introduce irreversible diagnostic errors.",
+          "mm": "မြန်ဆန်မှုက ဆွဲဆောင်မှုရှိပါတယ် ပါမောက္ခကြီး၊ ဒါပေမဲ့ ပွင့်လင်းမြင်သာမှုမရှိတဲ့ အယ်လ်ဂိုရီသမ်ကြောင့် နောက်ပြန်လှည့်လို့မရတဲ့ ရောဂါရှာဖွေမှုအမှားတွေ ဖြစ်ပေါ်မလာစေဖို့ ကျွန်မတို့ သတိထားပြီး ရှေ့ဆက်ရပါမယ်။"
+        },
+        {
+          "speaker": "Prof. Aung Ko",
+          "gender": "male",
+          "en": "To clarify, the software never prescribes treatment independently. Every flagged case still requires a senior clinician's sign-off.",
+          "mm": "ရှင်းလင်းအောင် ပြောရရင် ဆော့ဖ်ဝဲက ကုသမှုကို သူ့ဘာသာသူ ညွှန်ကြားတာ မဟုတ်ပါဘူး။ စနစ်က သတိပေးလိုက်တဲ့ လူနာတိုင်းကို အကြီးတန်းဆရာဝန်တစ်ဦးက အတည်ပြုလက်မှတ်ထိုးပေးရဆဲပါ။"
+        },
+        {
+          "speaker": "Dr. Hnin Wai",
+          "gender": "female",
+          "en": "That safeguard helps. Still, our approval remains contingent upon independent data oversight and a plain-language consent form for every patient.",
+          "mm": "အဲဒီအကာအကွယ်က အထောက်အကူပြုပါတယ်။ ဒါပေမဲ့ ကျွန်မတို့ရဲ့ ခွင့်ပြုချက်ကတော့ လွတ်လပ်တဲ့ ဒေတာကြီးကြပ်စစ်ဆေးမှုနဲ့ လူနာတိုင်းအတွက် နားလည်လွယ်တဲ့ ဘာသာစကားနဲ့ ရေးထားတဲ့ သဘောတူခွင့်ပြုချက်ပုံစံ ရှိခြင်းအပေါ်မှာပဲ မူတည်နေပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Zin Mar",
+          "gender": "female",
+          "en": "Agreed. If we bypass transparent consent now, we risk setting a precedent that erodes public trust across the entire health system.",
+          "mm": "သဘောတူပါတယ်။ အခုချိန်မှာ ပွင့်လင်းမြင်သာတဲ့ သဘောတူခွင့်ပြုချက်ကို ကျော်လွှားလိုက်မယ်ဆိုရင် ကျန်းမာရေးစနစ်တစ်ခုလုံးအပေါ် ပြည်သူလူထုရဲ့ ယုံကြည်မှုကို ပျက်ပြားစေမယ့် ရှေ့ပြေးစံနမူနာတစ်ခု ဖြစ်သွားနိုင်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u6-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Scientific Stress Patterns for Myanmar Speakers",
+      "titleMm": "မြန်မာစကားပြောသူများအတွက် သိပ္ပံဝေါဟာရ အသံဖိအားပုံစံများ",
+      "focusSound": "Multi-syllable stress in EF-fi-ca-cy, au-TON-o-mous & PRE-ce-dent",
+      "tipEn": "In C1 scientific English, misplaced stress can blur meaning. Put primary stress on the FIRST syllable of 'efficacy' (EF-fi-ca-cy) and 'precedent' (PRE-ce-dent, noun), and on the SECOND syllable of 'autonomous' (au-TON-o-mous). Avoid stressing the final syllable.",
+      "tipMm": "C1 သိပ္ပံအင်္ဂလိပ်စာတွင် အသံဖိအား (stress) နေရာမှားပါက အဓိပ္ပာယ် မရှင်းလင်းတတ်ပါ။ 'efficacy' (အက်ဖ်-ဖိ-က-စီ) နှင့် နာမ်ဖြစ်သော 'precedent' (ပရက်-စိ-ဒန့်) တို့တွင် ပထမအသံကို ဖိပြောပြီး 'autonomous' (အော်-တော-န-မတ်စ်) တွင် ဒုတိယအသံကို ဖိပြောပါ။ နောက်ဆုံးအသံကို မဖိမိစေရန် သတိပြုပါ။",
+      "examples": [
+        {
+          "word": "efficacy",
+          "ipa": "/ˈef.ɪ.kə.si/",
+          "mmGuide": "အက်ဖ်-ဖိ-က-စီ (ပထမအသံ ဖိပါ)"
+        },
+        {
+          "word": "autonomous",
+          "ipa": "/ɔːˈtɒn.ə.məs/",
+          "mmGuide": "အော်-တော-န-မတ်စ် (ဒုတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "precedent",
+          "ipa": "/ˈpres.ɪ.dənt/",
+          "mmGuide": "ပရက်-စိ-ဒန့် (နာမ်ဖြစ်၍ ပထမအသံ ဖိပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c1-u6-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Committee Conditions",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ - ကော်မတီ၏ သတ်မှတ်ချက်များ",
+      "promptEn": "What is the committee's approval strictly contingent upon?",
+      "promptMm": "ကော်မတီ၏ ခွင့်ပြုချက်သည် မည်သည့်အချက်များအပေါ်တွင် တင်းကျပ်စွာ မူတည်နေသနည်း။",
+      "audioText": "Still, our approval remains contingent upon independent data oversight and a plain-language consent form for every patient.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Cutting diagnostic wait times by fifty percent",
+          "textMm": "ရောဂါရှာဖွေစောင့်ဆိုင်းချိန်ကို ၅၀ ရာခိုင်နှုန်း လျှော့ချခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Independent data oversight and a plain-language patient consent form",
+          "textMm": "လွတ်လပ်သော ဒေတာကြီးကြပ်စစ်ဆေးမှုနှင့် လူနာနားလည်လွယ်သော သဘောတူခွင့်ပြုချက်ပုံစံ"
+        },
+        {
+          "id": "c",
+          "textEn": "Removing senior clinicians from the review loop",
+          "textMm": "အကြီးတန်းဆရာဝန်များကို စစ်ဆေးမှုလုပ်ငန်းစဉ်မှ ဖယ်ရှားခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Publishing the algorithm's source code publicly first",
+          "textMm": "အယ်လ်ဂိုရီသမ်၏ ကုဒ်ကို အများပြည်သူထံ အရင်ထုတ်ပြန်ခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Dr. Hnin Wai explicitly ties approval to both independent data oversight and plain-language consent.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ ဒေါက်တာနှင်းဝေက လွတ်လပ်သော ဒေတာကြီးကြပ်မှုနှင့် နားလည်လွယ်သော သဘောတူခွင့်ပြုချက် နှစ်ခုစလုံးအပေါ် ခွင့်ပြုချက်မူတည်ကြောင်း ရှင်းလင်းစွာ ပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c1-u6-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Degree of Autonomy",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ - ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့် အတိုင်းအတာ",
+      "promptEn": "Listen to Prof. Aung Ko's clarification and decide whether the statement is True or False.",
+      "promptMm": "ပါမောက္ခအောင်ကို၏ ရှင်းလင်းချက်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "audioText": "To clarify, the software never prescribes treatment independently. Every flagged case still requires a senior clinician's sign-off.",
+      "statementEn": "The AI screening system automatically prescribes oncology treatment without a doctor's approval.",
+      "statementMm": "AI စိစစ်ရေးစနစ်သည် ဆရာဝန်၏ ခွင့်ပြုချက်မပါဘဲ ကင်ဆာကုသမှုကို အလိုအလျောက် ညွှန်ကြားပေးသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Prof. Aung Ko clarifies that it never prescribes independently and always requires a senior clinician's sign-off.",
+      "feedbackMm": "မှားပါသည်။ ဆော့ဖ်ဝဲသည် ကုသမှုကို သူ့ဘာသာသူ မညွှန်ကြားဘဲ အကြီးတန်းဆရာဝန်၏ အတည်ပြုလက်မှတ် အမြဲလိုအပ်ကြောင်း ပါမောက္ခအောင်ကိုက ရှင်းပြခဲ့သည်။"
+    },
+    {
+      "id": "c1-u6-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capture the Exact Risk Warning",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ - အန္တရာယ်သတိပေးချက် စကားလုံးများကို ဖြည့်ပါ",
+      "promptEn": "Listen carefully and type the two exact words Dr. Zin Mar uses.",
+      "promptMm": "သေချာနားထောင်ပြီး ဒေါက်တာဇင်မာ အသုံးပြုသွားသော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "audioText": "Speed is compelling, Professor, yet we must proceed cautiously lest an opaque algorithm introduce irreversible diagnostic errors.",
+      "mode": "type",
+      "sentenceParts": [
+        "Yet we must proceed cautiously ",
+        " an opaque algorithm introduce ",
+        " diagnostic errors."
+      ],
+      "correctAnswers": [
+        "lest",
+        "irreversible"
+      ],
+      "hintMm": "ပထမကွက်လပ် 'မဖြစ်စေရန်' (l...) နှင့် ဒုတိယကွက်လပ် 'နောက်ပြန်လှည့်၍မရသော' (i...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great ear! Notice how 'lest an opaque algorithm introduce' keeps 'introduce' in the bare infinitive.",
+      "feedbackMm": "နားထောင်စွမ်းရည် အလွန်ကောင်းပါသည်။ 'lest an opaque algorithm introduce' တွင် 'introduce' ကို s မပါဘဲ မူရင်းအတိုင်း သုံးထားသည်ကို သတိပြုပါ။"
+    },
+    {
+      "id": "c1-u6-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Complete",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "impressive efficacy, albeit across a narrow profile",
+          "mm": "မျိုးဗီဇအုပ်စု ကျဉ်းမြောင်းသော်ငြားလည်း ထူးခြားသော ထိရောက်မှု"
+        },
+        {
+          "en": "proceed cautiously lest ... introduce irreversible errors",
+          "mm": "နောက်ပြန်လှည့်မရသော အမှားများ မဖြစ်စေရန် သတိထားရှေ့ဆက်သည်"
+        },
+        {
+          "en": "requires a senior clinician's sign-off",
+          "mm": "အကြီးတန်းဆရာဝန်၏ အတည်ပြုလက်မှတ် လိုအပ်သည်"
+        },
+        {
+          "en": "erodes public trust across the health system",
+          "mm": "ကျန်းမာရေးစနစ်တစ်ခုလုံးအပေါ် ပြည်သူ့ယုံကြည်မှုကို ပျက်ပြားစေသည်"
+        }
+      ],
+      "closingNoteEn": "Now let's move to Speaking, where you will defend ethical guardrails in a live bioethics panel.",
+      "closingNoteMm": "ယခု စကားပြောသင်ခန်းစာတွင် ဇီဝကျင့်ဝတ် ဆွေးနွေးပွဲတစ်ခု၌ ကျင့်ဝတ်စည်းမျဉ်းများကို ကိုယ်တိုင် ခုခံဆွေးနွေးကြည့်ကြပါမည်။"
+    }
+  ]
+}

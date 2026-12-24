@@ -1,0 +1,234 @@
+{
+  "lessonId": "c2-u10-l6",
+  "unitId": "c2-u10",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Bioethics, Public Health Governance & Global Equity: Unit Boss Quiz",
+  "titleMm": "ဇီဝကျင့်ဝတ်၊ ပြည်သူ့ကျန်းမာရေး အုပ်ချုပ်မှုနှင့် ကမ္ဘာလုံးဆိုင်ရာ တန်းတူညီမျှမှု — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u11-l1",
+  "slides": [
+    {
+      "id": "c2-u10-l6-s1",
+      "type": "mcq",
+      "titleEn": "Q1: Core Lexicon",
+      "titleMm": "မေးခွန်း ၁ — အဓိကဝေါဟာရ",
+      "promptEn": "Which term refers to the duty of clinicians to act actively for a patient's well-being?",
+      "promptMm": "လူနာ၏ ကောင်းကျိုးအတွက် တက်ကြွစွာ ဆောင်ရွက်ပေးရန် တာဝန်ကို မည်သည့်ဝေါဟာရဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "beneficence"
+        },
+        {
+          "id": "b",
+          "text": "triage"
+        },
+        {
+          "id": "c",
+          "text": "surveillance"
+        },
+        {
+          "id": "d",
+          "text": "precedent"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Beneficence means promoting well-being, beyond merely avoiding harm.",
+      "feedbackMm": "မှန်ပါတယ်။ Beneficence သည် ကောင်းကျိုးဆောင်ရွက်ပေးရန် တာဝန်ကို ဆိုလိုပါသည်။"
+    },
+    {
+      "id": "c2-u10-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Q2: Concession & Precaution",
+      "titleMm": "မေးခွန်း ၂ — လက်ခံစကားနှင့် ကြိုတင်သတိပေးချက်",
+      "promptEn": "Type the two connectors that complete the policy sentence.",
+      "promptMm": "မူဝါဒဝါကျကို မှန်ကန်သော ချိတ်ဆက်စကားလုံးနှစ်ခုဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " resources are tight, protocols stay transparent ",
+        " citizens lose confidence."
+      ],
+      "correctAnswers": [
+        "Even granting that",
+        "lest"
+      ],
+      "hintMm": "'Even granting that' နှင့် 'lest' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Spot on.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l6-s3",
+      "type": "word_order",
+      "titleEn": "Q3: Formal Inversion",
+      "titleMm": "မေးခွန်း ၃ — အလေးအနက်တိုးမြှင့်ဝါကျ",
+      "promptEn": "Arrange the words into a formal inverted sentence.",
+      "promptMm": "တရားဝင် အလေးအနက်တိုးမြှင့်ဝါကျ ဖြစ်အောင် စီပါ။",
+      "meaningMm": "ပွင့်လင်းမြင်သာသော ဦးစားပေးခွဲခြားမှုသည် မျက်နှာလိုက်မှုကို ကာကွယ်ပေးရုံသာမက အများပြည်သူယုံကြည်မှုကိုပါ တည်ဆောက်ပေးသည်။",
+      "scrambledWords": [
+        "builds public trust.",
+        "prevent bias,",
+        "does fair triage",
+        "Not only",
+        "but it also"
+      ],
+      "correctOrder": [
+        "Not only",
+        "does fair triage",
+        "prevent bias,",
+        "but it also",
+        "builds public trust."
+      ],
+      "feedbackEn": "Clean inversion.",
+      "feedbackMm": "အလွန်ကောင်းမွန်သော ဝါကျတည်ဆောက်မှု ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l6-s4",
+      "type": "true_false",
+      "titleEn": "Q4: Reading Verification",
+      "titleMm": "မေးခွန်း ၄ — ဖတ်ရှုနားလည်မှု စစ်ဆေးချက်",
+      "promptEn": "Decide whether the statement matches Dr. Yee Mon's essay.",
+      "promptMm": "ဒေါက်တာရီမွန်၏ ဆောင်းပါးနှင့် ကိုက်ညီမှု ရှိမရှိ ဆုံးဖြတ်ပါ။",
+      "statementEn": "Treating citizens purely as statistical inputs strengthens public cooperation during outbreaks.",
+      "statementMm": "ကူးစက်ရောဂါဖြစ်ပွားချိန်တွင် နိုင်ငံသားများကို ကိန်းဂဏန်းသက်သက်အဖြစ် သဘောထားခြင်းက အများပြည်သူပူးပေါင်းဆောင်ရွက်မှုကို ပိုမိုခိုင်မာစေသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. It breeds resistance that undermines containment.",
+      "feedbackMm": "မှားပါတယ်။ ကန့်ကွက်မှုများဖြစ်ပေါ်စေပြီး ရောဂါထိန်းချုပ်ရေးကို အားနည်းစေပါသည်။"
+    },
+    {
+      "id": "c2-u10-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Q5: Glossary Match",
+      "titleMm": "မေးခွန်း ၅ — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Pair each term with its Burmese equivalent.",
+      "promptMm": "ဝေါဟာရများကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "non-maleficence",
+          "rightMm": "အန္တရာယ်မပြုခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "patent waiver",
+          "rightMm": "မူပိုင်ခွင့် ယာယီကင်းလွတ်ခွင့်"
+        },
+        {
+          "id": "p3",
+          "leftEn": "allocative justice",
+          "rightMm": "တရားမျှတစွာ ခွဲဝေပေးမှု"
+        },
+        {
+          "id": "p4",
+          "leftEn": "surveillance",
+          "rightMm": "ရောဂါဖြစ်ပွားမှု စောင့်ကြည့်ထောက်လှမ်းခြင်း"
+        }
+      ],
+      "feedbackEn": "All four paired accurately.",
+      "feedbackMm": "၄ ခုလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l6-s6",
+      "type": "mcq",
+      "titleEn": "Q6: Listening Recall",
+      "titleMm": "မေးခွန်း ၆ — နားထောင်မှု ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Listen to Daw May Thu and identify the benefit of pooled procurement with transparent triage.",
+      "promptMm": "ဒေါ်မေသူ၏ စကားကို နားထောင်ပြီး စုပေါင်းဝယ်ယူမှုနှင့် ပွင့်လင်းမြင်သာသော ဦးစားပေးခွဲခြားမှု၏ အကျိုးကျေးဇူးကို ရွေးပါ။",
+      "audioText": "That is why pooled procurement paired with transparent triage works best. Not only does it reward early R&D, but it also reserves doses for frontline health workers everywhere.",
+      "options": [
+        {
+          "id": "a",
+          "text": "It rewards early R&D while reserving doses for frontline health workers everywhere."
+        },
+        {
+          "id": "b",
+          "text": "It replaces all vaccine factories with imports."
+        },
+        {
+          "id": "c",
+          "text": "It awards doses exclusively to the highest bidder."
+        },
+        {
+          "id": "d",
+          "text": "It eliminates clinical safety trials."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact recall.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Q7: Bioethics Lexicon",
+      "titleMm": "မေးခွန်း ၇ — ဇီဝကျင့်ဝတ်ဝေါဟာရ ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the noun meaning responsible management of shared resources for future generations.",
+      "promptMm": "အနာဂတ်မျိုးဆက်များအတွက် အရင်းအမြစ်များကို တာဝန်ယူစီမံထိန်းသိမ်းမှုဟု အဓိပ္ပာယ်ရသော နာမ်ကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Responsible antibiotic ",
+        " preserves life-saving treatments for future decades."
+      ],
+      "correctAnswers": [
+        "stewardship"
+      ],
+      "hintMm": "'s' နှင့် စသော ဝေါဟာရကို ဖြည့်ပါ။",
+      "feedbackEn": "Precise lexical recall.",
+      "feedbackMm": "တိကျမှန်ကန်သော ဝေါဟာရ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l6-s8",
+      "type": "mcq",
+      "titleEn": "Q8: Ethical Register",
+      "titleMm": "မေးခွန်း ၈ — ကျင့်ဝတ်အပြောအဆို အဆင့်အတန်း",
+      "promptEn": "Which sentence best exemplifies formal bioethics concession?",
+      "promptMm": "မည်သည့်ဝါကျသည် တရားဝင် ဇီဝကျင့်ဝတ်ဆိုင်ရာ လက်ခံအသိအမှတ်ပြု အသုံးအနှုန်းကို အကောင်းဆုံး ပြသသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "Even granting the urgent timeline, consent cannot be waived lest public trust collapse."
+        },
+        {
+          "id": "b",
+          "text": "Obviously nobody has time for consent forms when things get busy."
+        },
+        {
+          "id": "c",
+          "text": "We simply do not care about speed during emergencies."
+        },
+        {
+          "id": "d",
+          "text": "All safety standards are totally pointless in a surge."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Balanced, formal, and precise.",
+      "feedbackMm": "မျှတ၊ တရားဝင်ပြီး တိကျသော အသုံးအနှုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u10-l6-s9",
+      "type": "word_order",
+      "titleEn": "Q9: Final Synthesis",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးပေါင်းစပ်ဝါကျ",
+      "promptEn": "Arrange the closing synthesis sentence.",
+      "promptMm": "နိဂုံးချုပ်ပေါင်းစပ်ဝါကျကို အစီအစဉ်တကျ စီပါ။",
+      "meaningMm": "ထိခိုက်လွယ်သောလူနာများ အန္တရာယ်များကို နားလည်မှုမလွဲစေရန် သဘောတူညီချက်ကို ရိုးရှင်းစွာ ရှင်းပြရမည်။",
+      "scrambledWords": [
+        "be explained plainly",
+        "lest patients",
+        "Consent must",
+        "misunderstand the risks."
+      ],
+      "correctOrder": [
+        "Consent must",
+        "be explained plainly",
+        "lest patients",
+        "misunderstand the risks."
+      ],
+      "feedbackEn": "Unit 10 mastered!",
+      "feedbackMm": "အခန်း ၁၀ ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

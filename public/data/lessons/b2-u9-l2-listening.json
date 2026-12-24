@@ -1,0 +1,231 @@
+{
+  "lessonId": "b2-u9-l2",
+  "unitId": "b2-u9",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Startup Post-Launch Debrief",
+  "titleMm": "ထုတ်ကုန်သစ်မိတ်ဆက်ပြီးနောက် ပြန်လည်သုံးသပ်ဆွေးနွေးပွဲ",
+  "xpReward": 25,
+  "nextLessonId": "b2-u9-l3",
+  "slides": [
+    {
+      "id": "b2-u9-l2-s1",
+      "type": "intro",
+      "titleEn": "Turning Early User Data into a Smart Pivot",
+      "titleMm": "အသုံးပြုသူအချက်အလက်များမှ ဗျူဟာမြောက် Pivot ဖန်တီးခြင်း",
+      "scenarioEn": "Indie founder Ko Min Thu, UX researcher Ma Yadanar, and startup mentor U Zaw review the first six weeks of an artisan delivery app—and discover why narrowing to a corporate gifting niche unlocked real growth.",
+      "scenarioMm": "စွန့်ဦးတည်ထောင်သူ ကိုမင်းသူ၊ UX သုတေသီ မရတနာနှင့် လမ်းညွှန်ပညာရှင် ဦးဇော်တို့ လက်မှုပစ္စည်းပို့ဆောင်ရေးအက်ပ်၏ ပထမခြောက်ပတ်ရလဒ်ကို သုံးသပ်ပြီး ကုမ္ပဏီလက်ဆောင်ဈေးကွက်သို့ ပြောင်းလဲခြင်းက ဘာကြောင့်တိုးတက်မှုရစေသနည်း ဆွေးနွေးနေကြပါသည်။",
+      "goalEn": "Follow Future-in-the-Past explanations, 'whereby' business models, and product metrics at natural 1.0x speed.",
+      "goalMm": "သဘာဝအမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုသော ထုတ်ကုန်ပြောင်းလဲမှုအကြောင်းရင်းနှင့် စီးပွားရေးပုံစံရှင်းလင်းချက်များကို နားလည်ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u9-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Pivot & New Model",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ဦးတည်ချက်ပြောင်းလဲမှုနှင့် စနစ်အသစ်ကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Focus on what the founders originally planned to build, what user testing revealed, and the new niche they pivoted into.",
+      "contextHintMm": "မူလက ဘာတည်ဆောက်ရန် စီစဉ်ခဲ့သနည်း၊ စမ်းသပ်မှုက ဘာပြသသနည်းနှင့် မည်သည့်သီးသန့်ဈေးကွက်သို့ ပြောင်းလဲလိုက်သနည်း အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "U Zaw",
+          "gender": "male",
+          "en": "Walk me through the last six weeks, Ko Min Thu. You were going to build a massive consumer marketplace for local crafts, right?",
+          "mm": "ပြီးခဲ့တဲ့ ခြောက်ပတ်အခြေအနေလေး ရှင်းပြပါဦး ကိုမင်းသူ။ မူလက ပြည်တွင်းလက်မှုပစ္စည်းတွေအတွက် ဈေးကွက်ကြီးတစ်ခု ဆောက်မယ်လို့ စီစဉ်ခဲ့တာမဟုတ်လား။"
+        },
+        {
+          "speaker": "Ko Min Thu",
+          "gender": "male",
+          "en": "We were! Our prototype was supposed to cover forty categories, yet individual shoppers browsed once and rarely came back. Acquisition costs were simply too high.",
+          "mm": "ဟုတ်ပါတယ်! ကျွန်တော်တို့နမူနာအက်ပ်က အမျိုးအစား ၄၀ လောက်ထည့်ဖို့ စီစဉ်ခဲ့ပေမယ့် တစ်ဦးချင်းဝယ်သူတွေက တစ်ခါပဲကြည့်ပြီး ပြန်လာခဲတယ်။ ဖောက်သည်သစ်ရှာရတဲ့စရိတ်ကလည်း အရမ်းမြင့်နေတယ်။"
+        },
+        {
+          "speaker": "Ma Yadanar",
+          "gender": "female",
+          "en": "During user interviews, though, we spotted an unexpected niche. HR teams at Yangon and Mandalay offices kept ordering handmade gift boxes for client onboarding and staff milestones.",
+          "mm": "ဒါပေမဲ့ အသုံးပြုသူအင်တာဗျူးတွေလုပ်ရင်း မထင်မှတ်ထားတဲ့ သီးသန့်ဈေးကွက်တစ်ခု တွေ့ခဲ့တယ်။ ရန်ကုန်နဲ့ မန္တလေးက HR အဖွဲ့တွေက ဖောက်သည်ကြိုဆိုပွဲနဲ့ ဝန်ထမ်းဂုဏ်ပြုပွဲတွေအတွက် လက်မှုလက်ဆောင်ဘူးတွေ ဆက်တိုက်မှာနေကြတာပါ။"
+        },
+        {
+          "speaker": "U Zaw",
+          "gender": "male",
+          "en": "Aha—so you decided to pivot toward corporate gifting. How did you make the workflow scalable without hiring a huge operations team?",
+          "mm": "အော်—ဒါကြောင့် ကုမ္ပဏီလက်ဆောင်ပို့ဆောင်ရေးဘက်ကို ပြောင်းလိုက်တာကိုး။ ဝန်ထမ်းအများကြီးမခန့်ဘဲ လုပ်ငန်းတိုးချဲ့နိုင်အောင် ဘယ်လိုစီစဉ်ခဲ့ကြလဲ။"
+        },
+        {
+          "speaker": "Ko Min Thu",
+          "gender": "male",
+          "en": "We iterated on the checkout flow and built a simple portal whereby offices select a quarterly budget and schedule recurring boxes automatically.",
+          "mm": "ကျွန်တော်တို့ အမှာစာစနစ်ကို ပြန်ပြင်ပြီး ရုံးတွေအနေနဲ့ သုံးလပတ်ဘတ်ဂျက်ရွေးချယ်ကာ လစဉ်လက်ဆောင်ဘူးတွေကို အလိုအလျောက်ချိန်ထားနိုင်တဲ့ ပေါ်တယ်လေးတစ်ခု ဆောက်လိုက်ပါတယ်။"
+        },
+        {
+          "speaker": "Ma Yadanar",
+          "gender": "female",
+          "en": "Since that pivot, we've gained real traction—twelve recurring corporate accounts in four weeks, with ninety-percent retention.",
+          "mm": "အဲဒီလို ပြောင်းလဲလိုက်ပြီးနောက်ပိုင်း တကယ့်တိုးတက်မှုအရှိန် ရလာပါတယ်—လေးပတ်အတွင်း ပုံမှန်မှာယူတဲ့ ကုမ္ပဏီဖောက်သည် ၁၂ ခုရပြီး ပြန်လည်ဝယ်ယူမှုနှုန်း ၉၀% ရှိနေပါပြီ။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u9-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Future-in-the-Past & 'Whereby'",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — Future-in-the-Past နှင့် 'Whereby' ကို ရှာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice 'were going to build', 'was supposed to cover', 'iterated on', and 'a simple portal whereby offices select…'.",
+      "contextHintMm": "'were going to build'၊ 'was supposed to cover'၊ 'iterated on' နှင့် 'a simple portal whereby…' တို့ကို သတိပြုနားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "U Zaw",
+          "gender": "male",
+          "en": "Walk me through the last six weeks, Ko Min Thu. You were going to build a massive consumer marketplace for local crafts, right?",
+          "mm": "ပြီးခဲ့တဲ့ ခြောက်ပတ်အခြေအနေလေး ရှင်းပြပါဦး ကိုမင်းသူ။ မူလက ပြည်တွင်းလက်မှုပစ္စည်းတွေအတွက် ဈေးကွက်ကြီးတစ်ခု ဆောက်မယ်လို့ စီစဉ်ခဲ့တာမဟုတ်လား။"
+        },
+        {
+          "speaker": "Ko Min Thu",
+          "gender": "male",
+          "en": "We were! Our prototype was supposed to cover forty categories, yet individual shoppers browsed once and rarely came back. Acquisition costs were simply too high.",
+          "mm": "ဟုတ်ပါတယ်! ကျွန်တော်တို့နမူနာအက်ပ်က အမျိုးအစား ၄၀ လောက်ထည့်ဖို့ စီစဉ်ခဲ့ပေမယ့် တစ်ဦးချင်းဝယ်သူတွေက တစ်ခါပဲကြည့်ပြီး ပြန်လာခဲတယ်။ ဖောက်သည်သစ်ရှာရတဲ့စရိတ်ကလည်း အရမ်းမြင့်နေတယ်။"
+        },
+        {
+          "speaker": "Ma Yadanar",
+          "gender": "female",
+          "en": "During user interviews, though, we spotted an unexpected niche. HR teams at Yangon and Mandalay offices kept ordering handmade gift boxes for client onboarding and staff milestones.",
+          "mm": "ဒါပေမဲ့ အသုံးပြုသူအင်တာဗျူးတွေလုပ်ရင်း မထင်မှတ်ထားတဲ့ သီးသန့်ဈေးကွက်တစ်ခု တွေ့ခဲ့တယ်။ ရန်ကုန်နဲ့ မန္တလေးက HR အဖွဲ့တွေက ဖောက်သည်ကြိုဆိုပွဲနဲ့ ဝန်ထမ်းဂုဏ်ပြုပွဲတွေအတွက် လက်မှုလက်ဆောင်ဘူးတွေ ဆက်တိုက်မှာနေကြတာပါ။"
+        },
+        {
+          "speaker": "U Zaw",
+          "gender": "male",
+          "en": "Aha—so you decided to pivot toward corporate gifting. How did you make the workflow scalable without hiring a huge operations team?",
+          "mm": "အော်—ဒါကြောင့် ကုမ္ပဏီလက်ဆောင်ပို့ဆောင်ရေးဘက်ကို ပြောင်းလိုက်တာကိုး။ ဝန်ထမ်းအများကြီးမခန့်ဘဲ လုပ်ငန်းတိုးချဲ့နိုင်အောင် ဘယ်လိုစီစဉ်ခဲ့ကြလဲ။"
+        },
+        {
+          "speaker": "Ko Min Thu",
+          "gender": "male",
+          "en": "We iterated on the checkout flow and built a simple portal whereby offices select a quarterly budget and schedule recurring boxes automatically.",
+          "mm": "ကျွန်တော်တို့ အမှာစာစနစ်ကို ပြန်ပြင်ပြီး ရုံးတွေအနေနဲ့ သုံးလပတ်ဘတ်ဂျက်ရွေးချယ်ကာ လစဉ်လက်ဆောင်ဘူးတွေကို အလိုအလျောက်ချိန်ထားနိုင်တဲ့ ပေါ်တယ်လေးတစ်ခု ဆောက်လိုက်ပါတယ်။"
+        },
+        {
+          "speaker": "Ma Yadanar",
+          "gender": "female",
+          "en": "Since that pivot, we've gained real traction—twelve recurring corporate accounts in four weeks, with ninety-percent retention.",
+          "mm": "အဲဒီလို ပြောင်းလဲလိုက်ပြီးနောက်ပိုင်း တကယ့်တိုးတက်မှုအရှိန် ရလာပါတယ်—လေးပတ်အတွင်း ပုံမှန်မှာယူတဲ့ ကုမ္ပဏီဖောက်သည် ၁၂ ခုရပြီး ပြန်လည်ဝယ်ယူမှုနှုန်း ၉၀% ရှိနေပါပြီ။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u9-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Pronouncing Startup & Product Terms Accurately",
+      "titleMm": "အသံထွက်လေ့ကျင့်ချက် — Startup နှင့် ထုတ်ကုန်ဝေါဟာရများ ထွက်ဆိုပုံ",
+      "focusSound": "NICHE (/niːʃ/), PRO-to-type, and IT-er-ate",
+      "tipEn": "Watch out for 'niche': in international business English it is most commonly pronounced /niːʃ/ (rhyming with 'leash'), with a soft 'sh' at the end. Keep first-syllable stress strong in 'PRO-to-type' and 'IT-er-ate'.",
+      "tipMm": "'niche' ကို နိုင်ငံတကာစီးပွားရေးအင်္ဂလိပ်မှာ 'နိရှ်' (/niːʃ/ — နောက်ဆုံး ch ကို 'ရှ်' အသံ) လို့ အများဆုံးထွက်ပါတယ်။ 'PRO-to-type' နဲ့ 'IT-er-ate' မှာတော့ ပထမအသံကို ပြတ်ပြတ်သားသား ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "en": "niche (/niːʃ/)",
+          "mm": "နိရှ် (ch ကို 'ရှ်' ဟု ပျော့ပျော့ထွက်ပါ)"
+        },
+        {
+          "en": "PRO-to-type (/ˈprəʊ.tə.taɪp/)",
+          "mm": "ပရို-တို-တိုက်ပ် (PRO ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "IT-er-ate (/ˈɪt.ər.eɪt/)",
+          "mm": "အစ်တ်-တ-ရိတ် (IT ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "b2-u9-l2-s5",
+      "type": "mcq",
+      "titleEn": "Identify the Discovery",
+      "titleMm": "အဓိကတွေ့ရှိချက်ကို ဖော်ထုတ်ပါ",
+      "promptEn": "What unexpected niche did Ma Yadanar discover during user interviews?",
+      "promptMm": "အသုံးပြုသူအင်တာဗျူးများအတွင်း မရတနာ ရှာဖွေတွေ့ရှိခဲ့သော သီးသန့်ဈေးကွက်မှာ အဘယ်နည်း။",
+      "audioText": "During user interviews, though, we spotted an unexpected niche. HR teams at Yangon and Mandalay offices kept ordering handmade gift boxes for client onboarding and staff milestones.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Tourists buying bulk souvenirs at airports",
+          "textMm": "လေဆိပ်တွင် အမှတ်တရပစ္စည်းအများအပြားဝယ်သော ခရီးသွားများ"
+        },
+        {
+          "id": "b",
+          "textEn": "HR teams ordering handmade gift boxes for clients and staff milestones",
+          "textMm": "ဖောက်သည်ကြိုဆိုပွဲနှင့် ဝန်ထမ်းဂုဏ်ပြုပွဲများအတွက် လက်မှုလက်ဆောင်ဘူးမှာယူသော HR အဖွဲ့များ"
+        },
+        {
+          "id": "c",
+          "textEn": "Students renting craft tools for weekend classes",
+          "textMm": "စနေတနင်္ဂနွေသင်တန်းအတွက် ပစ္စည်းငှားသော ကျောင်းသားများ"
+        },
+        {
+          "id": "d",
+          "textEn": "Overseas warehouses buying raw timber",
+          "textMm": "သစ်ကုန်ကြမ်းဝယ်ယူသော ပြည်ပဂိုဒေါင်များ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Corporate HR teams ordering handmade gift boxes proved to be a repeatable, high-retention niche.",
+      "feedbackMm": "မှန်ပါတယ်။ ရန်ကုန်နဲ့ မန္တလေးက HR အဖွဲ့တွေ လက်မှုလက်ဆောင်ဘူးတွေ ဆက်တိုက်မှာယူနေတာကို ရှာတွေ့ခဲ့တာပါ။"
+    },
+    {
+      "id": "b2-u9-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Early Consumer Marketplace",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — မူလစားသုံးသူဈေးကွက်",
+      "promptEn": "Listen to Ko Min Thu and decide whether the statement is true or false.",
+      "promptMm": "ကိုမင်းသူ၏ ပြောစကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "audioText": "Our prototype was supposed to cover forty categories, yet individual shoppers browsed once and rarely came back. Acquisition costs were simply too high.",
+      "statementEn": "The original 40-category consumer prototype had low acquisition costs and strong repeat visits.",
+      "statementMm": "မူလ အမျိုးအစား ၄၀ ပါဝင်သော နမူနာအက်ပ်သည် ဖောက်သည်ရှာစရိတ်နည်းပါးပြီး ပြန်လာဝယ်ယူမှုအားကောင်းခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Individual shoppers rarely came back, and acquisition costs were too high.",
+      "feedbackMm": "မှားပါတယ်။ တစ်ဦးချင်းဝယ်သူတွေက တစ်ခါပဲကြည့်ပြီး ပြန်လာခဲသလို ဖောက်သည်သစ်ရှာစရိတ်လည်း အရမ်းမြင့်နေခဲ့တာပါ။"
+    },
+    {
+      "id": "b2-u9-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Exact Noun Recall",
+      "titleMm": "ကြားလိုက်ရသော နာမ်ကို ပြန်လည်ဖြည့်စွက်ပါ",
+      "promptEn": "Listen and type the exact noun Ma Yadanar uses meaning 'real market momentum and user adoption'.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး 'ဈေးကွက်တွင် အမှန်တကယ်တိုးတက်လာသော အရှိန်အဟုန်' ဟု အဓိပ္ပာယ်ရသော မရတနာသုံးလိုက်သည့် နာမ်ကို ရိုက်ထည့်ပါ။",
+      "audioText": "Since that pivot, we've gained real traction—twelve recurring corporate accounts in four weeks, with ninety-percent retention.",
+      "mode": "type",
+      "sentenceParts": [
+        "Since that pivot, we've gained real ",
+        "—twelve recurring corporate accounts in four weeks."
+      ],
+      "correctAnswers": [
+        "traction"
+      ],
+      "hintMm": "t- ဖြင့်စသော နာမ် (traction) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Gain traction' is the quintessential B2/C1 startup collocation.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'gain traction' ဆိုတာ ထုတ်ကုန်တစ်ခု ဈေးကွက်ထဲမှာ တကယ်အရှိန်ရလာတာကို ခေါ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u9-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "was supposed to cover… / were going to build…",
+          "mm": "…ထည့်သွင်းဖို့ / …တည်ဆောက်ဖို့ စီစဉ်ခဲ့ပေမယ့်"
+        },
+        {
+          "en": "a portal whereby offices schedule…",
+          "mm": "ရုံးများ ကြိုတင်အချိန်ချိန်ထားနိုင်သည့် ပေါ်တယ်"
+        },
+        {
+          "en": "gained real traction / 90% retention",
+          "mm": "တကယ့်တိုးတက်မှုအရှိန်ရလာသည် / ပြန်လည်ဝယ်ယူမှုနှုန်း ၉၀%"
+        }
+      ],
+      "closingNoteEn": "Next, practice explaining product pivots, iterations, and niche strategies out loud.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ထုတ်ကုန်ပြောင်းလဲမှုတွေနဲ့ သီးသန့်ဈေးကွက်ဗျူဟာတွေအကြောင်း ကိုယ်တိုင်ပြောဆိုလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

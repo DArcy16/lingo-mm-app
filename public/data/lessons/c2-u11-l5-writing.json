@@ -1,0 +1,162 @@
+{
+  "lessonId": "c2-u11-l5",
+  "unitId": "c2-u11",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "AI Governance, Algorithmic Accountability & Technological Futures: Sentence Writing",
+  "titleMm": "AI အုပ်ချုပ်မှု၊ အယ်လ်ဂိုရီသမ် တာဝန်ခံမှုနှင့် နည်းပညာအနာဂတ် — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u11-l6",
+  "slides": [
+    {
+      "id": "c2-u11-l5-s1",
+      "type": "intro",
+      "titleEn": "Drafting an AI Governance Recommendation",
+      "titleMm": "AI အုပ်ချုပ်မှု အကြံပြုမှတ်စု ရေးသားခြင်း",
+      "scenarioEn": "Good technology memos separate hype from risk and prescribe concrete verification controls.",
+      "scenarioMm": "ကောင်းမွန်သော နည်းပညာအကြံပြုမှတ်စုများသည် အလွန်အကျွံယူဆချက်နှင့် တကယ့်အန္တရာယ်ကို ခွဲခြားပြပြီး လက်တွေ့ကျသော စစ်ဆေးရေးယန္တရားများကို အကြံပြုပါသည်။",
+      "goalEn": "Write a 60+ word recommendation combining Far from, To the extent that, and No sooner... than.",
+      "goalMm": "Far from၊ To the extent that နှင့် No sooner... than တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါသော အကြံပြုမှတ်စု ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c2-u11-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Move AI Governance Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့်ပါ AI အုပ်ချုပ်မှု ရေးနည်းပုံစံ",
+      "patternTitleEn": "Rebut Assumption → Scale Oversight → Flag Incentive Limit",
+      "patternTitleMm": "ယူဆချက်ကိုချေပ → စောင့်ကြည့်မှုကိုချိန်ညှိ → မက်လုံးကန့်သတ်ချက်ကိုပြ",
+      "burmeseOrderBlocks": [
+        "ကြားနေဖြစ်မှုယူဆချက်ကို ချေပပါ",
+        "အန္တရာယ်အလိုက် စစ်ဆေးမှုသတ်မှတ်ပါ",
+        "ဆန္ဒအလျောက်ကတိ မလုံလောက်ကြောင်း ပြသပါ"
+      ],
+      "englishOrderBlocks": [
+        "Far from [V-ing], [risk].",
+        "To the extent that [impact], [safeguards].",
+        "No sooner do [pledges] than [pressure]."
+      ],
+      "noteMm": "ဤ ၃ ဆင့်ပုံစံသည် မူဝါဒချမှတ်သူများအား ပြဿနာ၏အရင်းအမြစ်နှင့် လက်တွေ့လိုအပ်ချက်ကို တစ်ပြိုင်နက် မြင်သာစေပါသည်။"
+    },
+    {
+      "id": "c2-u11-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Rebuttal",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — ချေပချက်",
+      "promptEn": "Assemble the rebutting sentence.",
+      "promptMm": "ချေပဝါကျကို ပြန်စီပါ။",
+      "meaningMm": "ဘက်လိုက်မှုကို ဖယ်ရှားပေးမည့်အစား နားလည်ရခက်သော မော်ဒယ်များသည် ၎င်းကို အလိုအလျောက် ချဲ့ထွင်ပေးတတ်သည်။",
+      "scrambledWords": [
+        "opaque models",
+        "Far from",
+        "amplify it.",
+        "removing bias,",
+        "often"
+      ],
+      "correctOrder": [
+        "Far from",
+        "removing bias,",
+        "opaque models",
+        "often",
+        "amplify it."
+      ],
+      "feedbackEn": "Strong opening rebuttal.",
+      "feedbackMm": "ခိုင်မာသော အဖွင့်ချေပဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Word-Bank Safeguard",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — စကားလုံးရွေးဖြည့်ခြင်း",
+      "promptEn": "Pick the two exact words that complete the oversight standard.",
+      "promptMm": "စောင့်ကြည့်စစ်ဆေးရေး စံနှုန်းဝါကျကို မှန်ကန်သော စကားလုံးနှစ်ခုဖြင့် ဖြည့်ပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "High-stakes systems require independent ",
+        " and clear risk ",
+        "."
+      ],
+      "correctAnswers": [
+        "auditability",
+        "mitigation"
+      ],
+      "wordBank": [
+        "auditability",
+        "mitigation",
+        "opacity",
+        "externality"
+      ],
+      "hintMm": "စစ်ဆေးနိုင်စွမ်းနှင့် အန္တရာယ်လျှော့ချရေးကို ရွေးပါ။",
+      "feedbackEn": "Exact governance pairing.",
+      "feedbackMm": "တိကျမှန်ကန်သော တွဲစပ်မှု ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Typed Inversion",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — အလျင်အမြန်အပြောင်းအလဲ ရိုက်ထည့်ခြင်း",
+      "promptEn": "Type the missing inversion markers.",
+      "promptMm": "လိုအပ်နေသော စကားလုံးများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " do voluntary pledges meet tight deadlines ",
+        " internal safety teams lose leverage."
+      ],
+      "correctAnswers": [
+        "No sooner",
+        "than"
+      ],
+      "hintMm": "'No sooner' နှင့် 'than' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u11-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free-Write: AI Governance Memo",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — AI အုပ်ချုပ်မှု အကြံပြုမှတ်စု",
+      "promptEn": "Write a 60+ word memo explaining why high-stakes automated scoring requires independent auditability, human override, and legal liability rather than voluntary pledges.",
+      "promptMm": "အရေးကြီး အလိုအလျောက်အမှတ်ပေးစနစ်များတွင် ဆန္ဒအလျောက်ကတိကဝတ်များအစား လွတ်လပ်စွာ စစ်ဆေးအကဲဖြတ်နိုင်စွမ်း၊ လူသားပြင်ဆင်နိုင်ခွင့်နှင့် ဥပဒေတာဝန်ယူမှုတို့ အဘယ်ကြောင့် လိုအပ်ကြောင်း စကားလုံး ၆၀ ကျော်ပါသော အကြံပြုမှတ်စု ရေးသားပါ။",
+      "minWords": 60,
+      "placeholderEn": "Far from guaranteeing neutral efficiency, ...",
+      "requiredKeywords": [
+        "Far from",
+        "To the extent that",
+        "auditability",
+        "liability"
+      ],
+      "selfCheckItems": [
+        "Rebutted the neutrality myth using 'Far from + V-ing'",
+        "Scaled oversight using 'To the extent that'",
+        "Included 'No sooner... than' to highlight commercial pressure",
+        "Mentioned 'auditability' and 'liability' in at least 60 words"
+      ],
+      "modelAnswerEn": "Far from guaranteeing neutral efficiency, opaque scoring algorithms frequently replicate historical bias while eroding institutional accountability. To the extent that automated tools influence healthcare access, lending, or public benefits, regulators must mandate pre-release red-teaming, independent auditability, and meaningful human override. No sooner do voluntary guidelines conflict with commercial deadlines than internal safety pledges weaken. Pairing risk-tiered oversight with clear legal liability therefore protects citizens without stifling low-risk innovation.",
+      "modelAnswerMm": "နားလည်ရခက်သော အမှတ်ပေးအယ်လ်ဂိုရီသမ်များသည် ကြားနေဖြစ်ပြီး ထိရောက်မှုကို အာမခံနိုင်မည့်အစား သမိုင်းဝင်ဘက်လိုက်မှုများကို ပြန်လည်ပုံတူကူးယူတတ်ပြီး အဖွဲ့အစည်းဆိုင်ရာ တာဝန်ခံမှုကိုလည်း ယုတ်လျော့စေသည်။ အလိုအလျောက်စနစ်များက ကျန်းမာရေးစောင့်ရှောက်မှု၊ ချေးငွေ သို့မဟုတ် ပြည်သူ့အကျိုးခံစားခွင့်များကို လွှမ်းမိုးသည့်အတိုင်းအတာအထိ စည်းမျဉ်းထိန်းသိမ်းရေးအဖွဲ့များသည် မဖြန့်ချိမီ ထိုးဖောက်စမ်းသပ်ခြင်း၊ လွတ်လပ်စွာ စစ်ဆေးအကဲဖြတ်နိုင်စွမ်းနှင့် အဓိပ္ပာယ်ရှိသော လူသားပြင်ဆင်ပယ်ဖျက်နိုင်ခွင့်တို့ကို မဖြစ်မနေ သတ်မှတ်ရမည်။ ဆန္ဒအလျောက်လမ်းညွှန်ချက်များသည် စီးပွားရေးသတ်မှတ်ရက်များနှင့် ထိပ်တိုက်တွေ့သည်နှင့်တစ်ပြိုင်နက် အတွင်းပိုင်းဘေးကင်းရေး ကတိကဝတ်များ အားပျော့သွားလေ့ရှိသည်။ ထို့ကြောင့် အန္တရာယ်အဆင့်အလိုက် ထိန်းကျောင်းမှုကို တိကျသော ဥပဒေတာဝန်ယူမှုနှင့် တွဲဖက်ခြင်းဖြင့် အန္တရာယ်နည်းသော ဆန်းသစ်တီထွင်မှုကို မပိတ်ပင်ဘဲ နိုင်ငံသားများကို ကာကွယ်နိုင်ပါသည်။",
+      "feedbackEn": "Check your draft against the model memo for rhythm, proportionality, and precision.",
+      "feedbackMm": "စည်းချက်၊ အချိုးကျချိန်ညှိမှုနှင့် တိကျမှုတို့ကို စံပြအကြံပြုမှတ်စုနှင့် တိုက်ဆိုင်စစ်ဆေးပါ။"
+    },
+    {
+      "id": "c2-u11-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Far from + [V-ing]",
+          "mm": "ရိုးရှင်းလွန်းသော ယူဆချက်ကို ချေပပါ"
+        },
+        {
+          "en": "Move 2: To the extent that...",
+          "mm": "အန္တရာယ်အလိုက် စောင့်ကြည့်မှု ချိန်ညှိပါ"
+        },
+        {
+          "en": "Move 3: No sooner... than...",
+          "mm": "ဖိအားကြောင့် ကတိကဝတ် အားပျော့ပုံကို ပြပါ"
+        }
+      ],
+      "closingNoteEn": "Pass the 9-question Boss Quiz at 80%+ to unlock the final C2 capstone unit!",
+      "closingNoteMm": "C2 နောက်ဆုံးအခန်း (Unit 12) ကို ဖွင့်လှစ်ရန် မေးခွန်း ၉ ခုပါ အခန်းဆုံး စစ်ဆေးမှုတွင် အနည်းဆုံး ၈၀% ရရှိအောင် ဖြေဆိုပါ။"
+    }
+  ]
+}

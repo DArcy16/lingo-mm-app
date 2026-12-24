@@ -1,0 +1,160 @@
+{
+  "lessonId": "b1-u7-l4",
+  "unitId": "b1-u7",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "Spotlight: Yangon Craft Hub",
+  "titleMm": "ဆောင်းပါးဖတ်ရှုခြင်း — Yangon Craft Hub",
+  "xpReward": 25,
+  "nextLessonId": "b1-u7-l5",
+  "slides": [
+    {
+      "id": "b1-u7-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading Detailed Descriptions",
+      "titleMm": "အသေးစိတ်ဖော်ပြချက် ဆောင်းပါးဖတ်ရှုခြင်း",
+      "scenarioEn": "Articles and product spotlights pack lots of information into single sentences using relative clauses. Read a short feature about a local maker space in downtown Yangon.",
+      "scenarioMm": "ဆောင်းပါးတွေနဲ့ ထုတ်ကုန်မိတ်ဆက်ချက်တွေမှာ Relative Clauses တွေကို သုံးပြီး ဝါကျတစ်ကြောင်းတည်းနဲ့ အချက်အလက်အများကြီး ထည့်ရေးလေ့ရှိပါတယ်။ ရန်ကုန်မြို့လယ်က လက်မှုဖန်တီးရေးစင်တာတစ်ခုအကြောင်း ဆောင်းပါးတိုကို ဖတ်ကြည့်ပါ။",
+      "goalEn": "Identify who, what, and where each relative clause refers to in a real article.",
+      "goalMm": "ဆောင်းပါးထဲက Relative Clause တစ်ခုချင်းစီက ဘယ်သူ၊ ဘယ်အရာ၊ ဘယ်နေရာကို ညွှန်းနေလဲ တိတိကျကျ နားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "b1-u7-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Inside Yangon Craft Hub",
+      "titleMm": "Yangon Craft Hub အတွင်းပိုင်း လေ့လာချက်",
+      "format": "article",
+      "senderOrAuthor": "Myanmar Makers Weekly",
+      "paragraphs": [
+        "Tucked inside a restored colonial building on Pansodan Street, Yangon Craft Hub is a shared workspace where independent designers and local artisans collaborate every day. The hub, which opened three years ago, now hosts over forty small brands.",
+        "Its founder, Daw Thuzar, is a former architect whose goal was to give young creators an affordable place to test ideas. Visitors can browse a ground-floor showcase that displays handmade leather bags, woven cotton notebooks, and durable bamboo desk stands.",
+        "What sets the hub apart is its focus on sustainable materials that come directly from family workshops in Shan State and Bago. Every Saturday, customers can also join workshops led by makers who explain the story behind each piece."
+      ],
+      "glossary": [
+        {
+          "word": "workspace",
+          "partOfSpeech": "noun",
+          "mm": "အလုပ်လုပ်ရန်နေရာ",
+          "phonetic": "/ˈwɜːk.speɪs/"
+        },
+        {
+          "word": "artisan",
+          "partOfSpeech": "noun",
+          "mm": "လက်မှုပညာရှင်",
+          "phonetic": "/ˌɑː.tɪˈzæn/"
+        },
+        {
+          "word": "founder",
+          "partOfSpeech": "noun",
+          "mm": "တည်ထောင်သူ",
+          "phonetic": "/ˈfaʊn.dər/"
+        },
+        {
+          "word": "showcase",
+          "partOfSpeech": "noun",
+          "mm": "ပြခန်း / ခင်းကျင်းပြသရာနေရာ",
+          "phonetic": "/ˈʃəʊ.keɪs/"
+        },
+        {
+          "word": "durable",
+          "partOfSpeech": "adjective",
+          "mm": "ကြာရှည်ခံသော / ခိုင်ခံ့သော",
+          "phonetic": "/ˈdjʊə.rə.bəl/"
+        },
+        {
+          "word": "sustainable",
+          "partOfSpeech": "adjective",
+          "mm": "ရေရှည်တည်တံ့သော (သဘာဝပတ်ဝန်းကျင်နှင့် ကိုက်ညီသော)",
+          "phonetic": "/səˈsteɪ.nə.bəl/"
+        }
+      ]
+    },
+    {
+      "id": "b1-u7-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check: Founder's Background",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — တည်ထောင်သူအကြောင်း",
+      "promptEn": "According to the article, what was Daw Thuzar's profession before founding the hub?",
+      "promptMm": "ဆောင်းပါးအရ ဒေါ်သူဇာက စင်တာမတည်ထောင်ခင် ဘာအလုပ်လုပ်ခဲ့သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "A bamboo furniture maker" },
+        { "id": "b", "textEn": "An architect" },
+        { "id": "c", "textEn": "A magazine editor" },
+        { "id": "d", "textEn": "A software developer" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! The article introduces her as 'a former architect whose goal was to give young creators an affordable place'.",
+      "feedbackMm": "မှန်ပါတယ်။ ဆောင်းပါးထဲမှာ 'a former architect' (ဗိသုကာပညာရှင်ဟောင်း) လို့ ဖော်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l4-s4",
+      "type": "true_false",
+      "titleEn": "True or False: Sourcing Materials",
+      "titleMm": "မှန် / မှား စစ်ဆေးချက် — ကုန်ကြမ်းရင်းမြစ်",
+      "promptEn": "Check the excerpt and decide whether the statement is true or false.",
+      "promptMm": "ကောက်နုတ်ချက်ကို ဖတ်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "excerptEn": "What sets the hub apart is its focus on sustainable materials that come directly from family workshops in Shan State and Bago.",
+      "statementEn": "The hub imports all of its raw materials from overseas factories.",
+      "statementMm": "စင်တာက ကုန်ကြမ်းအားလုံးကို ပြည်ပစက်ရုံများမှ တင်သွင်းသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The materials 'come directly from family workshops in Shan State and Bago.'",
+      "feedbackMm": "မှားပါတယ်။ ကုန်ကြမ်းတွေကို ရှမ်းပြည်နယ်နဲ့ ပဲခူးက မိသားစုအလုပ်ရုံတွေကနေ တိုက်ရိုက်ယူတာ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check: Saturday Events",
+      "titleMm": "ဖတ်ရှုမှုစစ်ဆေးချက် — စနေနေ့ အစီအစဉ်များ",
+      "promptEn": "What can visitors do at Yangon Craft Hub every Saturday?",
+      "promptMm": "စနေနေ့တိုင်း လာရောက်လည်ပတ်သူတွေ Yangon Craft Hub မှာ ဘာလုပ်နိုင်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Rent the colonial building for private weddings" },
+        { "id": "b", "textEn": "Join workshops led by the makers themselves" },
+        { "id": "c", "textEn": "Get free leather bags from the showcase" },
+        { "id": "d", "textEn": "Apply for architecture scholarships" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Right! Customers can join workshops led by makers 'who explain the story behind each piece.'",
+      "feedbackMm": "မှန်ပါတယ်။ ဖန်တီးသူတွေကိုယ်တိုင် ဦးဆောင်ပြီး ထုတ်ကုန်နောက်ကွယ်က ဇာတ်လမ်းတွေ ရှင်းပြတဲ့ workshop တွေမှာ ပါဝင်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u7-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Recall the Relative Structure",
+      "titleMm": "Relative Clause ဖွဲ့စည်းပုံ ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Type the relative pronoun used in the article to add extra info about when the hub opened.",
+      "promptMm": "စင်တာဖွင့်ခဲ့တဲ့အချိန်အကြောင်း ကော်မာကြားမှာ အပိုထည့်ပြောထားတဲ့ Relative Pronoun ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "The hub, ",
+        " opened three years ago, now hosts over forty small brands."
+      ],
+      "correctAnswers": ["which"],
+      "hintMm": "ကော်မာနှစ်ခုကြားမှာ အရာဝတ္ထု/နေရာအတွက် သုံးတဲ့ Relative Pronoun ပါ။",
+      "feedbackEn": "Exact! Because the hub is already named, ', which opened three years ago,' is a non-defining clause.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ စင်တာနာမည် သိပြီးသားမို့ ', which opened three years ago,' ကို ကော်မာကြားမှာ 'which' နဲ့ ရေးထားတာပါ။"
+    },
+    {
+      "id": "b1-u7-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုခြင်း သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Track the noun right before who / which / that / where / whose to avoid confusion in long sentences.",
+          "mm": "ဝါကျရှည်တွေ ဖတ်တဲ့အခါ who / which / that / where / whose ရဲ့ ရှေ့ကပ်လျက် နာမ်ကို ကြည့်ပြီး ဘာကိုညွှန်းလဲ ဖမ်းပါ။"
+        },
+        {
+          "en": "Commas around ', which ... ,' mark bonus background info you can mentally bracket.",
+          "mm": "ကော်မာကြားက ', which ... ,' ဟာ အပိုနောက်ခံအချက်အလက် ဖြစ်ကြောင်း မှတ်သားဖတ်ပါ။"
+        },
+        {
+          "en": "Key vocabulary: workspace, artisan, founder, showcase, durable, sustainable.",
+          "mm": "အဓိကဝေါဟာရများ — workspace, artisan, founder, showcase, durable, sustainable"
+        }
+      ],
+      "closingNoteEn": "Next, you'll flip Burmese modifier order into crisp English relative clauses in Writing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ မြန်မာဝါကျအစီအစဉ်ကနေ အင်္ဂလိပ် Relative Clauses တွေအဖြစ် ပြောင်းလဲရေးသား လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

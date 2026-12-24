@@ -1,0 +1,163 @@
+{
+  "lessonId": "b1-u2-l3",
+  "unitId": "b1-u2",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Opinions & Everyday Debates: Speaking & Shadowing",
+  "titleMm": "အမြင်များနှင့် နေ့စဉ်ဆွေးနွေးမှုများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u2-l4",
+  "slides": [
+    {
+      "id": "b1-u2-l3-s1",
+      "type": "intro",
+      "titleEn": "Disagreeing Politely & Finding Common Ground",
+      "titleMm": "ယဉ်ကျေးစွာ သဘောထားကွဲလွဲခြင်းနှင့် ဘုံသဘောတူညီချက်ရှာခြင်း",
+      "scenarioEn": "In English discussions, saying 'You're wrong' shuts down the conversation. Practice the B1 'Acknowledge + Contrast' formula at natural speed (1.0x).",
+      "scenarioMm": "အင်္ဂလိပ်လို ဆွေးနွေးတဲ့အခါ 'You're wrong' လို့ တိုက်ရိုက်ပြောတာထက် တစ်ဖက်လူရဲ့အချက်ကို အရင်အသိအမှတ်ပြုပြီးမှ ကိုယ့်အမြင်ကို ယဉ်ကျေးစွာတင်ပြတဲ့ B1 ပုံစံကို လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Practice contrastive stress, shadow 2 debate statements, and complete 2 discussion roleplays.",
+      "goalMm": "ဆန့်ကျင်ဘက်အလေးပေးအသံထွက်၊ shadowing (၂) ခုနှင့် ဆွေးနွေးပွဲ roleplay (၂) ခု လေ့ကျင့်မည်။"
+    },
+    {
+      "id": "b1-u2-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Polite Disagreement Stress Model",
+      "titleMm": "ယဉ်ကျေးစွာ သဘောထားကွဲလွဲခြင်း အလေးပေးပုံစံ",
+      "targetPhrase": "I SEE your POINT, but I STILL think it's RIS-ky.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "SEE", "stressed": true },
+        { "text": "your", "stressed": false },
+        { "text": "POINT,", "stressed": true },
+        { "text": "but", "stressed": false },
+        { "text": "I", "stressed": false },
+        { "text": "STILL", "stressed": true },
+        { "text": "think", "stressed": false },
+        { "text": "it's", "stressed": false },
+        { "text": "RIS-", "stressed": true },
+        { "text": "ky.", "stressed": false }
+      ],
+      "mmPhonetic": "အိုင် စီး ယွာ ပွိုင့်၊ ဘတ် အိုင် စတေးလ် သင့်ခ် အစ်တ်စ် ရစ်စ်-ကီ။",
+      "meaningMm": "မင်းပြောတဲ့အချက်ကို နားလည်ပါတယ်၊ ဒါပေမဲ့ အန္တရာယ်များသေးတယ်လို့ ထင်တုန်းပဲ။",
+      "usageTipMm": "'SEE your POINT' မှာ နွေးထွေးတဲ့လေသံထားပြီး 'STILL' နဲ့ 'RIS-ky' ကို တည်ငြိမ်စွာ ဖိထွက်ပါ။"
+    },
+    {
+      "id": "b1-u2-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Using 'Although'",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — 'Although' ဖြင့် နှိုင်းယှဉ်ပြောဆိုခြင်း",
+      "promptEn": "Remember silent 'gh' in 'Although' (/ɔːlˈðəʊ/) and pause lightly at the comma.",
+      "promptMm": "'Although' (အောလ်-သိုး) ကို မှန်ကန်စွာထွက်ပြီး ကော်မာနေရာမှာ ခဏနားကာ လိုက်ပြောပါ။",
+      "targetText": "Although working from home saves time, it can feel lonely.",
+      "mmPhonetic": "အောလ်-သိုး ဝါ့ကင်း ဖရွမ် ဟုမ်း ဆေ့ဗ်စ် တိုင်းမ်၊ အစ်တ် ခန် ဖီးလ် လုန်းလီ။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u2-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Proposing a Compromise",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — အလယ်အလတ် ညှိနှိုင်းချက်တင်ပြခြင်း",
+      "promptEn": "Stress 'OTH-er' and 'COM-pro-mise' cleanly at normal speed (1.0x).",
+      "promptMm": "ပုံမှန်နှုန်း (1.0x) နဲ့ 'other' နဲ့ 'compromise' ကို အလေးပေး လိုက်ပြောပါ။",
+      "targetText": "On the other hand, hybrid work gives teams the best compromise.",
+      "mmPhonetic": "အွန် သဲ အား-သား ဟန့်ဒ်၊ ဟိုက်ဘရစ်ဒ် ဝါ့ခ် ဂစ်ဗ်စ် တီးမ်စ် သဲ ဘက်စ်တ် ခွမ်းပရိုမိုက်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u2-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Polite Disagreement on Online Learning",
+      "titleMm": "လက်တွေ့စကားပြော (၁) — အွန်လိုင်းသင်တန်းအပေါ် ယဉ်ကျေးစွာ အမြင်ကွဲလွဲခြင်း",
+      "partnerName": "Ko Ye",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "I think online courses are always better than classroom lessons because they're cheaper.",
+      "partnerLineMm": "အွန်လိုင်းသင်တန်းတွေက ဈေးပိုသက်သာလို့ အပြင်သင်တန်းတွေထက် အမြဲပိုကောင်းတယ်လို့ ထင်တယ်။",
+      "userPromptEn": "I see your point, although I think in-person classes help you stay more focused.",
+      "userPromptMm": "မင်းပြောတာ နားလည်ပါတယ်၊ ဒါပေမဲ့ အပြင်သင်တန်းတွေက ပိုပြီးအာရုံစိုက်နိုင်အောင် ကူညီပေးတယ်လို့ ထင်တယ်။",
+      "expectedKeywords": ["see", "point", "although", "focused"]
+    },
+    {
+      "id": "b1-u2-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Suggesting a Weekend Compromise",
+      "titleMm": "လက်တွေ့စကားပြော (၂) — စနေတနင်္ဂနွေ အစီအစဉ် ညှိနှိုင်းခြင်း",
+      "partnerName": "Htet Htet",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "I really want to relax in the city this weekend, not drive three hours to the hills.",
+      "partnerLineMm": "ဒီစနေတနင်္ဂနွေ တောင်ပေါ်ကို သုံးနာရီကားမောင်းမသွားဘဲ မြို့ထဲမှာပဲ အေးအေးဆေးဆေး နားချင်တယ်။",
+      "userPromptEn": "That's fair! As a compromise, shall we visit a quiet park outside the city for half a day?",
+      "userPromptMm": "အဲဒါလည်း ဟုတ်ပါတယ်။ ညှိနှိုင်းတဲ့အနေနဲ့ မြို့ပြင်က တိတ်ဆိတ်တဲ့ပန်းခြံတစ်ခုကို နေ့တစ်ဝက်လောက်ပဲ သွားကြမလား။",
+      "expectedKeywords": ["fair", "compromise", "quiet", "park"]
+    },
+    {
+      "id": "b1-u2-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Softening a Disagreement",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Your teammate says: 'We should launch the app without more testing.' Which response disagrees most politely?",
+      "promptMm": "အဖွဲ့သားက 'ထပ်မစမ်းတော့ဘဲ app ကို launch လုပ်လိုက်ကြစို့' လို့ ပြောရင် ဘယ်အဖြေက အယဉ်ကျေးဆုံး သဘောထားကွဲလွဲပုံလဲ။",
+      "options": [
+        { "id": "a", "textEn": "That's a terrible idea." },
+        { "id": "b", "textEn": "I understand we want to move fast, but I'm worried launching early could cause bugs." },
+        { "id": "c", "textEn": "You don't understand testing." },
+        { "id": "d", "textEn": "No, I completely refuse." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Great! Validating their goal first ('I understand we want to move fast') makes your concern much easier to hear.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ တစ်ဖက်လူရဲ့ရည်ရွယ်ချက်ကို အရင်အသိအမှတ်ပြုပြီးမှ ကိုယ့်စိုးရိမ်ချက်ကို ပြောတာ အထိရောက်ဆုံးပါ။"
+    },
+    {
+      "id": "b1-u2-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Debate Phrases",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၂) — ဆွေးနွေးပွဲသုံး စကားစုများ တွဲပါ",
+      "promptEn": "Match each debate expression with its purpose.",
+      "promptMm": "ဆွေးနွေးပွဲသုံး စကားစုတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အသုံးပြုပုံနဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "From my perspective...", "rightText": "Introducing your personal opinion" },
+        { "id": "p2", "leftText": "I see your point, but...", "rightText": "Politely disagreeing" },
+        { "id": "p3", "leftText": "On the other hand...", "rightText": "Showing the opposite side" },
+        { "id": "p4", "leftText": "You've convinced me.", "rightText": "Changing your mind to agree" }
+      ],
+      "feedbackEn": "Spot on! These four phrases anchor almost every B1 discussion.",
+      "feedbackMm": "မှန်ပါတယ်။ ဒီစကားစု (၄) ခုက B1 အဆင့် ဆွေးနွေးပွဲတိုင်းမှာ အဓိကကျပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Asking for Someone's View",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၃)",
+      "promptEn": "Arrange the words to ask a colleague for their opinion on a new policy.",
+      "promptMm": "မူဝါဒအသစ်အပေါ် လုပ်ဖော်ကိုင်ဖက်ရဲ့အမြင်ကို မေးတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "မူဝါဒအသစ်အပေါ် မင်းရဲ့အမြင်က ဘယ်လိုရှိလဲ။",
+      "scrambledWords": ["on", "perspective", "your", "What's", "policy?", "new", "the"],
+      "correctOrder": ["What's", "your", "perspective", "on", "the", "new", "policy?"],
+      "feedbackEn": "Natural and polished! 'What's your perspective on...?' sounds more B1 than just 'What do you think?'.",
+      "feedbackMm": "အရမ်းသဘာဝကျပါတယ်။ 'What's your perspective on...?' က B1 အဆင့်နဲ့ ကိုက်ညီတဲ့ မေးခွန်းပုံစံပါ။"
+    },
+    {
+      "id": "b1-u2-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I see your point, but I still think...",
+          "mm": "မင်းပြောတာ နားလည်ပါတယ်၊ ဒါပေမဲ့ ... လို့ ထင်တုန်းပဲ။"
+        },
+        {
+          "en": "That's fair! As a compromise, shall we...?",
+          "mm": "အဲဒါလည်း ဟုတ်ပါတယ်။ ညှိနှိုင်းတဲ့အနေနဲ့ ... လုပ်ကြမလား။"
+        },
+        {
+          "en": "What's your perspective on...?",
+          "mm": "...အပေါ် မင်းရဲ့အမြင်က ဘယ်လိုရှိလဲ။"
+        }
+      ],
+      "closingNoteEn": "Next, read an opinion column weighing cashless payments vs. cash in everyday life.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ငွေသားမဲ့ငွေပေးချေမှုနဲ့ ငွေသားသုံးစွဲမှုအကြောင်း အမြင်ဆောင်းပါးတစ်ပုဒ် ဖတ်ရှုပါမယ်။"
+    }
+  ]
+}

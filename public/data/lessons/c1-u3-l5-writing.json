@@ -1,0 +1,167 @@
+{
+  "lessonId": "c1-u3-l5",
+  "unitId": "c1-u3",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Drafting a C1 Public Crisis Statement",
+  "titleMm": "C1 အဆင့် အများပြည်သူဆိုင်ရာ အကျပ်အတည်းထုတ်ပြန်ချက် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u3-l6",
+  "slides": [
+    {
+      "id": "c1-u3-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Under Public Scrutiny",
+      "titleMm": "လူထုစောင့်ကြည့်မှုအောက်တွင် တိကျစွာထုတ်ပြန်ရေးသားခြင်း",
+      "scenarioEn": "Your platform just experienced a three-hour service outage, and false rumors about lost user funds are trending online. Draft a concise, unequivocal C1 Public Statement that owns the fault, refutes the rumor, and commits to concrete redress.",
+      "scenarioMm": "သင့်ပလက်ဖောင်းတွင် သုံးနာရီကြာ ဝန်ဆောင်မှုပြတ်တောက်မှုဖြစ်ပွားပြီး ဖောက်သည်ငွေကြေးပျောက်ဆုံးသည်ဟူသော ကောလာဟလများ ပျံ့နှံ့နေသည်။ အမှားကိုပြတ်သားစွာဝန်ခံပြီး ကောလာဟလကိုရှင်းလင်းကာ လက်တွေ့ကုစားမှုကတိပြုမည့် C1 ထုတ်ပြန်ချက် ရေးသားပါ။",
+      "goalEn": "Write a 50+ word C1 Crisis Statement combining 'At no point…', 'Only by… can we…', and tangible redress.",
+      "goalMm": "'At no point…' ၊ 'Only by… can we…' နှင့် လက်တွေ့ကုစားမှုတို့ပါဝင်သော စကားလုံး ၅၀+ ရှိ C1 အကျပ်အတည်းထုတ်ပြန်ချက် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u3-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Step Credible Crisis Statement Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့် ယုံကြည်စိတ်ချရသော အကျပ်အတည်းထုတ်ပြန်ချက် ပုံစံ",
+      "patternTitleEn": "Unequivocal Ownership → Verified Clarification → Concrete Redress",
+      "patternTitleMm": "ပြတ်သားသောတာဝန်ခံမှု → အတည်ပြုပြီးရှင်းလင်းချက် → လက်တွေ့ပြန်လည်ကုစားမှု",
+      "burmeseOrderBlocks": [
+        "၁။ အပြစ်လွှဲချခြင်းမပြုဘဲ ဝန်ဆောင်မှုပြတ်တောက်မှုအတွက် ပြတ်သားစွာတောင်းပန်ပါ",
+        "၂။ At no point did/were… ဖြင့် မှားယွင်းသောစွပ်စွဲချက်ကို အချက်အလက်ဖြင့် ရှင်းလင်းပါ",
+        "၃။ Only by… can we… ဖြင့် လက်တွေ့ကုစားမှုနှင့် သုံးသပ်ချက်ထုတ်ပြန်မည့်အချိန်ကို ကတိပြုပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Unequivocal Ownership: We offer an unequivocal apology for today's three-hour service outage and the disruption it caused.",
+        "2. Factual Clarification: To address online allegations directly, at no point were customer funds exposed or altered; our engineers have already rectified the routing fault.",
+        "3. Tangible Redress: We are waiving all transfer fees for 48 hours, and only by publishing a full post-mortem by Friday can we earn back your credibility."
+      ],
+      "noteMm": "'mistakes were made' ကဲ့သို့ တာဝန်ရှောင်လွှဲသည့် Passive အစား 'We offer an unequivocal apology', 'We have rectified' ကဲ့သို့ Active တာဝန်ခံမှုကိုသုံးပါ။"
+    },
+    {
+      "id": "c1-u3-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Firm Factual Denial",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၁ - အချက်အလက်ဖြင့် ခိုင်မာသောရှင်းလင်းချက်",
+      "promptEn": "Order the words to write a calm, verifiable 'At no point' statement.",
+      "promptMm": "တည်ငြိမ်ခိုင်မာသော 'At no point' ရှင်းလင်းချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "မည်သည့်အချိန်တွင်မျှ ဖောက်သည်အပ်ငွေများသည် ခွင့်ပြုချက်မဲ့ဝင်ရောက်မှုနှင့် မကြုံတွေ့ခဲ့ပါ။",
+      "scrambledWords": [
+        "exposed",
+        "point",
+        "deposits",
+        "no",
+        "customer",
+        "were",
+        "At",
+        "risk.",
+        "to"
+      ],
+      "correctOrder": [
+        "At",
+        "no",
+        "point",
+        "were",
+        "customer",
+        "deposits",
+        "exposed",
+        "to",
+        "risk."
+      ],
+      "feedbackEn": "Clean and authoritative! Zero defensiveness, 100% factual clarity.",
+      "feedbackMm": "ရှင်းလင်းပြတ်သားပြီး အချက်အလက်အခြေခံသော ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Ownership & Redress",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၂ - တာဝန်ခံမှုနှင့် ကုစားပေးမှု",
+      "promptEn": "Tap the right words to complete this credible holding statement.",
+      "promptMm": "ယုံကြည်စိတ်ချရသော ထုတ်ပြန်ချက်ဝါကျ ပြည့်စုံစေရန် မှန်ကန်သောစကားလုံးများ နှိပ်ပါ။",
+      "mode": "tap",
+      "sentenceParts": [
+        "We offer an ",
+        " apology for the outage and are working immediately to ",
+        " every affected account."
+      ],
+      "correctAnswers": [
+        "unequivocal",
+        "rectify"
+      ],
+      "wordBank": [
+        "unequivocal",
+        "rectify",
+        "evasive",
+        "deflect"
+      ],
+      "hintMm": "ပြတ်သားဒွိဟမရှိသော (unequivocal) နှင့် ပြန်လည်ပြုပြင်တည့်မတ်သည် (rectify) ကို ရွေးပါ။",
+      "feedbackEn": "Exact C1 crisis register!",
+      "feedbackMm": "C1 အကျပ်အတည်းထုတ်ပြန်ချက်အဆင့် တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Inverted Remediation Pledge",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၃ - ပြုပြင်ကုစားရေး ကတိကဝတ်",
+      "promptEn": "Type the missing modal verb to trigger 'Only by' inversion.",
+      "promptMm": "'Only by' ရှေ့နောက်ပြောင်းသဒ္ဒါ မှန်ကန်စေရန် လိုအပ်သော Modal Verb ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Only by pairing early candor with tangible redress ",
+        " we rebuild long-term credibility."
+      ],
+      "correctAnswers": [
+        "can"
+      ],
+      "hintMm": "... နိုင်ပါမည် (c...)",
+      "feedbackEn": "Spot on! 'Only by pairing… can we rebuild…' closes a public statement with genuine authority.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Draft a C1 Public Crisis & Remediation Statement",
+      "titleMm": "C1 အများပြည်သူဆိုင်ရာ အကျပ်အတည်းထုတ်ပြန်ချက် ရေးသားပါ",
+      "promptEn": "Write a 50+ word official Public Crisis Statement addressing a service outage or product issue. Issue an unequivocal apology, refute a false allegation using 'At no point…', and commit to concrete redress ('rectify', 'credibility', 'Only by…').",
+      "promptMm": "ဝန်ဆောင်မှုပြတ်တောက်မှု သို့မဟုတ် ထုတ်ကုန်ချို့ယွင်းမှုတစ်ခုအတွက် စကားလုံး ၅၀ အထက်ရှိ တရားဝင် C1 အကျပ်အတည်းထုတ်ပြန်ချက် ရေးသားပါ။ ပြတ်သားသောတောင်းပန်မှု ('unequivocal')၊ 'At no point…' ဖြင့် ရှင်းလင်းချက်နှင့် လက်တွေ့ပြုပြင်ကုစားမှု ('rectify', 'credibility') တို့ ပါဝင်ပါစေ။",
+      "minWords": 50,
+      "placeholderEn": "To Our Customers, We offer an unequivocal apology for today's service disruption...",
+      "requiredKeywords": [
+        "unequivocal",
+        "rectify",
+        "credibility"
+      ],
+      "selfCheckItems": [
+        "Issued an unequivocal apology without deflecting blame",
+        "Used 'At no point did/were…' to clarify verified facts",
+        "Committed to tangible redress (fee waiver, refund, or public post-mortem)",
+        "Wrote at least 50 calm, authoritative C1 words"
+      ],
+      "modelAnswerEn": "To Our Valued Customers: We offer an unequivocal apology for today's three-hour service outage and the frustration it caused. To address circulating allegations directly, at no point were customer funds exposed or altered; a database routing fault temporarily froze display balances, and our engineers have already acted to rectify the issue. As immediate redress, all transfer fees are waived for 48 hours. Only by pairing early candor with a transparent technical post-mortem this Friday can we rebuild your credibility and trust.",
+      "modelAnswerMm": "လေးစားအပ်ပါသော ဖောက်သည်များခင်ဗျား—ယနေ့ဖြစ်ပွားခဲ့သော သုံးနာရီကြာ ဝန်ဆောင်မှုပြတ်တောက်မှုနှင့် အဆင်မပြေမှုများအတွက် ကျွန်ုပ်တို့အနေဖြင့် ပြတ်သားရှင်းလင်းစွာ တောင်းပန်အပ်ပါသည်။ ပျံ့နှံ့နေသောစွပ်စွဲချက်များကို တိုက်ရိုက်ရှင်းလင်းရလျှင် မည်သည့်အချိန်တွင်မျှ ဖောက်သည်ငွေကြေးများ ထိခိုက်ပျောက်ဆုံးခြင်းမရှိခဲ့ပါ။ ဒေတာဘေ့စ်လမ်းကြောင်းချို့ယွင်းမှုကြောင့် မျက်နှာပြင်လက်ကျန်ငွေ ခေတ္တရပ်တန့်သွားခြင်းသာဖြစ်ပြီး အင်ဂျင်နီယာများက ပြန်လည်ပြုပြင်တည့်မတ်ပြီးဖြစ်ပါသည်။ လက်တွေ့ကုစားမှုအနေဖြင့် ၄၈ နာရီအတွင်း ငွေလွှဲခအားလုံး ကင်းလွတ်ခွင့်ပေးထားပါသည်။ ပွင့်လင်းရိုးသားမှုနှင့်အတူ ယခုသောကြာနေ့တွင် နည်းပညာသုံးသပ်ချက်အပြည့်အစုံ ထုတ်ပြန်မှသာလျှင် သင်တို့၏ယုံကြည်စိတ်ချရမှုကို ပြန်လည်တည်ဆောက်နိုင်မည်ဟု ယုံကြည်ပါသည်။",
+      "feedbackEn": "Executive-grade crisis copy! Calm, accountable, factual, and free of evasive clichés.",
+      "feedbackMm": "အမှုဆောင်အဆင့် အကျပ်အတည်းထုတ်ပြန်ချက် အလွန်ကောင်းမွန်ပါတယ်။ တည်ငြိမ်တာဝန်ခံပြီး ရှောင်လွှဲမှုမပါဘဲ အချက်အလက်ခိုင်မာပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "စာရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "offer an unequivocal apology",
+          "mm": "ပြတ်သားရှင်းလင်းပြီး ဒွိဟမရှိသော တောင်းပန်မှုပြုလုပ်သည်"
+        },
+        {
+          "en": "At no point were customer funds exposed...",
+          "mm": "မည်သည့်အချိန်တွင်မျှ ဖောက်သည်ငွေကြေးများ ထိခိုက်ခြင်းမရှိခဲ့ပါ"
+        },
+        {
+          "en": "Only by pairing candor with tangible redress can we...",
+          "mm": "ပွင့်လင်းရိုးသားမှုနှင့် လက်တွေ့ကုစားမှုကို တွဲဖက်မှသာ ..."
+        }
+      ],
+      "closingNoteEn": "Ready for the C1 Unit 3 Boss Challenge? Score 80%+ to master Crisis Communication!",
+      "closingNoteMm": "C1 Unit 3 Boss Challenge အတွက် အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက် ရယူလိုက်ပါ!"
+    }
+  ]
+}

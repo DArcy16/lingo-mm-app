@@ -1,0 +1,200 @@
+{
+  "lessonId": "a2-u7-l2",
+  "unitId": "a2-u7",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Making Plans & Arrangements: Listening Practice",
+  "titleMm": "အစီအစဉ်ဆွဲခြင်းနှင့် ချိန်းဆိုမှုများ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u7-l3",
+  "slides": [
+    {
+      "id": "a2-u7-l2-s1",
+      "type": "intro",
+      "titleEn": "Planning a Birthday Dinner",
+      "titleMm": "မွေးနေ့ညစာစားပွဲ စီစဉ်ခြင်း",
+      "scenarioEn": "Nyi Nyi, Wai Yan, and Ei Mon are planning a small birthday dinner for their friend this Friday. Listen to who is doing each task and what time they are meeting.",
+      "scenarioMm": "ညီညီ၊ ဝေယံနဲ့ အိမွန်တို့ဟာ ဒီသောကြာနေ့ သူငယ်ချင်းမွေးနေ့ညစာစားပွဲလေး စီစဉ်နေကြပါတယ်။ ဘယ်သူဘာတာဝန်ယူမလဲ၊ ဘယ်အချိန်ဆုံကြမလဲဆိုတာ နားထောင်ပါ။",
+      "goalEn": "Catch fixed times, quick offers ('I'll...'), and distinguish 'won't' from 'want' in natural speech.",
+      "goalMm": "ချိန်းထားတဲ့အချိန်တွေ၊ ချက်ချင်းတာဝန်ယူပြောတဲ့ 'I'll...' တွေနဲ့ 'won't' / 'want' အသံကွာခြားချက်ကို နားထောင်ဖမ်းယူပါမယ်။"
+    },
+    {
+      "id": "a2-u7-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Who Does What?",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ဘယ်သူဘာတာဝန်ယူသလဲ",
+      "mode": "first_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Listen without reading first. What time are they meeting on Friday, and who offers to pick up the cake?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ သောကြာနေ့ ဘယ်အချိန်ဆုံကြမလဲ၊ ကိတ်မုန့်ဘယ်သူသွားယူပေးမလဲ။",
+      "transcript": [
+        {
+          "speaker": "Ei Mon",
+          "gender": "female",
+          "en": "Hey everyone, are you both available this Friday evening for Aye Chan's birthday dinner?",
+          "mm": "ဟေး အားလုံးပဲ၊ ဒီသောကြာနေ့ညနေ အေးချမ်းမွေးနေ့ညစာစားပွဲအတွက် နှစ်ယောက်လုံး အားကြလား။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "Yes! We're meeting at Golden Spoon Restaurant at 6:30 PM, right? I'm going to leave work early so I won't get stuck in traffic.",
+          "mm": "အားတယ်! ညနေ ၆:၃၀ မှာ Golden Spoon စားသောက်ဆိုင်မှာ ဆုံကြမှာမလား။ ကားမပိတ်အောင် ရုံးကနေ စောစောဆင်းဖို့ စီစဉ်ထားတယ်။"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "Sounds good. Has anyone ordered the chocolate cake yet?",
+          "mm": "ကောင်းသားပဲ။ ချောကလက်ကိတ်မုန့်ရော ဘယ်သူမှာပြီးပြီလဲ။"
+        },
+        {
+          "speaker": "Ei Mon",
+          "gender": "female",
+          "en": "I already ordered it from Sweet Corner Bakery, but I might be busy until 6:00.",
+          "mm": "Sweet Corner မုန့်ဆိုင်မှာ မှာထားပြီးပြီ၊ ဒါပေမဲ့ ငါက ၆ နာရီအထိ အလုပ်ရှုပ်နေနိုင်တယ်။"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "No worries—I'll pick up the cake on my way to the restaurant! And I'll confirm the table reservation tomorrow morning.",
+          "mm": "စိတ်မပူနဲ့ — စားသောက်ဆိုင်သွားရင်းနဲ့ ကိတ်မုန့်ငါဝင်ယူခဲ့မယ်! မနက်ဖြန်မနက်ကျ စားပွဲဘွတ်ကင်ကိုလည်း ငါအတည်ပြုလိုက်မယ်။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "Awesome, thanks Wai Yan! I promise I won't tell Aye Chan—it'll be a great surprise.",
+          "mm": "အရမ်းမိုက်တယ်၊ ကျေးဇူးပဲ ဝေယံ! အေးချမ်းကို မပြောဘူးလို့ ကတိပေးတယ် — အံ့ဩစရာအရမ်းကောင်းမှာ။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u7-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read Along",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနဲ့ တွဲပြီး နားထောင်ပါ",
+      "mode": "guided_listen",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice all three future forms in one chat: 'We're meeting' (fixed), 'I'm going to leave' (plan), and 'I'll pick up / I won't tell' (offer & promise).",
+      "contextHintMm": "စကားဝိုင်းတစ်ခုတည်းမှာ အနာဂတ်ပုံစံ ၃ မျိုးလုံး ('We're meeting', 'I'm going to leave', 'I'll pick up / I won't tell') ဘယ်လိုသုံးသွားလဲ ကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ei Mon",
+          "gender": "female",
+          "en": "Hey everyone, are you both available this Friday evening for Aye Chan's birthday dinner?",
+          "mm": "ဟေး အားလုံးပဲ၊ ဒီသောကြာနေ့ညနေ အေးချမ်းမွေးနေ့ညစာစားပွဲအတွက် နှစ်ယောက်လုံး အားကြလား။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "Yes! We're meeting at Golden Spoon Restaurant at 6:30 PM, right? I'm going to leave work early so I won't get stuck in traffic.",
+          "mm": "အားတယ်! ညနေ ၆:၃၀ မှာ Golden Spoon စားသောက်ဆိုင်မှာ ဆုံကြမှာမလား။ ကားမပိတ်အောင် ရုံးကနေ စောစောဆင်းဖို့ စီစဉ်ထားတယ်။"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "Sounds good. Has anyone ordered the chocolate cake yet?",
+          "mm": "ကောင်းသားပဲ။ ချောကလက်ကိတ်မုန့်ရော ဘယ်သူမှာပြီးပြီလဲ။"
+        },
+        {
+          "speaker": "Ei Mon",
+          "gender": "female",
+          "en": "I already ordered it from Sweet Corner Bakery, but I might be busy until 6:00.",
+          "mm": "Sweet Corner မုန့်ဆိုင်မှာ မှာထားပြီးပြီ၊ ဒါပေမဲ့ ငါက ၆ နာရီအထိ အလုပ်ရှုပ်နေနိုင်တယ်။"
+        },
+        {
+          "speaker": "Wai Yan",
+          "gender": "male",
+          "en": "No worries—I'll pick up the cake on my way to the restaurant! And I'll confirm the table reservation tomorrow morning.",
+          "mm": "စိတ်မပူနဲ့ — စားသောက်ဆိုင်သွားရင်းနဲ့ ကိတ်မုန့်ငါဝင်ယူခဲ့မယ်! မနက်ဖြန်မနက်ကျ စားပွဲဘွတ်ကင်ကိုလည်း ငါအတည်ပြုလိုက်မယ်။"
+        },
+        {
+          "speaker": "Nyi Nyi",
+          "gender": "male",
+          "en": "Awesome, thanks Wai Yan! I promise I won't tell Aye Chan—it'll be a great surprise.",
+          "mm": "အရမ်းမိုက်တယ်၊ ကျေးဇူးပဲ ဝေယံ! အေးချမ်းကို မပြောဘူးလို့ ကတိပေးတယ် — အံ့ဩစရာအရမ်းကောင်းမှာ။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u7-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: 'won't' vs 'want' & 'I'll'",
+      "titleMm": "မြန်မာနားအတွက် အသံထွက်လျှို့ဝှက်ချက် — 'won't' နှင့် 'want'",
+      "focusSound": "won't (/woʊnt/) vs want (/wɑːnt/) & I'll (/aɪl/)",
+      "tipEn": "Round your lips tightly for 'won't' (/woʊnt/, rhymes with 'phone'), and open your mouth wide for 'want' (/wɑːnt/). Also notice 'I will' almost always shrinks to a quick 'I'll' (/aɪl/).",
+      "tipMm": "'won't' (မ...ဘူး) ကို နှုတ်ခမ်းဝိုင်းပြီး 'ဝုန့်တ်' (phone နဲ့ ကာရန်တူ) လို့ထွက်ပါ။ 'want' (လိုချင်) ကိုတော့ ပါးစပ်ဖွင့်ပြီး 'ဝန့်တ်' လို့ထွက်ပါ။ 'I will' က စကားပြောမှာ 'I'll' (အိုင်းလ်) လို့ တိုသွားတတ်ပါတယ်။",
+      "examples": [
+        { "text": "won't", "mmPhonetic": "ဝုန့်တ်", "noteMm": "နှုတ်ခမ်းဝိုင်း — 'will not' (မ...ဘူး)" },
+        { "text": "want", "mmPhonetic": "ဝန့်တ်", "noteMm": "ပါးစပ်ဖွင့် — 'လိုချင်သည်'" },
+        { "text": "I'll pick up", "mmPhonetic": "အိုင်းလ် ပစ်ခ်-အပ်", "noteMm": "I will → I'll" },
+        { "text": "postpone", "mmPhonetic": "ပို့စ်တ်-ပုန်း", "noteMm": "ဒုတိယအသံ PONE ကို ဖိထွက်ပါ" }
+      ]
+    },
+    {
+      "id": "a2-u7-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Who Picks Up the Cake?",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ — ကိတ်မုန့် ဘယ်သူသွားယူမလဲ",
+      "promptEn": "Listen to Wai Yan again. What two things does he offer to do?",
+      "promptMm": "ဝေယံပြောတာကို ပြန်နားထောင်ပါ။ သူ ဘာ ၂ ခု လုပ်ပေးမယ်လို့ ပြောသလဲ။",
+      "audioText": "No worries—I'll pick up the cake on my way to the restaurant! And I'll confirm the table reservation tomorrow morning.",
+      "options": [
+        { "id": "a", "textEn": "Bake the cake and drive Nyi Nyi home", "textMm": "ကိတ်မုန့်ဖုတ်ပြီး ညီညီ့ကို အိမ်ပြန်ပို့ပေးမယ်" },
+        { "id": "b", "textEn": "Pick up the cake and confirm the table reservation", "textMm": "ကိတ်မုန့်ဝင်ယူပြီး စားပွဲဘွတ်ကင် အတည်ပြုပေးမယ်" },
+        { "id": "c", "textEn": "Postpone the dinner to Saturday", "textMm": "ညစာစားပွဲကို စနေနေ့ရွှေ့မယ်" },
+        { "id": "d", "textEn": "Invite Aye Chan early at 5 PM", "textMm": "အေးချမ်းကို ၅ နာရီစောခေါ်မယ်" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Wai Yan offers to pick up the cake and confirm the table reservation.",
+      "feedbackMm": "မှန်ပါတယ်! ကိတ်မုန့်ဝင်ယူပေးမယ်၊ စားပွဲဘွတ်ကင်လည်း အတည်ပြုပေးမယ်လို့ ဝေယံက ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Nyi Nyi's Plan",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ — ညီညီ့အစီအစဉ်",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "We're meeting at Golden Spoon Restaurant at 6:30 PM, right? I'm going to leave work early so I won't get stuck in traffic.",
+      "statementEn": "Nyi Nyi plans to leave work early to avoid traffic.",
+      "statementMm": "ညီညီက ကားမပိတ်အောင် ရုံးကနေ စောစောဆင်းဖို့ စီစဉ်ထားပါတယ်။",
+      "excerptEn": "I'm going to leave work early so I won't get stuck in traffic.",
+      "correctAnswer": true,
+      "feedbackEn": "True! He plans to leave work early so he won't get stuck in traffic.",
+      "feedbackMm": "မှန်ပါတယ်! ကားမပိတ်အောင် ရုံးကစောစောဆင်းဖို့ စီစဉ်ထားပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Catch the Promise",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ — ကတိစကားကို ဖြည့်ပါ",
+      "promptEn": "Listen to Nyi Nyi's promise and complete the sentence.",
+      "promptMm": "ညီညီ့ရဲ့ ကတိစကားကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "I promise I won't tell Aye Chan—it'll be a great surprise.",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I ",
+        " I ",
+        " tell Aye Chan—it'll be a great surprise."
+      ],
+      "correctAnswers": ["promise", "won't"],
+      "wordBank": ["promise", "postpone", "won't", "want"],
+      "hintMm": "ကတိပေးတယ် (promise) + မပြောဘူး (won't)",
+      "feedbackEn": "Nice catch! 'promise' + 'won't' (not 'want').",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! 'promise' နဲ့ 'won't' ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "We're meeting at 6:30 PM.", "mm": "ညနေ ၆:၃၀ မှာ ဆုံကြမယ် (ချိန်းပြီးသား)။" },
+        { "en": "I'm going to leave work early.", "mm": "ရုံးက စောစောဆင်းဖို့ စီစဉ်ထားတယ်။" },
+        { "en": "I'll pick up the cake on my way.", "mm": "လမ်းကြုံ ကိတ်မုန့်ဝင်ယူခဲ့မယ်။" },
+        { "en": "won't (/woʊnt/) vs want (/wɑːnt/)", "mm": "မ...ဘူး (ဝုန့်တ်) နှင့် လိုချင် (ဝန့်တ်)" }
+      ],
+      "closingNoteEn": "Ready to speak? In Lesson 3, practice confirming plans and making quick offers out loud!",
+      "closingNoteMm": "စကားပြောဖို့ အဆင်သင့်ဖြစ်ပြီလား။ သင်ခန်းစာ ၃ မှာ ချိန်းဆိုမှုအတည်ပြုတာနဲ့ ကူညီမယ်လို့ပြောတာတွေကို အသံထွက်လေ့ကျင့်ကြမယ်!"
+    }
+  ]
+}

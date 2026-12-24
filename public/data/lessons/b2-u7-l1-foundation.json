@@ -1,0 +1,219 @@
+{
+  "lessonId": "b2-u7-l1",
+  "unitId": "b2-u7",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Burnout Vocab & Formal Subjunctive Recommendations",
+  "titleMm": "ပင်ပန်းနွမ်းနယ်မှု ဝေါဟာရများနှင့် Subjunctive အကြံပြုပုံ",
+  "xpReward": 20,
+  "nextLessonId": "b2-u7-l2",
+  "slides": [
+    {
+      "id": "b2-u7-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to Health, Well-Being & Burnout Prevention",
+      "titleMm": "ကျန်းမာရေး၊ စိတ်ပိုင်းဆိုင်ရာသုခနှင့် ပင်ပန်းနွမ်းနယ်မှု ကာကွယ်ခြင်း သင်ခန်းစာမှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Always-on work chats and tight deadlines can quietly drain a team's energy. At B2 level, you learn precise well-being vocabulary and formal recommendation structures to advocate healthy boundaries professionally.",
+      "scenarioMm": "အချိန်ပြည့်ဝင်နေသော အလုပ်ချက်များနှင့် တင်းကျပ်သောအချိန်ဇယားများက အဖွဲ့တစ်ဖွဲ့၏ စွမ်းအင်ကို တိတ်တဆိတ်ကုန်ခန်းစေတတ်ပါသည်။ B2 အဆင့်တွင် ကျန်းမာသော အလုပ်ချိန်စည်းကမ်းများကို ပရော်ဖက်ရှင်နယ်ကျကျ တင်ပြနိုင်မည့် ဝေါဟာရနှင့် Subjunctive သဒ္ဒါပုံစံများကို လေ့လာကြပါမယ်။",
+      "goalEn": "Master 6 well-being terms plus formal Subjunctive recommendations (recommend that + V1) and 'would rather + subject + Past Simple'.",
+      "goalMm": "ကျန်းမာရေးနှင့် လုပ်ငန်းခွင်သုခ ဝေါဟာရ (၆) လုံးနှင့် Subjunctive အကြံပြုပုံ၊ 'would rather + subject + Past Simple' သဒ္ဒါပုံစံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "burnout",
+        "boundary",
+        "chronic",
+        "delegate",
+        "decompress",
+        "stamina"
+      ]
+    },
+    {
+      "id": "b2-u7-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Well-Being & Workload Terms",
+      "titleMm": "ကျန်းမာရေးနှင့် အလုပ်ဝန်စီမံခန့်ခွဲမှု ဝေါဟာရ (၆) လုံး",
+      "cards": [
+        {
+          "id": "b2-u7-v1",
+          "word": "burnout",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbɜːn.aʊt/",
+          "mm": "အလုပ်ဖိအားကြောင့် စိတ်ရောကိုယ်ပါ အလွန်အမင်း ပင်ပန်းနွမ်းနယ်ခြင်း",
+          "exampleEn": "Months of weekend overtime pushed several senior engineers toward burnout.",
+          "exampleMm": "လပေါင်းများစွာ စနေတနင်္ဂနွေ အချိန်ပိုဆင်းရခြင်းက အကြီးတန်းအင်ဂျင်နီယာအချို့ကို စိတ်ပန်းကိုယ်ပန်းဖြစ်စေခဲ့သည်။"
+        },
+        {
+          "id": "b2-u7-v2",
+          "word": "boundary",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbaʊn.dər.i/",
+          "mm": "အလုပ်ချိန်နှင့် ကိုယ်ပိုင်အချိန်ကြား သတ်မှတ်ထားသော စည်းဘောင်",
+          "exampleEn": "Setting a clear 8 p.m. boundary on work chats improved everyone's sleep.",
+          "exampleMm": "ည ၈ နာရီနောက်ပိုင်း အလုပ်ချက်မပို့ရဟူသော ရှင်းလင်းသည့်စည်းဘောင် သတ်မှတ်ခြင်းက လူတိုင်း၏အိပ်စက်မှုကို ကောင်းမွန်စေခဲ့သည်။"
+        },
+        {
+          "id": "b2-u7-v3",
+          "word": "chronic",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈkrɒn.ɪk/",
+          "mm": "ကာလရှည်ကြာ ဆက်တိုက်ဖြစ်ပွားနေသော (နာတာရှည်)",
+          "exampleEn": "Chronic sleep deprivation weakens both concentration and immune health.",
+          "exampleMm": "ကာလရှည်ကြာ အိပ်ရေးပျက်ခြင်းသည် အာရုံစူးစိုက်နိုင်စွမ်းနှင့် ကိုယ်ခံအားနှစ်ခုစလုံးကို အားနည်းစေသည်။"
+        },
+        {
+          "id": "b2-u7-v4",
+          "word": "delegate",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈdel.ɪ.ɡeɪt/",
+          "mm": "တာဝန်ခွဲဝေလွှဲအပ်သည်",
+          "exampleEn": "Learning to delegate routine tasks prevents team leads from becoming bottlenecks.",
+          "exampleMm": "ပုံမှန်လုပ်ငန်းများကို တာဝန်ခွဲဝေလွှဲအပ်တတ်ခြင်းက အဖွဲ့ခေါင်းဆောင်များ ဝန်ပိပိတ်ဆို့ခြင်းမှ ကာကွယ်ပေးသည်။"
+        },
+        {
+          "id": "b2-u7-v5",
+          "word": "decompress",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌdiː.kəmˈpres/",
+          "mm": "စိတ်ဖိစီးမှုလျှော့ချပြီး ပြန်လည်အနားယူဖြေလျှော့သည်",
+          "exampleEn": "A twenty-minute evening walk helps me decompress after intense meetings.",
+          "exampleMm": "ပြင်းထန်သောအစည်းအဝေးများအပြီး ညနေခင်း မိနစ် ၂၀ လမ်းလျှောက်ခြင်းက ကျွန်တော့်ကို စိတ်ဖိစီးမှုပြေလျော့စေသည်။"
+        },
+        {
+          "id": "b2-u7-v6",
+          "word": "stamina",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈstæm.ɪ.nə/",
+          "mm": "ကာလရှည်ကြာ ခံနိုင်ရည်နှင့် စွမ်းအင်ကြံ့ခိုင်မှု",
+          "exampleEn": "Consistent rest builds the mental stamina needed for long-term creative projects.",
+          "exampleMm": "ပုံမှန်အနားယူခြင်းက ရေရှည်ဖန်တီးမှုပရောဂျက်များအတွက် လိုအပ်သော စိတ်ပိုင်းဆိုင်ရာခံနိုင်ရည်ကို တည်ဆောက်ပေးသည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u7-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Formal Subjunctive & 'Would Rather + Subject + Past Simple'",
+      "titleMm": "တရားဝင် Subjunctive အကြံပြုပုံနှင့် 'Would Rather + Subject + Past Simple'",
+      "ruleTitleEn": "Recommending Healthy Policies Professionally",
+      "ruleTitleMm": "ကျန်းမာသော လုပ်ငန်းခွင်မူဝါဒများကို ပရော်ဖက်ရှင်နယ်ကျကျ အကြံပြုခြင်း",
+      "explanationEn": "In formal English, verbs and adjectives of recommendation ('recommend', 'insist', 'suggest', 'essential', 'vital') take 'that + Subject + BASE VERB (V1)'—with NO '-s' on he/she/it and 'be' instead of 'is/are'. To express a polite preference about someone else's action, use 'would rather + Subject + Past Simple (V2)'.",
+      "explanationMm": "တရားဝင်အင်္ဂလိပ်စာတွင် 'recommend / insist / essential / vital' နောက်၌ 'that + Subject + Base Verb (V1)' ကို သုံးရပါသည် (he/she/it ဖြစ်သော်လည်း -s မထည့်ဘဲ မူရင်းကြိယာအတိုင်း ထားရပါသည်)။ အခြားသူတစ်ဦး၏ လုပ်ရပ်အပေါ် မိမိဆန္ဒကို ယဉ်ကျေးစွာပြောရန် 'would rather + Subject + Past Simple (V2)' ကို သုံးပါ။",
+      "formula": "recommend / insist / It is vital that + Subject + V1 (no -s)  |  would rather + Subject + Past Simple (V2)",
+      "examples": [
+        {
+          "en": "HR recommends that every manager take two uninterrupted recovery days after a launch.",
+          "mm": "ပရောဂျက်ဖြန့်ချိပြီးတိုင်း မန်နေဂျာတိုင်း အနှောင့်အယှက်မရှိ အနားယူရက် နှစ်ရက်ယူရန် HR က အကြံပြုထားသည်။"
+        },
+        {
+          "en": "It is essential that after-hours messaging be reserved strictly for emergencies.",
+          "mm": "ရုံးချိန်ပြင်ပ မက်ဆေ့ချ်ပို့ခြင်းကို အရေးပေါ်အခြေအနေများအတွက်သာ ကန့်သတ်ထားရန် မဖြစ်မနေလိုအပ်သည်။"
+        },
+        {
+          "en": "I'd rather you delegated those reports than stayed up past midnight.",
+          "mm": "သန်းခေါင်ကျော်အထိ မအိပ်ဘဲနေမယ့်အစား အဲဒီအစီရင်ခံစာတွေကို တာဝန်ခွဲဝေလွှဲအပ်လိုက်တာကို ကျွန်တော်ပိုလိုလားပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u7-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Formal Subjunctive",
+      "titleMm": "မှန်ကန်သော Subjunctive ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence uses the formal English subjunctive accurately?",
+      "promptMm": "တရားဝင် Subjunctive သဒ္ဒါပုံစံကို မှန်ကန်စွာ အသုံးပြုထားသော ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The wellness committee recommends that every team lead takes a full weekend off.",
+          "textMm": "The wellness committee recommends that every team lead takes a full weekend off."
+        },
+        {
+          "id": "b",
+          "textEn": "The wellness committee recommends that every team lead take a full weekend off.",
+          "textMm": "အဖွဲ့ခေါင်းဆောင်တိုင်း စနေတနင်္ဂနွေ အပြည့်အဝအနားယူရန် ကော်မတီက အကြံပြုသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The wellness committee recommends that every team lead took a full weekend off.",
+          "textMm": "The wellness committee recommends that every team lead took a full weekend off."
+        },
+        {
+          "id": "d",
+          "textEn": "The wellness committee recommends that every team lead taking a full weekend off.",
+          "textMm": "The wellness committee recommends that every team lead taking a full weekend off."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! In the subjunctive, 'every team lead take' uses the bare base verb with no '-s'.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ Subjunctive ပုံစံမှာ 'every team lead' ဖြစ်ပေမယ့် ကြိယာမှာ -s မထည့်ဘဲ မူရင်း 'take' ကိုသာ သုံးရပါတယ်။",
+      "srsSeed": {
+        "word": "delegate",
+        "mm": "တာဝန်ခွဲဝေလွှဲအပ်သည်",
+        "exampleEn": "Learning to delegate routine tasks prevents team leads from becoming bottlenecks."
+      }
+    },
+    {
+      "id": "b2-u7-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete 'Would Rather + Subject + Past Simple'",
+      "titleMm": "'Would Rather + Subject + Past Simple' ဝါကျဖြည့်စွက်ပါ",
+      "promptEn": "Type the correct verb form of 'switch' to express a polite preference about a colleague's habit.",
+      "promptMm": "လုပ်ဖော်ကိုင်ဖက်၏ အလေ့အကျင့်အပေါ် ယဉ်ကျေးစွာဆန္ဒပြုရန် 'switch' ၏ မှန်ကန်သောပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Honestly, I'd rather the team ",
+        " off notifications after 8 p.m. so everyone can decompress."
+      ],
+      "correctAnswers": [
+        "switched"
+      ],
+      "hintMm": "'would rather + subject' (ကတ္တားမတူလျှင်) နောက်တွင် Past Simple (V2) ကို သုံးပါ။",
+      "feedbackEn": "Exact! When 'would rather' is followed by a different subject ('the team'), use Past Simple ('switched').",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'would rather' နောက်မှာ ကတ္တားအသစ် (the team) ပါလာရင် Past Simple (switched) ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Subjunctive Policy Rule",
+      "titleMm": "Subjunctive မူဝါဒဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the chunks into a crisp formal workplace recommendation.",
+      "promptMm": "တရားဝင်လုပ်ငန်းခွင် အကြံပြုချက်ဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "ရုံးချိန်ပြင်ပ မက်ဆေ့ချ်ပို့ခြင်းကို အရေးပေါ်အခြေအနေများအတွက်သာ ကန့်သတ်ထားရန် မဖြစ်မနေလိုအပ်ပါသည်။",
+      "scrambledWords": [
+        "be reserved",
+        "It is essential",
+        "for true emergencies.",
+        "that late-night pings"
+      ],
+      "correctOrder": [
+        "It is essential",
+        "that late-night pings",
+        "be reserved",
+        "for true emergencies."
+      ],
+      "feedbackEn": "Polished and formal! Notice how 'be reserved' (subjunctive passive) sounds crisp and authoritative.",
+      "feedbackMm": "တရားဝင်ပြီး သပ်ရပ်ပါတယ်။ Subjunctive passive ပုံစံ 'be reserved' ကို မှန်ကန်စွာ အသုံးပြုနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u7-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "burnout / boundary / chronic",
+          "mm": "စိတ်ပန်းကိုယ်ပန်းဖြစ်ခြင်း / စည်းဘောင် / ကာလရှည်ကြာ"
+        },
+        {
+          "en": "delegate / decompress / stamina",
+          "mm": "တာဝန်ခွဲဝေအပ်သည် / စိတ်ဖိစီးမှုဖြေလျှော့သည် / ခံနိုင်ရည်"
+        },
+        {
+          "en": "recommend that + S + V1 / would rather + S + V2",
+          "mm": "…ရန် အကြံပြုသည် / …တာကို ပိုလိုလားသည်"
+        }
+      ],
+      "closingNoteEn": "Next, listen to an HR and engineering check-in tackling chronic overtime and late-night pings.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ အချိန်ပိုဆင်းရမှုနဲ့ ညဉ့်နက်အလုပ်ချက်တွေကို ဖြေရှင်းနေတဲ့ HR နဲ့ အင်ဂျင်နီယာအဖွဲ့ရဲ့ ဆွေးနွေးပွဲကို နားထောင်ကြပါမယ်။"
+    }
+  ]
+}

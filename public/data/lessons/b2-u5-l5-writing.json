@@ -1,0 +1,160 @@
+{
+  "lessonId": "b2-u5-l5",
+  "unitId": "b2-u5",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Writing a Community Sustainability Proposal",
+  "titleMm": "ရပ်ရွာ ရေရှည်တည်တံ့ရေး အဆိုပြုစာတို ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u5-l6",
+  "slides": [
+    {
+      "id": "b2-u5-l5-s1",
+      "type": "intro",
+      "titleEn": "Proposing Practical Local Action",
+      "titleMm": "လက်တွေ့ကျသော ဒေသတွင်းစိမ်းလန်းရေး အဆိုပြုချက် ရေးသားခြင်း",
+      "scenarioEn": "Your neighborhood committee or office building manager has invited short proposals for a practical sustainability project this year. At B2, you connect the root cause, the urgent action, and the measurable benefit in one compelling paragraph.",
+      "scenarioMm": "သင့်ရပ်ကွက်ကော်မတီ သို့မဟုတ် ရုံးအဆောက်အအုံမန်နေဂျာက ဒီနှစ်အတွက် လက်တွေ့ကျသော ရေရှည်တည်တံ့ရေးစီမံကိန်း အဆိုပြုချက်တိုများ ဖိတ်ခေါ်ထားပါသည်။ အကြောင်းရင်း၊ အရေးတကြီးလုပ်ဆောင်ရန်အချက်နှင့် ရရှိမည့်အကျိုးကျေးဇူးတို့ကို ကျစ်လျစ်စွာ ရေးသားလေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Follow the 3-step proposal pattern (Root Cause → Urgent Action → Measurable Impact) to write a 40+ word pitch.",
+      "goalMm": "အဆင့် (၃) ဆင့်ပါ အဆိုပြုချက်ပုံစံ (အကြောင်းရင်း → အရေးတကြီးလုပ်ဆောင်မှု → တိုင်းတာနိုင်သောအကျိုးရလဒ်) ဖြင့် စကားလုံး ၄၀ အထက် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u5-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Step B2 Sustainability Proposal Formula",
+      "titleMm": "အဆင့် (၃) ဆင့်ပါ B2 ရေရှည်တည်တံ့ရေး အဆိုပြုချက် ရေးသားပုံ",
+      "patternTitleEn": "B1 General Wish vs. B2 Structured Proposal",
+      "patternTitleMm": "B1 သာမန်ဆန္ဒပြုရေးပုံနှင့် B2 စနစ်တကျအဆိုပြုရေးပုံ နှိုင်းယှဉ်ချက်",
+      "burmeseOrderBlocks": [
+        "B1 (သာမန်): Our street is too hot. We should plant trees.",
+        "B2 အဆင့် ၁ (အကြောင်းရင်း): Much of our street heat stems from…",
+        "B2 အဆင့် ၂ (အရေးတကြီးတိုက်တွန်း): It is high time our ward invested in…",
+        "B2 အဆင့် ၃ (တိုင်းတာနိုင်သောအကျိုး): This sustainable step would mitigate… and result in…"
+      ],
+      "englishOrderBlocks": [
+        "1. Diagnose root cause: Much of our neighborhood's summer heat stems from exposed concrete and sparse shade.",
+        "2. Urge concrete action: It is high time our committee invested in native shade trees and permeable walkway tiles along the main bus route.",
+        "3. Show measurable payoff: This sustainable upgrade would mitigate street heat, cut local cooling bills, and make the district far more resilient during monsoon rains."
+      ],
+      "noteMm": "'stems from' (အကြောင်းရင်း) + 'It is high time… V2' (လုပ်သင့်ချိန်တန်ပြီ) + 'mitigate / result in' (အကျိုးရလဒ်) တွဲဖက်ရေးသားခြင်းက ဖတ်သူကို ချက်ချင်းလက်ခံချင်စိတ် ဖြစ်ပေါ်စေပါသည်။"
+    },
+    {
+      "id": "b2-u5-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Diagnosing the Root Cause",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၁) — အခြေခံအကြောင်းရင်း ဖော်ထုတ်ခြင်း",
+      "promptEn": "Order the chunks to explain the root cause of seasonal street flooding.",
+      "promptMm": "မိုးရာသီ လမ်းမရေကြီးရခြင်း၏ အခြေခံအကြောင်းရင်းကို ဖော်ပြသည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ရပ်ကွက်၏ ရာသီအလိုက်ရေကြီးမှု အများစုသည် ရေမြောင်းပိတ်ဆို့ခြင်းနှင့် မိုးရေမစုပ်နိုင်သော ကွန်ကရစ်လမ်းများမှ အရင်းခံပါသည်။",
+      "scrambledWords": [
+        "blocked drains",
+        "Much of our",
+        "stems from",
+        "and sealed concrete.",
+        "seasonal flooding"
+      ],
+      "correctOrder": [
+        "Much of our",
+        "seasonal flooding",
+        "stems from",
+        "blocked drains",
+        "and sealed concrete."
+      ],
+      "feedbackEn": "Exact! Clear cause diagnosis makes your proposed solution feel obvious and urgent.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ အကြောင်းရင်းကို ရှင်းရှင်းလင်းလင်းဖော်ပြနိုင်မှ အကြံပြုချက်က ထိရောက်မှုရှိမှာပါ။"
+    },
+    {
+      "id": "b2-u5-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Naming the Impact",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၂) — အကျိုးသက်ရောက်မှု ဖော်ပြခြင်း",
+      "promptEn": "Select the two best B2 words from the word bank to highlight climate impact.",
+      "promptMm": "ရာသီဥတုဆိုင်ရာ အကျိုးသက်ရောက်မှုကို ဖော်ပြရန် သင့်လျော်သော B2 စကားလုံး (၂) လုံးကို ရွေးပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Expanding shaded bus corridors would ",
+        " street-level heat and make commuters far more ",
+        " during April heatwaves."
+      ],
+      "correctAnswers": [
+        "mitigate",
+        "resilient"
+      ],
+      "wordBank": [
+        "mitigate",
+        "resilient",
+        "congest",
+        "exacerbate"
+      ],
+      "hintMm": "အပူဒဏ်ကို လျော့ပါးစေသည် (mitigate) + ဒဏ်ခံနိုင်ရည်ရှိသော (resilient)။",
+      "feedbackEn": "Strong word choice! 'Mitigate' + 'resilient' is a natural, authoritative policy pairing.",
+      "feedbackMm": "စကားလုံးရွေးချယ်မှု ကောင်းမွန်ပါတယ်။ 'mitigate' နဲ့ 'resilient' တွဲသုံးပုံက မူဝါဒအဆိုပြုစာတွေမှာ အလွန်ထိရောက်ပါတယ်။"
+    },
+    {
+      "id": "b2-u5-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Urging Overdue Action",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၃) — အရေးတကြီးလုပ်ဆောင်ရန် တိုက်တွန်းခြင်း",
+      "promptEn": "Type the correct Past Simple form of 'invest' after 'It is high time'.",
+      "promptMm": "'It is high time' နောက်တွင် 'invest' ၏ မှန်ကန်သော Past Simple ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "It is high time our township ",
+        " in solar street lighting and shaded walkways."
+      ],
+      "correctAnswers": [
+        "invested"
+      ],
+      "hintMm": "invest ၏ V2 ပုံစံ (invested) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! Remember: 'It is high time + subject + V2' every single time.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'It is high time + subject + V2' ပုံစံကို အမြဲမှတ်ထားပါ။"
+    },
+    {
+      "id": "b2-u5-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your Sustainability Proposal (40+ Words)",
+      "titleMm": "ရေရှည်တည်တံ့ရေး အဆိုပြုစာတို ရေးသားပါ (စကားလုံး ၄၀ အထက်)",
+      "promptEn": "Write a 40+ word proposal to your neighborhood committee or office manager recommending one practical green upgrade (such as shade trees along the main road, solar corridor lighting, or permeable paving). State what the problem stems from, urge action with 'It is high time…', and explain how it will mitigate heat, flooding, or costs.",
+      "promptMm": "သင့်ရပ်ကွက်ကော်မတီ သို့မဟုတ် ရုံးမန်နေဂျာထံ လက်တွေ့ကျသော စိမ်းလန်းရေးအဆင့်မြှင့်တင်မှုတစ်ခု (ဥပမာ- အရိပ်ရသစ်ပင်စိုက်ပျိုးခြင်း၊ ဆိုလာမီးတပ်ဆင်ခြင်း သို့မဟုတ် မိုးရေစုပ်လမ်းခင်းခြင်း) ကို စကားလုံး ၄၀ အထက် အဆိုပြုစာတိုတစ်စောင် ရေးသားပါ။ ပြဿနာ၏အကြောင်းရင်း၊ 'It is high time…' တိုက်တွန်းချက်နှင့် ရရှိမည့်အကျိုးကျေးဇူးကို ထည့်သွင်းပါ။",
+      "minWords": 40,
+      "placeholderEn": "Much of our neighborhood's intense summer heat stems from bare concrete sidewalks...",
+      "requiredKeywords": [
+        "stems from",
+        "mitigate",
+        "sustainable"
+      ],
+      "selfCheckItems": [
+        "Diagnosed a specific root cause using 'stems from' or 'results in'",
+        "Used 'It is high time + Subject + Past Simple' accurately",
+        "Explained a measurable benefit using 'mitigate', 'sustainable', or 'resilient'",
+        "Kept the proposal practical and realistic for a local community or office"
+      ],
+      "modelAnswerEn": "Much of our neighborhood's intense April heat and street pooling stems from bare concrete walkways and shrinking tree cover along the main bus corridor. It is high time our committee invested in native shade trees and permeable paving tiles near the market stops. This sustainable upgrade would mitigate midday heat for commuters, reduce monsoon flooding, and make our entire ward far more resilient while lowering nearby cooling costs.",
+      "modelAnswerMm": "ကျွန်တော်တို့ရပ်ကွက်၏ ပြင်းထန်သော ဧပြီလအပူဒဏ်နှင့် လမ်းမရေဝပ်မှုအများစုသည် အဓိကဘတ်စ်ကားလမ်းတစ်လျှောက်ရှိ အရိပ်မဲ့ကွန်ကရစ်လူသွားလမ်းများနှင့် သစ်ပင်နည်းပါးလာခြင်းတို့မှ အရင်းခံပါသည်။ ကျွန်တော်တို့ကော်မတီအနေဖြင့် ဈေးမှတ်တိုင်အနီးတစ်ဝိုက်တွင် ဒေသမျိုးရင်းအရိပ်ရသစ်ပင်များနှင့် မိုးရေစုပ်ယူနိုင်သော လမ်းခင်းပြားများတွင် ရင်းနှီးမြှုပ်နှံသင့်ချိန် တန်နေပါပြီ။ ဤရေရှည်တည်တံ့သော အဆင့်မြှင့်တင်မှုသည် ခရီးသွားပြည်သူများအတွက် နေ့လယ်အပူဒဏ်ကို လျော့ပါးစေပြီး မိုးတွင်းရေကြီးမှုကို လျှော့ချပေးကာ ရပ်ကွက်တစ်ခုလုံးကို ပိုမိုဒဏ်ခံနိုင်ရည်ရှိစေမည်ဖြစ်ပါသည်။",
+      "feedbackEn": "Compelling proposal! Compare your draft against the model answer to check your cause-effect verbs and Past Simple tense after 'It is high time'.",
+      "feedbackMm": "ဆွဲဆောင်မှုရှိတဲ့ အဆိုပြုချက်ပါ! မိမိရေးထားသောစာကို စံပြအဖြေနှင့် နှိုင်းယှဉ်ပြီး အကြောင်းအကျိုးကြိယာများနှင့် 'It is high time' နောက်မှ Past Simple မှန်မမှန် စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u5-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Root Cause → Urgent Action → Measurable Impact",
+          "mm": "အကြောင်းရင်း → အရေးတကြီးလုပ်ဆောင်မှု → တိုင်းတာနိုင်သောအကျိုးရလဒ်"
+        },
+        {
+          "en": "stems from… / results in…",
+          "mm": "…မှ အရင်းခံသည် / …ဖြစ်ပေါ်စေသည်"
+        },
+        {
+          "en": "This sustainable upgrade would mitigate…",
+          "mm": "ဤရေရှည်တည်တံ့သော အဆင့်မြှင့်တင်မှုက …ကို လျော့ပါးစေမည်"
+        }
+      ],
+      "closingNoteEn": "You're ready for the B2 Unit 5 Boss Quiz! Score 80% or higher to complete Climate, Sustainability & Urban Living.",
+      "closingNoteMm": "B2 Unit 5 အပြီးသတ် Boss Quiz ဖြေဆိုဖို့ အသင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရရှိအောင် ကြိုးစားလိုက်ပါ။"
+    }
+  ]
+}

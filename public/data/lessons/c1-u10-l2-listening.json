@@ -1,0 +1,240 @@
+{
+  "lessonId": "c1-u10-l2",
+  "unitId": "c1-u10",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Literary & Film Criticism Salon",
+  "titleMm": "စာပေနှင့် ရုပ်ရှင်ဝေဖန်ရေး ဆွေးနွေးဝိုင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u10-l3",
+  "slides": [
+    {
+      "id": "c1-u10-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to Nuanced Cultural Debate",
+      "titleMm": "သိမ်မွေ့သော ယဉ်ကျေးမှုဝေဖန်ရေး ဆွေးနွေးပွဲကို နားထောင်ခြင်း",
+      "scenarioEn": "Daw Yin Mon (Literature Professor), Ko Htet Aung (Film Critic), and Ma Shwe Yee (Translator) analyze an acclaimed film adaptation.",
+      "scenarioMm": "ဒေါ်ယဉ်မွန် (စာပေပါမောက္ခ)၊ ကိုထက်အောင် (ရုပ်ရှင်ဝေဖန်ရေးသမား) နှင့် မရွှေရည် (စာပေဘာသာပြန်သူ) တို့က ဝတ္ထုမှရုပ်ရှင်အဖြစ် ပြန်လည်ဖန်တီးထားသော လက်ရာတစ်ခုကို သုံးသပ်နေကြသည်။",
+      "goalEn": "Follow subtle aesthetic praise, translation ethics, and thematic interpretation at 1.05x conversational salon speed.",
+      "goalMm": "1.05x စာပေဝိုင်းဆွေးနွေးမှုအမြန်နှုန်းဖြင့် ပြောဆိုသော သိမ်မွေ့သည့် အနုပညာသုံးသပ်ချက်များနှင့် ဘာသာပြန်အမြင်များကို ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c1-u10-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Translator's Concern",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - ဘာသာပြန်သူ၏ စိုးရိမ်ချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Listen without reading first. What did Ma Shwe Yee worry the screenwriter might do to the novel?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ ဇာတ်ညွှန်းရေးဆရာက ဝတ္ထုကို မည်သို့ပြောင်းလဲပစ်မည်ကို မရွှေရည် စိုးရိမ်ခဲ့သနည်း။",
+      "transcript": [
+        {
+          "speaker": "Daw Yin Mon",
+          "gender": "female",
+          "en": "Welcome to tonight's salon. We are examining the new film adaptation of 'River of Lanterns'. However understated the novel's plot may appear, it has quickly entered our regional literary canon.",
+          "mm": "ဒီညစာပေဝိုင်းကနေ ကြိုဆိုပါတယ်။ ကျွန်မတို့ 'River of Lanterns' ဝတ္ထုကို ရုပ်ရှင်အဖြစ် ပြန်လည်ဖန်တီးထားတဲ့ လက်ရာအသစ်ကို သုံးသပ်ကြမှာပါ။ ဝတ္ထုရဲ့ ဇာတ်အိမ်က မည်မျှပင် ရိုးရှင်းတည်ငြိမ်ပုံပေါ်စေကာမူ ဒေသတွင်း ဂန္ထဝင်စာပေစာရင်းထဲ မြန်မြန်ဆန်ဆန် ဝင်ရောက်လာခဲ့ပါတယ်။"
+        },
+        {
+          "speaker": "Ko Htet Aung",
+          "gender": "male",
+          "en": "What struck me most visually is how the director juxtaposes quiet riverside monasteries with roaring construction cranes. Rather than merely illustrating the book, she turns it into a subtle allegory of rapid urbanization.",
+          "mm": "ကျွန်တော့်ကို ရုပ်ပိုင်းဆိုင်ရာ အထိမိဆုံးကတော့ ဒါရိုက်တာက တိတ်ဆိတ်တဲ့ မြစ်ကမ်းဘေးဘုန်းကြီးကျောင်းတွေနဲ့ ဆူညံနေတဲ့ ဆောက်လုပ်ရေးကရိန်းတွေကို ယှဉ်တွဲပြသထားပုံပါ။ စာအုပ်ကို ရိုးရိုးပုံဖော်ပြရုံမျှမကဘဲ လျင်မြန်တဲ့မြို့ပြဖွံ့ဖြိုးမှုရဲ့ သိမ်မွေ့တဲ့ ပုံဆောင်ဇာတ်လမ်းအဖြစ် ပြောင်းလဲလိုက်တာပါ။"
+        },
+        {
+          "speaker": "Ma Shwe Yee",
+          "gender": "female",
+          "en": "As the English translator of the original novel, I worried the screenwriter might flatten the dialogue's emotional nuance—or force a neat, tidy ending.",
+          "mm": "မူရင်းဝတ္ထုရဲ့ အင်္ဂလိပ်ဘာသာပြန်သူတစ်ဦးအနေနဲ့ ဇာတ်ညွှန်းရေးဆရာက စကားပြောခန်းတွေရဲ့ သိမ်မွေ့တဲ့ခံစားချက်အနုစိတ်တွေကို ပျောက်ကွယ်သွားစေမလား၊ ဒါမှမဟုတ် အလွယ်တကူပြေလည်သွားတဲ့ ဇာတ်သိမ်းမျိုး အတင်းထည့်လိုက်မလားလို့ ကျွန်မ စိုးရိမ်ခဲ့မိတယ်။"
+        },
+        {
+          "speaker": "Daw Yin Mon",
+          "gender": "female",
+          "en": "Thankfully, she didn't. It is precisely the closing scene's moral ambiguity that subverts conventional melodrama and keeps audiences debating long after the credits roll.",
+          "mm": "ကံကောင်းထောက်မစွာပဲ သူမ အဲဒီလိုမလုပ်ခဲ့ပါဘူး။ အဆုံးသတ်ဇာတ်ဝင်ခန်းရဲ့ ကိုယ်ကျင့်တရားဆိုင်ရာ အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှုကပဲ သမားရိုးကျ ဒရာမာပုံစံခွက်တွေကို ပြောင်းပြန်လှန်လိုက်ပြီး ရုပ်ရှင်ပြီးသွားတဲ့တိုင် ပရိသတ်တွေကို ဆက်လက်ဆွေးနွေးနေစေတာပါ။"
+        },
+        {
+          "speaker": "Ma Shwe Yee",
+          "gender": "female",
+          "en": "That mirrors the hardest challenge in literary translation too. If you over-explain every local metaphor, you rob the reader of the pleasure of discovery.",
+          "mm": "အဲဒါက စာပေဘာသာပြန်ရာမှာ အခက်ခဲဆုံးစိန်ခေါ်မှုနဲ့လည်း ထပ်တူကျနေပါတယ်။ ဒေသန္တရ ဥပမာတင်စားချက်တိုင်းကို အလွန်အကျွံ ရှင်းပြလိုက်မယ်ဆိုရင် စာဖတ်သူကိုယ်တိုင် ရှာဖွေခံစားရမယ့် အရသာကို ဆုံးရှုံးသွားစေပါတယ်။"
+        },
+        {
+          "speaker": "Ko Htet Aung",
+          "gender": "male",
+          "en": "Agreed. Great art trusts its audience to sit with uncertainty instead of handing out prefabricated answers.",
+          "mm": "သဘောတူပါတယ်။ ကြီးကျယ်တဲ့ အနုပညာလက်ရာဆိုတာ အသင့်လုပ်ထားတဲ့ အဖြေတွေချပေးမယ့်အစား မရေရာမှုတွေနဲ့အတူ တွေးတောခံစားနိုင်ဖို့ ပရိသတ်ကို ယုံကြည်မှုပေးတတ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u10-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Clefts & Analytical Contrast",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - Cleft နှင့် သုံးသပ်ချက်နှိုင်းယှဉ်မှုများကို လေ့လာပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Follow the bilingual transcript and notice 'However understated…', 'Rather than merely…', and 'It is precisely… that…'.",
+      "contextHintMm": "နှစ်ဘာသာစာသားကို လိုက်ကြည့်ရင်း 'However understated…'၊ 'Rather than merely…' နှင့် 'It is precisely… that…' တို့ကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Yin Mon",
+          "gender": "female",
+          "en": "Welcome to tonight's salon. We are examining the new film adaptation of 'River of Lanterns'. However understated the novel's plot may appear, it has quickly entered our regional literary canon.",
+          "mm": "ဒီညစာပေဝိုင်းကနေ ကြိုဆိုပါတယ်။ ကျွန်မတို့ 'River of Lanterns' ဝတ္ထုကို ရုပ်ရှင်အဖြစ် ပြန်လည်ဖန်တီးထားတဲ့ လက်ရာအသစ်ကို သုံးသပ်ကြမှာပါ။ ဝတ္ထုရဲ့ ဇာတ်အိမ်က မည်မျှပင် ရိုးရှင်းတည်ငြိမ်ပုံပေါ်စေကာမူ ဒေသတွင်း ဂန္ထဝင်စာပေစာရင်းထဲ မြန်မြန်ဆန်ဆန် ဝင်ရောက်လာခဲ့ပါတယ်။"
+        },
+        {
+          "speaker": "Ko Htet Aung",
+          "gender": "male",
+          "en": "What struck me most visually is how the director juxtaposes quiet riverside monasteries with roaring construction cranes. Rather than merely illustrating the book, she turns it into a subtle allegory of rapid urbanization.",
+          "mm": "ကျွန်တော့်ကို ရုပ်ပိုင်းဆိုင်ရာ အထိမိဆုံးကတော့ ဒါရိုက်တာက တိတ်ဆိတ်တဲ့ မြစ်ကမ်းဘေးဘုန်းကြီးကျောင်းတွေနဲ့ ဆူညံနေတဲ့ ဆောက်လုပ်ရေးကရိန်းတွေကို ယှဉ်တွဲပြသထားပုံပါ။ စာအုပ်ကို ရိုးရိုးပုံဖော်ပြရုံမျှမကဘဲ လျင်မြန်တဲ့မြို့ပြဖွံ့ဖြိုးမှုရဲ့ သိမ်မွေ့တဲ့ ပုံဆောင်ဇာတ်လမ်းအဖြစ် ပြောင်းလဲလိုက်တာပါ။"
+        },
+        {
+          "speaker": "Ma Shwe Yee",
+          "gender": "female",
+          "en": "As the English translator of the original novel, I worried the screenwriter might flatten the dialogue's emotional nuance—or force a neat, tidy ending.",
+          "mm": "မူရင်းဝတ္ထုရဲ့ အင်္ဂလိပ်ဘာသာပြန်သူတစ်ဦးအနေနဲ့ ဇာတ်ညွှန်းရေးဆရာက စကားပြောခန်းတွေရဲ့ သိမ်မွေ့တဲ့ခံစားချက်အနုစိတ်တွေကို ပျောက်ကွယ်သွားစေမလား၊ ဒါမှမဟုတ် အလွယ်တကူပြေလည်သွားတဲ့ ဇာတ်သိမ်းမျိုး အတင်းထည့်လိုက်မလားလို့ ကျွန်မ စိုးရိမ်ခဲ့မိတယ်။"
+        },
+        {
+          "speaker": "Daw Yin Mon",
+          "gender": "female",
+          "en": "Thankfully, she didn't. It is precisely the closing scene's moral ambiguity that subverts conventional melodrama and keeps audiences debating long after the credits roll.",
+          "mm": "ကံကောင်းထောက်မစွာပဲ သူမ အဲဒီလိုမလုပ်ခဲ့ပါဘူး။ အဆုံးသတ်ဇာတ်ဝင်ခန်းရဲ့ ကိုယ်ကျင့်တရားဆိုင်ရာ အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှုကပဲ သမားရိုးကျ ဒရာမာပုံစံခွက်တွေကို ပြောင်းပြန်လှန်လိုက်ပြီး ရုပ်ရှင်ပြီးသွားတဲ့တိုင် ပရိသတ်တွေကို ဆက်လက်ဆွေးနွေးနေစေတာပါ။"
+        },
+        {
+          "speaker": "Ma Shwe Yee",
+          "gender": "female",
+          "en": "That mirrors the hardest challenge in literary translation too. If you over-explain every local metaphor, you rob the reader of the pleasure of discovery.",
+          "mm": "အဲဒါက စာပေဘာသာပြန်ရာမှာ အခက်ခဲဆုံးစိန်ခေါ်မှုနဲ့လည်း ထပ်တူကျနေပါတယ်။ ဒေသန္တရ ဥပမာတင်စားချက်တိုင်းကို အလွန်အကျွံ ရှင်းပြလိုက်မယ်ဆိုရင် စာဖတ်သူကိုယ်တိုင် ရှာဖွေခံစားရမယ့် အရသာကို ဆုံးရှုံးသွားစေပါတယ်။"
+        },
+        {
+          "speaker": "Ko Htet Aung",
+          "gender": "male",
+          "en": "Agreed. Great art trusts its audience to sit with uncertainty instead of handing out prefabricated answers.",
+          "mm": "သဘောတူပါတယ်။ ကြီးကျယ်တဲ့ အနုပညာလက်ရာဆိုတာ အသင့်လုပ်ထားတဲ့ အဖြေတွေချပေးမယ့်အစား မရေရာမှုတွေနဲ့အတူ တွေးတောခံစားနိုင်ဖို့ ပရိသတ်ကို ယုံကြည်မှုပေးတတ်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u10-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Humanities Stress & Vowel Precision",
+      "titleMm": "စာပေနှင့် ဒဿနိက ဝေါဟာရ အသံဖိအားနှင့် သရသံတိကျမှု",
+      "focusSound": "Stress in am-bi-GU-i-ty (3rd), AL-le-go-ry (1st) & NU-ance (1st)",
+      "tipEn": "Put primary stress on the THIRD syllable of 'am-bi-GU-i-ty' (/ˌæm.bɪˈɡjuː.ə.ti/) with a clear /gjuː/ glide, and on the FIRST syllable of 'AL-le-go-ry' (/ˈæl.ə.ɡər.i/) and 'NU-ance' (/ˈnjuː.ɑːns/). Avoid saying 'new-ance' with equal stress.",
+      "tipMm": "'ambiguity' (အမ်-ဘီ-ဂျူး-အီ-တီ) တွင် တတိယအသံ /gjuː/ ကို ဖိပြောပါ။ 'allegory' (အယ်လ်-လီ-ဂေါ်-ရီ) နှင့် 'nuance' (ညူး-အန့်စ်) တို့တွင် ပထမအသံကို ဖိပြောရမည်ဖြစ်ပြီး အသံနှစ်လုံးတူညီစွာ မဖိမိစေရန် သတိပြုပါ။",
+      "examples": [
+        {
+          "word": "ambiguity",
+          "ipa": "/ˌæm.bɪˈɡjuː.ə.ti/",
+          "mmGuide": "အမ်-ဘီ-ဂျူး-အီ-တီ (တတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "allegory",
+          "ipa": "/ˈæl.ə.ɡər.i/",
+          "mmGuide": "အယ်လ်-လီ-ဂေါ်-ရီ (ပထမအသံ ဖိပါ)"
+        },
+        {
+          "word": "nuance",
+          "ipa": "/ˈnjuː.ɑːns/",
+          "mmGuide": "ညူး-အန့်စ် (ပထမအသံ ဖိပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c1-u10-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Visual Juxtaposition",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ - ရုပ်ပိုင်းဆိုင်ရာ ယှဉ်တွဲဖော်ပြမှု",
+      "promptEn": "How does the film director transform 'River of Lanterns' into an allegory of rapid urbanization?",
+      "promptMm": "ရုပ်ရှင်ဒါရိုက်တာက 'River of Lanterns' ကို လျင်မြန်သော မြို့ပြဖွံ့ဖြိုးမှု ပုံဆောင်ဇာတ်လမ်းအဖြစ် မည်သို့ ပြောင်းလဲရိုက်ကူးထားသနည်း။",
+      "audioText": "What struck me most visually is how the director juxtaposes quiet riverside monasteries with roaring construction cranes. Rather than merely illustrating the book, she turns it into a subtle allegory of rapid urbanization.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "By adding a narrator who explains every political symbol directly",
+          "textMm": "နိုင်ငံရေးသင်္ကေတတိုင်းကို တိုက်ရိုက်ရှင်းပြပေးသည့် ဇာတ်ကြောင်းပြောသူ ထည့်သွင်းခြင်းဖြင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "By juxtaposing quiet riverside monasteries with roaring construction cranes",
+          "textMm": "တိတ်ဆိတ်သော မြစ်ကမ်းဘေးဘုန်းကြီးကျောင်းများနှင့် ဆူညံနေသော ဆောက်လုပ်ရေးကရိန်းများကို ယှဉ်တွဲပြသခြင်းဖြင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "By rewriting the novel's ending into a neat romantic melodrama",
+          "textMm": "ဝတ္ထု၏ဇာတ်သိမ်းကို အချစ်ဒရာမာအဖြစ် ပြန်လည်ရေးသားခြင်းဖြင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "By removing all dialogue from the film",
+          "textMm": "ရုပ်ရှင်ထဲမှ စကားပြောခန်းအားလုံးကို ဖယ်ရှားခြင်းဖြင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Ko Htet Aung highlights the visual juxtaposition of serene monasteries and roaring cranes.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ တိတ်ဆိတ်သော ဘုန်းကြီးကျောင်းများနှင့် ဆူညံနေသော ဆောက်လုပ်ရေးကရိန်းများကို ယှဉ်တွဲပြသထားပုံကို ကိုထက်အောင်က ထောက်ပြခဲ့သည်။"
+    },
+    {
+      "id": "c1-u10-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Translation Philosophy",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ - ဘာသာပြန်ဒဿန",
+      "promptEn": "Listen to Ma Shwe Yee's reflection on translation and decide whether the statement is True or False.",
+      "promptMm": "ဘာသာပြန်ခြင်းအပေါ် မရွှေရည်၏ သုံးသပ်ချက်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "audioText": "That mirrors the hardest challenge in literary translation too. If you over-explain every local metaphor, you rob the reader of the pleasure of discovery.",
+      "statementEn": "Ma Shwe Yee believes literary translators should over-explain every local metaphor so global readers never feel uncertain.",
+      "statementMm": "ကမ္ဘာ့စာဖတ်သူများ မရေရာမှုမဖြစ်စေရန် စာပေဘာသာပြန်သူများသည် ဒေသန္တရ ဥပမာတင်စားချက်တိုင်းကို အလွန်အကျွံ ရှင်းပြပေးသင့်သည်ဟု မရွှေရည် ယုံကြည်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She warns that over-explaining every local metaphor robs readers of the pleasure of discovery.",
+      "feedbackMm": "မှားပါသည်။ ဒေသန္တရ ဥပမာတင်စားချက်တိုင်းကို အလွန်အကျွံရှင်းပြလိုက်ပါက စာဖတ်သူကိုယ်တိုင် ရှာဖွေခံစားရမည့် အရသာကို ဆုံးရှုံးစေကြောင်း သူမက ပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c1-u10-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capture the Pinpoint Cleft",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ - အလေးပေး Cleft စကားလုံးများ ဖြည့်ပါ",
+      "promptEn": "Listen carefully and type the two exact words Daw Yin Mon uses.",
+      "promptMm": "သေချာနားထောင်ပြီး ဒေါ်ယဉ်မွန် အသုံးပြုသွားသော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "audioText": "It is precisely the closing scene's moral ambiguity that subverts conventional melodrama and keeps audiences debating long after the credits roll.",
+      "mode": "type",
+      "sentenceParts": [
+        "It is precisely the closing scene's moral ",
+        " that ",
+        " conventional melodrama."
+      ],
+      "correctAnswers": [
+        "ambiguity",
+        "subverts"
+      ],
+      "hintMm": "ပထမကွက်လပ် 'အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှု' (a...) နှင့် ဒုတိယကွက်လပ် 'ပြောင်းပြန်လှန်သည်' (s... s ပါ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great ear! Notice singular agreement: 'moral ambiguity that subverts'.",
+      "feedbackMm": "နားထောင်စွမ်းရည် အလွန်ကောင်းပါသည်။ အနည်းကိန်း 'moral ambiguity' နှင့် ကိုက်ညီစွာ 'subverts' ကို သုံးထားသည်။"
+    },
+    {
+      "id": "c1-u10-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Complete",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "However understated the plot may appear…",
+          "mm": "ဇာတ်အိမ်သည် မည်မျှပင် ရိုးရှင်းတည်ငြိမ်ပုံပေါ်စေကာမူ..."
+        },
+        {
+          "en": "Rather than merely illustrating the book…",
+          "mm": "စာအုပ်ကို ရိုးရိုးပုံဖော်ပြရုံမျှမကဘဲ..."
+        },
+        {
+          "en": "It is precisely the moral ambiguity that subverts…",
+          "mm": "ကိုယ်ကျင့်တရားဆိုင်ရာ အဓိပ္ပာယ်နှစ်ခွဖြစ်နေမှုသည်သာလျှင် ပြောင်းပြန်လှန်လိုက်ခြင်းဖြစ်သည်..."
+        },
+        {
+          "en": "rob the reader of the pleasure of discovery",
+          "mm": "စာဖတ်သူကိုယ်တိုင် ရှာဖွေခံစားရမည့် အရသာကို ဆုံးရှုံးစေသည်"
+        }
+      ],
+      "closingNoteEn": "Next, practice defending artistic ambiguity and translation fidelity in live Speaking discussions.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အနုပညာမရေရာမှုနှင့် ဘာသာပြန်သစ္စာရှိမှုအကြောင်း စကားပြောသရုပ်ဆောင် လေ့ကျင့်ကြပါမည်။"
+    }
+  ]
+}

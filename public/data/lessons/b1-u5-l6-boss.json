@@ -1,0 +1,250 @@
+{
+  "lessonId": "b1-u5-l6",
+  "unitId": "b1-u5",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "News, Processes & Passive Voice: Unit Boss Quiz",
+  "titleMm": "သတင်းများ၊ လုပ်ငန်းစဉ်များနှင့် Passive Voice — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u6-l1",
+  "slides": [
+    {
+      "id": "b1-u5-l6-q1",
+      "type": "mcq",
+      "titleEn": "Boss Question 1",
+      "titleMm": "Boss မေးခွန်း (၁)",
+      "promptEn": "Choose the grammatically correct Passive Voice sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော Passive Voice ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Over forty tons of coffee exported to Japan last season."
+        },
+        {
+          "id": "b",
+          "textEn": "Over forty tons of coffee were exported to Japan last season."
+        },
+        {
+          "id": "c",
+          "textEn": "Over forty tons of coffee was exporting to Japan last season."
+        },
+        {
+          "id": "d",
+          "textEn": "Over forty tons of coffee have exported to Japan last season."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'forty tons' (plural) + Past Simple Passive -> 'were exported'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'forty tons' (အများကိန်း) + Past Simple Passive မို့ 'were exported' ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l6-q2",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 2",
+      "titleMm": "Boss မေးခွန်း (၂)",
+      "promptEn": "Type the two missing words to complete this Present Perfect Passive update.",
+      "promptMm": "Present Perfect Passive ဝါကျဖြစ်အောင် လိုနေတဲ့ စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "The final contract has ",
+        " ",
+        " by both directors."
+      ],
+      "correctAnswers": [
+        "been",
+        "signed"
+      ],
+      "hintMm": "'has + been + V3' (been signed) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'has been signed' reports a completed action with present relevance.",
+      "feedbackMm": "မှန်ပါတယ်။ 'been signed' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l6-q3",
+      "type": "word_order",
+      "titleEn": "Boss Question 3",
+      "titleMm": "Boss မေးခွန်း (၃)",
+      "promptEn": "Arrange the words to form a Future Passive announcement.",
+      "promptMm": "Future Passive ကြေညာချက်ဝါကျ စီပါ။",
+      "meaningMm": "ရထားအချိန်ဇယားအသစ်ကို နောက်တစ်ပတ်မှာ ကြေညာသွားပါမယ်။",
+      "scrambledWords": [
+        "next",
+        "will",
+        "new",
+        "announced",
+        "The",
+        "be",
+        "timetable",
+        "week."
+      ],
+      "correctOrder": [
+        "The",
+        "new",
+        "timetable",
+        "will",
+        "be",
+        "announced",
+        "next",
+        "week."
+      ],
+      "feedbackEn": "Clean Future Passive! 'will + be + V3'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ Future Passive ဝါကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l6-q4",
+      "type": "true_false",
+      "titleEn": "Boss Question 4",
+      "titleMm": "Boss မေးခွန်း (၄)",
+      "promptEn": "Decide if the following pronunciation rule is True or False.",
+      "promptMm": "အောက်ပါ အသံထွက်စည်းမျဉ်း မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "statementEn": "The '-ed' ending in 'exported' and 'constructed' adds an extra /ɪd/ syllable because the base verbs end in /t/.",
+      "statementMm": "'exported' နဲ့ 'constructed' တို့ရဲ့ '-ed' အဆုံးသတ်ဟာ ကြိယာအရင်း /t/ နဲ့ဆုံးတာကြောင့် /ɪd/ အသံတစ်သံ တိုးထွက်ရသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Only verbs ending in /t/ or /d/ take the extra /ɪd/ syllable.",
+      "feedbackMm": "မှန်ပါတယ်။ /t/ သို့မဟုတ် /d/ နဲ့ဆုံးတဲ့ ကြိယာတွေမှာပဲ /ɪd/ အသံတိုးထွက်ရပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l6-q5",
+      "type": "match_pairs",
+      "titleEn": "Boss Question 5",
+      "titleMm": "Boss မေးခွန်း (၅)",
+      "promptEn": "Match each process/news verb with its meaning.",
+      "promptMm": "သတင်းနှင့် လုပ်ငန်းစဉ်သုံး ကြိယာတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "manufacture",
+          "rightText": "Produce goods in a factory"
+        },
+        {
+          "id": "b2",
+          "leftText": "harvest",
+          "rightText": "Gather ripe crops from farms"
+        },
+        {
+          "id": "b3",
+          "leftText": "approve",
+          "rightText": "Officially agree to or accept a plan"
+        },
+        {
+          "id": "b4",
+          "leftText": "sort",
+          "rightText": "Separate items by type or quality"
+        }
+      ],
+      "feedbackEn": "Awesome vocabulary mastery!",
+      "feedbackMm": "ဝေါဟာရအားလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l6-q6",
+      "type": "mcq",
+      "titleEn": "Boss Question 6 (Audio)",
+      "titleMm": "Boss မေးခွန်း (၆ — အသံနားထောင်ပါ)",
+      "promptEn": "Listen to the office announcement. When will the system maintenance finish?",
+      "promptMm": "ရုံးကြေညာချက်ကို နားထောင်ပါ။ စနစ်ပြုပြင်ထိန်းသိမ်းမှု ဘယ်အချိန်ပြီးမလဲ။",
+      "audioText": "Attention everyone: our email server will be upgraded this Saturday night. All accounts will be paused from 11 PM, and normal service will be restored by 3 AM on Sunday.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Saturday at 11 PM"
+        },
+        {
+          "id": "b",
+          "textEn": "Sunday at 3 AM"
+        },
+        {
+          "id": "c",
+          "textEn": "Sunday at 11 PM"
+        },
+        {
+          "id": "d",
+          "textEn": "Monday at 3 AM"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Normal service will be restored by 3 AM on Sunday.",
+      "feedbackMm": "မှန်ပါတယ်။ တနင်္ဂနွေမနက် ၃ နာရီအမီ ပုံမှန်ပြန်လည်အသုံးပြုနိုင်မှာ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l6-q7",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 7",
+      "titleMm": "Boss မေးခွန်း (၇)",
+      "promptEn": "Type the missing Past Participle (V3) of 'grow' to complete the Present Passive sentence.",
+      "promptMm": "'grow' ၏ V3 ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "High-quality Arabica beans are ",
+        " in Ywangan and Pyin Oo Lwin."
+      ],
+      "correctAnswers": [
+        "grown"
+      ],
+      "hintMm": "'grow -> grew -> ___' (grown) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Perfect! 'are grown' is the exact Present Simple Passive.",
+      "feedbackMm": "မှန်ပါတယ်။ 'grown' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l6-q8",
+      "type": "mcq",
+      "titleEn": "Boss Question 8",
+      "titleMm": "Boss မေးခွန်း (၈)",
+      "promptEn": "Which sentence transforms 'Our team delivers orders within 24 hours' into Passive Voice accurately?",
+      "promptMm": "'Our team delivers orders within 24 hours' ကို Passive Voice မှန်ကန်စွာ ပြောင်းထားတဲ့ဝါကျက ဘယ်ဟာလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Orders are delivered within 24 hours."
+        },
+        {
+          "id": "b",
+          "textEn": "Orders is delivered within 24 hours."
+        },
+        {
+          "id": "c",
+          "textEn": "Orders were delivered within 24 hours."
+        },
+        {
+          "id": "d",
+          "textEn": "Orders delivered within 24 hours."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'Orders' (plural) + Present Simple -> 'are delivered'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Orders' (အများကိန်း) + Present Simple မို့ 'are delivered' ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l6-q9",
+      "type": "word_order",
+      "titleEn": "Boss Question 9",
+      "titleMm": "Boss မေးခွန်း (၉)",
+      "promptEn": "Arrange the words to ask a polite Passive status question.",
+      "promptMm": "အခြေအနေမေးတဲ့ Passive မေးခွန်း စီပါ။",
+      "meaningMm": "ဒီဇိုင်းအသစ်ကို ဖောက်သည်က အတည်ပြုပြီးသွားပြီလား။",
+      "scrambledWords": [
+        "by",
+        "Has",
+        "approved",
+        "the",
+        "design",
+        "client?",
+        "new",
+        "the",
+        "been"
+      ],
+      "correctOrder": [
+        "Has",
+        "the",
+        "new",
+        "design",
+        "been",
+        "approved",
+        "by",
+        "the",
+        "client?"
+      ],
+      "feedbackEn": "B1 Unit 5 Boss Quiz mastered! You can now read news, explain processes, and give diplomatic updates using Passive Voice.",
+      "feedbackMm": "B1 Unit 5 Boss Quiz ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။ အခု Passive Voice ကို သတင်း၊ လုပ်ငန်းစဉ်နဲ့ ရုံးအစီရင်ခံစာတွေမှာ ကျွမ်းကျင်စွာ သုံးနိုင်ပါပြီ။"
+    }
+  ]
+}

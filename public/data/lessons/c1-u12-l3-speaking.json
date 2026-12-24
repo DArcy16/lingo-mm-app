@@ -1,0 +1,211 @@
+{
+  "lessonId": "c1-u12-l3",
+  "unitId": "c1-u12",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Executive Keynote: Defending Strategic Foresight",
+  "titleMm": "အမှုဆောင်အဓိကမိန့်ခွန်း - မဟာဗျူဟာကြိုတင်မျှော်မှန်းမှုကို ခုခံတင်ပြခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u12-l4",
+  "slides": [
+    {
+      "id": "c1-u12-l3-s1",
+      "type": "intro",
+      "titleEn": "Delivering Boardroom-Ready C1 Synthesis",
+      "titleMm": "ဘုတ်အဖွဲ့အဆင့် C1 ပေါင်းစပ်တင်ပြချက် ပြောဆိုခြင်း",
+      "scenarioEn": "You are delivering the closing Q&A at an executive summit, persuading CFOs and directors to invest in systemic resilience.",
+      "scenarioMm": "သင်သည် အမှုဆောင်ထိပ်သီးအစည်းအဝေး၏ ပိတ်ပွဲအမေးအဖြေကဏ္ဍတွင် CFO များနှင့် ဒါရိုက်တာများအား စနစ်တကျကြံ့ကြံ့ခံနိုင်စွမ်းတွင် ရင်းနှီးမြှုပ်နှံရန် စည်းရုံးပြောဆိုနေပါသည်။",
+      "goalEn": "Synthesize complex trade-offs effortlessly using counterfactuals, participial results, and calm executive authority.",
+      "goalMm": "Counterfactual ဝါကျများ၊ Participle အကျိုးဆက်ပြပုံစံများနှင့် တည်ငြိမ်ခံ့ညားသော အမှုဆောင်လေသံဖြင့် ရှုပ်ထွေးသော အကျိုးအပြစ်များကို ချောမွေ့စွာ ပေါင်းစပ်ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u12-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Executive Model: Presenting Proven Resilience",
+      "titleMm": "စံပြအသုံးအနှုန်း - သက်သေပြနိုင်သော ကြံ့ကြံ့ခံနိုင်စွမ်းကို တင်ပြခြင်း",
+      "targetPhrase": "Having stress-tested three cascading shock scenarios, we built regional contingencies, thereby insulating our system from sudden collapse.",
+      "syllables": "HA-ving stress-TES-ted three cas-CA-ding shock sce-NA-ri-os, we built RE-gio-nal con-TIN-gen-cies, there-BY IN-su-la-ting our SYS-tem from SUD-den col-LAPSE.",
+      "mmPhonetic": "ဟက်ဗင်း စထရက်စ်-တက်စတက် သရီး ကက်စကေးဒင်း ရှော့ခ် စီနားရီယိုစ်၊ ဝီ ဘစ်လ် ရီဂျင်နယ်လ် ကွန်တင်ဂျန်စီစ်၊ သဲဘိုင်း အင်ဆူလိတ်တင်း အာဝါ စစ်စတမ် ဖရွမ် ဆတ်ဒန် ကလပ်စ်။",
+      "meaningMm": "ဆင့်ကဲရိုက်ခတ်နိုင်သော အကျပ်အတည်းအခြေအနေသုံးမျိုးကို စမ်းသပ်စစ်ဆေးပြီးနောက် ကျွန်ုပ်တို့သည် ဒေသတွင်းအရေးပေါ်အရန်အစီအစဉ်များ တည်ဆောက်ခဲ့ပြီး ထိုမှတစ်ဆင့် ရုတ်တရက်ပြိုလဲမှုမှ စနစ်ကို ကာကွယ်နိုင်ခဲ့သည်။",
+      "usageTipMm": "'con-TIN-gen-cies' တွင် ဒုတိယအသံကို ဖိပြီး 'thereby insulating' ရှေ့တွင် အနည်းငယ်ရပ်တန့်ကာ အကျိုးဆက်ကို ပေါ်လွင်စေပါ။"
+    },
+    {
+      "id": "c1-u12-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Counterfactual Urgency",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၁ - Counterfactual ဖြင့် အရေးကြီးမှုတင်ပြခြင်း",
+      "promptEn": "Shadow at 1.05x, keeping the 'g' silent in 'PAR-a-digm' and stressing 'sys-TEM-ic'.",
+      "promptMm": "'PAR-a-digm' တွင် 'g' အသံမထွက်ဘဲ 'sys-TEM-ic' ၏ ဒုတိယအသံကိုဖိကာ 1.05x ဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Were it not for this paradigm shift toward foresight, systemic convergence would overwhelm reactive managers.",
+      "mmPhonetic": "ဝါး အစ် နော့ ဖော် သစ် ပဲရဒိုင်းမ် ရှစ်ဖ် တူဝပ်ဒ် ဖော်ဆိုက်၊ စစ်စတမ်မစ်ခ် ကွန်ဗာ့ဂျန့်စ် ဝုဒ် အိုဗာဝှမ်း ရီအက်တစ် မန်နေဂျာစ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u12-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Exposing Executive Blind Spots",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခန်း ၂ - ကြိုတင်မမြင်နိုင်ခဲ့သော အားနည်းချက်ကို ထောက်ပြခြင်း",
+      "promptEn": "Shadow clearly, stressing 'Little' and pausing slightly before 'how rapidly'.",
+      "promptMm": "'Little' ကို အသံဖိပြီး 'how rapidly' ရှေ့တွင် ခေတ္တရပ်ကာ ရှင်းလင်းစွာ လိုက်ဆိုပါ။",
+      "targetText": "Little did legacy boards realize how rapidly a localized port delay could trigger cascading liquidity stress.",
+      "mmPhonetic": "လစ်တယ်လ် ဒစ် လက်ဂါစီ ဘော့ဒ်စ် ရီယယ်လိုက်ဇ် ဟောင် ရက်ပစ်ဒလီ အ လိုကယ်လိုက်ဇ် ပေါ့တ် ဒီလေး ကုဒ် ထရစ်ဂါ ကက်စကေးဒင်း လီကွစ်ဒီတီ စထရက်စ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u12-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Persuading a Skeptical CFO",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ - သံသယရှိသော CFO ကို စည်းရုံးပြောဆိုခြင်း",
+      "partnerName": "U Nay Lin",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Keeping contingency reserves idle looks great in theory, but it drags down our quarterly margins right now. Why not trim them?",
+      "partnerLineMm": "အရေးပေါ်အရန်ငွေတွေကို အလကားသိမ်းထားတာက သီအိုရီအရတော့ ကောင်းပါတယ်၊ ဒါပေမဲ့ လောလောဆယ် သုံးလပတ်အမြတ်ကို ကျစေတယ်လေ။ ဘာလို့ မလျှော့ချလိုက်တာလဲ။",
+      "userPromptEn": "Use 'Were it not for…' to show how contingencies prevent cascading shutdowns that cost five times more, framing foresight as survival rather than overhead.",
+      "userPromptMm": "'Were it not for…' ကိုသုံး၍ အရေးပေါ်အရန်အစီအစဉ် ('contingency') များသည် ငါးဆပိုကုန်ကျမည့် ဆင့်ကဲရပ်ဆိုင်းမှု ('cascading') များကို ကာကွယ်ပေးကြောင်းနှင့် ကြိုတင်မျှော်မှန်းမှု ('foresight') သည် အပိုစရိတ်မဟုတ်ကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "were it not for",
+        "contingency",
+        "cascading",
+        "foresight",
+        "five"
+      ]
+    },
+    {
+      "id": "c1-u12-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Making Foresight Practical for Mid-Sized Firms",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ - အလတ်စားအဖွဲ့အစည်းများအတွက် လက်တွေ့ကြိုတင်ပြင်ဆင်နည်း အကြံပြုခြင်း",
+      "partnerName": "Daw Aye Chan",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "We are a mid-sized regional company without a dedicated research department. How can we even start building systemic foresight?",
+      "partnerLineMm": "ကျွန်မတို့က သီးသန့်သုတေသနဌာနမရှိတဲ့ အလတ်စားဒေသတွင်းကုမ္ပဏီတစ်ခုပါ။ စနစ်တကျ ကြိုတင်မျှော်မှန်းမှုကို ဘယ်ကနေစတင်တည်ဆောက်နိုင်မှာလဲ။",
+      "userPromptEn": "Use 'Having + V3 …, thereby + V-ing' to recommend quarterly cross-team stress tests and a paradigm shift toward simple supplier and liquidity contingencies.",
+      "userPromptMm": "'Having + V3 …, thereby + V-ing' ကိုသုံး၍ သုံးလပတ်အလိုက် အဖွဲ့စုံစမ်းသပ်စစ်ဆေးမှုများနှင့် ရိုးရှင်းသော အရေးပေါ်အရန်အစီအစဉ်များဘက်သို့ အတွေးအခေါ်ပုံစံ ('paradigm') ပြောင်းလဲရန် အကြံပြုပါ။",
+      "expectedKeywords": [
+        "having",
+        "thereby",
+        "paradigm",
+        "systemic",
+        "contingency"
+      ]
+    },
+    {
+      "id": "c1-u12-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Boardroom Reframing",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၁ - ဘုတ်အဖွဲ့အတွင်း ပြန်လည်ပုံဖော်တင်ပြချက်",
+      "promptEn": "Which closing line best reframes resilience spending for a profit-focused board?",
+      "promptMm": "အမြတ်အစွန်းကိုသာ အာရုံစိုက်နေသော ဘုတ်အဖွဲ့အတွက် ကြံ့ကြံ့ခံနိုင်စွမ်းအသုံးစရိတ်ကို အကောင်းဆုံး ပြန်လည်ပုံဖော်တင်ပြသည့် အဆုံးသတ်စကားကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "You clearly don't care about the future if you question this budget.",
+          "textMm": "ဒီဘတ်ဂျက်ကို မေးခွန်းထုတ်နေရင် ခင်ဗျားတို့ အနာဂတ်ကို ဂရုမစိုက်တာပဲ။"
+        },
+        {
+          "id": "b",
+          "textEn": "Were it not for disciplined contingency buffers, a single cascading disruption would erase years of quarterly margin gains.",
+          "textMm": "စည်းကမ်းရှိသော အရေးပေါ်အရန်ငွေများသာ မရှိခဲ့လျှင် ဆင့်ကဲရိုက်ခတ်သော အကျပ်အတည်းတစ်ခုတည်းက နှစ်ပေါင်းများစွာရှာထားသော သုံးလပတ်အမြတ်အားလုံးကို ဖျက်ဆီးပစ်နိုင်ပါသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Maybe nothing bad will happen next year, so let's flip a coin.",
+          "textMm": "နောက်နှစ် ဘာဆိုးရွားမှုမှ မဖြစ်နိုင်လောက်ပါဘူး၊ အကြွေစေ့ပစ်ပြီး ဆုံးဖြတ်ကြရအောင်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Resilience always costs zero dollars.",
+          "textMm": "ကြံ့ကြံ့ခံနိုင်စွမ်းဆိုတာ ဘယ်တော့မှ ပိုက်ဆံမကုန်ပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Translating systemic foresight into protected multi-year margins speaks the CFO's exact language.",
+      "feedbackMm": "အလွန်မှန်ကန်ပါသည်။ စနစ်တကျကြိုတင်ပြင်ဆင်မှုကို နှစ်ရှည်အမြတ်အစွန်းကာကွယ်ရေးအဖြစ် ချိတ်ဆက်ပြောဆိုခြင်းသည် CFO များ၏ စကားလုံးနှင့် တိုက်ရိုက်ကိုက်ညီသည်။"
+    },
+    {
+      "id": "c1-u12-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match Foresight Collocations",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၂ - ကြိုတင်မျှော်မှန်းမှု တွဲဖက်စကားစုများ တွဲပါ",
+      "promptEn": "Match each C1 executive expression with its accurate Myanmar meaning.",
+      "promptMm": "C1 အမှုဆောင်အသုံးအနှုန်းတစ်ခုချင်းစီကို မှန်ကန်သော မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "paradigm shift",
+          "rightMm": "အခြေခံအတွေးအခေါ်ပုံစံ ပြောင်းလဲမှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "cascading failures",
+          "rightMm": "တစ်ခုပြီးတစ်ခု ဆင့်ကဲပြိုလဲမှုများ"
+        },
+        {
+          "id": "p3",
+          "leftEn": "contingency reserves",
+          "rightMm": "အရေးပေါ်အခြေအနေအတွက် အရန်ငွေ/အစီအစဉ်များ"
+        },
+        {
+          "id": "p4",
+          "leftEn": "systemic convergence",
+          "rightMm": "စနစ်ဆိုင်ရာ အကြောင်းရင်းများ တစ်နေရာတည်း ပေါင်းဆုံလာခြင်း"
+        }
+      ],
+      "feedbackEn": "All four executive collocations matched accurately!",
+      "feedbackMm": "အမှုဆောင်တွဲဖက်စကားစု ၄ တွဲလုံး မှန်ကန်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u12-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Synthesize Action & Consequence",
+      "titleMm": "စကားပြော စစ်ဆေးချက် ၃ - လုပ်ဆောင်ချက်နှင့် အကျိုးဆက် ပေါင်းစပ်တည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a polished C1 keynote sentence.",
+      "promptMm": "စကားစုများကို သပ်ရပ်သော C1 မိန့်ခွန်းဝါကျတစ်ကြောင်းဖြစ်အောင် စီပါ။",
+      "meaningMm": "ထောက်ပံ့ရေးလမ်းကြောင်းများကို ဖြန့်ကြက်ပြီးနောက် ကုမ္ပဏီသည် ဆိပ်ကမ်းပိတ်ဆို့မှုများကို ခံနိုင်ရည်ရှိခဲ့ပြီး ထိုမှတစ်ဆင့် ဖောက်သည်ယုံကြည်မှုကို ကာကွယ်နိုင်ခဲ့သည်။",
+      "scrambledWords": [
+        "Having diversified",
+        "absorbed port delays,",
+        "thereby protecting client trust.",
+        "its supply routes,",
+        "the firm"
+      ],
+      "correctOrder": [
+        "Having diversified",
+        "its supply routes,",
+        "the firm",
+        "absorbed port delays,",
+        "thereby protecting client trust."
+      ],
+      "feedbackEn": "Boardroom-ready C1 synthesis!",
+      "feedbackMm": "ဘုတ်အဖွဲ့အဆင့် C1 ပေါင်းစပ်ဝါကျ အလွန်သပ်ရပ်ခံ့ညားပါသည်။"
+    },
+    {
+      "id": "c1-u12-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Complete",
+      "titleMm": "စကားပြောသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Having stress-tested…, we built…, thereby insulating…",
+          "mm": "စမ်းသပ်စစ်ဆေးပြီးနောက် ...တည်ဆောက်ခဲ့ပြီး ထိုမှတစ်ဆင့် ...ကာကွယ်နိုင်ခဲ့သည်"
+        },
+        {
+          "en": "Were it not for disciplined contingencies…",
+          "mm": "စည်းကမ်းရှိသော အရေးပေါ်အရန်အစီအစဉ်များသာ မရှိခဲ့လျှင်..."
+        },
+        {
+          "en": "Little did legacy boards realize…",
+          "mm": "ဘုတ်အဖွဲ့ဟောင်းများ လုံးဝမသိမြင်ခဲ့ကြသည်မှာ..."
+        },
+        {
+          "en": "paradigm shift from reactive repair to proactive foresight",
+          "mm": "ဖြစ်မှပြင်ဆင်ခြင်းမှ ကြိုတင်မျှော်မှန်းပြင်ဆင်ခြင်းသို့ အတွေးအခေါ်ပုံစံပြောင်းလဲမှု"
+        }
+      ],
+      "closingNoteEn": "Next, read the C1 Capstone essay exploring polycrisis, feedback loops, antifragility, and horizon scanning.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဘက်စုံအကျပ်အတည်း (polycrisis)၊ တုံ့ပြန်လည်ပတ်မှုကွင်းဆက် (feedback loop) နှင့် အနာဂတ်စူးစမ်းလေ့လာမှု (horizon scanning) တို့အကြောင်း C1 အထွတ်အထိပ်ဆောင်းပါးကို ဖတ်ရှုကြပါမည်။"
+    }
+  ]
+}

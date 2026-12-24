@@ -1,0 +1,205 @@
+{
+  "lessonId": "a2-u1-l1",
+  "unitId": "a2-u1",
+  "level": "A2",
+  "skill": "foundation",
+  "titleEn": "Past Stories & Memories: Foundation & Core Vocab",
+  "titleMm": "အတိတ်က အဖြစ်အပျက်နှင့် အမှတ်တရများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a2-u1-l2",
+  "slides": [
+    {
+      "id": "a2-u1-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to CEFR A2!",
+      "titleMm": "CEFR A2 အဆင့်မှ ကြိုဆိုပါတယ်!",
+      "scenarioEn": "Now that you know how to talk about today and tomorrow, let's unlock the past! Learn how to share stories, weekend memories, and past experiences in English.",
+      "scenarioMm": "ပစ္စုပ္ပန်နဲ့ အနာဂတ်အကြောင်း ပြောတတ်ပြီဆိုတော့ အခု အတိတ်ကအကြောင်းအရာတွေကို ပြောတတ်အောင် စလိုက်ကြရအောင်! ပိတ်ရက်အမှတ်တရတွေနဲ့ အတိတ်အဖြစ်အပျက်တွေကို အင်္ဂလိပ်လို မျှဝေတတ်လာပါမယ်။",
+      "goalEn": "Use Past Simple regular (-ed) and key irregular verbs (went, ate, forgot) with past time words.",
+      "goalMm": "Past Simple ပုံမှန်ကြိယာ (-ed) နဲ့ အသုံးများတဲ့ ပုံမမှန်ကြိယာတွေ (went, ate, forgot) ကို အတိတ်အချိန်ပြစကားလုံးတွေနဲ့ တွဲသုံးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "memory", "mm": "အမှတ်တရ", "phonetic": "မမ်မရီ" },
+        { "word": "yesterday", "mm": "မနေ့က", "phonetic": "ယက်စ်တာဒေး" },
+        { "word": "went", "mm": "သွားခဲ့သည် (go)", "phonetic": "ဝန့်တ်" },
+        { "word": "ate", "mm": "စားခဲ့သည် (eat)", "phonetic": "အိတ်" }
+      ]
+    },
+    {
+      "id": "a2-u1-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Past Verbs & Time Words",
+      "titleMm": "အဓိက အတိတ်ကြိယာများနှင့် အချိန်ပြစကားလုံးများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "memory",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈmem.ər.i/",
+          "mm": "အမှတ်တရ / မှတ်ဉာဏ်",
+          "exampleEn": "That beach trip is my favorite memory.",
+          "exampleMm": "အဲဒီကမ်းခြေခရီးစဉ်က ကျွန်တော့်အကြိုက်ဆုံး အမှတ်တရပါပဲ။"
+        },
+        {
+          "id": "v2",
+          "word": "yesterday",
+          "partOfSpeech": "adverb",
+          "phonetic": "/ˈjes.tə.deɪ/",
+          "mm": "မနေ့က",
+          "exampleEn": "I met my old friend yesterday.",
+          "exampleMm": "မနေ့က ကျွန်တော့်သူငယ်ချင်းဟောင်းနဲ့ တွေ့ခဲ့တယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "last weekend",
+          "partOfSpeech": "time phrase",
+          "phonetic": "/lɑːst ˌwiːkˈend/",
+          "mm": "ပြီးခဲ့တဲ့ ပိတ်ရက်က",
+          "exampleEn": "Last weekend, we stayed home and cooked.",
+          "exampleMm": "ပြီးခဲ့တဲ့ပိတ်ရက်က အိမ်မှာပဲနေပြီး ဟင်းချက်စားခဲ့ကြတယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "ago",
+          "partOfSpeech": "adverb",
+          "phonetic": "/əˈɡəʊ/",
+          "mm": "လွန်ခဲ့သော (...က)",
+          "exampleEn": "We visited Inle Lake two years ago.",
+          "exampleMm": "လွန်ခဲ့တဲ့ နှစ်နှစ်က ကျွန်တော်တို့ အင်းလေးကန်ကို သွားလည်ခဲ့တယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "visited",
+          "partOfSpeech": "verb (past of visit)",
+          "phonetic": "/ˈvɪz.ɪ.tɪd/",
+          "mm": "သွားလည်ခဲ့သည်",
+          "exampleEn": "She visited her grandparents on Sunday.",
+          "exampleMm": "တနင်္ဂနွေနေ့က သူမ အဘိုးအဘွားတွေဆီ သွားလည်ခဲ့တယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "went",
+          "partOfSpeech": "verb (past of go)",
+          "phonetic": "/went/",
+          "mm": "သွားခဲ့သည်",
+          "exampleEn": "We went to a tea shop after class.",
+          "exampleMm": "အတန်းပြီးတော့ ကျွန်တော်တို့ လက်ဖက်ရည်ဆိုင် သွားခဲ့ကြတယ်။"
+        },
+        {
+          "id": "v7",
+          "word": "ate",
+          "partOfSpeech": "verb (past of eat)",
+          "phonetic": "/eɪt/",
+          "mm": "စားခဲ့သည်",
+          "exampleEn": "They ate hot Shan noodles for breakfast.",
+          "exampleMm": "သူတို့ မနက်စာအတွက် ရှမ်းခေါက်ဆွဲပူပူလေး စားခဲ့ကြတယ်။"
+        },
+        {
+          "id": "v8",
+          "word": "forgot",
+          "partOfSpeech": "verb (past of forget)",
+          "phonetic": "/fəˈɡɒt/",
+          "mm": "မေ့သွားခဲ့သည်",
+          "exampleEn": "Oh no, I forgot my umbrella on the bus!",
+          "exampleMm": "ဟာ၊ ဘတ်စ်ကားပေါ်မှာ ထီးမေ့ကျန်ခဲ့ပြီ!"
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Past Simple: Regular vs. Irregular Verbs",
+      "titleMm": "Past Simple — ပုံမှန်ကြိယာနှင့် ပုံမမှန်ကြိယာ",
+      "ruleTitleEn": "Changing the Verb to Show the Past",
+      "ruleTitleMm": "အတိတ်ကိုပြရန် ကြိယာပုံစံပြောင်းခြင်း",
+      "explanationEn": "Add '-ed' for regular verbs (visit → visited, watch → watched). Memorize common irregular verbs (go → went, eat → ate, see → saw). With 'didn't' or 'Did you...?', always return to the BASE verb!",
+      "explanationMm": "ပုံမှန်ကြိယာတွေကို '-ed' ထည့်ပါ (visit → visited)။ ပုံမမှန်ကြိယာတွေ (go → went, eat → ate) ကို မှတ်ထားပါ။ အငြင်း ('didn't') နဲ့ မေးခွန်း ('Did you...?') မှာတော့ မူရင်းကြိယာ (base verb) ကိုပဲ ပြန်သုံးရပါတယ်။",
+      "formula": "Positive: Subject + Verb-ed / Irregular  |  Negative: Subject + didn't + Base Verb",
+      "examples": [
+        {
+          "en": "We visited Bagan last year.",
+          "mm": "မနှစ်က ကျွန်တော်တို့ ပုဂံကို သွားလည်ခဲ့တယ်။",
+          "highlight": "visited"
+        },
+        {
+          "en": "I went to the market and ate mohinga.",
+          "mm": "ကျွန်တော် ဈေးသွားပြီး မုန့်ဟင်းခါး စားခဲ့တယ်။",
+          "highlight": "went ... ate"
+        },
+        {
+          "en": "I didn't go out yesterday. (NOT 'didn't went')",
+          "mm": "မနေ့က ကျွန်တော် အပြင်မထွက်ခဲ့ဘူး။",
+          "highlight": "didn't go"
+        }
+      ]
+    },
+    {
+      "id": "a2-u1-l1-s4",
+      "type": "match_pairs",
+      "titleEn": "Match Present to Past",
+      "titleMm": "ပစ္စုပ္ပန်မှ အတိတ်ကြိယာသို့ တွဲပါ",
+      "promptEn": "Match each base verb to its Past Simple form.",
+      "promptMm": "မူရင်းကြိယာတစ်ခုချင်းစီကို အတိတ်ကြိယာပုံစံနဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "go", "rightText": "went", "audioText": "go, went" },
+        { "id": "p2", "leftText": "eat", "rightText": "ate", "audioText": "eat, ate" },
+        { "id": "p3", "leftText": "forget", "rightText": "forgot", "audioText": "forget, forgot" },
+        { "id": "p4", "leftText": "visit", "rightText": "visited", "audioText": "visit, visited" },
+        { "id": "p5", "leftText": "see", "rightText": "saw", "audioText": "see, saw" }
+      ],
+      "feedbackEn": "Awesome! Knowing irregular past forms like went, ate, and saw makes storytelling easy.",
+      "feedbackMm": "တော်လိုက်တာ! went, ate, saw လို ပုံမမှန်အတိတ်ကြိယာတွေ သိထားရင် အတိတ်အကြောင်းပြောရတာ အရမ်းလွယ်သွားပါပြီ။",
+      "srsSeed": {
+        "term": "go → went / eat → ate",
+        "meaningMm": "သွားခဲ့သည် / စားခဲ့သည်",
+        "exampleEn": "We went to a tea shop and ate noodles."
+      }
+    },
+    {
+      "id": "a2-u1-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Choose the Past Form",
+      "titleMm": "အတိတ်ကြိယာကို ရွေးဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the past story with the right irregular verb.",
+      "promptMm": "ပြီးခဲ့တဲ့ပိတ်ရက်အကြောင်း ဝါကျမှန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["Last weekend, we ", " to Inle Lake by bus."],
+      "correctAnswers": ["went"],
+      "wordBank": ["went", "go", "going"],
+      "hintMm": "'Last weekend' (ပြီးခဲ့တဲ့ပိတ်ရက်က) မို့လို့ 'go' ရဲ့ အတိတ်ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Spot on! The past tense of 'go' is 'went'.",
+      "feedbackMm": "မှန်ပါတယ်! 'go' ရဲ့ အတိတ်ပုံစံက 'went' ပါ။",
+      "srsSeed": {
+        "term": "Last weekend, we went...",
+        "meaningMm": "ပြီးခဲ့တဲ့ပိတ်ရက်က ကျွန်တော်တို့ ...သွားခဲ့တယ်",
+        "exampleEn": "Last weekend, we went to Inle Lake by bus."
+      }
+    },
+    {
+      "id": "a2-u1-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Past Sentence",
+      "titleMm": "အတိတ်ဝါကျ စီကြည့်ရအောင်",
+      "promptEn": "Tap the tiles in order to say when you visited your grandparents.",
+      "promptMm": "လွန်ခဲ့တဲ့နှစ်ရက်က အဘိုးအဘွားတွေဆီ သွားလည်ခဲ့တယ်လို့ ပြောတဲ့ဝါကျစီပါ။",
+      "meaningMm": "လွန်ခဲ့တဲ့ နှစ်ရက်က ကျွန်တော် အဘိုးအဘွားတွေဆီ သွားလည်ခဲ့တယ်။",
+      "scrambledWords": ["two days ago.", "my grandparents", "visited", "I"],
+      "correctOrder": ["I", "visited", "my grandparents", "two days ago."],
+      "feedbackEn": "Clean English order! Notice 'ago' comes after the time ('two days ago').",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! 'ago' ကို အချိန်နောက်မှာ ထားပြီး 'two days ago' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u1-l1-s7",
+      "type": "recap",
+      "titleEn": "Lesson 1 Cheat Sheet",
+      "titleMm": "သင်ခန်းစာ (၁) အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "yesterday / last weekend / two years ago", "mm": "မနေ့က / ပြီးခဲ့တဲ့ပိတ်ရက်က / လွန်ခဲ့တဲ့နှစ်နှစ်က" },
+        { "en": "visit → visited / watch → watched", "mm": "သွားလည်ခဲ့ / ကြည့်ခဲ့ (ပုံမှန် -ed)" },
+        { "en": "go → went / eat → ate / forget → forgot", "mm": "သွားခဲ့ / စားခဲ့ / မေ့ခဲ့ (ပုံမမှန်)" },
+        { "en": "I didn't go out yesterday.", "mm": "မနေ့က အပြင်မထွက်ခဲ့ဘူး။ ('didn't' + မူရင်းကြိယာ)" }
+      ],
+      "closingNoteEn": "Next, listen to three friends sharing their favorite Myanmar travel memories!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ သူငယ်ချင်းသုံးယောက် ခရီးသွားအမှတ်တရတွေ ပြန်ပြောနေတာကို နားထောင်ကြမယ်!"
+    }
+  ]
+}

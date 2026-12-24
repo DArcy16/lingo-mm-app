@@ -1,0 +1,253 @@
+{
+  "lessonId": "a2-u2-l6",
+  "unitId": "a2-u2",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Travel & Transport: Unit Boss Quiz",
+  "titleMm": "ခရီးသွားခြင်းနှင့် သယ်ယူပို့ဆောင်ရေး — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u3-l1",
+  "slides": [
+    {
+      "id": "a2-u2-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Airport Vocabulary",
+      "titleMm": "စစ်ဆေးချက် (၁) — လေဆိပ်ဝေါဟာရ",
+      "promptEn": "What document do you receive at check-in that shows your seat number and gate?",
+      "promptMm": "Check-in ဝင်တဲ့အခါ ထိုင်ခုံနံပါတ်နဲ့ ဂိတ်နံပါတ်ပါတဲ့ ဘယ်ကတ်ကို ရရှိသလဲ?",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A boarding pass",
+          "textMm": "လေယာဉ်တက်ခွင့်ကတ် (boarding pass)"
+        },
+        {
+          "id": "b",
+          "textEn": "A platform",
+          "textMm": "ရထားပလက်ဖောင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "A menu",
+          "textMm": "အစားအသောက်မီနူး"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Your boarding pass shows your flight, seat number, and boarding gate.",
+      "feedbackMm": "မှန်ပါတယ်! လေယာဉ်တက်ခွင့်ကတ် (boarding pass) မှာ ထိုင်ခုံနံပါတ်နဲ့ ဂိတ်နံပါတ် ပါဝင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Comparative Grammar",
+      "titleMm": "စစ်ဆေးချက် (၂) — နှိုင်းယှဉ်သဒ္ဒါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the comparison between a taxi and a bus.",
+      "promptMm": "တက္ကစီနဲ့ ဘတ်စ်ကား နှိုင်းယှဉ်တဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "A taxi is ",
+        " convenient than a crowded bus."
+      ],
+      "correctAnswers": [
+        "more"
+      ],
+      "wordBank": [
+        "more",
+        "most",
+        "much"
+      ],
+      "hintMm": "'convenient' က ရှည်တဲ့နာမဝိသေသနမို့လို့ ရှေ့မှာ 'more' သုံးပါတယ်။",
+      "feedbackEn": "Spot on! Use 'more + long adjective + than': 'more convenient than'.",
+      "feedbackMm": "မှန်ပါတယ်! ရှည်တဲ့နာမဝိသေသနမို့လို့ 'more convenient than' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Q3: Listening Check",
+      "titleMm": "စစ်ဆေးချက် (၃) — နားထောင်မှု",
+      "promptEn": "Listen to the announcement. Which gate does the flight leave from?",
+      "promptMm": "လေဆိပ်ကြေညာချက်ကို နားထောင်ပါ။ လေယာဉ်က ဘယ်ဂိတ်ကနေ ထွက်ခွာမလဲ?",
+      "audioText": "Attention passengers on Flight 302 to Bangkok. Your flight is delayed by fifteen minutes and will now depart from Gate 6.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Gate 6",
+          "textMm": "ဂိတ် (၆)"
+        },
+        {
+          "id": "b",
+          "textEn": "Gate 4",
+          "textMm": "ဂိတ် (၄)"
+        },
+        {
+          "id": "c",
+          "textEn": "Gate 15",
+          "textMm": "ဂိတ် (၁၅)"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Great listening! Flight 302 will depart from Gate 6.",
+      "feedbackMm": "နားထောင်မှု အရမ်းကောင်းတယ်! ဂိတ် (၆) (Gate 6) ကနေ ထွက်ခွာမှာပါ။"
+    },
+    {
+      "id": "a2-u2-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: True or False",
+      "titleMm": "စစ်ဆေးချက် (၄) — မှန်/မှား",
+      "promptEn": "Listen carefully and decide if the statement is True or False.",
+      "promptMm": "သေချာနားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "Please arrive at the airport two hours before departure. Check-in counters close 45 minutes before the flight leaves.",
+      "statementEn": "Check-in counters stay open until 5 minutes before the flight leaves.",
+      "statementMm": "Check-in ကောင်တာတွေက လေယာဉ်မထွက်ခင် ၅ မိနစ်အလိုအထိ ဖွင့်ထားတယ်။",
+      "excerptEn": "Check-in counters close 45 minutes before the flight leaves.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—check-in counters close 45 minutes before departure.",
+      "feedbackMm": "မှန်ပါတယ်! လေယာဉ်မထွက်ခင် ၄၅ မိနစ်အလို (45 minutes before) မှာ Check-in ကောင်တာတွေ ပိတ်ပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Q5: Word Order",
+      "titleMm": "စစ်ဆေးချက် (၅) — ဝါကျစီခြင်း",
+      "promptEn": "Put the words in order to compare a plane and a bus.",
+      "promptMm": "လေယာဉ်က ဘတ်စ်ကားထက် ပိုမြန်တယ်လို့ ပြောတဲ့ဝါကျစီပါ။",
+      "meaningMm": "လေယာဉ်က ဘတ်စ်ကားထက် ပိုမြန်တယ်။",
+      "scrambledWords": [
+        "than a bus.",
+        "faster",
+        "is",
+        "A plane"
+      ],
+      "correctOrder": [
+        "A plane",
+        "is",
+        "faster",
+        "than a bus."
+      ],
+      "feedbackEn": "Perfect! 'A plane is faster than a bus.'",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်! 'A plane is faster than a bus.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a2-u2-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Q6: Vocabulary Match",
+      "titleMm": "စစ်ဆေးချက် (၆) — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each English travel word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ခရီးသွားဝေါဟာရတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftText": "delayed",
+          "rightText": "အချိန်နောက်ကျနေသော",
+          "audioText": "delayed"
+        },
+        {
+          "id": "p2",
+          "leftText": "departure",
+          "rightText": "ထွက်ခွာခြင်း",
+          "audioText": "departure"
+        },
+        {
+          "id": "p3",
+          "leftText": "fare",
+          "rightText": "ခရီးစရိတ် / ကားခ",
+          "audioText": "fare"
+        },
+        {
+          "id": "p4",
+          "leftText": "luggage",
+          "rightText": "ခရီးဆောင်အိတ်",
+          "audioText": "luggage"
+        },
+        {
+          "id": "p5",
+          "leftText": "transfer",
+          "rightText": "ယာဉ်ပြောင်းစီးသည်",
+          "audioText": "transfer"
+        }
+      ],
+      "feedbackEn": "Awesome! You matched all 5 travel and transport words.",
+      "feedbackMm": "တော်လိုက်တာ! ခရီးသွားဝေါဟာရ ၅ လုံးစလုံးကို မှန်အောင်တွဲနိုင်ခဲ့တယ်။"
+    },
+    {
+      "id": "a2-u2-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Q7: Spot the Grammar Error",
+      "titleMm": "စစ်ဆေးချက် (၇) — သဒ္ဒါအမှန်ရွေးပါ",
+      "promptEn": "Which sentence is grammatically correct?",
+      "promptMm": "အောက်ပါဝါကျတွေထဲက သဒ္ဒါအမှန်ကန်ဆုံး ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The shuttle bus is cheaper than a taxi.",
+          "textMm": "ကြိုပို့ဘတ်စ်ကားက တက္ကစီထက် ပိုဈေးသက်သာတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "The shuttle bus is more cheaper than a taxi.",
+          "textMm": "သဒ္ဒါမမှန်ပါ"
+        },
+        {
+          "id": "c",
+          "textEn": "My luggages are very heavy.",
+          "textMm": "သဒ္ဒါမမှန်ပါ ('luggage' မှာ -s မထည့်ရ)"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Never write 'more cheaper' or 'luggages'.",
+      "feedbackMm": "မှန်ပါတယ်! 'more cheaper' လို့ နှစ်ထပ်မသုံးရသလို 'luggage' မှာလည်း '-s' မထည့်ရပါဘူး။"
+    },
+    {
+      "id": "a2-u2-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Q8: Polite Travel Request",
+      "titleMm": "စစ်ဆေးချက် (၈) — ယဉ်ကျေးစွာတောင်းဆိုခြင်း",
+      "mode": "wordbank",
+      "promptEn": "Complete the polite seat request at an airport counter.",
+      "promptMm": "လေဆိပ်ကောင်တာမှာ ထိုင်ခုံတောင်းတဲ့ ယဉ်ကျေးတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "",
+        " I have an aisle seat, please?"
+      ],
+      "correctAnswers": [
+        "Could"
+      ],
+      "wordBank": [
+        "Could",
+        "Are",
+        "Does"
+      ],
+      "hintMm": "ယဉ်ယဉ်ကျေးကျေး တောင်းဆိုတဲ့အခါ '... I have..., please?' နဲ့ စပါတယ်။",
+      "feedbackEn": "Correct! 'Could I have an aisle seat, please?'",
+      "feedbackMm": "မှန်ပါတယ်! 'Could I have an aisle seat, please?' လို့ ယဉ်ယဉ်ကျေးကျေး တောင်းဆိုနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Q9: Mini Travel Comparison",
+      "titleMm": "စစ်ဆေးချက် (၉) — ခရီးသွားနှိုင်းယှဉ်ချက် စာတို",
+      "promptEn": "Write 2–3 sentences comparing two ways to travel (e.g., bus, train, taxi, or plane). Use 'than'.",
+      "promptMm": "ခရီးသွားနည်းလမ်း နှစ်ခု (ဥပမာ — ဘတ်စ်ကား၊ ရထား၊ တက္ကစီ၊ လေယာဉ်) ကို 'than' သုံးပြီး ဝါကျ ၂–၃ ကြောင်း နှိုင်းယှဉ်ရေးပါ။",
+      "minWords": 10,
+      "placeholderEn": "A taxi is faster than a bus, but the bus is cheaper than a taxi.",
+      "requiredKeywords": [
+        "than"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "I used '-er than' or 'more ... than' accurately.",
+          "mm": "'-er than' သို့မဟုတ် 'more ... than' ကို မှန်ကန်စွာ သုံးထားတယ်။"
+        },
+        {
+          "en": "My sentences clearly compare two transport options.",
+          "mm": "ခရီးသွားနည်းလမ်း နှစ်ခုကို ရှင်းရှင်းလင်းလင်း နှိုင်းယှဉ်ထားတယ်။"
+        }
+      ],
+      "modelAnswerEn": "Taking a taxi to the airport is faster than taking the shuttle bus, especially with heavy luggage. However, the shuttle bus is much cheaper than a taxi.",
+      "modelAnswerMm": "ခရီးဆောင်အိတ်တွေလေးတဲ့အခါ လေဆိပ်ကို တက္ကစီနဲ့သွားတာက ကြိုပို့ဘတ်စ်ကားထက် ပိုမြန်ပါတယ်။ ဒါပေမဲ့ ကြိုပို့ဘတ်စ်ကားကတော့ တက္ကစီထက် အများကြီးပိုဈေးသက်သာပါတယ်။",
+      "feedbackEn": "Congratulations! You completed A2 Unit 2 and unlocked CEFR B1!",
+      "feedbackMm": "ဂုဏ်ယူပါတယ်! A2 Unit 2 ကို အောင်မြင်စွာ ပြီးဆုံးပြီး CEFR B1 အဆင့်ကို ဖွင့်လိုက်နိုင်ပါပြီ!"
+    }
+  ]
+}

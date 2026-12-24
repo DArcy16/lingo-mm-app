@@ -1,0 +1,218 @@
+{
+  "lessonId": "a2-u11-l2",
+  "unitId": "a2-u11",
+  "level": "A2",
+  "skill": "listening",
+  "titleEn": "Invitations, Requests & Polite Offers: Listening Practice",
+  "titleMm": "ဖိတ်ခေါ်ခြင်း၊ တောင်းဆိုခြင်းနှင့် ကမ်းလှမ်းခြင်း — အကြားစွမ်းရည် လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u11-l3",
+  "slides": [
+    {
+      "id": "a2-u11-l2-s1",
+      "type": "intro",
+      "titleEn": "Planning a Farewell Dinner",
+      "titleMm": "နှုတ်ဆက်ညစာစားပွဲ စီစဉ်ခြင်း",
+      "scenarioEn": "Hnin Wai, Kyaw Zin, and Su Myat are organizing a small farewell dinner for a teammate who is moving to Mandalay. Listen to how they make offers, requests, and polite schedule changes.",
+      "scenarioMm": "နှင်းဝေ၊ ကျော်ဇင်နဲ့ စုမြတ်တို့က မန္တလေးကို ပြောင်းသွားတော့မယ့် အဖွဲ့သားတစ်ယောက်အတွက် နှုတ်ဆက်ညစာစားပွဲ စီစဉ်နေကြပါတယ်။ သူတို့ ဘယ်လိုကမ်းလှမ်း၊ တောင်းဆိုပြီး အချိန်ညှိကြသလဲ နားထောင်ကြည့်ပါ။",
+      "goalEn": "Catch polite modals, linked sounds ('Would you' / 'Could you'), and key dinner details.",
+      "goalMm": "ယဉ်ကျေးသော စကားလုံးများ၊ ဆက်စပ်အသံထွက်များနှင့် ညစာစားပွဲ အသေးစိတ်အချက်အလက်များကို ဖမ်းယူနားလည်မည်။"
+    },
+    {
+      "id": "a2-u11-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Main Plan",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကအစီအစဉ်ကို နားထောင်ပါ",
+      "speechRate": 0.9,
+      "contextHintEn": "Focus on which day they choose and who offers to book the table.",
+      "contextHintMm": "ဘယ်နေ့ကို ရွေးလိုက်သလဲနဲ့ စားပွဲဘွတ်ကင်လုပ်ဖို့ ဘယ်သူကမ်းလှမ်းသလဲ အာရုံစိုက်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Hnin Wai",
+          "gender": "female",
+          "en": "Hey everyone, would you like to have a farewell dinner for Ko Aung this Friday?",
+          "mm": "ဟေး အားလုံးပဲ၊ ဒီသောကြာနေ့ ကိုအောင့်အတွက် နှုတ်ဆက်ညစာစားပွဲ လုပ်ကြမလား။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "I'd love to, but I'm afraid I'm not available on Friday evening. I have a family dinner.",
+          "mm": "လာချင်တာပေါ့၊ ဒါပေမဲ့ သောကြာနေ့ညနေတော့ ကျွန်တော် မအားလို့ စိတ်မကောင်းပါဘူး။ မိသားစုညစာစားပွဲ ရှိနေတယ်။"
+        },
+        {
+          "speaker": "Su Myat",
+          "gender": "female",
+          "en": "No problem! Shall we meet on Saturday night instead? We can go to the Shan restaurant near Inya Lake.",
+          "mm": "ကိစ္စမရှိပါဘူး။ အဲဒီအစား စနေနေ့ည တွေ့ကြမလား။ အင်းလျားကန်နားက ရှမ်းစားသောက်ဆိုင်ကို သွားလို့ရတယ်။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "Saturday sounds great! Shall I call the restaurant and book a table for eight?",
+          "mm": "စနေနေ့က အရမ်းအဆင်ပြေတယ်။ ကျွန်တော် ဆိုင်ကိုဖုန်းဆက်ပြီး လူရှစ်ယောက်စာ စားပွဲဘွတ်ကင်လုပ်ပေးရမလား။"
+        },
+        {
+          "speaker": "Hnin Wai",
+          "gender": "female",
+          "en": "That would be wonderful, thank you. Su Myat, could you do me a favor and pick up a small cake?",
+          "mm": "အဲဒါဆို အရမ်းကောင်းတာပေါ့၊ ကျေးဇူးပါ။ စုမြတ်ရေ၊ တစ်ခုလောက် ကူညီပြီး ကိတ်မုန့်အသေးလေးတစ်လုံး ဝင်ယူပေးလို့ရမလား။"
+        },
+        {
+          "speaker": "Su Myat",
+          "gender": "female",
+          "en": "Sure, I don't mind at all. I'll order a chocolate cake from the bakery near my house.",
+          "mm": "ရတာပေါ့၊ ဘာမှမဖြစ်ပါဘူး။ ကျွန်မအိမ်နားက မုန့်တိုက်ကနေ ချောကလက်ကိတ် မှာလိုက်မယ်နော်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u11-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Read Along & Notice Politeness",
+      "titleMm": "ဒုတိယအကြိမ် — စာသားနှင့်တွဲ၍ ယဉ်ကျေးသုံးစကားများကို လေ့လာပါ",
+      "speechRate": 0.9,
+      "contextHintEn": "Notice how Kyaw Zin says 'I'd love to, but I'm afraid...' instead of a blunt 'No, I can't'.",
+      "contextHintMm": "ကျော်ဇင်က 'No, I can't' လို့ တိုက်ရိုက်မငြင်းဘဲ 'I'd love to, but I'm afraid...' လို့ ယဉ်ကျေးစွာ ပြောပုံကို သတိထားကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Hnin Wai",
+          "gender": "female",
+          "en": "Hey everyone, would you like to have a farewell dinner for Ko Aung this Friday?",
+          "mm": "ဟေး အားလုံးပဲ၊ ဒီသောကြာနေ့ ကိုအောင့်အတွက် နှုတ်ဆက်ညစာစားပွဲ လုပ်ကြမလား။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "I'd love to, but I'm afraid I'm not available on Friday evening. I have a family dinner.",
+          "mm": "လာချင်တာပေါ့၊ ဒါပေမဲ့ သောကြာနေ့ညနေတော့ ကျွန်တော် မအားလို့ စိတ်မကောင်းပါဘူး။ မိသားစုညစာစားပွဲ ရှိနေတယ်။"
+        },
+        {
+          "speaker": "Su Myat",
+          "gender": "female",
+          "en": "No problem! Shall we meet on Saturday night instead? We can go to the Shan restaurant near Inya Lake.",
+          "mm": "ကိစ္စမရှိပါဘူး။ အဲဒီအစား စနေနေ့ည တွေ့ကြမလား။ အင်းလျားကန်နားက ရှမ်းစားသောက်ဆိုင်ကို သွားလို့ရတယ်။"
+        },
+        {
+          "speaker": "Kyaw Zin",
+          "gender": "male",
+          "en": "Saturday sounds great! Shall I call the restaurant and book a table for eight?",
+          "mm": "စနေနေ့က အရမ်းအဆင်ပြေတယ်။ ကျွန်တော် ဆိုင်ကိုဖုန်းဆက်ပြီး လူရှစ်ယောက်စာ စားပွဲဘွတ်ကင်လုပ်ပေးရမလား။"
+        },
+        {
+          "speaker": "Hnin Wai",
+          "gender": "female",
+          "en": "That would be wonderful, thank you. Su Myat, could you do me a favor and pick up a small cake?",
+          "mm": "အဲဒါဆို အရမ်းကောင်းတာပေါ့၊ ကျေးဇူးပါ။ စုမြတ်ရေ၊ တစ်ခုလောက် ကူညီပြီး ကိတ်မုန့်အသေးလေးတစ်လုံး ဝင်ယူပေးလို့ရမလား။"
+        },
+        {
+          "speaker": "Su Myat",
+          "gender": "female",
+          "en": "Sure, I don't mind at all. I'll order a chocolate cake from the bakery near my house.",
+          "mm": "ရတာပေါ့၊ ဘာမှမဖြစ်ပါဘူး။ ကျွန်မအိမ်နားက မုန့်တိုက်ကနေ ချောကလက်ကိတ် မှာလိုက်မယ်နော်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u11-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Connected Speech: 'Would you' & 'Could you'",
+      "titleMm": "အသံဆက်ထွက်ပုံ — 'Would you' နှင့် 'Could you'",
+      "focusSound": "/d/ + /j/ -> /dʒ/ (Would you / Could you)",
+      "tipEn": "In natural English, when /d/ meets /j/ (y), they blend into a soft 'j' sound (/dʒ/). Native speakers say 'Wuh-joo' and 'Kuh-joo' instead of separating the two words.",
+      "tipMm": "သဘာဝကျတဲ့ အင်္ဂလိပ်စကားပြောမှာ 'would' ရဲ့ /d/ နဲ့ 'you' ရဲ့ /j/ တွဲသွားရင် 'ဂျူး' (/dʒ/) အသံပျော့လေး ဖြစ်သွားပါတယ်။ 'ဝုဒ်-ယူ' လို့ ခွဲမထွက်ဘဲ 'ဝုဂျူး / ကုဂျူး' လို့ ဆက်ထွက်ပါတယ်။",
+      "examples": [
+        {
+          "text": "Would you like some tea?",
+          "mmPhonetic": "ဝုဂျူး လိုက်ခ် ဆမ်း တီး?",
+          "noteMm": "'Would you' ကို 'ဝုဂျူး' လို့ တစ်ဆက်တည်း နားထောင်တတ်အောင် လေ့ကျင့်ပါ။"
+        },
+        {
+          "text": "Could you send the file?",
+          "mmPhonetic": "ကုဂျူး ဆန့်ဒ် သဲ ဖိုင်လ်?",
+          "noteMm": "'Could you' ကို 'ကုဂျူး' လို့ မြန်မြန်ဆက်ပြောလေ့ရှိပါတယ်။"
+        },
+        {
+          "text": "I'd love to!",
+          "mmPhonetic": "အိုက်ဒ် လဗ် တူး!",
+          "noteMm": "'I would' ကို 'I'd' (အိုက်ဒ်) လို့ အတိုချုံးထွက်ပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a2-u11-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "အကြားစွမ်းရည် စစ်ဆေးချက် (၁)",
+      "promptEn": "Why can't Kyaw Zin join the dinner on Friday?",
+      "promptMm": "ကျော်ဇင်က သောကြာနေ့ ညစာစားပွဲကို ဘာကြောင့် မလိုက်နိုင်တာလဲ။",
+      "audioText": "I'd love to, but I'm afraid I'm not available on Friday evening. I have a family dinner.",
+      "options": [
+        { "id": "a", "textEn": "He has to work late at the office." },
+        { "id": "b", "textEn": "He has a family dinner." },
+        { "id": "c", "textEn": "He is traveling to Mandalay." },
+        { "id": "d", "textEn": "He doesn't like Shan food." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! He politely explains that he has a family dinner on Friday evening.",
+      "feedbackMm": "မှန်ပါတယ်။ သောကြာနေ့ညနေမှာ မိသားစုညစာစားပွဲ ရှိနေလို့ မအားကြောင်း ယဉ်ကျေးစွာ ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "အကြားစွမ်းရည် စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "နားထောင်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "audioText": "Saturday sounds great! Shall I call the restaurant and book a table for eight?",
+      "statementEn": "Kyaw Zin offers to book a table for six people.",
+      "statementMm": "ကျော်ဇင်က လူခြောက်ယောက်စာ စားပွဲဘွတ်ကင်လုပ်ပေးဖို့ ကမ်းလှမ်းသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! He offers to book a table for eight people, not six.",
+      "feedbackMm": "မှားပါတယ်။ လူခြောက်ယောက်စာ မဟုတ်ဘဲ ရှစ်ယောက်စာ (for eight) ဘွတ်ကင်လုပ်ပေးဖို့ ကမ်းလှမ်းတာပါ။"
+    },
+    {
+      "id": "a2-u11-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "အကြားစွမ်းရည် စစ်ဆေးချက် (၃)",
+      "promptEn": "Listen to Su Myat's reply and complete the sentence.",
+      "promptMm": "စုမြတ်ရဲ့ အဖြေကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "Sure, I don't mind at all. I'll order a chocolate cake from the bakery near my house.",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Sure, I don't ",
+        " at all. I'll order a ",
+        " cake."
+      ],
+      "correctAnswers": ["mind", "chocolate"],
+      "wordBank": ["mind", "afraid", "chocolate", "vanilla"],
+      "hintMm": "'ဘာမှမဖြစ်ပါဘူး / ကိစ္စမရှိပါဘူး' ဆိုတဲ့ စကားစုနဲ့ ကိတ်မုန့်အရသာကို ရွေးပါ။",
+      "feedbackEn": "Well done! 'I don't mind at all' is a warm way to say 'Yes, happy to help!'",
+      "feedbackMm": "မှန်ပါတယ်။ 'I don't mind at all' ဆိုတာ 'ဘာမှမဖြစ်ပါဘူး၊ ဝမ်းသာအားရ ကူညီပါ့မယ်' လို့ ယဉ်ကျေးစွာ ဖြေတာပါ။"
+    },
+    {
+      "id": "a2-u11-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "အကြားစွမ်းရည် အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I'd love to, but I'm afraid...",
+          "mm": "လာချင်ပေမဲ့ ... ဖြစ်နေလို့ စိတ်မကောင်းပါဘူး (ယဉ်ကျေးစွာ ငြင်းပုံ)"
+        },
+        {
+          "en": "That would be wonderful, thank you.",
+          "mm": "အဲဒါဆို အရမ်းကောင်းတာပေါ့၊ ကျေးဇူးတင်ပါတယ် (ကမ်းလှမ်းချက်ကို လက်ခံပုံ)"
+        },
+        {
+          "en": "Sure, I don't mind at all.",
+          "mm": "ရတာပေါ့၊ ဘာမှမဖြစ်ပါဘူး (အကူအညီတောင်းခံချက်ကို ဝမ်းသာအားရ လက်ခံပုံ)"
+        }
+      ],
+      "closingNoteEn": "Ready to practice saying these phrases out loud with smooth rhythm?",
+      "closingNoteMm": "အခု ဒီစကားစုတွေကို လေယူလေသိမ်းမှန်မှန်နဲ့ အသံထွက်ပြောလေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

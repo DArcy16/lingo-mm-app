@@ -1,0 +1,213 @@
+{
+  "lessonId": "c1-u3-l3",
+  "unitId": "c1-u3",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Handling Press Briefings & Tough Questions",
+  "titleMm": "သတင်းစာရှင်းလင်းပွဲနှင့် ခက်ခဲသောမေးခွန်းများ ကိုင်တွယ်ဖြေကြားခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u3-l4",
+  "slides": [
+    {
+      "id": "c1-u3-l3-s1",
+      "type": "intro",
+      "titleEn": "Composure Under Media Scrutiny",
+      "titleMm": "မီဒီယာစိစစ်မှုအောက်တွင် တည်ငြိမ်စွာပြောဆိုခြင်း",
+      "scenarioEn": "In a live press briefing or investor call, losing your temper or sounding evasive turns a manageable incident into a reputational disaster. Practice calm, authoritative C1 delivery.",
+      "scenarioMm": "သတင်းစာရှင်းလင်းပွဲ သို့မဟုတ် ရင်းနှီးမြှုပ်နှံသူများနှင့် တွေ့ဆုံပွဲတွင် ဒေါသထွက်ခြင်း သို့မဟုတ် ရှောင်လွှဲဖြေဆိုခြင်းက ပြဿနာကို ပိုမိုကြီးထွားစေနိုင်သည်။ တည်ငြိမ်ခိုင်မာသော C1 ပြောဆိုဟန်ကို လေ့ကျင့်ပါ။",
+      "goalEn": "Refute false allegations firmly, take unequivocal ownership, and pivot to verified remediation steps.",
+      "goalMm": "မှားယွင်းသောစွပ်စွဲချက်များကို ခိုင်မာစွာရှင်းလင်းပြီး ပြတ်သားသောတာဝန်ယူမှုနှင့် ပြုပြင်ရေးအဆင့်များကို ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u3-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Crisis Accountability Model Phrase",
+      "titleMm": "အကျပ်အတည်းတာဝန်ခံမှု စံပြစကားစု",
+      "targetPhrase": "At no point did we conceal the outage; only by taking unequivocal accountability can we rebuild public credibility.",
+      "syllables": "At NO point DID we con-CEAL the OUT-age; ON-ly by TA-king un-e-QUIV-o-cal ac-coun-ta-BI-li-ty can we re-BUILD PUB-lic cre-di-BI-li-ty.",
+      "mmPhonetic": "အက်တ် နိုး ပွိုင့်တ် ဒစ်ဒ် ဝီ ကန်ဆီးလ် သယ် အောက်တ်တေ့ဂျ်၊ အုန်းလီ ဘိုင် တိတ်ကင်း အန်အီကွစ်ဗကယ် အကောင့်တဘီလတီ ကန် ဝီ ရီဘေးလ်ဒ် ပတ်ဘလစ် ခရက်ဒီဘီလတီ။",
+      "meaningMm": "မည်သည့်အချိန်တွင်မျှ ဝန်ဆောင်မှုပြတ်တောက်မှုကို ဖုံးကွယ်ခဲ့ခြင်းမရှိပါ—ပြတ်သားရှင်းလင်းစွာ တာဝန်ခံမှသာလျှင် လူထုယုံကြည်စိတ်ချရမှုကို ပြန်လည်တည်ဆောက်နိုင်ပါမည်။",
+      "usageTipMm": "အသံကို အလျင်စလိုမပြောဘဲ 'At no point' နှင့် 'unequivocal' တို့တွင် တည်ငြိမ်စွာဖိထွက်ပါက ယုံကြည်စိတ်ချမှုအပြည့် ပေးစွမ်းနိုင်သည်။"
+    },
+    {
+      "id": "c1-u3-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Delivering a Holding Statement",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၁ - ကနဦးထုတ်ပြန်ချက် ပြောဆိုခြင်း",
+      "promptEn": "Shadow this crisp press-briefing line at 1.05x speed.",
+      "promptMm": "တိကျပြတ်သားသော သတင်းထုတ်ပြန်ချက်ဝါကျကို 1.05x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Pending the independent audit, we have rectified the routing fault and waived all transfer fees for affected users.",
+      "mmPhonetic": "ပန်းဒင်း သယ် အင်ဒီပန်းဒန့်တ် အော့ဒစ်တ်၊ ဝီ ဟက်ဗ် ရက်တီဖိုင်းဒ် သယ် ရောက်တင်း ဖော့လ်တ် အန် ဝေ့ဗ်ဒ် အောလ် ထရန်စဖာ ဖီးစ် ဖော် အဖက်တက်ဒ် ယူဇာစ်။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u3-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Addressing Viral Backlash",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၂ - လူထုကန့်ကွက်မှုကို ဖြေရှင်းခြင်း",
+      "promptEn": "Shadow this poised C1 executive statement.",
+      "promptMm": "တည်ငြိမ်ခံ့ညားသော C1 အမှုဆောင်ပြောစကားကို လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "What matters most at this juncture is confronting the backlash with candor rather than deflecting responsibility.",
+      "mmPhonetic": "ဝှော့တ် မက်တာစ် မို့စ်တ် အက်တ် သစ်စ် ဂျန့်ချာ အစ်စ် ကန်ဖရန့်တင်း သယ် ဘက်ခ်လက်ရှ် ဝစ်သ် ကန်ဒါ ရာသာ သန် ဒီဖလက်တင်း ရီစပွန်စဘီလတီ။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u3-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Answering an Investigative Reporter",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၁ - သတင်းထောက်၏ စွပ်စွဲမေးခွန်းကို ဖြေခြင်း",
+      "partnerName": "Ko Nyi Nyi",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Viral posts allege your company hid a major security breach and lost user deposits. Are you denying those allegations?",
+      "partnerLineMm": "လူမှုကွန်ရက်ပို့စ်တွေမှာ ခင်ဗျားတို့ကုမ္ပဏီက လုံခြုံရေးပေါက်ကြားမှုကြီးကို ဖုံးကွယ်ပြီး ဖောက်သည်အပ်ငွေတွေ ဆုံးရှုံးသွားတယ်လို့ စွပ်စွဲနေကြတယ်။ အဲဒီစွပ်စွဲချက်တွေကို ငြင်းဆိုမှာလား။",
+      "userPromptEn": "Stay composed: refute the false allegation using 'at no point', and explain how your team acted to rectify the display fault.",
+      "userPromptMm": "တည်ငြိမ်စွာဖြင့် 'allegation' ၊ 'at no point' နှင့် 'rectify' တို့ကိုသုံး၍ ငွေကြေးမဆုံးရှုံးကြောင်းနှင့် ချို့ယွင်းချက်ကို ပြုပြင်ပြီးကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "allegation",
+        "at no point",
+        "rectify"
+      ]
+    },
+    {
+      "id": "c1-u3-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Advising a Cautious Board Chair",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၂ - ဘုတ်အဖွဲ့ဥက္ကဋ္ဌကို အကြံပြုခြင်း",
+      "partnerName": "Daw Khin Lay",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our legal team worries that issuing an apology too soon might invite backlash from investors. Shouldn't we stay quiet for a few days?",
+      "partnerLineMm": "ဥပဒေအဖွဲ့က စောစောတောင်းပန်လိုက်ရင် ရင်းနှီးမြှုပ်နှံသူတွေဘက်က ကန့်ကွက်မှုတွေ ဖြစ်လာမှာစိုးရိမ်နေတယ်။ ရက်အနည်းငယ်လောက် ငြိမ်နေသင့်လား။",
+      "userPromptEn": "Persuade Daw Khin Lay that silence worsens backlash, and only an unequivocal statement protects long-term credibility.",
+      "userPromptMm": "တိတ်ဆိတ်နေခြင်းက 'backlash' ကို ပိုဆိုးစေပြီး 'unequivocal' ဖြစ်သောထုတ်ပြန်ချက်ကသာ ရေရှည် 'credibility' ကို ကာကွယ်နိုင်ကြောင်း အကြံပြုပါ။",
+      "expectedKeywords": [
+        "backlash",
+        "unequivocal",
+        "credibility"
+      ]
+    },
+    {
+      "id": "c1-u3-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choosing the Most Credible Press Answer",
+      "titleMm": "အယုံကြည်ရဆုံး သတင်းစာရှင်းလင်းပွဲအဖြေကို ရွေးပါ",
+      "promptEn": "A journalist asks why your apology took three hours. Which C1 response maintains composure and credibility?",
+      "promptMm": "သတင်းထောက်တစ်ဦးက တောင်းပန်ချက်ထုတ်ရန် ဘာကြောင့် သုံးနာရီကြာသလဲဟု မေးလာသည်။ မည်သည့် C1 အဖြေက အတည်ငြိမ်ဆုံးနှင့် အယုံကြည်ရဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Three hours is nothing—you reporters always exaggerate.",
+          "textMm": "သုံးနာရီဆိုတာ ဘာမှမဟုတ်ပါဘူး—သတင်းထောက်တွေက အမြဲချဲ့ကားနေတာပဲ။"
+        },
+        {
+          "id": "b",
+          "textEn": "We needed to verify that zero customer funds were affected before speaking, yet we accept that we should have posted an earlier holding update.",
+          "textMm": "မပြောခင် ဖောက်သည်ငွေကြေးလုံးဝမထိခိုက်ကြောင်း သေချာစစ်ဆေးနေရလို့ပါ၊ ဒါပေမဲ့ ကနဦးအသိပေးချက်ကို ဒီထက်စောစောတင်သင့်ခဲ့ကြောင်း ဝန်ခံပါတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "No comment. Talk to our lawyers.",
+          "textMm": "မှတ်ချက်မပေးလိုပါဘူး။ ကျွန်တော်တို့ရှေ့နေတွေနဲ့ပဲ ပြောပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "It was entirely our cloud provider's fault, not ours.",
+          "textMm": "အဲဒါ ကျွန်တော်တို့အမှားမဟုတ်ဘူး၊ cloud ဝန်ဆောင်မှုပေးသူရဲ့ အမှားသက်သက်ပဲ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Explaining the verification reason while owning the communication delay builds instant credibility.",
+      "feedbackMm": "အလွန်ကောင်းမွန်ပါတယ်။ စစ်ဆေးနေရသည့်အကြောင်းရင်းကို ရှင်းပြပြီး ဆက်သွယ်မှုနှောင့်နှေးခြင်းအတွက်လည်း ပွင့်လင်းစွာဝန်ခံခြင်းက ယုံကြည်မှုကို တည်ဆောက်ပေးသည်။"
+    },
+    {
+      "id": "c1-u3-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Crisis Speaking Frames",
+      "titleMm": "အကျပ်အတည်း စကားပြောပုံစံများကို တွဲစပ်ပါ",
+      "promptEn": "Match each C1 crisis phrase with its strategic communication role.",
+      "promptMm": "C1 အကျပ်အတည်းစကားစုတစ်ခုချင်းစီကို ၎င်း၏ဆက်သွယ်ရေးရည်ရွယ်ချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "At no point were funds exposed...",
+          "rightMm": "မှားယွင်းသောစွပ်စွဲချက်ကို အချက်အလက်ဖြင့် ခိုင်မာစွာငြင်းဆိုခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "Pending the independent audit...",
+          "rightMm": "စစ်ဆေးမှုပြီးဆုံးရန် စောင့်ဆိုင်းနေစဉ် ယာယီအခြေအနေရှင်းပြခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "Only by taking unequivocal accountability...",
+          "rightMm": "ယုံကြည်မှုပြန်ရရန် တစ်ခုတည်းသောနည်းလမ်းကို အလေးပေးခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "What matters most at this juncture is...",
+          "rightMm": "လက်ရှိအရေးပေါ်ဦးစားပေးလုပ်ဆောင်ချက်သို့ အာရုံစုစည်းခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l3-s9",
+      "type": "word_order",
+      "titleEn": "Assemble a Cleft Crisis Priority",
+      "titleMm": "Cleft အလေးပေး အကျပ်အတည်းဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the words to state an executive priority clearly.",
+      "promptMm": "အမှုဆောင်ဦးစားပေးချက်ကို ရှင်းလင်းစွာဖော်ပြသည့် ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဤအချိန်ကာလတွင် အရေးကြီးဆုံးမှာ ချို့ယွင်းချက်ကို ပွင့်လင်းမြင်သာစွာ ပြန်လည်ပြုပြင်ပေးရန် ဖြစ်သည်။",
+      "scrambledWords": [
+        "is",
+        "this",
+        "most",
+        "the",
+        "What",
+        "rectifying",
+        "at",
+        "juncture",
+        "matters",
+        "fault."
+      ],
+      "correctOrder": [
+        "What",
+        "matters",
+        "most",
+        "at",
+        "this",
+        "juncture",
+        "is",
+        "rectifying",
+        "the",
+        "fault."
+      ],
+      "feedbackEn": "Poised, clear, and decisive!",
+      "feedbackMm": "တည်ငြိမ်ပြတ်သားသော C1 ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u3-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "At no point did we conceal...",
+          "mm": "မည်သည့်အချိန်တွင်မျှ ဖုံးကွယ်ခဲ့ခြင်း မရှိပါ"
+        },
+        {
+          "en": "Pending the independent audit, we have rectified...",
+          "mm": "သီးခြားစစ်ဆေးမှုရလဒ် စောင့်ဆိုင်းနေစဉ် ကျွန်ုပ်တို့ ပြန်လည်ပြုပြင်ပြီးဖြစ်ပါသည်"
+        },
+        {
+          "en": "What matters most at this juncture is...",
+          "mm": "ဤအချိန်ကာလတွင် အရေးကြီးဆုံးမှာ ..."
+        }
+      ],
+      "closingNoteEn": "Next, read a strategic communications essay on why evasive apologies amplify public backlash.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ရှောင်လွှဲသောတောင်းပန်ချက်များက လူထုကန့်ကွက်မှုကို ဘာကြောင့်ပိုဆိုးစေသလဲဆိုသည့် ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

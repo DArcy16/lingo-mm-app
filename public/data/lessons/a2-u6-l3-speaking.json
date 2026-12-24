@@ -1,0 +1,152 @@
+{
+  "lessonId": "a2-u6-l3",
+  "unitId": "a2-u6",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Life Experiences & Achievements: Speaking & Shadowing",
+  "titleMm": "ဘဝအတွေ့အကြုံများနှင့် အောင်မြင်မှုများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u6-l4",
+  "slides": [
+    {
+      "id": "a2-u6-l3-s1",
+      "type": "intro",
+      "titleEn": "Share Your Story with Confidence",
+      "titleMm": "ကိုယ့်အတွေ့အကြုံကို ယုံကြည်မှုရှိရှိ ပြောပြခြင်း",
+      "scenarioEn": "In interviews and friendly chats, people love asking 'Have you ever...?' Learn to answer smoothly with 'I've...' and add one quick detail in Past Simple.",
+      "scenarioMm": "အင်တာဗျူးတွေနဲ့ မိတ်ဆွေစကားဝိုင်းတွေမှာ 'Have you ever...?' လို့ မေးလေ့ရှိပါတယ်။ 'I've...' နဲ့ ချောချောမွေ့မွေ့ ဖြေပြီး Past Simple နဲ့ အသေးစိတ်တစ်ခု တွဲပြောတတ်အောင် လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Practice stress on 'Have you EVER...?', shadow two experience answers, and complete two roleplays.",
+      "goalMm": "'Have you EVER...?' မေးခွန်းရဲ့ အသံအဖိအဖော့ကို လေ့ကျင့်ပြီး အသံတု ၂ ခုနဲ့ roleplay ၂ ခုကို လက်တွေ့ပြောကြည့်ပါမယ်။"
+    },
+    {
+      "id": "a2-u6-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံအဖိအဖော့ ပုံစံ",
+      "targetPhrase": "Have you ever visited Bagan?",
+      "syllables": [
+        { "text": "Have", "stressed": false },
+        { "text": "you", "stressed": false },
+        { "text": "EV-", "stressed": true },
+        { "text": "er", "stressed": false },
+        { "text": "VIS-", "stressed": true },
+        { "text": "it-ed", "stressed": false },
+        { "text": "Ba-", "stressed": false },
+        { "text": "GAN?", "stressed": true }
+      ],
+      "mmPhonetic": "ဟက်ဗ် ယူ အက်-ဗာ ဗစ်-ဇစ်-တက်ဒ် ဘ-ဂန်",
+      "meaningMm": "ပုဂံကို ရောက်ဖူးပါသလား။",
+      "usageTipMm": "Yes/No မေးခွန်းဖြစ်လို့ အဆုံးသတ် Ba-GAN? မှာ အသံလေး အနည်းငယ်မြှင့်ပြီး မေးပေးပါ။"
+    },
+    {
+      "id": "a2-u6-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Sharing a Positive Experience",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — အတွေ့အကြုံ ပြောပြခြင်း",
+      "promptEn": "Listen to how Present Perfect connects smoothly to Past Simple, then repeat.",
+      "promptMm": "Present Perfect ကနေ Past Simple ကို ချောချောမွေ့မွေ့ ချိတ်ပြောတာကို နားထောင်ပြီး လိုက်ပြောပါ။",
+      "targetText": "Yes, I've been to Bagan twice. I went there with my family last year.",
+      "mmPhonetic": "ယက်စ်၊ အိုက်ဗ် ဘင် တူ ဘ-ဂန် ထွိုက်စ်။ အိုင် ဝင့်တ် သဲ ဝစ်သ် မိုင် ဖမ်-မ-လီ လားစ်တ် ယား",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u6-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Talking About a Goal",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — မလုပ်ဖူးသေးတဲ့ ပန်းတိုင်တစ်ခု ပြောပြခြင်း",
+      "promptEn": "Practice saying you haven't done something yet, with a positive tone.",
+      "promptMm": "မလုပ်ဖူးသေးပေမယ့် လုပ်ချင်ကြောင်း အပြုသဘောဆောင်ပြီး ပြောတဲ့ဝါကျကို လိုက်ပြောပါ။",
+      "targetText": "I've never traveled abroad yet, but I hope to study in Japan someday.",
+      "mmPhonetic": "အိုက်ဗ် နက်-ဗာ ထရက်-ဗယ်လ်ဒ် အ-ဘရော့ဒ် ယက်တ်၊ ဘတ် အိုင် ဟုပ်ပ် တူ စတား-ဒီ အင် ဂျ-ပန် ဆမ်း-ဒေး",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u6-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Job Interview Question",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — အလုပ်အင်တာဗျူး မေးခွန်း",
+      "partnerName": "Interviewer Daw Mya",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Nice to meet you. Have you ever volunteered or worked in a team project?",
+      "partnerLineMm": "တွေ့ရတာ ဝမ်းသာပါတယ်။ စေတနာ့ဝန်ထမ်း ဒါမှမဟုတ် အဖွဲ့လိုက်ပရောဂျက်တစ်ခုခုမှာ လုပ်ဖူးပါသလား။",
+      "userPromptEn": "Yes, I've volunteered at a local event, and I earned a certificate last year.",
+      "userPromptMm": "ဟုတ်ကဲ့၊ ဒေသခံပွဲတစ်ခုမှာ စေတနာ့ဝန်ထမ်း လုပ်ဖူးပြီး မနှစ်က အောင်လက်မှတ် ရခဲ့ပါတယ်။",
+      "expectedKeywords": ["volunteered", "earned", "certificate"]
+    },
+    {
+      "id": "a2-u6-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Catching Up with a Friend",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — သူငယ်ချင်းနှင့် စကားပြောခြင်း",
+      "partnerName": "Phyo",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Have you finished your online English course yet?",
+      "partnerLineMm": "နင့်အွန်လိုင်း အင်္ဂလိပ်စာသင်တန်း ပြီးသွားပြီလား။",
+      "userPromptEn": "Yes, I've already finished it, and I feel much more confident now.",
+      "userPromptMm": "အင်း၊ ပြီးသွားပြီ၊ အခုဆို အများကြီးပိုပြီး ယုံကြည်မှုရှိလာတယ်။",
+      "expectedKeywords": ["already", "finished", "confident"]
+    },
+    {
+      "id": "a2-u6-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Follow-up Detail",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၁ — အသေးစိတ်အချိန် ထည့်ပြောခြင်း",
+      "promptEn": "Your friend asks 'Have you ever visited Inle Lake?' Which reply is completely natural and correct?",
+      "promptMm": "'အင်းလေးကန် ရောက်ဖူးလား' လို့ မေးတဲ့အခါ ဘယ်အဖြေက အမှန်ကန်ဆုံးနဲ့ အသဘာဝအကျဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Yes, I have! I went there in 2024.", "textMm": "ဟုတ်ကဲ့၊ ရောက်ဖူးပါတယ်! ၂၀၂၄ တုန်းက သွားခဲ့တာပါ။" },
+        { "id": "b", "textEn": "Yes, I have! I have gone there in 2024.", "textMm": "အချိန်အတိအကျ (in 2024) နဲ့ have gone မတွဲရ" },
+        { "id": "c", "textEn": "Yes, I did! I have went there.", "textMm": "သဒ္ဒါမှား (have + went)" },
+        { "id": "d", "textEn": "Yes, I has! I go there in 2024.", "textMm": "သဒ္ဒါမှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! Answer 'Yes, I have!' then switch to Past Simple ('I went there in 2024') for the exact year.",
+      "feedbackMm": "မှန်ပါတယ်! 'Yes, I have!' လို့ဖြေပြီး ခုနှစ်အတိအကျပြောတဲ့အခါ Past Simple ('I went there in 2024') ကို ပြောင်းသုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l3-s8",
+      "type": "word_order",
+      "titleEn": "Speaking Check 2: Asking About Experience",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၂ — အတွေ့အကြုံ မေးမြန်းခြင်း",
+      "promptEn": "Put the words in order to ask if your friend has ever tried Shan noodles.",
+      "promptMm": "ရှမ်းခေါက်ဆွဲ စားဖူးလားလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မင်း ရှမ်းခေါက်ဆွဲ စားဖူးလား။",
+      "scrambledWords": ["tried", "ever", "Have", "noodles?", "you", "Shan"],
+      "correctOrder": ["Have", "you", "ever", "tried", "Shan", "noodles?"],
+      "feedbackEn": "Great! 'Have you ever tried + food?' is a friendly way to start any conversation.",
+      "feedbackMm": "တော်လိုက်တာ! 'Have you ever tried + အစားအစာ?' က စကားဝိုင်းစဖို့ အရမ်းကောင်းတဲ့မေးခွန်းပါ။"
+    },
+    {
+      "id": "a2-u6-l3-s9",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 3: Base Verb to V3 (Past Participle)",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၃ — ကြိယာမူရင်းနှင့် V3 ပုံစံ တွဲပါ",
+      "promptEn": "Match each common verb to its V3 form used after 'have / has'.",
+      "promptMm": "'have / has' နောက်မှာ သုံးရတဲ့ V3 ပုံစံတွေကို တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "see", "rightText": "seen" },
+        { "id": "p2", "leftText": "write", "rightText": "written" },
+        { "id": "p3", "leftText": "eat", "rightText": "eaten" },
+        { "id": "p4", "leftText": "do", "rightText": "done" }
+      ],
+      "feedbackEn": "4/4! Knowing irregular V3 forms makes your Present Perfect sound effortless.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! ဒီ V3 ပုံစံတွေကို မှတ်မိထားရင် Present Perfect ပြောရတာ အရမ်းချောမွေ့သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u6-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "Have you EV-er VIS-it-ed Ba-GAN?", "mm": "မေးခွန်းအဆုံးမှာ အသံလေးမြှင့်မေးပါ။" },
+        { "en": "Yes, I have! I went there last year.", "mm": "Present Perfect → အချိန်အတိအကျအတွက် Past Simple" },
+        { "en": "I've already finished my course.", "mm": "သင်တန်းပြီးသွားပါပြီ။" },
+        { "en": "see → seen / write → written / eat → eaten / do → done", "mm": "အသုံးများတဲ့ V3 ပုံစံများ" }
+      ],
+      "closingNoteEn": "Great speaking! Next in Lesson 4, read an inspiring learner story about overcoming shyness.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! သင်ခန်းစာ ၄ မှာ အရှက်အကြောက်ကို ကျော်ဖြတ်နိုင်ခဲ့တဲ့ သင်ယူသူတစ်ယောက်ရဲ့ အတွေ့အကြုံဆောင်းပါးကို ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

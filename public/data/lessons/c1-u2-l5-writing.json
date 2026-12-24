@@ -1,0 +1,167 @@
+{
+  "lessonId": "c1-u2-l5",
+  "unitId": "c1-u2",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Writing a C1 Policy Brief Abstract",
+  "titleMm": "C1 အဆင့် မူဝါဒအစီရင်ခံစာ အနှစ်ချုပ် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u2-l6",
+  "slides": [
+    {
+      "id": "c1-u2-l5-s1",
+      "type": "intro",
+      "titleEn": "Precision Under a Word Limit",
+      "titleMm": "စကားလုံးကန့်သတ်ချက်အတွင်း တိကျကျစ်လျစ်စွာ ရေးသားခြင်း",
+      "scenarioEn": "Policy decision-makers rarely read 40-page reports first—they read the abstract. Write a dense, objective C1 abstract summarizing an empirical finding, stating a methodological caveat, and proposing a targeted mitigation mechanism.",
+      "scenarioMm": "မူဝါဒချမှတ်သူများသည် စာမျက်နှာ ၄၀ ရှိအစီရင်ခံစာထက် အနှစ်ချုပ် (Abstract) ကိုသာ အရင်ဖတ်ကြသည်။ လက်တွေ့တွေ့ရှိချက်၊ သုတေသနကန့်သတ်ချက်နှင့် ဖြေရှင်းမည့်ယန္တရားတို့ပါဝင်သော C1 အနှစ်ချုပ်တစ်ပုဒ် ရေးသားပါ။",
+      "goalEn": "Write a 50+ word C1 Policy Brief Abstract using nominalization, hedging, and formal prepositional relatives.",
+      "goalMm": "Nominalization ၊ Academic Hedging နှင့် Prepositional Relatives တို့ပါဝင်သော စကားလုံး ၅၀+ ရှိ C1 မူဝါဒအနှစ်ချုပ် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u2-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Step C1 Policy Abstract Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့် C1 မူဝါဒအနှစ်ချုပ် ပုံစံ",
+      "patternTitleEn": "Nominalized Finding → Hedged Caveat → Mechanism Recommendation",
+      "patternTitleMm": "နာမ်ပြောင်းတွေ့ရှိချက် → ချိန်ဆကန့်သတ်ချက် → ဖြေရှင်းရေးယန္တရားအကြံပြုချက်",
+      "burmeseOrderBlocks": [
+        "၁။ လက်တွေ့သုတေသနတွေ့ရှိချက်နှင့် ကွာဟချက်ကို Nominalization ဖြင့် တင်ပြပါ",
+        "၂။ cannot be attributed solely to / caveat ဖြင့် အလွန်အကျွံမပြောဘဲ ချိန်ဆဖော်ပြပါ",
+        "၃။ the mechanism by which / mitigate သုံး၍ မူဝါဒအကြံပြုချက်ဖြင့် နိဂုံးချုပ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Empirical Context: Empirical surveys across six townships corroborate a salient disparity in rural broadband access.",
+        "2. Hedged Caveat: While this gap cannot be attributed solely to pricing, the single-quarter sample warrants longitudinal scrutiny before extrapolating national trends.",
+        "3. Targeted Mechanism: This brief outlines a co-funding mechanism by which local cooperatives can mitigate access costs."
+      ],
+      "noteMm": "မူဝါဒအနှစ်ချုပ်တွင် 'I think' သို့မဟုတ် 'We believe' အစား 'This brief outlines…', 'Empirical surveys corroborate…' ကဲ့သို့ အပြုအမူ/အထောက်အထားကို ကတ္တားထားရေးခြင်းက C1 အဆင့်အရည်အသွေးကို ပေးစွမ်းသည်။"
+    },
+    {
+      "id": "c1-u2-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Formal Prepositional Relative",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၁ - တရားဝင် Prepositional Relative",
+      "promptEn": "Order the words to write an objective academic sentence.",
+      "promptMm": "ပညာရပ်ဆိုင်ရာ တရားဝင်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ထောက်ပံ့ကြေးများက ကျေးလက်ကွာဟချက်ကို မည်မျှအတိုင်းအတာအထိ လျော့ပါးစေသလဲဆိုသည်မှာ မရှင်းလင်းသေးပါ။",
+      "scrambledWords": [
+        "subsidies",
+        "extent",
+        "which",
+        "unclear.",
+        "mitigate",
+        "to",
+        "The",
+        "disparities",
+        "remains"
+      ],
+      "correctOrder": [
+        "The",
+        "extent",
+        "to",
+        "which",
+        "subsidies",
+        "mitigate",
+        "disparities",
+        "remains",
+        "unclear."
+      ],
+      "feedbackEn": "Textbook C1 academic syntax! Notice singular 'remains' agreeing with the head noun 'The extent'.",
+      "feedbackMm": "C1 ပညာရပ်အရေးအသား စံချိန်စံညွှန်းနှင့်အညီ မှန်ကန်ပါတယ်။ 'The extent' နှင့်အညီ 'remains' သုံးထားသည်ကို သတိပြုပါ။"
+    },
+    {
+      "id": "c1-u2-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Nominalization & Hedging",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၂ - နာမ်ပြောင်းနှင့် ချိန်ဆဖော်ပြမှု",
+      "promptEn": "Tap the right words to complete this peer-reviewed finding.",
+      "promptMm": "သုတေသနတွေ့ရှိချက်ဝါကျ ပြည့်စုံစေရန် မှန်ကန်သောစကားလုံးများ နှိပ်ပါ။",
+      "mode": "tap",
+      "sentenceParts": [
+        "Although ",
+        " surveys ",
+        " the regional gap, longitudinal tracking is required to confirm causation."
+      ],
+      "correctAnswers": [
+        "empirical",
+        "corroborate"
+      ],
+      "wordBank": [
+        "empirical",
+        "corroborate",
+        "untenable",
+        "extrapolate"
+      ],
+      "hintMm": "လက်တွေ့သုတေသနအခြေခံ (empirical) နှင့် ထပ်မံအတည်ပြုထောက်ခံသည် (corroborate) ကို ရွေးပါ။",
+      "feedbackEn": "Crisp and authoritative!",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Avoiding Single-Cause Claims",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၃ - အကြောင်းရင်းတစ်ခုတည်း မသတ်မှတ်ခြင်း",
+      "promptEn": "Type the missing past participle to complete the classic C1 hedging phrase.",
+      "promptMm": "C1 ချိန်ဆဖော်ပြမှုဝါကျ ပြည့်စုံစေရန် လိုအပ်သော V3 စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Seasonal yield drops cannot be ",
+        " solely to rainfall volatility."
+      ],
+      "correctAnswers": [
+        "attributed"
+      ],
+      "hintMm": "... ကြောင့်ဟု သတ်မှတ်သည် (a... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Cannot be attributed solely to X' is essential in both academic papers and policy briefs.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write a C1 Policy Brief Abstract",
+      "titleMm": "C1 မူဝါဒအစီရင်ခံစာ အနှစ်ချုပ် ရေးသားပါ",
+      "promptEn": "Draft a 50+ word Policy Brief Abstract on a public-interest topic (e.g., rural broadband, flood resilience, or vocational training). State an empirical finding, hedge causation or note a methodological caveat, and recommend a mechanism to mitigate the disparity.",
+      "promptMm": "အများပြည်သူအကျိုးပြုခေါင်းစဉ်တစ်ခု (ဥပမာ - ကျေးလက်အင်တာနက်၊ ရေကြီးမှုကြံ့ကြံ့ခံနိုင်စွမ်း သို့မဟုတ် အသက်မွေးဝမ်းကျောင်းသင်တန်း) အတွက် စကားလုံး ၅၀ အထက်ရှိ C1 မူဝါဒအနှစ်ချုပ် ရေးသားပါ။ လက်တွေ့တွေ့ရှိချက်၊ ချိန်ဆဖော်ပြမှု/ကန့်သတ်ချက်နှင့် ကွာဟချက်လျော့ပါးစေမည့်ယန္တရားတို့ ပါဝင်ပါစေ။",
+      "minWords": 50,
+      "placeholderEn": "Empirical surveys across six rural townships corroborate a salient disparity in...",
+      "requiredKeywords": [
+        "empirical",
+        "disparity",
+        "mitigate"
+      ],
+      "selfCheckItems": [
+        "Used objective, third-person academic register (no 'I think')",
+        "Included a hedged claim ('cannot be attributed solely to…', 'warrants further scrutiny', or a caveat)",
+        "Used a formal prepositional relative ('the extent to which', 'the mechanism by which', etc.)",
+        "Wrote at least 50 cohesive, publication-grade words"
+      ],
+      "modelAnswerEn": "Empirical household surveys across six delta townships corroborate a salient disparity in rural vocational training access. While this gap cannot be attributed solely to tuition costs, the short six-month sampling window constitutes a key methodological caveat that warrants longitudinal scrutiny before extrapolating national trends. Nevertheless, this brief outlines a co-funded community mechanism by which local cooperatives can mitigate training barriers and expand equitable employment opportunities.",
+      "modelAnswerMm": "မြစ်ဝကျွန်းပေါ်မြို့နယ်ခြောက်ခုရှိ လက်တွေ့အိမ်ထောင်စုစစ်တမ်းများက ကျေးလက်အသက်မွေးဝမ်းကျောင်းသင်တန်း တက်ရောက်နိုင်မှုတွင် ထင်ရှားသောကွာဟချက်ရှိကြောင်း ထောက်ခံအတည်ပြုနေသည်။ ဤကွာဟချက်သည် သင်တန်းကြေးတစ်ခုတည်းကြောင့်ဟု မသတ်မှတ်နိုင်သော်လည်း ခြောက်လတာနမူနာကောက်ယူမှုကာလမှာ နိုင်ငံအဆင့်လားရာများသို့ မချဲ့ထွင်မီ ကာလရှည်စိစစ်သုံးသပ်မှုလိုအပ်သည့် အဓိကသုတေသနကန့်သတ်ချက်တစ်ခုဖြစ်သည်။ သို့ရာတွင် ဤမူဝါဒအစီရင်ခံစာက ဒေသတွင်းသမဝါယမအဖွဲ့များအနေဖြင့် သင်တန်းအတားအဆီးများကို လျော့ပါးသက်သာစေပြီး မျှတသောအလုပ်အကိုင်အခွင့်အလမ်းများ တိုးချဲ့နိုင်မည့် ပူးတွဲရန်ပုံငွေယန္တရားတစ်ခုကို တင်ပြထားပါသည်။",
+      "feedbackEn": "Publication-grade C1 abstract! Objective, hedged, nominalized, and crystal-clear.",
+      "feedbackMm": "ထုတ်ဝေနိုင်သည့်အဆင့် C1 မူဝါဒအနှစ်ချုပ် ဖြစ်ပါတယ်။ တိကျကျစ်လျစ်ပြီး ချိန်ဆဖော်ပြမှု အလွန်ကောင်းမွန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u2-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "စာရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Empirical surveys corroborate a salient disparity...",
+          "mm": "လက်တွေ့စစ်တမ်းများက ထင်ရှားသောကွာဟချက်ကို ထောက်ခံအတည်ပြုသည်"
+        },
+        {
+          "en": "warrants longitudinal scrutiny before extrapolating...",
+          "mm": "မချဲ့ထွင်မီ ကာလရှည်စိစစ်သုံးသပ်မှု လိုအပ်သည်"
+        },
+        {
+          "en": "a mechanism by which local cooperatives can mitigate...",
+          "mm": "ဒေသတွင်းသမဝါယမများက လျော့ပါးစေနိုင်မည့် ယန္တရား"
+        }
+      ],
+      "closingNoteEn": "Ready for the C1 Unit 2 Boss Challenge? Score 80%+ to master Academic & Policy Writing!",
+      "closingNoteMm": "C1 Unit 2 Boss Challenge အတွက် အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နှင့်အထက် ရယူလိုက်ပါ!"
+    }
+  ]
+}

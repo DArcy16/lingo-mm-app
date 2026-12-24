@@ -1,0 +1,167 @@
+{
+  "lessonId": "c2-u5-l5",
+  "unitId": "c2-u5",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "High-Stakes Diplomacy, Arbitration & Treaty Craft: Sentence Writing",
+  "titleMm": "အဆင့်မြင့် သံတမန်ရေးရာ၊ ခုံသမာဓိစီရင်ခြင်းနှင့် စာချုပ်ရေးဆွဲမှုအတတ်ပညာ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u5-l6",
+  "slides": [
+    {
+      "id": "c2-u5-l5-s1",
+      "type": "intro",
+      "titleEn": "Drafting a C2 Diplomatic Compromise Protocol",
+      "titleMm": "C2 သံတမန်ညှိနှိုင်းသဘောတူညီချက် မူကြမ်းရေးသားခြင်း",
+      "scenarioEn": "Two neighboring states have reached a six-month impasse over cross-border energy transit fees. Draft a 60+ word diplomatic protocol paragraph proposing a provisional settlement backed by reciprocity and neutral arbitration.",
+      "scenarioMm": "အိမ်နီးချင်းနိုင်ငံနှစ်နိုင်ငံသည် နယ်စပ်ဖြတ်ကျော် စွမ်းအင်သယ်ယူပို့ဆောင်ခကိစ္စတွင် ခြောက်လကြာ လိပ်ခဲတည်းလည်းဖြစ်နေသည်။ အပြန်အလှန်အကျိုးပြုမှုနှင့် ကြားနေခုံသမာဓိစီရင်မှုပါဝင်သော စကားလုံး ၆၀ ကျော်ပါ ယာယီသဘောတူညီချက်မူကြမ်း ရေးသားပါ။",
+      "goalEn": "Write a 60+ word C2 diplomatic note combining 'Without prejudice to', 'subject to', and 'Were + S + to + V1'.",
+      "goalMm": "'Without prejudice to'၊ 'subject to' နှင့် 'Were + S + to + V1' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါ C2 သံတမန်မူကြမ်း ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "c2-u5-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C2 Treaty-Drafting Blueprint",
+      "titleMm": "C2 စာချုပ်မူကြမ်းရေးဆွဲမှု ၃ ဆင့်ပုံစံ",
+      "patternTitleEn": "Reserve Standing (Without prejudice to…) → Bind Reciprocity (subject to…) → Safeguard Default (Were + S + to…)",
+      "patternTitleMm": "ဥပဒေရပ်တည်ချက်ကာကွယ် (Without prejudice to…) → အပြန်အလှန်စည်းကမ်းချက်တွဲ (subject to…) → အရန်အကာအကွယ်ထည့် (Were + S + to…)",
+      "burmeseOrderBlocks": [
+        "၁။ နှစ်နိုင်ငံ၏ အချုပ်အခြာအာဏာကို မထိခိုက်စေဘဲ ယာယီသဘောတူညီချက် အဆိုပြုခြင်း (Without prejudice to)",
+        "၂။ အတည်ပြုထားသော အပြန်အလှန်အကျိုးပြုမှုနှင့် လွှတ်တော်အတည်ပြုမှုအပေါ် မူတည်ကြောင်း သတ်မှတ်ခြင်း (subject to)",
+        "၃။ တစ်ဖက်ဖက်က နှောင့်နှေး သို့မဟုတ် ချိုးဖောက်မည်ဆိုပါက ကြားနေခုံသမာဓိသို့ အလိုအလျောက်လွှဲပြောင်းမည်ဟု ပိတ်သိမ်းခြင်း (Were + S + to)"
+      ],
+      "englishOrderBlocks": [
+        "1. Without prejudice to either signatory's sovereignty, both sides will adopt [provisional protocol].",
+        "2. All tariff concessions remain strictly subject to [verified reciprocity / parliamentary ratification].",
+        "3. Were either party to [delay/breach], the dispute would revert to [neutral arbitration / binding award]."
+      ],
+      "noteMm": "သံတမန်စာချုပ်မူကြမ်းတွင် စိတ်ခံစားမှုပါသော စကားလုံးများကို လုံးဝရှောင်ကြဉ်ပြီး ဥပဒေကာကွယ်ချက်၊ ကြိုတင်စည်းကမ်းချက်နှင့် အငြင်းပွားမှုဖြေရှင်းရေးယန္တရားတို့ကို တိကျပြတ်သားစွာ စီစဉ်ဖော်ပြပါ။"
+    },
+    {
+      "id": "c2-u5-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Protecting Sovereign Standing",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — အချုပ်အခြာအာဏာ ရပ်တည်ချက်ကာကွယ်ခြင်း",
+      "promptEn": "Assemble Move 1 using 'Without prejudice to'.",
+      "promptMm": "'Without prejudice to' ကိုသုံး၍ ပထမအဆင့် ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "မည်သည့်လက်မှတ်ထိုးနိုင်ငံ၏ အချုပ်အခြာအာဏာကိုမျှ မထိခိုက်စေဘဲ နှစ်ဖက်စလုံးက ၁၂ လ ယာယီသဘောတူညီချက်ကို ကျင့်သုံးမည်ဖြစ်သည်။",
+      "scrambledWords": [
+        "either signatory's sovereignty,",
+        "Without prejudice to",
+        "a twelve-month provisional protocol.",
+        "both sides will adopt"
+      ],
+      "correctOrder": [
+        "Without prejudice to",
+        "either signatory's sovereignty,",
+        "both sides will adopt",
+        "a twelve-month provisional protocol."
+      ],
+      "feedbackEn": "Clean treaty opening—legally protective yet diplomatically constructive.",
+      "feedbackMm": "ဥပဒေအရ ကာကွယ်မှုရှိပြီး သံတမန်ရေးအရ အပြုသဘောဆောင်သော စတင်ပုံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u5-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Binding Operational Reciprocity",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — အပြန်အလှန်အကျိုးပြုမှု စည်းကမ်းချက်တွဲခြင်း",
+      "promptEn": "Select the exact words to attach verifiable preconditions.",
+      "promptMm": "စစ်ဆေးအတည်ပြုနိုင်သော ကြိုတင်စည်းကမ်းချက်ဖြစ်အောင် စကားလုံးများ ရွေးချယ်ဖြည့်သွင်းပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "Preferential transit tariffs shall remain ",
+        " to verified ",
+        " and timely parliamentary ",
+        "."
+      ],
+      "correctAnswers": [
+        "subject",
+        "reciprocity",
+        "ratification"
+      ],
+      "wordBank": [
+        "subject",
+        "reciprocity",
+        "ratification",
+        "immune",
+        "deadlock"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...အပေါ်မူတည်၍ (subject to) / အပြန်အလှန်အကျိုးပြုမှု / တရားဝင်အတည်ပြုမှု",
+      "feedbackEn": "Exact—textbook treaty-drafting syntax.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — စံပြစာချုပ်ရေးဆွဲမှု ဖွဲ့စည်းပုံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u5-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Embedding an Arbitral Fallback",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — ခုံသမာဓိအရန်ယန္တရား ထည့်သွင်းခြင်း",
+      "promptEn": "Type the missing words to complete the formal contingency clause.",
+      "promptMm": "တရားဝင်ကြိုတင်ကာကွယ်ပုဒ်မ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " either party to suspend transit unilaterally, the matter ",
+        " revert to neutral ",
+        " for a binding award."
+      ],
+      "correctAnswers": [
+        "Were",
+        "would",
+        "arbitration"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Were (formal inversion) / would / ခုံသမာဓိစီရင်ခြင်း",
+      "feedbackEn": "Crisp, enforceable arbitral safeguard.",
+      "feedbackMm": "တိကျပြတ်သားပြီး လက်တွေ့အသက်ဝင်သော ခုံသမာဓိအကာအကွယ်ပုဒ်မဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u5-l5-s6",
+      "type": "short_answer",
+      "titleEn": "C2 Free-Write: Diplomatic Compromise Protocol (60+ Words)",
+      "titleMm": "C2 ကိုယ်တိုင်ရေးသားခြင်း — သံတမန်ညှိနှိုင်းသဘောတူညီချက် မူကြမ်း (စကားလုံး ၆၀ နှင့်အထက်)",
+      "promptEn": "Draft a 60+ word diplomatic protocol note proposing a provisional solution to a six-month cross-border energy transit deadlock. Include (1) 'Without prejudice to', (2) 'subject to' with reciprocity/ratification, and (3) a 'Were + S + to + V1' arbitration safeguard.",
+      "promptMm": "ခြောက်လကြာ နယ်စပ်ဖြတ်ကျော် စွမ်းအင်သယ်ယူပို့ဆောင်ခ လိပ်ခဲတည်းလည်းဖြစ်မှုကို ဖြေရှင်းရန် စကားလုံး ၆၀ နှင့်အထက် ယာယီသံတမန်သဘောတူညီချက်မူကြမ်း ရေးသားပါ။ (၁) 'Without prejudice to'၊ (၂) 'subject to' နှင့် (၃) 'Were + S + to + V1' ခုံသမာဓိအကာအကွယ်ပုဒ်မတို့ ပါဝင်ရမည်။",
+      "minWords": 60,
+      "placeholderEn": "Without prejudice to either signatory's long-standing sovereignty, both ministries propose breaking the six-month transit deadlock...",
+      "requiredKeywords": [
+        "without prejudice to",
+        "subject to",
+        "were",
+        "reciprocity",
+        "arbitration"
+      ],
+      "selfCheckItems": [
+        "Opened with 'Without prejudice to...' protecting sovereignty or jurisdiction",
+        "Attached verifiable preconditions using 'subject to...' (reciprocity/ratification)",
+        "Distinguished flexible communique framing from clear operational enforcement",
+        "Included a 'Were + S + to + V1, S + would...' neutral arbitration fallback",
+        "Reached at least 60 words in crisp, treaty-grade C2 prose"
+      ],
+      "modelAnswerEn": "Without prejudice to either signatory's territorial sovereignty or domestic court jurisdiction, both ministries propose breaking the six-month energy transit deadlock through a twelve-month provisional protocol. While tonight's joint communique may retain constructive ambiguity on symbolic boundary claims, operational transit fees shall remain strictly subject to verified reciprocity and timely parliamentary ratification. Were either party to impose unilateral surcharges or delay compliance, the dispute would automatically revert to neutral international arbitration empowered to issue a binding award within ninety days.",
+      "modelAnswerMm": "မည်သည့်လက်မှတ်ထိုးနိုင်ငံ၏ နယ်မြေအချုပ်အခြာအာဏာ သို့မဟုတ် ပြည်တွင်းတရားရုံးစီရင်ပိုင်ခွင့်ကိုမျှ မထိခိုက်စေဘဲ ဝန်ကြီးဌာနနှစ်ခုစလုံးသည် ခြောက်လကြာ စွမ်းအင်သယ်ယူပို့ဆောင်ရေး လိပ်ခဲတည်းလည်းဖြစ်နေမှုကို ၁၂ လ ယာယီသဘောတူညီချက်ဖြင့် ဖြေရှင်းရန် အဆိုပြုပါသည်။ ယနေ့ည ပူးတွဲကြေညာချက်တွင် သင်္ကေတဆိုင်ရာ နယ်နိမိတ်အဆိုပြုချက်များအပေါ် constructive ambiguity ကို ထားရှိနိုင်သော်လည်း လက်တွေ့ဖြတ်သန်းခနှုန်းထားများသည် အတည်ပြုထားသော အပြန်အလှန်အကျိုးပြုမှုနှင့် အချိန်မီလွှတ်တော်အတည်ပြုမှုအပေါ် တင်းကျပ်စွာ မူတည်နေရမည်။ မည်သည့်ဘက်ကမဆို တစ်ဖက်သတ်အပိုကြေးကောက်ခံခြင်း သို့မဟုတ် လိုက်နာမှုနှောင့်နှေးခြင်း ပြုလုပ်မည်ဆိုပါက အငြင်းပွားမှုသည် ရက်ပေါင်း ၉၀ အတွင်း စည်းနှောင်မှုရှိသော ဆုံးဖြတ်ချက်ချမှတ်နိုင်သည့် ကြားနေနိုင်ငံတကာ ခုံသမာဓိအဖွဲ့ထံ အလိုအလျောက် လွှဲပြောင်းရောက်ရှိမည်ဖြစ်သည်။",
+      "feedbackEn": "Treaty-grade C2 drafting—precise, balanced, and legally watertight.",
+      "feedbackMm": "စာချုပ်အဆင့် C2 အရေးအသားဖြစ်သည် — တိကျမျှတပြီး ဥပဒေကြောင်းအရ ခိုင်မာပြည့်စုံပါသည်။"
+    },
+    {
+      "id": "c2-u5-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: Without prejudice to sovereignty...",
+          "mm": "အချုပ်အခြာအာဏာကို မထိခိုက်စေဘဲ ယာယီညှိနှိုင်းခြင်း"
+        },
+        {
+          "en": "Move 2: ...subject to verified reciprocity",
+          "mm": "အပြန်အလှန်အကျိုးပြုမှု စည်းကမ်းချက်တွဲဖက်ခြင်း"
+        },
+        {
+          "en": "Move 3: Were either party to..., it would revert to arbitration.",
+          "mm": "ချိုးဖောက်မှုဖြစ်ပါက ခုံသမာဓိသို့ လွှဲပြောင်းမည့် အကာအကွယ်ထည့်ခြင်း"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C2 Unit 5 Boss Quiz (80% pass threshold)!",
+      "closingNoteMm": "C2 Unit 5 အခန်းဆုံး စစ်ဆေးမှု (အောင်မှတ် ၈၀%) အတွက် အသင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

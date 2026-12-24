@@ -1,0 +1,219 @@
+{
+  "lessonId": "b2-u9-l1",
+  "unitId": "b2-u9",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Startup Vocab, Future in the Past & Prepositional Relatives",
+  "titleMm": "စွန့်ဦးတီထွင်ဝေါဟာရများ၊ Future in the Past နှင့် Relative Clauses",
+  "xpReward": 20,
+  "nextLessonId": "b2-u9-l2",
+  "slides": [
+    {
+      "id": "b2-u9-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to Innovation, Entrepreneurship & Product Launches",
+      "titleMm": "တီထွင်ဆန်းသစ်မှု၊ စွန့်ဦးတီထွင်လုပ်ငန်းနှင့် ထုတ်ကုန်သစ်မိတ်ဆက်ခြင်း သင်ခန်းစာမှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Building a new app, side project, or small business rarely follows plan A. At B2 level, you need sharp product vocabulary plus 'Future in the Past' and formal relative clauses ('whereby', 'in which') to explain pivots and business models clearly.",
+      "scenarioMm": "အက်ပ်အသစ် သို့မဟုတ် လုပ်ငန်းသစ်တစ်ခု တည်ဆောက်ရာတွင် မူလအစီအစဉ်အတိုင်း အတိအကျဖြစ်ခဲပါသည်။ B2 အဆင့်တွင် ထုတ်ကုန်ပြောင်းလဲမှု (pivot) နှင့် စီးပွားရေးပုံစံများကို ရှင်းလင်းစွာတင်ပြနိုင်မည့် ဝေါဟာရနှင့် သဒ္ဒါပုံစံများကို လေ့လာကြပါမယ်။",
+      "goalEn": "Master 6 startup-innovation terms plus Future in the Past (was going to / was supposed to) and formal relative clauses (whereby / in which).",
+      "goalMm": "စွန့်ဦးတီထွင် ဝေါဟာရ (၆) လုံး၊ Future in the Past နှင့် တရားဝင် Relative Clauses (whereby / in which) တို့ကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "prototype",
+        "iterate",
+        "pivot",
+        "traction",
+        "scalable",
+        "niche"
+      ]
+    },
+    {
+      "id": "b2-u9-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Startup & Product Terms",
+      "titleMm": "တီထွင်ဆန်းသစ်မှုနှင့် ထုတ်ကုန်သစ် ဝေါဟာရ (၆) လုံး",
+      "cards": [
+        {
+          "id": "b2-u9-v1",
+          "word": "prototype",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈprəʊ.tə.taɪp/",
+          "mm": "အစမ်းတည်ဆောက်ထားသော ပထမဆုံး နမူနာပုံစံ",
+          "exampleEn": "Testing an interactive prototype with twenty users saved us three months of coding.",
+          "exampleMm": "အသုံးပြုသူ ၂၀ နှင့် အစမ်းနမူနာပုံစံကို စမ်းသပ်ခဲ့ခြင်းက ကုဒ်ရေးချိန် သုံးလစာ သက်သာစေခဲ့သည်။"
+        },
+        {
+          "id": "b2-u9-v2",
+          "word": "iterate",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈɪt.ər.eɪt/",
+          "mm": "တုံ့ပြန်ချက်အပေါ်အခြေခံ၍ အဆင့်ဆင့် ပြန်လည်ပြင်ဆင်တိုးတက်စေသည်",
+          "exampleEn": "Strong product teams ship early and iterate weekly based on real user behavior.",
+          "exampleMm": "အားကောင်းသော ထုတ်ကုန်အဖွဲ့များသည် စောစီးစွာထုတ်ဝေပြီး အသုံးပြုသူတုံ့ပြန်မှုအရ အပတ်စဉ် ပြင်ဆင်တိုးတက်စေကြသည်။"
+        },
+        {
+          "id": "b2-u9-v3",
+          "word": "pivot",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈpɪv.ət/",
+          "mm": "ဈေးကွက်အခြေအနေအရ လုပ်ငန်းဦးတည်ချက်ကို ဗျူဟာမြောက် ပြောင်းလဲသည်",
+          "exampleEn": "After noticing higher corporate demand, the founders pivoted from retail to B2B gifting.",
+          "exampleMm": "ကုမ္ပဏီများ၏ ဝယ်လိုအားပိုမြင့်ကြောင်း တွေ့ရှိပြီးနောက် တည်ထောင်သူများက လက်လီမှ ကုမ္ပဏီလက်ဆောင်ပို့ဆောင်ရေးဘက်သို့ ဦးတည်ချက်ပြောင်းခဲ့ကြသည်။"
+        },
+        {
+          "id": "b2-u9-v4",
+          "word": "traction",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈtræk.ʃən/",
+          "mm": "ဈေးကွက်တွင် အမှန်တကယ် လူကြိုက်များပြီး တိုးတက်လာသည့် အရှိန်အဟုန်",
+          "exampleEn": "Our free language app gained steady traction through word of mouth before we ran any ads.",
+          "exampleMm": "ကြော်ငြာမလုပ်မီကပင် ကျွန်တော်တို့၏ အခမဲ့ဘာသာစကားအက်ပ်သည် နှုတ်ပြောညွှန်းဆိုမှုဖြင့် တည်ငြိမ်သောတိုးတက်မှုအရှိန် ရရှိခဲ့သည်။"
+        },
+        {
+          "id": "b2-u9-v5",
+          "word": "scalable",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈskeɪ.lə.bəl/",
+          "mm": "ကုန်ကျစရိတ်အဆမတန်မတက်ဘဲ အကြီးအကျယ် တိုးချဲ့နိုင်သော",
+          "exampleEn": "A self-service digital platform is far more scalable than manual one-on-one booking.",
+          "exampleMm": "ကိုယ်တိုင်အသုံးပြုနိုင်သော ဒစ်ဂျစ်တယ်ပလက်ဖောင်းသည် လူကိုယ်တိုင်တစ်ဦးချင်းစာရင်းသွင်းရခြင်းထက် များစွာပိုမိုတိုးချဲ့နိုင်စွမ်းရှိသည်။"
+        },
+        {
+          "id": "b2-u9-v6",
+          "word": "niche",
+          "partOfSpeech": "noun",
+          "phonetic": "/niːʃ/",
+          "mm": "တိကျသော ဖောက်သည်အုပ်စုငယ်အတွက် သီးသန့်ဈေးကွက်ကွက်လပ်",
+          "exampleEn": "Focusing on a clear niche lets a small startup outperform much larger competitors.",
+          "exampleMm": "တိကျသော သီးသန့်ဈေးကွက်ကွက်လပ်တစ်ခုကို အာရုံစိုက်ခြင်းက လုပ်ငန်းငယ်တစ်ခုကို ပြိုင်ဘက်ကြီးများထက် သာလွန်အောင်မြင်စေနိုင်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u9-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Future in the Past & Formal Relative Clauses ('whereby')",
+      "titleMm": "Future in the Past နှင့် တရားဝင် Relative Clauses ('whereby')",
+      "ruleTitleEn": "Explaining Changed Plans & How Business Models Work",
+      "ruleTitleMm": "ပြောင်းလဲသွားသောအစီအစဉ်များနှင့် စီးပွားရေးပုံစံများကို ရှင်းပြခြင်း",
+      "explanationEn": "Use 'Future in the Past' ('was/were going to + V1', 'was supposed to + V1') to describe an earlier plan that changed once you learned new data. Use 'whereby' (= by which / through which) to explain concisely how a system, policy, or business model operates.",
+      "explanationMm": "အချက်အလက်အသစ်ရပြီးနောက် ပြောင်းလဲသွားသော မူလအစီအစဉ်ကို ပြောရန် Future in the Past ('was/were going to + V1' သို့မဟုတ် 'was supposed to + V1') ကို သုံးပါ။ စနစ်တစ်ခု သို့မဟုတ် စီးပွားရေးပုံစံတစ်ခု မည်သို့လည်ပတ်ကြောင်း တရားဝင်ကျစ်လျစ်စွာ ရှင်းပြရန် 'whereby' (= by which) ကို သုံးပါ။",
+      "formula": "was/were going to + V1, but…  |  was supposed to + V1  |  a system / model + whereby + Subject + Verb",
+      "examples": [
+        {
+          "en": "We were going to launch twelve features at once, but prototype testing showed users only wanted three.",
+          "mm": "အင်္ဂါရပ် ၁၂ ခုကို တစ်ပြိုင်နက်မိတ်ဆက်ဖို့ စီစဉ်ခဲ့ပေမယ့် နမူနာစမ်းသပ်မှုအရ အသုံးပြုသူတွေက သုံးခုပဲလိုချင်ကြောင်း တွေ့ခဲ့ရတယ်။"
+        },
+        {
+          "en": "The beta was supposed to close on Friday, yet overwhelming traction kept it open all month.",
+          "mm": "Beta စမ်းသပ်မှုကို သောကြာနေ့မှာ ပိတ်ဖို့စီစဉ်ထားပေမယ့် လူကြိုက်များမှုအရှိန်ကြောင့် တစ်လလုံး ဆက်ဖွင့်ထားခဲ့ရတယ်။"
+        },
+        {
+          "en": "They built a subscription model whereby offices schedule monthly artisan gift boxes.",
+          "mm": "ရုံးများက လစဉ်လက်မှုလက်ဆောင်ဘူးများ ကြိုတင်မှာယူနိုင်သည့် စာရင်းသွင်းစနစ်တစ်ခုကို သူတို့တည်ဆောက်ခဲ့ကြသည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u9-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Exact Startup Verb",
+      "titleMm": "တိကျသော Startup ကြိယာကို ရွေးပါ",
+      "promptEn": "Which verb means 'to make repeated, incremental improvements to a product after each round of user feedback'?",
+      "promptMm": "'အသုံးပြုသူတုံ့ပြန်ချက်တစ်ကြိမ်စီအပြီး ထုတ်ကုန်ကို အဆင့်ဆင့် ပြန်လည်ပြင်ဆင်တိုးတက်စေသည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "iterate",
+          "textMm": "အဆင့်ဆင့် ပြင်ဆင်တိုးတက်စေသည် (iterate)"
+        },
+        {
+          "id": "b",
+          "textEn": "misconstrue",
+          "textMm": "လွဲမှားကောက်ယူသည်"
+        },
+        {
+          "id": "c",
+          "textEn": "stipulate",
+          "textMm": "အတိအလင်းသတ်မှတ်သည်"
+        },
+        {
+          "id": "d",
+          "textEn": "erode",
+          "textMm": "တဖြည်းဖြည်း လျော့ပါးစေသည်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'Iterate' is the core verb of modern software, design, and entrepreneurship.",
+      "feedbackMm": "မှန်ပါတယ်။ အသုံးပြုသူအကြံပြုချက်အရ အဆင့်ဆင့်ပြန်ပြင်တိုးတက်စေတာကို 'iterate' လို့ ခေါ်ပါတယ်။",
+      "srsSeed": {
+        "word": "iterate",
+        "mm": "တုံ့ပြန်ချက်အပေါ်အခြေခံ၍ အဆင့်ဆင့် ပြန်လည်ပြင်ဆင်တိုးတက်စေသည်",
+        "exampleEn": "Strong product teams ship early and iterate weekly based on real user behavior."
+      }
+    },
+    {
+      "id": "b2-u9-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Explain a System Using 'Whereby'",
+      "titleMm": "'Whereby' ဖြင့် စနစ်လည်ပတ်ပုံ ဖြည့်စွက်ပါ",
+      "promptEn": "Type the formal relative adverb meaning 'by which / through which' to explain the pricing model.",
+      "promptMm": "ဈေးနှုန်းစနစ် မည်သို့လည်ပတ်ကြောင်း ရှင်းပြရန် 'by which' နှင့်အဓိပ္ပာယ်တူသော တရားဝင်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "We designed a referral system ",
+        " loyal learners unlock bonus units when friends join."
+      ],
+      "correctAnswers": [
+        "whereby"
+      ],
+      "hintMm": "w- ဖြင့်စသော စကားလုံး (whereby) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'A system whereby…' is crisp, formal B2/C1 language for product pitches and specs.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'a system whereby…' ဆိုတာ ထုတ်ကုန်စနစ်လည်ပတ်ပုံ ရှင်းပြရာမှာ အလွန်သပ်ရပ်တဲ့ B2/C1 အသုံးပါ။"
+    },
+    {
+      "id": "b2-u9-l1-s6",
+      "type": "word_order",
+      "titleEn": "Explain a Changed Plan (Future in the Past)",
+      "titleMm": "ပြောင်းလဲသွားသော အစီအစဉ်ကို ရှင်းပြတည်ဆောက်ပါ",
+      "promptEn": "Arrange the chunks using 'were going to' to describe a smart product pivot.",
+      "promptMm": "'were going to' ကိုသုံး၍ ထုတ်ကုန်ဦးတည်ချက်ပြောင်းလဲမှုကို ရှင်းပြသည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ ဇွန်လမှာ ဖြန့်ချိဖို့စီစဉ်ခဲ့ပေမယ့် နမူနာစမ်းသပ်မှုအရ အရေးကြီးတဲ့ပြင်ဆင်ချက်တစ်ခု တွေ့ရှိခဲ့ရတယ်။",
+      "scrambledWords": [
+        "revealed a key fix.",
+        "We were going to",
+        "but prototype testing",
+        "launch in June,"
+      ],
+      "correctOrder": [
+        "We were going to",
+        "launch in June,",
+        "but prototype testing",
+        "revealed a key fix."
+      ],
+      "feedbackEn": "Clean and natural! 'We were going to…, but…' explains a change of plan transparently without sounding disorganized.",
+      "feedbackMm": "ရှင်းလင်းသဘာဝကျပါတယ်။ 'We were going to…, but…' ကိုသုံးပြီး အစီအစဉ်ပြောင်းလဲရခြင်းကို ပွင့်လင်းစွာ ရှင်းပြနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u9-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "prototype / iterate / pivot",
+          "mm": "အစမ်းနမူနာ / အဆင့်ဆင့်ပြင်ဆင်တိုးတက်စေသည် / ဦးတည်ချက်ပြောင်းသည်"
+        },
+        {
+          "en": "traction / scalable / niche",
+          "mm": "တိုးတက်မှုအရှိန် / တိုးချဲ့နိုင်စွမ်းရှိသော / သီးသန့်ဈေးကွက်ကွက်လပ်"
+        },
+        {
+          "en": "was going to… / a model whereby…",
+          "mm": "…လုပ်ဖို့စီစဉ်ခဲ့ပေမယ့် / …လုပ်ဆောင်နိုင်သည့် စနစ်ပုံစံ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a startup debrief as a founder, UX researcher, and mentor review their first product pivot.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ တည်ထောင်သူ၊ UX သုတေသီနဲ့ လမ်းညွှန်ပညာရှင်တို့ ပထမဆုံးထုတ်ကုန်ပြောင်းလဲမှုကို သုံးသပ်နေကြပုံကို နားထောင်ကြပါမယ်။"
+    }
+  ]
+}

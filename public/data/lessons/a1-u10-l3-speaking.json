@@ -1,0 +1,158 @@
+{
+  "lessonId": "a1-u10-l3",
+  "unitId": "a1-u10",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Jobs & Workplaces: Speaking & Shadowing",
+  "titleMm": "အလုပ်အကိုင်နှင့် လုပ်ငန်းခွင် — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u10-l4",
+  "slides": [
+    {
+      "id": "a1-u10-l3-s1",
+      "type": "intro",
+      "titleEn": "Introduce Your Job",
+      "titleMm": "ကိုယ့်အလုပ်အကိုင်ကို မိတ်ဆက်မယ်",
+      "scenarioEn": "Practice clear syllable stress on tricky job titles like 'engineer', then answer real-world questions in two short roleplays.",
+      "scenarioMm": "'engineer' လို အလုပ်အကိုင်နာမည်တွေကို အသံဖိအားမှန်အောင် လေ့ကျင့်ပြီး လက်တွေ့အမေးအဖြေ Roleplay နှစ်ခု ပြောကြည့်ကြရအောင်။",
+      "goalEn": "Ask and answer 'What do you do?' and 'Where do you work?' naturally.",
+      "goalMm": "'What do you do?' နဲ့ 'Where do you work?' ကို သဘာဝကျကျ မေးတတ်၊ ဖြေတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "engineer", "mm": "အင်ဂျင်နီယာ", "phonetic": "အင်-ဂျင်-နီးယား" },
+        { "word": "designer", "mm": "ဒီဇိုင်နာ", "phonetic": "ဒီ-ဇိုင်း-နာ" },
+        { "word": "downtown", "mm": "မြို့လယ်", "phonetic": "ဒေါင်းန်တောင်းန်" }
+      ]
+    },
+    {
+      "id": "a1-u10-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံဖိအား လေ့ကျင့်ခြင်း",
+      "targetPhrase": "I am an engineer.",
+      "syllables": [
+        { "text": "I", "stressed": false },
+        { "text": "am", "stressed": false },
+        { "text": "an", "stressed": false },
+        { "text": "en", "stressed": false },
+        { "text": "gi", "stressed": false },
+        { "text": "NEER", "stressed": true }
+      ],
+      "mmPhonetic": "အိုင် အမ် အန် အင်-ဂျင်-နီး(ယား)",
+      "meaningMm": "ကျွန်တော်က အင်ဂျင်နီယာတစ်ယောက်ပါ။",
+      "usageTipMm": "'engineer' မှာ နောက်ဆုံးအသံ 'NEER' ကို အဓိကဖိထွက်ရပါတယ်။ 'an' နဲ့ 'en' ကို ဆက်ပြီး ချောချောလေးပြောပါ။"
+    },
+    {
+      "id": "a1-u10-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Asking About Work",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁)",
+      "promptEn": "Listen to the polite question, then repeat with a friendly tone.",
+      "promptMm": "ယဉ်ကျေးတဲ့ မေးခွန်းလေးကို နားထောင်ပြီး ဖော်ရွေတဲ့လေသံနဲ့ လိုက်ပြောကြည့်ပါ။",
+      "targetText": "What do you do for work?",
+      "mmPhonetic": "ဝှပ် ဒူ ယူ ဒူ ဖော် ဝါ့ခ်?",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u10-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Saying Your Workplace",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂)",
+      "promptEn": "Connect 'in an office' smoothly. Repeat aloud!",
+      "promptMm": "'in an office' ကို တစ်ဆက်တည်း ချောချောမွေ့မွေ့ လိုက်ပြောကြည့်ပါ။",
+      "targetText": "I work in an office downtown.",
+      "mmPhonetic": "အိုင် ဝါ့ခ် အင် အန် အော့ဖစ်(စ်) ဒေါင်းန်တောင်းန်",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u10-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Your Job",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၁)",
+      "partnerName": "Sarah",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Nice to meet you! What do you do?",
+      "partnerLineMm": "တွေ့ရတာ ဝမ်းသာပါတယ်! ဘာအလုပ်လုပ်သလဲ?",
+      "userPromptEn": "I am a designer. I work in an office.",
+      "userPromptMm": "ကျွန်တော်က ဒီဇိုင်နာပါ။ ရုံးတစ်ရုံးမှာ အလုပ်လုပ်ပါတယ်။",
+      "expectedKeywords": ["designer", "office"]
+    },
+    {
+      "id": "a1-u10-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Family Member's Job",
+      "titleMm": "အမေးအဖြေ လေ့ကျင့်ခန်း (၂)",
+      "partnerName": "James",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Where does your sister work?",
+      "partnerLineMm": "မင်းညီမက ဘယ်မှာအလုပ်လုပ်လဲ?",
+      "userPromptEn": "She is a nurse. She works at a clinic.",
+      "userPromptMm": "သူမက သူနာပြုပါ။ ဆေးခန်းတစ်ခုမှာ အလုပ်လုပ်ပါတယ်။",
+      "expectedKeywords": ["nurse", "clinic"]
+    },
+    {
+      "id": "a1-u10-l3-s7",
+      "type": "mcq",
+      "titleEn": "Tricky Question Check",
+      "titleMm": "သတိထားရမယ့် မေးခွန်း",
+      "promptEn": "Someone asks you: 'What do you do?' What are they asking about?",
+      "promptMm": "တစ်ယောက်ယောက်က 'What do you do?' လို့မေးရင် ဘာကိုမေးနေတာလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Your job or studies (e.g., I am a teacher.)", "textMm": "သင့်ရဲ့ အလုပ်အကိုင် (သို့) ကျောင်းတက်နေတာကို မေးတာပါ" },
+        { "id": "b", "textEn": "What you ate for lunch", "textMm": "နေ့လယ်စာ ဘာစားခဲ့လဲ မေးတာပါ" },
+        { "id": "c", "textEn": "Where your house is", "textMm": "သင့်အိမ် ဘယ်နားမှာလဲ မေးတာပါ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exactly! 'What do you do?' is the standard English way to ask about someone's job.",
+      "feedbackMm": "မှန်ပါတယ်! 'What do you do?' ဆိုတာ 'ဘာအလုပ်လုပ်လဲ?' လို့ မေးတဲ့ အသုံးအများဆုံး အင်္ဂလိပ်မေးခွန်းပါ။",
+      "srsSeed": {
+        "term": "What do you do?",
+        "meaningMm": "ဘာအလုပ်လုပ်သလဲ?",
+        "exampleEn": "What do you do? — I am a designer."
+      }
+    },
+    {
+      "id": "a1-u10-l3-s8",
+      "type": "word_order",
+      "titleEn": "Ask About a Workplace",
+      "titleMm": "အလုပ်နေရာ မေးခွန်းစီပါ",
+      "promptEn": "Arrange the words to ask where someone works.",
+      "promptMm": "ဘယ်မှာအလုပ်လုပ်လဲလို့ မေးတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မင်း ဘယ်မှာအလုပ်လုပ်လဲ?",
+      "scrambledWords": ["work?", "do", "Where", "you"],
+      "correctOrder": ["Where", "do", "you", "work?"],
+      "feedbackEn": "Clean and natural! 'Where do you work?'",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! 'Where do you work?' လို့ မေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u10-l3-s9",
+      "type": "fill_blank",
+      "titleEn": "Complete the Sentence",
+      "titleMm": "ဝါကျဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Choose the right verb for 'My uncle' (he).",
+      "promptMm": "'My uncle' (ဦးလေး - he) နဲ့ ကိုက်ညီတဲ့ ကြိယာကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["My uncle ", " at a big hospital."],
+      "correctAnswers": ["works"],
+      "wordBank": ["works", "work", "working"],
+      "hintMm": "'My uncle' က တစ်ဦးတည်း (he) ဖြစ်ပါတယ်။",
+      "feedbackEn": "Spot on! With 'he / she / my uncle', add '-s': 'works'.",
+      "feedbackMm": "မှန်ပါတယ်! တစ်ဦးတည်း (he/she) နဲ့တွဲတဲ့အခါ '-s' ပါတဲ့ 'works' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a1-u10-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "I am an en-gi-NEER.", "mm": "ကျွန်တော်က အင်ဂျင်နီယာပါ။" },
+        { "en": "What do you do for work?", "mm": "ဘာအလုပ်လုပ်သလဲ?" },
+        { "en": "Where do you work?", "mm": "ဘယ်မှာအလုပ်လုပ်သလဲ?" },
+        { "en": "I work in an office downtown.", "mm": "မြို့လယ်က ရုံးတစ်ရုံးမှာ အလုပ်လုပ်တယ်။" }
+      ],
+      "closingNoteEn": "Awesome speaking! Next, read a welcome email introducing new coworkers at a Yangon office.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ရန်ကုန်ရုံးတစ်ရုံးက လုပ်ဖော်ကိုင်ဖက်အသစ်တွေကို မိတ်ဆက်တဲ့ အီးမေးလ်လေး ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

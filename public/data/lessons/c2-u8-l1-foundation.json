@@ -1,0 +1,221 @@
+{
+  "lessonId": "c2-u8-l1",
+  "unitId": "c2-u8",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Economic Strategy, Institutions & Long-Run Growth: Foundation & Core Vocab",
+  "titleMm": "စီးပွားရေးမဟာဗျူဟာ၊ အဖွဲ့အစည်းများနှင့် ရေရှည်ဖွံ့ဖြိုးတိုးတက်မှု — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u8-l2",
+  "slides": [
+    {
+      "id": "c2-u8-l1-s1",
+      "type": "intro",
+      "titleEn": "Diagnosing Institutional Drivers of Long-Run Prosperity",
+      "titleMm": "ရေရှည်သာယာဝပြောမှု၏ အဖွဲ့အစည်းဆိုင်ရာ အခြေခံအကြောင်းရင်းများကို သုံးသပ်ခြင်း",
+      "scenarioEn": "Short-term stimulus can lift quarterly GDP, yet durable prosperity depends on credible institutions, predictable regulation, and productive capital allocation. At C2, you must dissect complex economic trade-offs without resorting to slogans.",
+      "scenarioMm": "ရေတိုလှုံ့ဆော်မှုများက သုံးလပတ် GDP ကို မြှင့်တင်နိုင်သော်လည်း ရေရှည်ဖွံ့ဖြိုးတိုးတက်မှုသည် ယုံကြည်စိတ်ချရသော အဖွဲ့အစည်းများ၊ ခန့်မှန်းနိုင်သော စည်းမျဉ်းစည်းကမ်းများနှင့် အရင်းအနှီးထိရောက်စွာ ခွဲဝေမှုအပေါ် မူတည်သည်။",
+      "goalEn": "Master 6 institutional-economics terms plus 'In light of', 'At the risk of + V-ing', and 'No amount of + N + can…' syntax.",
+      "goalMm": "အဖွဲ့အစည်းဆိုင်ရာ စီးပွားရေးဝေါဟာရ ၆ လုံးနှင့်အတူ 'In light of'၊ 'At the risk of + V-ing' နှင့် 'No amount of + N + can…' တည်ဆောက်ပုံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်မည်။",
+      "previewWords": [
+        "endogenous",
+        "externalities",
+        "credibility",
+        "bottleneck",
+        "incentive",
+        "allocation"
+      ]
+    },
+    {
+      "id": "c2-u8-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Economic Strategy Vocabulary",
+      "titleMm": "အဓိက စီးပွားရေးမဟာဗျူဟာ ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "endogenous",
+          "ipa": "/enˈdɒdʒənəs/",
+          "mm": "စနစ်အတွင်းပိုင်းမှ အလိုအလျောက် ဖြစ်ပေါ်လာသော / အတွင်းအင်အားအခြေပြုသော",
+          "exampleEn": "Durable expansion relies on endogenous drivers such as human capital, local innovation, and institutional trust.",
+          "exampleMm": "ရေရှည်တည်တံ့သော စီးပွားရေးချဲ့ထွင်မှုသည် လူ့စွမ်းအားအရင်းအမြစ်၊ ဒေသတွင်းဆန်းသစ်တီထွင်မှုနှင့် အဖွဲ့အစည်းယုံကြည်မှုကဲ့သို့ စနစ်အတွင်းပိုင်းအင်အားများအပေါ် မူတည်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "externalities",
+          "ipa": "/ˌekstəˈnælətiz/",
+          "mm": "ဈေးနှုန်းထဲတွင် မပါဝင်ဘဲ ပြင်ပလူ့အဖွဲ့အစည်းအပေါ် သက်ရောက်သည့် အကျိုး/အပြစ်များ",
+          "exampleEn": "Unpriced carbon emissions impose steep negative externalities on coastal agricultural regions.",
+          "exampleMm": "တန်ဖိုးမသတ်မှတ်ထားသော ကာဗွန်ထုတ်လွှတ်မှုများက ကမ်းရိုးတန်းစိုက်ပျိုးရေးဒေသများအပေါ် ကြီးမားသော ပြင်ပဆိုးကျိုးများ သက်ရောက်စေသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "credibility",
+          "ipa": "/ˌkredəˈbɪləti/",
+          "mm": "မူဝါဒနှင့် အဖွဲ့အစည်းအပေါ် ယုံကြည်စိတ်ချထိုက်မှု",
+          "exampleEn": "Frequent rule reversals quickly erode sovereign credibility among long-horizon infrastructure investors.",
+          "exampleMm": "စည်းမျဉ်းစည်းကမ်းများ မကြာခဏပြောင်းလဲခြင်းသည် ရေရှည်အခြေခံအဆောက်အဦ ရင်းနှီးမြှုပ်နှံသူများကြား ယုံကြည်စိတ်ချမှုကို လျင်မြန်စွာ တိုက်စားပစ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "bottleneck",
+          "ipa": "/ˈbɒtlnek/",
+          "mm": "တစ်ခုလုံး၏ တိုးတက်မှုကို နှေးကွေးစေသော အဟန့်အတား / ပိတ်ဆို့နေသောအဆင့်",
+          "exampleEn": "Chronic port congestion remains the single largest structural bottleneck constraining regional exports.",
+          "exampleMm": "နာတာရှည်ဆိပ်ကမ်းကျပ်တည်းမှုသည် ဒေသတွင်းပို့ကုန်ကို ကန့်သတ်ထားသော အကြီးမားဆုံး ဖွဲ့စည်းပုံဆိုင်ရာ အဟန့်အတားဖြစ်နေဆဲဖြစ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "incentive",
+          "ipa": "/ɪnˈsentɪv/",
+          "mm": "လူနှင့် လုပ်ငန်းများကို လှုံ့ဆော်တွန်းအားပေးသည့် မက်လုံး",
+          "exampleEn": "Subsidies that reward output volume rather than quality routinely create perverse market incentives.",
+          "exampleMm": "အရည်အသွေးထက် ထွက်ကုန်ပမာဏကိုသာ ဆုချသော ထောက်ပံ့ကြေးများသည် လွဲမှားသော ဈေးကွက်မက်လုံးများကို ဖြစ်ပေါ်စေတတ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "allocation",
+          "ipa": "/ˌæləˈkeɪʃn/",
+          "mm": "အရင်းအမြစ်နှင့် အရင်းအနှီးကို ခွဲဝေချထားခြင်း",
+          "exampleEn": "Efficient capital allocation directs savings toward productive enterprises instead of politically sheltered monopolies.",
+          "exampleMm": "ထိရောက်သော အရင်းအနှီးခွဲဝေမှုသည် စုဆောင်းငွေများကို လက်ဝါးကြီးအုပ်လုပ်ငန်းများအစား ထုတ်လုပ်နိုင်စွမ်းရှိသော လုပ်ငန်းများထံ စီးဆင်းစေသည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c2-u8-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C2 Strategic-Economics Syntax: Framing, Caveats & Hard Constraints",
+      "titleMm": "C2 စီးပွားရေးမဟာဗျူဟာသဒ္ဒါ — ရှုထောင့်ချိတ်ဆက်မှု၊ သတိပေးမှုနှင့် အကန့်အသတ်",
+      "ruleTitleEn": "Articulating Structural Trade-Offs with Executive Authority",
+      "ruleTitleMm": "ဖွဲ့စည်းပုံဆိုင်ရာ အပေးအယူများကို ဩဇာရှိစွာ တင်ပြခြင်း",
+      "explanationEn": "Senior economists and strategists structure complex diagnoses with three crisp frames: (1) 'In light of + [structural evidence], …' links a recommendation directly to observed reality; (2) 'At the risk of + V-ing, …' flags an uncomfortable truth politely; (3) 'No amount of + [N] + can + V' draws a sharp boundary around what policy cannot substitute for.",
+      "explanationMm": "အဆင့်မြင့် စီးပွားရေးပညာရှင်များသည် ရှုပ်ထွေးသော ပြဿနာများကို ပုံစံ ၃ မျိုးဖြင့် တင်ပြသည် — (၁) 'In light of + [evidence], …' ဖြင့် လက်တွေ့အချက်အလက်အပေါ် အခြေခံ၍ အကြံပြုခြင်း၊ (၂) 'At the risk of + V-ing, …' ဖြင့် စိတ်မသက်သာစရာ အမှန်တရားကို ယဉ်ကျေးစွာ သတိပေးခြင်း၊ (၃) 'No amount of + [N] + can + V' ဖြင့် မည်သည့်ရေတိုဖြေရှင်းနည်းကမျှ အစားမထိုးနိုင်သော အခြေခံလိုအပ်ချက်ကို ပြတ်သားစွာ ဖော်ပြခြင်းတို့ဖြစ်သည်။",
+      "formula": "1) In light of + [evidence/trends], [strategic conclusion]\n2) At the risk of + V-ing, [candid warning]\n3) No amount of + [uncountable N] + can + [V1]",
+      "examples": [
+        {
+          "en": "In light of rising demographic pressure, policy must shift toward endogenous productivity gains.",
+          "mm": "တိုးပွားလာသော လူဦးရေဖိအားအရ မူဝါဒသည် စနစ်အတွင်းပိုင်း ထုတ်လုပ်နိုင်စွမ်းတိုးတက်မှုဘက်သို့ ကူးပြောင်းရမည်။"
+        },
+        {
+          "en": "At the risk of oversimplifying, capital flows follow regulatory credibility more reliably than tax holidays.",
+          "mm": "အကျဉ်းချုပ်လွန်းသလိုဖြစ်နိုင်သော်လည်း အရင်းအနှီးစီးဆင်းမှုသည် အခွန်ကင်းလွတ်ခွင့်ထက် ယုံကြည်စိတ်ချရသော စည်းမျဉ်းစည်းကမ်းနောက်သို့ ပိုမိုလိုက်ပါသည်။"
+        },
+        {
+          "en": "No amount of short-term stimulus can substitute for transparent capital allocation and reliable infrastructure.",
+          "mm": "မည်သည့်ရေတိုလှုံ့ဆော်မှုပမာဏကမျှ ပွင့်လင်းမြင်သာသော အရင်းအနှီးခွဲဝေမှုနှင့် ယုံကြည်စိတ်ချရသော အခြေခံအဆောက်အဦကို အစားမထိုးနိုင်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u8-l1-s4",
+      "type": "mcq",
+      "titleEn": "Strategic Diagnosis Check",
+      "titleMm": "မဟာဗျူဟာသုံးသပ်ချက် စစ်ဆေးခြင်း",
+      "promptEn": "Which sentence uses 'No amount of' accurately to highlight a hard institutional constraint?",
+      "promptMm": "အဖွဲ့အစည်းဆိုင်ရာ အခြေခံလိုအပ်ချက်ကို 'No amount of' ဖြင့် အမှန်ကန်ဆုံး ဖော်ပြထားသည့် ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "No amount of short-term subsidy can compensate for eroded regulatory credibility.",
+          "textMm": "မည်သည့်ရေတိုထောက်ပံ့ကြေးပမာဏကမျှ ပျက်ယွင်းနေသော စည်းမျဉ်းဆိုင်ရာ ယုံကြည်စိတ်ချမှုကို ပြန်လည်ဖြည့်ဆည်းမပေးနိုင်ပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "No amount of subsidies are always helpful for bottlenecks quickly.",
+          "textMm": "ထောက်ပံ့ကြေးပမာဏများသည် အဟန့်အတားများကို အမြဲကူညီပေးသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Many amounts of stimulus can replace institutions instantly.",
+          "textMm": "လှုံ့ဆော်မှုအများအပြားက အဖွဲ့အစည်းများကို ချက်ချင်းအစားထိုးနိုင်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "No amount of credible policies can work anywhere.",
+          "textMm": "ယုံကြည်စိတ်ချရသော မူဝါဒမည်မျှပင်ဖြစ်စေ ဘယ်နေရာမှာမှ အလုပ်မဖြစ်ပါ။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—'No amount of + uncountable N + can...' cleanly exposes the limit of short-term fixes.",
+      "feedbackMm": "မှန်ကန်ပါသည် — 'No amount of + N + can...' သည် ရေတိုဖြေရှင်းနည်းများ၏ အကန့်အသတ်ကို ပြတ်သားစွာ ဖော်ပြသည်။",
+      "srsSeed": {
+        "en": "No amount of X can compensate for Y",
+        "mm": "မည်သည့် X ပမာဏကမျှ Y ကို အစားမထိုး/မကုစားနိုင်ပါ",
+        "exampleEn": "No amount of short-term subsidy can compensate for eroded regulatory credibility."
+      }
+    },
+    {
+      "id": "c2-u8-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Economic Strategy Lexical Control",
+      "titleMm": "စီးပွားရေးမဟာဗျူဟာ ဝေါဟာရ ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact C2 economics terms that complete this brief.",
+      "promptMm": "စီးပွားရေးရှင်းလင်းချက် ပြည့်စုံစေရန် C2 ဝေါဟာရအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Removing the port ",
+        " and correcting perverse ",
+        " will improve capital ",
+        "."
+      ],
+      "correctAnswers": [
+        "bottleneck",
+        "incentives",
+        "allocation"
+      ],
+      "hintMm": "အရိပ်အမြွက် — အဟန့်အတား / မက်လုံးများ (plural) / ခွဲဝေချထားခြင်း",
+      "feedbackEn": "Exact—'bottleneck', 'incentives', and 'allocation' pinpoint the three structural levers.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤဝေါဟာရ ၃ ခုက အဓိကဖွဲ့စည်းပုံဆိုင်ရာ ပြုပြင်ပြောင်းလဲရေး လမ်းကြောင်း ၃ ခုကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u8-l1-s6",
+      "type": "word_order",
+      "titleEn": "Candid Caveat Syntax ('At the risk of + V-ing')",
+      "titleMm": "'At the risk of + V-ing' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to deliver a candid yet measured economic warning.",
+      "promptMm": "ပွင့်လင်းသော်လည်း တည်ငြိမ်သော စီးပွားရေးသတိပေးချက်ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ရိုးရှင်းအောင်ပြောသလို ဖြစ်နိုင်သော်လည်း ရေရှည်အရင်းအနှီးသည် အခွန်လျှော့ပေါ့မှုထက် အဖွဲ့အစည်းယုံကြည်မှုနောက်သို့ လိုက်ပါသည်။",
+      "scrambledWords": [
+        "institutional credibility.",
+        "At the risk of oversimplifying,",
+        "follows",
+        "long-term capital"
+      ],
+      "correctOrder": [
+        "At the risk of oversimplifying,",
+        "long-term capital",
+        "follows",
+        "institutional credibility."
+      ],
+      "feedbackEn": "Crisp executive phrasing—direct without sounding dogmatic.",
+      "feedbackMm": "တစ်ဖက်သတ်မဆန်ဘဲ တိကျပြတ်သားသော အမှုဆောင်အရေးအသားဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u8-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "endogenous / externalities / credibility",
+          "mm": "အတွင်းအင်အားအခြေပြု / ပြင်ပအကျိုးအပြစ် / ယုံကြည်စိတ်ချမှု"
+        },
+        {
+          "en": "bottleneck / incentive / allocation",
+          "mm": "အဟန့်အတား / မက်လုံး / ခွဲဝေချထားခြင်း"
+        },
+        {
+          "en": "In light of… / At the risk of + V-ing…",
+          "mm": "...အရ / ...သလိုဖြစ်နိုင်သော်လည်း"
+        },
+        {
+          "en": "No amount of X can compensate for Y",
+          "mm": "မည်သည့် X ပမာဏကမျှ Y ကို အစားမထိုးနိုင်"
+        }
+      ],
+      "closingNoteEn": "Next, you will listen to a three-speaker economic strategy roundtable debating industrial policy and institutional credibility at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် စက်မှုမူဝါဒနှင့် အဖွဲ့အစည်းယုံကြည်မှုကို ဆွေးနွေးသည့် စီးပွားရေးပညာရှင် ၃ ဦး ဆွေးနွေးပွဲအား 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

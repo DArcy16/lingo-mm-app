@@ -1,0 +1,229 @@
+{
+  "lessonId": "a1-u4-l2",
+  "unitId": "a1-u4",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Food & Tea Shop English: Listening Practice",
+  "titleMm": "အစားအစာနှင့် လက်ဖက်ရည်ဆိုင် အင်္ဂလိပ်စာ — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u4-l3",
+  "slides": [
+    {
+      "id": "a1-u4-l2-s1",
+      "type": "intro",
+      "titleEn": "Ordering at Golden Teacup",
+      "titleMm": "Golden Teacup ဆိုင်မှာ မနက်စာမှာယူခြင်း",
+      "scenarioEn": "Su Su and her friend Ben order breakfast and drinks from a friendly waiter at a local tea shop.",
+      "scenarioMm": "စုစုနဲ့ သူ့သူငယ်ချင်း ဘန်တို့ လက်ဖက်ရည်ဆိုင်မှာ မနက်စာနဲ့ အအေးမှာနေတဲ့ စကားဝိုင်းလေးကို နားထောင်ပါမယ်။",
+      "goalEn": "Catch food items, drink customizations, and polite requests in a 3-speaker dialogue.",
+      "goalMm": "လူသုံးယောက် စကားဝိုင်းထဲက အစားအသောက်အမည်တွေ၊ အချိုလျှော့မှာတာတွေနဲ့ ယဉ်ကျေးတဲ့တောင်းဆိုမှုတွေကို ဖမ်းနားထောင်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u4-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: What Do They Order?",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ဘာတွေမှာကြလဲ",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen without the text first. What does Su Su want in her milk tea, and what meal does Ben order?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ စုစုက လက်ဖက်ရည်ကို ဘယ်လိုမှာလဲ၊ ဘန်က ဘာအစားအစာမှာလဲ မှတ်ထားပါ။",
+      "transcript": [
+        {
+          "speaker": "Waiter",
+          "gender": "male",
+          "en": "Good morning! Welcome to Golden Teacup. Are you ready to order?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ! ရွှေလက်ဖက်ရည်ခွက်ဆိုင်က ကြိုဆိုပါတယ်။ မှာဖို့ အဆင်သင့်ဖြစ်ပြီလားခင်ဗျာ။"
+        },
+        {
+          "speaker": "Su Su",
+          "gender": "female",
+          "en": "Yes, please! I would like a cup of hot milk tea with less sugar, and one bowl of noodle soup.",
+          "mm": "ဟုတ်ကဲ့ မှာပါမယ်! လက်ဖက်ရည်ပူပူ အချိုလျှော့တစ်ခွက်နဲ့ ခေါက်ဆွဲပြုတ်တစ်ပွဲ ပေးပါ။"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "male",
+          "en": "And can I have chicken fried rice and an iced coffee, please? Is the fried rice spicy?",
+          "mm": "ကျွန်တော့်အတွက် ကြက်သားထမင်းကြော်တစ်ပွဲနဲ့ ကော်ဖီအေးတစ်ခွက် ရနိုင်မလားခင်ဗျာ။ ထမင်းကြော်က စပ်လား။"
+        },
+        {
+          "speaker": "Waiter",
+          "gender": "male",
+          "en": "No, it is not spicy, but we can bring chili sauce on the side. Anything else?",
+          "mm": "မစပ်ပါဘူးခင်ဗျာ၊ ဒါပေမဲ့ ငရုတ်ဆီကို သီးသန့်ယူလာပေးလို့ ရပါတယ်။ တခြားဘာထပ်မှာဦးမလဲခင်ဗျာ။"
+        },
+        {
+          "speaker": "Su Su",
+          "gender": "female",
+          "en": "Could we also have two glasses of cold water, please?",
+          "mm": "ရေအေးနှစ်ခွက်ပါ ထပ်ပေးလို့ရမလားရှင့်။"
+        },
+        {
+          "speaker": "Waiter",
+          "gender": "male",
+          "en": "Of course! Your food and drinks will be ready in five minutes.",
+          "mm": "ရပါတယ်ခင်ဗျာ! အစားအသောက်တွေ ငါးမိနစ်အတွင်း ရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Tap Any Line",
+      "titleMm": "စာသားနှင့်တွဲဖက် နားထောင်ခြင်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Follow each color-coded speaker and tap any line to replay their exact order.",
+      "contextHintMm": "အရောင်ခွဲပြထားတဲ့ စကားပြောသူတစ်ဦးချင်းစီကို ကြည့်ပြီး လိုချင်တဲ့စာကြောင်းကို နှိပ်နားထောင်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Waiter",
+          "gender": "male",
+          "en": "Good morning! Welcome to Golden Teacup. Are you ready to order?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ! ရွှေလက်ဖက်ရည်ခွက်ဆိုင်က ကြိုဆိုပါတယ်။ မှာဖို့ အဆင်သင့်ဖြစ်ပြီလားခင်ဗျာ။"
+        },
+        {
+          "speaker": "Su Su",
+          "gender": "female",
+          "en": "Yes, please! I would like a cup of hot milk tea with less sugar, and one bowl of noodle soup.",
+          "mm": "ဟုတ်ကဲ့ မှာပါမယ်! လက်ဖက်ရည်ပူပူ အချိုလျှော့တစ်ခွက်နဲ့ ခေါက်ဆွဲပြုတ်တစ်ပွဲ ပေးပါ။"
+        },
+        {
+          "speaker": "Ben",
+          "gender": "male",
+          "en": "And can I have chicken fried rice and an iced coffee, please? Is the fried rice spicy?",
+          "mm": "ကျွန်တော့်အတွက် ကြက်သားထမင်းကြော်တစ်ပွဲနဲ့ ကော်ဖီအေးတစ်ခွက် ရနိုင်မလားခင်ဗျာ။ ထမင်းကြော်က စပ်လား။"
+        },
+        {
+          "speaker": "Waiter",
+          "gender": "male",
+          "en": "No, it is not spicy, but we can bring chili sauce on the side. Anything else?",
+          "mm": "မစပ်ပါဘူးခင်ဗျာ၊ ဒါပေမဲ့ ငရုတ်ဆီကို သီးသန့်ယူလာပေးလို့ ရပါတယ်။ တခြားဘာထပ်မှာဦးမလဲခင်ဗျာ။"
+        },
+        {
+          "speaker": "Su Su",
+          "gender": "female",
+          "en": "Could we also have two glasses of cold water, please?",
+          "mm": "ရေအေးနှစ်ခွက်ပါ ထပ်ပေးလို့ရမလားရှင့်။"
+        },
+        {
+          "speaker": "Waiter",
+          "gender": "male",
+          "en": "Of course! Your food and drinks will be ready in five minutes.",
+          "mm": "ရပါတယ်ခင်ဗျာ! အစားအသောက်တွေ ငါးမိနစ်အတွင်း ရပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: 'Sugar' Starts With 'Sh'!",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်အကြံပြုချက် — 'Sugar' နှင့် 'Cup of'",
+      "focusSound": "'sh' in sugar (/ˈʃʊɡ.ər/) & smooth linking in 'cup of'",
+      "tipEn": "Even though 'sugar' starts with the letter S, it is pronounced with a soft 'sh' sound (SHOO-gar), not 'soo-gar'. Also link 'cup of' smoothly like 'cup-uv'.",
+      "tipMm": "'sugar' ကို S နဲ့ ရေးထားပေမဲ့ 'ဆူဂါ' လို့ မထွက်ဘဲ 'ရှူးဂါး' (sh အသံ) နဲ့ ထွက်ရပါတယ်။ ပြီးတော့ 'a cup of tea' ကို တစ်လုံးချင်းဖြတ်မပြောဘဲ 'အ ခပ်-ပေါ့ဖ် တီး' လို့ ချိတ်ပြောရင် အရမ်းသဘာဝကျပါတယ်။",
+      "examples": [
+        {
+          "text": "less sugar",
+          "mmPhonetic": "လက်စ် ရှူး-ဂါး",
+          "noteMm": "'ဆူဂါ' မဟုတ်ဘဲ 'ရှူးဂါး' လို့ ထွက်ပါ"
+        },
+        {
+          "text": "a cup of tea",
+          "mmPhonetic": "အ ခပ်-ပေါ့ဖ် တီး",
+          "noteMm": "cup နဲ့ of ကို တစ်ဆက်တည်း ချိတ်ပြောပါ"
+        },
+        {
+          "text": "spicy",
+          "mmPhonetic": "စပိုင်း-စီ",
+          "noteMm": "sp ကို 'စ-ပိုင်း' လို့ နှစ်သံမခွဲဘဲ တွဲထွက်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u4-l2-s5",
+      "type": "mcq",
+      "promptEn": "Listen to Su Su's order. How does she want her milk tea?",
+      "promptMm": "စုစုမှာတာကို နားထောင်ပြီး သူမလက်ဖက်ရည်ကို ဘယ်လိုမှာလဲ ရွေးပါ။",
+      "audioText": "Yes, please! I would like a cup of hot milk tea with less sugar, and one bowl of noodle soup.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Iced with extra sugar",
+          "textMm": "အအေး အချိုများများ"
+        },
+        {
+          "id": "b",
+          "textEn": "Hot with less sugar",
+          "textMm": "အပူ အချိုလျှော့"
+        },
+        {
+          "id": "c",
+          "textEn": "Hot with no milk",
+          "textMm": "အပူ နို့မပါ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Su Su asks for 'hot milk tea with less sugar'.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ စုစုက လက်ဖက်ရည်ပူပူ အချိုလျှော့ (hot milk tea with less sugar) မှာပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l2-s6",
+      "type": "true_false",
+      "promptEn": "Listen to the waiter's reply about the fried rice. True or False?",
+      "promptMm": "စားပွဲထိုးရဲ့အဖြေကို နားထောင်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "audioText": "No, it is not spicy, but we can bring chili sauce on the side.",
+      "statementEn": "The chicken fried rice is very spicy.",
+      "statementMm": "ကြက်သားထမင်းကြော်က အရမ်းစပ်တယ်။",
+      "excerptEn": "No, it is not spicy, but we can bring chili sauce on the side.",
+      "correctAnswer": false,
+      "feedbackEn": "False! The waiter says it is not spicy, and chili sauce comes on the side.",
+      "feedbackMm": "မှားပါတယ်။ ထမင်းကြော်က မစပ်ဘဲ ငရုတ်ဆီကို သီးသန့်ယူလာပေးမယ်လို့ ပြောထားပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l2-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Listen to the waiter and fill in how long the food will take.",
+      "promptMm": "စားပွဲထိုးပြောတာကို နားထောင်ပြီး အစားအသောက် ဘယ်နှမိနစ်ကြာမလဲ ဖြည့်ပါ။",
+      "audioText": "Of course! Your food and drinks will be ready in five minutes.",
+      "sentenceParts": [
+        "Your food and drinks will be ready in ",
+        " minutes."
+      ],
+      "correctAnswers": [
+        "five"
+      ],
+      "wordBank": [
+        "five",
+        "fifteen",
+        "thirty"
+      ],
+      "hintMm": "ငါးမိနစ် ဆိုတဲ့ နံပါတ်ကို ရွေးပါ။",
+      "feedbackEn": "Great listening! Everything will be ready in five minutes.",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ ငါးမိနစ် (five minutes) အတွင်း ရမယ်လို့ ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l2-s8",
+      "type": "recap",
+      "titleEn": "Tea Shop Listening Complete!",
+      "titleMm": "နားထောင်မှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Are you ready to order?",
+          "mm": "မှာဖို့ အဆင်သင့်ဖြစ်ပြီလား။"
+        },
+        {
+          "en": "Hot milk tea with less sugar, please.",
+          "mm": "လက်ဖက်ရည်ပူပူ အချိုလျှော့ ပေးပါ။"
+        },
+        {
+          "en": "Is the fried rice spicy?",
+          "mm": "ထမင်းကြော်က စပ်လား။"
+        }
+      ],
+      "closingNoteEn": "Next: practice ordering your favorite tea shop meal aloud in Speaking & Shadowing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ကိုယ်တိုင်အသံထွက်ပြီး ကော်ဖီဆိုင်/လက်ဖက်ရည်ဆိုင်မှာ မှာယူလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

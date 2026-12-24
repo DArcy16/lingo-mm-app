@@ -1,0 +1,224 @@
+{
+  "lessonId": "c2-u7-l2",
+  "unitId": "c2-u7",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Scientific Synthesis, Peer Review & Frontier Research: Listening Practice",
+  "titleMm": "သိပ္ပံနည်းကျ ပေါင်းစပ်သုံးသပ်မှု၊ သုတေသနစိစစ်ချက်နှင့် ရှေ့ပြေးသုတေသန — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u7-l3",
+  "slides": [
+    {
+      "id": "c2-u7-l2-s1",
+      "type": "intro",
+      "titleEn": "Inside a Journal Editorial Board Review",
+      "titleMm": "သုတေသနဂျာနယ် အယ်ဒီတာအဖွဲ့ စိစစ်ဆွေးနွေးမှု နားထောင်ခြင်း",
+      "scenarioEn": "Listen to editor-in-chief Dr. Wai Yan, biostatistician Dr. Aye Myat, and data-policy lead U Than Win decide whether to accept or revise a 14-country meta-analysis.",
+      "scenarioMm": "အယ်ဒီတာချုပ် ဒေါက်တာဝေယံ၊ ဇီဝစာရင်းအင်းပညာရှင် ဒေါက်တာအေးမြတ်နှင့် အချက်အလက်မူဝါဒတာဝန်ခံ ဦးသန်းဝင်းတို့က နိုင်ငံ ၁၄ နိုင်ငံ meta-analysis စာတမ်းကို စိစစ်ဆုံးဖြတ်နေမှုအား နားထောင်ပါ။",
+      "goalEn": "Follow methodological anomalies, confounding variables, and revision criteria at 1.1x native speed.",
+      "goalMm": "1.1x မြန်နှုန်းတွင် နည်းစနစ်ထူးခြားချက်၊ ရောထွေးအချက်များနှင့် စာတမ်းပြင်ဆင်မှုစံနှုန်းတို့ကို တိကျစွာ ဖမ်းယူနိုင်မည်။"
+    },
+    {
+      "id": "c2-u7-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Weighing Signal Against Variance",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အချက်အလက်နှင့် ကန့်သတ်ချက် ချိန်ဆခြင်း",
+      "speechRate": 1.1,
+      "contextHintEn": "Notice why the board praised open scripts while still requesting granular monthly temperature logs.",
+      "contextHintMm": "ကုဒ်များပွင့်လင်းစွာမျှဝေမှုကို ချီးကျူးသော်လည်း အသေးစိတ်လစဉ်အပူချိန်မှတ်တမ်း ထပ်မံတောင်းခံရသည့် အကြောင်းရင်းကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Wai Yan",
+          "gender": "male",
+          "en": "Let's finalize our editorial verdict on the heatwave-productivity meta-analysis. Overall, the dataset spans fourteen countries, yet Reviewer Two flagged a sharp anomaly in the coastal agricultural cohort.",
+          "mm": "အပူလှိုင်းနှင့် ထုတ်လုပ်နိုင်စွမ်းဆိုင်ရာ meta-analysis စာတမ်းအပေါ် ကျွန်တော်တို့ အယ်ဒီတာအဖွဲ့၏ ဆုံးဖြတ်ချက်ကို အတည်ပြုကြရအောင်။ အချက်အလက်တွေက နိုင်ငံ ၁၄ နိုင်ငံကို လွှမ်းခြုံထားပေမဲ့ သုံးသပ်သူအမှတ် ၂ က ကမ်းရိုးတန်းစိုက်ပျိုးရေး လေ့လာခံအုပ်စုမှာ ထူးခြားချက်တစ်ခု ထောက်ပြထားပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Aye Myat",
+          "gender": "female",
+          "en": "I verified their sensitivity checks. Consistent with earlier field studies, evening cooling shifts offset much of the midday output drop. However, irrigation access acted as a major confounding variable across two deltas.",
+          "mm": "သူတို့ရဲ့ အာရုံခံစမ်းသပ်ချက်တွေကို ကျွန်မ ပြန်စစ်ကြည့်ပြီးပါပြီ။ ယခင်ကွင်းဆင်းလေ့လာမှုတွေနဲ့အညီ ညနေပိုင်းအေးချိန် အလုပ်ဆင်းခြင်းက နေ့လယ်ပိုင်းထွက်ကုန်ကျဆင်းမှု အများအပြားကို ပြန်ကာမိစေပါတယ်။ ဒါပေမဲ့ ရေသွင်းနိုင်မှုအခြေအနေက မြစ်ဝကျွန်းပေါ်နှစ်ခုမှာ အဓိကရောထွေးအချက်အဖြစ် ပါဝင်နေပါတယ်။"
+        },
+        {
+          "speaker": "U Than Win",
+          "gender": "male",
+          "en": "Notwithstanding the limitations of aggregating uneven weather stations, the authors released their full raw scripts—a welcome step for reproducibility.",
+          "mm": "မညီညာသော မိုးလေဝသစခန်းများကို စုစည်းရခြင်း၏ ကန့်သတ်ချက်များ ရှိသည့်တိုင် စာရေးသူများက ကုဒ်မူရင်းအားလုံးကို ပွင့်လင်းစွာမျှဝေပေးခဲ့တာဟာ ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှုအတွက် ကြိုဆိုရမယ့် ခြေလှမ်းတစ်ခုပါပဲ။"
+        },
+        {
+          "speaker": "Dr. Aye Myat",
+          "gender": "female",
+          "en": "Agreed. Still, I would request more granular monthly temperature logs before we move from 'major revision' to 'accept.'",
+          "mm": "သဘောတူပါတယ် — 'major revision' ကနေ 'accept' အဆင့်ကို မကူးပြောင်းခင် လစဉ်အပူချိန်မှတ်တမ်း အသေးစိတ်တွေ ထပ်မံတောင်းခံသင့်ပါသေးတယ်။"
+        },
+        {
+          "speaker": "Dr. Wai Yan",
+          "gender": "male",
+          "en": "Fair decision. It remains to be seen whether the coastal anomaly persists once granular logs and irrigation controls are integrated.",
+          "mm": "မျှတတဲ့ ဆုံးဖြတ်ချက်ပါပဲ။ အသေးစိတ်မှတ်တမ်းတွေနဲ့ ရေသွင်းထိန်းချုပ်မှုတွေ ထည့်သွင်းပြီးနောက် ကမ်းရိုးတန်းထူးခြားချက် ဆက်ရှိမရှိကို စောင့်ကြည့်ရဦးမှာပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u7-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Transcript & Scholarly Signposts",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စာသားနှင့် သုတေသနအချက်ပြများ",
+      "speechRate": 1.1,
+      "contextHintEn": "Track 'Consistent with', 'Notwithstanding the limitations of', and 'It remains to be seen whether'.",
+      "contextHintMm": "'Consistent with'၊ 'Notwithstanding the limitations of' နှင့် 'It remains to be seen whether' အသုံးအနှုန်းများကို လိုက်လံကြည့်ရှုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Wai Yan",
+          "gender": "male",
+          "en": "Let's finalize our editorial verdict on the heatwave-productivity meta-analysis. Overall, the dataset spans fourteen countries, yet Reviewer Two flagged a sharp anomaly in the coastal agricultural cohort.",
+          "mm": "အပူလှိုင်းနှင့် ထုတ်လုပ်နိုင်စွမ်းဆိုင်ရာ meta-analysis စာတမ်းအပေါ် ကျွန်တော်တို့ အယ်ဒီတာအဖွဲ့၏ ဆုံးဖြတ်ချက်ကို အတည်ပြုကြရအောင်။ အချက်အလက်တွေက နိုင်ငံ ၁၄ နိုင်ငံကို လွှမ်းခြုံထားပေမဲ့ သုံးသပ်သူအမှတ် ၂ က ကမ်းရိုးတန်းစိုက်ပျိုးရေး လေ့လာခံအုပ်စုမှာ ထူးခြားချက်တစ်ခု ထောက်ပြထားပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Aye Myat",
+          "gender": "female",
+          "en": "I verified their sensitivity checks. Consistent with earlier field studies, evening cooling shifts offset much of the midday output drop. However, irrigation access acted as a major confounding variable across two deltas.",
+          "mm": "သူတို့ရဲ့ အာရုံခံစမ်းသပ်ချက်တွေကို ကျွန်မ ပြန်စစ်ကြည့်ပြီးပါပြီ။ ယခင်ကွင်းဆင်းလေ့လာမှုတွေနဲ့အညီ ညနေပိုင်းအေးချိန် အလုပ်ဆင်းခြင်းက နေ့လယ်ပိုင်းထွက်ကုန်ကျဆင်းမှု အများအပြားကို ပြန်ကာမိစေပါတယ်။ ဒါပေမဲ့ ရေသွင်းနိုင်မှုအခြေအနေက မြစ်ဝကျွန်းပေါ်နှစ်ခုမှာ အဓိကရောထွေးအချက်အဖြစ် ပါဝင်နေပါတယ်။"
+        },
+        {
+          "speaker": "U Than Win",
+          "gender": "male",
+          "en": "Notwithstanding the limitations of aggregating uneven weather stations, the authors released their full raw scripts—a welcome step for reproducibility.",
+          "mm": "မညီညာသော မိုးလေဝသစခန်းများကို စုစည်းရခြင်း၏ ကန့်သတ်ချက်များ ရှိသည့်တိုင် စာရေးသူများက ကုဒ်မူရင်းအားလုံးကို ပွင့်လင်းစွာမျှဝေပေးခဲ့တာဟာ ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှုအတွက် ကြိုဆိုရမယ့် ခြေလှမ်းတစ်ခုပါပဲ။"
+        },
+        {
+          "speaker": "Dr. Aye Myat",
+          "gender": "female",
+          "en": "Agreed. Still, I would request more granular monthly temperature logs before we move from 'major revision' to 'accept.'",
+          "mm": "သဘောတူပါတယ် — 'major revision' ကနေ 'accept' အဆင့်ကို မကူးပြောင်းခင် လစဉ်အပူချိန်မှတ်တမ်း အသေးစိတ်တွေ ထပ်မံတောင်းခံသင့်ပါသေးတယ်။"
+        },
+        {
+          "speaker": "Dr. Wai Yan",
+          "gender": "male",
+          "en": "Fair decision. It remains to be seen whether the coastal anomaly persists once granular logs and irrigation controls are integrated.",
+          "mm": "မျှတတဲ့ ဆုံးဖြတ်ချက်ပါပဲ။ အသေးစိတ်မှတ်တမ်းတွေနဲ့ ရေသွင်းထိန်းချုပ်မှုတွေ ထည့်သွင်းပြီးနောက် ကမ်းရိုးတန်းထူးခြားချက် ဆက်ရှိမရှိကို စောင့်ကြည့်ရဦးမှာပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u7-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Pronunciation Tip: Long Research Nouns & Stress Shifts",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်လမ်းညွှန် — သိပ္ပံဝေါဟာရ အသံဖိထွက်မှု",
+      "focusSound": "Stress in 're-pro-du-ci-BIL-i-ty', 'a-NOM-a-ly', and 'GRAN-u-lar'",
+      "tipEn": "For long '-ity' nouns like 'reproducibility', place primary stress on '-BIL-' (/ˌriːprəˌdjuːsəˈbɪləti/). Stress the second syllable in 'a-NOM-a-ly' (/əˈnɒməli/), and the first syllable in 'GRAN-u-lar' (/ˈɡrænjələ/).",
+      "tipMm": "'reproducibility' တွင် '-BIL-' အသံကို အဓိကဖိထွက်ပါ။ 'anomaly' တွင် ဒုတိယအသံ ('NOM' — 'အ-နော့-မ-လီ') ကို ဖိထွက်ပြီး 'granular' တွင် ပထမအသံ ('GRAN' — 'ဂရန်-ညူ-လာ') ကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "reproducibility",
+          "ipa": "/ˌriːprəˌdjuːsəˈbɪləti/",
+          "mmGuide": "ရီ-ပရို-ဂျူ-ဆ-ဘီး-လ-တီ ('ဘီး' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "anomaly",
+          "ipa": "/əˈnɒməli/",
+          "mmGuide": "အ-နော့-မ-လီ ('နော့' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "granular",
+          "ipa": "/ˈɡrænjələ(r)/",
+          "mmGuide": "ဂရန်-ညူ-လာ ('ဂရန်' ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c2-u7-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Confounding Factor",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၁ — ရောထွေးအချက် ဖော်ထုတ်ခြင်း",
+      "promptEn": "Which variable did Dr. Aye Myat identify as a confounding factor across two deltas?",
+      "promptMm": "ဒေါက်တာအေးမြတ်က မြစ်ဝကျွန်းပေါ်နှစ်ခုတွင် မည်သည့်အချက်ကို ရောထွေးအချက် (confounding variable) အဖြစ် ထောက်ပြခဲ့သနည်း။",
+      "audioText": "However, irrigation access acted as a major confounding variable across two deltas.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Irrigation access",
+          "textMm": "ရေသွင်းနိုင်မှုအခြေအနေ"
+        },
+        {
+          "id": "b",
+          "textEn": "Journal subscription pricing",
+          "textMm": "ဂျာနယ်နှစ်စဉ်ကြေး"
+        },
+        {
+          "id": "c",
+          "textEn": "Open-source software licensing",
+          "textMm": "ဆော့ဖ်ဝဲလ်လိုင်စင်"
+        },
+        {
+          "id": "d",
+          "textEn": "Reviewer formatting guidelines",
+          "textMm": "သုံးသပ်သူပုံစံစည်းမျဉ်း"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact—irrigation access confounded the relationship between heat exposure and agricultural output.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ရေသွင်းနိုင်မှုက အပူဒဏ်နှင့် စိုက်ပျိုးရေးထွက်ကုန်ကြား ဆက်စပ်မှုကို ရောထွေးစေခဲ့သည်။"
+    },
+    {
+      "id": "c2-u7-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Immediate Acceptance?",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၂ — ချက်ချင်းလက်ခံအတည်ပြုခြင်း ရှိမရှိ",
+      "promptEn": "Decide whether the statement matches the editorial board's verdict.",
+      "promptMm": "အောက်ပါဝါကျသည် အယ်ဒီတာအဖွဲ့၏ ဆုံးဖြတ်ချက်နှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "audioText": "Still, I would request more granular monthly temperature logs before we move from major revision to accept.",
+      "statementEn": "The editorial board voted to accept the manuscript immediately without requesting additional temperature data.",
+      "statementMm": "အယ်ဒီတာအဖွဲ့က နောက်ထပ်အပူချိန်အချက်အလက် မတောင်းခံဘဲ စာတမ်းကို ချက်ချင်းလက်ခံရန် ဆုံးဖြတ်ခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. They kept the manuscript at 'major revision' pending more granular monthly temperature logs.",
+      "feedbackMm": "မှားပါသည်။ အသေးစိတ် လစဉ်အပူချိန်မှတ်တမ်းများ မရမီ 'major revision' အဆင့်တွင်သာ ဆက်ထားရန် ဆုံးဖြတ်ခဲ့သည်။"
+    },
+    {
+      "id": "c2-u7-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capturing Reproducibility Praise",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၃ — ပြန်လည်စမ်းသပ်နိုင်မှု ဖြည့်သွင်းခြင်း",
+      "promptEn": "Listen to U Than Win's remark and type the exact missing words.",
+      "promptMm": "ဦးသန်းဝင်း၏ မှတ်ချက်ကို နားထောင်ပြီး ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "audioText": "Notwithstanding the limitations of aggregating uneven weather stations, the authors released their full raw scripts—a welcome step for reproducibility.",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " the limitations of aggregating uneven weather stations, the authors released their full raw scripts—a welcome step for ",
+        "."
+      ],
+      "correctAnswers": [
+        "Notwithstanding",
+        "reproducibility"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...ရှိသည့်တိုင်အောင် (Notwithstanding) / ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှု",
+      "feedbackEn": "Exact—balanced academic concession paired with precise scientific terminology.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ကန့်သတ်ချက်ကို အသိအမှတ်ပြုရင်း အားသာချက်ကို တိကျစွာ ဖော်ပြထားသည်။"
+    },
+    {
+      "id": "c2-u7-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "sensitivity checks & confounding variable",
+          "mm": "အာရုံခံစမ်းသပ်ချက် နှင့် ရောထွေးအချက်"
+        },
+        {
+          "en": "open raw scripts → reproducibility",
+          "mm": "ကုဒ်မူရင်းမျှဝေမှု → ပြန်လည်စမ်းသပ်နိုင်မှု"
+        },
+        {
+          "en": "major revision pending granular logs",
+          "mm": "အသေးစိတ်မှတ်တမ်းရရှိရန် ပြင်ဆင်ချက်တောင်းခံမှု"
+        }
+      ],
+      "closingNoteEn": "Next, you will practice articulating peer-review evaluations and evidence syntheses aloud at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် သုတေသနစိစစ်ချက်နှင့် အထောက်အထားပေါင်းစပ်တင်ပြမှုများကို 1.1x မြန်နှုန်းဖြင့် ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

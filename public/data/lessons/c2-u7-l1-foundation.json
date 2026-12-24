@@ -1,0 +1,221 @@
+{
+  "lessonId": "c2-u7-l1",
+  "unitId": "c2-u7",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Scientific Synthesis, Peer Review & Frontier Research: Foundation & Core Vocab",
+  "titleMm": "သိပ္ပံနည်းကျ ပေါင်းစပ်သုံးသပ်မှု၊ သုတေသနစိစစ်ချက်နှင့် ရှေ့ပြေးသုတေသန — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u7-l2",
+  "slides": [
+    {
+      "id": "c2-u7-l1-s1",
+      "type": "intro",
+      "titleEn": "Synthesizing Complex Evidence for Scientific & Policy Audiences",
+      "titleMm": "ရှုပ်ထွေးသော သိပ္ပံအထောက်အထားများကို ပေါင်းစပ်တင်ပြခြင်း",
+      "scenarioEn": "Breakthrough science rarely speaks for itself. At C2 mastery, you must reconcile conflicting meta-analyses, evaluate study reproducibility, explain confounding variables plainly, and write peer-review assessments with exact scholarly poise.",
+      "scenarioMm": "အဆင့်မြင့်သိပ္ပံတွေ့ရှိချက်များသည် မိမိဘာသာ ရှင်းလင်းသွားလေ့မရှိပါ။ C2 အဆင့်တွင် ကွဲလွဲနေသော meta-analysis ရလဒ်များကို ချိန်ညှိနိုင်ရမည်ဖြစ်ပြီး ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှု (reproducibility) နှင့် ရောထွေးနေသောအချက်များ (confounding variables) ကို တိကျစွာ ရှင်းပြနိုင်ရမည်။",
+      "goalEn": "Master 6 research synthesis terms plus 'Consistent with', 'Notwithstanding the limitations of', and 'It remains to be seen whether' syntax.",
+      "goalMm": "သုတေသနပေါင်းစပ်ဝေါဟာရ ၆ လုံးနှင့်အတူ 'Consistent with'၊ 'Notwithstanding the limitations of' နှင့် 'It remains to be seen whether' တည်ဆောက်ပုံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်မည်။",
+      "previewWords": [
+        "meta-analysis",
+        "reproducibility",
+        "confounding",
+        "anomaly",
+        "granular",
+        "cohort"
+      ]
+    },
+    {
+      "id": "c2-u7-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Scientific Synthesis Vocabulary",
+      "titleMm": "အဓိက သိပ္ပံနည်းကျ ပေါင်းစပ်သုံးသပ်မှု ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "meta-analysis",
+          "ipa": "/ˌmetə əˈnæləsɪs/",
+          "mm": "သီးခြားသုတေသနအများအပြား၏ ရလဒ်များကို စာရင်းအင်းနည်းဖြင့် စုစည်းခွဲခြမ်းစိတ်ဖြာခြင်း",
+          "exampleEn": "A cross-regional meta-analysis of forty trials yielded a far narrower effect size than early headlines suggested.",
+          "exampleMm": "စမ်းသပ်မှုပေါင်း ၄၀ ကို စုစည်းခွဲခြမ်းစိတ်ဖြာလိုက်သည့်အခါ ကနဦးသတင်းခေါင်းစီးများထက် အကျိုးသက်ရောက်မှုပမာဏ ပိုမိုကျဉ်းမြောင်းကြောင်း တွေ့ရသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "reproducibility",
+          "ipa": "/ˌriːprəˌdjuːsəˈbɪləti/",
+          "mm": "အခြားသုတေသီများက တူညီသောနည်းလမ်းဖြင့် ပြန်လည်စမ်းသပ်ရာတွင် တူညီသည့်ရလဒ်ရရှိနိုင်မှု",
+          "exampleEn": "Journals now mandate open code repositories to strengthen reproducibility across computational biology.",
+          "exampleMm": "ဂျာနယ်များက ယခုအခါ ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှု အားကောင်းစေရန် ကုဒ်များကို ပွင့်လင်းစွာမျှဝေရန် သတ်မှတ်လာကြသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "confounding",
+          "ipa": "/kənˈfaʊndɪŋ/",
+          "mm": "အကြောင်းအကျိုးဆက်စပ်မှုကို ရှုပ်ထွေးလွဲချော်စေသော (ကြားခံရောထွေးအချက်)",
+          "exampleEn": "Household income acted as a confounding variable that inflated the apparent link between screen time and exam scores.",
+          "exampleMm": "အိမ်ထောင်စုဝင်ငွေသည် ဖန်သားပြင်ကြည့်ချိန်နှင့် စာမေးပွဲအမှတ်ကြား ဆက်စပ်မှုကို ချဲ့ကားသယောင်ဖြစ်စေသည့် ရောထွေးအချက်အဖြစ် ပါဝင်နေခဲ့သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "anomaly",
+          "ipa": "/əˈnɒməli/",
+          "mm": "ပုံမှန်ပုံစံမှ ကွဲထွက်နေသော ထူးခြားချက် / ချွင်းချက်အချက်အလက်",
+          "exampleEn": "Rather than discarding the coastal temperature anomaly, the lab calibrated its sensors and uncovered a new current.",
+          "exampleMm": "ကမ်းရိုးတန်းအပူချိန် ထူးခြားချက်ကို ပယ်ချမည့်အစား ဓာတ်ခွဲခန်းက အာရုံခံကိရိယာများကို ပြန်ညှိရာမှ ရေစီးကြောင်းအသစ်တစ်ခုကို တွေ့ရှိခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "granular",
+          "ipa": "/ˈɡrænjələ(r)/",
+          "mm": "အသေးစိတ်အဆင့်အထိ ခွဲခြမ်းစိတ်ဖြာထားသော / အနုစိတ်တိကျသော",
+          "exampleEn": "National averages mask township disparities; policymakers require granular seasonal data.",
+          "exampleMm": "တစ်နိုင်ငံလုံးပျမ်းမျှကိန်းဂဏန်းများက မြို့နယ်အလိုက် ကွာဟချက်ကို ဖုံးကွယ်ထားသဖြင့် မူဝါဒချမှတ်သူများသည် ရာသီအလိုက် အသေးစိတ်အချက်အလက်များ လိုအပ်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "cohort",
+          "ipa": "/ˈkəʊhɔːt/",
+          "mm": "အချိန်ကာလအတူတူ သို့မဟုတ် လက္ခဏာတူညီသော လေ့လာခံအုပ်စု",
+          "exampleEn": "Following the same rural health cohort for twelve years revealed delayed benefits invisible in one-year surveys.",
+          "exampleMm": "တူညီသော ကျေးလက်ကျန်းမာရေး လေ့လာခံအုပ်စုကို ၁၂ နှစ်ကြာ စောင့်ကြည့်လေ့လာခြင်းဖြင့် တစ်နှစ်စာစစ်တမ်းများတွင် မမြင်ရသော ရေရှည်အကျိုးကျေးဇူးများကို တွေ့ရှိခဲ့သည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c2-u7-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C2 Scholarly Synthesis Syntax: Alignment, Concession & Open Inquiry",
+      "titleMm": "C2 သုတေသနပေါင်းစပ်သဒ္ဒါ — ကိုက်ညီမှု၊ ကန့်သတ်ချက်လက်ခံမှုနှင့် ဖွင့်ထားသောမေးခွန်း",
+      "ruleTitleEn": "Writing Balanced Peer-Review & Meta-Research Prose",
+      "ruleTitleMm": "ဟန်ချက်ညီသော သုတေသနစိစစ်ချက် အရေးအသား",
+      "explanationEn": "Scholarly C2 prose synthesizes evidence smoothly using three canonical markers: (1) 'Consistent with + [prior body of work], …' situates a finding within established literature; (2) 'Notwithstanding + [limitations/variance], …' concedes imperfections without dismissing valid signal; (3) 'It remains to be seen whether + [clause]' marks open empirical questions honestly.",
+      "explanationMm": "အဆင့်မြင့် သိပ္ပံစာပေတွင် အထောက်အထားများကို ပုံစံ ၃ မျိုးဖြင့် ပေါင်းစပ်တင်ပြသည် — (၁) 'Consistent with + [prior research], …' ဖြင့် ယခင်တွေ့ရှိချက်များနှင့် ချိတ်ဆက်ဖော်ပြခြင်း၊ (၂) 'Notwithstanding + [limitations], …' ဖြင့် ကန့်သတ်ချက်များကို အသိအမှတ်ပြုရင်း ခိုင်မာသောအချက်ကို မပစ်ပယ်ခြင်း၊ (၃) 'It remains to be seen whether + [clause]' ဖြင့် မဖြေရှင်းရသေးသော သုတေသနမေးခွန်းကို ရိုးသားစွာ ဖော်ပြခြင်းတို့ဖြစ်သည်။",
+      "formula": "1) Consistent with + [prior findings], [current result]\n2) Notwithstanding + [the limitations of N], [valid insight]\n3) It remains to be seen whether + [S + V]",
+      "examples": [
+        {
+          "en": "Consistent with earlier meta-analyses, the longitudinal cohort shows modest yet durable protection.",
+          "mm": "ယခင် စုစည်းခွဲခြမ်းစိတ်ဖြာမှုများနှင့်အညီ နှစ်ရှည်လေ့လာခံအုပ်စုတွင် အသင့်အတင့်ဖြစ်သော်လည်း ရေရှည်တည်တံ့သော ကာကွယ်မှုကို တွေ့ရသည်။"
+        },
+        {
+          "en": "Notwithstanding the limitations of its small sample, the study isolates a compelling confounding factor.",
+          "mm": "နမူနာပမာဏ နည်းပါးသော ကန့်သတ်ချက်ရှိသည့်တိုင် ဤလေ့လာမှုသည် စိတ်ဝင်စားဖွယ် ရောထွေးအချက်တစ်ခုကို ဖော်ထုတ်နိုင်ခဲ့သည်။"
+        },
+        {
+          "en": "It remains to be seen whether the anomaly persists once granular satellite calibration is applied.",
+          "mm": "အသေးစိတ်ဂြိုဟ်တုချိန်ညှိမှု ပြုလုပ်ပြီးနောက် ထိုထူးခြားချက် ဆက်လက်တည်ရှိမည်၊ မတည်ရှိမည်ကို စောင့်ကြည့်ရဦးမည်ဖြစ်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u7-l1-s4",
+      "type": "mcq",
+      "titleEn": "Scholarly Precision Check",
+      "titleMm": "သုတေသနတိကျမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which sentence best exemplifies balanced C2 peer-review synthesis?",
+      "promptMm": "ဟန်ချက်ညီသော C2 သုတေသနစိစစ်ချက်ကို အကောင်းဆုံးဖော်ပြထားသည့် ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because the sample was imperfect, every single finding in the paper must be discarded immediately.",
+          "textMm": "နမူနာက မပြည့်စုံတဲ့အတွက် စာတမ်းထဲက တွေ့ရှိချက်အားလုံးကို ချက်ချင်းလွှင့်ပစ်ရမယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Notwithstanding the limitations of its regional sample, the cohort yields granular evidence consistent with prior meta-analyses.",
+          "textMm": "ဒေသဆိုင်ရာ နမူနာ၏ ကန့်သတ်ချက်များရှိသည့်တိုင် ဤလေ့လာခံအုပ်စုသည် ယခင်စုစည်းသုံးသပ်ချက်များနှင့် ကိုက်ညီသော အသေးစိတ်အထောက်အထားများ ပေးစွမ်းသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "This small study proves with 100% certainty that no further research is needed.",
+          "textMm": "ဒီလေ့လာမှုအသေးလေးက နောက်ထပ်သုတေသန မလိုတော့ဘူးဆိုတာ ၁၀၀% သက်သေပြပြီးပြီ။"
+        },
+        {
+          "id": "d",
+          "textEn": "The anomaly was probably a mistake so we should hide it from readers.",
+          "textMm": "ထူးခြားချက်က အမှားဖြစ်နိုင်လို့ စာဖတ်သူတွေဆီကနေ ဖုံးထားသင့်တယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on—acknowledging limitations while recognizing corroborated signal is the hallmark of C2 peer review.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ကန့်သတ်ချက်များကို အသိအမှတ်ပြုရင်း ခိုင်မာသော အထောက်အထားကို ချိတ်ဆက်ဖော်ပြနိုင်ခြင်းသည် C2 သုတေသနစိစစ်ချက်၏ အရည်အသွေးဖြစ်သည်။",
+      "srsSeed": {
+        "en": "Notwithstanding the limitations of…",
+        "mm": "...၏ ကန့်သတ်ချက်များ ရှိသည့်တိုင်အောင်",
+        "exampleEn": "Notwithstanding the limitations of its regional sample, the cohort yields granular evidence consistent with prior meta-analyses."
+      }
+    },
+    {
+      "id": "c2-u7-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Research Methodology Lexical Control",
+      "titleMm": "သုတေသနနည်းစနစ် ဝေါဟာရ ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact C2 scientific terms that complete this abstract.",
+      "promptMm": "သုတေသနအနှစ်ချုပ် ပြည့်စုံစေရန် C2 သိပ္ပံဝေါဟာရအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "After adjusting for ",
+        " factors across the twelve-year ",
+        ", the team published open code to ensure ",
+        "."
+      ],
+      "correctAnswers": [
+        "confounding",
+        "cohort",
+        "reproducibility"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ရောထွေးအချက် / လေ့လာခံအုပ်စု / ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှု",
+      "feedbackEn": "Exact—'confounding', 'cohort', and 'reproducibility' anchor the research abstract precisely.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤဝေါဟာရ ၃ ခုက သုတေသနအနှစ်ချုပ်ကို တိကျစွာ ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u7-l1-s6",
+      "type": "word_order",
+      "titleEn": "Open Empirical Inquiry Syntax",
+      "titleMm": "'It remains to be seen whether' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to frame a balanced open research question.",
+      "promptMm": "မဖြေရှင်းရသေးသော သုတေသနမေးခွန်းဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "အသေးစိတ်အချက်အလက်များ ထွက်ပေါ်လာပြီးနောက် ထိုထူးခြားချက် ဆက်လက်တည်ရှိမည်၊ မတည်ရှိမည်ကို စောင့်ကြည့်ရဦးမည်ဖြစ်သည်။",
+      "scrambledWords": [
+        "the anomaly persists",
+        "It remains to be seen whether",
+        "becomes available.",
+        "once granular data"
+      ],
+      "correctOrder": [
+        "It remains to be seen whether",
+        "the anomaly persists",
+        "once granular data",
+        "becomes available."
+      ],
+      "feedbackEn": "Clean scholarly restraint—names uncertainty precisely without overstating or dismissing the signal.",
+      "feedbackMm": "မသေချာမှုကို အလွန်အကျွံမချဲ့ဘဲ တိကျစွာ ဖော်ပြထားသော သုတေသနဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "meta-analysis / reproducibility / cohort",
+          "mm": "စုစည်းခွဲခြမ်းစိတ်ဖြာမှု / ပြန်လည်စမ်းသပ်အတည်ပြုနိုင်မှု / လေ့လာခံအုပ်စု"
+        },
+        {
+          "en": "confounding / anomaly / granular",
+          "mm": "ရောထွေးအချက် / ထူးခြားချက် / အသေးစိတ်တိကျသော"
+        },
+        {
+          "en": "Consistent with… / Notwithstanding…",
+          "mm": "...နှင့်အညီ / ...ရှိသည့်တိုင်အောင်"
+        },
+        {
+          "en": "It remains to be seen whether…",
+          "mm": "...ဖြစ်မည်၊ မဖြစ်မည်ကို စောင့်ကြည့်ရဦးမည်"
+        }
+      ],
+      "closingNoteEn": "Next, you will listen to a three-speaker journal editorial board evaluating a frontier climate-health meta-analysis at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ရာသီဥတုနှင့် ကျန်းမာရေးဆိုင်ရာ meta-analysis စာတမ်းကို အယ်ဒီတာအဖွဲ့ ၃ ဦး စိစစ်ဆွေးနွေးမှုအား 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "lessonId": "a1-u5-l2",
+  "unitId": "a1-u5",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Numbers, Prices & Shopping: Listening Practice",
+  "titleMm": "ကိန်းဂဏန်း၊ ဈေးနှုန်းနှင့် ဈေးဝယ်ခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u5-l3",
+  "slides": [
+    {
+      "id": "a1-u5-l2-s1",
+      "type": "intro",
+      "titleEn": "Shopping With a Friend",
+      "titleMm": "သူငယ်ချင်းနှင့်အတူ အဝတ်အစားဝယ်ခြင်း",
+      "scenarioEn": "Min and Aye visit a clothing shop to check prices, ask for a size, and get a weekend discount.",
+      "scenarioMm": "မင်းနဲ့ အေးတို့ အဝတ်အစားဆိုင်မှာ ဈေးမေး၊ ဆိုက်ဒ်မေးပြီး လျှော့ဈေးနဲ့ ဝယ်နေတဲ့ စကားဝိုင်းကို နားထောင်ပါမယ်။",
+      "goalEn": "Catch exact prices, discount percentages, sizes, and payment methods in a 3-speaker chat.",
+      "goalMm": "လူသုံးယောက် စကားဝိုင်းထဲက ဈေးနှုန်း၊ လျှော့ဈေးရာခိုင်နှုန်း၊ ဆိုက်ဒ်နဲ့ ငွေရှင်းနည်းတွေကို ဖမ်းနားထောင်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u5-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Price & Deal",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ဈေးနှုန်းနှင့် လျှော့ဈေးကို ဖမ်းယူပါ",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen without looking at the transcript first. How much is the blue shirt, and what discount does the shop offer?",
+      "contextHintMm": "စာသားမဖွင့်ဘဲ အရင်နားထောင်ကြည့်ပါ။ အပြာရောင်အင်္ကျီ ဘယ်လောက်လဲ၊ ဘယ်လောက်လျှော့ဈေးပေးလဲ မှတ်ထားပါ။",
+      "transcript": [
+        {
+          "speaker": "Shopkeeper",
+          "gender": "female",
+          "en": "Welcome! Feel free to look around. Are you looking for anything special today?",
+          "mm": "ကြိုဆိုပါတယ်ရှင့်! လွတ်လွတ်လပ်လပ် ကြည့်နိုင်ပါတယ်။ ဒီနေ့ ဘာများရှာနေတာလဲရှင့်။"
+        },
+        {
+          "speaker": "Min",
+          "gender": "male",
+          "en": "Hi! How much is this blue shirt?",
+          "mm": "ဟိုင်း! ဒီအပြာရောင်အင်္ကျီက ဘယ်လောက်လဲခင်ဗျာ။"
+        },
+        {
+          "speaker": "Shopkeeper",
+          "gender": "female",
+          "en": "That shirt is fifteen thousand kyats. Today we have a ten percent discount if you buy two items.",
+          "mm": "အဲဒီအင်္ကျီက ၁၅,၀၀၀ ကျပ်ပါရှင့်။ ဒီနေ့ နှစ်ထည်ဝယ်ရင် ၁၀ ရာခိုင်နှုန်း လျှော့ဈေးရှိပါတယ်။"
+        },
+        {
+          "speaker": "Aye",
+          "gender": "female",
+          "en": "Oh, nice! Min, try it on first. Do you have this shirt in size large?",
+          "mm": "အိုး မိုက်တယ်! မင်း၊ အရင်ဝတ်စမ်းကြည့်လိုက်ဦး။ ဒီအင်္ကျီကို L ဆိုက်ဒ် ရှိလားရှင့်။"
+        },
+        {
+          "speaker": "Shopkeeper",
+          "gender": "female",
+          "en": "Yes, here is a size large. The fitting room is right over there.",
+          "mm": "ရှိပါတယ်ရှင့်၊ ဒီမှာ L ဆိုက်ဒ်ပါ။ အဝတ်လဲခန်းက ဟိုဘက်လေးမှာပါရှင့်။"
+        },
+        {
+          "speaker": "Min",
+          "gender": "male",
+          "en": "It fits great! I will take this shirt and a black cap. Can I pay by mobile pay?",
+          "mm": "အတော်ပဲ! ဒီအင်္ကျီနဲ့ အနက်ရောင်ဦးထုပ်တစ်လုံး ယူမယ်နော်။ မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလားခင်ဗျာ။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Tap Any Line",
+      "titleMm": "စာသားနှင့်တွဲဖက် နားထောင်ခြင်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Follow the color-coded speakers and tap any line to replay numbers clearly.",
+      "contextHintMm": "အရောင်ခွဲပြထားတဲ့ စကားပြောသူတွေကို ကြည့်ပြီး ဂဏန်းတွေကို သေချာပြန်နားထောင်နိုင်ပါတယ်။",
+      "transcript": [
+        {
+          "speaker": "Shopkeeper",
+          "gender": "female",
+          "en": "Welcome! Feel free to look around. Are you looking for anything special today?",
+          "mm": "ကြိုဆိုပါတယ်ရှင့်! လွတ်လွတ်လပ်လပ် ကြည့်နိုင်ပါတယ်။ ဒီနေ့ ဘာများရှာနေတာလဲရှင့်။"
+        },
+        {
+          "speaker": "Min",
+          "gender": "male",
+          "en": "Hi! How much is this blue shirt?",
+          "mm": "ဟိုင်း! ဒီအပြာရောင်အင်္ကျီက ဘယ်လောက်လဲခင်ဗျာ။"
+        },
+        {
+          "speaker": "Shopkeeper",
+          "gender": "female",
+          "en": "That shirt is fifteen thousand kyats. Today we have a ten percent discount if you buy two items.",
+          "mm": "အဲဒီအင်္ကျီက ၁၅,၀၀၀ ကျပ်ပါရှင့်။ ဒီနေ့ နှစ်ထည်ဝယ်ရင် ၁၀ ရာခိုင်နှုန်း လျှော့ဈေးရှိပါတယ်။"
+        },
+        {
+          "speaker": "Aye",
+          "gender": "female",
+          "en": "Oh, nice! Min, try it on first. Do you have this shirt in size large?",
+          "mm": "အိုး မိုက်တယ်! မင်း၊ အရင်ဝတ်စမ်းကြည့်လိုက်ဦး။ ဒီအင်္ကျီကို L ဆိုက်ဒ် ရှိလားရှင့်။"
+        },
+        {
+          "speaker": "Shopkeeper",
+          "gender": "female",
+          "en": "Yes, here is a size large. The fitting room is right over there.",
+          "mm": "ရှိပါတယ်ရှင့်၊ ဒီမှာ L ဆိုက်ဒ်ပါ။ အဝတ်လဲခန်းက ဟိုဘက်လေးမှာပါရှင့်။"
+        },
+        {
+          "speaker": "Min",
+          "gender": "male",
+          "en": "It fits great! I will take this shirt and a black cap. Can I pay by mobile pay?",
+          "mm": "အတော်ပဲ! ဒီအင်္ကျီနဲ့ အနက်ရောင်ဦးထုပ်တစ်လုံး ယူမယ်နော်။ မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလားခင်ဗျာ။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: '-teen' (15) vs '-ty' (50)",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်အကြံပြုချက် — '-teen' နှင့် '-ty' ကွဲပြားမှု",
+      "focusSound": "Stress in 13–19 (-TEEN) vs 30–90 (-ty)",
+      "tipEn": "When hearing prices, listen to where the stress falls! Numbers ending in '-teen' (13, 15, 16) stress the SECOND syllable and hold a long 'ee' (fif-TEEN). Numbers ending in '-ty' (30, 50, 60) stress the FIRST syllable (FIF-ty).",
+      "tipMm": "ဈေးနှုန်းနားထောင်တဲ့အခါ 15 (fifteen) နဲ့ 50 (fifty) ကို မမှားအောင် အသံဖိတဲ့နေရာကို ဂရုစိုက်ပါ။ '-teen' ဆိုရင် နောက်သံကို အရှည်ဆွဲဖိပြောပြီး (fif-TEEN)၊ '-ty' ဆိုရင် ရှေ့သံကို ဖိပြောပါတယ် (FIF-ty)။",
+      "examples": [
+        {
+          "text": "fifteen (15)",
+          "mmPhonetic": "ဖစ်ဖ်-တီးန် (နောက်သံရှည်)",
+          "noteMm": "15,000 = fif-TEEN thousand"
+        },
+        {
+          "text": "fifty (50)",
+          "mmPhonetic": "ဖစ်ဖ်-တီ (ရှေ့သံဖိ)",
+          "noteMm": "50,000 = FIF-ty thousand"
+        },
+        {
+          "text": "thirteen (13) vs thirty (30)",
+          "mmPhonetic": "သား-တီးန် vs သား-တီ",
+          "noteMm": "အသံရှည် 'တီးန်' ကို သေချာနားထောင်ပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u5-l2-s5",
+      "type": "mcq",
+      "promptEn": "Listen to the shopkeeper. How much is the blue shirt?",
+      "promptMm": "ဆိုင်ရှင်ပြောတာကို နားထောင်ပြီး အပြာရောင်အင်္ကျီ ဘယ်လောက်လဲ ရွေးပါ။",
+      "audioText": "That shirt is fifteen thousand kyats. Today we have a ten percent discount if you buy two items.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "15,000 kyats",
+          "textMm": "၁၅,၀၀၀ ကျပ်"
+        },
+        {
+          "id": "b",
+          "textEn": "50,000 kyats",
+          "textMm": "၅၀,၀၀၀ ကျပ်"
+        },
+        {
+          "id": "c",
+          "textEn": "10,000 kyats",
+          "textMm": "၁၀,၀၀၀ ကျပ်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Sharp ears! She says 'fifteen thousand kyats' (15,000), not fifty thousand (50,000).",
+      "feedbackMm": "နားထောင်အားကောင်းပါတယ်။ 'fifteen thousand' (၁၅,၀၀၀ ကျပ်) လို့ ပြောသွားတာပါ။"
+    },
+    {
+      "id": "a1-u5-l2-s6",
+      "type": "true_false",
+      "promptEn": "Listen to Aye's question. True or False?",
+      "promptMm": "အေးမေးတာကို နားထောင်ပြီး မှန်လား မှားလား ရွေးပါ။",
+      "audioText": "Oh, nice! Min, try it on first. Do you have this shirt in size large?",
+      "statementEn": "Aye asks for the shirt in size small.",
+      "statementMm": "အေးက အင်္ကျီကို S ဆိုက်ဒ် မေးတယ်။",
+      "excerptEn": "Do you have this shirt in size large?",
+      "correctAnswer": false,
+      "feedbackEn": "False! Aye asks for size large, not size small.",
+      "feedbackMm": "မှားပါတယ်။ အေးက L ဆိုက်ဒ် (size large) ရှိလားလို့ မေးတာပါ။"
+    },
+    {
+      "id": "a1-u5-l2-s7",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Listen to Min and fill in how he wants to pay.",
+      "promptMm": "မင်းပြောတာကို နားထောင်ပြီး သူဘယ်လိုငွေရှင်းချင်လဲ ဖြည့်ပါ။",
+      "audioText": "It fits great! I will take this shirt and a black cap. Can I pay by mobile pay?",
+      "sentenceParts": [
+        "Can I pay by ",
+        "?"
+      ],
+      "correctAnswers": [
+        "mobile pay"
+      ],
+      "wordBank": [
+        "mobile pay",
+        "discount",
+        "size"
+      ],
+      "hintMm": "ဖုန်းနဲ့ ငွေလွှဲရှင်းနည်းကို ရွေးပါ။",
+      "feedbackEn": "Right! Min asks to pay by mobile pay.",
+      "feedbackMm": "မှန်ပါတယ်။ မင်းက မိုဘိုင်းပေး (mobile pay) နဲ့ ရှင်းလို့ရမလား မေးတာပါ။"
+    },
+    {
+      "id": "a1-u5-l2-s8",
+      "type": "recap",
+      "titleEn": "Price Listening Complete!",
+      "titleMm": "နားထောင်မှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "How much is this blue shirt?",
+          "mm": "ဒီအပြာရောင်အင်္ကျီက ဘယ်လောက်လဲ။"
+        },
+        {
+          "en": "We have a 10% discount if you buy two items.",
+          "mm": "နှစ်ထည်ဝယ်ရင် ၁၀% လျှော့ဈေးရှိပါတယ်။"
+        },
+        {
+          "en": "Can I pay by mobile pay?",
+          "mm": "မိုဘိုင်းပေးနဲ့ ရှင်းလို့ရမလား။"
+        }
+      ],
+      "closingNoteEn": "Next: practice asking prices, sizes, and discounts aloud in Speaking & Shadowing!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ဈေးနှုန်းမေးတာနဲ့ ဆိုက်ဒ်မေးတာတွေကို ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "lessonId": "a2-u8-l3",
+  "unitId": "a2-u8",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Rules, Signs & Conditions: Speaking & Shadowing",
+  "titleMm": "စည်းကမ်းများ၊ ဆိုင်းဘုတ်များနှင့် အခြေအနေပြဝါကျများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u8-l4",
+  "slides": [
+    {
+      "id": "a2-u8-l3-s1",
+      "type": "intro",
+      "titleEn": "Explain Rules & Backup Plans Politely",
+      "titleMm": "စည်းကမ်းများနှင့် အရန်အစီအစဉ်များကို ယဉ်ကျေးစွာ ပြောဆိုခြင်း",
+      "scenarioEn": "When you explain a condition ('If you miss the bus...') or ask for permission at a museum or office, pausing briefly at the comma makes your English sound crisp and confident.",
+      "scenarioMm": "အခြေအနေပြဝါကျ ('If you miss the bus...') ပြောတဲ့အခါဖြစ်ဖြစ်၊ ပြတိုက်/ရုံးမှာ ခွင့်ပြုချက်တောင်းတဲ့အခါဖြစ်ဖြစ် ကော်မာနေရာမှာ ခဏလေးရပ်ပြီးပြောရင် ပိုရှင်းလင်းသွက်လက်ပါတယ်။",
+      "goalEn": "Practice First Conditional intonation, shadow two useful sentences, and complete two roleplays.",
+      "goalMm": "First Conditional ရဲ့ အသံအတက်အကျကို လေ့ကျင့်ပြီး အသံတု ၂ ခုနဲ့ roleplay ၂ ခုကို လက်တွေ့ပြောကြည့်ပါမယ်။"
+    },
+    {
+      "id": "a2-u8-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံအဖိအဖော့ ပုံစံ",
+      "targetPhrase": "If you miss the bus, we'll wait for you.",
+      "syllables": [
+        { "text": "If", "stressed": false },
+        { "text": "you", "stressed": false },
+        { "text": "MISS", "stressed": true },
+        { "text": "the", "stressed": false },
+        { "text": "BUS,", "stressed": true },
+        { "text": "we'll", "stressed": false },
+        { "text": "WAIT", "stressed": true },
+        { "text": "for", "stressed": false },
+        { "text": "YOU.", "stressed": true }
+      ],
+      "mmPhonetic": "အစ်ဖ် ယူ မစ်စ် သ ဘတ်စ်၊ ဝီးလ် ဝိတ်တ် ဖော် ယူ",
+      "meaningMm": "ဘတ်စ်ကားလွတ်သွားရင် ငါတို့ မင်းကို စောင့်နေပေးမယ်။",
+      "usageTipMm": "'BUS,' နေရာမှာ အသံနည်းနည်းမြှင့်ပြီး ခဏရပ်ပါ၊ ပြီးမှ 'we'll WAIT for YOU.' ကို အသံချပြီး အဆုံးသတ်ပါ။"
+    },
+    {
+      "id": "a2-u8-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Asking for Permission",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — ခွင့်ပြုချက် တောင်းခံခြင်း",
+      "promptEn": "Listen to the polite tone and repeat at the same clear pace.",
+      "promptMm": "ယဉ်ကျေးတဲ့အသံနေအသံထားကို နားထောင်ပြီး လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Excuse me, do we need permission to take photos inside the hall?",
+      "mmPhonetic": "အစ်က်စ်-ကျူးစ် မီ၊ ဒူး ဝီ နိဒ် ပါ-မစ်-ရှင် တူ တိတ်ခ် ဖို-တိုးစ် အင်-ဆိုက်ဒ် သ ဟောလ်",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u8-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Giving a Friendly Reminder",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — ဖော်ရွေစွာ သတိပေးခြင်း",
+      "promptEn": "Practice linking 'If' smoothly with a clear pause at the comma.",
+      "promptMm": "ကော်မာနေရာမှာ ခဏရပ်ပြီး ချောချောမွေ့မွေ့ လိုက်ပြောကြည့်ပါ။",
+      "targetText": "If you arrive before nine, you won't have to wait in line.",
+      "mmPhonetic": "အစ်ဖ် ယူ အ-ရိုက်ဗ် ဘီ-ဖော် နိုင်းန်၊ ယူ ဝုန့်တ် ဟက်ဗ် တူ ဝိတ်တ် အင် လိုင်းန်",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u8-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: At the Co-Working Front Desk",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — Co-Working ကောင်တာမှာ",
+      "partnerName": "Receptionist Ma Aye",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Welcome! Do you have any questions about our house rules or phone booths?",
+      "partnerLineMm": "ကြိုဆိုပါတယ်ရှင့်! စည်းကမ်းတွေနဲ့ ဖုန်းခန်းတွေအကြောင်း မေးချင်တာရှိသေးလား။",
+      "userPromptEn": "Yes, if I have a short Zoom call, can I use the phone booth for free?",
+      "userPromptMm": "ဟုတ်ကဲ့၊ Zoom ဖုန်းခေါ်ဆိုမှုတိုလေးရှိရင် ဖုန်းခန်းကို အခမဲ့သုံးလို့ရလားခင်ဗျ။",
+      "expectedKeywords": ["if", "Zoom", "free"]
+    },
+    {
+      "id": "a2-u8-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: At the Museum Entrance",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — ပြတိုက်ဝင်ပေါက်မှာ",
+      "partnerName": "Security Guard U Hla",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Good morning! Just a reminder—flash photography is prohibited inside the gallery.",
+      "partnerLineMm": "မင်္ဂလာနံနက်ခင်းပါ! ပြခန်းအတွင်း ဖလက်ရှ်မီးဖွင့်ပြီး ဓာတ်ပုံရိုက်ခွင့် တားမြစ်ထားပါတယ်နော်။",
+      "userPromptEn": "Thank you for reminding me. I'll turn off my flash and keep my phone silent.",
+      "userPromptMm": "သတိပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်။ ဖလက်ရှ်ပိတ်ပြီး ဖုန်းကိုလည်း အသံပိတ်ထားလိုက်ပါ့မယ်။",
+      "expectedKeywords": ["reminding", "flash", "silent"]
+    },
+    {
+      "id": "a2-u8-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Polite Warning",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၁ — ယဉ်ကျေးစွာ သတိပေးခြင်း",
+      "promptEn": "You want to warn a friend that they mustn't park in front of the emergency exit. Which sentence is right?",
+      "promptMm": "အရေးပေါ်ထွက်ပေါက်ရှေ့မှာ ကားလုံးဝမရပ်ရဘူးလို့ သတိပေးဖို့ အမှန်ဆုံးဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "You mustn't park in front of the emergency exit.", "textMm": "အရေးပေါ်ထွက်ပေါက်ရှေ့မှာ ကားလုံးဝမရပ်ရဘူး။" },
+        { "id": "b", "textEn": "You don't have to park in front of the emergency exit.", "textMm": "ရပ်ဖို့မလိုဘူး (တားမြစ်တာမဟုတ်)" },
+        { "id": "c", "textEn": "You mustn't to park in front of the exit.", "textMm": "mustn't + to မှား" },
+        { "id": "d", "textEn": "You mustn't parking there.", "textMm": "mustn't + -ing မှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'mustn't + base verb' expresses a strict safety rule.",
+      "feedbackMm": "မှန်ပါတယ်! လုံခြုံရေးတားမြစ်ချက်အတွက် 'mustn't + ကြိယာမူရင်း' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u8-l3-s8",
+      "type": "word_order",
+      "titleEn": "Speaking Check 2: Backup Plan",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၂ — အရန်အစီအစဉ်",
+      "promptEn": "Put the words in order to explain a backup plan if the cafe is full.",
+      "promptMm": "ကော်ဖီဆိုင်ပြည့်နေရင် တခြားဆိုင်သွားမယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "ဆိုင်ပြည့်နေရင် ကျွန်တော်တို့ နောက်တစ်ဆိုင် သွားကြမယ်။",
+      "scrambledWords": ["is", "cafe", "we", "full,", "go", "If", "the", "will", "elsewhere."],
+      "correctOrder": ["If", "the", "cafe", "is", "full,", "we", "will", "go", "elsewhere."],
+      "feedbackEn": "Smooth First Conditional: If the cafe is full, we will go elsewhere.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! If the cafe is full, we will go elsewhere."
+    },
+    {
+      "id": "a2-u8-l3-s9",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 3: Match Condition to Result",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၃ — အခြေအနေနှင့် ရလဒ် တွဲပါ",
+      "promptEn": "Match each 'If' clause with the logical result.",
+      "promptMm": "'If' အပိုင်းတစ်ခုချင်းစီကို ကိုက်ညီတဲ့ ရလဒ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "If you lose your keycard,", "rightText": "you will pay a 5,000-kyat fine." },
+        { "id": "p2", "leftText": "If you arrive 15 minutes early,", "rightText": "you won't have to wait in line." },
+        { "id": "p3", "leftText": "If you need a quiet call,", "rightText": "you can book a free phone booth." },
+        { "id": "p4", "leftText": "If it rains heavily,", "rightText": "we will postpone the picnic." }
+      ],
+      "feedbackEn": "4/4! You've mastered cause-and-effect speaking in English.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! အကြောင်းနဲ့အကျိုး ချိတ်ဆက်ပြောဆိုပုံကို ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u8-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "If you MISS the BUS, we'll WAIT for YOU.", "mm": "ကော်မာနေရာမှာ ခဏရပ်ပြီး အသံအတက်အကျ ထိန်းပါ။" },
+        { "en": "Do we need permission to take photos?", "mm": "ဓာတ်ပုံရိုက်ဖို့ ခွင့်ပြုချက်လိုလား။" },
+        { "en": "Thank you for reminding me.", "mm": "သတိပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်။" },
+        { "en": "You mustn't block the emergency exit.", "mm": "အရေးပေါ်ထွက်ပေါက်ကို လုံးဝမပိတ်ဆို့ရပါ။" }
+      ],
+      "closingNoteEn": "Great speaking! Next in Lesson 4, read the official house rules sign at Mandalay Co-Working Hub.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! သင်ခန်းစာ ၄ မှာ Mandalay Co-Working Hub ရဲ့ တရားဝင်စည်းကမ်းဆိုင်းဘုတ်ကို ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

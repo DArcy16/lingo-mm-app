@@ -1,0 +1,209 @@
+{
+  "lessonId": "b2-u8-l3",
+  "unitId": "b2-u8",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Bridging Direct & Indirect Communication",
+  "titleMm": "တိုက်ရိုက်နှင့် သွယ်ဝိုက်ပြောဆိုပုံများကြား ညှိနှိုင်းဆက်ဆံခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u8-l4",
+  "slides": [
+    {
+      "id": "b2-u8-l3-s1",
+      "type": "intro",
+      "titleEn": "Navigating Global Conversations Gracefully",
+      "titleMm": "နိုင်ငံတကာစကားဝိုင်းများတွင် သိမ်မွေ့ကျွမ်းကျင်စွာ ဆက်ဆံခြင်း",
+      "scenarioEn": "Whether hosting an overseas visitor in Yangon or collaborating with a blunt European teammate online, B2 English lets you explain local etiquette clearly and check intent without awkwardness.",
+      "scenarioMm": "ရန်ကုန်ကိုလာတဲ့ နိုင်ငံခြားဧည့်သည်ကို ဧည့်ခံရာမှာဖြစ်စေ၊ တိုက်ရိုက်ပြောတတ်တဲ့ ဥရောပလုပ်ဖော်ကိုင်ဖက်နဲ့ အလုပ်တွဲလုပ်ရာမှာဖြစ်စေ ယဉ်ကျေးမှုကျင့်ဝတ်တွေကို ရှင်းပြပြီး အဆင်ပြေချောမွေ့စွာ ဆက်ဆံတတ်အောင် လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Practice adaptation phrasing, emphatic inversion rhythm, and two realistic cross-cultural roleplays.",
+      "goalMm": "အသားကျလာမှုဖော်ပြပုံ၊ Inversion အလေးသံနှင့် ယဉ်ကျေးမှုဆက်ဆံရေး Roleplay (၂) ခုကို လေ့ကျင့်ရန်။"
+    },
+    {
+      "id": "b2-u8-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "The Cross-Cultural Adaptation Model",
+      "titleMm": "ယဉ်ကျေးမှုလိုက်လျောညီထွေဖြစ်မှု စံပြဝါကျ",
+      "targetPhrase": "It took me a while to get used to receiving blunt feedback in meetings.",
+      "syllables": [
+        "It TOOK me a WHILE",
+        "to get USED to",
+        "re-CEIV-ing BLUNT",
+        "FEED-back",
+        "in MEE-tings."
+      ],
+      "mmPhonetic": "အစ် ထွတ်ခ် မီ အ ဝိုင်းလ် တူ ဂက်တ် ယူ့စ်ဒ် တူ ရီ-ဆီးဗ်-ဗင်း ဘလန့်တ် ဖိဒ်-ဘက်ခ် အင် မီး-တင်းစ်။",
+      "meaningMm": "အစည်းအဝေးတွေမှာ ပွင့်ပွင့်လင်းလင်း တိုက်ရိုက်ဝေဖန်ချက်တွေကို လက်ခံရတာနဲ့ အသားကျဖို့ ကျွန်တော်အချိန်အတော်လေး ယူခဲ့ရတယ်။",
+      "usageTipMm": "'get used to' ကို တွဲဖက်ထွက်ဆိုပြီး နောက်က V-ing ('receiving') ကို ချောမွေ့စွာ ဆက်ထွက်ပါ။"
+    },
+    {
+      "id": "b2-u8-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Using Emphatic Inversion Naturally",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — Emphatic Inversion ကို သဘာဝကျကျ ပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.0x speed, giving clear emphasis to 'Rarely' and 'interrupt'.",
+      "promptMm": "'Rarely' နှင့် 'interrupt' ကို အလေးပေးထွက်ဆိုပြီး 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Rarely do junior staff interrupt a senior host here, so inviting their views directly makes a big difference.",
+      "mmPhonetic": "ရဲ-လီ ဒူး ဂျူး-နီ-ယာ စတပ်ဖ် အင်-တ-ရပ်ပ်တ် အ ဆီး-နီ-ယာ ဟို့စ်တ် ဟီး-ယာ၊ ဆို အင်-ဗိုက်-တင်း သဲ ဗျူးစ် ဒိုင်-ရက်ခ်တ်-လီ မိတ်ခ်စ် အ ဘစ်ဂ် ဒစ်ဖ်-ဖ-ရန့်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u8-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Checking Intent Diplomatically",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ဆိုလိုရင်းကို ယဉ်ကျေးစွာ ပြန်လည်မေးမြန်းအတည်ပြုခြင်း",
+      "promptEn": "Keep a warm, curious tone so nobody feels blamed for a cultural gap.",
+      "promptMm": "အပြစ်တင်သလိုမဖြစ်ဘဲ နွေးထွေးစွာမေးမြန်းသော လေသံဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Just so I don't misconstrue anything, when you say it might be difficult, should we push the deadline back?",
+      "mmPhonetic": "ဂျတ်စ်တ် ဆို အိုင် ဒွန့်တ် မစ်စ်-ခန်-စထရူး အန်-နီ-သင်း၊ ဝန် ယူ ဆေး အစ် မိုက် ဘီ ဒစ်ဖ်-ဖီ-ခါ့လ်တ်၊ ရှွတ်ဒ် ဝီ ပွတ်ရှ် ဒီ ဒက်ဒ်-လိုင်း ဘက်ခ်?",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u8-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Briefing an Overseas Visitor on Yangon Etiquette",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၁) — ရန်ကုန်လာမည့် နိုင်ငံခြားဧည့်သည်ကို ကျင့်ဝတ်ရှင်းပြခြင်း",
+      "partnerName": "Emma",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "I'm so excited for my first client meeting in Yangon tomorrow! Is there any local business etiquette I should keep in mind?",
+      "partnerLineMm": "မနက်ဖြန် ရန်ကုန်မှာ ပထမဆုံး ဖောက်သည်အစည်းအဝေးတက်ရမှာ အရမ်းစိတ်လှုပ်ရှားနေပြီ! ကျွန်မ သတိထားသင့်တဲ့ ဒေသခံလုပ်ငန်းခွင်ကျင့်ဝတ်တွေ ရှိလားရှင့်။",
+      "userPromptEn": "Share two helpful tips: greet senior hosts warmly first (respecting hierarchy), and avoid putting anyone on the spot with overly blunt criticism in public.",
+      "userPromptMm": "အကြီးတန်းအိမ်ရှင်များကို အရင်နှုတ်ဆက်ခြင်း (hierarchy လေးစားခြင်း) နှင့် လူရှေ့တွင် တိုက်ရိုက်ပြင်းထန်စွာ ဝေဖန်ခြင်းကို ရှောင်ကြဉ်ရန် Emma ကို နွေးထွေးစွာ ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "etiquette",
+        "hierarchy",
+        "senior",
+        "respect"
+      ]
+    },
+    {
+      "id": "b2-u8-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Reframing Blunt European Feedback",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၂) — တိုက်ရိုက်ဝေဖန်ချက်ကို နားလည်ပေးနိုင်အောင် ရှင်းပြခြင်း",
+      "partnerName": "Ko Htet",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Did you hear Lars say my slide deck was 'too cluttered'? I feel like he's angry with me.",
+      "partnerLineMm": "Lars က ကျွန်တော့်ဆလိုက်တွေ 'အရမ်းရှုပ်နေတယ်' လို့ ပြောသွားတာ ကြားလိုက်လား။ သူ ကျွန်တော့်ကို စိတ်ဆိုးနေသလို ခံစားရတယ်။",
+      "userPromptEn": "Reassure Ko Htet not to misconstrue Dutch directness as anger, explain it takes time to get used to blunt styles, and focus on the helpful edit.",
+      "userPromptMm": "ဒတ်ချ်လူမျိုးတို့၏ တိုက်ရိုက်ပြောဆိုမှုကို စိတ်ဆိုးသည်ဟု လွဲမှားမကောက်ယူရန်နှင့် ထိုပုံစံနှင့်အသားကျရန် အချိန်ယူရတတ်ကြောင်း ကိုထက်ကို အားပေးရှင်းပြပါ။",
+      "expectedKeywords": [
+        "misconstrue",
+        "directness",
+        "personal",
+        "used to"
+      ]
+    },
+    {
+      "id": "b2-u8-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Best Cultural Bridge Question",
+      "titleMm": "အကောင်းဆုံး ယဉ်ကျေးမှုပေါင်းကူးမေးခွန်းကို ရွေးပါ",
+      "promptEn": "During an international call, your partner stays quiet after you propose a tight deadline. What is the best B2 response?",
+      "promptMm": "နိုင်ငံတကာအစည်းအဝေးတွင် တင်းကျပ်သောအချိန်ဇယား အဆိုပြုပြီးနောက် မိတ်ဖက်ဘက်က တိတ်ဆိတ်နေပါသည်။ အကောင်းဆုံး B2 တုံ့ပြန်မှုမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Great, silence means you agree—see you Friday!",
+          "textMm": "ကောင်းပြီ၊ တိတ်နေတာ သဘောတူတယ်ဆိုတော့ သောကြာနေ့တွေ့မယ်!"
+        },
+        {
+          "id": "b",
+          "textEn": "Before we lock this in, I'd love to check whether Friday feels realistic for your team, or if you'd prefer to confirm in writing after the call.",
+          "textMm": "အတည်မပြုခင် သောကြာနေ့က ခင်ဗျားတို့အဖွဲ့အတွက် လက်တွေ့ဖြစ်နိုင်မလား၊ ဒါမှမဟုတ် ဖုန်းချပြီးမှ စာနဲ့ပြန်အတည်ပြုပေးချင်လား မေးချင်ပါတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Why aren't you saying anything? Speak up!",
+          "textMm": "ဘာလို့ ဘာမှမပြောတာလဲ? ပွင့်ပွင့်လင်းလင်းပြောလေ!"
+        },
+        {
+          "id": "d",
+          "textEn": "I guess your microphone is broken.",
+          "textMm": "ခင်ဗျားမိုက်ခရိုဖုန်း ပျက်နေပြီထင်တယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Culturally intelligent! Offering a low-pressure check or written confirmation lets indirect communicators share honest concerns comfortably.",
+      "feedbackMm": "ယဉ်ကျေးမှုနားလည်မှု အလွန်ကောင်းပါတယ်။ ဖိအားမပေးဘဲ မေးမြန်းတာ ဒါမှမဟုတ် စာနဲ့ပြန်အတည်ပြုခွင့်ပေးတာက သွယ်ဝိုက်ပြောတတ်သူတွေအတွက် အဆင်ပြေစေပါတယ်။"
+    },
+    {
+      "id": "b2-u8-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Cultural Phrases to Their Meanings",
+      "titleMm": "ယဉ်ကျေးမှုဆက်ဆံရေးစကားစုများနှင့် ဆိုလိုရင်းကို တွဲပါ",
+      "promptEn": "Pair each phrase with the cross-cultural skill it demonstrates.",
+      "promptMm": "စကားစုတစ်ခုစီကို ၎င်းဖော်ပြသော နိုင်ငံတကာဆက်ဆံရေးကျွမ်းကျင်မှုနှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "I'm still getting used to…",
+          "right": "Describe active cultural adaptation"
+        },
+        {
+          "id": "p2",
+          "left": "Just so I don't misconstrue…",
+          "right": "Verify hidden nuance politely"
+        },
+        {
+          "id": "p3",
+          "left": "Rarely do people here…",
+          "right": "Highlight an unspoken local norm"
+        },
+        {
+          "id": "p4",
+          "left": "Let's confirm status in writing.",
+          "right": "Prevent indirect/direct confusion"
+        }
+      ],
+      "feedbackEn": "All four matched! You can rely on these four moves in any international team.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ နိုင်ငံတကာအဖွဲ့တိုင်းမှာ ဒီနည်းလမ်း (၄) ခုကို စိတ်ချလက်ချ သုံးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u8-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build an Adaptation Sentence",
+      "titleMm": "လိုက်လျောညီထွေဖြစ်မှုဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the chunks accurately using 'get used to + V-ing'.",
+      "promptMm": "'get used to + V-ing' ကို မှန်ကန်စွာသုံးပြီး ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "အစည်းအဝေးတွေမှာ တိုက်ရိုက်ဝေဖန်ချက်တွေကို လက်ခံရတာနဲ့ အသားကျဖို့ ကျွန်တော်အချိန်အနည်းငယ် ယူခဲ့ရတယ်။",
+      "scrambledWords": [
+        "receiving direct feedback",
+        "It took me",
+        "in meetings.",
+        "a while to get used to"
+      ],
+      "correctOrder": [
+        "It took me",
+        "a while to get used to",
+        "receiving direct feedback",
+        "in meetings."
+      ],
+      "feedbackEn": "Smooth and accurate! 'Get used to receiving' flows naturally in spoken English.",
+      "feedbackMm": "ချောမွေ့မှန်ကန်ပါတယ်။ 'get used to receiving' ကို သဘာဝကျကျ သုံးနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u8-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "It took me a while to get used to + V-ing",
+          "mm": "…ခြင်းနှင့် အသားကျဖို့ အချိန်အတော်လေး ယူခဲ့ရတယ်"
+        },
+        {
+          "en": "Just so I don't misconstrue anything…",
+          "mm": "ဘာကိုမှ လွဲမှားမကောက်ယူမိအောင်…"
+        },
+        {
+          "en": "Rarely do junior staff interrupt…",
+          "mm": "ဂျူနီယာဝန်ထမ်းတွေ ဖြတ်ပြောခဲပါတယ်…"
+        }
+      ],
+      "closingNoteEn": "Next, read an insightful essay on high-context vs. low-context communication across global workplaces.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ နိုင်ငံတကာလုပ်ငန်းခွင်တွေက High-Context နဲ့ Low-Context ဆက်သွယ်ရေးပုံစံတွေအကြောင်း ဆောင်းပါးကို ဖတ်ရှုကြပါမယ်။"
+    }
+  ]
+}

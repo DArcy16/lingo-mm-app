@@ -1,0 +1,227 @@
+{
+  "lessonId": "c1-u6-l1",
+  "unitId": "c1-u6",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Bioethics Lexicon & Precautionary Precision",
+  "titleMm": "ဇီဝကျင့်ဝတ် ဝေါဟာရများနှင့် ကြိုတင်ကာကွယ်မှုဆိုင်ရာ တိကျသော ဝါကျတည်ဆောက်ပုံ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u6-l2",
+  "slides": [
+    {
+      "id": "c1-u6-l1-s1",
+      "type": "intro",
+      "titleEn": "Where Innovation Meets Ethical Guardrails",
+      "titleMm": "ဆန်းသစ်တီထွင်မှုနှင့် ကျင့်ဝတ်ဆိုင်ရာ စည်းမျဉ်းများ ဆုံတွေ့ရာ",
+      "scenarioEn": "You are advising a regional medical ethics board reviewing a breakthrough gene-editing therapy and an autonomous AI diagnostic system.",
+      "scenarioMm": "သင်သည် မျိုးဗီဇပြုပြင်ကုသမှုအသစ်နှင့် ကိုယ်ပိုင်ဆုံးဖြတ်ချက်ချနိုင်သော AI ရောဂါရှာဖွေရေးစနစ်တစ်ခုကို စိစစ်နေသည့် ဒေသတွင်း ဆေးဘက်ဆိုင်ရာ ကျင့်ဝတ်ဘုတ်အဖွဲ့အား အကြံပေးနေပါသည်။",
+      "goalEn": "Master 6 high-register scientific & bioethics terms and frame nuanced ethical conditions using 'Albeit', 'Contingent upon', and 'Lest'.",
+      "goalMm": "အဆင့်မြင့် သိပ္ပံနှင့် ဇီဝကျင့်ဝတ် ဝေါဟာရ ၆ လုံးကို ကျွမ်းကျင်စွာ အသုံးပြုပြီး 'Albeit'၊ 'Contingent upon' နှင့် 'Lest' တို့ဖြင့် ကျင့်ဝတ်ဆိုင်ရာ ကန့်သတ်ချက်များကို တိကျစွာ ရေးသားပြောဆိုနိုင်ရန်။",
+      "previewWords": [
+        "efficacy",
+        "precedent",
+        "oversight",
+        "irreversible",
+        "consent",
+        "autonomous"
+      ]
+    },
+    {
+      "id": "c1-u6-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Bioethics & Frontier Tech Vocabulary",
+      "titleMm": "အဓိက ဇီဝကျင့်ဝတ်နှင့် ခေတ်ရှေ့ပြေး နည်းပညာ ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "efficacy",
+          "ipa": "/ˈef.ɪ.kə.si/",
+          "mm": "ထိရောက်မှုစွမ်းအား (အထူးသဖြင့် ဆေးဝါး သို့မဟုတ် ကုထုံး၏ အာနိသင်)",
+          "exampleEn": "Early trials demonstrated strong clinical efficacy, albeit within a small patient cohort.",
+          "exampleMm": "ကနဦး စမ်းသပ်မှုများတွင် လူနာအရေအတွက် နည်းပါးသော်ငြားလည်း ဆေးဘက်ဆိုင်ရာ ထိရောက်မှုစွမ်းအား မြင့်မားကြောင်း ပြသနိုင်ခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "precedent",
+          "ipa": "/ˈpres.ɪ.dənt/",
+          "mm": "ရှေ့ပြေးစံနမူနာ (နောင်တွင် ကိုးကားလိုက်နာရမည့် အစဉ်အလာ)",
+          "exampleEn": "Approving unverified gene edits would set a dangerous regulatory precedent.",
+          "exampleMm": "အတည်မပြုရသေးသော မျိုးဗီဇပြုပြင်မှုများကို ခွင့်ပြုလိုက်ခြင်းသည် အန္တရာယ်များသော စည်းမျဉ်းဆိုင်ရာ ရှေ့ပြေးစံနမူနာတစ်ခု ဖြစ်သွားနိုင်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "oversight",
+          "ipa": "/ˈəʊ.və.saɪt/",
+          "mm": "ကြီးကြပ်စစ်ဆေးမှု (စည်းမျဉ်းနှင့်အညီ ဖြစ်စေရန် စောင့်ကြည့်ထိန်းကျောင်းခြင်း)",
+          "exampleEn": "Independent oversight is essential whenever algorithms influence clinical decisions.",
+          "exampleMm": "အယ်လ်ဂိုရီသမ်များက ဆေးဘက်ဆိုင်ရာ ဆုံးဖြတ်ချက်များအပေါ် သက်ရောက်မှုရှိသည့်အခါတိုင်း လွတ်လပ်သော ကြီးကြပ်စစ်ဆေးမှုသည် မရှိမဖြစ် လိုအပ်ပါသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "irreversible",
+          "ipa": "/ˌɪr.ɪˈvɜː.sə.bəl/",
+          "mm": "နောက်ပြန်လှည့်၍မရသော (မူလအခြေအနေသို့ ပြန်ပြင်၍မရနိုင်သော)",
+          "exampleEn": "Bioethicists caution against interventions that introduce irreversible hereditary changes.",
+          "exampleMm": "ဇီဝကျင့်ဝတ်ပညာရှင်များက နောက်ပြန်လှည့်၍မရသော မျိုးရိုးလိုက် ပြောင်းလဲမှုများ ဖြစ်ပေါ်စေမည့် ကြားဝင်ကုသမှုများကို သတိပေးထားကြသည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "consent",
+          "ipa": "/kənˈsent/",
+          "mm": "သဘောတူခွင့်ပြုချက် (အချက်အလက်အပြည့်အစုံ သိရှိပြီးမှ ပေးသော ခွင့်ပြုချက်)",
+          "exampleEn": "Deployment remains contingent upon obtaining explicit informed consent from every participant.",
+          "exampleMm": "လက်တွေ့အသုံးချမှုသည် ပါဝင်သူတိုင်းထံမှ ရှင်းလင်းတိကျသော သိရှိနားလည်မှုဖြင့် သဘောတူခွင့်ပြုချက် ရရှိခြင်းအပေါ်တွင်သာ မူတည်နေပါသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "autonomous",
+          "ipa": "/ɔːˈtɒn.ə.məs/",
+          "mm": "ကိုယ်ပိုင်ဆုံးဖြတ်ချက်ဖြင့် လုပ်ဆောင်နိုင်သော (လူသားတိုက်ရိုက်ထိန်းချုပ်မှုမပါဘဲ အလုပ်လုပ်သော)",
+          "exampleEn": "Hospitals rarely grant fully autonomous authority to diagnostic software without human review.",
+          "exampleMm": "ဆေးရုံများသည် လူသားဆရာဝန်၏ ပြန်လည်စစ်ဆေးမှုမပါဘဲ ရောဂါရှာဖွေရေးဆော့ဖ်ဝဲများကို အပြည့်အဝ ကိုယ်ပိုင်ဆုံးဖြတ်ခွင့် ပေးလေ့မရှိပါ။",
+          "partOfSpeech": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "c1-u6-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Concession, Preconditions & Precautionary 'Lest'",
+      "titleMm": "လိုက်လျောခြင်း၊ ကြိုတင်သတ်မှတ်ချက်နှင့် 'Lest' သုံး ကြိုတင်ကာကွယ်မှု ဝါကျများ",
+      "ruleTitleEn": "Albeit + Adj/Phrase | Contingent upon + N/V-ing | Lest + S + V1",
+      "ruleTitleMm": "Albeit (ဖြစ်သော်ငြားလည်း) | Contingent upon (အပေါ်မူတည်၍) | Lest (မဖြစ်စေရန်အလို့ငှာ)",
+      "explanationEn": "In C1 scientific and policy discourse, 'albeit' introduces a concise concession without a full finite verb ('albeit costly', 'albeit with caveats'). 'Contingent upon' states a strict precondition. 'Lest' takes the bare infinitive (subjunctive) or 'should + V1' to express avoiding an undesirable outcome.",
+      "explanationMm": "C1 အဆင့် သိပ္ပံနှင့် မူဝါဒရေးရာ အသုံးအနှုန်းများတွင် 'albeit' ကို ကြိယာအပြည့်မပါဘဲ တိုတောင်းစွာ လိုက်လျောဖော်ပြရန် ('albeit limited') သုံးသည်။ 'contingent upon' သည် တင်းကျပ်သော ကြိုတင်သတ်မှတ်ချက်ကို ဖော်ပြပြီး 'lest' ၏နောက်တွင် ကြိယာမူရင်း (V1) သို့မဟုတ် 'should + V1' လိုက်ကာ မလိုလားအပ်သော အကျိုးဆက် မဖြစ်စေရန် ကြိုတင်ကာကွယ်သည့် အဓိပ္ပာယ်ကို ပေးသည်။",
+      "formula": "Albeit + [Adj/Phrase]  |  be contingent upon + [N/V-ing]  |  Lest + [Subject] + [(should) + V1]",
+      "examples": [
+        {
+          "en": "The vaccine showed remarkable efficacy, albeit at a prohibitive storage cost.",
+          "mm": "ကာကွယ်ဆေးသည် သိုလှောင်စရိတ် အလွန်မြင့်မားသော်ငြားလည်း ထူးခြားသော ထိရောက်မှုစွမ်းအားကို ပြသနိုင်ခဲ့သည်။"
+        },
+        {
+          "en": "Clinical rollout is contingent upon independent safety oversight.",
+          "mm": "ဆေးခန်းများတွင် လက်တွေ့အသုံးချခွင့်သည် လွတ်လပ်သော ဘေးကင်းရေး ကြီးကြပ်စစ်ဆေးမှုအပေါ်တွင် မူတည်ပါသည်။"
+        },
+        {
+          "en": "Regulators paused the trial lest irreversible side effects emerge.",
+          "mm": "နောက်ပြန်လှည့်၍မရသော ဘေးထွက်ဆိုးကျိုးများ ပေါ်ပေါက်မလာစေရန်အလို့ငှာ စည်းကမ်းထိန်းသိမ်းရေးအဖွဲ့က စမ်းသပ်မှုကို ခေတ္တရပ်ဆိုင်းလိုက်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u6-l1-s4",
+      "type": "mcq",
+      "titleEn": "Check 1: Choosing the Exact C1 Register",
+      "titleMm": "စစ်ဆေးချက် ၁ - တိကျသော C1 အသုံးအနှုန်း ရွေးချယ်ခြင်း",
+      "promptEn": "Which sentence uses 'albeit' grammatically and accurately in a C1 scientific report?",
+      "promptMm": "C1 အဆင့် သိပ္ပံအစီရင်ခံစာတစ်ခုတွင် 'albeit' ကို သဒ္ဒါမှန်ကန်ပြီး တိကျစွာ အသုံးပြုထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The AI model improved diagnostic speed, albeit it lacked rural hospital data.",
+          "textMm": "AI မော်ဒယ်သည် ရောဂါရှာဖွေမှု မြန်ဆန်စေသော်လည်း (clause အပြည့်ထည့်ထားသည်)။"
+        },
+        {
+          "id": "b",
+          "textEn": "The AI model improved diagnostic speed, albeit with lower accuracy in rare cases.",
+          "textMm": "AI မော်ဒယ်သည် ရှားပါးရောဂါများတွင် တိကျမှု လျော့နည်းသော်ငြားလည်း ရောဂါရှာဖွေမှု မြန်ဆန်စေခဲ့သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Albeit the ethics board approved the study, funding was delayed.",
+          "textMm": "ကျင့်ဝတ်ဘုတ်အဖွဲ့က ခွင့်ပြုသော်လည်း (albeit ကို ဝါကျအစ clause အပြည့်ဖြင့် သုံးထားသည်)။"
+        },
+        {
+          "id": "d",
+          "textEn": "The trial paused albeit irreversible risks.",
+          "textMm": "နောက်ပြန်လှည့်မရသော အန္တရာယ်များကြောင့် (အဓိပ္ပာယ်လွဲနေသည်)။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'Albeit' is followed by an adjective, adverb, or prepositional phrase ('albeit with lower accuracy'), never a full finite subject+verb clause.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'Albeit' ၏နောက်တွင် နာမဝိသေသန၊ ကြိယာဝိသေသန သို့မဟုတ် ဝိဘတ်စကားစု ('albeit with lower accuracy') သာ လိုက်ရပြီး ကတ္တား+ကြိယာအပြည့်ပါသော ဝါကျပိုင်း မလိုက်ရပါ။",
+      "srsSeed": {
+        "en": "albeit",
+        "mm": "...ဖြစ်သော်ငြားလည်း (တိုတောင်းသော လိုက်လျောမှု)",
+        "exampleEn": "The AI model improved diagnostic speed, albeit with lower accuracy in rare cases."
+      }
+    },
+    {
+      "id": "c1-u6-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Check 2: Type the Precautionary Structure",
+      "titleMm": "စစ်ဆေးချက် ၂ - ကြိုတင်ကာကွယ်မှု ဝါကျပုံစံကို ရိုက်ထည့်ပါ",
+      "promptEn": "Type the exact two missing words to complete the formal bioethics guideline.",
+      "promptMm": "တရားဝင် ဇီဝကျင့်ဝတ် လမ်းညွှန်ချက်ဝါကျ ပြည့်စုံစေရန် လိုအပ်သော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Clinical deployment remains ",
+        " upon independent oversight, ",
+        " a dangerous regulatory precedent be set."
+      ],
+      "correctAnswers": [
+        "contingent",
+        "lest"
+      ],
+      "hintMm": "ပထမကွက်လပ်အတွက် 'အပေါ်မူတည်သော' (c...) နှင့် ဒုတိယကွက်လပ်အတွက် '...မဖြစ်စေရန်အလို့ငှာ' (l...) ကို သုံးပါ။",
+      "feedbackEn": "Excellent precision! 'Contingent upon' sets the strict condition, and 'lest ... be set' uses the formal subjunctive passive.",
+      "feedbackMm": "အလွန်တိကျပါသည်။ 'Contingent upon' သည် တင်းကျပ်သော ကြိုတင်သတ်မှတ်ချက်ကို ဖော်ပြပြီး 'lest ... be set' သည် တရားဝင် subjunctive passive ပုံစံဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u6-l1-s6",
+      "type": "word_order",
+      "titleEn": "Check 3: Assemble a C1 Precautionary Sentence",
+      "titleMm": "စစ်ဆေးချက် ၃ - C1 ကြိုတင်ကာကွယ်မှု ဝါကျကို စီစဉ်တည်ဆောက်ပါ",
+      "promptEn": "Arrange the clauses into a formal bioethics warning.",
+      "promptMm": "စကားစုများကို တရားဝင် ဇီဝကျင့်ဝတ် သတိပေးချက်ဝါကျတစ်ကြောင်း ဖြစ်အောင် စီပါ။",
+      "meaningMm": "ကိုယ်ပိုင်ဆုံးဖြတ်ချက်ချသော ဆော့ဖ်ဝဲသည် လူသားကြီးကြပ်မှုကို ကျော်လွန်မသွားစေရန်အလို့ငှာ ဘုတ်အဖွဲ့က တင်းကျပ်သော ကန့်သတ်ချက်များ ချမှတ်ခဲ့သည်။",
+      "scrambledWords": [
+        "lest",
+        "imposed strict limits",
+        "human oversight.",
+        "The board",
+        "override",
+        "autonomous software"
+      ],
+      "correctOrder": [
+        "The board",
+        "imposed strict limits",
+        "lest",
+        "autonomous software",
+        "override",
+        "human oversight."
+      ],
+      "feedbackEn": "Clean C1 syntax! Notice the bare infinitive 'override' (not 'overrides') after 'lest autonomous software'.",
+      "feedbackMm": "C1 သဒ္ဒါတည်ဆောက်ပုံ အလွန်သပ်ရပ်ပါသည်။ 'lest autonomous software' နောက်တွင် 'overrides' မဟုတ်ဘဲ မူရင်းကြိယာ 'override' ကို သုံးထားသည်ကို သတိပြုပါ။"
+    },
+    {
+      "id": "c1-u6-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Complete",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "efficacy / precedent / oversight",
+          "mm": "ထိရောက်မှုစွမ်းအား / ရှေ့ပြေးစံနမူနာ / ကြီးကြပ်စစ်ဆေးမှု"
+        },
+        {
+          "en": "irreversible / consent / autonomous",
+          "mm": "နောက်ပြန်လှည့်၍မရသော / သဘောတူခွင့်ပြုချက် / ကိုယ်ပိုင်ဆုံးဖြတ်လုပ်ဆောင်နိုင်သော"
+        },
+        {
+          "en": "Albeit + Adj/Phrase",
+          "mm": "...ဖြစ်သော်ငြားလည်း (တိုတောင်းသော လိုက်လျောမှု)"
+        },
+        {
+          "en": "be contingent upon + N/V-ing",
+          "mm": "...အပေါ်တွင် တင်းကျပ်စွာ မူတည်နေသည်"
+        },
+        {
+          "en": "Lest + Subject + (should) + V1",
+          "mm": "...မဖြစ်ပေါ်စေရန်အလို့ငှာ (ကြိုတင်ကာကွယ်မှု)"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a hospital bioethics committee debating an AI-assisted gene-therapy pilot at natural academic speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် AI အကူအညီသုံး မျိုးဗီဇကုထုံး စမ်းသပ်မှုတစ်ခုအကြောင်း ဆွေးနွေးနေသည့် ဆေးရုံဇီဝကျင့်ဝတ်ကော်မတီ၏ အစည်းအဝေးကို နားထောင်ကြည့်ပါမည်။"
+    }
+  ]
+}

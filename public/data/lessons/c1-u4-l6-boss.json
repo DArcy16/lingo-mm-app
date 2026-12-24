@@ -1,0 +1,268 @@
+{
+  "lessonId": "c1-u4-l6",
+  "unitId": "c1-u4",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "C1 Unit 4 Boss Challenge: Behavioral Economics",
+  "titleMm": "C1 Unit 4 စိန်ခေါ်မှုစာမေးပွဲ - အပြုအမူဆိုင်ရာ စီးပွားရေးပညာ",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u5-l1",
+  "slides": [
+    {
+      "id": "c1-u4-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: 'So + Adj' Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၁ - 'So + Adj' ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "promptEn": "Which sentence applies 'So + adjective' inversion accurately?",
+      "promptMm": "'So + adjective' ရှေ့နောက်ပြောင်းသဒ္ဒါကို မှန်ကန်စွာသုံးထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "So pervasive confirmation bias is that teams miss red flags.",
+          "textMm": "So pervasive confirmation bias is that teams miss red flags."
+        },
+        {
+          "id": "b",
+          "textEn": "So pervasive is confirmation bias that teams miss red flags.",
+          "textMm": "So pervasive is confirmation bias that teams miss red flags."
+        },
+        {
+          "id": "c",
+          "textEn": "Such pervasive is confirmation bias that teams miss red flags.",
+          "textMm": "Such pervasive is confirmation bias that teams miss red flags."
+        },
+        {
+          "id": "d",
+          "textEn": "So is pervasive confirmation bias that teams miss red flags.",
+          "textMm": "So is pervasive confirmation bias that teams miss red flags."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! The exact pattern is 'So + adjective + is/are + Subject + that…'.",
+      "feedbackMm": "မှန်ပါတယ်။ မှန်ကန်သောပုံစံမှာ 'So + adjective + is/are + Subject + that…' ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u4-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Behavioral Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၂ - အပြုအမူဆိုင်ရာဝေါဟာရ",
+      "promptEn": "Type the adjective meaning 'contrary to what common sense or intuition would expect'.",
+      "promptMm": "'သာမန်အတွေးနှင့် ဆန့်ကျင်ဘက်ဖြစ်နေသော' ဟု အဓိပ္ပာယ်ရသော နာမဝိသေသနကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Offering fewer subscription plans produced a ",
+        " surge in conversions."
+      ],
+      "correctAnswers": [
+        "counterintuitive"
+      ],
+      "hintMm": "counter + intuitive (c... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Counterintuitive' is one of the highest-utility C1 analytical adjectives.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: 'Such is' Cause & Effect",
+      "titleMm": "စိန်ခေါ်မှု ၃ - 'Such is' အကြောင်းအကျိုးဝါကျ",
+      "promptEn": "Arrange the words to build an inverted 'Such is…' sentence.",
+      "promptMm": "'Such is…' ရှေ့နောက်ပြောင်းဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "မပြောင်းလဲလိုသည့်အရှိန်၏ စွမ်းအားကြီးမားလွန်းသဖြင့် ပုံသေရွေးချယ်မှုများက ပါဝင်မှုကို နှစ်ဆတိုးစေသည်။",
+      "scrambledWords": [
+        "is",
+        "double",
+        "power",
+        "inertia",
+        "Such",
+        "that",
+        "of",
+        "the",
+        "defaults",
+        "enrollment."
+      ],
+      "correctOrder": [
+        "Such",
+        "is",
+        "the",
+        "power",
+        "of",
+        "inertia",
+        "that",
+        "defaults",
+        "double",
+        "enrollment."
+      ],
+      "feedbackEn": "Flawless C1 inversion!",
+      "feedbackMm": "C1 ရှေ့နောက်ပြောင်းဝါကျ အလွန်တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Ethical Choice Architecture",
+      "titleMm": "စိန်ခေါ်မှု ၄ - ကျင့်ဝတ်နှင့်ညီသော ရွေးချယ်မှုဗိသုကာ",
+      "promptEn": "Decide if the following behavioral-economics distinction is True or False.",
+      "promptMm": "အောက်ပါ အပြုအမူဆိုင်ရာစီးပွားရေးခွဲခြားချက် မှန်/မှား ရွေးပါ။",
+      "statementEn": "A true behavioral nudge preserves freedom of choice while making the beneficial option easier, rather than trapping users in hidden subscriptions.",
+      "statementMm": "စစ်မှန်သော Nudge သည် အသုံးပြုသူများကို လျှို့ဝှက်စာရင်းသွင်းမှုထဲ ထောင်ချောက်ဆင်ခြင်းမဟုတ်ဘဲ ရွေးချယ်ခွင့်လွတ်လပ်မှုကို ထိန်းသိမ်းကာ အကျိုးရှိသောရွေးချယ်မှုကို ပိုမိုလွယ်ကူစေသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Preserving transparent freedom of choice separates ethical nudging from manipulation.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Decision-Science Lexis",
+      "titleMm": "စိန်ခေါ်မှု ၅ - ဆုံးဖြတ်ချက်သိပ္ပံ ဝေါဟာရများ",
+      "promptEn": "Match each C1 behavioral term with its Myanmar meaning.",
+      "promptMm": "C1 အပြုအမူဆိုင်ရာဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "heuristic",
+          "rightMm": "အမြန်ဆုံးဖြတ်ရန် ဦးနှောက်သုံးသော ဖြတ်လမ်းနည်း"
+        },
+        {
+          "id": "m2",
+          "leftEn": "anchoring",
+          "rightMm": "ပထမဆုံးမြင်ရသော ကိန်းဂဏန်း/စံနှုန်းကို စွဲမှတ်ခြင်း"
+        },
+        {
+          "id": "m3",
+          "leftEn": "sunk cost",
+          "rightMm": "ပြန်လည်မရရှိနိုင်တော့သည့် ကုန်ကျပြီးစရိတ်"
+        },
+        {
+          "id": "m4",
+          "leftEn": "pre-commitment",
+          "rightMm": "အနာဂတ်စိတ်ယိုင်မှုကိုကာကွယ်ရန် ကြိုတင်ကတိကဝတ်ချမှတ်ထားခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်စွာ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Strategy Listening Check",
+      "titleMm": "စိန်ခေါ်မှု ၆ - မဟာဗျူဟာနားထောင်မှုစစ်ဆေးခြင်း",
+      "promptEn": "Listen to the advisor's analysis. Which bias explains why the committee keeps funding the underperforming app?",
+      "promptMm": "အကြံပေး၏ သုံးသပ်ချက်ကို နားထောင်ပါ။ ကော်မတီက မအောင်မြင်သောအက်ပ်ကို ဆက်လက်ရန်ပုံငွေထည့်နေရခြင်းမှာ မည်သည့်ဘက်လိုက်ချက်ကြောင့်နည်း။",
+      "audioText": "Because the team poured eighteen months into the legacy app, loss aversion and sunk-cost thinking are making them ignore clear user churn data.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Choice overload from too many pricing tiers",
+          "textMm": "ဈေးနှုန်းအဆင့်များလွန်းခြင်းကြောင့် ရွေးချယ်စရာရှုပ်ထွေးမှု"
+        },
+        {
+          "id": "b",
+          "textEn": "Loss aversion and sunk-cost thinking tied to past effort",
+          "textMm": "ကုန်ဆုံးပြီးအချိန်ကြိုးစားမှုနှင့် ဆက်စပ်သော ဆုံးရှုံးမှုရှောင်ကြဉ်စိတ်နှင့် ကုန်ကျပြီးစရိတ်ဘက်လိုက်မှု"
+        },
+        {
+          "id": "c",
+          "textEn": "Anchoring on a competitor's low subscription price",
+          "textMm": "ပြိုင်ဘက်၏ ဈေးနှုန်းနိမ့်မှုကို စံနှုန်းအဖြစ်စွဲမှတ်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Lack of pre-commitment payday transfers",
+          "textMm": "လစာထုတ်ရက် အလိုအလျောက်ငွေလွှဲမှု မရှိခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Eighteen months of past effort triggered loss aversion and sunk-cost thinking.",
+      "feedbackMm": "မှန်ပါတယ်။ ၁၈ လကြာ ကြိုးစားထားမှုကြောင့် ဆုံးရှုံးမှုရှောင်ကြဉ်စိတ်နှင့် ကုန်ကျပြီးစရိတ်ဘက်လိုက်မှု ဖြစ်ပေါ်နေခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u4-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Core Economics Noun",
+      "titleMm": "စိန်ခေါ်မှု ၇ - အဓိကစီးပွားရေးဝေါဟာရ",
+      "promptEn": "Type the noun meaning 'a reward or motivating factor that encourages a specific behavior'.",
+      "promptMm": "'အပြုအမူတစ်ခုကို လှုံ့ဆော်အားပေးသည့် အကျိုးခံစားခွင့်' ဟု အဓိပ္ပာယ်ရသော နာမ်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Poorly structured sales ",
+        "s can reward short-term clicks instead of long-term retention."
+      ],
+      "correctAnswers": [
+        "incentive"
+      ],
+      "hintMm": "i... ဖြင့်စသည် (s မထည့်ပါနှင့်—အနောက်တွင် s ပါပြီးဖြစ်သည်)",
+      "feedbackEn": "Spot on! Aligning 'incentives' is at the heart of behavioral economics.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Executive Analytical Register",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အမှုဆောင်သုံးသပ်ချက်အဆင့်",
+      "promptEn": "Which sentence best expresses a C1 behavioral diagnosis for a board memo?",
+      "promptMm": "ဘုတ်အဖွဲ့မှတ်တမ်းအတွက် အသင့်တော်ဆုံး C1 အပြုအမူသုံးသပ်ချက်ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Little wonder that automatic defaults outperform voluntary forms when cognitive friction is high.",
+          "textMm": "Little wonder that automatic defaults outperform voluntary forms when cognitive friction is high."
+        },
+        {
+          "id": "b",
+          "textEn": "No surprise automatic defaults are way better because people are super lazy.",
+          "textMm": "No surprise automatic defaults are way better because people are super lazy."
+        },
+        {
+          "id": "c",
+          "textEn": "So inertia is strong that nobody changes defaults.",
+          "textMm": "So inertia is strong that nobody changes defaults."
+        },
+        {
+          "id": "d",
+          "textEn": "Such persuasive are defaults that users never opt out.",
+          "textMm": "Such persuasive are defaults that users never opt out."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Polished and exact! Notice why C and D fail ('So + adj + is', 'Such + is + noun').",
+      "feedbackMm": "တိကျသပ်ရပ်သော C1 ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Closing Decision Principle",
+      "titleMm": "စိန်ခေါ်မှု ၉ - ဆုံးဖြတ်ချက်မူဝါဒ နောက်ဆုံးဝါကျ",
+      "promptEn": "Order the words to complete this C1 behavioral-design insight.",
+      "promptMm": "C1 အပြုအမူဒီဇိုင်းနိဂုံးချုပ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "လှုံ့ဆော်မှုများကို ရေရှည်တန်ဖိုးနှင့် ချိတ်ဆက်ထားမှသာလျှင် အဖွဲ့များသည် ပိုမိုထက်မြက်သောဆုံးဖြတ်ချက်များ ချမှတ်နိုင်မည်။",
+      "scrambledWords": [
+        "teams",
+        "aligning",
+        "with",
+        "Only",
+        "can",
+        "incentives",
+        "by",
+        "better",
+        "make",
+        "value",
+        "choices."
+      ],
+      "correctOrder": [
+        "Only",
+        "by",
+        "aligning",
+        "incentives",
+        "with",
+        "value",
+        "can",
+        "teams",
+        "make",
+        "better",
+        "choices."
+      ],
+      "feedbackEn": "Brilliant finish! You've mastered C1 Unit 4 Behavioral Economics & Decision-Making!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါတယ်! C1 Unit 4 အပြုအမူဆိုင်ရာ စီးပွားရေးပညာကို ကျွမ်းကျင်သွားပါပြီ!"
+    }
+  ]
+}

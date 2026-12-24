@@ -1,0 +1,191 @@
+{
+  "lessonId": "b1-u2-l1",
+  "unitId": "b1-u2",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Opinions & Everyday Debates: Foundation & Core Vocab",
+  "titleMm": "အမြင်များနှင့် နေ့စဉ်ဆွေးနွေးမှုများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u2-l2",
+  "slides": [
+    {
+      "id": "b1-u2-l1-s1",
+      "type": "intro",
+      "titleEn": "Weighing Pros, Cons & Polite Disagreement",
+      "titleMm": "အားသာချက်၊ အားနည်းချက် ချိန်ဆခြင်းနှင့် ယဉ်ကျေးစွာ သဘောထားကွဲလွဲခြင်း",
+      "scenarioEn": "At the B1 level, you move beyond 'I think yes/no' to balancing two sides of an argument using contrast linkers like 'Although' and 'Despite', while respecting the other speaker's viewpoint.",
+      "scenarioMm": "B1 အဆင့်မှာ ရိုးရိုးသဘောတူ/မတူ ပြောတာထက် 'Although', 'Despite' တို့ကိုသုံးပြီး နှစ်ဖက်အမြင်ကို မျှတစွာ ချိန်ဆဆွေးနွေးတတ်ဖို့ လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Learn 6 debate/opinion words and master 'Although + Clause' vs. 'Despite + Noun/V-ing'.",
+      "goalMm": "ဆွေးနွေးငြင်းခုံမှုဆိုင်ရာ ဝေါဟာရ (၆) လုံးနှင့် 'Although + Clause' / 'Despite + Noun/V-ing' သုံးနည်းကို ကျွမ်းကျင်မည်။",
+      "previewWords": [
+        { "word": "perspective", "mm": "အမြင် / ရှုထောင့်", "phonetic": "/pəˈspek.tɪv/" },
+        { "word": "drawback", "mm": "အားနည်းချက် / ဆိုးကျိုး", "phonetic": "/ˈdrɔː.bæk/" },
+        { "word": "compromise", "mm": "အပေးအယူညှိနှိုင်းမှု", "phonetic": "/ˈkɒm.prə.maɪz/" }
+      ]
+    },
+    {
+      "id": "b1-u2-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Vocabulary for Opinions & Debates",
+      "titleMm": "အမြင်ဖလှယ်ခြင်းနှင့် ဆွေးနွေးခြင်းဆိုင်ရာ ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v-perspective",
+          "word": "perspective",
+          "partOfSpeech": "noun",
+          "phonetic": "/pəˈspek.tɪv/",
+          "mm": "ရှုထောင့် / အမြင်",
+          "exampleEn": "From my perspective, flexible hours improve team productivity.",
+          "exampleMm": "ကျွန်တော့်ရှုထောင့်ကကြည့်ရင် အချိန်ညှိလို့ရတဲ့အလုပ်ချိန်က အဖွဲ့ရဲ့စွမ်းဆောင်ရည်ကို တိုးတက်စေတယ်။"
+        },
+        {
+          "id": "v-advantage",
+          "word": "advantage",
+          "partOfSpeech": "noun",
+          "phonetic": "/ədˈvɑːn.tɪdʒ/",
+          "mm": "အားသာချက် / အကျိုးကျေးဇူး",
+          "exampleEn": "One major advantage of online classes is saving commute time.",
+          "exampleMm": "အွန်လိုင်းသင်တန်းတွေရဲ့ အဓိကအားသာချက်တစ်ခုက သွားလာချိန်သက်သာတာပါ။"
+        },
+        {
+          "id": "v-drawback",
+          "word": "drawback",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈdrɔː.bæk/",
+          "mm": "အားနည်းချက် / ချို့ယွင်းချက်",
+          "exampleEn": "The biggest drawback of working from home is feeling isolated.",
+          "exampleMm": "အိမ်ကနေအလုပ်လုပ်ခြင်းရဲ့ အကြီးဆုံးအားနည်းချက်က အထီးကျန်သလို ခံစားရတာပါ။"
+        },
+        {
+          "id": "v-convince",
+          "word": "convince",
+          "partOfSpeech": "verb",
+          "phonetic": "/kənˈvɪns/",
+          "mm": "နားချသည် / ယုံကြည်လက်ခံအောင် ရှင်းပြသည်",
+          "exampleEn": "Her clear data convinced the manager to approve the new plan.",
+          "exampleMm": "သူ့ရဲ့တိကျတဲ့အချက်အလက်တွေက မန်နေဂျာကို အစီအစဉ်အသစ် လက်ခံလာအောင် နားချနိုင်ခဲ့တယ်။"
+        },
+        {
+          "id": "v-compromise",
+          "word": "compromise",
+          "partOfSpeech": "noun / verb",
+          "phonetic": "/ˈkɒm.prə.maɪz/",
+          "mm": "အလယ်အလတ် ညှိနှိုင်းချက် / ညှိနှိုင်းသည်",
+          "exampleEn": "Hybrid work is a fair compromise between home and office.",
+          "exampleMm": "Hybrid အလုပ်စနစ်က အိမ်နဲ့ရုံးကြား မျှတတဲ့ ညှိနှိုင်းမှုတစ်ခုပါ။"
+        },
+        {
+          "id": "v-flexible",
+          "word": "flexible",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈflek.sə.bəl/",
+          "mm": "ပြောင်းလွယ်ပြင်လွယ်ရှိသော",
+          "exampleEn": "Young professionals value a flexible work schedule.",
+          "exampleMm": "လူငယ်ဝန်ထမ်းတွေက ပြောင်းလွယ်ပြင်လွယ်ရှိတဲ့ အလုပ်ချိန်ကို တန်ဖိုးထားကြတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Contrast Linkers: Although vs. Despite",
+      "titleMm": "ဆန့်ကျင်ဘက် ဆက်စကားလုံးများ — Although နှင့် Despite",
+      "ruleTitleEn": "Although + Clause (S + V) vs. Despite + Noun / V-ing",
+      "ruleTitleMm": "Although + ဝါကျအပြည့် (S + V) နှင့် Despite + နာမ် / V-ing",
+      "explanationEn": "Use 'Although' or 'Even though' before a full clause (Subject + Verb). Use 'Despite' or 'In spite of' before a noun, pronoun, or V-ing. Golden rule: NEVER put 'but' in the same sentence after 'Although'!",
+      "explanationMm": "'Although / Even though' နောက်မှာ ဝါကျအပြည့် (Subject + Verb) လိုက်ရပြီး 'Despite / In spite of' နောက်မှာ Noun သို့မဟုတ် V-ing ပဲ လိုက်ရပါတယ်။ အရေးကြီးစည်းမျဉ်း — 'Although' ပါတဲ့ဝါကျထဲမှာ 'but' ကို ဘယ်တော့မှ တွဲမထည့်ပါနဲ့။",
+      "formula": "Although + S + V, S + V. | Despite + Noun / V-ing, S + V.",
+      "examples": [
+        {
+          "en": "Although remote work saves time, it can reduce team bonding.",
+          "mm": "အိမ်ကနေအလုပ်လုပ်တာ အချိန်သက်သာပေမဲ့ အဖွဲ့လိုက်ရင်းနှီးမှုကို လျော့ကျစေနိုင်တယ်။",
+          "highlight": "Although remote work saves time,"
+        },
+        {
+          "en": "Despite the high cost, many people prefer living downtown.",
+          "mm": "ကုန်ကျစရိတ်များပေမဲ့ လူအများစုက မြို့လယ်မှာနေရတာကို ပိုကြိုက်ကြတယ်။",
+          "highlight": "Despite the high cost,"
+        },
+        {
+          "en": "Despite having less experience, he solved the problem quickly.",
+          "mm": "အတွေ့အကြုံနည်းပေမဲ့ သူက ပြဿနာကို မြန်မြန်ဖြေရှင်းနိုင်ခဲ့တယ်။",
+          "highlight": "Despite having"
+        }
+      ]
+    },
+    {
+      "id": "b1-u2-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Contrast Error",
+      "titleMm": "မှန်ကန်သော ဆန့်ကျင်ဘက်ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence uses 'Although' or 'Despite' with correct B1 grammar?",
+      "promptMm": "ဘယ်ဝါကျက 'Although' သို့မဟုတ် 'Despite' ကို သဒ္ဒါမှန်ကန်စွာ သုံးထားသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Although it was raining heavily, but we still went out." },
+        { "id": "b", "textEn": "Despite it was raining heavily, we still went out." },
+        { "id": "c", "textEn": "Despite the heavy rain, we still went out." },
+        { "id": "d", "textEn": "Although the heavy rain, we still went out." }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Spot on! 'Despite' takes a noun phrase ('the heavy rain'), whereas 'Although' takes a clause and never pairs with 'but'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Despite' နောက်မှာ Noun phrase ('the heavy rain') လိုက်ရပြီး 'Although' နောက်မှာ 'but' မထည့်ရပါဘူး။",
+      "srsSeed": {
+        "term": "Despite + Noun / V-ing",
+        "meaningMm": "...ဖြစ်နေသော်လည်း (နာမ် သို့မဟုတ် V-ing နှင့်တွဲသုံး)",
+        "exampleEn": "Despite the heavy rain, we still went out."
+      }
+    },
+    {
+      "id": "b1-u2-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Choose the Right Linker (Typed)",
+      "titleMm": "မှန်ကန်သော ဆက်စကားလုံး ရိုက်ထည့်ပါ",
+      "promptEn": "Type 'Although' or 'Despite' to fit the grammar of each sentence.",
+      "promptMm": "သဒ္ဒါနဲ့ကိုက်ညီအောင် 'Although' သို့မဟုတ် 'Despite' ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " the long commute, she enjoys working at the office."
+      ],
+      "correctAnswers": ["Despite"],
+      "hintMm": "'the long commute' က ကြိယာမပါတဲ့ Noun phrase ဖြစ်လို့ 'Despite' ကို သုံးပါ။",
+      "feedbackEn": "Correct! Since 'the long commute' is a noun phrase (no verb), 'Despite' is the right choice.",
+      "feedbackMm": "မှန်ပါတယ်။ 'the long commute' က Noun phrase ဖြစ်လို့ 'Despite' ကို ရွေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Balanced Opinion Sentence",
+      "titleMm": "မျှတသော အမြင်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to contrast a drawback with an advantage using 'Although'.",
+      "promptMm": "'Although' ကိုသုံးပြီး အားနည်းချက်နဲ့ အားသာချက်ကို နှိုင်းယှဉ်တဲ့ဝါကျ စီပါ။",
+      "meaningMm": "အွန်လိုင်းသင်ယူမှုက အဆင်ပြေပေမဲ့ ကိုယ်တိုင်စည်းကမ်းရှိဖို့ လိုအပ်တယ်။",
+      "scrambledWords": ["online", "requires", "learning", "Although", "convenient,", "is", "it", "self-discipline."],
+      "correctOrder": ["Although", "online", "learning", "is", "convenient,", "it", "requires", "self-discipline."],
+      "feedbackEn": "Clean B1 sentence! Notice how the comma cleanly separates the two clauses without 'but'.",
+      "feedbackMm": "B1 အဆင့် ဝါကျအရမ်းသပ်ရပ်ပါတယ်။ 'but' မလိုဘဲ ကော်မာနဲ့ပဲ ဝါကျနှစ်ခုကို ဆက်ထားပါတယ်။"
+    },
+    {
+      "id": "b1-u2-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Although / Even though + S + V, S + V (NO 'but'!)",
+          "mm": "Although နောက်တွင် ဝါကျအပြည့်လိုက်ပြီး 'but' တွဲမသုံးရ"
+        },
+        {
+          "en": "Despite / In spite of + Noun / V-ing, S + V",
+          "mm": "Despite နောက်တွင် နာမ် သို့မဟုတ် V-ing သာလိုက်ရ"
+        },
+        {
+          "en": "From my perspective / One major advantage / The biggest drawback",
+          "mm": "အမြင်ဖော်ပြခြင်း၊ အားသာချက်နှင့် အားနည်းချက် ထောက်ပြခြင်း"
+        }
+      ],
+      "closingNoteEn": "Next, listen to three colleagues debating remote work vs. office life at natural speed (1.0x).",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လုပ်ဖော်ကိုင်ဖက် (၃) ဦး အိမ်ကအလုပ်လုပ်ခြင်းနဲ့ ရုံးတက်ခြင်းအကြောင်း ဆွေးနွေးကြတာကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "lessonId": "c2-u3-l3",
+  "unitId": "c2-u3",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Epistemology, Critical Inquiry & Evidence Evaluation: Speaking & Shadowing",
+  "titleMm": "အသိပညာသီအိုရီ၊ ဝေဖန်ပိုင်းခြားစုံစမ်းမှုနှင့် အထောက်အထားဆန်းစစ်ခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u3-l4",
+  "slides": [
+    {
+      "id": "c2-u3-l3-s1",
+      "type": "intro",
+      "titleEn": "Challenging Evidence Without Sounding Dismissive",
+      "titleMm": "ပယ်ချသည့်ဟန်မပေါ်ဘဲ အထောက်အထားကို ဝေဖန်ဆန်းစစ်ပြောဆိုခြင်း",
+      "scenarioEn": "In peer reviews and executive risk committees, the strongest thinkers interrogate evidence rigorously while maintaining collegial composure.",
+      "scenarioMm": "သုတေသနသုံးသပ်ပွဲများနှင့် အမှုဆောင်အန္တရာယ်စီမံခန့်ခွဲမှု ကော်မတီများတွင် အထက်မြက်ဆုံး ပညာရှင်များသည် အချင်းချင်းလေးစားမှု မပျက်စေဘဲ အထောက်အထားကို တိကျစွာ မေးခွန်းထုတ်စိစစ်ကြသည်။",
+      "goalEn": "Deliver 'Not least because', inverted counterfactuals, and epistemic hedging fluently at 1.1x pace.",
+      "goalMm": "1.1x မြန်နှုန်းဖြင့် 'Not least because'၊ inverted counterfactuals နှင့် epistemic hedging တို့ကို သဘာဝကျစွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "c2-u3-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C2 Evidence-Audit Model Sentence",
+      "titleMm": "C2 အထောက်အထားစိစစ်မှု စံပြဝါကျ",
+      "targetPhrase": "Until independent replication corroborates the empirical claim, it would be premature to treat correlation as causation.",
+      "syllables": "Un-TIL in-de-PEN-dent rep-li-CA-tion | cor-ROB-o-rates the em-PIR-i-cal claim, | it would be pre-ma-TURE | to treat cor-re-LA-tion as cau-SA-tion.",
+      "mmPhonetic": "အန်-တီးလ် အင်-ဒီ-ပန်း-ဒန့် ရက်ပ်-ပလီ-ကေး-ရှင်း | က-ရော့ဘ်-ဘ-ရိတ်စ် သ အင်-ပီ-ရီ-ကယ်လ် ကလိမ်း | အစ် ဝုဒ် ဘီ ပရီ-မ-ချွာ | တူ ထရိစ် ကော်-ရီ-လေး-ရှင်း အက်စ် ကော်-ဇေး-ရှင်း",
+      "meaningMm": "လွတ်လပ်သော ပြန်လည်စမ်းသပ်မှုက လက်တွေ့အချက်အလက်အဆိုကို ထပ်လောင်းအတည်မပြုနိုင်မီ ဆက်စပ်ဖြစ်ပေါ်မှုကို အကြောင်းအကျိုးအဖြစ် သတ်မှတ်ရန် စောလွန်းပါသေးသည်။",
+      "usageTipMm": "'claim' အပြီးတွင် ခဏရပ်ပြီး 'premature' ကို တည်ငြိမ်သော လေသံဖြင့် ဖိပြောခြင်းဖြင့် ဝေဖန်ချက်ကို အပြုသဘောဆောင်စေပါ။"
+    },
+    {
+      "id": "c2-u3-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 1: Grounding a Reservation",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — စိုးရိမ်ချက်ကို အကြောင်းပြချက်ဖြင့် တင်ပြခြင်း",
+      "promptEn": "Stress 'epistemic' and 'falsifiable', pausing briefly before 'not least because'.",
+      "promptMm": "'not least because' မပြောမီ ခဏရပ်ပြီး 'epistemic' နှင့် 'falsifiable' တို့ကို ဖိထွက်လိုက်ဆိုပါ။",
+      "targetText": "The briefing warrants epistemic caution, not least because its headline projection lacks a falsifiable benchmark.",
+      "mmPhonetic": "သ ဘရီး-ဖင်း ဝေါ-ရန့်စ် အက်ပ်-ပီ-စတီး-မစ်ခ် ကော်-ရှင်း | နော့တ် လိစ်စ် ဘီ-ကော့စ် အစ်စ် ဟက်ဒ်-လိုင်း ပရို-ဂျက်ခ်-ရှင်း လက်ခ်စ် အ ဖော-ဆီ-ဖိုင်း-အ-ဘယ်လ် ဘန့်ချ်-မာ့ခ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u3-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 2: Inverted Counterfactual",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — Inverted Counterfactual",
+      "promptEn": "Maintain crisp rhythm through 'corroborating tax records' before landing firmly on 'unnoticed'.",
+      "promptMm": "'corroborating tax records' ကို ကြည်လင်စွာထွက်ပြီး 'unnoticed' တွင် တည်ငြိမ်စွာ ပိတ်သိမ်းလိုက်ဆိုပါ။",
+      "targetText": "Had it not been for corroborating tax records, the sampling fallacy would have passed into policy unnoticed.",
+      "mmPhonetic": "ဟက်ဒ် အစ် နော့တ် ဘင်း ဖော က-ရော့ဘ်-ဘ-ရိတ်-တင်း ထက်ခ်စ် ရက်-ကော့စ် | သ ဆမ်း-ပလင်း ဖဲလ်-လ-ဆီ ဝုဒ် ဟက်ဗ် ပက်စ် အင်-တူ ပေါ-လ-ဆီ အန်-နိုး-တစ်စ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u3-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Questioning a Premature Forecast",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ — စောလွန်းသော ခန့်မှန်းချက်ကို မေးခွန်းထုတ်ခြင်း",
+      "partnerName": "U Ko Ko",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Our pilot doubled sign-ups in two urban districts last quarter—shouldn't we roll the budget out nationwide right now?",
+      "partnerLineMm": "ပြီးခဲ့တဲ့သုံးလပတ်မှာ မြို့ပြမြို့နယ်နှစ်ခုထဲမှာ စာရင်းသွင်းမှုနှစ်ဆတက်သွားတယ်။ အခုချက်ချင်း တစ်နိုင်ငံလုံးကို ဘတ်ဂျက်ချထားပေးသင့်ပြီ မဟုတ်လား။",
+      "userPromptEn": "Respond with epistemic humility using 'not least because' and 'it would be premature to conclude that' while requesting broader corroboration.",
+      "userPromptMm": "'not least because' နှင့် 'it would be premature to conclude that' တို့ကိုသုံး၍ ပိုမိုကျယ်ပြန့်သော အထောက်အထားထပ်လောင်းအတည်ပြုမှုကို တောင်းဆိုပါ။",
+      "expectedKeywords": [
+        "not least because",
+        "premature",
+        "corroborate",
+        "empirical"
+      ]
+    },
+    {
+      "id": "c2-u3-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Defending Peer-Review Rigor",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ — သုတေသနစိစစ်မှု စံချိန်စံညွှန်းကို ကာကွယ်ပြောဆိုခြင်း",
+      "partnerName": "Daw May Thu",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Some executives think demanding falsifiable benchmarks and replication slows down innovation. How would you reframe that?",
+      "partnerLineMm": "တချို့အမှုဆောင်တွေက မှားကြောင်းသက်သေပြနိုင်တဲ့ စံနှုန်းတွေနဲ့ ပြန်လည်စမ်းသပ်မှုတွေ တောင်းဆိုတာက ဆန်းသစ်တီထွင်မှုကို နှေးကွေးစေတယ်လို့ ထင်ကြတယ်။ ဘယ်လိုပြန်ရှင်းပြမလဲ။",
+      "userPromptEn": "Use 'Had it not been for...' to show how verification protects strategic decisions from costly fallacies.",
+      "userPromptMm": "'Had it not been for...' ကိုသုံး၍ အထောက်အထားစိစစ်မှုက ငွေကုန်ကြေးကျများသော အမှားများမှ မဟာဗျူဟာဆုံးဖြတ်ချက်များကို မည်သို့ကာကွယ်ပေးကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "had it not been for",
+        "falsifiable",
+        "fallacy",
+        "heuristic"
+      ]
+    },
+    {
+      "id": "c2-u3-l3-s7",
+      "type": "mcq",
+      "titleEn": "Evaluating Spoken Inquiry Tone",
+      "titleMm": "စုံစမ်းမေးမြန်းမှု လေသံအကဲဖြတ်ခြင်း",
+      "promptEn": "Which spoken pushback challenges an unverified claim with the highest C2 epistemic credibility?",
+      "promptMm": "အတည်မပြုရသေးသော အဆိုတစ်ခုကို C2 အဆင့် အသိပညာဆိုင်ရာ ယုံကြည်စိတ်ချရမှု အမြင့်ဆုံးဖြင့် စိန်ခေါ်သည့် စကားရပ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Your numbers are obviously fabricated because I disagree with the conclusion.",
+          "textMm": "နိဂုံးချုပ်ကို ကျွန်တော်သဘောမတူတဲ့အတွက် ခင်ဗျားကိန်းဂဏန်းတွေ လုပ်ကြံထားတာ သိသာပါတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "The trend looks intriguing; however, until external datasets corroborate it, it would be premature to conclude causation.",
+          "textMm": "ဒီလားရာက စိတ်ဝင်စားစရာကောင်းပေမဲ့ ပြင်ပအချက်အလက်တွေက ထပ်လောင်းအတည်မပြုနိုင်မီ အကြောင်းအကျိုးဆက်စပ်တယ်လို့ ကောက်ချက်ချဖို့ စောလွန်းပါသေးတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Let's just approve the proposal since everyone seems tired of debating.",
+          "textMm": "လူတိုင်း ဆွေးနွေးရတာ ပင်ပန်းနေပုံရလို့ အဆိုပြုချက်ကိုပဲ အတည်ပြုလိုက်ကြရအောင်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Data never helps anyway; gut instinct is always superior.",
+          "textMm": "အချက်အလက်တွေက ဘယ်တော့မှ အကူအညီမဖြစ်ပါဘူး — စိတ်ထင်အတိုင်းဆုံးဖြတ်တာက အမြဲပိုကောင်းပါတယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Measured curiosity plus calibrated restraint ('it would be premature to conclude causation') epitomizes C2 inquiry.",
+      "feedbackMm": "တည်ငြိမ်စွာ စူးစမ်းလေ့လာခြင်းနှင့် သေချာမှုကို ချိန်ညှိပြောဆိုခြင်းက C2 အဆင့် စုံစမ်းစစ်ဆေးမှုကို ထင်ဟပ်စေသည်။"
+    },
+    {
+      "id": "c2-u3-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Inquiry Concepts to Function",
+      "titleMm": "စုံစမ်းစစ်ဆေးမှု သဘောတရားများနှင့် လုပ်ဆောင်ချက် တွဲစပ်ခြင်း",
+      "promptEn": "Match each C2 term to its role in evaluating evidence.",
+      "promptMm": "C2 ဝေါဟာရတစ်ခုစီကို အထောက်အထားဆန်းစစ်မှု အခန်းကဏ္ဍနှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "falsifiable hypothesis",
+          "rightMm": "မှားကြောင်းလက်တွေ့စမ်းသပ်နိုင်သော အဆိုပြုချက်"
+        },
+        {
+          "id": "p2",
+          "leftEn": "epistemic humility",
+          "rightMm": "သက်သေမပြည့်စုံသေးမှုကို ရိုးသားစွာအသိအမှတ်ပြုခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "heuristic shortcut",
+          "rightMm": "အတွေ့အကြုံအခြေပြု အမြန်ဆုံးဖြတ်နည်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "independent corroboration",
+          "rightMm": "သီးခြားအထောက်အထားဖြင့် ထပ်လောင်းအတည်ပြုမှု"
+        }
+      ],
+      "feedbackEn": "All four epistemic concepts accurately mapped.",
+      "feedbackMm": "သဘောတရား ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u3-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build an Epistemic Hedging Clause",
+      "titleMm": "Epistemic Hedging ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to deliver a measured C2 research verdict.",
+      "promptMm": "ချိန်ညှိထားသော C2 သုတေသနသုံးသပ်ချက်ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ထိုလေ့လာမှုသည် သတိကြီးစွာချဉ်းကပ်ရန် လိုအပ်ပြီး အဓိကအားဖြင့် ၎င်း၏နမူနာတွင် အဓိကကျေးလက်ဒေသများ ချန်လှပ်ထားသောကြောင့်ဖြစ်သည်။",
+      "scrambledWords": [
+        "epistemic caution,",
+        "The report warrants",
+        "excluded key rural regions.",
+        "not least because",
+        "its sample"
+      ],
+      "correctOrder": [
+        "The report warrants",
+        "epistemic caution,",
+        "not least because",
+        "its sample",
+        "excluded key rural regions."
+      ],
+      "feedbackEn": "Crisp spoken structure—'not least because' spotlights the decisive evidentiary gap.",
+      "feedbackMm": "တိကျပြတ်သားသော ဖွဲ့စည်းပုံဖြစ်ပြီး 'not least because' က အဓိကအထောက်အထားကွက်လပ်ကို မီးမောင်းထိုးပြသည်။"
+    },
+    {
+      "id": "c2-u3-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "warrants epistemic caution, not least because…",
+          "mm": "အဓိကအားဖြင့် ...ကြောင့် အထောက်အထားသတိထားရန်လိုသည်"
+        },
+        {
+          "en": "Had it not been for corroborating records…",
+          "mm": "ထပ်လောင်းအတည်ပြုမှတ်တမ်းများသာ မရှိခဲ့ပါက…"
+        },
+        {
+          "en": "it would be premature to conclude causation",
+          "mm": "အကြောင်းအကျိုးဆက်စပ်မှုဟု ကောက်ချက်ချရန် စောလွန်းသည်"
+        }
+      ],
+      "closingNoteEn": "Next, you will read an analytical essay on cognitive biases, falsifiability, and epistemic hygiene.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အတွေးအခေါ်ဘက်လိုက်မှုများ၊ မှားကြောင်းသက်သေပြနိုင်မှုနှင့် အသိပညာစိစစ်မှုဆိုင်ရာ ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

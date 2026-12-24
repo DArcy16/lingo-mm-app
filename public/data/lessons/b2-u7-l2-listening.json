@@ -1,0 +1,231 @@
+{
+  "lessonId": "b2-u7-l2",
+  "unitId": "b2-u7",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Team Workload & Burnout Check-In",
+  "titleMm": "အဖွဲ့လုပ်ငန်းဝန်ပိမှုနှင့် ပင်ပန်းနွမ်းနယ်မှု သုံးသပ်ဆွေးနွေးခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u7-l3",
+  "slides": [
+    {
+      "id": "b2-u7-l2-s1",
+      "type": "intro",
+      "titleEn": "Fixing Burnout Before Talent Leaves",
+      "titleMm": "ဝန်ထမ်းကောင်းများ မထွက်ခွာမီ ပင်ပန်းနွမ်းနယ်မှုကို ဖြေရှင်းခြင်း",
+      "scenarioEn": "HR wellness lead Ma Khine, senior designer Ko Nyi, and engineering director Daw Mya meet after a stressful product launch to spot early signs of burnout and redesign team communication habits.",
+      "scenarioMm": "HR ကျန်းမာရေးတာဝန်ခံ မခိုင်၊ အကြီးတန်းဒီဇိုင်နာ ကိုညီနှင့် အင်ဂျင်နီယာဒါရိုက်တာ ဒေါ်မြတို့ ထုတ်ကုန်ဖြန့်ချိမှုအပြီး ပင်ပန်းနွမ်းနယ်မှုလက္ခဏာများကို သုံးသပ်ပြီး အဖွဲ့ဆက်သွယ်ရေးအလေ့အကျင့်များ ပြန်လည်ပြင်ဆင်နေကြပုံကို နားထောင်ပါ။",
+      "goalEn": "Follow formal subjunctive proposals, polite preferences, and workload solutions at natural 1.0x speed.",
+      "goalMm": "သဘာဝအမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုသော Subjunctive အကြံပြုချက်များနှင့် လုပ်ငန်းဝန်ဖြေရှင်းနည်းများကို နားလည်ဖမ်းယူနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u7-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Three Wellness Changes",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိကပြောင်းလဲမှု (၃) ခုကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen for what caused chronic exhaustion and the exact team rules Daw Mya and Ma Khine agree to adopt.",
+      "contextHintMm": "ကာလရှည်ကြာပင်ပန်းမှု ဘာကြောင့်ဖြစ်သနည်းနှင့် ဒေါ်မြနှင့် မခိုင်တို့ သဘောတူလိုက်သော အဖွဲ့စည်းကမ်းများကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Khine",
+          "gender": "female",
+          "en": "Thanks for being candid, Ko Nyi. Our pulse survey showed chronic fatigue across the product team—what's draining everyone's stamina most?",
+          "mm": "ပွင့်ပွင့်လင်းလင်း ပြောပေးတဲ့အတွက် ကျေးဇူးပါ ကိုညီ။ စစ်တမ်းအရ ထုတ်ကုန်အဖွဲ့မှာ ကာလရှည်ကြာ ပင်ပန်းနွမ်းနယ်မှုတွေ တွေ့ရတယ်—လူတိုင်းရဲ့စွမ်းအင်ကို အဓိကကုန်ခန်းစေတာ ဘာဖြစ်မလဲ။"
+        },
+        {
+          "speaker": "Ko Nyi",
+          "gender": "male",
+          "en": "Honestly, it's the lack of boundaries after hours. Even when nothing is urgent, getting chat pings at 10 p.m. stops people from truly decompressing.",
+          "mm": "ရိုးရိုးသားသားပြောရရင် ရုံးချိန်ပြင်ပ စည်းဘောင်မရှိတာပါပဲ။ အရေးမကြီးတာတောင် ည ၁၀ နာရီမှာ မက်ဆေ့ချ်တွေဝင်နေတော့ လူတွေက စိတ်လွတ်ကိုယ်လွတ် အနားမယူနိုင်တော့ဘူး။"
+        },
+        {
+          "speaker": "Daw Mya",
+          "gender": "female",
+          "en": "I wish I had noticed that pattern sooner. I'd rather the team paused non-urgent messages after 8 p.m. than risked burnout before next quarter.",
+          "mm": "အဲဒီအခြေအနေကို ကျွန်မ စောစောကတည်းက သတိထားမိခဲ့ရင်ကောင်းမှာ။ နောက်သုံးလပတ်မတိုင်ခင် ပင်ပန်းနွမ်းနယ်ကုန်မှာထက် ည ၈ နာရီနောက်ပိုင်း အရေးမကြီးတဲ့မက်ဆေ့ချ်တွေ ရပ်ထားတာကို ပိုလိုလားပါတယ်။"
+        },
+        {
+          "speaker": "Ma Khine",
+          "gender": "female",
+          "en": "That's a great start. HR also recommends that every project lead delegate routine QA checks and take one uninterrupted recovery day after major launches.",
+          "mm": "အစကောင်းပါတယ်။ ပရောဂျက်ခေါင်းဆောင်တိုင်း ပုံမှန်စစ်ဆေးမှုတွေကို တာဝန်ခွဲဝေအပ်နှံပြီး ပရောဂျက်ကြီးတွေအပြီး အနှောင့်အယှက်မရှိ အနားယူရက်တစ်ရက်ယူဖို့လည်း HR က အကြံပြုပါတယ်။"
+        },
+        {
+          "speaker": "Ko Nyi",
+          "gender": "male",
+          "en": "Having a scheduled send feature helps too—if someone works late by choice, their message can still wait until 9 a.m. the next morning.",
+          "mm": "အချိန်သတ်မှတ်ပို့တဲ့စနစ် (scheduled send) သုံးတာလည်း အများကြီးအကူအညီဖြစ်ပါတယ်—တစ်ယောက်ယောက်က ညဘက်အလုပ်လုပ်ချင်ရင်တောင် မက်ဆေ့ချ်ကို နောက်နေ့မနက် ၉ နာရီမှ ရောက်အောင် ချိန်ထားလို့ရတာပေါ့။"
+        },
+        {
+          "speaker": "Daw Mya",
+          "gender": "female",
+          "en": "Love that idea. It is vital that our leadership model these boundaries first, so I'll announce the new charter at Friday's stand-up.",
+          "mm": "အဲဒီအကြံ သဘောကျတယ်။ ခေါင်းဆောင်ပိုင်းက အရင်ဆုံး စံပြလိုက်နာပြဖို့ မဖြစ်မနေလိုအပ်တာမို့ သောကြာနေ့အစည်းအဝေးမှာ စည်းကမ်းသစ်ကို ကြေညာလိုက်ပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u7-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot the Subjunctive & Wish Clauses",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — Subjunctive နှင့် Wish ဝါကျများကို ရှာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Listen closely for 'I wish I had noticed', 'I'd rather the team paused', 'recommends that every project lead delegate', and 'It is vital that our leadership model'.",
+      "contextHintMm": "'I wish I had noticed'၊ 'I'd rather the team paused'၊ 'recommends that every project lead delegate' နှင့် 'It is vital that our leadership model' တို့ကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Khine",
+          "gender": "female",
+          "en": "Thanks for being candid, Ko Nyi. Our pulse survey showed chronic fatigue across the product team—what's draining everyone's stamina most?",
+          "mm": "ပွင့်ပွင့်လင်းလင်း ပြောပေးတဲ့အတွက် ကျေးဇူးပါ ကိုညီ။ စစ်တမ်းအရ ထုတ်ကုန်အဖွဲ့မှာ ကာလရှည်ကြာ ပင်ပန်းနွမ်းနယ်မှုတွေ တွေ့ရတယ်—လူတိုင်းရဲ့စွမ်းအင်ကို အဓိကကုန်ခန်းစေတာ ဘာဖြစ်မလဲ။"
+        },
+        {
+          "speaker": "Ko Nyi",
+          "gender": "male",
+          "en": "Honestly, it's the lack of boundaries after hours. Even when nothing is urgent, getting chat pings at 10 p.m. stops people from truly decompressing.",
+          "mm": "ရိုးရိုးသားသားပြောရရင် ရုံးချိန်ပြင်ပ စည်းဘောင်မရှိတာပါပဲ။ အရေးမကြီးတာတောင် ည ၁၀ နာရီမှာ မက်ဆေ့ချ်တွေဝင်နေတော့ လူတွေက စိတ်လွတ်ကိုယ်လွတ် အနားမယူနိုင်တော့ဘူး။"
+        },
+        {
+          "speaker": "Daw Mya",
+          "gender": "female",
+          "en": "I wish I had noticed that pattern sooner. I'd rather the team paused non-urgent messages after 8 p.m. than risked burnout before next quarter.",
+          "mm": "အဲဒီအခြေအနေကို ကျွန်မ စောစောကတည်းက သတိထားမိခဲ့ရင်ကောင်းမှာ။ နောက်သုံးလပတ်မတိုင်ခင် ပင်ပန်းနွမ်းနယ်ကုန်မှာထက် ည ၈ နာရီနောက်ပိုင်း အရေးမကြီးတဲ့မက်ဆေ့ချ်တွေ ရပ်ထားတာကို ပိုလိုလားပါတယ်။"
+        },
+        {
+          "speaker": "Ma Khine",
+          "gender": "female",
+          "en": "That's a great start. HR also recommends that every project lead delegate routine QA checks and take one uninterrupted recovery day after major launches.",
+          "mm": "အစကောင်းပါတယ်။ ပရောဂျက်ခေါင်းဆောင်တိုင်း ပုံမှန်စစ်ဆေးမှုတွေကို တာဝန်ခွဲဝေအပ်နှံပြီး ပရောဂျက်ကြီးတွေအပြီး အနှောင့်အယှက်မရှိ အနားယူရက်တစ်ရက်ယူဖို့လည်း HR က အကြံပြုပါတယ်။"
+        },
+        {
+          "speaker": "Ko Nyi",
+          "gender": "male",
+          "en": "Having a scheduled send feature helps too—if someone works late by choice, their message can still wait until 9 a.m. the next morning.",
+          "mm": "အချိန်သတ်မှတ်ပို့တဲ့စနစ် (scheduled send) သုံးတာလည်း အများကြီးအကူအညီဖြစ်ပါတယ်—တစ်ယောက်ယောက်က ညဘက်အလုပ်လုပ်ချင်ရင်တောင် မက်ဆေ့ချ်ကို နောက်နေ့မနက် ၉ နာရီမှ ရောက်အောင် ချိန်ထားလို့ရတာပေါ့။"
+        },
+        {
+          "speaker": "Daw Mya",
+          "gender": "female",
+          "en": "Love that idea. It is vital that our leadership model these boundaries first, so I'll announce the new charter at Friday's stand-up.",
+          "mm": "အဲဒီအကြံ သဘောကျတယ်။ ခေါင်းဆောင်ပိုင်းက အရင်ဆုံး စံပြလိုက်နာပြဖို့ မဖြစ်မနေလိုအပ်တာမို့ သောကြာနေ့အစည်းအဝေးမှာ စည်းကမ်းသစ်ကို ကြေညာလိုက်ပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u7-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Pronouncing Wellness & Management Verbs Cleanly",
+      "titleMm": "အသံထွက်လေ့ကျင့်ချက် — ကျန်းမာရေးနှင့် စီမံခန့်ခွဲမှု စကားလုံးများ ထွက်ဆိုပုံ",
+      "focusSound": "Verb ending /-ɡeɪt/ in DEL-e-gate & final stress in de-com-PRESS",
+      "tipEn": "As a verb, 'delegate' ends with a crisp /ɡeɪt/ ('DEL-e-gate'), whereas 'decompress' carries its strongest stress on the final syllable ('de-com-PRESS'). Also watch the silent/softened middle syllable in 'BOUND-a-ry' (/ˈbaʊn.dri/).",
+      "tipMm": "ကြိယာအဖြစ် 'delegate' ကို ထွက်ဆိုရာမှာ နောက်ဆုံးအသံကို /ɡeɪt/ (ဒဲလ်-လီ-ဂိတ်) ဟု ပြတ်ပြတ်သားသားထွက်ပါ။ 'de-com-PRESS' မှာတော့ နောက်ဆုံး PRESS ကို ဖိထွက်ရပါတယ်။",
+      "examples": [
+        {
+          "en": "DEL-e-gate (/ˈdel.ɪ.ɡeɪt/)",
+          "mm": "ဒဲလ်-လီ-ဂိတ် (DEL ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "de-com-PRESS (/ˌdiː.kəmˈpres/)",
+          "mm": "ဒီ-ခမ်-ပရက်စ် (PRESS ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "CHRON-ic (/ˈkrɒn.ɪk/)",
+          "mm": "ခရော့-နစ်ခ် (ch ကို 'ခ' အသံထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "b2-u7-l2-s5",
+      "type": "mcq",
+      "titleEn": "Identify the Practical Tool Solution",
+      "titleMm": "လက်တွေ့ကျသော နည်းလမ်းကို ဖော်ထုတ်ပါ",
+      "promptEn": "What practical messaging feature does Ko Nyi suggest for people who choose to work late?",
+      "promptMm": "ညဘက်အလုပ်လုပ်လိုသူများအတွက် မည်သည့်လက်တွေ့ကျသော မက်ဆေ့ချ်စနစ်ကို ကိုညီက အကြံပြုသနည်း။",
+      "audioText": "Having a scheduled send feature helps too—if someone works late by choice, their message can still wait until 9 a.m. the next morning.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Deleting all chat apps from work laptops",
+          "textMm": "အလုပ်လက်ပ်တော့များမှ ချက်အက်ပ်အားလုံး ဖျက်ပစ်ခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Using scheduled send so messages wait until 9 a.m. the next morning",
+          "textMm": "နောက်နေ့မနက် ၉ နာရီမှ ရောက်ရှိအောင် scheduled send စနစ်သုံးခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Calling teammates by phone instead of texting",
+          "textMm": "မက်ဆေ့ချ်ပို့မည့်အစား ဖုန်းတိုက်ရိုက်ဆက်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Requiring replies within ten minutes at night",
+          "textMm": "ညဘက် ၁၀ မိနစ်အတွင်း အကြောင်းပြန်ခိုင်းခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Scheduled send protects flexible workers without interrupting teammates' evening rest.",
+      "feedbackMm": "မှန်ပါတယ်။ Scheduled send သုံးခြင်းက ညဘက်အလုပ်လုပ်ချင်သူတွေအတွက်လည်း အဆင်ပြေသလို တခြားသူတွေရဲ့ အနားယူချိန်ကိုလည်း မနှောင့်ယှက်တော့ပါဘူး။"
+    },
+    {
+      "id": "b2-u7-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Leadership Modeling",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — ခေါင်းဆောင်ပိုင်း၏ စံပြလိုက်နာမှု",
+      "promptEn": "Listen to Daw Mya's closing line and decide whether the statement is true or false.",
+      "promptMm": "ဒေါ်မြ၏ နိဂုံးချုပ်စကားကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "audioText": "Love that idea. It is vital that our leadership model these boundaries first, so I'll announce the new charter at Friday's stand-up.",
+      "statementEn": "Daw Mya believes the new after-hours boundaries should apply only to junior staff, not leadership.",
+      "statementMm": "ရုံးချိန်ပြင်ပ စည်းကမ်းဘောင်အသစ်သည် ခေါင်းဆောင်ပိုင်းနှင့်မဆိုင်ဘဲ ဂျူနီယာဝန်ထမ်းများအတွက်သာ ဖြစ်သင့်ကြောင်း ဒေါ်မြက ယူဆသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Daw Mya says 'It is vital that our leadership model these boundaries first.'",
+      "feedbackMm": "မှားပါတယ်။ ခေါင်းဆောင်ပိုင်းက အရင်ဆုံး စံပြလိုက်နာပြဖို့ မဖြစ်မနေလိုအပ်တယ်လို့ ဒေါ်မြက အတိအလင်းပြောထားပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Exact Verb Recall",
+      "titleMm": "ကြားလိုက်ရသော ကြိယာကို ပြန်လည်ဖြည့်စွက်ပါ",
+      "promptEn": "Listen and type the exact verb Ko Nyi uses meaning 'to unwind and release work stress'.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး 'စိတ်ဖိစီးမှုလျှော့ချအနားယူသည်' ဟု အဓိပ္ပာယ်ရသော ကိုညီသုံးလိုက်သည့် ကြိယာ (-ing ပုံစံ) ကို ရိုက်ထည့်ပါ။",
+      "audioText": "Even when nothing is urgent, getting chat pings at 10 p.m. stops people from truly decompressing.",
+      "mode": "type",
+      "sentenceParts": [
+        "Getting chat pings at 10 p.m. stops people from truly ",
+        "."
+      ],
+      "correctAnswers": [
+        "decompressing"
+      ],
+      "hintMm": "decompress + -ing (decompressing) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact! 'Decompressing' captures the mental shift from work tension back to genuine rest.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'decompressing' ဆိုတာ အလုပ်ဖိအားကနေ စိတ်လျှော့ပြီး တကယ်အနားယူနိုင်တာကို ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "stops people from truly decompressing",
+          "mm": "လူတွေကို စိတ်လွတ်ကိုယ်လွတ် အနားမယူနိုင်အောင် ဟန့်တားသည်"
+        },
+        {
+          "en": "recommends that every lead delegate…",
+          "mm": "ခေါင်းဆောင်တိုင်း တာဝန်ခွဲဝေအပ်နှံရန် အကြံပြုသည်"
+        },
+        {
+          "en": "It is vital that leadership model…",
+          "mm": "ခေါင်းဆောင်ပိုင်းက စံပြလိုက်နာပြရန် မဖြစ်မနေလိုအပ်သည်"
+        }
+      ],
+      "closingNoteEn": "Now let's practice setting calm, respectful workplace boundaries out loud.",
+      "closingNoteMm": "အခုတော့ လုပ်ငန်းခွင်မှာ ကျန်းမာတဲ့စည်းဘောင်တွေကို ယဉ်ကျေးတည်ငြိမ်စွာ ပြောဆိုသတ်မှတ်တတ်အောင် လေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

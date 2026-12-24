@@ -1,0 +1,223 @@
+{
+  "lessonId": "c1-u7-l1",
+  "unitId": "c1-u7",
+  "level": "C1",
+  "skill": "foundation",
+  "titleEn": "Energy Transition Lexicon & Policy Framing",
+  "titleMm": "စွမ်းအင်အသွင်ကူးပြောင်းမှု ဝေါဟာရများနှင့် မူဝါဒရေးရာ ဝါကျတည်ဆောက်ပုံ",
+  "xpReward": 20,
+  "nextLessonId": "c1-u7-l2",
+  "slides": [
+    {
+      "id": "c1-u7-l1-s1",
+      "type": "intro",
+      "titleEn": "Navigating the Clean Energy Transition",
+      "titleMm": "သန့်ရှင်းသော စွမ်းအင်အသွင်ကူးပြောင်းမှုကို လမ်းညွှန်ခြင်း",
+      "scenarioEn": "You are preparing a policy briefing for a regional energy ministry evaluating solar microgrids, battery storage, and carbon mitigation targets.",
+      "scenarioMm": "သင်သည် ဆိုလာမိုက်ခရိုဂရစ်များ၊ ဘက်ထရီသိုလှောင်မှုစနစ်နှင့် ကာဗွန်လျှော့ချရေး ပစ်မှတ်များကို သုံးသပ်နေသည့် ဒေသတွင်း စွမ်းအင်ဝန်ကြီးဌာနအတွက် မူဝါဒအကျဉ်းချုပ်တစ်ခု ပြင်ဆင်နေပါသည်။",
+      "goalEn": "Master 6 high-register climate-policy terms and frame trade-offs precisely using 'Faced with / Left unchecked', 'Insofar as', and 'at the expense of'.",
+      "goalMm": "အဆင့်မြင့် ရာသီဥတုမူဝါဒ ဝေါဟာရ ၆ လုံးကို ကျွမ်းကျင်စွာ အသုံးပြုပြီး 'Faced with / Left unchecked'၊ 'Insofar as' နှင့် 'at the expense of' တို့ဖြင့် အကျိုးအပြစ် ချိန်ညှိချက်များကို တိကျစွာ ရေးသားပြောဆိုနိုင်ရန်။",
+      "previewWords": [
+        "decarbonize",
+        "intermittent",
+        "subsidy",
+        "mitigation",
+        "resilience",
+        "viable"
+      ]
+    },
+    {
+      "id": "c1-u7-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Climate Policy & Energy Vocabulary",
+      "titleMm": "အဓိက ရာသီဥတုမူဝါဒနှင့် စွမ်းအင် ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "decarbonize",
+          "ipa": "/ˌdiːˈkɑː.bə.naɪz/",
+          "mm": "ကာဗွန်ထုတ်လွှတ်မှုကို လျှော့ချဖယ်ရှားသည်",
+          "exampleEn": "Heavy industry can only decarbonize insofar as affordable green electricity is available.",
+          "exampleMm": "အကြီးစားစက်မှုလုပ်ငန်းများသည် ဈေးနှုန်းသက်သာသော အစိမ်းရောင်လျှပ်စစ်ဓာတ်အား ရရှိသည့်အတိုင်းအတာအထိသာ ကာဗွန်ထုတ်လွှတ်မှုကို လျှော့ချနိုင်မည်ဖြစ်သည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "intermittent",
+          "ipa": "/ˌɪn.təˈmɪt.ənt/",
+          "mm": "အဆက်မပြတ်မဟုတ်သော / တစ်ချက်တစ်ချက်သာ ရရှိသော",
+          "exampleEn": "Because solar and wind generation are intermittent, grids require utility-scale battery storage.",
+          "exampleMm": "ဆိုလာနှင့် လေအားလျှပ်စစ် ထုတ်လုပ်မှုသည် အဆက်မပြတ်မဟုတ်သောကြောင့် ဓာတ်အားလိုင်းများတွင် ကြီးမားသော ဘက်ထရီသိုလှောင်မှုစနစ်များ လိုအပ်ပါသည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "subsidy",
+          "ipa": "/ˈsʌb.sɪ.di/",
+          "mm": "အစိုးရ၏ ငွေကြေးထောက်ပံ့ကြေး",
+          "exampleEn": "Redirecting fossil-fuel subsidies toward rural solar lowers emissions without raising household bills.",
+          "exampleMm": "ရုပ်ကြွင်းလောင်စာ ထောက်ပံ့ကြေးများကို ကျေးလက်ဆိုလာစနစ်ဘက်သို့ ပြောင်းလဲအသုံးပြုခြင်းက အိမ်ထောင်စုမီတာခများ မတက်စေဘဲ ကာဗွန်ထုတ်လွှတ်မှုကို လျှော့ချပေးသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "mitigation",
+          "ipa": "/ˌmɪt.ɪˈɡeɪ.ʃən/",
+          "mm": "ထိခိုက်မှုလျော့ပါးစေရေး ဆောင်ရွက်ချက်",
+          "exampleEn": "Effective climate mitigation requires both clean power and stricter building efficiency codes.",
+          "exampleMm": "ထိရောက်သော ရာသီဥတုထိခိုက်မှု လျော့ပါးစေရေးအတွက် သန့်ရှင်းသောစွမ်းအင်နှင့် ပိုမိုတင်းကျပ်သော အဆောက်အအုံစွမ်းအင်စံနှုန်းများ နှစ်ခုစလုံး လိုအပ်ပါသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "resilience",
+          "ipa": "/rɪˈzɪl.jəns/",
+          "mm": "ကြံ့ကြံ့ခံနိုင်စွမ်း (ဘေးအန္တရာယ်ဒဏ် ခံနိုင်ပြီး ပြန်လည်နာလန်ထူနိုင်စွမ်း)",
+          "exampleEn": "Decentralized microgrids strengthen community resilience during monsoon storms and grid outages.",
+          "exampleMm": "ဗဟိုချုပ်ကိုင်မှုမရှိသော မိုက်ခရိုဂရစ်များသည် မုတ်သုံမုန်တိုင်းနှင့် မီးပြတ်တောက်မှုများအတွင်း ရပ်ရွာ၏ ကြံ့ကြံ့ခံနိုင်စွမ်းကို မြှင့်တင်ပေးသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "viable",
+          "ipa": "/ˈvaɪ.ə.bəl/",
+          "mm": "လက်တွေ့အကောင်အထည်ဖော်နိုင်သော / ရေရှည်တည်တံ့နိုင်သော",
+          "exampleEn": "Falling battery prices have made off-grid solar commercially viable for remote townships.",
+          "exampleMm": "ဘက်ထရီဈေးနှုန်းများ ကျဆင်းလာခြင်းကြောင့် ဝေးလံခေါင်သီသော မြို့နယ်များအတွက် ဓာတ်အားလိုင်းပြင်ပ ဆိုလာစနစ်သည် စီးပွားရေးအရ လက်တွေ့အကောင်အထည်ဖော်နိုင်လာပြီဖြစ်သည်။",
+          "partOfSpeech": "adjective"
+        }
+      ]
+    },
+    {
+      "id": "c1-u7-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Participle Urgency, Scope & Policy Trade-Offs",
+      "titleMm": "Participle ဖြင့် အရေးကြီးမှုတင်ပြခြင်း၊ အတိုင်းအတာသတ်မှတ်ခြင်းနှင့် အကျိုးအပြစ် ချိန်ညှိခြင်း",
+      "ruleTitleEn": "Faced with / Left unchecked, … | Insofar as + Clause | at the expense of + N/V-ing",
+      "ruleTitleMm": "Faced with / Left unchecked (ရင်ဆိုင်နေရသဖြင့် / မထိန်းချုပ်ပါက) | Insofar as (...အတိုင်းအတာအထိ) | at the expense of (...ကို စတေး၍)",
+      "explanationEn": "Fronted past-participle clauses ('Faced with rising heatwaves,…', 'Left unchecked,…') pack urgent context cleanly before the main subject (make sure the main subject matches the participle!). 'Insofar as' scopes a claim to the exact extent it holds true. 'At the expense of' flags a policy trade-off where one gain harms another priority.",
+      "explanationMm": "ဝါကျအစတွင် 'Faced with...' သို့မဟုတ် 'Left unchecked...' ကဲ့သို့ past-participle စကားစုများ သုံးခြင်းဖြင့် အရေးကြီးသော အခြေအနေကို ကျစ်လျစ်စွာ တင်ပြနိုင်သည် (အဓိကကတ္တားနှင့် ကိုက်ညီရမည်)။ 'Insofar as' သည် မည်သည့်အတိုင်းအတာအထိ မှန်ကန်ကြောင်း တိကျစွာ ကန့်သတ်ဖော်ပြပြီး 'at the expense of' သည် တစ်ဖက်ကိုရရန် အခြားတစ်ဖက်ကို စတေးထိခိုက်ခံရသည့် အကျိုးအပြစ်ကို ထောက်ပြသည်။",
+      "formula": "Faced with / Left unchecked, [Subject + Verb]  |  insofar as [Subject + Verb]  |  at the expense of [N/V-ing]",
+      "examples": [
+        {
+          "en": "Left unchecked, urban cooling demand will overwhelm aging power grids.",
+          "mm": "မထိန်းချုပ်ဘဲ ထားပါက မြို့ပြအအေးပေးစနစ် လျှပ်စစ်လိုအပ်ချက်သည် ဟောင်းနွမ်းနေသော ဓာတ်အားလိုင်းများကို ဝန်ပိသွားစေမည်။"
+        },
+        {
+          "en": "Carbon taxes remain politically viable insofar as revenues protect low-income households.",
+          "mm": "ကာဗွန်အခွန်များသည် ရရှိသောအခွန်ငွေဖြင့် ဝင်ငွေနည်းအိမ်ထောင်စုများကို ကာကွယ်ပေးနိုင်သည့် အတိုင်းအတာအထိသာ နိုင်ငံရေးအရ လက်တွေ့အကောင်အထည်ဖော်နိုင်မည် ဖြစ်သည်။"
+        },
+        {
+          "en": "Governments should not pursue rapid decarbonization at the expense of rural energy access.",
+          "mm": "အစိုးရများသည် ကျေးလက်လျှပ်စစ်ဓာတ်အား ရရှိမှုကို စတေး၍ လျင်မြန်သော ကာဗွန်လျှော့ချရေးကို မဆောင်ရွက်သင့်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u7-l1-s4",
+      "type": "mcq",
+      "titleEn": "Check 1: Matching the Participle Subject",
+      "titleMm": "စစ်ဆေးချက် ၁ - Participle နှင့် ကတ္တားကိုက်ညီမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which sentence uses a fronted past-participle clause without a dangling modifier?",
+      "promptMm": "ဝါကျအစ past-participle စကားစုကို ကတ္တားနှင့် သဒ္ဒါမှန်ကန်စွာ ချိတ်ဆက်ထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Faced with severe monsoon outages, battery storage was installed quickly.",
+          "textMm": "မုတ်သုံမီးပြတ်တောက်မှုနှင့် ရင်ဆိုင်ရသဖြင့် ဘက်ထရီသိုလှောင်မှုက... (ကတ္တားမကိုက်ညီပါ)"
+        },
+        {
+          "id": "b",
+          "textEn": "Faced with severe monsoon outages, regional utilities accelerated microgrid investments.",
+          "textMm": "ပြင်းထန်သော မုတ်သုံမီးပြတ်တောက်မှုများနှင့် ရင်ဆိုင်နေရသဖြင့် ဒေသတွင်း လျှပ်စစ်ဌာနများက မိုက်ခရိုဂရစ် ရင်းနှီးမြှုပ်နှံမှုများကို အရှိန်မြှင့်ခဲ့ကြသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Left unchecked, regional utilities will cause emissions to rise.",
+          "textMm": "မထိန်းချုပ်ဘဲ ထားပါက လျှပ်စစ်ဌာနများက... (Left unchecked သည် emissions ကို ညွှန်းသင့်သည်)"
+        },
+        {
+          "id": "d",
+          "textEn": "Faced with intermittent solar, electricity prices rose sharply.",
+          "textMm": "အဆက်မပြတ်မဟုတ်သော ဆိုလာနှင့် ရင်ဆိုင်ရသဖြင့် လျှပ်စစ်ဈေးနှုန်းက... (ကတ္တားမကိုက်ညီပါ)"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'Regional utilities' are the ones 'faced with severe monsoon outages', so the subject matches the participle cleanly.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ မီးပြတ်တောက်မှုနှင့် ရင်ဆိုင်နေရသူမှာ 'regional utilities' ဖြစ်သောကြောင့် ဝါကျအစ participle နှင့် ကတ္တား တိကျစွာ ကိုက်ညီပါသည်။",
+      "srsSeed": {
+        "en": "insofar as",
+        "mm": "...အတိုင်းအတာအထိ / ...သမျှကာလပတ်လုံး",
+        "exampleEn": "Solar expansion is viable insofar as storage capacity keeps pace."
+      }
+    },
+    {
+      "id": "c1-u7-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Check 2: Type the Scope & Trade-Off Linkers",
+      "titleMm": "စစ်ဆေးချက် ၂ - အတိုင်းအတာနှင့် အကျိုးအပြစ် ချိတ်ဆက်စကားလုံးများ ရိုက်ထည့်ပါ",
+      "promptEn": "Type the two missing words to complete this C1 energy-policy statement.",
+      "promptMm": "C1 စွမ်းအင်မူဝါဒ ဝါကျပြည့်စုံစေရန် လိုအပ်သော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Subsidy reform succeeds ",
+        " as it cuts emissions without advancing at the ",
+        " of vulnerable households."
+      ],
+      "correctAnswers": [
+        "insofar",
+        "expense"
+      ],
+      "hintMm": "ပထမကွက်လပ် '...အတိုင်းအတာအထိ' (i...) နှင့် ဒုတိယကွက်လပ် '...ကို စတေး၍' (e...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent precision! 'Insofar as' scopes success accurately, and 'at the expense of' highlights the social trade-off.",
+      "feedbackMm": "အလွန်တိကျပါသည်။ 'Insofar as' သည် အောင်မြင်မှုအတိုင်းအတာကို ကန့်သတ်ဖော်ပြပြီး 'at the expense of' သည် လူမှုရေးအကျိုးအပြစ်ကို ထောက်ပြထားသည်။"
+    },
+    {
+      "id": "c1-u7-l1-s6",
+      "type": "word_order",
+      "titleEn": "Check 3: Assemble a Fronted Participle Warning",
+      "titleMm": "စစ်ဆေးချက် ၃ - Participle သတိပေးချက်ဝါကျ စီစဉ်တည်ဆောက်ပါ",
+      "promptEn": "Arrange the segments into a concise C1 climate-policy warning.",
+      "promptMm": "စကားစုများကို ကျစ်လျစ်သော C1 ရာသီဥတုမူဝါဒ သတိပေးချက်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "မထိန်းချုပ်ဘဲ ထားပါက အဆက်မပြတ်မဟုတ်သော ဓာတ်အားတင်ပို့မှုများသည် စက်မှုဇုန်၏ ကြံ့ကြံ့ခံနိုင်စွမ်းကို ထိခိုက်စေနိုင်သည်။",
+      "scrambledWords": [
+        "could undermine",
+        "Left unchecked,",
+        "industrial grid resilience.",
+        "intermittent power surges"
+      ],
+      "correctOrder": [
+        "Left unchecked,",
+        "intermittent power surges",
+        "could undermine",
+        "industrial grid resilience."
+      ],
+      "feedbackEn": "Sharp C1 syntax! 'Intermittent power surges' directly follows 'Left unchecked,', keeping the modifier crystal clear.",
+      "feedbackMm": "C1 သဒ္ဒါတည်ဆောက်ပုံ အလွန်တိကျပါသည်။ 'Left unchecked,' နောက်တွင် 'intermittent power surges' တိုက်ရိုက်လိုက်ထားသဖြင့် အဓိပ္ပာယ် အလွန်ရှင်းလင်းပါသည်။"
+    },
+    {
+      "id": "c1-u7-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Complete",
+      "titleMm": "အခြေခံသင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "decarbonize / intermittent / subsidy",
+          "mm": "ကာဗွန်လျှော့ချဖယ်ရှားသည် / အဆက်မပြတ်မဟုတ်သော / အစိုးရထောက်ပံ့ကြေး"
+        },
+        {
+          "en": "mitigation / resilience / viable",
+          "mm": "ထိခိုက်မှုလျော့ပါးစေရေး / ကြံ့ကြံ့ခံနိုင်စွမ်း / လက်တွေ့အကောင်အထည်ဖော်နိုင်သော"
+        },
+        {
+          "en": "Faced with / Left unchecked, [Subject]",
+          "mm": "...နှင့် ရင်ဆိုင်နေရသဖြင့် / မထိန်းချုပ်ဘဲ ထားပါက"
+        },
+        {
+          "en": "insofar as + [Clause]",
+          "mm": "...အတိုင်းအတာအထိ / ...သမျှကာလပတ်လုံး"
+        },
+        {
+          "en": "at the expense of + [N/V-ing]",
+          "mm": "...ကို စတေး၍ / ...ထိခိုက်ခံ၍"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a three-speaker Regional Energy Summit briefing debating solar microgrids and subsidy reform at 1.05x speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဆိုလာမိုက်ခရိုဂရစ်များနှင့် ထောက်ပံ့ကြေးပြုပြင်ပြောင်းလဲမှုအကြောင်း ဆွေးနွေးနေသည့် ဒေသတွင်း စွမ်းအင်ထိပ်သီးအစည်းအဝေးကို နားထောင်ကြည့်ပါမည်။"
+    }
+  ]
+}

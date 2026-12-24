@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u10-l1",
+  "unitId": "b1-u10",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Gerunds (V-ing) vs. Infinitives (to + V1)",
+  "titleMm": "Gerund (V-ing) နှင့် Infinitive (to + V1) ခွဲခြားအသုံးပြုခြင်း",
+  "xpReward": 20,
+  "nextLessonId": "b1-u10-l2",
+  "slides": [
+    {
+      "id": "b1-u10-l1-s1",
+      "type": "intro",
+      "titleEn": "Gerunds, Infinitives & Everyday Habits",
+      "titleMm": "Gerund (V-ing) နှင့် Infinitive (to + V1) အသုံးအနှုန်းများနှင့် နေ့စဉ်အလေ့အထများ",
+      "scenarioEn": "When talking about habits, plans, and goals in English, some verbs must be followed by V-ing ('avoid checking') while others require to + V1 ('decide to start')—and a few even change meaning!",
+      "scenarioMm": "အင်္ဂလိပ်စာမှာ အလေ့အထ၊ အစီအစဉ်နဲ့ ရည်မှန်းချက်တွေ ပြောတဲ့အခါ ကြိယာတချို့နောက်မှာ V-ing ('avoid checking') လိုက်ရပြီး တချို့နောက်မှာ to + V1 ('decide to start') လိုက်ရပါတယ်။ တချို့ကြိယာတွေကတော့ အဓိပ္ပာယ်ပါ ပြောင်းသွားတတ်ပါတယ်။",
+      "goalEn": "Choose accurately between V-ing and to + V1 after common B1 verbs, including stop and remember.",
+      "goalMm": "အသုံးများတဲ့ B1 ကြိယာတွေနောက်မှာ V-ing နဲ့ to + V1 ကို မှန်ကန်စွာ ရွေးချယ်အသုံးပြုတတ်စေရန်။",
+      "previewWords": [
+        "avoid",
+        "manage",
+        "afford",
+        "suggest",
+        "distraction",
+        "routine"
+      ]
+    },
+    {
+      "id": "b1-u10-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Key Habits & Verb-Pattern Vocabulary",
+      "titleMm": "အလေ့အထနှင့် ကြိယာပုံစံ အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "avoid",
+          "partOfSpeech": "verb",
+          "phonetic": "/əˈvɔɪd/",
+          "mm": "ရှောင်ကြဉ်သည် (+ V-ing)",
+          "exampleEn": "I try to avoid drinking coffee after 4 p.m.",
+          "exampleMm": "ညနေ ၄ နာရီနောက်ပိုင်း ကော်ဖီသောက်တာကို ရှောင်ဖို့ ကြိုးစားပါတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "manage",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈmæn.ɪdʒ/",
+          "mm": "အောင်မြင်စွာ လုပ်နိုင်သည် (+ to V1)",
+          "exampleEn": "She managed to finish all her tasks before noon.",
+          "exampleMm": "သူမ မွန်းတည့်မတိုင်ခင် အလုပ်တွေအားလုံးကို အောင်မြင်စွာ အပြီးသတ်နိုင်ခဲ့တယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "afford",
+          "partOfSpeech": "verb",
+          "phonetic": "/əˈfɔːd/",
+          "mm": "တတ်နိုင်သည် (+ to V1)",
+          "exampleEn": "We can't afford to waste another week on delays.",
+          "exampleMm": "နှောင့်နှေးမှုတွေနဲ့ နောက်ထပ်တစ်ပတ် အချိန်ဖြုန်းဖို့ ကျွန်တော်တို့ မတတ်နိုင်တော့ဘူး။"
+        },
+        {
+          "id": "v4",
+          "word": "suggest",
+          "partOfSpeech": "verb",
+          "phonetic": "/səˈdʒest/",
+          "mm": "အကြံပြုသည် (+ V-ing)",
+          "exampleEn": "He suggested taking a short walk after lunch.",
+          "exampleMm": "နေ့လယ်စာစားပြီး ခဏလမ်းလျှောက်ဖို့ သူ အကြံပြုခဲ့တယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "distraction",
+          "partOfSpeech": "noun",
+          "phonetic": "/dɪˈstræk.ʃən/",
+          "mm": "အာရုံပျံ့လွင့်စေသောအရာ",
+          "exampleEn": "Turning off notifications helps me avoid distractions.",
+          "exampleMm": "Notification တွေ ပိတ်ထားတာက အာရုံပျံ့လွင့်စေတာတွေကို ရှောင်နိုင်ဖို့ ကူညီပေးတယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "routine",
+          "partOfSpeech": "noun",
+          "phonetic": "/ruːˈtiːn/",
+          "mm": "နေ့စဉ်ပုံမှန်အစီအစဉ် / အလေ့အထ",
+          "exampleEn": "I look forward to starting my new morning routine.",
+          "exampleMm": "ကျွန်တော့်ရဲ့ မနက်ခင်းအစီအစဉ်အသစ်ကို စတင်ဖို့ မျှော်လင့်နေပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "V-ing vs. to + V1 — Plus Meaning Changers",
+      "titleMm": "V-ing နှင့် to + V1 တွဲဖက်ပုံများနှင့် အဓိပ္ပာယ်ပြောင်း ကြိယာများ",
+      "ruleTitleEn": "Verb + V-ing  vs.  Verb + to + V1",
+      "ruleTitleMm": "Verb + V-ing နှင့် Verb + to + V1 စည်းမျဉ်းများ",
+      "explanationEn": "Use V-ing after: enjoy, avoid, suggest, keep, finish, mind, and prepositions like 'look forward to' and 'good at'. Use to + V1 after: decide, plan, manage, afford, promise, hope, and refuse. Watch meaning-changers: 'stop doing' = quit a habit, while 'stop to do' = pause in order to do something else.",
+      "explanationMm": "enjoy, avoid, suggest, keep, finish, mind နဲ့ ဝိဘတ်ပါတဲ့ 'look forward to', 'good at' တို့နောက်မှာ V-ing ကို သုံးပါ။ decide, plan, manage, afford, promise, hope, refuse တို့နောက်မှာ to + V1 ကို သုံးပါ။ အဓိပ္ပာယ်ပြောင်းတဲ့ ကြိယာကို သတိထားပါ — 'stop doing' = လုပ်နေတာကို ရပ်တန့်လိုက်သည်၊ 'stop to do' = တခြားတစ်ခုလုပ်ဖို့ ခဏရပ်သည်။",
+      "formula": "avoid / suggest / look forward to + V-ing   |   decide / manage / afford + to + V1",
+      "examples": [
+        {
+          "en": "I look forward to meeting your team next Monday.",
+          "mm": "နောက်တနင်္လာနေ့မှာ ခင်ဗျားတို့အဖွဲ့နဲ့ တွေ့ဆုံဖို့ မျှော်လင့်နေပါတယ်။",
+          "highlight": "look forward to meeting"
+        },
+        {
+          "en": "She decided to leave her phone outside the bedroom.",
+          "mm": "သူမ ဖုန်းကို အိပ်ခန်းအပြင်မှာ ထားခဲ့ဖို့ ဆုံးဖြတ်လိုက်တယ်။",
+          "highlight": "decided to leave"
+        },
+        {
+          "en": "He stopped checking social media at midnight.",
+          "mm": "သူ သန်းခေါင်ယံမှာ ဆိုရှယ်မီဒီယာကြည့်တဲ့အကျင့်ကို ရပ်လိုက်ပြီ။",
+          "highlight": "stopped checking"
+        },
+        {
+          "en": "We stopped to buy iced tea on our way to the office.",
+          "mm": "ရုံးသွားတဲ့လမ်းမှာ လက်ဖက်ရည်အေးဝယ်ဖို့ ခဏရပ်ခဲ့ကြတယ်။",
+          "highlight": "stopped to buy"
+        }
+      ]
+    },
+    {
+      "id": "b1-u10-l1-s4",
+      "type": "mcq",
+      "titleEn": "Watch Out for 'look forward to'",
+      "titleMm": "'look forward to' ကို သတိထားရွေးချယ်ပါ",
+      "promptEn": "Complete the email closing: 'I look forward to ___ from you soon.'",
+      "promptMm": "အီးမေးလ်အဆုံးသတ်ဝါကျကို ဖြည့်စွက်ပါ — 'I look forward to ___ from you soon.'",
+      "options": [
+        { "id": "a", "textEn": "hear" },
+        { "id": "b", "textEn": "hearing" },
+        { "id": "c", "textEn": "heard" },
+        { "id": "d", "textEn": "to hear" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! In 'look forward to', 'to' is a preposition, so it MUST be followed by V-ing ('hearing').",
+      "feedbackMm": "မှန်ပါတယ်။ 'look forward to' ထဲက 'to' က ဝိဘတ်ဖြစ်တာမို့ နောက်မှာ V-ing ('hearing') ကိုပဲ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "look forward to + V-ing",
+        "meaningMm": "...ရန် မျှော်လင့်စောင့်စားသည် (နောက်တွင် V-ing အမြဲလိုက်)",
+        "exampleEn": "I look forward to hearing from you soon."
+      }
+    },
+    {
+      "id": "b1-u10-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Type the Right Verb Form",
+      "titleMm": "မှန်ကန်သော ကြိယာပုံစံကို ရိုက်ထည့်ပါ",
+      "promptEn": "Type the correct form of the verb 'check' after 'avoid'.",
+      "promptMm": "'avoid' နောက်မှာ 'check' ရဲ့ မှန်ကန်သောပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "I avoid ",
+        " my phone during the first hour of the morning."
+      ],
+      "correctAnswers": ["checking"],
+      "hintMm": "'avoid' နောက်မှာ အမြဲတမ်း V-ing လိုက်ပါတယ်။",
+      "feedbackEn": "Spot on! Always use V-ing after 'avoid' ('avoid checking').",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'avoid' နောက်မှာ အမြဲတမ်း V-ing ('avoid checking') ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Suggestion Sentence",
+      "titleMm": "အကြံပြုချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to make a natural sentence using 'suggested'.",
+      "promptMm": "'suggested' ကို သုံးပြီး သဘာဝကျတဲ့ ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "သူမက အစည်းအဝေးကို မနက် ၉ နာရီ စတင်ဖို့ အကြံပြုခဲ့တယ်။",
+      "scrambledWords": ["the", "at", "She", "starting", "suggested", "9 a.m.", "meeting"],
+      "correctOrder": ["She", "suggested", "starting", "the", "meeting", "at", "9 a.m."],
+      "feedbackEn": "Clean and accurate! Use 'suggest + V-ing' (NOT 'suggest to start').",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'suggest + V-ing' ('suggested starting') ကို မှန်ကန်စွာ သုံးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Verb + V-ing: avoid, enjoy, suggest, keep, finish, mind, look forward to",
+          "mm": "V-ing လိုက်သော ကြိယာများ — avoid, enjoy, suggest, keep, finish, mind, look forward to"
+        },
+        {
+          "en": "Verb + to + V1: decide, plan, manage, afford, promise, hope, refuse",
+          "mm": "to + V1 လိုက်သော ကြိယာများ — decide, plan, manage, afford, promise, hope, refuse"
+        },
+        {
+          "en": "stop + V-ing (quit) vs. stop + to V1 (pause to do another action)",
+          "mm": "stop + V-ing (ရပ်တန့်လိုက်သည်) နှင့် stop + to V1 (တခြားတစ်ခုလုပ်ရန် ခဏရပ်သည်)"
+        }
+      ],
+      "closingNoteEn": "Next, listen to two colleagues and a gym coach talking about building healthier daily routines at 1.0x speed!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ လုပ်ဖော်ကိုင်ဖက်နှစ်ယောက်နဲ့ နည်းပြတစ်ယောက် နေ့စဉ်အလေ့အထကောင်းတွေ တည်ဆောက်တဲ့အကြောင်း ဆွေးနွေးနေတာ နားထောင်ပါမယ်။"
+    }
+  ]
+}

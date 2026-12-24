@@ -1,0 +1,216 @@
+{
+  "lessonId": "a1-u9-l2",
+  "unitId": "a1-u9",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Hobbies & Free Time: Listening Practice",
+  "titleMm": "ဝါသနာနှင့် အားလပ်ချိန် — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u9-l3",
+  "slides": [
+    {
+      "id": "a1-u9-l2-s1",
+      "type": "intro",
+      "titleEn": "Weekend Plans at a Café",
+      "titleMm": "ကော်ဖီဆိုင်မှ ပိတ်ရက်စကားဝိုင်း",
+      "scenarioEn": "Min Min, Hnin, and Alex are having coffee in Yangon and talking about what they love doing in their free time.",
+      "scenarioMm": "မင်းမင်း၊ နှင်း နဲ့ Alex တို့ ရန်ကုန်က ကော်ဖီဆိုင်တစ်ခုမှာ ကော်ဖီသောက်ရင်း အားလပ်ချိန်မှာ ဘာတွေလုပ်ရတာကြိုက်လဲ ပြောနေကြပါတယ်။",
+      "goalEn": "Catch each speaker's favorite hobby and when they do it.",
+      "goalMm": "စကားပြောသူတစ်ဦးချင်းစီရဲ့ ဝါသနာနဲ့ လုပ်လေ့ရှိတဲ့အချိန်ကို နားထောင်ပြီး ဖမ်းမိနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "free time", "mm": "အားလပ်ချိန်", "phonetic": "ဖရီး တိုင်းမ်" },
+        { "word": "take photos", "mm": "ဓာတ်ပုံရိုက်သည်", "phonetic": "တိတ်ခ် ဖိုတိုး(စ်)" },
+        { "word": "guitar", "mm": "ဂစ်တာ", "phonetic": "ဂစ်တာ" }
+      ]
+    },
+    {
+      "id": "a1-u9-l2-s2",
+      "type": "listening_audio",
+      "titleEn": "First Listen: Catch the Hobbies",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "mode": "first_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen for three different hobbies: football, taking photos, and watching movies.",
+      "contextHintMm": "ဘယ်သူက ဘယ်ဝါသနာကို ကြိုက်လဲဆိုတာ အဓိကထားပြီး နားထောင်ကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "Hey everyone! What do you usually do on weekends?",
+          "mm": "ဟေး အားလုံးပဲ! ပိတ်ရက်တွေမှာ ဘာတွေလုပ်ဖြစ်ကြလဲ?"
+        },
+        {
+          "speaker": "Min Min",
+          "gender": "male",
+          "en": "I love playing football with my friends on Saturday mornings.",
+          "mm": "ကျွန်တော်က စနေနေ့မနက်တိုင်း သူငယ်ချင်းတွေနဲ့ ဘောလုံးကန်ရတာ အရမ်းကြိုက်တယ်။"
+        },
+        {
+          "speaker": "Hnin",
+          "gender": "female",
+          "en": "That sounds fun! I like taking photos in the park on Sundays.",
+          "mm": "ပျော်စရာကောင်းမှာပဲ! ကျွန်မကတော့ တနင်္ဂနွေနေ့တွေမှာ ပန်းခြံထဲ ဓာတ်ပုံရိုက်ရတာ ကြိုက်တယ်။"
+        },
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "Cool! Do you also like drawing, Hnin?",
+          "mm": "မိုက်တယ်! နှင်းက ပုံဆွဲရတာလည်း ကြိုက်လား?"
+        },
+        {
+          "speaker": "Hnin",
+          "gender": "female",
+          "en": "Yes, a little! What about you, Alex?",
+          "mm": "ဟုတ်၊ နည်းနည်းတော့ ကြိုက်တယ်! Alex ကရော ဘာလုပ်ရတာကြိုက်လဲ?"
+        },
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "In the evening, I like watching movies at home and playing the guitar.",
+          "mm": "ညနေပိုင်းဆိုရင် အိမ်မှာ ရုပ်ရှင်ကြည့်ရတာနဲ့ ဂစ်တာတီးရတာ ကြိုက်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u9-l2-s3",
+      "type": "listening_audio",
+      "titleEn": "Guided Listen: Read & Tap",
+      "titleMm": "စာသားကြည့်ပြီး ပြန်နားထောင်ခြင်း",
+      "mode": "guided_listen",
+      "speechRate": 0.85,
+      "contextHintEn": "Tap any line to replay. Notice how 'playing', 'taking', and 'watching' all end with a smooth '-ing' sound.",
+      "contextHintMm": "ကြိုက်တဲ့စာကြောင်းကို နှိပ်ပြီး ပြန်နားထောင်ပါ။ 'playing'၊ 'taking'၊ 'watching' တို့ရဲ့ '-ing' အသံကို သတိထားနားထောင်ကြည့်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "Hey everyone! What do you usually do on weekends?",
+          "mm": "ဟေး အားလုံးပဲ! ပိတ်ရက်တွေမှာ ဘာတွေလုပ်ဖြစ်ကြလဲ?"
+        },
+        {
+          "speaker": "Min Min",
+          "gender": "male",
+          "en": "I love playing football with my friends on Saturday mornings.",
+          "mm": "ကျွန်တော်က စနေနေ့မနက်တိုင်း သူငယ်ချင်းတွေနဲ့ ဘောလုံးကန်ရတာ အရမ်းကြိုက်တယ်။"
+        },
+        {
+          "speaker": "Hnin",
+          "gender": "female",
+          "en": "That sounds fun! I like taking photos in the park on Sundays.",
+          "mm": "ပျော်စရာကောင်းမှာပဲ! ကျွန်မကတော့ တနင်္ဂနွေနေ့တွေမှာ ပန်းခြံထဲ ဓာတ်ပုံရိုက်ရတာ ကြိုက်တယ်။"
+        },
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "Cool! Do you also like drawing, Hnin?",
+          "mm": "မိုက်တယ်! နှင်းက ပုံဆွဲရတာလည်း ကြိုက်လား?"
+        },
+        {
+          "speaker": "Hnin",
+          "gender": "female",
+          "en": "Yes, a little! What about you, Alex?",
+          "mm": "ဟုတ်၊ နည်းနည်းတော့ ကြိုက်တယ်! Alex ကရော ဘာလုပ်ရတာကြိုက်လဲ?"
+        },
+        {
+          "speaker": "Alex",
+          "gender": "male",
+          "en": "In the evening, I like watching movies at home and playing the guitar.",
+          "mm": "ညနေပိုင်းဆိုရင် အိမ်မှာ ရုပ်ရှင်ကြည့်ရတာနဲ့ ဂစ်တာတီးရတာ ကြိုက်တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u9-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Ear Tip: Smooth '-ing' Ending",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် '-ing' အဆုံးသတ်အသံ",
+      "focusSound": "Nasal '-ing' (/ɪŋ/)",
+      "tipEn": "Do not pronounce a hard 'g' at the end of '-ing' words. Let the sound finish gently through your nose—just like Myanmar 'င' (-င်)!",
+      "tipMm": "'-ing' နဲ့ဆုံးတဲ့ စကားလုံးတွေကို 'ဂ်' အသံမာမာကြီး ထည့်မထွက်ပါနဲ့။ မြန်မာ '-င်' (ငသတ်) အသံလို နှာခေါင်းသံလေးနဲ့ ပျော့ပျော့လေး အဆုံးသတ်ပေးပါ။",
+      "examples": [
+        {
+          "text": "playing",
+          "mmPhonetic": "ပလေး-အင်(င)",
+          "noteMm": "'ပလေးအင်းဂ်' လို့ 'ဂ်' မထည့်ဘဲ ငသတ်သံလေးနဲ့ ဖြေလျှော့ပါ"
+        },
+        {
+          "text": "cooking",
+          "mmPhonetic": "ကွတ်ခ်-ကင်(င)",
+          "noteMm": "ရှေ့ 'ကွတ်ခ်' ကို ဖိပြီး '-ကင်' ကို ပေါ့ပေါ့လေးထွက်ပါ"
+        },
+        {
+          "text": "taking photos",
+          "mmPhonetic": "တိတ်ခ်-ကင် ဖိုတိုး(စ်)",
+          "noteMm": "စကားလုံးနှစ်လုံးကို ချောချောမွေ့မွေ့ ဆက်ပြောပါ"
+        }
+      ]
+    },
+    {
+      "id": "a1-u9-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What does Hnin like doing on Sundays?",
+      "promptMm": "နှင်းက တနင်္ဂနွေနေ့တွေမှာ ဘာလုပ်ရတာ ကြိုက်သလဲ?",
+      "audioText": "I like taking photos in the park on Sundays.",
+      "options": [
+        { "id": "a", "textEn": "Playing football", "textMm": "ဘောလုံးကန်တာ" },
+        { "id": "b", "textEn": "Taking photos in the park", "textMm": "ပန်းခြံထဲ ဓာတ်ပုံရိုက်တာ" },
+        { "id": "c", "textEn": "Cooking noodle soup", "textMm": "ခေါက်ဆွဲပြုတ်ချက်တာ" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Hnin says she likes taking photos in the park on Sundays.",
+      "feedbackMm": "မှန်ပါတယ်! နှင်းက တနင်္ဂနွေနေ့တွေမှာ ပန်းခြံထဲ ဓာတ်ပုံရိုက်ရတာ ကြိုက်တယ်လို့ ပြောသွားပါတယ်။"
+    },
+    {
+      "id": "a1-u9-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Listen to Min Min and decide if the statement is True or False.",
+      "promptMm": "မင်းမင်းပြောတာကို နားထောင်ပြီး အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "audioText": "I love playing football with my friends on Saturday mornings.",
+      "statementEn": "Min Min plays football on Sunday evenings.",
+      "statementMm": "မင်းမင်းက တနင်္ဂနွေညနေပိုင်းတွေမှာ ဘောလုံးကန်တယ်။",
+      "excerptEn": "I love playing football with my friends on Saturday mornings.",
+      "correctAnswer": false,
+      "feedbackEn": "Correct! It is False—he plays football on Saturday mornings, not Sunday evenings.",
+      "feedbackMm": "မှန်ပါတယ်! သူက တနင်္ဂနွေညနေမဟုတ်ဘဲ စနေနေ့မနက်ပိုင်းတွေမှာ (Saturday mornings) ဘောလုံးကန်တာပါ။"
+    },
+    {
+      "id": "a1-u9-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် (၃)",
+      "mode": "wordbank",
+      "promptEn": "Listen to Alex and fill in the missing word.",
+      "promptMm": "Alex ပြောတာကို နားထောင်ပြီး ကွက်လပ်ဖြည့်ပါ။",
+      "audioText": "In the evening, I like watching movies at home and playing the guitar.",
+      "sentenceParts": ["In the evening, I like ", " movies at home."],
+      "correctAnswers": ["watching"],
+      "wordBank": ["watching", "reading", "drawing"],
+      "hintMm": "Alex က အိမ်မှာ ရုပ်ရှင်...ရတာ ကြိုက်တယ်။",
+      "feedbackEn": "Great catch! Alex says, 'I like watching movies at home.'",
+      "feedbackMm": "နားထောင်မှုကောင်းတယ်! Alex က 'watching movies' (ရုပ်ရှင်ကြည့်တာ) လို့ ပြောသွားပါတယ်။",
+      "srsSeed": {
+        "term": "taking photos",
+        "meaningMm": "ဓာတ်ပုံရိုက်ခြင်း",
+        "exampleEn": "I like taking photos in the park."
+      }
+    },
+    {
+      "id": "a1-u9-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "What do you usually do on weekends?", "mm": "ပိတ်ရက်တွေမှာ များသောအားဖြင့် ဘာလုပ်ဖြစ်လဲ?" },
+        { "en": "I love playing football.", "mm": "ဘောလုံးကန်ရတာ အရမ်းကြိုက်တယ်။" },
+        { "en": "I like taking photos in the park.", "mm": "ပန်းခြံထဲ ဓာတ်ပုံရိုက်ရတာ ကြိုက်တယ်။" },
+        { "en": "What about you?", "mm": "မင်းကရော?" }
+      ],
+      "closingNoteEn": "Nice listening! Next, let's practice talking about your own hobbies aloud.",
+      "closingNoteMm": "နားထောင်မှု အရမ်းကောင်းပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်ဝါသနာအကြောင်း ကိုယ်တိုင်ပြောကြည့်ကြမယ်။"
+    }
+  ]
+}

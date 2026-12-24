@@ -1,0 +1,246 @@
+{
+  "lessonId": "c1-u10-l6",
+  "unitId": "c1-u10",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 10 Boss Quiz: Literature & Cultural Criticism",
+  "titleMm": "Unit 10 Boss Quiz - စာပေနှင့် ယဉ်ကျေးမှုဝေဖန်သုံးသပ်ခြင်း",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u11-l1",
+  "slides": [
+    {
+      "id": "c1-u10-l6-s1",
+      "type": "mcq",
+      "titleEn": "Challenge 1: Concessive 'However' Mastery",
+      "titleMm": "စိန်ခေါ်မှု ၁ - 'However' လိုက်လျောမှု ကျွမ်းကျင်မှု",
+      "promptEn": "Choose the grammatically accurate C1 critical sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော C1 စာပေဝေဖန်ရေးဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "However the ending may feel uncomfortable, it deepens the novel's impact.",
+          "textMm": "uncomfortable ကို However နောက်တွင် တိုက်ရိုက်မထားထားပါ"
+        },
+        {
+          "id": "b",
+          "textEn": "However uncomfortable the ending may feel, it deepens the novel's impact.",
+          "textMm": "ဇာတ်သိမ်းသည် မည်မျှပင် စိတ်မသက်မသာဖြစ်စေကာမူ ဝတ္ထု၏ သက်ရောက်မှုကို ပိုမိုနက်ရှိုင်းစေသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "However uncomfortably the ending may feel, it deepens the novel's impact.",
+          "textMm": "feel သည် linking verb ဖြစ်၍ adverb 'uncomfortably' မသုံးရ"
+        },
+        {
+          "id": "d",
+          "textEn": "However uncomfortable feels the ending, it deepens the novel's impact.",
+          "textMm": "ကတ္တားနှင့်ကြိယာ နေရာမှားနေသည်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'However + adjective + subject + may feel' is the exact C1 concessive order.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'However + နာမဝိသေသန + ကတ္တား + may feel' သည် တိကျသော C1 လိုက်လျောမှုပုံစံ ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u10-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Challenge 2: Pinpoint Cleft Precision",
+      "titleMm": "စိန်ခေါ်မှု ၂ - အလေးပေး Cleft တိကျမှု",
+      "promptEn": "Type the two missing words to complete the literary thesis.",
+      "promptMm": "စာပေသုံးသပ်ချက်ဝါကျ ပြည့်စုံစေရန် လိုအပ်သော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "It is ",
+        " this quiet restraint ",
+        " gives the film its lasting emotional weight."
+      ],
+      "correctAnswers": [
+        "precisely",
+        "that"
+      ],
+      "hintMm": "'အတိအကျ' (p...) နှင့် cleft ဆက်စကားလုံး (t...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Exact C1 cleft emphasis!",
+      "feedbackMm": "C1 အလေးပေး Cleft တည်ဆောက်ပုံ အလွန်တိကျပါသည်။"
+    },
+    {
+      "id": "c1-u10-l6-s3",
+      "type": "word_order",
+      "titleEn": "Challenge 3: Build an Analytical Reframing",
+      "titleMm": "စိန်ခေါ်မှု ၃ - သုံးသပ်ချက်ပြန်လည်ပုံဖော်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Assemble the C1 literary-criticism sentence.",
+      "promptMm": "C1 စာပေဝေဖန်ရေးဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "ကိုယ်ကျင့်တရားဟောပြောချက်များ ပေးရုံမျှမကဘဲ ကြီးကျယ်သောဝတ္ထုများသည် လူ့စိတ်၏ မရေရာသောအပိုင်းများကို စူးစမ်းလေ့လာကြသည်။",
+      "scrambledWords": [
+        "delivering moral sermons,",
+        "great fiction explores",
+        "human ambiguity.",
+        "Rather than merely"
+      ],
+      "correctOrder": [
+        "Rather than merely",
+        "delivering moral sermons,",
+        "great fiction explores",
+        "human ambiguity."
+      ],
+      "feedbackEn": "Crisp, elevated critical syntax!",
+      "feedbackMm": "ကျစ်လျစ်ခံ့ညားသော ဝေဖန်ရေးသဒ္ဒါတည်ဆောက်ပုံ ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u10-l6-s4",
+      "type": "true_false",
+      "titleEn": "Challenge 4: Verisimilitude & Subtext",
+      "titleMm": "စိန်ခေါ်မှု ၄ - Verisimilitude နှင့် Subtext",
+      "promptEn": "Decide whether the literary-criticism statement below is True or False.",
+      "promptMm": "အောက်ပါ စာပေဝေဖန်ရေးဆိုင်ရာ ဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "statementEn": "Subtext refers to the implicit meaning carried beneath spoken dialogue, while verisimilitude describes how lifelike and believable a work feels.",
+      "statementMm": "'Subtext' ဆိုသည်မှာ စကားပြောခန်းနောက်ကွယ်မှ မြှုပ်ကွယ်ဆိုလိုရင်းဖြစ်ပြီး 'verisimilitude' ဆိုသည်မှာ လက်ရာတစ်ခု၏ လက်တွေ့ဘဝနှင့် တူညီသဘာဝကျမှုကို ဖော်ပြသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! Both terms are essential for nuanced C1 literary and film analysis.",
+      "feedbackMm": "မှန်ပါသည်။ ဝေါဟာရနှစ်ခုစလုံးသည် C1 စာပေနှင့် ရုပ်ရှင်သုံးသပ်ချက်များအတွက် မရှိမဖြစ်လိုအပ်ပါသည်။"
+    },
+    {
+      "id": "c1-u10-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Challenge 5: Humanities Vocabulary Match",
+      "titleMm": "စိန်ခေါ်မှု ၅ - လူမှုသိပ္ပံနှင့် စာပေဝေါဟာရ တွဲဖက်ခြင်း",
+      "promptEn": "Match each specialized term with its Myanmar equivalent.",
+      "promptMm": "အထူးပြု ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftEn": "allegory",
+          "rightMm": "သင်္ကေတဖြင့် ဖော်ပြသော ပုံဆောင်ဝတ္ထု"
+        },
+        {
+          "id": "b2",
+          "leftEn": "dichotomy",
+          "rightMm": "ဆန့်ကျင်ဘက်နှစ်ပိုင်းအဖြစ် ခွဲခြားသတ်မှတ်ခြင်း"
+        },
+        {
+          "id": "b3",
+          "leftEn": "catharsis",
+          "rightMm": "စိတ်ခံစားမှုများ ပွင့်ထွက်သန့်စင်သွားခြင်း"
+        },
+        {
+          "id": "b4",
+          "leftEn": "juxtapose",
+          "rightMm": "ကွာခြားမှုပေါ်လွင်စေရန် ဘေးချင်းယှဉ်တွဲဖော်ပြသည်"
+        }
+      ],
+      "feedbackEn": "All four humanities terms mastered!",
+      "feedbackMm": "စာပေနှင့် ဒဿနိက ဝေါဟာရ ၄ လုံးလုံးကို ကျွမ်းကျင်စွာ တွဲဖက်နိုင်ခဲ့ပါသည်။"
+    },
+    {
+      "id": "c1-u10-l6-s6",
+      "type": "mcq",
+      "titleEn": "Challenge 6: Listening Critical Insight",
+      "titleMm": "စိန်ခေါ်မှု ၆ - နားထောင်မှု ဝေဖန်ရေးအမြင်",
+      "promptEn": "Listen to Ko Htet Aung's closing remark and identify what he says great art does.",
+      "promptMm": "ကိုထက်အောင်၏ နိဂုံးချုပ်မှတ်ချက်ကို နားထောင်ပြီး ကြီးကျယ်သောအနုပညာလက်ရာက မည်သို့ပြုမူကြောင်း ရွေးပါ။",
+      "audioText": "Agreed. Great art trusts its audience to sit with uncertainty instead of handing out prefabricated answers.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It trusts its audience to sit with uncertainty rather than giving prefabricated answers.",
+          "textMm": "အသင့်လုပ်ထားသော အဖြေများချပေးမည့်အစား မရေရာမှုများနှင့်အတူ တွေးတောခံစားနိုင်ရန် ပရိသတ်ကို ယုံကြည်မှုပေးသည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "It explains every metaphor directly so nobody ever feels uncertain.",
+          "textMm": "မည်သူမျှ မရေရာမှုမဖြစ်စေရန် တင်စားချက်တိုင်းကို တိုက်ရိုက်ရှင်းပြသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "It avoids all visual juxtaposition in film adaptations.",
+          "textMm": "ရုပ်ရှင်ဖန်တီးမှုများတွင် ရုပ်ပိုင်းဆိုင်ရာ ယှဉ်တွဲပြသမှုအားလုံးကို ရှောင်ကြဉ်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "It relies strictly on conventional melodrama.",
+          "textMm": "သမားရိုးကျ ဒရာမာပုံစံခွက်များအပေါ်တွင်သာ မှီခိုသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! Great art trusts audiences to engage actively with uncertainty.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ ကြီးကျယ်သောအနုပညာသည် မရေရာမှုများနှင့်အတူ တက်ကြွစွာတွေးတောနိုင်ရန် ပရိသတ်ကို ယုံကြည်မှုပေးသည်။"
+    },
+    {
+      "id": "c1-u10-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Challenge 7: Complete the Translation Principle",
+      "titleMm": "စိန်ခေါ်မှု ၇ - ဘာသာပြန်မူဝါဒဝါကျ ဖြည့်စွက်ခြင်း",
+      "promptEn": "Type the two exact words to complete the translation insight.",
+      "promptMm": "ဘာသာပြန်အမြင်ဝါကျ ပြည့်စုံစေရန် တိကျသော စကားလုံး ၂ လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Preserving cultural ",
+        " allows translated works to enrich the global literary ",
+        "."
+      ],
+      "correctAnswers": [
+        "nuance",
+        "canon"
+      ],
+      "hintMm": "'သိမ်မွေ့သော အနုစိတ်အဓိပ္ပာယ်' (n...) နှင့် 'ဂန္ထဝင်စံပြုစာပေစာရင်း' (c...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! 'Cultural nuance' and 'literary canon' pair seamlessly in C1 humanities writing.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ 'cultural nuance' နှင့် 'literary canon' သည် C1 စာပေအရေးအသားများတွင် သဘာဝကျကျ တွဲဖက်အသုံးပြုလေ့ရှိသည်။"
+    },
+    {
+      "id": "c1-u10-l6-s8",
+      "type": "mcq",
+      "titleEn": "Challenge 8: Pronunciation Stress Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အသံဖိအား စစ်ဆေးချက်",
+      "promptEn": "Which stress pattern is accurate for 'ambiguity' and 'allegory'?",
+      "promptMm": "'ambiguity' နှင့် 'allegory' တို့အတွက် မှန်ကန်သော အသံဖိအားပုံစံကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "AM-bi-gu-i-ty  /  al-LE-go-ry",
+          "textMm": "ပထမအသံ / ဒုတိယအသံ"
+        },
+        {
+          "id": "b",
+          "textEn": "am-bi-GU-i-ty  /  AL-le-go-ry",
+          "textMm": "တတိယအသံ / ပထမအသံ"
+        },
+        {
+          "id": "c",
+          "textEn": "am-BI-gu-i-ty  /  al-le-GO-ry",
+          "textMm": "ဒုတိယအသံ / တတိယအသံ"
+        },
+        {
+          "id": "d",
+          "textEn": "am-bi-gu-I-ty  /  al-le-go-RY",
+          "textMm": "စတုတ္ထအသံ / နောက်ဆုံးအသံ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! am-bi-GU-i-ty (/ˌæm.bɪˈɡjuː.ə.ti/) and AL-le-go-ry (/ˈæl.ə.ɡər.i/).",
+      "feedbackMm": "မှန်ကန်ပါသည်။ am-bi-GU-i-ty (တတိယအသံဖိ) နှင့် AL-le-go-ry (ပထမအသံဖိ) ဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c1-u10-l6-s9",
+      "type": "word_order",
+      "titleEn": "Challenge 9: Final Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ - နောက်ဆုံး ပေါင်းစပ်တည်ဆောက်မှု",
+      "promptEn": "Assemble the final C1 cultural-criticism statement.",
+      "promptMm": "နောက်ဆုံး C1 ယဉ်ကျေးမှုဝေဖန်ရေးဝါကျကို စီစဉ်တည်ဆောက်ပါ။",
+      "meaningMm": "အဆုံးသတ်ဇာတ်ဝင်ခန်း၏ မရေရာမှုသည်သာလျှင် သမားရိုးကျဒရာမာပုံစံခွက်များကို ပြောင်းပြန်လှန်လိုက်ခြင်းဖြစ်သည်။",
+      "scrambledWords": [
+        "subverts conventional melodrama.",
+        "the ending's ambiguity",
+        "It is precisely",
+        "that"
+      ],
+      "correctOrder": [
+        "It is precisely",
+        "the ending's ambiguity",
+        "that",
+        "subverts conventional melodrama."
+      ],
+      "feedbackEn": "Unit 10 Boss Quiz conquered! You now command C1 literature, philosophy, and cultural-criticism English.",
+      "feedbackMm": "Unit 10 Boss Quiz ကို အောင်မြင်စွာ ကျော်ဖြတ်နိုင်ခဲ့ပါပြီ။ စာပေ၊ ဒဿနိကဗေဒနှင့် ယဉ်ကျေးမှုဝေဖန်သုံးသပ်ခြင်း အင်္ဂလိပ်စာကို C1 အဆင့် ကျွမ်းကျင်မှုဖြင့် အသုံးပြုနိုင်ပါပြီ။"
+    }
+  ]
+}

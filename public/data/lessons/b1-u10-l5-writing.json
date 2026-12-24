@@ -1,0 +1,142 @@
+{
+  "lessonId": "b1-u10-l5",
+  "unitId": "b1-u10",
+  "level": "B1",
+  "skill": "writing",
+  "titleEn": "Writing About Habits & Personal Goals",
+  "titleMm": "အလေ့အထနှင့် ကိုယ်ပိုင်ရည်မှန်းချက်များ ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b1-u10-l6",
+  "slides": [
+    {
+      "id": "b1-u10-l5-s1",
+      "type": "intro",
+      "titleEn": "Choosing V-ing vs. to + V1 in Writing",
+      "titleMm": "စာရေးရာတွင် V-ing နှင့် to + V1 ကို တိကျစွာ ရွေးချယ်ခြင်း",
+      "scenarioEn": "In Burmese, 'ဖုန်းကြည့်တာကို ရှောင်တယ်' and 'စောစောထဖို့ ဆုံးဖြတ်တယ်' feel very similar, which makes it easy to mix up 'to + V1' and 'V-ing' in English writing. Let's lock in the exact verb pairs!",
+      "scenarioMm": "မြန်မာစာမှာ 'ဖုန်းကြည့်တာကို ရှောင်တယ်' နဲ့ 'စောစောထဖို့ ဆုံးဖြတ်တယ်' တို့က ပုံစံဆင်တူတာမို့ အင်္ဂလိပ်လိုရေးတဲ့အခါ V-ing နဲ့ to + V1 မှားရောတတ်ပါတယ်။ အခု တိကျတဲ့ ကြိယာတွဲဖက်ပုံတွေကို လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Write a cohesive paragraph about building good habits and quitting distractions using accurate verb patterns.",
+      "goalMm": "မှန်ကန်တဲ့ ကြိယာတွဲဖက်ပုံတွေကို သုံးပြီး အလေ့အထကောင်းတည်ဆောက်ခြင်းအကြောင်း စာပိုဒ်တိုတစ်ပိုဒ် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u10-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English Verb-Pairing Rules",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် ကြိယာတွဲဖက်ပုံ နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "Match Each Verb to Its Required Partner",
+      "patternTitleMm": "ကြိယာတစ်လုံးချင်းစီနှင့် ကိုက်ညီသော ပုံစံတွဲရေးခြင်း",
+      "burmeseOrderBlocks": [
+        "[ညဘက် ကော်ဖီသောက်တာကို]",
+        "[ရှောင်ပြီး]",
+        "[စောစောအိပ်ဖို့ ဆုံးဖြတ်ထားတယ်။]"
+      ],
+      "englishOrderBlocks": [
+        "[I decided to sleep earlier]",
+        "[and avoid drinking]",
+        "[coffee at night.]"
+      ],
+      "noteMm": "သတိပြုရန် — 'avoid to drink' သို့မဟုတ် 'decide sleeping' လို့ မရေးရပါ။ 'decide + to V1' နဲ့ 'avoid + V-ing' ကို တွဲမှတ်ထားပါ။"
+    },
+    {
+      "id": "b1-u10-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Preposition + V-ing",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၁ — ဝိဘတ် + V-ing",
+      "promptEn": "Put the words in order to write a natural sentence with 'instead of'.",
+      "promptMm": "'instead of' ကို သုံးပြီး သဘာဝကျတဲ့ ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ညဘက် ဗီဒီယိုတွေ ပွတ်ကြည့်မယ့်အစား စာအုပ်တစ်အုပ် ဖတ်ရတာ ပိုကြိုက်တယ်။",
+      "scrambledWords": ["prefer", "videos", "of", "Instead", "a", "reading", "scrolling", "I", "book.", "at", "night,"],
+      "correctOrder": ["Instead", "of", "scrolling", "videos", "at", "night,", "I", "prefer", "reading", "a", "book."],
+      "feedbackEn": "Clean structure! Always follow prepositions like 'instead of' with V-ing ('scrolling').",
+      "feedbackMm": "ဖွဲ့စည်းပုံ အရမ်းကောင်းပါတယ်။ 'instead of' လို ဝိဘတ်နောက်မှာ အမြဲတမ်း V-ing ('scrolling') လိုက်ပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Mix Gerunds & Infinitives",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၂ — Gerund နှင့် Infinitive တွဲသုံးခြင်း",
+      "promptEn": "Tap the exact forms to complete this goal statement.",
+      "promptMm": "ရည်မှန်းချက်ဝါကျကို ပြည့်စုံအောင် မှန်ကန်သော ကြိယာပုံစံများ ရွေးထည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "This month, I plan ",
+        " twenty minutes a day and keep ",
+        " new vocabulary in a notebook."
+      ],
+      "correctAnswers": ["to practice", "writing"],
+      "wordBank": ["to practice", "practicing", "writing", "to write", "write"],
+      "hintMm": "'plan' နောက်မှာ to + V1 ('to practice') လိုက်ပြီး 'keep' နောက်မှာ V-ing ('writing') လိုက်ပါတယ်။",
+      "feedbackEn": "Spot on! 'plan to practice' + 'keep writing' is 100% natural B1 English.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'plan to practice' နဲ့ 'keep writing' ကို မှန်ကန်စွာ တွဲသုံးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Meaning-Changer Check",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၃ — အဓိပ္ပာယ်ပြောင်း ကြိယာစစ်ဆေးခြင်း",
+      "promptEn": "Type the right form of 'take' (either 'taking' or 'to take') in each blank.",
+      "promptMm": "ကွက်လပ်တစ်ခုစီမှာ 'take' ရဲ့ မှန်ကန်သောပုံစံ ('taking' သို့မဟုတ် 'to take') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Please remember ",
+        " your umbrella—and stop ",
+        " shortcuts when the road is flooded!"
+      ],
+      "correctAnswers": ["to take", "taking"],
+      "hintMm": "ပထမကွက်လပ်က မမေ့နဲ့လို့ သတိပေးတာ ('remember to take')၊ ဒုတိယကွက်လပ်က အကျင့်ကို ရပ်လိုက်ဖို့ ပြောတာ ('stop taking') ပါ။",
+      "feedbackEn": "Sharp contrast! 'remember to take' (task reminder) vs. 'stop taking' (quit doing something).",
+      "feedbackMm": "အရမ်းတိကျပါတယ်။ 'remember to take' (သတိပေးချက်) နဲ့ 'stop taking' (ရပ်တန့်ရန်) ကို မှန်ကန်စွာ ခွဲရေးထားပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: One Habit to Build, One to Quit",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — တည်ဆောက်ချင်သော အလေ့အထတစ်ခုနှင့် ဖြတ်ချင်သော အလေ့အထတစ်ခု",
+      "promptEn": "Write a short paragraph (30+ words) about one good habit you want to build and one distraction you want to stop. Use at least two V-ing verbs (e.g., avoid, stop, enjoy, keep, look forward to) and two to + V1 verbs (e.g., decide, plan, manage, promise).",
+      "promptMm": "သင်တည်ဆောက်ချင်တဲ့ အလေ့အထကောင်းတစ်ခုနဲ့ ဖြတ်ချင်တဲ့ အာရုံပျံ့လွင့်မှုတစ်ခုအကြောင်း အနည်းဆုံး စကားလုံး ၃၀ ဖြင့် စာပိုဒ်တို ရေးပါ။ V-ing လိုက်တဲ့ကြိယာ အနည်းဆုံး ၂ ခုနဲ့ to + V1 လိုက်တဲ့ကြိယာ အနည်းဆုံး ၂ ခု ပါဝင်ပါစေ။",
+      "minWords": 30,
+      "placeholderEn": "This month, I decided to build a healthier evening routine...",
+      "requiredKeywords": ["to", "avoid"],
+      "selfCheckItems": [
+        {
+          "en": "I used V-ing accurately after gerund verbs or prepositions (avoid / stop / keep / look forward to + V-ing).",
+          "mm": "Gerund ကြိယာများနှင့် ဝိဘတ်များနောက်တွင် V-ing ကို မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "I used to + V1 accurately after infinitive verbs (decide / plan / manage / promise + to V1).",
+          "mm": "Infinitive ကြိယာများနောက်တွင် to + V1 ကို မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "I avoided common errors like 'suggest to do' or 'look forward to hear'.",
+          "mm": "'suggest to do' သို့မဟုတ် 'look forward to hear' လို အမှားမျိုး မပါအောင် စစ်ဆေးထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "This month, I decided to build a calmer evening routine so I can sleep better. First, I plan to stop checking work messages after 8 p.m. and avoid watching short videos in bed. Instead of scrolling, I enjoy reading a chapter of an English book for twenty minutes. If I manage to keep practicing this habit, I look forward to waking up with much more energy.",
+      "modelAnswerMm": "ဒီလမှာ ပိုပြီးကောင်းကောင်းအိပ်ပျော်နိုင်အောင် ပိုတည်ငြိမ်တဲ့ ညနေခင်းအစီအစဉ်တစ်ခု တည်ဆောက်ဖို့ ဆုံးဖြတ်လိုက်ပါတယ်။ ပထမဆုံး ည ၈ နာရီနောက်ပိုင်း အလုပ်မက်ဆေ့ချ်တွေ စစ်တာကို ရပ်ပြီး အိပ်ရာပေါ်မှာ ဗီဒီယိုတိုတွေ ကြည့်တာကို ရှောင်ဖို့ စီစဉ်ထားပါတယ်။ ဖုန်းပွတ်မယ့်အစား မိနစ် ၂၀ လောက် အင်္ဂလိပ်စာအုပ်တစ်ခန်း ဖတ်ရတာကို နှစ်သက်ပါတယ်။ ဒီအလေ့အထကို ဆက်လက်လေ့ကျင့်သွားနိုင်ရင် မနက်တိုင်း အားအင်အပြည့်နဲ့ နိုးထဖို့ မျှော်လင့်နေပါတယ်။",
+      "feedbackEn": "Great work! Compare your verb pairs against the model answer to double-check every V-ing and to + V1.",
+      "feedbackMm": "ကြိုးစားမှုကောင်းပါတယ်။ နမူနာအဖြေနဲ့ တိုက်စစ်ပြီး V-ing နဲ့ to + V1 တွဲဖက်ပုံတိုင်း မှန်မမှန် စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b1-u10-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "After ANY preposition (instead of, before, after, without, look forward to), always use V-ing.",
+          "mm": "ဘယ်ဝိဘတ်နောက်မှာမဆို (instead of, before, after, without, look forward to) အမြဲတမ်း V-ing သုံးပါ။"
+        },
+        {
+          "en": "Double-check tricky verbs: suggest + V-ing, avoid + V-ing, manage + to V1, afford + to V1.",
+          "mm": "မှားတတ်တဲ့ ကြိယာတွေကို ပြန်စစ်ပါ — suggest / avoid + V-ing ၊ manage / afford + to V1"
+        },
+        {
+          "en": "Use 'stop + V-ing' to mean quitting a habit, and 'remember + to V1' for future reminders.",
+          "mm": "အကျင့်ဖြတ်ဖို့ 'stop + V-ing' ၊ သတိပေးဖို့ 'remember + to V1' ကို သုံးပါ။"
+        }
+      ],
+      "closingNoteEn": "Ready for the B1 Unit 10 Boss Quiz? Score 80%+ to master gerunds and infinitives!",
+      "closingNoteMm": "B1 Unit 10 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နဲ့အထက် ရအောင် ဖြေဆိုပြီး Gerund နဲ့ Infinitive ကို ကျွမ်းကျင်ပိုင်နိုင်အောင် လုပ်လိုက်ပါ။"
+    }
+  ]
+}

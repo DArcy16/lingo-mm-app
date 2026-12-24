@@ -1,0 +1,169 @@
+{
+  "lessonId": "c1-u1-l5",
+  "unitId": "c1-u1",
+  "level": "C1",
+  "skill": "writing",
+  "titleEn": "Drafting a C1 Executive Counterproposal",
+  "titleMm": "C1 အဆင့် အမှုဆောင်ပြန်လည်ကမ်းလှမ်းချက် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c1-u1-l6",
+  "slides": [
+    {
+      "id": "c1-u1-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing High-Stakes Counterproposals",
+      "titleMm": "အရေးကြီးသော ပြန်လည်ကမ်းလှမ်းချက်စာ ရေးသားခြင်း",
+      "scenarioEn": "A strategic partner has rejected your initial contract terms and demanded an untenable five-year lock-in. Write a diplomatic yet firm C1 counterproposal that protects your leverage and proposes an asymmetric trade.",
+      "scenarioMm": "မဟာဗျူဟာမိတ်ဖက်တစ်ဦးက သင်၏မူလစာချုပ်စည်းကမ်းကို ပယ်ချပြီး လက်မခံနိုင်သော ငါးနှစ်ချုပ်နှောင်မှုကို တောင်းဆိုလာသည်။ မိမိ၏အားသာချက်ကို ကာကွယ်ပြီး အပြန်အလှန်အပေးအယူကမ်းလှမ်းမည့် C1 ပြန်လည်ကမ်းလှမ်းချက်စာတစ်စောင် ရေးသားပါ။",
+      "goalEn": "Write a 50+ word C1 Counterproposal combining 'Be that as it may', 'Were we to…', and 'Not until…' / 'By no means…'.",
+      "goalMm": "'Be that as it may' ၊ 'Were we to…' နှင့် 'Not until…' / 'By no means…' တို့ပါဝင်သော စကားလုံး ၅၀+ ရှိ C1 ပြန်လည်ကမ်းလှမ်းချက် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u1-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Step C1 Counterproposal Architecture",
+      "titleMm": "အဆင့် ၃ ဆင့် C1 ပြန်လည်ကမ်းလှမ်းချက် ဖွဲ့စည်းပုံ",
+      "patternTitleEn": "Good-Faith Pivot → Asymmetric Trade-Off → Firm Precondition",
+      "patternTitleMm": "ရိုးသားစွာအသိအမှတ်ပြုကွေ့ပြောင်းခြင်း → အပြန်အလှန်အပေးအယူ → ခိုင်မာသောကြိုတင်သတ်မှတ်ချက်",
+      "burmeseOrderBlocks": [
+        "၁။ By no means / Be that as it may သုံး၍ ဆက်ဆံရေးကိုမပျက်စေဘဲ လက်မခံနိုင်သောအချက်ကို ငြင်းဆိုပါ",
+        "၂။ Were we to… ဖြင့် ကုန်ကျစရိတ်နည်းပြီး တန်ဖိုးကြီးသော အပေးအယူတစ်ခု ကမ်းလှမ်းပါ",
+        "၃။ Not until… ဖြင့် အပြန်အလှန်မျှတမှုနှင့် နောက်တစ်ဆင့်ကို အခိုင်အမာသတ်မှတ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Good-Faith Pivot: By no means are we questioning our partnership, yet a five-year lock-in remains commercially untenable.",
+        "2. Asymmetric Trade-Off: Were we to stipulate complimentary onboarding and two-year exclusivity, we would expect reciprocity on 30-day payment terms.",
+        "3. Precondition & Close: Not until both finance teams verify the schedule can we execute the final contract, and we look forward to resolving this impasse in good faith."
+      ],
+      "noteMm": "C1 စီးပွားရေးစာရေးသားမှုတွင် စိတ်ခံစားချက်မပါဘဲ တည်ငြိမ်သော Inversion နှင့် တိကျသောစာချုပ်ဝေါဟာရများ ('stipulate', 'reciprocity', 'untenable') ကို တွဲဖက်သုံးပါ။"
+    },
+    {
+      "id": "c1-u1-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Good-Faith Clarification",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၁ - ရိုးသားစွာရှင်းလင်းချက်",
+      "promptEn": "Order the words to write a calm 'By no means' opening.",
+      "promptMm": "တည်ငြိမ်သော 'By no means' အဖွင့်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့သည် ဤညှိနှိုင်းမှုမှ လုံးဝထွက်ခွာနေခြင်းမဟုတ်ပါ။",
+      "scrambledWords": [
+        "means",
+        "from",
+        "By",
+        "we",
+        "walking",
+        "negotiations.",
+        "no",
+        "are",
+        "away",
+        "these"
+      ],
+      "correctOrder": [
+        "By",
+        "no",
+        "means",
+        "are",
+        "we",
+        "walking",
+        "away",
+        "from",
+        "these",
+        "negotiations."
+      ],
+      "feedbackEn": "Crisp and composed! Notice 'are we' immediately following 'By no means'.",
+      "feedbackMm": "တည်ငြိမ်ပြတ်သားသော C1 အဖွင့်ဝါကျ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Framing an Asymmetric Offer",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၂ - အပြန်အလှန်အပေးအယူ ကမ်းလှမ်းခြင်း",
+      "promptEn": "Tap the right words to complete the formal counterproposal clause.",
+      "promptMm": "တရားဝင်ပြန်လည်ကမ်းလှမ်းချက်ဝါကျ ပြည့်စုံစေရန် မှန်ကန်သောစကားလုံးများ နှိပ်ပါ။",
+      "mode": "tap",
+      "sentenceParts": [
+        "Were we to ",
+        " complimentary staff training, we would expect ",
+        " on the annual renewal window."
+      ],
+      "correctAnswers": [
+        "stipulate",
+        "reciprocity"
+      ],
+      "wordBank": [
+        "stipulate",
+        "reciprocity",
+        "deadlock",
+        "untenable"
+      ],
+      "hintMm": "စာချုပ်တွင်အတိအကျသတ်မှတ်သည် (stipulate) နှင့် အပြန်အလှန်မျှတမှု (reciprocity) ကို ရွေးပါ။",
+      "feedbackEn": "Exact boardroom precision!",
+      "feedbackMm": "ဘုတ်အဖွဲ့အဆင့် တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Main-Clause Inversion",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၃ - ပင်မဝါကျ ရှေ့နောက်ပြောင်းသဒ္ဒါ",
+      "promptEn": "Type the missing modal verb to complete the 'Not until' precondition.",
+      "promptMm": "'Not until' ကြိုတင်သတ်မှတ်ချက်ဝါကျ ပြည့်စုံစေရန် လိုအပ်သော Modal Verb ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Not until both boards endorse the revised milestones ",
+        " we proceed to signature."
+      ],
+      "correctAnswers": [
+        "can"
+      ],
+      "hintMm": "... နိုင်ပါမည် (c...)",
+      "feedbackEn": "Spot on! 'Not until both boards endorse… can we proceed…' keeps the precondition airtight.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Draft a C1 Counterproposal Memo",
+      "titleMm": "C1 အဆင့် ပြန်လည်ကမ်းလှမ်းချက်စာ ရေးသားပါ",
+      "promptEn": "Write a 50+ word formal counterproposal memo to break a commercial deadlock (e.g., pricing, exclusivity, or payment terms). Reject an untenable demand diplomatically, float a conditional trade-off using 'Were we to…', and include 'reciprocity' and 'impasse' or 'deadlock'.",
+      "promptMm": "စီးပွားရေးတင်းမာမှုတစ်ခု (ဥပမာ - ဈေးနှုန်း၊ သီးသန့်လုပ်ပိုင်ခွင့် သို့မဟုတ် ငွေပေးချေမှုစည်းကမ်း) ကို ဖြေရှင်းရန် စကားလုံး ၅၀ အထက်ရှိ C1 ပြန်လည်ကမ်းလှမ်းချက်စာ ရေးသားပါ။ လက်မခံနိုင်သောအချက်ကို ယဉ်ကျေးပြတ်သားစွာငြင်းဆိုပြီး 'Were we to…' ၊ 'reciprocity' နှင့် 'untenable' တို့ ထည့်သွင်းရေးသားပါ။",
+      "minWords": 50,
+      "placeholderEn": "Dear Partner, By no means are we questioning our shared commitment, yet...",
+      "requiredKeywords": [
+        "untenable",
+        "reciprocity",
+        "concession"
+      ],
+      "selfCheckItems": [
+        "Defused tension with 'By no means…' or 'Be that as it may'",
+        "Explained why the current demand is 'untenable'",
+        "Floated a conditional trade-off using 'Were we to…' paired with 'reciprocity'",
+        "Wrote at least 50 polished, C1-register words"
+      ],
+      "modelAnswerEn": "Dear U Kyaw Moe, By no means are we questioning the value of our partnership; however, a five-year exclusivity clause without volume benchmarks remains commercially untenable. Be that as it may, we are committed to breaking this impasse in good faith. Were we to stipulate two years of regional exclusivity plus complimentary staff onboarding, we would expect reciprocity through 30-day payment terms. Not until both finance teams verify this schedule can we finalize the concession, yet we view this framework as a viable path forward.",
+      "modelAnswerMm": "လေးစားအပ်ပါသော ဦးကျော်မိုးခင်ဗျား—ကျွန်ုပ်တို့၏ မိတ်ဖက်ဆက်ဆံရေးတန်ဖိုးကို သံသယဝင်နေခြင်း လုံးဝမဟုတ်ပါ။ သို့သော် အရေအတွက်စံနှုန်းမပါဘဲ ငါးနှစ်သီးသန့်လုပ်ပိုင်ခွင့်ပေးရန်မှာ စီးပွားရေးအရ ဆက်လက်လက်ခံနိုင်ဖွယ်မရှိပါ။ မည်သို့ပင်ဆိုစေကာမူ ဤတင်းမာမှုကို ရိုးသားစွာဖြေရှင်းရန် ကျွန်ုပ်တို့အသင့်ရှိပါသည်။ ဒေသတွင်းနှစ်နှစ်သီးသန့်လုပ်ပိုင်ခွင့်နှင့် အခမဲ့ဝန်ထမ်းသင်တန်းပေးရန် စာချုပ်တွင်အတိအကျသတ်မှတ်ပေးခဲ့မယ်ဆိုရင် ရက် ၃၀ ငွေပေးချေမှုစနစ်ဖြင့် အပြန်အလှန်မျှတမှုကို မျှော်လင့်ပါသည်။ နှစ်ဖက်ဘဏ္ဍာရေးအဖွဲ့များက ဤအစီအစဉ်ကို အတည်မပြုမချင်း အလျှော့ပေးချက်ကို အပြီးသတ်နိုင်မည်မဟုတ်သော်လည်း ဤမူဘောင်သည် ရေရှည်တည်တံ့နိုင်သော ရှေ့ဆက်ရမည့်လမ်းကြောင်းဖြစ်သည်ဟု ယုံကြည်ပါသည်။",
+      "feedbackEn": "Superb C1 executive writing! Balanced, assertive, and syntactically sophisticated.",
+      "feedbackMm": "C1 အဆင့် အမှုဆောင်စာရေးသားမှု အလွန်ကောင်းမွန်ပါတယ်။ မျှတပြတ်သားပြီး ဝါကျတည်ဆောက်ပုံ အဆင့်မြင့်မားပါတယ်။"
+    },
+    {
+      "id": "c1-u1-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "စာရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "By no means are we questioning..., yet... remains untenable.",
+          "mm": "... ကို သံသယဝင်နေခြင်း လုံးဝမဟုတ်ပါ၊ သို့သော် ... မှာ လက်ခံနိုင်ဖွယ်မရှိပါ"
+        },
+        {
+          "en": "Were we to stipulate..., we would expect reciprocity on...",
+          "mm": "... ကိုသာ အတိအကျသတ်မှတ်ပေးခဲ့ရင် ... တွင် အပြန်အလှန်မျှတမှု မျှော်လင့်ပါသည်"
+        },
+        {
+          "en": "Not until both teams verify... can we finalize...",
+          "mm": "နှစ်ဖက်အဖွဲ့များ အတည်မပြုမချင်း အပြီးသတ်နိုင်မည်မဟုတ်ပါ"
+        }
+      ],
+      "closingNoteEn": "Ready for your first C1 Boss Challenge? Score 80%+ to master C1 Unit 1!",
+      "closingNoteMm": "သင်၏ပထမဆုံး C1 Boss Challenge အတွက် အဆင်သင့်ဖြစ်ပြီလား။ C1 Unit 1 အောင်မြင်ရန် ၈၀% နှင့်အထက် ရယူလိုက်ပါ!"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "lessonId": "a1-u4-l3",
+  "unitId": "a1-u4",
+  "level": "A1",
+  "skill": "speaking",
+  "titleEn": "Food & Tea Shop English: Speaking & Shadowing",
+  "titleMm": "အစားအစာနှင့် လက်ဖက်ရည်ဆိုင် အင်္ဂလိပ်စာ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u4-l4",
+  "slides": [
+    {
+      "id": "a1-u4-l3-s1",
+      "type": "intro",
+      "titleEn": "Order Like a Regular",
+      "titleMm": "ဆိုင်မှာ ယုံကြည်မှုရှိရှိ အစားအသောက်မှာယူခြင်း",
+      "scenarioEn": "Practice friendly intonation when ordering drinks, asking about spice levels, and requesting the bill.",
+      "scenarioMm": "အအေးမှာတာ၊ စပ်မစပ်မေးတာနဲ့ ငွေရှင်းဘေလ်တောင်းတာတွေကို ယဉ်ကျေးတဲ့လေသံနဲ့ ပြောတတ်အောင် လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Stress the food item and polite 'please' cleanly across two realistic roleplay turns.",
+      "goalMm": "အစားအသောက်အမည်နဲ့ 'please' ကို ရှင်းရှင်းလင်းလင်း အသံထွက်ပြီး စကားပြောအတို ၂ ခု လေ့ကျင့်နိုင်မည်။"
+    },
+    {
+      "id": "a1-u4-l3-s2",
+      "type": "speaking_model",
+      "targetPhrase": "Can I have a cup of tea, please?",
+      "syllables": [
+        {
+          "text": "Can",
+          "stressed": false
+        },
+        {
+          "text": "I",
+          "stressed": false
+        },
+        {
+          "text": "HAVE",
+          "stressed": true
+        },
+        {
+          "text": "a",
+          "stressed": false
+        },
+        {
+          "text": "CUP",
+          "stressed": true
+        },
+        {
+          "text": "of",
+          "stressed": false
+        },
+        {
+          "text": "TEA,",
+          "stressed": true
+        },
+        {
+          "text": "PLEASE?",
+          "stressed": true
+        }
+      ],
+      "mmPhonetic": "ခန် အိုင် ဟက်ဖ် အ ခပ်-ပေါ့ဖ် တီး၊ ပလိစ်?",
+      "meaningMm": "လက်ဖက်ရည်တစ်ခွက် ရနိုင်မလားခင်ဗျာ။",
+      "usageTipMm": "HAVE, CUP, TEA, PLEASE ကို အသံဖိပြောပြီး 'please?' မှာ အသံလေး နည်းနည်းမြှင့်ပေးရင် အရမ်းယဉ်ကျေးပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l3-s3",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 1: Practice ordering your drink with less sugar.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၁) — အချိုလျှော့မှာတဲ့စာကြောင်းကို လိုက်ပြောကြည့်ပါ။",
+      "targetText": "I would like a cup of milk tea with less sugar, please.",
+      "mmPhonetic": "အိုင် ဝုဒ် လိုက်ခ် အ ခပ်-ပေါ့ဖ် မစ်လ်ခ် တီး ဝစ်သ် လက်စ် ရှူးဂါး၊ ပလိစ်။",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u4-l3-s4",
+      "type": "speaking_shadowing",
+      "promptEn": "Shadowing 2: Practice asking politely for the bill.",
+      "promptMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ငွေရှင်းဘေလ်တောင်းတဲ့စာကြောင်းကို လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Excuse me, can we have the bill, please?",
+      "mmPhonetic": "အိတ်စ်ကျူးစ် မီ၊ ခန် ဝီ ဟက်ဖ် သ ဘေးလ်၊ ပလိစ်?",
+      "speechRate": 0.86
+    },
+    {
+      "id": "a1-u4-l3-s5",
+      "type": "speaking_roleplay",
+      "partnerName": "Maya (Barista)",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Hi there! What would you like to drink today?",
+      "partnerLineMm": "မင်္ဂလာပါ! ဒီနေ့ ဘာသောက်မလဲရှင့်။",
+      "userPromptEn": "I would like an iced coffee with less sugar, please.",
+      "userPromptMm": "ကော်ဖီအေး အချိုလျှော့တစ်ခွက် မှာချင်ပါတယ်လို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "like",
+        "coffee",
+        "sugar",
+        "please"
+      ]
+    },
+    {
+      "id": "a1-u4-l3-s6",
+      "type": "speaking_roleplay",
+      "partnerName": "Ko Zaw (Waiter)",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "How was your noodle soup? Would you like anything else?",
+      "partnerLineMm": "ခေါက်ဆွဲပြုတ် စားကောင်းရဲ့လားခင်ဗျာ။ တခြားဘာထပ်မှာဦးမလဲ။",
+      "userPromptEn": "It was delicious, thank you! Can we have the bill, please?",
+      "userPromptMm": "အရမ်းစားကောင်းပါတယ် ကျေးဇူးပါ! ငွေရှင်းဘေလ်ပေးလို့ရမလားလို့ ပြန်ဖြေကြည့်ပါ။",
+      "expectedKeywords": [
+        "delicious",
+        "bill",
+        "please"
+      ]
+    },
+    {
+      "id": "a1-u4-l3-s7",
+      "type": "mcq",
+      "promptEn": "You want your drink less sweet. What should you say?",
+      "promptMm": "ကိုယ်သောက်မယ့်အအေးကို အချိုလျှော့ခိုင်းချင်ရင် ဘယ်လိုပြောမလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "With less sugar, please.",
+          "textMm": "အချိုလျှော့ပေးပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "With big sugar, please.",
+          "textMm": "With big sugar, please."
+        },
+        {
+          "id": "c",
+          "textEn": "Sugar is fast, please.",
+          "textMm": "Sugar is fast, please."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Perfect! 'With less sugar, please' is clear and understood everywhere.",
+      "feedbackMm": "မှန်ပါတယ်။ 'With less sugar, please.' ဆိုရင် ဘယ်ဆိုင်မှာမဆို ချက်ချင်းနားလည်ပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l3-s8",
+      "type": "word_order",
+      "promptEn": "Build this polite phrase to ask for the bill.",
+      "promptMm": "ငွေရှင်းဘေလ်တောင်းတဲ့ ယဉ်ကျေးသောဝါကျကို စီပါ။",
+      "meaningMm": "ငွေရှင်းဘေလ် ပေးလို့ရမလားခင်ဗျာ။",
+      "scrambledWords": [
+        "please?",
+        "bill,",
+        "the",
+        "have",
+        "we",
+        "Can"
+      ],
+      "correctOrder": [
+        "Can",
+        "we",
+        "have",
+        "the",
+        "bill,",
+        "please?"
+      ],
+      "feedbackEn": "Great! 'Can we have the bill, please?' works at any restaurant or tea shop.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ ဘယ်စားသောက်ဆိုင်မှာမဆို 'Can we have the bill, please?' လို့ တောင်းနိုင်ပါတယ်။",
+      "srsSeed": {
+        "term": "Can we have the bill, please?",
+        "meaningMm": "ငွေရှင်းဘေလ် ပေးလို့ရမလားခင်ဗျာ",
+        "exampleEn": "Excuse me, can we have the bill, please?"
+      }
+    },
+    {
+      "id": "a1-u4-l3-s9",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the question to check if a dish is spicy.",
+      "promptMm": "ဟင်းပွဲ စပ်မစပ် မေးတဲ့ဝါကျကို ဖြည့်ပါ။",
+      "sentenceParts": [
+        "Excuse me, ",
+        " this noodle soup spicy?"
+      ],
+      "correctAnswers": [
+        "is"
+      ],
+      "wordBank": [
+        "is",
+        "are",
+        "have"
+      ],
+      "hintMm": "'this noodle soup' က တစ်ပွဲတည်း (singular) ဖြစ်လို့ 'is' ကို သုံးရပါတယ်။",
+      "feedbackEn": "Right! 'Is this noodle soup spicy?' is short, polite, and clear.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Is this noodle soup spicy?' လို့ ရှင်းရှင်းလင်းလင်း မေးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a1-u4-l3-s10",
+      "type": "recap",
+      "titleEn": "Café Speaking Complete!",
+      "titleMm": "ပြောဆိုမှု လေ့ကျင့်ခန်း ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Can I have a cup of tea, please?",
+          "mm": "လက်ဖက်ရည်တစ်ခွက် ရနိုင်မလားခင်ဗျာ။"
+        },
+        {
+          "en": "I would like iced coffee with less sugar.",
+          "mm": "ကော်ဖီအေး အချိုလျှော့ မှာချင်ပါတယ်။"
+        },
+        {
+          "en": "Excuse me, can we have the bill, please?",
+          "mm": "တစ်ဆိတ်လောက် ငွေရှင်းဘေလ် ပေးလို့ရမလားခင်ဗျာ။"
+        }
+      ],
+      "closingNoteEn": "Next: read the real menu at Golden Teacup Café and tap new words in the glossary!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ Golden Teacup ကော်ဖီဆိုင်ရဲ့ မီနူးစာရွက်ကို ဖတ်ရှုလေ့လာပါမယ်။"
+    }
+  ]
+}

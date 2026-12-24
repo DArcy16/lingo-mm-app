@@ -1,0 +1,158 @@
+{
+  "lessonId": "b2-u3-l5",
+  "unitId": "b2-u3",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Drafting a Diplomatic Counteroffer Email",
+  "titleMm": "သံတမန်ဆန်သော တန်ပြန်ကမ်းလှမ်းချက် အီးမေးလ် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u3-l6",
+  "slides": [
+    {
+      "id": "b2-u3-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Counteroffers That Close Deals",
+      "titleMm": "သဘောတူညီချက်ရရှိစေမည့် တန်ပြန်ကမ်းလှမ်းချက် ရေးသားခြင်း",
+      "scenarioEn": "A client emails asking for a steep 30% fee reduction and a rushed delivery date. Your goal is to protect your team's margins and quality while keeping rapport warm through a structured B2 counteroffer.",
+      "scenarioMm": "ဖောက်သည်တစ်ဦးက ဝန်ဆောင်ခ ၃၀% လျှော့ပေးရန်နှင့် အမြန်ဆုံးပို့ဆောင်ပေးရန် အီးမေးလ်ပို့တောင်းဆိုလာပါသည်။ ဆက်ဆံရေးမပျက်စေဘဲ မိမိအဖွဲ့၏ အရည်အသွေးနှင့် အကျိုးအမြတ်ကို ကာကွယ်နိုင်မည့် B2 တန်ပြန်ကမ်းလှမ်းချက်တစ်စောင် ရေးသားရပါမည်။",
+      "goalEn": "Use the 3-step counteroffer blueprint (Acknowledge → Conditional Trade-Off → Collaborative Next Step) to write a 40+ word email.",
+      "goalMm": "အဆင့် (၃) ဆင့်ပါ တန်ပြန်ကမ်းလှမ်းချက်ပုံစံ (အသိအမှတ်ပြုခြင်း → စည်းကမ်းချက်ပါ အပေးအယူ → ရှေ့ဆက်ရန်အဆင့်) ဖြင့် စကားလုံး ၄၀ အထက် အီးမေးလ်ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u3-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Step B2 Counteroffer Pattern",
+      "titleMm": "အဆင့် (၃) ဆင့်ပါ B2 တန်ပြန်ကမ်းလှမ်းချက် ရေးသားပုံ",
+      "patternTitleEn": "B1 Flat Refusal vs. B2 Conditional Counteroffer",
+      "patternTitleMm": "B1 တိုက်ရိုက်ငြင်းဆိုပုံနှင့် B2 စည်းကမ်းချက်ပါ တန်ပြန်ကမ်းလှမ်းပုံ နှိုင်းယှဉ်ချက်",
+      "burmeseOrderBlocks": [
+        "B1 (တိုက်ရိုက်ငြင်း): Sorry, 30% off is impossible.",
+        "B2 အဆင့် ၁ (အသိအမှတ်ပြု): Thank you for sharing your budget constraints…",
+        "B2 အဆင့် ၂ (စည်းကမ်းချက်ပါ အပေးအယူ): While 30% isn't feasible, we could offer… provided that…",
+        "B2 အဆင့် ၃ (ရှေ့ဆက်ရန်): Let me know if this option works…"
+      ],
+      "englishOrderBlocks": [
+        "1. Acknowledge & affirm rapport: Thank you for your note—we value our partnership and understand your budget constraints.",
+        "2. Present conditional trade-off: While a 30% reduction isn't feasible for the full scope, we could offer a 12% concession provided that we trim Phase 2 or extend the timeline by ten days.",
+        "3. Invite next step: Please let me know which option feels most workable so we can finalize the agreement."
+      ],
+      "noteMm": "'While X isn't feasible, we could offer Y provided that Z' ပုံစံကို သုံးခြင်းဖြင့် ငြင်းဆိုချက်ကို ပျော့ပျောင်းစေပြီး လက်တွေ့ဖြစ်နိုင်သော ရွေးချယ်စရာဘက်သို့ ချက်ချင်းဦးတည်ပေးနိုင်ပါသည်။"
+    },
+    {
+      "id": "b2-u3-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Softening a Boundary",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၁) — စည်းကမ်းချက်ကို ပျော့ပျောင်းစွာ ဖော်ပြခြင်း",
+      "promptEn": "Order the chunks to decline a 30% cut calmly while opening a compromise.",
+      "promptMm": "၃၀% လျှော့ဈေးကို တည်ငြိမ်စွာငြင်းပြီး ညှိနှိုင်းလမ်းဖွင့်ပေးသည့် ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "၃၀% လျှော့ချပေးရန်မှာ လက်တွေ့မဖြစ်နိုင်သော်လည်း ကျွန်တော်တို့ နှစ်ဖက်အလယ်အလတ် ညှိနှိုင်းပေးနိုင်ပါသည်။",
+      "scrambledWords": [
+        "isn't feasible,",
+        "we could",
+        "While a 30% cut",
+        "meet you halfway."
+      ],
+      "correctOrder": [
+        "While a 30% cut",
+        "isn't feasible,",
+        "we could",
+        "meet you halfway."
+      ],
+      "feedbackEn": "Smooth framing! Starting with 'While…' acknowledges the request before pivoting straight to a solution.",
+      "feedbackMm": "ရေးသားပုံ ချောမွေ့ပါတယ်။ 'While…' နဲ့စပြီး ချက်ချင်း အဖြေဘက်ကို ကူးပြောင်းသွားတာက ပရော်ဖက်ရှင်နယ်ကျပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Pairing Concession with Condition",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၂) — လျှော့ပေးချက်နှင့် စည်းကမ်းချက် ချိတ်ဆက်ခြင်း",
+      "promptEn": "Choose the best words from the word bank to link a fee concession to a scope adjustment.",
+      "promptMm": "ဝန်ဆောင်ခလျှော့ပေးမှုကို လုပ်ငန်းပမာဏညှိနှိုင်းမှုနှင့် ချိတ်ဆက်ရန် သင့်လျော်သော စကားလုံးများကို ရွေးပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "We are happy to offer a 10% ",
+        " on ",
+        " that we move the secondary deliverables to next month."
+      ],
+      "correctAnswers": [
+        "concession",
+        "condition"
+      ],
+      "wordBank": [
+        "concession",
+        "condition",
+        "deadlock",
+        "position"
+      ],
+      "hintMm": "လျှော့ပေးချက် (concession) + …ဆိုသည့် စည်းကမ်းချက်ဖြင့် (on condition that)။",
+      "feedbackEn": "Spot on! 'Offer a 10% concession on condition that…' is crisp, formal, and unmistakable.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'concession' နဲ့ 'on condition that' တွဲသုံးပုံက တရားဝင်အီးမေးလ်တွေမှာ အလွန်ထိရောက်ပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Formal Inverted Option",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၃) — တရားဝင် Inverted အဆိုပြုချက်",
+      "promptEn": "Type the missing verb to complete this formal conditional sentence.",
+      "promptMm": "တရားဝင်စည်းကမ်းချက်ဝါကျ ပြည့်စုံစေရန် လိုအပ်သော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Were we to ",
+        " the agreement to twelve months, we could lock in last year's rates."
+      ],
+      "correctAnswers": [
+        "extend"
+      ],
+      "hintMm": "သက်တမ်းတိုးသည် (e- ဖြင့်စသော ကြိယာ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Excellent! 'Were we to extend the agreement…' gives the client an attractive long-term incentive.",
+      "feedbackMm": "အလွန်ကောင်းပါတယ်။ 'extend' ကိုသုံးပြီး ရေရှည်အကျိုးရှိမယ့် ရွေးချယ်စရာတစ်ခု ဖန်တီးပေးနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u3-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your Counteroffer Email (40+ Words)",
+      "titleMm": "တန်ပြန်ကမ်းလှမ်းချက် အီးမေးလ် ရေးသားပါ (စကားလုံး ၄၀ အထက်)",
+      "promptEn": "A client emailed asking for a 30% discount on a website redesign while keeping the tight two-week deadline. Write a 40+ word diplomatic counteroffer email acknowledging their budget, explaining that 30% isn't feasible for the full scope, and offering a 12% concession provided that the deadline extends by one week or optional pages move to Phase 2.",
+      "promptMm": "ဝက်ဘ်ဆိုက်ဒီဇိုင်းပြန်ဆွဲမှုအတွက် နှစ်ပတ်အတွင်းအပြီးနှင့် ၃၀% လျှော့ဈေးတောင်းဆိုလာသော ဖောက်သည်ထံ စကားလုံး ၄၀ အထက် သံတမန်ဆန်သော တန်ပြန်ကမ်းလှမ်းချက် အီးမေးလ်တစ်စောင် ရေးသားပါ။ ၃၀% မဖြစ်နိုင်ကြောင်း ယဉ်ကျေးစွာရှင်းပြပြီး အချိန်တစ်ပတ်တိုးပေးမည် သို့မဟုတ် အပိုစာမျက်နှာများကို Phase 2 သို့ရွှေ့မည်ဆိုပါက ၁၂% လျှော့ပေးနိုင်ကြောင်း ထည့်သွင်းပါ။",
+      "minWords": 40,
+      "placeholderEn": "Thank you for sharing your budget priorities for the website redesign...",
+      "requiredKeywords": [
+        "feasible",
+        "provided that",
+        "concession"
+      ],
+      "selfCheckItems": [
+        "Acknowledged the client's budget constraints warmly to preserve rapport",
+        "Declined the 30% cut calmly using 'feasible' or 'While…'",
+        "Tied the 12% concession to a clear condition (provided that / on condition that)",
+        "Closed with a collaborative call to action to finalize terms"
+      ],
+      "modelAnswerEn": "Thank you for sharing your budget priorities for the website redesign—we truly value our partnership. While a 30% reduction isn't feasible for the full scope within two weeks, we would be happy to offer a 12% concession provided that we extend the delivery timeline by one week or move the optional blog templates to Phase 2. Please let me know which option feels most workable so we can update the agreement today.",
+      "modelAnswerMm": "ဝက်ဘ်ဆိုက်ဒီဇိုင်းပြန်ဆွဲမှုအတွက် ဘတ်ဂျက်ဦးစားပေးအချက်များကို မျှဝေပေးသည့်အတွက် ကျေးဇူးတင်ပါသည်—ကျွန်တော်တို့၏ လက်တွဲဆောင်ရွက်မှုကို အထူးတန်ဖိုးထားပါသည်။ နှစ်ပတ်အတွင်း လုပ်ငန်းပမာဏအပြည့်အတွက် ၃၀% လျှော့ချပေးရန်မှာ လက်တွေ့မဖြစ်နိုင်သော်လည်း ပို့ဆောင်မည့်အချိန်ကို တစ်ပတ်ထပ်တိုးပေးမည် သို့မဟုတ် အပိုဘလော့ဂ်စာမျက်နှာများကို Phase 2 သို့ ရွှေ့ပေးမည်ဆိုပါက ၁၂% လျှော့ပေးရန် ဝမ်းမြောက်စွာ သဘောတူနိုင်ပါသည်။ ယနေ့ စာချုပ်ပြင်ဆင်နိုင်ရန် မည်သည့်ရွေးချယ်စရာက အဆင်အပြေဆုံးဖြစ်ကြောင်း အကြောင်းပြန်ပေးပါရန် မေတ္တာရပ်ခံအပ်ပါသည်။",
+      "feedbackEn": "Well drafted! Compare your tone and conditional phrasing with the model answer above.",
+      "feedbackMm": "ကောင်းမွန်ပါတယ်! မိမိရေးထားသော အီးမေးလ်၏ လေသံနှင့် စည်းကမ်းချက်ချိတ်ဆက်ပုံကို အထက်ပါ စံပြအဖြေနှင့် နှိုင်းယှဉ်စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u3-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Acknowledge → Conditional Trade-Off → Next Step",
+          "mm": "အသိအမှတ်ပြု → စည်းကမ်းချက်ပါ အပေးအယူ → ရှေ့ဆက်ရန်အဆင့်"
+        },
+        {
+          "en": "While X isn't feasible, we could offer Y…",
+          "mm": "X က လက်တွေ့မဖြစ်နိုင်ပေမယ့် Y ကို ကမ်းလှမ်းနိုင်ပါတယ်…"
+        },
+        {
+          "en": "which option feels most workable",
+          "mm": "ဘယ်ရွေးချယ်စရာက အဆင်အပြေဆုံးဖြစ်မလဲ"
+        }
+      ],
+      "closingNoteEn": "You're ready for the B2 Unit 3 Boss Quiz! Score 80% or higher to complete Negotiation & Compromise.",
+      "closingNoteMm": "B2 Unit 3 အပြီးသတ် Boss Quiz ဖြေဆိုဖို့ အသင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရရှိအောင် ကြိုးစားလိုက်ပါ။"
+    }
+  ]
+}

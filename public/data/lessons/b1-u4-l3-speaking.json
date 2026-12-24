@@ -1,0 +1,163 @@
+{
+  "lessonId": "b1-u4-l3",
+  "unitId": "b1-u4",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Imaginary Scenarios & Tough Choices: Speaking & Shadowing",
+  "titleMm": "စိတ်ကူးယဉ်အခြေအနေများနှင့် ခက်ခဲသောရွေးချယ်မှုများ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u4-l4",
+  "slides": [
+    {
+      "id": "b1-u4-l3-s1",
+      "type": "intro",
+      "titleEn": "Giving Thoughtful Advice & Exploring 'What Ifs'",
+      "titleMm": "စာနာနားလည်စွာ အကြံပေးခြင်းနှင့် 'ဘာဖြစ်မလဲ' ဆွေးနွေးခြင်း",
+      "scenarioEn": "Practice natural B1 conditional rhythm (1.0x), smooth 'I'd / wouldn't' contractions, and empathetic advice in two realistic conversations.",
+      "scenarioMm": "ပုံမှန်စကားပြောနှုန်း (1.0x) နဲ့ 'I'd / wouldn't' အသံချုံ့ထွက်ပုံတွေအပြင် လက်တွေ့အကြံဉာဏ်ပေးတဲ့ စကားပြော (၂) ခုကို လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Practice stress on advice phrases, shadow 2 conditionals, and complete 2 roleplays.",
+      "goalMm": "အကြံပေးဝါကျ အလေးပေးအသံထွက်၊ shadowing (၂) ခုနှင့် roleplay (၂) ခု လေ့ကျင့်မည်။"
+    },
+    {
+      "id": "b1-u4-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Empathetic Advice Stress Model",
+      "titleMm": "စာနာနားလည်စွာ အကြံပေးခြင်း အလေးပေးပုံစံ",
+      "targetPhrase": "If I WERE you, I'd ne-GO-ti-ate the SAL-a-ry.",
+      "syllables": [
+        { "text": "If", "stressed": false },
+        { "text": "I", "stressed": false },
+        { "text": "WERE", "stressed": true },
+        { "text": "you,", "stressed": false },
+        { "text": "I'd", "stressed": false },
+        { "text": "ne-", "stressed": false },
+        { "text": "GO-", "stressed": true },
+        { "text": "ti-ate", "stressed": false },
+        { "text": "the", "stressed": false },
+        { "text": "SAL-", "stressed": true },
+        { "text": "a-ry.", "stressed": false }
+      ],
+      "mmPhonetic": "အစ်ဖ် အိုင် ဝါး ယူ၊ အိုက်ဒ် နီ-ဂိုး-ရှီ-အိတ်တ် သဲ ဆဲလ်-လာ-ရီ။",
+      "meaningMm": "ငါသာ မင်းနေရာမှာဆိုရင် လစာကို ညှိနှိုင်းကြည့်မယ်။",
+      "usageTipMm": "'WERE' ကို နွေးထွေးစွာ အလေးပေးပြီး 'ne-GO-ti-ate' နဲ့ 'SAL-a-ry' ကို ရှင်းရှင်းလင်းလင်း ဖိထွက်ပါ။"
+    },
+    {
+      "id": "b1-u4-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Dream Scenario",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — စိတ်ကူးယဉ်အိပ်မက်",
+      "promptEn": "Shadow at 1.0x speed, pausing lightly at the comma.",
+      "promptMm": "ပုံမှန်နှုန်း (1.0x) နဲ့ ကော်မာနေရာမှာ ခဏနားပြီး ချောချောမွေ့မွေ့ လိုက်ပြောပါ။",
+      "targetText": "If I had more free time, I would launch my own small business.",
+      "mmPhonetic": "အစ်ဖ် အိုင် ဟက်ဒ် မော ဖရီး တိုင်းမ်၊ အိုင် ဝုဒ် လောင့်ချ် မိုင် အုန်း စမောလ် ဘစ်ဇနက်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u4-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Setting a Condition with 'unless'",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — 'unless' ဖြင့် ကန့်သတ်ချက်ပြောခြင်း",
+      "promptEn": "Keep silent 'l' in 'wouldn't' and stress 'HOUS-ing costs'.",
+      "promptMm": "'wouldn't' မှာ 'l' အသံမထွက်ဘဲ 'housing costs' ကို အလေးပေး လိုက်ပြောပါ။",
+      "targetText": "I wouldn't relocate unless the offer covered housing costs.",
+      "mmPhonetic": "အိုင် ဝုဒန့် ရီလိုကိတ်တ် အန်လက်စ် သဲ အော့ဖာ ခါးဗားဒ် ဟောက်ဆင်း ကော့စ်တ်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u4-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Advising a Friend on a Scholarship",
+      "titleMm": "လက်တွေ့စကားပြော (၁) — ပညာသင်ဆုအတွက် အကြံဉာဏ်ပေးခြင်း",
+      "partnerName": "Poe Ei",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "I got a master's scholarship in Japan, but I'm nervous about leaving my job here. What would you do?",
+      "partnerLineMm": "ဂျပန်မှာ မဟာဘွဲ့ပညာသင်ဆု ရထားပေမဲ့ ဒီကအလုပ်ကို ထားခဲ့ရမှာ စိတ်ပူနေတယ်။ မင်းသာဆို ဘာလုပ်မလဲ။",
+      "userPromptEn": "If I were you, I'd accept the scholarship. You can always find a job later, and you might regret missing this chance.",
+      "userPromptMm": "ငါသာ မင်းနေရာမှာဆိုရင် ပညာသင်ဆုကို လက်ခံလိုက်မယ်။ အလုပ်က နောက်မှပြန်ရှာလို့ရပေမဲ့ ဒီအခွင့်အရေးလွတ်သွားရင် နောင်တရနိုင်တယ်လေ။",
+      "expectedKeywords": ["were you", "scholarship", "regret"]
+    },
+    {
+      "id": "b1-u4-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Answering a Fun Hypothetical",
+      "titleMm": "လက်တွေ့စကားပြော (၂) — စိတ်ကူးယဉ်မေးခွန်း ဖြေဆိုခြင်း",
+      "partnerName": "Zayar",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Just imagine—if your company gave you a six-month paid break, what would you do?",
+      "partnerLineMm": "စိတ်ကူးကြည့်လိုက်—ကုမ္ပဏီက မင်းကို လစာအပြည့်နဲ့ ခြောက်လအနားပေးမယ်ဆိုရင် ဘာလုပ်မလဲ။",
+      "userPromptEn": "If I had six free months, I'd travel around Myanmar and finally write a short book.",
+      "userPromptMm": "ခြောက်လအားလပ်ချိန်ရမယ်ဆိုရင် မြန်မာနိုင်ငံအနှံ့ ခရီးသွားပြီး စာအုပ်တိုလေးတစ်အုပ် ရေးဖြစ်အောင်ရေးမယ်။",
+      "expectedKeywords": ["had", "travel", "write"]
+    },
+    {
+      "id": "b1-u4-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Understanding 'unless'",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၁)",
+      "promptEn": "What does 'I wouldn't relocate unless the offer covered housing costs' mean?",
+      "promptMm": "'I wouldn't relocate unless the offer covered housing costs' ဆိုတာ ဘာကိုဆိုလိုသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "I will relocate even if housing is not covered." },
+        { "id": "b", "textEn": "I would only relocate if the offer covered housing costs." },
+        { "id": "c", "textEn": "I never want to relocate under any condition." },
+        { "id": "d", "textEn": "I already relocated last month." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'unless' means 'if ... not', so he would only relocate if housing costs were covered.",
+      "feedbackMm": "မှန်ပါတယ်။ 'unless' ဆိုတာ 'မ...ဘူးဆိုရင်' ဖြစ်လို့ နေထိုင်စရိတ်ထည့်ပေးမှပဲ ပြောင်းမယ်လို့ ဆိုလိုတာပါ။"
+    },
+    {
+      "id": "b1-u4-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 2: Match 'If' Clauses & Results",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၂) — 'If' ဝါကျနှင့် ရလဒ်ဝါကျ တွဲပါ",
+      "promptEn": "Match each Second Conditional 'If' clause with its logical result.",
+      "promptMm": "Second Conditional 'If' ဝါကျတစ်ခုချင်းစီကို လိုက်ဖက်တဲ့ ရလဒ်ဝါကျနဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "If I were in your shoes,", "rightText": "I'd negotiate the salary first." },
+        { "id": "p2", "leftText": "If we had a bigger budget,", "rightText": "we could hire two more engineers." },
+        { "id": "p3", "leftText": "If she turned down the scholarship,", "rightText": "she might regret it later." },
+        { "id": "p4", "leftText": "If the startup ran out of funding,", "rightText": "the team would need a backup plan." }
+      ],
+      "feedbackEn": "Awesome! Notice how 'would', 'could', and 'might' each add a slightly different shade of certainty.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'would', 'could', 'might' သုံးမျိုးစလုံးကို သဘာဝကျကျ တွဲသုံးနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b1-u4-l3-s9",
+      "type": "word_order",
+      "titleEn": "Speaking Check 3: Asking for Advice",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် (၃)",
+      "promptEn": "Arrange the words to ask a mentor what they would do in your situation.",
+      "promptMm": "ကိုယ့်အခြေအနေမှာဆို ဘာလုပ်မလဲလို့ အကြံဉာဏ်တောင်းတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "မင်းသာ ငါ့နေရာမှာဆို ဘာလုပ်မလဲ။",
+      "scrambledWords": ["do", "in", "you", "my", "What", "were", "if", "would", "you", "shoes?"],
+      "correctOrder": ["What", "would", "you", "do", "if", "you", "were", "in", "my", "shoes?"],
+      "feedbackEn": "Natural and fluent! 'What would you do if you were in my shoes?' is a classic B1 spoken idiom.",
+      "feedbackMm": "အရမ်းသဘာဝကျပါတယ်။ 'What would you do if you were in my shoes?' က စကားပြောမှာ အသုံးအများဆုံး အီဒီယမ်ပါ။"
+    },
+    {
+      "id": "b1-u4-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "If I were you / If I were in your shoes, I'd...",
+          "mm": "ငါသာ မင်းနေရာမှာဆိုရင် ... လုပ်မယ်။"
+        },
+        {
+          "en": "I wouldn't ... unless ...",
+          "mm": "...မဟုတ်ဘူးဆိုရင် ...မလုပ်ဘူး။"
+        },
+        {
+          "en": "What would you do if you were in my shoes?",
+          "mm": "မင်းသာ ငါ့နေရာမှာဆို ဘာလုပ်မလဲ။"
+        }
+      ],
+      "closingNoteEn": "Next, read a 'Dear Mentor' career advice column about choosing between stability and risk.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ တည်ငြိမ်မှုနဲ့ စွန့်စားမှုကြား ရွေးချယ်နည်း 'Dear Mentor' အကြံပေးဆောင်းပါးကို ဖတ်ရှုပါမယ်။"
+    }
+  ]
+}

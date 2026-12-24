@@ -1,0 +1,258 @@
+{
+  "lessonId": "c1-u5-l6",
+  "unitId": "c1-u5",
+  "level": "C1",
+  "skill": "boss_quiz",
+  "titleEn": "C1 Unit 5 Boss Challenge: Geopolitics & Global Trade",
+  "titleMm": "C1 Unit 5 စိန်ခေါ်မှုစာမေးပွဲ - ပထဝီနိုင်ငံရေးနှင့် ကမ္ဘာ့ကုန်သွယ်ရေး",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c1-u6-l1",
+  "slides": [
+    {
+      "id": "c1-u5-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Formal Concession Precision",
+      "titleMm": "စိန်ခေါ်မှု ၁ - တရားဝင်ချိန်ညှိဆက်စပ်မှု",
+      "promptEn": "Which sentence uses 'Notwithstanding' accurately in C1 trade prose?",
+      "promptMm": "C1 ကုန်သွယ်ရေးအရေးအသားတွင် 'Notwithstanding' ကို မှန်ကန်စွာသုံးထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Notwithstanding that freight rates rose, exports grew.",
+          "textMm": "Notwithstanding that freight rates rose, exports grew."
+        },
+        {
+          "id": "b",
+          "textEn": "Notwithstanding rising freight rates, regional exports expanded by six percent.",
+          "textMm": "Notwithstanding rising freight rates, regional exports expanded by six percent."
+        },
+        {
+          "id": "c",
+          "textEn": "Notwithstanding of rising freight rates, regional exports expanded.",
+          "textMm": "Notwithstanding of rising freight rates, regional exports expanded."
+        },
+        {
+          "id": "d",
+          "textEn": "Notwithstanding rising freight rates, so regional exports fell.",
+          "textMm": "Notwithstanding rising freight rates, so regional exports fell."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Notwithstanding' is followed directly by a noun phrase (no 'of', no 'so') to express contrast.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Notwithstanding' နောက်တွင် နာမ်စုတိုက်ရိုက်လိုက်ရပြီး ဆန့်ကျင်ဘက်အခြေအနေကို ဖော်ပြသည်။"
+    },
+    {
+      "id": "c1-u5-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Supply-Chain Verb",
+      "titleMm": "စိန်ခေါ်မှု ၂ - ထောက်ပံ့ရေးကွင်းဆက်ကြိယာ",
+      "promptEn": "Type the verb meaning 'to spread suppliers or investments across multiple regions to reduce risk'.",
+      "promptMm": "'အန္တရာယ်လျှော့ချရန် ပေးသွင်းသူများကို နေရာအမျိုးမျိုးသို့ ဖြန့်ကြက်သည်' ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Regional manufacturers are moving quickly to ",
+        " their component suppliers across ASEAN."
+      ],
+      "correctAnswers": [
+        "diversify"
+      ],
+      "hintMm": "d... ဖြင့်စသည်",
+      "feedbackEn": "Spot on! 'Diversify suppliers / revenue / portfolios' is core C1 business fluency.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Nominative Absolute Clause",
+      "titleMm": "စိန်ခေါ်မှု ၃ - Absolute Clause ဝါကျ",
+      "promptEn": "Arrange the words to build a crisp C1 absolute clause.",
+      "promptMm": "ကျစ်လျစ်သော C1 Absolute Clause ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "အဓိကရေကြောင်းလမ်းကျဉ်းများ ပိတ်ဆို့နေခြင်းနှင့်အတူ ကုမ္ပဏီများသည် အရန်စနစ်ကို ဦးစားပေးနေကြသည်။",
+      "scrambledWords": [
+        "firms",
+        "chokepoints",
+        "With",
+        "are",
+        "disrupted,",
+        "redundancy.",
+        "maritime",
+        "prioritizing"
+      ],
+      "correctOrder": [
+        "With",
+        "maritime",
+        "chokepoints",
+        "disrupted,",
+        "firms",
+        "are",
+        "prioritizing",
+        "redundancy."
+      ],
+      "feedbackEn": "Flawless 'With + N + V3' absolute clause!",
+      "feedbackMm": "'With + N + V3' ဝါကျတည်ဆောက်ပုံ အလွန်တိကျမှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Trade Terminology",
+      "titleMm": "စိန်ခေါ်မှု ၄ - ကုန်သွယ်ရေးဝေါဟာရ နားလည်မှု",
+      "promptEn": "Decide if the following trade definition is True or False.",
+      "promptMm": "အောက်ပါ ကုန်သွယ်ရေးဝေါဟာရဖွင့်ဆိုချက် မှန်/မှား ရွေးပါ။",
+      "statementEn": "A 'bilateral' trade agreement is negotiated simultaneously among dozens of countries worldwide.",
+      "statementMm": "'bilateral' ကုန်သွယ်ရေးသဘောတူညီချက်ဆိုသည်မှာ ကမ္ဘာတစ်ဝန်းရှိ နိုင်ငံပေါင်းများစွာ တစ်ပြိုင်နက်ချုပ်ဆိုသော စာချုပ်ဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'Bilateral' means between two countries; agreements among many nations are 'multilateral'.",
+      "feedbackMm": "မှားပါတယ်။ 'bilateral' ဆိုသည်မှာ နှစ်နိုင်ငံကြား သီးသန့်ချုပ်ဆိုခြင်းဖြစ်ပြီး နိုင်ငံများစွာပါဝင်ပါက 'multilateral' ဟုခေါ်သည်။"
+    },
+    {
+      "id": "c1-u5-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Geopolitical Economics Lexis",
+      "titleMm": "စိန်ခေါ်မှု ၅ - ပထဝီစီးပွားရေးဝေါဟာရများ",
+      "promptEn": "Match each C1 trade term with its Myanmar meaning.",
+      "promptMm": "C1 ကုန်သွယ်ရေးဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "tariff",
+          "rightMm": "သွင်းကုန်/ပို့ကုန် အကောက်ခွန်"
+        },
+        {
+          "id": "m2",
+          "leftEn": "protectionism",
+          "rightMm": "ပြည်တွင်းလုပ်ငန်းကာကွယ်ရန် အကောက်ခွန်တင်းကျပ်သောမူဝါဒ"
+        },
+        {
+          "id": "m3",
+          "leftEn": "sovereignty",
+          "rightMm": "အချုပ်အခြာအာဏာပိုင်ဆိုင်မှု"
+        },
+        {
+          "id": "m4",
+          "leftEn": "nearshoring",
+          "rightMm": "ကုန်ထုတ်လုပ်မှုကို အနီးဝန်းကျင်နိုင်ငံသို့ ရွှေ့ပြောင်းခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်စွာ တွဲစပ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Trade Briefing Listening Check",
+      "titleMm": "စိန်ခေါ်မှု ၆ - ကုန်သွယ်ရေးရှင်းလင်းပွဲ နားထောင်မှုစစ်ဆေးခြင်း",
+      "promptEn": "Listen to the trade economist's briefing. Why are regional governments signing more bilateral pacts?",
+      "promptMm": "ကုန်သွယ်ရေးစီးပွားရေးပညာရှင်၏ ရှင်းလင်းချက်ကို နားထောင်ပါ။ ဒေသတွင်းအစိုးရများ နှစ်နိုင်ငံသဘောတူစာချုပ်များ ပိုမိုချုပ်ဆိုနေရခြင်းမှာ ဘာကြောင့်နည်း။",
+      "audioText": "With multilateral talks stalled by rising protectionism, agile bilateral pacts let neighboring economies protect domestic sovereignty while keeping essential components moving tariff-free.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because multilateral talks have already removed every global tariff",
+          "textMm": "နိုင်ငံစုံဆွေးနွေးပွဲများက ကမ္ဘာ့အကောက်ခွန်အားလုံးကို ဖယ်ရှားပြီးဖြစ်သောကြောင့်"
+        },
+        {
+          "id": "b",
+          "textEn": "Because stalled multilateral talks make bilateral pacts a faster way to protect sovereignty while keeping key trade flowing",
+          "textMm": "နိုင်ငံစုံဆွေးနွေးပွဲများ ရပ်တန့်နေချိန်တွင် နှစ်နိုင်ငံစာချုပ်များက အချုပ်အခြာအာဏာကိုကာကွယ်ရင်း အဓိကကုန်စည်စီးဆင်းမှုကို မြန်မြန်ဆန်ဆန်ထိန်းသိမ်းနိုင်သောကြောင့်"
+        },
+        {
+          "id": "c",
+          "textEn": "Because bilateral pacts ban all cross-border component shipments",
+          "textMm": "နှစ်နိုင်ငံစာချုပ်များက နယ်စပ်ဖြတ်ကျော်အစိတ်အပိုင်းတင်ပို့မှုအားလုံးကို ပိတ်ပင်သောကြောင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "Because neighboring economies want to eliminate interdependence",
+          "textMm": "အိမ်နီးချင်းနိုင်ငံများက အပြန်အလှန်မှီခိုမှုကို ဖျက်သိမ်းလိုသောကြောင့်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Agile bilateral pacts bridge the gap when multilateral talks stall.",
+      "feedbackMm": "မှန်ပါတယ်။ နိုင်ငံစုံဆွေးနွေးပွဲများ ရပ်တန့်နေချိန်တွင် နှစ်နိုင်ငံစာချုပ်များက ပိုမိုမြန်ဆန်စွာ ကုန်စည်စီးဆင်းစေနိုင်သောကြောင့်ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u5-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Core Logistics Noun",
+      "titleMm": "စိန်ခေါ်မှု ၇ - အဓိကထောက်ပံ့ပို့ဆောင်ရေးဝေါဟာရ",
+      "promptEn": "Type the noun meaning 'a point of congestion that slows down an entire supply chain'.",
+      "promptMm": "'ထောက်ပံ့ရေးကွင်းဆက်တစ်ခုလုံးကို နှောင့်နှေးစေသော ပိတ်ဆို့မှုနေရာ' ဟု အဓိပ္ပာယ်ရသော နာမ်စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Customs clearance became the main ",
+        " delaying perishable exports."
+      ],
+      "correctAnswers": [
+        "bottleneck"
+      ],
+      "hintMm": "bottle + neck (b... ဖြင့်စသည်)",
+      "feedbackEn": "Spot on! 'Bottleneck' is essential in operations, trade, and software engineering alike.",
+      "feedbackMm": "မှန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: Executive Synthesis Check",
+      "titleMm": "စိန်ခေါ်မှု ၈ - အမှုဆောင်ပေါင်းစပ်တင်ပြမှု",
+      "promptEn": "Which sentence best expresses a C1 risk-adjusted supply-chain conclusion?",
+      "promptMm": "C1 အဆင့် ထောက်ပံ့ရေးကွင်းဆက်နိဂုံးချုပ်ကို အကောင်းဆုံးဖော်ပြထားသော ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Notwithstanding a modest upfront cost premium, deliberate supplier redundancy shields operations from geopolitical volatility.",
+          "textMm": "Notwithstanding a modest upfront cost premium, deliberate supplier redundancy shields operations from geopolitical volatility."
+        },
+        {
+          "id": "b",
+          "textEn": "Despite it costs a little more upfront, having extra suppliers is pretty good for weird politics.",
+          "textMm": "Despite it costs a little more upfront, having extra suppliers is pretty good for weird politics."
+        },
+        {
+          "id": "c",
+          "textEn": "Coupled with a modest upfront premium, redundancy shields operations.",
+          "textMm": "Coupled with a modest upfront premium, redundancy shields operations."
+        },
+        {
+          "id": "d",
+          "textEn": "With volatility is high, we should diversify.",
+          "textMm": "With volatility is high, we should diversify."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Peak C1 clarity! Notice why D fails—absolute clauses drop 'is' ('With volatility high…').",
+      "feedbackMm": "C1 အဆင့် တိကျရှင်းလင်းမှုအပြည့်ရှိပါတယ်။"
+    },
+    {
+      "id": "c1-u5-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Closing Global Trade Insight",
+      "titleMm": "စိန်ခေါ်မှု ၉ - ကမ္ဘာ့ကုန်သွယ်ရေး နောက်ဆုံးဝါကျ",
+      "promptEn": "Order the words to complete this C1 geopolitical-economics summary.",
+      "promptMm": "C1 ပထဝီစီးပွားရေးအနှစ်ချုပ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ငွေလဲနှုန်းမတည်ငြိမ်မှုနှင့် ပေါင်းစပ်လိုက်သောအခါ ကိုယ်ကျိုးစီးပွားကာကွယ်ရေးဝါဒက ဒေသတွင်းဖြန့်ကြက်မှုကို အရှိန်မြှင့်ပေးခဲ့သည်။",
+      "scrambledWords": [
+        "volatility,",
+        "Coupled",
+        "protectionism",
+        "regional",
+        "with",
+        "diversification.",
+        "currency",
+        "accelerated"
+      ],
+      "correctOrder": [
+        "Coupled",
+        "with",
+        "currency",
+        "volatility,",
+        "protectionism",
+        "accelerated",
+        "regional",
+        "diversification."
+      ],
+      "feedbackEn": "Brilliant finish! You've mastered C1 Unit 5 Geopolitics, Trade & Global Supply Chains!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါတယ်! C1 Unit 5 ပထဝီနိုင်ငံရေးနှင့် ကမ္ဘာ့ကုန်သွယ်ရေးကို ကျွမ်းကျင်သွားပါပြီ!"
+    }
+  ]
+}

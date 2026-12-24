@@ -1,0 +1,236 @@
+{
+  "lessonId": "c2-u9-l6",
+  "unitId": "c2-u9",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Constitutional Design, Jurisprudence & Comparative Law: Unit Boss Quiz",
+  "titleMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေ ရေးဆွဲခြင်း၊ ဥပဒေသဘောတရားနှင့် နှိုင်းယှဉ်ဥပဒေပညာ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u10-l1",
+  "slides": [
+    {
+      "id": "c2-u9-l6-s1",
+      "type": "mcq",
+      "titleEn": "Q1: Core Lexicon",
+      "titleMm": "မေးခွန်း ၁ — အဓိကဝေါဟာရ",
+      "promptEn": "Which word refers to an earlier court ruling that guides or binds later decisions?",
+      "promptMm": "နောက်ပိုင်းဆုံးဖြတ်ချက်များကို လမ်းညွှန်ပေးသော သို့မဟုတ် လိုက်နာစေသော ယခင်တရားရုံးဆုံးဖြတ်ချက်ကို မည်သို့ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "precedent"
+        },
+        {
+          "id": "b",
+          "text": "sovereignty"
+        },
+        {
+          "id": "c",
+          "text": "statutory"
+        },
+        {
+          "id": "d",
+          "text": "jurisprudence"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Precedent anchors consistency across appellate rulings.",
+      "feedbackMm": "မှန်ပါတယ်။ စီရင်ထုံး (precedent) သည် တရားရုံးဆုံးဖြတ်ချက်များ တသမတ်တည်းဖြစ်စေရန် အခြေခံဖြစ်ပါသည်။"
+    },
+    {
+      "id": "c2-u9-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Q2: Authority & Scope",
+      "titleMm": "မေးခွန်း ၂ — အာဏာနှင့် အတိုင်းအတာ",
+      "promptEn": "Type the two connectors that complete the constitutional clause.",
+      "promptMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေဝါကျကို မှန်ကန်သော ချိတ်ဆက်စကားလုံး နှစ်ခုဖြင့် ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " the charter, emergency rules apply only ",
+        " they remain proportionate."
+      ],
+      "correctAnswers": [
+        "By virtue of",
+        "insofar as"
+      ],
+      "hintMm": "'By virtue of' နှင့် 'insofar as' ကို ဖြည့်ပါ။",
+      "feedbackEn": "Exact doctrinal framing.",
+      "feedbackMm": "တိကျမှန်ကန်သော ဥပဒေချိတ်ဆက်မှု ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l6-s3",
+      "type": "word_order",
+      "titleEn": "Q3: Constitutional Syntax",
+      "titleMm": "မေးခွန်း ၃ — ဝါကျတည်ဆောက်မှု",
+      "promptEn": "Arrange the words into a precise constitutional limit.",
+      "promptMm": "တိကျသော ဖွဲ့စည်းပုံအခြေခံဥပဒေ အကန့်အသတ်ဝါကျ ဖြစ်အောင် စီပါ။",
+      "meaningMm": "လွှဲအပ်ထားသော အာဏာတိုင်းသည် လွတ်လပ်သော တရားစီရင်ရေးဆိုင်ရာ ပြန်လည်စစ်ဆေးခွင့်အောက်တွင် ရှိနေရမည်။",
+      "scrambledWords": [
+        "subject to",
+        "judicial review.",
+        "remains",
+        "Every delegated power",
+        "independent"
+      ],
+      "correctOrder": [
+        "Every delegated power",
+        "remains",
+        "subject to",
+        "independent",
+        "judicial review."
+      ],
+      "feedbackEn": "Spot on.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l6-s4",
+      "type": "true_false",
+      "titleEn": "Q4: Reading Verification",
+      "titleMm": "မေးခွန်း ၄ — ဖတ်ရှုနားလည်မှု စစ်ဆေးချက်",
+      "promptEn": "Decide whether the statement aligns with Prof. Nwe Ni's essay.",
+      "promptMm": "ပါမောက္ခနွယ်နီ၏ ဆောင်းပါးအရ အောက်ပါဖော်ပြချက် မှန်/မမှန် ဆုံးဖြတ်ပါ။",
+      "statementEn": "Noble constitutional wording alone guarantees that fundamental rights remain protected.",
+      "statementMm": "ဖွဲ့စည်းပုံအခြေခံဥပဒေတွင် လှပသောစကားလုံးများ ရေးသားထားရုံဖြင့် အခြေခံအခွင့်အရေးများ အကာအကွယ်ရရှိရန် အာမခံနိုင်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. Without credible enforcement and independent review, parchment guarantees lose practical force.",
+      "feedbackMm": "မှားပါတယ်။ လက်တွေ့အကောင်အထည်ဖော်မှုနှင့် လွတ်လပ်သော ပြန်လည်စစ်ဆေးခွင့်မရှိပါက စာရွက်ပေါ်က အာမခံချက်များ အားပျော့သွားပါသည်။"
+    },
+    {
+      "id": "c2-u9-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Q5: Glossary Match",
+      "titleMm": "မေးခွန်း ၅ — ဝေါဟာရတွဲစပ်ခြင်း",
+      "promptEn": "Match each legal term to its Burmese meaning.",
+      "promptMm": "ဥပဒေဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "ultra vires",
+          "rightMm": "လုပ်ပိုင်ခွင့်အာဏာကျော်လွန်သော"
+        },
+        {
+          "id": "p2",
+          "leftEn": "due process",
+          "rightMm": "တရားဥပဒေနှင့်အညီ ဆောင်ရွက်မှုလုပ်ထုံးလုပ်နည်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "codified",
+          "rightMm": "စနစ်တကျ ဥပဒေပြုစုထားသော"
+        },
+        {
+          "id": "p4",
+          "leftEn": "proportionality",
+          "rightMm": "အချိုးကျမျှတမှုမူ"
+        }
+      ],
+      "feedbackEn": "Clean sweep.",
+      "feedbackMm": "အားလုံး အတိအကျ မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l6-s6",
+      "type": "mcq",
+      "titleEn": "Q6: Listening Recall",
+      "titleMm": "မေးခွန်း ၆ — နားထောင်မှု ပြန်လည်စစ်ဆေးခြင်း",
+      "promptEn": "Listen to U Min Htet and identify what judges check under proportionality review.",
+      "promptMm": "ဦးမင်းထက်၏ စကားကို နားထောင်ပြီး အချိုးကျမျှတမှု စစ်ဆေးခြင်းအောက်တွင် တရားသူကြီးများ မည်သည့်အရာကို စစ်ဆေးကြောင်း ရွေးပါ။",
+      "audioText": "Only insofar as courts rewrite policy. Under proportionality review, judges merely check whether executive limits remain subject to statutory bounds.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Whether executive limits stay subject to statutory bounds."
+        },
+        {
+          "id": "b",
+          "text": "Whether parliament can rewrite every court ruling."
+        },
+        {
+          "id": "c",
+          "text": "Whether judges win popular elections."
+        },
+        {
+          "id": "d",
+          "text": "Whether budgets exceed prior-year forecasts."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct. Reviewing statutory bounds preserves the separation of powers.",
+      "feedbackMm": "မှန်ပါတယ်။ ဥပဒေဘောင်အတွင်း ရှိမရှိ စစ်ဆေးခြင်းသည် အာဏာခွဲဝေကျင့်သုံးမှုကို ထိန်းသိမ်းပေးပါသည်။"
+    },
+    {
+      "id": "c2-u9-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Q7: Legal Vocabulary",
+      "titleMm": "မေးခွန်း ၇ — ဥပဒေဝေါဟာရ ဖြည့်စွက်ခြင်း",
+      "promptEn": "Complete the sentence with the correct verb meaning 'to formally decide a dispute'.",
+      "promptMm": "အငြင်းပွားမှုကို တရားဝင်ဆုံးဖြတ်သည်ဟု အဓိပ္ပာယ်ရသော ကြိယာကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Independent tribunals exist to ",
+        " disputes between citizens and the state."
+      ],
+      "correctAnswers": [
+        "adjudicate"
+      ],
+      "hintMm": "'a' နှင့် စသော ဥပဒေသုံးကြိယာကို ဖြည့်ပါ။",
+      "feedbackEn": "Precise lexical choice.",
+      "feedbackMm": "အတိအကျ မှန်ကန်သော ဝေါဟာရ ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l6-s8",
+      "type": "mcq",
+      "titleEn": "Q8: Courtroom Register",
+      "titleMm": "မေးခွန်း ၈ — တရားရုံးသုံး ယဉ်ကျေးသော အသုံးအနှုန်း",
+      "promptEn": "Which opening best signals respectful disagreement with a lower court's ruling?",
+      "promptMm": "အောက်ခြေတရားရုံး၏ ဆုံးဖြတ်ချက်ကို လေးစားစွာ ကန့်ကွက်ရန် မည်သည့်အဖွင့်စကားက အသင့်တော်ဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "text": "With respect, the ruling departs from precedent insofar as it omits proportionality."
+        },
+        {
+          "id": "b",
+          "text": "Frankly, the earlier court ignored every rule we cited."
+        },
+        {
+          "id": "c",
+          "text": "Clearly nobody checked the statute before writing this."
+        },
+        {
+          "id": "d",
+          "text": "We strongly reject the entire judgment on principle alone."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Measured, formal, and authoritative.",
+      "feedbackMm": "တည်ငြိမ်၊ တရားဝင်ပြီး ဩဇာညောင်းသော အသုံးအနှုန်း ဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c2-u9-l6-s9",
+      "type": "word_order",
+      "titleEn": "Q9: Final Synthesis",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးပေါင်းစပ်ဝါကျ",
+      "promptEn": "Assemble the closing synthesis sentence.",
+      "promptMm": "နိဂုံးချုပ်ပေါင်းစပ်ဝါကျကို အစီအစဉ်တကျ စီပါ။",
+      "meaningMm": "ထိုမူဝါဒသည် ဖွဲ့စည်းပုံအခြေခံဥပဒေပါ အကာအကွယ်များကို လေးစားလိုက်နာသည့် အတိုင်းအတာအထိသာ တရားဝင်သည်။",
+      "scrambledWords": [
+        "it respects",
+        "remains valid",
+        "insofar as",
+        "constitutional safeguards.",
+        "The policy"
+      ],
+      "correctOrder": [
+        "The policy",
+        "remains valid",
+        "insofar as",
+        "it respects",
+        "constitutional safeguards."
+      ],
+      "feedbackEn": "Unit 9 mastered!",
+      "feedbackMm": "အခန်း ၉ ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

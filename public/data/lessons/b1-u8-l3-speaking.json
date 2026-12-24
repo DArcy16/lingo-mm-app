@@ -1,0 +1,165 @@
+{
+  "lessonId": "b1-u8-l3",
+  "unitId": "b1-u8",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Thinking Out Loud & Troubleshooting",
+  "titleMm": "အသံထွက်သုံးသပ်ပြောဆိုခြင်းနှင့် ပြဿနာဖြေရှင်းခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u8-l4",
+  "slides": [
+    {
+      "id": "b1-u8-l3-s1",
+      "type": "intro",
+      "titleEn": "Sound Calm & Analytical When Solving Issues",
+      "titleMm": "ပြဿနာဖြေရှင်းရာတွင် တည်ငြိမ်ကျိုးကြောင်းဆီလျော်စွာ ပြောဆိုခြင်း",
+      "scenarioEn": "Whether a teammate is running late or a meeting room projector won't turn on, modals of deduction help you troubleshoot calmly without blaming anyone.",
+      "scenarioMm": "အဖွဲ့သားတစ်ယောက် နောက်ကျနေတာဖြစ်ဖြစ်၊ အစည်းအဝေးခန်း ပရိုဂျက်တာ မပွင့်တာဖြစ်ဖြစ် တစ်ဖက်သားကို အပြစ်မတင်ဘဲ ကျိုးကြောင်းဆီလျော်စွာ သုံးသပ်ပြောဆိုနိုင်ဖို့ လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Stress the modal and main verb while reducing 'have' naturally at 1.0x speed.",
+      "goalMm": "Modal နဲ့ အဓိကကြိယာကို အသံဖိပြီး 'have' ကို ပေါ့ပေါ့ပါးပါး ချုံ့ရွတ်ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u8-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Stress Pattern: Past Deduction",
+      "titleMm": "အသံဖိအားပုံစံ — အတိတ်ခန့်မှန်းချက်",
+      "targetPhrase": "He must have forgotten to attach the updated file.",
+      "syllables": [
+        { "text": "He", "stressed": false },
+        { "text": "MUST", "stressed": true },
+        { "text": "have", "stressed": false },
+        { "text": "for-", "stressed": false },
+        { "text": "GOT-", "stressed": true },
+        { "text": "ten", "stressed": false },
+        { "text": "to", "stressed": false },
+        { "text": "at-", "stressed": false },
+        { "text": "TACH", "stressed": true },
+        { "text": "the", "stressed": false },
+        { "text": "UP-", "stressed": true },
+        { "text": "dated", "stressed": false },
+        { "text": "FILE.", "stressed": true }
+      ],
+      "mmPhonetic": "ဟီ မတ်စ်တဗ် ဖော်ဂေါ့တန် တူ အတက်ချ် သ အပ်ဒိတ်တစ် ဖိုင်",
+      "meaningMm": "သူ အပ်ဒိတ်လုပ်ထားတဲ့ ဖိုင်ကို တွဲပို့ဖို့ မေ့သွားတာ ဖြစ်ရမယ်။",
+      "usageTipMm": "'MUST' ကို အသံဖိပြီး 'have' ကို မြန်မြန်ပျော့ပျော့ /əv/ လို့ ဆက်ရွတ်ပါ။"
+    },
+    {
+      "id": "b1-u8-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Present Deduction",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၁ — ပစ္စုပ္ပန် ခန့်မှန်းချက်",
+      "promptEn": "Stress 'CAN'T' clearly so the listener hears the negative certainty immediately.",
+      "promptMm": "နားထောင်သူ ချက်ချင်းသိအောင် 'CAN'T' ကို ရှင်းရှင်းလင်းလင်း အသံဖိပြီး လိုက်ဆိုပါ။",
+      "targetText": "That can't be the right password—it says access denied.",
+      "mmPhonetic": "သက် ကန့်တ် ဘီ သ ရိုက် ပတ်စ်ဝပ် — အစ် ဆေးစ် အက်ဆက်စ် ဒီနိုင်း",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u8-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Past Possibility",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၂ — အတိတ် ဖြစ်နိုင်ခြေ",
+      "promptEn": "Blend 'might have' smoothly into /ˈmaɪtəv/ at natural 1.0x pace.",
+      "promptMm": "'might have' ကို မိုက်တဗ် လို့ ချောချောမွေ့မွေ့ ဆက်ရွတ်ပြီး လိုက်ဆိုပါ။",
+      "targetText": "The driver might have taken the bypass road because of traffic.",
+      "mmPhonetic": "သ ဒရိုင်ဗာ မိုက်တဗ် တိတ်ကန် သ ဘိုင်ပတ်စ် ရုတ် ဘီကော့စ် အော့ဖ် ထရပ်ဖစ်",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u8-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Teammate Running Late",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — အဖွဲ့သား နောက်ကျနေခြင်း",
+      "partnerName": "May Thu",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Ko Kyaw isn't on the Zoom call yet, and he never misses Monday check-ins. What happened?",
+      "partnerLineMm": "ကိုကျော် Zoom ခေါ်ဆိုမှုထဲ မဝင်သေးဘူး၊ သူက တနင်္လာနေ့ အစည်းအဝေးတွေ ဘယ်တော့မှ မပျက်တတ်ပါဘူး။ ဘာဖြစ်တာလဲမသိဘူး။",
+      "userPromptEn": "Say he can't have forgotten—he might be stuck in traffic or his Wi-Fi might have dropped.",
+      "userPromptMm": "သူ မေ့သွားတာ မဖြစ်နိုင်ဘူး ('can't have')၊ လမ်းပိတ်နေတာ ဒါမှမဟုတ် Wi-Fi ပြတ်သွားတာ ဖြစ်နိုင်တယ် ('might') လို့ ပြန်ပြောပါ။",
+      "expectedKeywords": ["can't", "might", "traffic", "forgotten"]
+    },
+    {
+      "id": "b1-u8-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Meeting Room Projector Issue",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — ပရိုဂျက်တာ ပြဿနာဖြေရှင်းခြင်း",
+      "partnerName": "Nyi Nyi",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "The projector power light is green, but the screen is completely blank. Any idea why?",
+      "partnerLineMm": "ပရိုဂျက်တာ မီးက အစိမ်းလင်းနေပေမဲ့ မျက်နှာပြင်က ဘာမှမပေါ်ဘူး။ ဘာကြောင့်ဖြစ်နိုင်လဲ။",
+      "userPromptEn": "Suggest that the HDMI cable must be loose, or someone might have switched the input source.",
+      "userPromptMm": "HDMI ကြိုး ချောင်နေတာ ဖြစ်ရမယ် ('must be') ဒါမှမဟုတ် တစ်ယောက်ယောက်က input source ပြောင်းထားမိတာ ဖြစ်နိုင်တယ် ('might have') လို့ အကြံပြုပြောပါ။",
+      "expectedKeywords": ["must", "might", "cable", "input"]
+    },
+    {
+      "id": "b1-u8-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Most Logical Reply",
+      "titleMm": "ကျိုးကြောင်းအဆီလျော်ဆုံး အဖြေကို ရွေးပါ",
+      "promptEn": "Your colleague says: 'The office coffee machine is warm and there's a fresh cup on the counter.' What is the best deduction?",
+      "promptMm": "'ရုံးက ကော်ဖီစက် နွေးနေပြီး ကောင်တာပေါ်မှာ လတ်လတ်ဆတ်ဆတ် ကော်ဖီတစ်ခွက် ရှိနေတယ်' လို့ ပြောတဲ့အခါ ဘယ်ခန့်မှန်းချက်က အသင့်တော်ဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Someone must have just made coffee." },
+        { "id": "b", "textEn": "Someone can't have made coffee." },
+        { "id": "c", "textEn": "Someone mustn't have made coffee." },
+        { "id": "d", "textEn": "Someone might be breaking the machine." }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Exact! Strong physical evidence (warm machine + fresh cup) calls for 'must have + V3'.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ ခိုင်လုံတဲ့အထောက်အထား (စက်နွေးနေ + ကော်ဖီခွက်အသစ်) ရှိတာမို့ 'must have + V3' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Each Clue to Its Deduction",
+      "titleMm": "အထောက်အထားနှင့် ခန့်မှန်းချက်ကို တွဲပါ",
+      "promptEn": "Match each real-world clue on the left with the most logical deduction on the right.",
+      "promptMm": "ဘယ်ဘက်က အထောက်အထားတစ်ခုချင်းစီကို ညာဘက်က အဆီလျော်ဆုံး ခန့်မှန်းချက်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "The pavement is soaking wet outside.", "rightText": "It must have rained while we were in the meeting." },
+        { "id": "p2", "leftText": "Her phone goes straight to voicemail.", "rightText": "Her battery might have died." },
+        { "id": "p3", "leftText": "The shop's shutters are locked and dark.", "rightText": "They can't be open right now." },
+        { "id": "p4", "leftText": "He arrived in ten minutes from across town.", "rightText": "Traffic must be unusually light today." }
+      ],
+      "feedbackEn": "All four clues matched cleanly to their level of certainty!",
+      "feedbackMm": "အထောက်အထား လေးခုစလုံးကို သေချာမှုအဆင့်အလိုက် မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u8-l3-s9",
+      "type": "word_order",
+      "titleEn": "Spoken Deduction Builder",
+      "titleMm": "ပြောစကား ခန့်မှန်းချက် ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Put the words in order to rule out a past mistake.",
+      "promptMm": "အတိတ်က အမှားမဖြစ်နိုင်ကြောင်း ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "သူမ ဖိုင်ကို မှားဖျက်မိတာ မဖြစ်နိုင်ဘူး။",
+      "scrambledWords": ["deleted", "She", "the", "have", "by", "can't", "file", "mistake."],
+      "correctOrder": ["She", "can't", "have", "deleted", "the", "file", "by", "mistake."],
+      "feedbackEn": "Spot on! Subject + can't + have + V3 ('deleted').",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ Subject + can't + have + V3 ('deleted') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u8-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Stress the modal (MUST / CAN'T / MIGHT) and main verb; keep 'have' soft (/əv/).",
+          "mm": "Modal နဲ့ အဓိကကြိယာကို အသံဖိပြီး 'have' ကို ပျော့ပျော့လေး (/əv/) ရွတ်ပါ။"
+        },
+        {
+          "en": "Use 'might have' to suggest possibilities politely without sounding accusatory.",
+          "mm": "တစ်ဖက်သားကို အပြစ်တင်သလို မဖြစ်အောင် 'might have' နဲ့ ယဉ်ကျေးစွာ သုံးသပ်ပြောပါ။"
+        },
+        {
+          "en": "Back up your deduction with the clue ('because...', '—it says...').",
+          "mm": "သင့်ခန့်မှန်းချက်နောက်မှာ အထောက်အထားကို ထည့်ပြောရင် ပိုပြီးယုံကြည်စိတ်ချရပါတယ်။"
+        }
+      ],
+      "closingNoteEn": "Next, read an incident investigation email from a Mandalay operations lead in Lesson 4.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ မန္တလေးက လုပ်ငန်းလည်ပတ်မှုခေါင်းဆောင်ရဲ့ ပြဿနာစုံစမ်းစစ်ဆေးချက် အီးမေးလ်ကို ဖတ်ရှုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

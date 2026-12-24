@@ -1,0 +1,270 @@
+{
+  "lessonId": "a2-u7-l6",
+  "unitId": "a2-u7",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Making Plans & Arrangements: Unit Boss Quiz",
+  "titleMm": "အစီအစဉ်ဆွဲခြင်းနှင့် ချိန်းဆိုမှုများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u8-l1",
+  "slides": [
+    {
+      "id": "a2-u7-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Planning Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — အစီအစဉ်ဆွဲခြင်း ဝေါဟာရ",
+      "promptEn": "Heavy rain is coming, so you move Saturday's outdoor picnic to next week. Which verb describes this?",
+      "promptMm": "မိုးအရမ်းရွာတော့မှာမို့ စနေနေ့ပျော်ပွဲစားကို နောက်အပတ်ရွှေ့လိုက်တာကို ဘယ်ကြိယာနဲ့ ပြောသလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "confirm",
+          "textMm": "အတည်ပြုသည်"
+        },
+        {
+          "id": "b",
+          "textEn": "postpone",
+          "textMm": "ရွှေ့ဆိုင်းသည်"
+        },
+        {
+          "id": "c",
+          "textEn": "promise",
+          "textMm": "ကတိပေးသည်"
+        },
+        {
+          "id": "d",
+          "textEn": "reserve",
+          "textMm": "ဘွတ်ကင်လုပ်သည်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'postpone' means to move a planned event to a later time or date.",
+      "feedbackMm": "မှန်ပါတယ်! 'postpone' ဆိုတာ စီစဉ်ထားတဲ့ပွဲကို နောက်ရက်/အချိန် ရွှေ့ဆိုင်းတာပါ။"
+    },
+    {
+      "id": "a2-u7-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Picking the Right Future Form",
+      "titleMm": "စိန်ခေါ်မှု ၂ — မှန်ကန်တဲ့ အနာဂတ်ပုံစံ",
+      "promptEn": "Complete the dialogue with a fixed arrangement and a promise.",
+      "promptMm": "ချိန်းပြီးသားအစီအစဉ်နဲ့ ကတိစကားကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "We ",
+        " at the cafe at 5:00 PM, and I promise I ",
+        " be late!"
+      ],
+      "correctAnswers": [
+        "are meeting",
+        "won't"
+      ],
+      "wordBank": [
+        "are meeting",
+        "will meeting",
+        "won't",
+        "want"
+      ],
+      "hintMm": "ချိန်းပြီးသား (are meeting) + နောက်မကျစေရဘူး (won't)",
+      "feedbackEn": "Spot on! 'are meeting' (fixed arrangement) + 'won't' (promise).",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! 'are meeting' နဲ့ 'won't' ပါ။"
+    },
+    {
+      "id": "a2-u7-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 3: Listening — Birthday Plan",
+      "titleMm": "စိန်ခေါ်မှု ၃ — နားထောင်မှု (မွေးနေ့အစီအစဉ်)",
+      "promptEn": "Listen to the voice note. When and where are they meeting?",
+      "promptMm": "အသံဖိုင်နားထောင်ပါ။ ဘယ်အချိန် ဘယ်နေရာမှာ ဆုံကြမလဲ။",
+      "audioText": "Hi! Just confirming—we're meeting at Golden Spoon Restaurant at 6:30 PM on Friday, and Wai Yan will pick up the cake.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Friday at 6:30 PM at Golden Spoon Restaurant",
+          "textMm": "သောကြာနေ့ ညနေ ၆:၃၀ Golden Spoon စားသောက်ဆိုင်"
+        },
+        {
+          "id": "b",
+          "textEn": "Saturday at 6:00 PM at Sweet Corner Bakery",
+          "textMm": "စနေနေ့ ညနေ ၆:၀၀ Sweet Corner မုန့်ဆိုင်"
+        },
+        {
+          "id": "c",
+          "textEn": "Friday at 7:30 PM at Bean & Book Cafe",
+          "textMm": "သောကြာနေ့ ညနေ ၇:၃၀ Bean & Book Cafe"
+        },
+        {
+          "id": "d",
+          "textEn": "Sunday at 6:30 PM at the park",
+          "textMm": "တနင်္ဂနွေ ညနေ ၆:၃၀ ပန်းခြံ"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Sharp listening! Friday at 6:30 PM at Golden Spoon Restaurant.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! သောကြာနေ့ ညနေ ၆:၃၀ Golden Spoon စားသောက်ဆိုင်ပါ။"
+    },
+    {
+      "id": "a2-u7-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Listening — Schedule Change",
+      "titleMm": "စိန်ခေါ်မှု ၄ — နားထောင်မှု (အချိန်ပြောင်းလဲမှု)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "We'll do warm-up chats from 2:00 to 2:30, so you won't miss the main roleplay even if you arrive twenty minutes late.",
+      "statementEn": "The main roleplay starts at 2:30 PM.",
+      "statementMm": "အဓိက roleplay အစီအစဉ်က နေ့လယ် ၂:၃၀ မှာ စပါမယ်။",
+      "excerptEn": "We'll do warm-up chats from 2:00 to 2:30, so you won't miss the main roleplay.",
+      "correctAnswer": true,
+      "feedbackEn": "True! Warm-up chats run from 2:00 to 2:30, and the main roleplay starts at 2:30.",
+      "feedbackMm": "မှန်ပါတယ်! ၂:၀၀ ကနေ ၂:၃၀ အထိ အစပျိုးစကားပြောပြီး ၂:၃၀ မှာ အဓိက roleplay စပါမယ်။"
+    },
+    {
+      "id": "a2-u7-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 5: Polite Postpone Request",
+      "titleMm": "စိန်ခေါ်မှု ၅ — ရက်ရွှေ့ဆိုင်းရန် ယဉ်ကျေးစွာ မေးပါ",
+      "promptEn": "Arrange the words to ask if you can postpone the meeting to Thursday.",
+      "promptMm": "အစည်းအဝေးကို ကြာသပတေးနေ့ ရွှေ့လို့ရမလားလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ အစည်းအဝေးကို ကြာသပတေးနေ့ ရွှေ့လို့ရမလား။",
+      "scrambledWords": [
+        "postpone",
+        "meeting",
+        "Could",
+        "Thursday?",
+        "our",
+        "we",
+        "to"
+      ],
+      "correctOrder": [
+        "Could",
+        "we",
+        "postpone",
+        "our",
+        "meeting",
+        "to",
+        "Thursday?"
+      ],
+      "feedbackEn": "Polite and clear: Could we postpone our meeting to Thursday?",
+      "feedbackMm": "ယဉ်ကျေးပြီး ရှင်းလင်းပါတယ်! Could we postpone our meeting to Thursday?"
+    },
+    {
+      "id": "a2-u7-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 6: Vocabulary & Expressions",
+      "titleMm": "စိန်ခေါ်မှု ၆ — ဝေါဟာရနှင့် အသုံးအနှုန်း တွဲပါ",
+      "promptEn": "Match each English term to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "available",
+          "rightText": "အားလပ်သော"
+        },
+        {
+          "id": "m2",
+          "leftText": "venue",
+          "rightText": "တွေ့ဆုံမည့်နေရာ"
+        },
+        {
+          "id": "m3",
+          "leftText": "Count me in",
+          "rightText": "ငါလည်းပါတယ်"
+        },
+        {
+          "id": "m4",
+          "leftText": "confirm",
+          "rightText": "အတည်ပြုသည်"
+        }
+      ],
+      "feedbackEn": "4/4! You know every key planning phrase in this unit.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! ဒီအခန်းရဲ့ အဓိကအသုံးအနှုန်းအားလုံးကို ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u7-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 7: Spot the Correct Grammar",
+      "titleMm": "စိန်ခေါ်မှု ၇ — သဒ္ဒါမှန်ဝါကျ ရွေးပါ",
+      "promptEn": "Which sentence is 100% grammatically correct?",
+      "promptMm": "သဒ္ဒါ ၁၀၀% မှန်ကန်တဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Are you available on Friday evening?",
+          "textMm": "သောကြာနေ့ညနေ အားပါသလား။"
+        },
+        {
+          "id": "b",
+          "textEn": "I will to bring snacks tomorrow.",
+          "textMm": "will + to မှား"
+        },
+        {
+          "id": "c",
+          "textEn": "She going to confirm the venue.",
+          "textMm": "'is' ပျောက်နေလို့ မှား"
+        },
+        {
+          "id": "d",
+          "textEn": "We're meet at 6 PM tonight.",
+          "textMm": "'meeting' မဟုတ် 'meet' သုံးထားလို့ မှား"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'Are you available on Friday evening?' is clean and natural.",
+      "feedbackMm": "မှန်ပါတယ်! 'Are you available on Friday evening?' က သဒ္ဒါရော အသုံးအနှုန်းပါ အမှန်ဆုံးပါ။"
+    },
+    {
+      "id": "a2-u7-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 8: Prepositions of Time",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အချိန်ပြဝိဘတ်များ (at / on)",
+      "promptEn": "Fill in the right time prepositions for the meetup reminder.",
+      "promptMm": "တွေ့ဆုံမှုသတိပေးချက်အတွက် အချိန်ပြဝိဘတ် (at / on) မှန်အောင်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "We're meeting ",
+        " 3:30 PM ",
+        " Sunday at Bean & Book Cafe."
+      ],
+      "correctAnswers": [
+        "at",
+        "on"
+      ],
+      "wordBank": [
+        "at",
+        "on",
+        "in",
+        "to"
+      ],
+      "hintMm": "နာရီအတိအကျ (at 3:30 PM) + နေ့ရက် (on Sunday)",
+      "feedbackEn": "Great! Always 'at' for clock times and 'on' for days of the week.",
+      "feedbackMm": "တော်လိုက်တာ! နာရီအတွက် 'at'၊ နေ့ရက်အတွက် 'on' အမြဲသုံးပါတယ်။"
+    },
+    {
+      "id": "a2-u7-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Challenge 9: Arrange a Weekend Plan",
+      "titleMm": "စိန်ခေါ်မှု ၉ — စနေတနင်္ဂနွေ အစီအစဉ်မက်ဆေ့ချ်",
+      "promptEn": "Write 2 sentences to your friend about a weekend meetup: state the fixed time/place (using 'We're meeting...') and make one quick offer or promise (using 'I'll' or 'I won't').",
+      "promptMm": "သူငယ်ချင်းဆီ စနေတနင်္ဂနွေတွေ့ဆုံပွဲအတွက် စာကြောင်း ၂ ကြောင်း ရေးပါ — ချိန်းထားတဲ့အချိန်/နေရာ ('We're meeting...') နဲ့ ကူညီမယ့်ကမ်းလှမ်းချက် သို့မဟုတ် ကတိ ('I'll' / 'I won't') ထည့်ရေးပါ။",
+      "minWords": 12,
+      "placeholderEn": "We're meeting at... I'll...",
+      "requiredKeywords": [
+        "meeting"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Included a fixed time and venue with 'We're meeting...'",
+          "mm": "'We're meeting...' နဲ့ အချိန်နေရာ ထည့်ရေးထားသလား"
+        },
+        {
+          "en": "Included an offer or promise using 'I'll' or 'I won't'",
+          "mm": "'I'll' သို့မဟုတ် 'I won't' နဲ့ ကမ်းလှမ်းချက်/ကတိ ထည့်ထားသလား"
+        }
+      ],
+      "modelAnswerEn": "We're meeting at Shwe Cafe at 5:00 PM on Saturday. I'll reserve a quiet table for us, and I promise I won't be late!",
+      "modelAnswerMm": "စနေနေ့ ညနေ ၅ နာရီ ရွှေကော်ဖီဆိုင်မှာ ဆုံကြမယ်နော်။ တိတ်ဆိတ်တဲ့စားပွဲတစ်လုံး ငါကြိုဘွတ်ကင်လုပ်ထားလိုက်မယ်၊ နောက်မကျစေရဘူးလို့ ကတိပေးတယ်!",
+      "feedbackEn": "Unit 7 Boss Quiz complete! You can now arrange, confirm, and reschedule plans smoothly in English.",
+      "feedbackMm": "အခန်း ၇ Boss Quiz ပြီးဆုံးပါပြီ! အခုဆို အစီအစဉ်တွေကို အင်္ဂလိပ်လို ချောချောမွေ့မွေ့ ချိန်းဆိုအတည်ပြု ရွှေ့ဆိုင်းနိုင်ပါပြီ။"
+    }
+  ]
+}

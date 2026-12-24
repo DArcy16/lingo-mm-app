@@ -1,0 +1,211 @@
+{
+  "lessonId": "b2-u4-l3",
+  "unitId": "b2-u4",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Weighing Tech Trade-Offs Balancedly",
+  "titleMm": "နည်းပညာ၏ အကျိုးအပြစ်များကို မျှတစွာ ဆွေးနွေးပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u4-l4",
+  "slides": [
+    {
+      "id": "b2-u4-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking Beyond Hype and Fear",
+      "titleMm": "အလွန်အကျွံချီးမွမ်းခြင်းနှင့် စိုးရိမ်ခြင်းထက် ကျော်လွန်၍ မျှတစွာပြောဆိုခြင်း",
+      "scenarioEn": "In job interviews and team strategy meetings, extreme takes like 'AI will solve everything' or 'AI will destroy all jobs' sound shallow. B2 speakers balance benefits with safeguards smoothly.",
+      "scenarioMm": "အလုပ်အင်တာဗျူးတွေနဲ့ အဖွဲ့အစည်းအဝေးတွေမှာ 'AI က အရာအားလုံးကို ဖြေရှင်းပေးမယ်' ဒါမှမဟုတ် 'AI ကြောင့် အလုပ်တွေအကုန်ပျောက်မယ်' လို့ အစွန်းရောက်ပြောတာက မရင့်ကျက်သလို ဖြစ်စေပါတယ်။ B2 အဆင့်မှာ အကျိုးကျေးဇူးနဲ့ ထိန်းချုပ်မှုကို မျှတစွာပြောဆိုတတ်ဖို့ လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Practice balanced contrast intonation, 1.0x shadowing, and two realistic workplace AI roleplays.",
+      "goalMm": "မျှတသော နှိုင်းယှဉ်ပြောဆိုမှု အသံအနိမ့်အမြင့်၊ 1.0x အသံတုလေ့ကျင့်ခန်းနှင့် လုပ်ငန်းခွင် AI ဆွေးနွေးမှု Roleplay (၂) ခုကို လေ့ကျင့်ရန်။"
+    },
+    {
+      "id": "b2-u4-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "The Balanced Contrast Model",
+      "titleMm": "မျှတသော နှိုင်းယှဉ်ပြောဆိုပုံ စံပြဝါကျ",
+      "targetPhrase": "While automation speeds up routine tasks, human oversight remains essential.",
+      "syllables": [
+        "While au-to-MA-tion",
+        "speeds up rou-TINE tasks,",
+        "HU-man O-ver-sight",
+        "re-MAINS",
+        "es-SEN-tial."
+      ],
+      "mmPhonetic": "ဝိုင်းလ် အော-တို-မေး-ရှင်း စပိဒ်စ် အပ် ရူ-တင်းန် တတ်စ်က်စ်၊ ဟျူး-မန် အို-ဗာ-ဆိုက်တ် ရီ-မိန်းစ် အီ-ဆန်-ရှယ်လ်။",
+      "meaningMm": "အလိုအလျောက်စနစ်က ပုံမှန်အလုပ်တွေကို မြန်ဆန်စေပေမယ့် လူကိုယ်တိုင်ကြီးကြပ်မှုက မရှိမဖြစ်လိုအပ်နေဆဲပါ။",
+      "usageTipMm": "'While…' ဝါကျပိုင်းအဆုံး (tasks) မှာ အသံကို အနည်းငယ်တင်ထားပြီး ဒုတိယအပိုင်း (essential) မှာ အသံချပိတ်ခြင်းက နှိုင်းယှဉ်ချက်ကို ထင်ရှားစေပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Speaking with a Perfect Participle",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — Perfect Participle ဖြင့် ပြောဆိုခြင်း",
+      "promptEn": "Shadow the sentence at 1.0x speed, keeping a brief breath pause after 'pilot'.",
+      "promptMm": "'pilot' အပြီးမှာ အသက်ရှူခဏရပ်ပြီး 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Having tested the workflow during a four-week pilot, we saw response times drop without hurting quality.",
+      "mmPhonetic": "ဟက်ဗ်-ဗင်း တက်စ်-တက်ဒ် ဒီ ဝပ်ခ်-ဖလိုး ဒျူး-ရင်း အ ဖော-ဝိခ် ပိုင်း-လော့တ်၊ ဝီ ဆော ရီ-စပွန့်စ် တိုင်းမ်စ် ဒရော့ပ် ဝစ်သ်-အောက်တ် ဟပ်-တင်း ကွာ-လ-တီ။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u4-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Framing Augmentation Clearly",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ပံ့ပိုးအားဖြည့်မှုကို ရှင်းလင်းစွာ ပြောဆိုခြင်း",
+      "promptEn": "Emphasize the contrast between 'augment' and 'replace'.",
+      "promptMm": "'augment' နှင့် 'replace' နှစ်လုံး၏ ဆန့်ကျင်ဘက်အလေးသံကို ထင်ရှားအောင် လိုက်ဆိုပါ။",
+      "targetText": "The smartest companies invest in upskilling so new tools augment their staff rather than replacing them.",
+      "mmPhonetic": "ဒီ စမတ်-တက်စ်တ် ခမ်း-ပ-နီစ် အင်-ဗက်စ်တ် အင် အပ်-စကီးလ်-လင်း ဆို နယူး တူးလ်စ် အော့ဂ်-မန့်တ် သဲ စတပ်ဖ် ရာ-သာ ဒန် ရီ-ပလေ့စ်-ဆင်း သမ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u4-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Reassuring a Nervous Teammate",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၁) — စိုးရိမ်နေသော လုပ်ဖော်ကိုင်ဖက်ကို အားပေးရှင်းပြခြင်း",
+      "partnerName": "Ko Ye",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Honestly, I'm nervous about this AI summary tool. If it writes meeting notes in ten seconds, won't junior coordinator roles become redundant?",
+      "partnerLineMm": "ရိုးရိုးသားသားပြောရရင် ဒီ AI အနှစ်ချုပ်ရေးကိရိယာကို ကျွန်တော်စိတ်ပူတယ်။ ၁၀ စက္ကန့်နဲ့ အစည်းအဝေးမှတ်တမ်းရေးနိုင်ရင် ဂျူနီယာဝန်ထမ်းတွေ မလိုအပ်တော့ဘူးဖြစ်မလား။",
+      "userPromptEn": "Reassure Ko Ye that the tool augments routine notes, human oversight is still needed, and the team can upskill into higher-value coordination.",
+      "userPromptMm": "ကိရိယာက ပုံမှန်မှတ်တမ်းကိုသာ ပံ့ပိုးပေးခြင်းဖြစ်ပြီး လူ့ကြီးကြပ်မှုလိုအပ်ဆဲဖြစ်ကြောင်းနှင့် ပိုမိုတန်ဖိုးရှိသောအလုပ်များအတွက် ကျွမ်းကျင်မှုမြှင့်တင်နိုင်ကြောင်း ကိုရဲကို ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "augment",
+        "oversight",
+        "upskill",
+        "routine"
+      ]
+    },
+    {
+      "id": "b2-u4-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Advising Against Full Auto-Replies",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၂) — အလိုအလျောက်စာပြန်မှု အပြည့်အဝမသုံးရန် အကြံပြုခြင်း",
+      "partnerName": "Ma Phyu",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Why not turn on full auto-replies for every customer email right away? Wouldn't that save us even more time?",
+      "partnerLineMm": "ဖောက်သည်အီးမေးလ်တိုင်းအတွက် အလိုအလျောက်စာပြန်စနစ်ကို အခုချက်ချင်း အပြည့်အဝဖွင့်လိုက်ရင် အချိန်ပိုမသက်သာဘူးလား။",
+      "userPromptEn": "Acknowledge the speed benefit using 'Despite' or 'While', then recommend a human-reviewed pilot first to protect accuracy.",
+      "userPromptMm": "'Despite' သို့မဟုတ် 'While' ကိုသုံး၍ မြန်ဆန်မှုကို အသိအမှတ်ပြုပြီး တိကျမှုကိုကာကွယ်ရန် လူကိုယ်တိုင်စစ်ဆေးသည့် စမ်းသပ်ကာလဖြင့် အရင်စသင့်ကြောင်း အကြံပြုပါ။",
+      "expectedKeywords": [
+        "while",
+        "oversight",
+        "pilot",
+        "accuracy"
+      ]
+    },
+    {
+      "id": "b2-u4-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Most Balanced Interview Answer",
+      "titleMm": "အင်တာဗျူးတွင် အမျှတဆုံး အဖြေကို ရွေးပါ",
+      "promptEn": "An interviewer asks: 'How do you see AI changing your field?' Which B2 answer sounds most thoughtful?",
+      "promptMm": "အင်တာဗျူးမေးသူက 'AI က သင့်နယ်ပယ်ကို ဘယ်လိုပြောင်းလဲစေမယ်ထင်လဲ' ဟု မေးပါသည်။ မည်သည့် B2 အဖြေက အရင့်ကျက်ဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "AI is totally useless because it makes mistakes sometimes.",
+          "textMm": "AI က တစ်ခါတလေ မှားတတ်လို့ လုံးဝအသုံးမဝင်ပါဘူး။"
+        },
+        {
+          "id": "b",
+          "textEn": "While AI can automate repetitive drafting, human judgment and oversight will remain essential for complex client decisions.",
+          "textMm": "AI က ထပ်တလဲလဲရေးရတဲ့ မူကြမ်းတွေကို အလိုအလျောက်လုပ်ပေးနိုင်ပေမယ့် ရှုပ်ထွေးတဲ့ဖောက်သည်ဆုံးဖြတ်ချက်တွေအတွက် လူ့ဆုံးဖြတ်ချက်နဲ့ ကြီးကြပ်မှုက မရှိမဖြစ်လိုအပ်နေဦးမှာပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Robots will definitely take everyone's job next year.",
+          "textMm": "နောက်နှစ်မှာ စက်ရုပ်တွေက လူတိုင်းရဲ့အလုပ်ကို သေချာပေါက်ယူသွားမှာပါ။"
+        },
+        {
+          "id": "d",
+          "textEn": "I never use new technology at work.",
+          "textMm": "ကျွန်တော် အလုပ်မှာ နည်းပညာအသစ်တွေ ဘယ်တော့မှ မသုံးပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Strong interview answer! Option B shows practical awareness of both AI's strengths and its limits.",
+      "feedbackMm": "အင်တာဗျူးအဖြေ အလွန်ကောင်းပါတယ်။ (b) က AI ရဲ့ အားသာချက်နဲ့ ကန့်သတ်ချက် နှစ်ခုစလုံးကို လက်တွေ့ကျကျ နားလည်ကြောင်း ပြသနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Spoken Structures to Their Functions",
+      "titleMm": "စကားပြောဖွဲ့စည်းပုံများနှင့် ၎င်းတို့၏ လုပ်ဆောင်ချက်ကို တွဲပါ",
+      "promptEn": "Pair each B2 phrase with its role in a tech discussion.",
+      "promptMm": "B2 စကားစုတစ်ခုစီကို နည်းပညာဆွေးနွေးပွဲအတွင်း ၎င်း၏အခန်းကဏ္ဍနှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Driven by rising volume…",
+          "right": "Explain the business reason for adopting a tool"
+        },
+        {
+          "id": "p2",
+          "left": "Despite saving hours…",
+          "right": "Acknowledge a benefit before naming a risk"
+        },
+        {
+          "id": "p3",
+          "left": "Having run a pilot…",
+          "right": "Cite hands-on trial evidence"
+        },
+        {
+          "id": "p4",
+          "left": "…rather than replacing staff.",
+          "right": "Reassure listeners about job security"
+        }
+      ],
+      "feedbackEn": "All four matched cleanly! These transitions elevate any strategy discussion to solid B2.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ ဒီဆက်စပ်စကားစုတွေက ဘယ်နည်းပညာဆွေးနွေးပွဲမှာမဆို B2 အဆင့်ရင့်ကျက်မှုကို ပေးစွမ်းပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l3-s9",
+      "type": "word_order",
+      "titleEn": "Assemble a Balanced Tech Takeaway",
+      "titleMm": "မျှတသော နည်းပညာအနှစ်ချုပ်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the chunks into a smooth spoken contrast.",
+      "promptMm": "ချောမွေ့သော နှိုင်းယှဉ်ပြောဆိုမှုဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "AI ကိရိယာများသည် ရှာဖွေသုတေသနလုပ်ခြင်းကို မြန်ဆန်စေသော်လည်း နောက်ဆုံးဆုံးဖြတ်ချက်များတွင် လူကိုယ်တိုင်ကြီးကြပ်မှု လိုအပ်နေဆဲဖြစ်သည်။",
+      "scrambledWords": [
+        "final decisions",
+        "While AI tools",
+        "still require",
+        "speed up research,",
+        "human oversight."
+      ],
+      "correctOrder": [
+        "While AI tools",
+        "speed up research,",
+        "final decisions",
+        "still require",
+        "human oversight."
+      ],
+      "feedbackEn": "Smooth rhythm! That exact structure works effortlessly in meetings, interviews, and presentations.",
+      "feedbackMm": "စီးဆင်းမှု ချောမွေ့ပါတယ်။ ဒီဝါကျပုံစံက အစည်းအဝေး၊ အင်တာဗျူးနဲ့ တင်ဆက်မှုတိုင်းမှာ အသုံးဝင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u4-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "While automation speeds up…, human oversight remains essential.",
+          "mm": "အလိုအလျောက်စနစ်က မြန်ဆန်စေပေမယ့် လူ့ကြီးကြပ်မှုက မရှိမဖြစ်လိုအပ်နေဆဲပါ"
+        },
+        {
+          "en": "Having tested the workflow…",
+          "mm": "လုပ်ငန်းစီးဆင်းပုံကို စမ်းသပ်ပြီးနောက်…"
+        },
+        {
+          "en": "augment staff rather than replacing them",
+          "mm": "ဝန်ထမ်းများကို အစားထိုးခြင်းထက် ပံ့ပိုးအားဖြည့်ပေးသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read an analytical feature on why augmentation outperforms full replacement in real companies.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ လက်တွေ့ကုမ္ပဏီတွေမှာ အစားထိုးခြင်းထက် ပံ့ပိုးအားဖြည့်ခြင်းက ဘာကြောင့် ပိုမိုအောင်မြင်သလဲဆိုတဲ့ ဆောင်းပါးကို ဖတ်ရှုကြပါမယ်။"
+    }
+  ]
+}

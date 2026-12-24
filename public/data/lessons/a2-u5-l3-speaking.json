@@ -1,0 +1,155 @@
+{
+  "lessonId": "a2-u5-l3",
+  "unitId": "a2-u5",
+  "level": "A2",
+  "skill": "speaking",
+  "titleEn": "Technology & Comparisons: Speaking & Shadowing",
+  "titleMm": "နည်းပညာနှင့် နှိုင်းယှဉ်ပြောဆိုခြင်း — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a2-u5-l4",
+  "slides": [
+    {
+      "id": "a2-u5-l3-s1",
+      "type": "intro",
+      "titleEn": "Compare Tech Naturally",
+      "titleMm": "နည်းပညာပစ္စည်းများကို သဘာဝကျကျ နှိုင်းယှဉ်ပြောဆိုခြင်း",
+      "scenarioEn": "Whether you're asking a shop advisor about two phones or recommending an internet plan to a friend, stressing the key comparison words makes your point crystal clear.",
+      "scenarioMm": "ဆိုင်ဝန်ထမ်းကို ဖုန်းနှစ်လုံးအကြောင်း မေးတဲ့အခါဖြစ်ဖြစ်၊ သူငယ်ချင်းကို အင်တာနက်ပလန် အကြံပေးတဲ့အခါဖြစ်ဖြစ် နှိုင်းယှဉ်စကားလုံးတွေကို ဖိပြောတတ်ရင် ပိုရှင်းလင်းပါတယ်။",
+      "goalEn": "Practice comparison stress, shadow two natural sentences, and complete two tech roleplays.",
+      "goalMm": "နှိုင်းယှဉ်ဝါကျရဲ့ အသံအဖိအဖော့ကို လေ့ကျင့်ပြီး အသံတု ၂ ခုနဲ့ roleplay ၂ ခုကို လက်တွေ့ပြောကြည့်ပါမယ်။"
+    },
+    {
+      "id": "a2-u5-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Syllable Stress Model",
+      "titleMm": "အသံအဖိအဖော့ ပုံစံ",
+      "targetPhrase": "This laptop is lighter and more reliable.",
+      "syllables": [
+        { "text": "This", "stressed": false },
+        { "text": "LAP-", "stressed": true },
+        { "text": "top", "stressed": false },
+        { "text": "is", "stressed": false },
+        { "text": "LIGHT-", "stressed": true },
+        { "text": "er", "stressed": false },
+        { "text": "and", "stressed": false },
+        { "text": "MORE", "stressed": true },
+        { "text": "re-", "stressed": false },
+        { "text": "LI-", "stressed": true },
+        { "text": "a-ble.", "stressed": false }
+      ],
+      "mmPhonetic": "ဒစ်စ် လက်ပ်-တော့ပ် အစ်ဇ် လိုက်-တာ အန် မော ရီ-လိုင်း-အ-ဘယ်လ်",
+      "meaningMm": "ဒီလက်ပ်တော့က ပိုပေါ့ပြီး ပိုလည်းစိတ်ချရပါတယ်။",
+      "usageTipMm": "နှိုင်းယှဉ်ပြောတဲ့အခါ LIGHT-er နဲ့ MORE re-LI-a-ble ကို အသံနည်းနည်းမြှင့်ပြီး ဖိပြောပေးပါ။"
+    },
+    {
+      "id": "a2-u5-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Comparing Wi-Fi Plans",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — Wi-Fi ပလန် နှိုင်းယှဉ်ခြင်း",
+      "promptEn": "Listen to the rhythm and repeat smoothly at the same pace.",
+      "promptMm": "အသံစည်းချက်ကို နားထောင်ပြီး ချောချောမွေ့မွေ့ လိုက်ပြောကြည့်ပါ။",
+      "targetText": "Fiber internet is faster and more reliable than mobile data.",
+      "mmPhonetic": "ဖိုင်-ဘာ အင်-တာ-နက် အစ်ဇ် ဖားစ်-တာ အန် မော ရီ-လိုင်း-အ-ဘယ်လ် ဒန် မို-ဘိုင်းလ် ဒေ-တာ",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u5-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Asking for the Best Option",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — အကောင်းဆုံးရွေးချယ်မှု မေးမြန်းခြင်း",
+      "promptEn": "Practice asking a shop advisor which phone has the best battery.",
+      "promptMm": "ဘယ်ဖုန်းက ဘက်ထရီအကောင်းဆုံးလဲလို့ ဆိုင်ဝန်ထမ်းကို မေးတဲ့ဝါကျကို လိုက်ပြောပါ။",
+      "targetText": "Which phone has the best battery life for this budget?",
+      "mmPhonetic": "ဝှစ်ချ် ဖုန်း ဟက်စ် သ ဘက်စ်တ် ဘက်-ထ-ရီ လိုက်ဖ် ဖော် ဒစ်စ် ဘတ်-ဂျက်",
+      "speechRate": 0.92
+    },
+    {
+      "id": "a2-u5-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: At the Phone Shop",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — ဖုန်းဆိုင်မှာ",
+      "partnerName": "Advisor Ko Zin",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Welcome! Are you looking for a phone with a better camera or bigger storage?",
+      "partnerLineMm": "ကြိုဆိုပါတယ်ခင်ဗျ! ကင်မရာပိုကောင်းတဲ့ဖုန်း ရှာနေတာလား၊ storage ပိုများတဲ့ဖုန်း ရှာနေတာလား။",
+      "userPromptEn": "I need bigger storage and a longer battery life than my old phone.",
+      "userPromptMm": "ကျွန်မဖုန်းအဟောင်းထက် storage ပိုများပြီး ဘက်ထရီပိုခံတဲ့ဖုန်း လိုချင်ပါတယ်။",
+      "expectedKeywords": ["storage", "longer", "battery"]
+    },
+    {
+      "id": "a2-u5-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Recommending an App",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — အက်ပ်တစ်ခု အကြံပေးခြင်း",
+      "partnerName": "Su Myat",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "My note-taking app is so slow lately. Which app do you think is the best?",
+      "partnerLineMm": "ငါ့မှတ်စုအက်ပ်က အခုတလော အရမ်းလေးနေတယ်။ နင်ဘယ်အက်ပ်က အကောင်းဆုံးလို့ ထင်လဲ။",
+      "userPromptEn": "I think CloudNotes is faster and easier to use than that one.",
+      "userPromptMm": "CloudNotes က အဲဒါထက် ပိုမြန်ပြီး သုံးရတာလည်း ပိုလွယ်တယ်လို့ ထင်တယ်။",
+      "expectedKeywords": ["faster", "easier", "than"]
+    },
+    {
+      "id": "a2-u5-l3-s7",
+      "type": "mcq",
+      "titleEn": "Speaking Check 1: Natural Question",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၁ — သဘာဝကျတဲ့ မေးခွန်း",
+      "promptEn": "You want to ask which internet plan is the cheapest. Choose the best question.",
+      "promptMm": "ဘယ်အင်တာနက်ပလန်က ဈေးအသက်သာဆုံးလဲလို့ မေးဖို့ အမှန်ဆုံးဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "Which plan is the cheapest?", "textMm": "ဘယ်ပလန်က ဈေးအသက်သာဆုံးလဲ။" },
+        { "id": "b", "textEn": "Which plan is the most cheap?", "textMm": "သဒ္ဒါမှား (cheap က အသံတို)" },
+        { "id": "c", "textEn": "Which plan is cheaper of all?", "textMm": "သဒ္ဒါမှား (အားလုံးထဲဆို superlative သုံး)" },
+        { "id": "d", "textEn": "Which plan is cheapest than?", "textMm": "သဒ္ဒါမှား" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Right! 'cheap' is a short 1-syllable adjective, so its superlative is 'the cheapest'.",
+      "feedbackMm": "မှန်ပါတယ်! 'cheap' က အသံတိုစကားလုံးမို့ 'the cheapest' လို့ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u5-l3-s8",
+      "type": "word_order",
+      "titleEn": "Speaking Check 2: Comparing Speed",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၂ — မြန်နှုန်း နှိုင်းယှဉ်ခြင်း",
+      "promptEn": "Arrange the words to say the new app is easier to use.",
+      "promptMm": "အက်ပ်အသစ်က သုံးရတာ ပိုလွယ်တယ်ဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "ဒီအက်ပ်အသစ်က အဟောင်းထက် ပိုလွယ်တယ်။",
+      "scrambledWords": ["old", "is", "easier", "new", "This", "app", "than", "the", "one."],
+      "correctOrder": ["This", "new", "app", "is", "easier", "than", "the", "old", "one."],
+      "feedbackEn": "Great! Notice 'easy' changes 'y' to 'i' + 'er' → 'easier'.",
+      "feedbackMm": "တော်လိုက်တာ! 'easy' ကို 'y' ဖြုတ် 'ier' ထည့်ပြီး 'easier' ဖြစ်သွားတာကို မှတ်ထားပါ။"
+    },
+    {
+      "id": "a2-u5-l3-s9",
+      "type": "match_pairs",
+      "titleEn": "Speaking Check 3: Adjective to Comparative",
+      "titleMm": "ပြောဆိုမှု စစ်ဆေးချက် ၃ — မူရင်းနှင့် နှိုင်းယှဉ်ပုံစံ တွဲပါ",
+      "promptEn": "Match each adjective to its correct comparative form.",
+      "promptMm": "နာမဝိသေသနတစ်ခုချင်းစီကို မှန်ကန်တဲ့ နှိုင်းယှဉ်ပုံစံနဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "good", "rightText": "better" },
+        { "id": "p2", "leftText": "bad", "rightText": "worse" },
+        { "id": "p3", "leftText": "heavy", "rightText": "heavier" },
+        { "id": "p4", "leftText": "reliable", "rightText": "more reliable" }
+      ],
+      "feedbackEn": "Perfect 4/4! You've nailed short, '-y', long, and irregular comparatives.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! အသံတို၊ -y ဆုံး၊ အသံရှည်နဲ့ ခြွင်းချက်ပုံစံအားလုံးကို ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u5-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "This LAP-top is LIGHT-er and MORE re-LI-a-ble.", "mm": "နှိုင်းယှဉ်စကားလုံးတွေကို ဖိထွက်ပါ။" },
+        { "en": "Which phone has the best battery life?", "mm": "ဘယ်ဖုန်းက ဘက်ထရီအကောင်းဆုံးလဲ။" },
+        { "en": "easy → easier / heavy → heavier", "mm": "-y နဲ့ဆုံးရင် -ier ပြောင်းပါ။" },
+        { "en": "good → better / bad → worse", "mm": "ခြွင်းချက်နှိုင်းယှဉ်ပုံစံများ" }
+      ],
+      "closingNoteEn": "Nice speaking! Next in Lesson 4, read a short tech buying guide comparing three laptops.",
+      "closingNoteMm": "ပြောဆိုမှု အရမ်းကောင်းပါတယ်! သင်ခန်းစာ ၄ မှာ လက်ပ်တော့ ၃ မျိုးကို နှိုင်းယှဉ်ထားတဲ့ ဆောင်းပါးတိုကို ဖတ်ကြည့်ကြမယ်။"
+    }
+  ]
+}

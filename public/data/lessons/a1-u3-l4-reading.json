@@ -1,0 +1,195 @@
+{
+  "lessonId": "a1-u3-l4",
+  "unitId": "a1-u3",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Daily Routines & Time: Reading Comprehension",
+  "titleMm": "နေ့စဉ်လုပ်ငန်းစဉ်နှင့် အချိန် — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u3-l5",
+  "slides": [
+    {
+      "id": "a1-u3-l4-s1",
+      "type": "intro",
+      "titleEn": "Ko Tun's Busy Day in Yangon",
+      "titleMm": "ရန်ကုန်က ကိုထွန်းရဲ့ အလုပ်များတဲ့တစ်နေ့တာ",
+      "scenarioEn": "Read a short profile of Ko Tun's weekday schedule from sunrise to bedtime.",
+      "scenarioMm": "မနက်အိပ်ရာထချိန်ကနေ ညအိပ်ရာဝင်ချိန်အထိ ကိုထွန်းရဲ့ ရုံးဖွင့်ရက် တစ်နေ့တာအကြောင်း ဖတ်ကြည့်ပါမယ်။",
+      "goalEn": "Use the tappable glossary to check new words and answer 4 comprehension questions.",
+      "goalMm": "အရောင်တင်ထားတဲ့ ဝေါဟာရတွေကို နှိပ်ကြည့်ပြီး ဖတ်ရှုနားလည်မှု မေးခွန်း ၄ ခုကို ဖြေဆိုနိုင်မည်။"
+    },
+    {
+      "id": "a1-u3-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "A Day in the Life of Ko Tun",
+      "titleMm": "ကိုထွန်း၏ တစ်နေ့တာ",
+      "format": "article",
+      "senderOrAuthor": "Lingo MM Daily Stories",
+      "paragraphs": [
+        {
+          "en": "Ko Tun is a graphic designer in Yangon. Every weekday, he wakes up at 6:00 in the morning. First, he brushes his teeth and drinks a warm cup of tea.",
+          "mm": "ကိုထွန်းက ရန်ကုန်မှာ ဂရပ်ဖစ်ဒီဇိုင်နာတစ်ယောက်ပါ။ ရုံးဖွင့်ရက်တိုင်း သူက မနက် ၆ နာရီမှာ အိပ်ရာထတယ်။ အရင်ဆုံး သွားတိုက်ပြီး လက်ဖက်ရည်ပူပူလေးတစ်ခွက် သောက်တယ်။"
+        },
+        {
+          "en": "At 7:15, he eats breakfast with his family. Then he takes the bus to his office at 8:00. His work starts at 9:00 and finishes at 5:30 in the evening.",
+          "mm": "၇ နာရီ ၁၅ မှာ မိသားစုနဲ့အတူ မနက်စာစားတယ်။ ပြီးရင် ၈ နာရီမှာ ရုံးသွားဖို့ ဘတ်စ်ကားစီးတယ်။ သူ့အလုပ်က မနက် ၉ နာရီစပြီး ညနေ ၅ နာရီခွဲမှာ ဆင်းတယ်။"
+        },
+        {
+          "en": "When he gets home, he takes a short rest and eats dinner at 7:00. From 8:30 to 9:00, he practices English on his phone. He always goes to bed at 10:30 so he feels fresh the next day.",
+          "mm": "အိမ်ပြန်ရောက်ရင် ခဏနားပြီး ည ၇ နာရီမှာ ညစာစားတယ်။ ည ၈ နာရီခွဲကနေ ၉ နာရီအထိ ဖုန်းနဲ့ အင်္ဂလိပ်စာ လေ့ကျင့်တယ်။ နောက်နေ့ လန်းလန်းဆန်းဆန်းဖြစ်အောင် ည ၁၀ နာရီခွဲမှာ အမြဲအိပ်ရာဝင်တယ်။"
+        }
+      ],
+      "glossary": [
+        {
+          "word": "weekday",
+          "partOfSpeech": "noun",
+          "mm": "ရုံးဖွင့်ရက် (တနင်္လာ–သောကြာ)",
+          "phonetic": "/ˈwiːk.deɪ/"
+        },
+        {
+          "word": "wakes up",
+          "partOfSpeech": "phrasal verb",
+          "mm": "အိပ်ရာထသည်",
+          "phonetic": "/weɪks ʌp/"
+        },
+        {
+          "word": "breakfast",
+          "partOfSpeech": "noun",
+          "mm": "မနက်စာ",
+          "phonetic": "/ˈbrek.fəst/"
+        },
+        {
+          "word": "finishes",
+          "partOfSpeech": "verb",
+          "mm": "ပြီးဆုံးသည် / ရုံးဆင်းသည်",
+          "phonetic": "/ˈfɪn.ɪ.ʃɪz/"
+        },
+        {
+          "word": "dinner",
+          "partOfSpeech": "noun",
+          "mm": "ညစာ",
+          "phonetic": "/ˈdɪn.ər/"
+        },
+        {
+          "word": "fresh",
+          "partOfSpeech": "adjective",
+          "mm": "လန်းဆန်းသော",
+          "phonetic": "/freʃ/"
+        }
+      ]
+    },
+    {
+      "id": "a1-u3-l4-s3",
+      "type": "true_false",
+      "promptEn": "Based on the story, is this statement True or False?",
+      "promptMm": "စာပိုဒ်အရ ဒီအချက် မှန်လား မှားလား ရွေးပါ။",
+      "statementEn": "Ko Tun drives his own car to the office at 8:00.",
+      "statementMm": "ကိုထွန်းက မနက် ၈ နာရီမှာ ကိုယ်ပိုင်ကားမောင်းပြီး ရုံးသွားတယ်။",
+      "excerptEn": "Then he takes the bus to his office at 8:00.",
+      "correctAnswer": false,
+      "feedbackEn": "False! He takes the bus to his office at 8:00.",
+      "feedbackMm": "မှားပါတယ်။ သူက ဘတ်စ်ကားစီးပြီး ရုံးသွားတာပါ။"
+    },
+    {
+      "id": "a1-u3-l4-s4",
+      "type": "mcq",
+      "promptEn": "What time does Ko Tun's work finish?",
+      "promptMm": "ကိုထွန်း ဘယ်နှနာရီမှာ ရုံးဆင်းလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "At 5:00",
+          "textMm": "၅ နာရီ"
+        },
+        {
+          "id": "b",
+          "textEn": "At 5:30",
+          "textMm": "၅ နာရီခွဲ"
+        },
+        {
+          "id": "c",
+          "textEn": "At 7:00",
+          "textMm": "၇ နာရီ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! His work starts at 9:00 and finishes at 5:30.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ မနက် ၉ နာရီအလုပ်စပြီး ညနေ ၅ နာရီခွဲမှာ ရုံးဆင်းပါတယ်။"
+    },
+    {
+      "id": "a1-u3-l4-s5",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence about Ko Tun's evening study routine.",
+      "promptMm": "ကိုထွန်းရဲ့ ညပိုင်းစာလေ့ကျင့်ချိန်အကြောင်း ဖြည့်ပါ။",
+      "sentenceParts": [
+        "From 8:30 to 9:00, he ",
+        " English on his phone."
+      ],
+      "correctAnswers": [
+        "practices"
+      ],
+      "wordBank": [
+        "practices",
+        "sleeps",
+        "cooks"
+      ],
+      "hintMm": "လေ့ကျင့်သည် ဆိုတဲ့ ကြိယာကို ရွေးပါ။",
+      "feedbackEn": "Great reading! Just 30 minutes a day builds strong English skills.",
+      "feedbackMm": "မှန်ပါတယ်။ တစ်နေ့ နာရီဝက်လောက် ပုံမှန်လေ့ကျင့်တာက အင်္ဂလိပ်စာတိုးတက်ဖို့ အကောင်းဆုံးပါ။"
+    },
+    {
+      "id": "a1-u3-l4-s6",
+      "type": "mcq",
+      "promptEn": "Why does Ko Tun always go to bed at 10:30?",
+      "promptMm": "ကိုထွန်း ဘာကြောင့် ည ၁၀ နာရီခွဲမှာ အမြဲအိပ်ရာဝင်တာလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Because his office closes at 10:30.",
+          "textMm": "ရုံးက ၁၀ နာရီခွဲမှာ ပိတ်လို့"
+        },
+        {
+          "id": "b",
+          "textEn": "So he feels fresh the next day.",
+          "textMm": "နောက်နေ့ လန်းလန်းဆန်းဆန်း ဖြစ်အောင်လို့"
+        },
+        {
+          "id": "c",
+          "textEn": "Because he eats dinner at 10:30.",
+          "textMm": "၁၀ နာရီခွဲမှာ ညစာစားလို့"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Getting enough sleep helps him feel fresh the next morning.",
+      "feedbackMm": "မှန်ပါတယ်။ နောက်နေ့မနက် လန်းလန်းဆန်းဆန်း ဖြစ်အောင် ၁၀ နာရီခွဲမှာ အိပ်ရာဝင်တာပါ။",
+      "srsSeed": {
+        "term": "weekday",
+        "meaningMm": "ရုံးဖွင့်ရက် (တနင်္လာ–သောကြာ)",
+        "exampleEn": "Every weekday, I wake up at 6:00."
+      }
+    },
+    {
+      "id": "a1-u3-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Complete!",
+      "titleMm": "ဖတ်ရှုနားလည်မှု ပြီးဆုံးပါပြီ!",
+      "cheatSheet": [
+        {
+          "en": "Every weekday, he wakes up at 6:00.",
+          "mm": "ရုံးဖွင့်ရက်တိုင်း သူ မနက် ၆ နာရီထတယ်။"
+        },
+        {
+          "en": "His work starts at 9:00 and finishes at 5:30.",
+          "mm": "သူ့အလုပ်က ၉ နာရီစပြီး ၅ နာရီခွဲဆင်းတယ်။"
+        },
+        {
+          "en": "He always goes to bed at 10:30.",
+          "mm": "သူက ည ၁၀ နာရီခွဲမှာ အမြဲအိပ်ရာဝင်တယ်။"
+        }
+      ],
+      "closingNoteEn": "Next: learn where time expressions go in English sentences and write your own daily routine!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ အချိန်ပြစကားစုတွေကို အင်္ဂလိပ်ဝါကျထဲ ဘယ်နေရာမှာထားရေးရမလဲ လေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

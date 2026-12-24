@@ -1,0 +1,268 @@
+{
+  "lessonId": "a2-u6-l6",
+  "unitId": "a2-u6",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Life Experiences & Achievements: Unit Boss Quiz",
+  "titleMm": "ဘဝအတွေ့အကြုံများနှင့် အောင်မြင်မှုများ — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u7-l1",
+  "slides": [
+    {
+      "id": "a2-u6-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — ဝေါဟာရ",
+      "promptEn": "What do you receive after successfully completing a training course?",
+      "promptMm": "သင်တန်းတစ်ခုကို အောင်မြင်စွာ ပြီးဆုံးတဲ့အခါ ဘာလက်မှတ် ရရှိသလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "A challenge",
+          "textMm": "စိန်ခေါ်မှု"
+        },
+        {
+          "id": "b",
+          "textEn": "A certificate",
+          "textMm": "အောင်လက်မှတ်"
+        },
+        {
+          "id": "c",
+          "textEn": "A mistake",
+          "textMm": "အမှား"
+        },
+        {
+          "id": "d",
+          "textEn": "A festival",
+          "textMm": "ပွဲတော်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! A certificate proves you completed a course or program.",
+      "feedbackMm": "မှန်ပါတယ်! 'certificate' ဆိုတာ သင်တန်းဆင်းအောင်လက်မှတ်ပါ။"
+    },
+    {
+      "id": "a2-u6-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Present Perfect with 'ever' & 'never'",
+      "titleMm": "စိန်ခေါ်မှု ၂ — ever နှင့် never",
+      "promptEn": "Complete the short dialogue with the right words.",
+      "promptMm": "စကားဝိုင်းတိုကို မှန်ကန်အောင် ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "A: Have you ",
+        " been to Ngapali Beach?  B: No, I have ",
+        " been there."
+      ],
+      "correctAnswers": [
+        "ever",
+        "never"
+      ],
+      "wordBank": [
+        "ever",
+        "never",
+        "yet",
+        "already"
+      ],
+      "hintMm": "မေးခွန်းမှာ (...ဖူးလား = ever) + အငြင်းမှာ (တစ်ခါမှမ...ဖူး = never)",
+      "feedbackEn": "Spot on! 'ever' in questions, 'never' in affirmative-verb negatives.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! မေးခွန်းမှာ 'ever'၊ အငြင်းမှာ 'never' ပါ။"
+    },
+    {
+      "id": "a2-u6-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 3: Listening — Interview Practice",
+      "titleMm": "စိန်ခေါ်မှု ၃ — နားထောင်မှု (အင်တာဗျူးလေ့ကျင့်ခန်း)",
+      "promptEn": "Listen to Thandar. When did she help foreign visitors at a craft fair?",
+      "promptMm": "သန္တာပြောတာကို နားထောင်ပါ။ လက်မှုပစ္စည်းပြပွဲမှာ နိုင်ငံခြားဧည့်သည်တွေကို ဘယ်တုန်းက ကူညီခဲ့တာလဲ။",
+      "audioText": "I helped foreign visitors at a craft fair last November, and I earned a volunteer certificate.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Last week",
+          "textMm": "ပြီးခဲ့တဲ့အပတ်"
+        },
+        {
+          "id": "b",
+          "textEn": "Last November",
+          "textMm": "ပြီးခဲ့တဲ့ နိုဝင်ဘာလ"
+        },
+        {
+          "id": "c",
+          "textEn": "Two years ago",
+          "textMm": "လွန်ခဲ့တဲ့ ၂ နှစ်က"
+        },
+        {
+          "id": "d",
+          "textEn": "Next December",
+          "textMm": "လာမယ့် ဒီဇင်ဘာလ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Sharp listening! 'Last November' — and notice she used Past Simple ('helped', 'earned') with that exact time.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! 'Last November' ဖြစ်ပြီး အချိန်အတိအကျပါလို့ Past Simple ('helped', 'earned') သုံးသွားပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Listening — Travel Goal",
+      "titleMm": "စိန်ခေါ်မှု ၄ — နားထောင်မှု (ခရီးသွားပန်းတိုင်)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "I've never traveled abroad yet, but I've already saved half of my budget for a trip to Thailand.",
+      "statementEn": "The speaker has already visited Thailand once before.",
+      "statementMm": "ပြောသူက ထိုင်းနိုင်ငံကို အရင်က တစ်ခါရောက်ဖူးပြီးသားပါ။",
+      "excerptEn": "I've never traveled abroad yet.",
+      "correctAnswer": false,
+      "feedbackEn": "False! The speaker has never traveled abroad yet.",
+      "feedbackMm": "မှားပါတယ်! နိုင်ငံခြားကို တစ်ခါမှ မသွားဖူးသေးဘူး (never traveled abroad yet) လို့ ပြောထားပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 5: Build a Present Perfect Question",
+      "titleMm": "စိန်ခေါ်မှု ၅ — Present Perfect မေးခွန်း စီပါ",
+      "promptEn": "Arrange the words to ask if your friend has finished their CV yet.",
+      "promptMm": "CV ရေးပြီးပြီလားလို့ မေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မင်း CV ရေးပြီးပြီလား။",
+      "scrambledWords": [
+        "your",
+        "yet?",
+        "finished",
+        "Have",
+        "CV",
+        "you"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "finished",
+        "your",
+        "CV",
+        "yet?"
+      ],
+      "feedbackEn": "Clean question structure: Have + you + V3 (finished) + object + yet?",
+      "feedbackMm": "မေးခွန်းပုံစံ အရမ်းမှန်ပါတယ်! Have you finished your CV yet?"
+    },
+    {
+      "id": "a2-u6-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 6: Irregular V3 Match",
+      "titleMm": "စိန်ခေါ်မှု ၆ — ကြိယာ V3 ပုံစံ တွဲပါ",
+      "promptEn": "Match each base verb with its V3 (Past Participle) form.",
+      "promptMm": "ကြိယာမူရင်းတစ်ခုချင်းစီကို V3 ပုံစံနဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "ride",
+          "rightText": "ridden"
+        },
+        {
+          "id": "m2",
+          "leftText": "be",
+          "rightText": "been"
+        },
+        {
+          "id": "m3",
+          "leftText": "see",
+          "rightText": "seen"
+        },
+        {
+          "id": "m4",
+          "leftText": "write",
+          "rightText": "written"
+        }
+      ],
+      "feedbackEn": "4/4! Your irregular V3 recall is rock solid.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! V3 ပုံစံတွေကို ကောင်းကောင်းမှတ်မိသွားပါပြီ။"
+    },
+    {
+      "id": "a2-u6-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 7: Present Perfect vs Past Simple",
+      "titleMm": "စိန်ခေါ်မှု ၇ — Present Perfect နှင့် Past Simple ခွဲခြားခြင်း",
+      "promptEn": "Choose the sentence that uses tenses 100% correctly.",
+      "promptMm": "ကာလ (Tense) အသုံးအနှုန်း ၁၀၀% မှန်ကန်တဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "She has earned her certificate in 2023.",
+          "textMm": "in 2023 ပါလို့ has earned မသုံးရ"
+        },
+        {
+          "id": "b",
+          "textEn": "She earned her certificate in 2023.",
+          "textMm": "သူမက ၂၀၂၃ တုန်းက အောင်လက်မှတ် ရခဲ့ပါတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "She have earned her certificate.",
+          "textMm": "She + have မှား"
+        },
+        {
+          "id": "d",
+          "textEn": "She hasn't never earned a certificate.",
+          "textMm": "အငြင်းနှစ်ထပ်မှား"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Exact past year ('in 2023') always requires Past Simple ('earned').",
+      "feedbackMm": "မှန်ပါတယ်! ခုနှစ်အတိအကျ ('in 2023') ပါရင် Past Simple ('earned') ကိုပဲ သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u6-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 8: Already vs Yet",
+      "titleMm": "စိန်ခေါ်မှု ၈ — already နှင့် yet",
+      "promptEn": "Fill in the blanks with 'already' or 'yet'.",
+      "promptMm": "'already' ဒါမှမဟုတ် 'yet' ကို မှန်ကန်စွာ ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "He has ",
+        " printed two copies of his CV, but he hasn't sent the email ",
+        "."
+      ],
+      "correctAnswers": [
+        "already",
+        "yet"
+      ],
+      "wordBank": [
+        "already",
+        "yet",
+        "ever",
+        "never"
+      ],
+      "hintMm": "လုပ်ပြီးပြီ (already) + မပို့ရသေးဘူး (haven't ... yet)",
+      "feedbackEn": "Spot on! 'already' in positive sentences, 'yet' at the end of negatives.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! အဟုတ်ဝါကျမှာ 'already'၊ အငြင်းဝါကျအဆုံးမှာ 'yet' ပါ။"
+    },
+    {
+      "id": "a2-u6-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Challenge 9: Your Proud Achievement",
+      "titleMm": "စိန်ခေါ်မှု ၉ — ဂုဏ်ယူရတဲ့ အောင်မြင်မှုတစ်ခု",
+      "promptEn": "Write 2 sentences: one about an experience you have already had (using 'have + V3'), and one specific detail about when it happened (using Past Simple).",
+      "promptMm": "ကိုယ်ကြုံတွေ့ဖူးတဲ့ အတွေ့အကြုံ ၁ ခု ('have + V3' သုံးပြီး) နဲ့ ဘယ်တုန်းကဖြစ်ခဲ့တာလဲဆိုတဲ့ အသေးစိတ် ၁ ကြောင်း (Past Simple သုံးပြီး) စုစုပေါင်း စာကြောင်း ၂ ကြောင်း ရေးပါ။",
+      "minWords": 12,
+      "placeholderEn": "I have visited... I went there...",
+      "requiredKeywords": [
+        "have"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used Present Perfect (have + V3) for the general experience",
+          "mm": "ယေဘုယျအတွေ့အကြုံအတွက် Present Perfect (have + V3) သုံးထားသလား"
+        },
+        {
+          "en": "Switched to Past Simple (V2) when giving the exact past time",
+          "mm": "အချိန်အတိအကျပြောတဲ့အခါ Past Simple (V2) ပြောင်းသုံးထားသလား"
+        }
+      ],
+      "modelAnswerEn": "I have volunteered at a community book fair before. I joined the event last December and felt really proud to help local readers.",
+      "modelAnswerMm": "ကျွန်တော် ရပ်ကွက်စာအုပ်ဈေးရောင်းပွဲမှာ စေတနာ့ဝန်ထမ်း လုပ်ဖူးပါတယ်။ ပြီးခဲ့တဲ့ ဒီဇင်ဘာလတုန်းက ပါဝင်ကူညီခဲ့ပြီး စာဖတ်သူတွေကို ကူညီပေးရလို့ အရမ်းဂုဏ်ယူမိပါတယ်။",
+      "feedbackEn": "Unit 6 Boss Quiz complete! You've mastered Present Perfect for life experiences and achievements.",
+      "feedbackMm": "အခန်း ၆ Boss Quiz ပြီးဆုံးပါပြီ! ဘဝအတွေ့အကြုံနဲ့ အောင်မြင်မှုတွေအတွက် Present Perfect ကို ကျွမ်းကျင်သွားပါပြီ။"
+    }
+  ]
+}

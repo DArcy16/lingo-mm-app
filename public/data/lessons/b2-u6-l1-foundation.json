@@ -1,0 +1,221 @@
+{
+  "lessonId": "b2-u6-l1",
+  "unitId": "b2-u6",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Financial Trends & Double Comparatives",
+  "titleMm": "ငွေကြေးဈေးကွက် ဝေါဟာရများနှင့် Double Comparatives",
+  "xpReward": 20,
+  "nextLessonId": "b2-u6-l2",
+  "slides": [
+    {
+      "id": "b2-u6-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to Personal Finance, Markets & Economic Trends",
+      "titleMm": "ကိုယ်ပိုင်ငွေကြေးစီမံခန့်ခွဲမှု၊ ဈေးကွက်နှင့် စီးပွားရေးလားရာများ သင်ခန်းစာမှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Whether you are managing household savings, reviewing a small business budget, or reading regional market news, B2 English lets you describe price shifts, risk, and financial forecasts with calm precision.",
+      "scenarioMm": "အိမ်ထောင်စုစုငွေ စီမံခန့်ခွဲခြင်း၊ အသေးစားလုပ်ငန်း ဘတ်ဂျက်သုံးသပ်ခြင်း သို့မဟုတ် ဒေသတွင်းစီးပွားရေးသတင်းများ ဖတ်ရှုခြင်းတို့တွင် ဈေးနှုန်းအတက်အကျနှင့် ငွေကြေးခန့်မှန်းချက်များကို တိကျစွာပြောဆိုနိုင်ရန် B2 ဝေါဟာရနှင့် သဒ္ဒါပုံစံများကို လေ့လာကြပါမယ်။",
+      "goalEn": "Master 6 core finance terms plus Double Comparatives (The more…, the more…) and hedged projections (is projected / expected to).",
+      "goalMm": "အဓိကဘဏ္ဍာရေးဝေါဟာရ (၆) လုံး၊ Double Comparatives (The more…, the more…) နှင့် ခန့်မှန်းဖော်ပြပုံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "inflation",
+        "diversify",
+        "fluctuate",
+        "liquidity",
+        "margin",
+        "volatile"
+      ]
+    },
+    {
+      "id": "b2-u6-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Finance & Market Terms",
+      "titleMm": "ဘဏ္ဍာရေးနှင့် ဈေးကွက်အတွက် မရှိမဖြစ် ဝေါဟာရ (၆) လုံး",
+      "cards": [
+        {
+          "id": "b2-u6-v1",
+          "word": "inflation",
+          "partOfSpeech": "noun",
+          "phonetic": "/ɪnˈfleɪ.ʃən/",
+          "mm": "ငွေကြေးဖောင်းပွမှု (ကုန်ဈေးနှုန်းများ ယေဘုယျမြင့်တက်လာခြင်း)",
+          "exampleEn": "Persistent inflation quietly erodes the purchasing power of idle cash.",
+          "exampleMm": "ဆက်တိုက်ဖြစ်ပေါ်နေသော ငွေကြေးဖောင်းပွမှုက ဒီအတိုင်းသိမ်းထားသော ငွေသား၏ ဝယ်ယူနိုင်စွမ်းကို တဖြည်းဖြည်း လျော့ပါးစေသည်။"
+        },
+        {
+          "id": "b2-u6-v2",
+          "word": "diversify",
+          "partOfSpeech": "verb",
+          "phonetic": "/daɪˈvɜː.sɪ.faɪ/",
+          "mm": "အန္တရာယ်လျှော့ချရန် နေရာတစ်ခုတည်းမထားဘဲ ခွဲဝေရင်းနှီး/ဖြန့်ကြက်သည်",
+          "exampleEn": "Smart savers diversify their holdings instead of betting everything on one asset.",
+          "exampleMm": "စနစ်တကျစုဆောင်းသူများသည် ပိုင်ဆိုင်မှုတစ်ခုတည်းပေါ် ပုံအောမည့်အစား ခွဲဝေရင်းနှီးမြှုပ်နှံကြသည်။"
+        },
+        {
+          "id": "b2-u6-v3",
+          "word": "fluctuate",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈflʌk.tʃu.eɪt/",
+          "mm": "အတက်အကျ မငြိမ်မသက် ပြောင်းလဲသည်",
+          "exampleEn": "Imported raw material prices tend to fluctuate sharply before peak holidays.",
+          "exampleMm": "တင်သွင်းကုန်ကြမ်းဈေးနှုန်းများသည် ပွဲတော်ကာလမတိုင်မီ သိသိသာသာ အတက်အကျဖြစ်လေ့ရှိသည်။"
+        },
+        {
+          "id": "b2-u6-v4",
+          "word": "liquidity",
+          "partOfSpeech": "noun",
+          "phonetic": "/lɪˈkwɪd.ə.ti/",
+          "mm": "လိုအပ်ချိန်တွင် ငွေသားအဖြစ် အလွယ်တကူ ထုတ်သုံးနိုင်မှု",
+          "exampleEn": "Keeping three months of expenses in a savings account protects your liquidity.",
+          "exampleMm": "သုံးလစာ အသုံးစရိတ်ကို ငွေစုစာရင်းတွင် ထားရှိခြင်းက သင့်ငွေသားအဆင်သင့်ရှိမှု (liquidity) ကို ကာကွယ်ပေးသည်။"
+        },
+        {
+          "id": "b2-u6-v5",
+          "word": "margin",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈmɑː.dʒɪn/",
+          "mm": "ကုန်ကျစရိတ်နုတ်ပြီး ကျန်ရှိသော အမြတ်အစွန်းရာခိုင်နှုန်း",
+          "exampleEn": "Rising freight charges squeezed our operating margin from 18% to 12%.",
+          "exampleMm": "သယ်ယူပို့ဆောင်ခ မြင့်တက်လာမှုက ကျွန်တော်တို့၏ လုပ်ငန်းအမြတ်အစွန်းကို ၁၈% မှ ၁၂% သို့ ကျုံ့သွားစေခဲ့သည်။"
+        },
+        {
+          "id": "b2-u6-v6",
+          "word": "volatile",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈvɒl.ə.taɪl/",
+          "mm": "ရုတ်တရက် အတက်အကျကြမ်းပြီး မတည်ငြိမ်သော",
+          "exampleEn": "Never put money you need next month into a highly volatile market.",
+          "exampleMm": "နောက်လတွင် လိုအပ်မည့်ငွေကို အတက်အကျအလွန်ကြမ်းသော ဈေးကွက်ထဲ ဘယ်တော့မှ မထည့်ပါနှင့်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Double Comparatives & Hedged Forecasts",
+      "titleMm": "Double Comparatives နှင့် သတိထားခန့်မှန်းဖော်ပြပုံများ",
+      "ruleTitleEn": "Expressing Proportional Trends & Cautious Projections",
+      "ruleTitleMm": "အချိုးကျပြောင်းလဲမှုများနှင့် ခန့်မှန်းချက်များကို ကျွမ်းကျင်စွာဖော်ပြခြင်း",
+      "explanationEn": "Use Double Comparatives ('The + comparative…, the + comparative…') to show how one economic change drives another proportionally. For forecasts, avoid overconfident 'will'—use hedged projections ('is projected to', 'is expected to', 'is likely to') paired with degree adverbs ('marginally', 'steadily', 'sharply').",
+      "explanationMm": "စီးပွားရေးအချက်တစ်ခုပြောင်းလဲသည်နှင့် အခြားတစ်ခုပါ အချိုးကျပြောင်းလဲကြောင်းပြရန် 'The + comparative…, the + comparative…' ကိုသုံးပါ။ အနာဂတ်ခန့်မှန်းချက်များအတွက် 'will' ဟု တစ်ထစ်ချမပြောဘဲ 'is projected to / is expected to' နှင့် 'marginally / steadily / sharply' တို့ကို တွဲသုံးပါ။",
+      "formula": "The + comparative + S + V, the + comparative + S + V  |  Subject + is projected / expected + to V1 + sharply / steadily / marginally",
+      "examples": [
+        {
+          "en": "The higher inflation climbs, the faster idle cash loses value.",
+          "mm": "ငွေကြေးဖောင်းပွမှု ပိုမြင့်တက်လာလေ၊ ဒီအတိုင်းသိမ်းထားသော ငွေသားတန်ဖိုး ပိုမြန်မြန်ကျဆင်းလေဖြစ်သည်။"
+        },
+        {
+          "en": "The more diversified a portfolio is, the lower its risk during downturns.",
+          "mm": "ရင်းနှီးမြှုပ်နှံမှုကို ပိုမိုခွဲဝေထားလေ၊ စီးပွားရေးကျဆင်းချိန်တွင် ဆုံးရှုံးနိုင်ခြေ ပိုနည်းလေဖြစ်သည်။"
+        },
+        {
+          "en": "Operating costs are projected to rise marginally in Q3 before stabilizing.",
+          "mm": "တတိယသုံးလပတ်တွင် လုပ်ငန်းလည်ပတ်စရိတ် အနည်းငယ်မြင့်တက်ပြီးနောက် တည်ငြိမ်သွားမည်ဟု ခန့်မှန်းရသည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u6-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Exact Finance Term",
+      "titleMm": "တိကျသော ဘဏ္ဍာရေးဝေါဟာရကို ရွေးပါ",
+      "promptEn": "Which noun describes how quickly and easily an asset can be converted into usable cash without losing value?",
+      "promptMm": "ပိုင်ဆိုင်မှုတစ်ခုကို တန်ဖိုးမဆုံးရှုံးဘဲ ငွေသားအဖြစ် မည်မျှလွယ်ကူမြန်ဆန်စွာ ပြောင်းလဲသုံးစွဲနိုင်ကြောင်း ဖော်ပြသည့် နာမ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "inflation",
+          "textMm": "ငွေကြေးဖောင်းပွမှု"
+        },
+        {
+          "id": "b",
+          "textEn": "liquidity",
+          "textMm": "ငွေသားအဆင်သင့်ဖြစ်နိုင်မှု (liquidity)"
+        },
+        {
+          "id": "c",
+          "textEn": "margin",
+          "textMm": "အမြတ်အစွန်းရာခိုင်နှုန်း"
+        },
+        {
+          "id": "d",
+          "textEn": "volatility",
+          "textMm": "အတက်အကျကြမ်းမှု"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Liquidity' measures how readily you can access cash when unexpected bills arise.",
+      "feedbackMm": "မှန်ပါတယ်။ မမျှော်လင့်ထားတဲ့ အသုံးစရိတ်ပေါ်လာချိန်မှာ ငွေသားအလွယ်တကူ ထုတ်သုံးနိုင်မှုကို 'liquidity' လို့ ခေါ်ပါတယ်။",
+      "srsSeed": {
+        "word": "liquidity",
+        "mm": "လိုအပ်ချိန်တွင် ငွေသားအဖြစ် အလွယ်တကူ ထုတ်သုံးနိုင်မှု",
+        "exampleEn": "Keeping three months of expenses in a savings account protects your liquidity."
+      }
+    },
+    {
+      "id": "b2-u6-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Write a Hedged Market Projection",
+      "titleMm": "သတိထားခန့်မှန်းချက် ဝါကျဖြည့်စွက်ပါ",
+      "promptEn": "Type the two missing words to form a cautious B2 economic forecast.",
+      "promptMm": "သတိထားခန့်မှန်းသော B2 စီးပွားရေးခန့်မှန်းချက်ဖြစ်အောင် စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Regional shipping rates are ",
+        " ",
+        " ease steadily over the next two quarters."
+      ],
+      "correctAnswers": [
+        "projected",
+        "to"
+      ],
+      "hintMm": "are + projected + to + V1 ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'Are projected to ease steadily' sounds measured, analytical, and professional.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'are projected to' ကိုသုံးတာက တစ်ထစ်ချမပြောဘဲ ပညာရှင်ဆန်စွာ ခန့်မှန်းဖော်ပြတဲ့ B2 ပုံစံပါ။"
+    },
+    {
+      "id": "b2-u6-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Double Comparative",
+      "titleMm": "Double Comparative ဝါကျတည်ဆောက်ပါ",
+      "promptEn": "Arrange the chunks to link market volatility to the need for diversification.",
+      "promptMm": "ဈေးကွက်မတည်ငြိမ်မှုနှင့် ခွဲဝေရင်းနှီးမြှုပ်နှံမှုလိုအပ်ချက်ကို အချိုးကျချိတ်ဆက်သည့် ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ဈေးကွက် ပိုမိုမတည်မငြိမ်ဖြစ်လာလေ၊ ခွဲဝေရင်းနှီးမြှုပ်နှံရန် ပိုမိုအရေးကြီးလေဖြစ်သည်။",
+      "scrambledWords": [
+        "the more important",
+        "the market becomes,",
+        "The more volatile",
+        "it is to diversify."
+      ],
+      "correctOrder": [
+        "The more volatile",
+        "the market becomes,",
+        "the more important",
+        "it is to diversify."
+      ],
+      "feedbackEn": "Clean rhythm! 'The more…, the more…' expresses proportional relationships effortlessly.",
+      "feedbackMm": "ဝါကျဖွဲ့စည်းပုံ ချောမွေ့မှန်ကန်ပါတယ်။ 'The more…, the more…' က အချိုးကျဆက်စပ်မှုကို ရှင်းလင်းစေပါတယ်။"
+    },
+    {
+      "id": "b2-u6-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "inflation / liquidity / margin",
+          "mm": "ငွေကြေးဖောင်းပွမှု / ငွေသားအဆင်သင့်ရှိမှု / အမြတ်အစွန်း"
+        },
+        {
+          "en": "fluctuate / volatile / diversify",
+          "mm": "အတက်အကျဖြစ်သည် / မတည်ငြိမ်သော / ခွဲဝေရင်းနှီးသည်"
+        },
+        {
+          "en": "The higher…, the faster… / is projected to",
+          "mm": "ပိုမြင့်လေ… ပိုမြန်လေ… / …မည်ဟု ခန့်မှန်းရသည်"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a cafe chain's quarterly finance review as they protect margins and cash flow.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ကော်ဖီဆိုင်လုပ်ငန်းတစ်ခုရဲ့ သုံးလပတ်ဘဏ္ဍာရေးသုံးသပ်ချက် အစည်းအဝေးကို နားထောင်ကြပါမယ်။"
+    }
+  ]
+}

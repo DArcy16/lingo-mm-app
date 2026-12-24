@@ -1,0 +1,161 @@
+{
+  "lessonId": "a1-u1-l2",
+  "unitId": "a1-u1",
+  "level": "A1",
+  "skill": "listening",
+  "titleEn": "Greetings & Introductions: Listening Practice",
+  "titleMm": "နှုတ်ဆက်ခြင်းနှင့် မိတ်ဆက်ခြင်း — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "a1-u1-l3",
+  "slides": [
+    {
+      "id": "a1-u1-l2-s1",
+      "type": "intro",
+      "titleEn": "First Day at English Class",
+      "titleMm": "အင်္ဂလိပ်စာသင်တန်း ပထမဆုံးနေ့",
+      "scenarioEn": "Listen to Maya and Ko Htet introducing themselves before class starts.",
+      "scenarioMm": "အတန်းမစခင် မာယာနဲ့ ကိုထက်တို့ မိတ်ဆက်ပြောဆိုနေတာကို နားထောင်ကြည့်ပါ။",
+      "goalEn": "Catch names, hometowns, and polite responses at slow natural speed.",
+      "goalMm": "နာမည်၊ နေရပ်မြို့နှင့် ယဉ်ကျေးသော အဖြေများကို နားထောင်ဖမ်းယူနိုင်မည်။"
+    },
+    {
+      "id": "a1-u1-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen (Audio Only)",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း",
+      "speechRate": 0.85,
+      "contextHintEn": "Listen once without looking at the script. Focus on where Ko Htet is from.",
+      "contextHintMm": "စာသားမကြည့်ဘဲ တစ်ခေါက်နားထောင်ပါ။ ကိုထက် ဘယ်မြို့ကလာလဲဆိုတာ အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Maya",
+          "en": "Good morning! Is this the A1 English class?",
+          "mm": "မင်္ဂလာနံနက်ခင်းပါ။ ဒါ A1 အင်္ဂလိပ်စာအတန်းလား။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "en": "Yes, it is! My name is Htet. Nice to meet you.",
+          "mm": "ဟုတ်ပါတယ်။ ကျွန်တော့်နာမည်က ထက်ပါ။ တွေ့ရတာ ဝမ်းသာပါတယ်။"
+        },
+        {
+          "speaker": "Maya",
+          "en": "Nice to meet you, too! I am Maya. Where are you from?",
+          "mm": "ကျွန်မလည်း တွေ့ရတာ ဝမ်းသာပါတယ်။ ကျွန်မက မာယာပါ။ ဘယ်မြို့ကလာတာလဲ။"
+        },
+        {
+          "speaker": "Ko Htet",
+          "en": "I am from Taunggyi, and now I live in Yangon.",
+          "mm": "ကျွန်တော်က တောင်ကြီးကလာတာပါ၊ အခုတော့ ရန်ကုန်မှာ နေပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l2-s3",
+      "type": "mm_pronunciation_tip",
+      "focusSound": "Final -t & Linked 'meet you'",
+      "titleEn": "Catching Final Consonants & Connected Speech",
+      "tipEn": "In natural English, 'Nice to meet you' often blends into 'mee-chu', and 'I am' shortens to 'I'm'.",
+      "tipMm": "သဘာဝကျတဲ့ အင်္ဂလိပ်စကားပြောမှာ 'meet you' ကို 'မိချူး' လို့ ဆက်ပြောတတ်ပြီး 'I am' ကို 'အိုင်းမ်' (I'm) လို့ အတိုကောက် ပြောတတ်ပါတယ်။",
+      "examples": [
+        {
+          "text": "Nice to meet you",
+          "mmPhonetic": "နိုက်စ် တူ မိ-ချူး",
+          "noteMm": "t နဲ့ y ဆက်ပြီး 'ချ' အသံလေး ထွက်ပါတယ်။"
+        },
+        {
+          "text": "I'm from Taunggyi",
+          "mmPhonetic": "အိုင်းမ် ဖရွမ် တောင်ကြီး",
+          "noteMm": "I am ကို I'm လို့ နှုတ်ခမ်းပိတ်ပြီး ဆက်ပြောပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u1-l2-s4",
+      "type": "mcq",
+      "promptEn": "Where is Ko Htet originally from?",
+      "promptMm": "ကိုထက်က မူလဘယ်မြို့က လာတာလဲ။",
+      "audioText": "I am from Taunggyi, and now I live in Yangon.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Taunggyi",
+          "textMm": "တောင်ကြီး"
+        },
+        {
+          "id": "b",
+          "textEn": "Mandalay",
+          "textMm": "မန္တလေး"
+        },
+        {
+          "id": "c",
+          "textEn": "Bagan",
+          "textMm": "ပုဂံ"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Ko Htet says: 'I am from Taunggyi, and now I live in Yangon.'",
+      "feedbackMm": "ကိုထက်က တောင်ကြီးကလာပြီး အခုရန်ကုန်မှာနေတယ်လို့ ပြောခဲ့ပါတယ်။",
+      "srsSeed": {
+        "term": "Where are you from?",
+        "meaningMm": "ဘယ်ကလာတာလဲ",
+        "exampleEn": "Where are you from?"
+      }
+    },
+    {
+      "id": "a1-u1-l2-s5",
+      "type": "true_false",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အောက်ပါဝါကျသည် မှန် (True) သို့မဟုတ် မှား (False) ရွေးပါ။",
+      "statementEn": "Maya and Ko Htet are meeting in the evening.",
+      "statementMm": "မာယာနဲ့ ကိုထက်တို့ ညနေခင်းမှာ တွေ့ဆုံကြတာပါ။",
+      "excerptEn": "Good morning! Is this the A1 English class?",
+      "correctAnswer": false,
+      "feedbackEn": "Maya says 'Good morning!', so they are meeting in the morning.",
+      "feedbackMm": "မာယာက 'Good morning!' လို့ နှုတ်ဆက်တဲ့အတွက် မနက်ခင်းမှာ တွေ့တာဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "a1-u1-l2-s6",
+      "type": "fill_blank",
+      "mode": "wordbank",
+      "promptEn": "Fill in the missing question word you heard.",
+      "promptMm": "နားထောင်ခဲ့သည့် မေးခွန်းစကားလုံးကို ဖြည့်ပါ။",
+      "audioText": "Where are you from?",
+      "sentenceParts": [
+        "",
+        " are you from?"
+      ],
+      "correctAnswers": [
+        "Where"
+      ],
+      "wordBank": [
+        "Where",
+        "What",
+        "Who"
+      ],
+      "hintMm": "နေရာကို မေးတဲ့အခါ Where ကို သုံးပါတယ်။",
+      "feedbackEn": "'Where are you from?' asks about someone's hometown or country.",
+      "feedbackMm": "ဇာတိမြို့ သို့မဟုတ် နိုင်ငံကို မေးရန် 'Where are you from?' ဟု မေးပါသည်။"
+    },
+    {
+      "id": "a1-u1-l2-s7",
+      "type": "recap",
+      "titleEn": "Listening Cheat Sheet",
+      "titleMm": "နားထောင်မှု မှတ်စုအကျဉ်း",
+      "cheatSheet": [
+        {
+          "en": "'Good morning / afternoon / evening' tells you the time of day.",
+          "mm": "နှုတ်ဆက်စကားကို နားထောင်ရုံဖြင့် အချိန်ကို ခန့်မှန်းနိုင်ပါတယ်။"
+        },
+        {
+          "en": "Listen for linked sounds like 'meet you' → 'mee-chu'.",
+          "mm": "'meet you' ကို 'မိချူး' လို့ ဆက်ပြောသံကို သတိထားနားထောင်ပါ။"
+        },
+        {
+          "en": "'Where are you from?' = hometown; 'I live in...' = current city.",
+          "mm": "'from' က ဇာတိမြို့ဖြစ်ပြီး 'live in' က လက်ရှိနေထိုင်တဲ့မြို့ပါ။"
+        }
+      ]
+    }
+  ]
+}

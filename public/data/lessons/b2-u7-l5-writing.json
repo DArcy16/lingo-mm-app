@@ -1,0 +1,160 @@
+{
+  "lessonId": "b2-u7-l5",
+  "unitId": "b2-u7",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Proposing a Team Well-Being Charter",
+  "titleMm": "အဖွဲ့လိုက် ကျန်းမာရေးနှင့် အလုပ်ချိန်စည်းကမ်းမူကြမ်း ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u7-l6",
+  "slides": [
+    {
+      "id": "b2-u7-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing a Constructive Well-Being Proposal",
+      "titleMm": "အပြုသဘောဆောင်သော လုပ်ငန်းခွင်သုခ အဆိုပြုချက် ရေးသားခြင်း",
+      "scenarioEn": "Your team has been working heavy overtime and answering late-night messages. Instead of venting emotionally, your goal is to write a concise B2 proposal to your manager framing boundaries and delegation as tools for higher quality output.",
+      "scenarioMm": "သင့်အဖွဲ့သည် အချိန်ပိုများဆင်းနေရပြီး ညဉ့်နက်မက်ဆေ့ချ်များ ပြန်ဖြေနေရပါသည်။ စိတ်ခံစားချက်ဖြင့် တိုင်တန်းမည့်အစား စည်းဘောင်သတ်မှတ်ခြင်းနှင့် တာဝန်ခွဲဝေခြင်းက အလုပ်အရည်အသွေးကို ပိုမိုကောင်းမွန်စေကြောင်း မန်နေဂျာထံ B2 အဆိုပြုချက်တိုတစ်စောင် ရေးသားကြပါမယ်။",
+      "goalEn": "Follow the 3-step charter blueprint (Identify Strain → Subjunctive Rule → Measurable Benefit) in a 40+ word memo.",
+      "goalMm": "အဆင့် (၃) ဆင့်ပါ စည်းကမ်းမူကြမ်းပုံစံဖြင့် စကားလုံး ၄၀ အထက် အဆိုပြုမှတ်စုတို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u7-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Step B2 Well-Being Charter Pattern",
+      "titleMm": "အဆင့် (၃) ဆင့်ပါ B2 လုပ်ငန်းခွင်သုခ စည်းကမ်းမူကြမ်း ရေးသားပုံ",
+      "patternTitleEn": "B1 Emotional Complaint vs. B2 Performance-Focused Proposal",
+      "patternTitleMm": "B1 စိတ်ခံစားချက်ဖြင့် တိုင်တန်းပုံနှင့် B2 စွမ်းဆောင်ရည်အခြေပြု အဆိုပြုပုံ နှိုင်းယှဉ်ချက်",
+      "burmeseOrderBlocks": [
+        "B1 (တိုင်တန်း): Everyone is too tired because people text at night.",
+        "B2 အဆင့် ၁ (ပြဿနာဖော်ထုတ်): Chronic evening pings are draining team stamina…",
+        "B2 အဆင့် ၂ (Subjunctive အကြံပြု): I recommend that the team adopt an 8 p.m. boundary and delegate…",
+        "B2 အဆင့် ၃ (ရေရှည်အကျိုး): This proactive charter will prevent burnout and sharpen focus…"
+      ],
+      "englishOrderBlocks": [
+        "1. Name the strain objectively: Chronic after-hours messaging has begun draining team stamina and causing daytime fatigue.",
+        "2. Propose formal subjunctive rules: I recommend that every team lead delegate routine updates and that non-urgent messages be scheduled for 9 a.m.",
+        "3. Tie to output: Adopting this proactive boundary will prevent burnout and protect our focus during core work hours."
+      ],
+      "noteMm": "မန်နေဂျာထံရေးသားရာတွင် 'I recommend that + S + V1' နှင့် 'prevent burnout and protect focus' ကဲ့သို့ အလုပ်အရည်အသွေးနှင့် ချိတ်ဆက်ဖော်ပြခြင်းက အဆိုပြုချက်ကို အတည်ပြုခံရနိုင်ခြေ များစေပါသည်။"
+    },
+    {
+      "id": "b2-u7-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Formal Subjunctive Rule",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၁) — တရားဝင် Subjunctive စည်းကမ်း",
+      "promptEn": "Order the chunks to propose a clear delegation rule using the subjunctive.",
+      "promptMm": "Subjunctive ပုံစံဖြင့် တာဝန်ခွဲဝေရေးစည်းကမ်း အဆိုပြုဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ပရောဂျက်ခေါင်းဆောင်တိုင်း ပုံမှန်စစ်ဆေးမှုများကို အဖွဲ့အတွင်း တာဝန်ခွဲဝေအပ်နှံရန် ကျွန်တော်အကြံပြုအပ်ပါသည်။",
+      "scrambledWords": [
+        "delegate routine checks",
+        "across the team.",
+        "I recommend that",
+        "every project lead"
+      ],
+      "correctOrder": [
+        "I recommend that",
+        "every project lead",
+        "delegate routine checks",
+        "across the team."
+      ],
+      "feedbackEn": "Exact! Notice 'every project lead delegate' (base verb, no '-s')—clean formal B2 grammar.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'every project lead delegate' မှာ -s မထည့်ဘဲ မူရင်းကြိယာသုံးထားတာ အလွန်သပ်ရပ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Naming the Health & Performance Payoff",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၂) — ကျန်းမာရေးနှင့် စွမ်းဆောင်ရည်အကျိုး ဖော်ပြခြင်း",
+      "promptEn": "Select the two best B2 words from the word bank.",
+      "promptMm": "သင့်လျော်သော B2 ဝေါဟာရ (၂) လုံးကို ရွေးချယ်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "A clear 8 p.m. communication ",
+        " helps staff truly ",
+        " and return sharper the next morning."
+      ],
+      "correctAnswers": [
+        "boundary",
+        "decompress"
+      ],
+      "wordBank": [
+        "boundary",
+        "decompress",
+        "fatigue",
+        "overload"
+      ],
+      "hintMm": "စည်းဘောင် (boundary) + စိတ်ဖိစီးမှုဖြေလျှော့သည် (decompress)။",
+      "feedbackEn": "Spot on! Both words fit naturally into an executive wellness charter.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ စကားလုံးနှစ်လုံးစလုံးက လုပ်ငန်းခွင်ကျန်းမာရေးမူကြမ်းနဲ့ အံဝင်ခွင်ကျပါပဲ။"
+    },
+    {
+      "id": "b2-u7-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Subjunctive Passive",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်ခြင်း (၃) — Subjunctive Passive ဝါကျ",
+      "promptEn": "Type the two missing words ('be' + V3 of 'schedule') to complete the subjunctive passive rule.",
+      "promptMm": "Subjunctive passive ဝါကျပြည့်စုံစေရန် ('be' + schedule ၏ V3) စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "It is vital that non-urgent evening updates ",
+        " ",
+        " for 9 a.m. the following morning."
+      ],
+      "correctAnswers": [
+        "be",
+        "scheduled"
+      ],
+      "hintMm": "be + V3 (be scheduled) ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Polished and formal! 'It is vital that… be scheduled' is top-tier B2/C1 policy writing.",
+      "feedbackMm": "အလွန်သပ်ရပ်ပါတယ်။ 'be scheduled' ဟု Subjunctive passive သုံးပုံက တရားဝင်မူဝါဒရေးသားမှုမှာ အလွန်ထိရောက်ပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your Team Well-Being Proposal (40+ Words)",
+      "titleMm": "အဖွဲ့လိုက် ကျန်းမာရေးစည်းကမ်းမူကြမ်း ရေးသားပါ (စကားလုံး ၄၀ အထက်)",
+      "promptEn": "Your team has faced chronic overtime and late-night chat pings for two months. Write a 40+ word constructive proposal to your manager recommending an 8 p.m. messaging boundary (using scheduled send for non-urgent notes) and encouraging leads to delegate routine tasks so the team avoids burnout and maintains long-term stamina.",
+      "promptMm": "သင့်အဖွဲ့သည် နှစ်လဆက်တိုက် အချိန်ပိုဆင်းနေရပြီး ညဉ့်နက်အလုပ်ချက်များ ဝင်နေပါသည်။ ည ၈ နာရီ မက်ဆေ့ချ်စည်းဘောင်သတ်မှတ်ရန် (အရေးမကြီးသောစာများကို scheduled send သုံးရန်) နှင့် အဖွဲ့ခေါင်းဆောင်များ ပုံမှန်အလုပ်များကို တာဝန်ခွဲဝေအပ်နှံရန် စကားလုံး ၄၀ အထက် အပြုသဘောဆောင်သော အဆိုပြုချက်တစ်စောင် မန်နေဂျာထံ ရေးသားပါ။",
+      "minWords": 40,
+      "placeholderEn": "Over the past two months, chronic overtime and late-night chat pings have begun draining our team's stamina...",
+      "requiredKeywords": [
+        "boundary",
+        "delegate",
+        "burnout"
+      ],
+      "selfCheckItems": [
+        "Described the workload strain objectively without sounding emotional",
+        "Used at least one formal subjunctive recommendation (e.g., recommend that… / It is vital that…)",
+        "Proposed both an 8 p.m. communication boundary and delegating routine tasks",
+        "Connected well-being directly to preventing burnout and protecting focus/stamina"
+      ],
+      "modelAnswerEn": "Over the past two months, chronic overtime and late-night chat pings have begun draining our team's stamina and causing noticeable daytime fatigue. To prevent burnout before next quarter, I recommend that we adopt a clear 8 p.m. communication boundary and that non-urgent messages be scheduled for 9 a.m. It is also essential that team leads delegate routine checks so everyone can truly decompress and bring sharper focus to core projects.",
+      "modelAnswerMm": "ပြီးခဲ့သည့်နှစ်လအတွင်း ဆက်တိုက်အချိန်ပိုဆင်းရခြင်းနှင့် ညဉ့်နက်အလုပ်ချက်များကြောင့် ကျွန်တော်တို့အဖွဲ့၏ ခံနိုင်ရည်စွမ်းအင် လျော့နည်းလာပြီး နေ့ဘက်ပင်ပန်းနွမ်းနယ်မှုများ သိသာစွာဖြစ်ပေါ်နေပါသည်။ နောက်သုံးလပတ်မတိုင်မီ စိတ်ပန်းကိုယ်ပန်းဖြစ်ခြင်း (burnout) ကို ကာကွယ်ရန် ည ၈ နာရီ ဆက်သွယ်ရေးစည်းဘောင်တစ်ခု သတ်မှတ်ပြီး အရေးမကြီးသောမက်ဆေ့ချ်များကို မနက် ၉ နာရီမှပို့ရန် အချိန်ချိန်ထားသင့်ကြောင်း အကြံပြုအပ်ပါသည်။ လူတိုင်း စိတ်ဖိစီးမှုဖြေလျှော့အနားယူပြီး အဓိကပရောဂျက်များတွင် အာရုံစူးစိုက်မှုပိုကောင်းလာစေရန် အဖွဲ့ခေါင်းဆောင်များက ပုံမှန်စစ်ဆေးမှုများကို တာဝန်ခွဲဝေအပ်နှံပေးရန်လည်း မဖြစ်မနေလိုအပ်ပါသည်။",
+      "feedbackEn": "Thoughtful and persuasive! Compare your draft against the model answer to check your subjunctive verbs and constructive tone.",
+      "feedbackMm": "အပြုသဘောဆောင်ပြီး ဆွဲဆောင်မှုရှိပါတယ်! မိမိရေးထားသောစာကို စံပြအဖြေနှင့် နှိုင်းယှဉ်ပြီး Subjunctive ကြိယာများနှင့် လေသံမှန်မမှန် စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u7-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Identify Strain → Subjunctive Rule → Output Payoff",
+          "mm": "ပြဿနာဖော်ထုတ် → Subjunctive စည်းကမ်း → အလုပ်အရည်အသွေးအကျိုး"
+        },
+        {
+          "en": "I recommend that we adopt… / be scheduled",
+          "mm": "…သတ်မှတ်ကျင့်သုံးရန် / …အချိန်ချိန်ထားရန် အကြံပြုအပ်ပါသည်"
+        },
+        {
+          "en": "bring sharper focus to core projects",
+          "mm": "အဓိကပရောဂျက်များတွင် အာရုံစူးစိုက်မှု ပိုမိုကောင်းမွန်စေသည်"
+        }
+      ],
+      "closingNoteEn": "You're ready for the B2 Unit 7 Boss Quiz! Score 80% or higher to complete Health, Well-Being & Burnout Prevention.",
+      "closingNoteMm": "B2 Unit 7 အပြီးသတ် Boss Quiz ဖြေဆိုဖို့ အသင့်ဖြစ်ပါပြီ။ ၈၀% နှင့်အထက် ရရှိအောင် ကြိုးစားလိုက်ပါ။"
+    }
+  ]
+}

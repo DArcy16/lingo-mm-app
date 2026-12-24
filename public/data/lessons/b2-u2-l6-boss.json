@@ -1,0 +1,244 @@
+{
+  "lessonId": "b2-u2-l6",
+  "unitId": "b2-u2",
+  "level": "B2",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 2 Boss Quiz: Digital Media & Fact-Checking",
+  "titleMm": "Unit 2 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက် (B2)",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b2-u3-l1",
+  "slides": [
+    {
+      "id": "b2-u2-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Vocabulary Precision",
+      "titleMm": "စိန်ခေါ်မှု (၁) — ဝေါဟာရ တိကျမှန်ကန်မှု",
+      "promptEn": "Which word describes an online environment where users only encounter viewpoints that reinforce their existing beliefs?",
+      "promptMm": "အသုံးပြုသူများသည် မိမိတို့၏ လက်ရှိယုံကြည်ချက်ကိုသာ အားဖြည့်ပေးသော အမြင်တူသတင်းများကိုသာ မြင်တွေ့နေရသည့် အွန်လိုင်းပတ်ဝန်းကျင်ကို မည်သို့ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "metadata",
+          "textMm": "မက်တာဒေတာ"
+        },
+        {
+          "id": "b",
+          "textEn": "echo chamber",
+          "textMm": "အမြင်တူပဲ့တင်ခန်း (echo chamber)"
+        },
+        {
+          "id": "c",
+          "textEn": "keyframe",
+          "textMm": "အဓိကပုံရိပ်"
+        },
+        {
+          "id": "d",
+          "textEn": "corroboration",
+          "textMm": "ထပ်မံအတည်ပြုချက်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! An echo chamber traps users in repetitive, one-sided feeds.",
+      "feedbackMm": "မှန်ပါတယ်။ Echo chamber ဆိုတာ မိမိအမြင်နဲ့တူတဲ့ တစ်ဖက်သတ်အချက်တွေကိုသာ ထပ်တလဲလဲမြင်ရတဲ့ အခြေအနေပါ။"
+    },
+    {
+      "id": "b2-u2-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Passive Reporting (Past)",
+      "titleMm": "စိန်ခေါ်မှု (၂) — အတိတ်ဖြစ်ရပ်အတွက် Passive Reporting",
+      "promptEn": "Complete the sentence to report an unverified past event safely.",
+      "promptMm": "အတိတ်ကဖြစ်ခဲ့သည်ဟု သတင်းထွက်နေသော အချက်ကို ဖော်ပြရန် လိုအပ်သော စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "The viral video is believed ",
+        " ",
+        " filmed during a storm in 2021."
+      ],
+      "correctAnswers": [
+        "to",
+        "have been"
+      ],
+      "hintMm": "to + have been + V3 ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Well done! 'is believed to have been filmed' cleanly expresses an unconfirmed past passive action.",
+      "feedbackMm": "တော်ပါတယ်! 'is believed to have been filmed' ဟု သုံးခြင်းက အတိတ်က ရိုက်ကူးခဲ့ခြင်းဖြစ်နိုင်ကြောင်း သတိထားဖော်ပြပေးပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Impersonal Distancing",
+      "titleMm": "စိန်ခေါ်မှု (၃) — အတည်မပြုရသေးသော သတင်းဖော်ပြပုံ",
+      "promptEn": "Arrange the chunks into an accurate journalistic distancing sentence.",
+      "promptMm": "မှန်ကန်သော သတင်းရေးသားပုံ ဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "ထိုအကောင့်သည် ဘဏ်ထုတ်ပြန်ချက်တစ်ခုကို လုပ်ကြံဖန်တီးခဲ့သည်ဟု စွပ်စွဲခံနေရသည်။",
+      "scrambledWords": [
+        "fabricated",
+        "It is alleged",
+        "that the account",
+        "a bank notice."
+      ],
+      "correctOrder": [
+        "It is alleged",
+        "that the account",
+        "fabricated",
+        "a bank notice."
+      ],
+      "feedbackEn": "Spot on! 'It is alleged that…' reports an accusation without declaring guilt as proven fact.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'It is alleged that…' ကိုသုံးတာက စွပ်စွဲချက်တစ်ခုကို သတိထားဖော်ပြတဲ့ ပုံစံပါ။"
+    },
+    {
+      "id": "b2-u2-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Media Literacy Concept",
+      "titleMm": "စိန်ခေါ်မှု (၄) — မီဒီယာအသိပညာ",
+      "promptEn": "Decide whether the following statement is true or false based on Unit 2.",
+      "promptMm": "Unit 2 သင်ခန်းစာအရ အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "statementEn": "If a post has tens of thousands of shares and emotional comments, its claims are reliably corroborated.",
+      "statementMm": "ပို့စ်တစ်ခုတွင် မျှဝေမှု သောင်းနှင့်ချီပြီး စိတ်ခံစားချက်ပြင်းထန်သော မှတ်ချက်များရှိနေပါက ၎င်း၏အချက်အလက်များမှာ စိတ်ချစွာ အတည်ပြုပြီးဖြစ်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! High engagement and virality are driven by emotion and algorithms, not independent verification.",
+      "feedbackMm": "မှားပါတယ်။ လူအများကြီး မျှဝေတာနဲ့ မှတ်ချက်ပေးတာက စိတ်ခံစားချက်နဲ့ အယ်လ်ဂိုရီသမ်ကြောင့်ဖြစ်ပြီး အတည်ပြုချက်မဟုတ်ပါဘူး။"
+    },
+    {
+      "id": "b2-u2-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Term-to-Definition Match",
+      "titleMm": "စိန်ခေါ်မှု (၅) — ဝေါဟာရနှင့် အဓိပ္ပာယ် တွဲဖက်ခြင်း",
+      "promptEn": "Match each B2 digital-media term to its exact meaning.",
+      "promptMm": "B2 ဒစ်ဂျစ်တယ်မီဒီယာ ဝေါဟာရတစ်ခုစီကို မှန်ကန်သောအဓိပ္ပာယ်နှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "left": "corroborate",
+          "right": "Confirm with independent evidence"
+        },
+        {
+          "id": "m2",
+          "left": "debunk",
+          "right": "Expose a false claim with facts"
+        },
+        {
+          "id": "m3",
+          "left": "sensationalize",
+          "right": "Exaggerate to provoke shock or clicks"
+        },
+        {
+          "id": "m4",
+          "left": "scrutinize",
+          "right": "Inspect closely and critically"
+        }
+      ],
+      "feedbackEn": "Perfect four-for-four! You have a sharp command of B2 media-analysis verbs.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ B2 မီဒီယာစိစစ်ရေး ကြိယာတွေကို ကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "b2-u2-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Listening for Tone & Nuance",
+      "titleMm": "စိန်ခေါ်မှု (၆) — လေသံနှင့် ဆိုလိုရင်း နားထောင်စစ်ဆေးခြင်း",
+      "promptEn": "Listen to the editor's remark. What is she signaling by using the word 'allegedly'?",
+      "promptMm": "အယ်ဒီတာ၏ ပြောစကားကို နားထောင်ပါ။ 'allegedly' ဟူသော စကားလုံးကို သုံးခြင်းဖြင့် သူမ ဘာကို အချက်ပြနေသနည်း။",
+      "audioText": "The original ambient sound was allegedly replaced with a local weather broadcast to make the footage look current.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The audio edit has been legally proven in court.",
+          "textMm": "အသံပြင်ဆင်မှုကို တရားရုံးတွင် အတည်ပြုပြီးဖြစ်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "The claim is suspected or reported, but not yet definitively proven.",
+          "textMm": "ယူဆ/စွပ်စွဲထားသော်လည်း အပြည့်အဝ သက်သေမပြနိုင်သေးကြောင်း ပြသသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "The weather broadcast was definitely authentic.",
+          "textMm": "မိုးလေဝသကြေညာချက်မှာ သေချာပေါက် အစစ်အမှန်ဖြစ်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "The speaker personally edited the video.",
+          "textMm": "ပြောသူကိုယ်တိုင် ဗီဒီယိုကို တည်းဖြတ်ခဲ့သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exactly right! 'Allegedly' protects credibility by signaling that a claim is not yet conclusively proven.",
+      "feedbackMm": "မှန်ပါတယ်။ 'allegedly' ဆိုတာ အပြည့်အဝ သက်သေမပြနိုင်သေးတဲ့ ယူဆချက်/စွပ်စွဲချက်ဖြစ်ကြောင်း ခွာပြောတဲ့ စကားလုံးပါ။"
+    },
+    {
+      "id": "b2-u2-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Diplomatic Fact-Checking",
+      "titleMm": "စိန်ခေါ်မှု (၇) — ယဉ်ကျေးစွာ စိစစ်မေးမြန်းခြင်း",
+      "promptEn": "Type the missing verb to ask whether anyone checked the original source.",
+      "promptMm": "မူရင်းသတင်းရင်းမြစ်ကို တစ်ယောက်ယောက် အတည်ပြုပြီးပြီလားဟု မေးမြန်းရန် လိုအပ်သော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Before we share this in the client chat, has anyone ",
+        " the original source?"
+      ],
+      "correctAnswers": [
+        "verified"
+      ],
+      "hintMm": "Present perfect (has + V3) ပုံစံဖြင့် 'verify' ကို ပြောင်းရေးပါ။",
+      "feedbackEn": "Clean and natural! 'Has anyone verified the original source?' is polite and effective.",
+      "feedbackMm": "သဘာဝကျပြီး ယဉ်ကျေးပါတယ်။ 'verified' ကို မှန်ကန်စွာ သုံးနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b2-u2-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Choosing the Best Fact-Check Opening",
+      "titleMm": "စိန်ခေါ်မှု (၈) — အကောင်းဆုံး အချက်အလက်စိစစ်ချက် အဖွင့်ရွေးချယ်ခြင်း",
+      "promptEn": "Which sentence is the most objective way to open a written fact-check brief?",
+      "promptMm": "အချက်အလက်စိစစ်ချက် အကျဉ်းချုပ်တစ်စောင်ကို ဘက်မလိုက်ဘဲ ဖွင့်လှစ်ရန် မည်သည့်ဝါကျက အသင့်တော်ဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Stop being gullible—everyone knows that rumor is nonsense!",
+          "textMm": "အယုံမလွယ်ကြပါနဲ့—အဲဒီကောလာဟလက အဓိပ္ပာယ်မရှိမှန်း လူတိုင်းသိတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "It is widely claimed online that service fees will double next week, but official records show no change.",
+          "textMm": "နောက်အပတ်တွင် ဝန်ဆောင်ခနှစ်ဆတက်မည်ဟု အွန်လိုင်း၌ ပြောဆိုနေကြသော်လည်း တရားဝင်မှတ်တမ်းများအရ အပြောင်းအလဲမရှိပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "I personally think the screenshot is probably fake.",
+          "textMm": "ကျွန်တော့်အမြင်အရတော့ ဒီပုံက အတုဖြစ်လောက်တယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Somebody lied on social media again today.",
+          "textMm": "ဒီနေ့ ဆိုရှယ်မီဒီယာမှာ တစ်ယောက်ယောက် ထပ်လိမ်ပြန်ပြီ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Excellent! Option B states the claim neutrally and contrasts it directly with official records.",
+      "feedbackMm": "အလွန်ကောင်းပါတယ်။ (b) က ပြောဆိုချက်ကို ဘက်မလိုက်ဘဲဖော်ပြပြီး တရားဝင်မှတ်တမ်းနဲ့ တိုက်ရိုက်ယှဉ်ပြထားပါတယ်။"
+    },
+    {
+      "id": "b2-u2-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Explaining Out-of-Context Media",
+      "titleMm": "စိန်ခေါ်မှု (၉) — အခြေအနေလွဲမှားသော ဗီဒီယိုကို ရှင်းပြခြင်း",
+      "promptEn": "Put the chunks in order to explain calmly why a viral clip is misleading.",
+      "promptMm": "ပျံ့နှံ့နေသော ဗီဒီယိုသည် မူလအခြေအနေနှင့် လွဲမှားနေကြောင်း ရှင်းပြသည့်ဝါကျဖြစ်အောင် စီပါ။",
+      "meaningMm": "ထိုဗီဒီယိုသည် မူလအခြေအနေနှင့် လွဲမှားစွာ ဖြတ်ယူဖော်ပြခံထားရပုံရသည်။",
+      "scrambledWords": [
+        "out of context.",
+        "appears to",
+        "The clip",
+        "have been taken"
+      ],
+      "correctOrder": [
+        "The clip",
+        "appears to",
+        "have been taken",
+        "out of context."
+      ],
+      "feedbackEn": "Fantastic finish! You've mastered B2 distancing language, media-literacy vocabulary, and diplomatic fact-checking.",
+      "feedbackMm": "အပိတ်လှပါတယ်! B2 အဆင့် အချက်အလက်စိစစ်ရေး ဝေါဟာရတွေနဲ့ သတိထားဖော်ပြတဲ့ သဒ္ဒါပုံစံတွေကို ကျွမ်းကျင်သွားပါပြီ။"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "lessonId": "b2-u1-l3",
+  "unitId": "b2-u1",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Delivering Compelling Pitches & Q&A",
+  "titleMm": "ဆွဲဆောင်မှုရှိသော တင်ဆက်မှုနှင့် အမေးအဖြေ ပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u1-l4",
+  "slides": [
+    {
+      "id": "b2-u1-l3-s1",
+      "type": "intro",
+      "titleEn": "Commanding the Room in English",
+      "titleMm": "တင်ဆက်မှုခန်းမကို ယုံကြည်မှုရှိရှိ ဦးဆောင်ပြောဆိုခြင်း",
+      "scenarioEn": "Great B2 presenters use voice stress, clear signposting, and calm objection-handling phrases so their audience stays engaged from the first slide to the final Q&A.",
+      "scenarioMm": "B2 အဆင့် တင်ဆက်သူကောင်းတွေဟာ အသံဖိအား၊ ရှင်းလင်းတဲ့ အကူးအပြောင်းစကားစုနဲ့ တည်ငြိမ်တဲ့ အမေးအဖြေနည်းလမ်းတွေကို သုံးပြီး နားထောင်သူတွေရဲ့ အာရုံကို အစကနေ အဆုံးထိ ဆွဲဆောင်ထားနိုင်ပါတယ်။",
+      "goalEn": "Deliver cleft emphasis, signposting transitions, and polite objection replies smoothly at 1.0x speed.",
+      "goalMm": "Cleft အလေးပေးဝါကျ၊ အကူးအပြောင်းစကားစုနဲ့ ယဉ်ကျေးတဲ့ ကန့်ကွက်ချက်အဖြေတွေကို 1.0x အမြန်နှုန်းနဲ့ သွက်လက်စွာ ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u1-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Stress Pattern: What-Cleft Pitch Line",
+      "titleMm": "အသံဖိအားပုံစံ — What-Cleft တင်ဆက်မှုဝါကျ",
+      "targetPhrase": "What sets this solution apart is how quickly local teams can adopt it.",
+      "syllables": [
+        { "text": "What", "stressed": false },
+        { "text": "SETS", "stressed": true },
+        { "text": "this", "stressed": false },
+        { "text": "so-", "stressed": false },
+        { "text": "LU-", "stressed": true },
+        { "text": "tion", "stressed": false },
+        { "text": "a-", "stressed": false },
+        { "text": "PART", "stressed": true },
+        { "text": "is", "stressed": false },
+        { "text": "how", "stressed": false },
+        { "text": "QUICK-", "stressed": true },
+        { "text": "ly", "stressed": false },
+        { "text": "LO-", "stressed": true },
+        { "text": "cal", "stressed": false },
+        { "text": "TEAMS", "stressed": true },
+        { "text": "can", "stressed": false },
+        { "text": "a-", "stressed": false },
+        { "text": "DOPT", "stressed": true },
+        { "text": "it.", "stressed": false }
+      ],
+      "mmPhonetic": "ဝှပ် ဆက်စ် သစ်စ် ဆလူးရှင်း အပတ် အစ်စ် — ဟောင်း ကွစ်ခ်လီ လိုကယ် တီးမ်စ် ကန် အဒေါ့ပ်တ် အစ်",
+      "meaningMm": "ဒီဖြေရှင်းနည်းကို ထူးခြားစေတာက ပြည်တွင်းအဖွဲ့တွေ ဘယ်လောက်မြန်မြန် လက်တွေ့အသုံးချနိုင်လဲဆိုတာပါပဲ။",
+      "usageTipMm": "'apart is' နောက်မှာ စက္ကန့်ဝက်လောက် ရပ်နားပြီး 'QUICKly', 'LOcal TEAMS', 'aDOPT' ကို အသံဖိပြောပါ။"
+    },
+    {
+      "id": "b2-u1-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Smooth Slide Transition",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၁ — ချောမွေ့သော Slide အကူးအပြောင်း",
+      "promptEn": "Pause briefly before 'projected cost savings' to give your takeaway weight.",
+      "promptMm": "'projected cost savings' မပြောခင် ခဏလေးရပ်နားပြီး အလေးထားလိုက်ဆိုပါ။",
+      "targetText": "That brings me to our second key takeaway: projected cost savings.",
+      "mmPhonetic": "သက် ဘရင်းစ် မီ တူ အာဝါ ဆက်ကန့် ကီး တိတ်အဝေး — ပရိုဂျက်တစ် ကော့စ် ဆေးဗင်းစ်",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u1-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Inverted 'Not only... but also'",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၂ — Not only Inversion ဝါကျ",
+      "promptEn": "Hit 'NOT only' and 'ALso' with crisp balance at 1.0x speed.",
+      "promptMm": "'NOT only' နဲ့ 'ALso' ကို ဟန်ချက်ညီညီ အသံဖိပြီး 1.0x အမြန်နှုန်းအတိုင်း လိုက်ဆိုပါ။",
+      "targetText": "Not only does this plan cut expenses, but it also boosts reliability.",
+      "mmPhonetic": "နော့တ် အုန်းလီ ဒပ်စ် သစ်စ် ပလန် ကတ် အက်စ်ပန်ဆစ် — ဘတ် အစ် အောလ်ဆို ဘုစ်စ် ရီလိုင်ယာဘီလတီ",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u1-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Handling a Skeptical Board Question",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — သံသယမေးခွန်းကို တည်ငြိမ်စွာ ဖြေရှင်းခြင်း",
+      "partnerName": "Daw Aye Myat",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Your proposal looks promising, but honestly, switching software right before Q4 sounds risky. Why should we approve it now?",
+      "partnerLineMm": "မင်းရဲ့အဆိုပြုချက်က အလားအလာကောင်းပေမဲ့ Q4 မတိုင်ခင် ဆော့ဖ်ဝဲပြောင်းတာ စွန့်စားရာကျနေတယ်။ အခုဘာကြောင့် ခွင့်ပြုသင့်သလဲ။",
+      "userPromptEn": "Acknowledge her concern ('That's a fair point'), then use a What-cleft or 'Not only... but also...' to explain that a phased rollout avoids disruption and cuts manual errors.",
+      "userPromptMm": "သူမရဲ့စိုးရိမ်ချက်ကို အသိအမှတ်ပြုပြီး ('That's a fair point') အဆင့်လိုက်ပြောင်းလဲမှုက အနှောင့်အယှက်မဖြစ်စေတဲ့အပြင် အမှားတွေပါလျှော့ချပေးကြောင်း What-cleft သို့မဟုတ် 'Not only... but also...' နဲ့ ဖြေရှင်းပါ။",
+      "expectedKeywords": ["fair", "what", "not only", "errors"]
+    },
+    {
+      "id": "b2-u1-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Closing a Regional Partner Pitch",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — မိတ်ဖက်တင်ဆက်မှု အဆုံးသတ်ခြင်း",
+      "partnerName": "David Lim",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "We have about one minute left before our next meeting—what's the one thing you want our leadership team to remember?",
+      "partnerLineMm": "နောက်အစည်းအဝေးမတိုင်ခင် တစ်မိနစ်လောက်ပဲ ကျန်တော့တယ် — ကျွန်တော်တို့ ခေါင်းဆောင်အဖွဲ့ကို အဓိကမှတ်မိစေချင်တဲ့ တစ်ချက်က ဘာလဲ။",
+      "userPromptEn": "Deliver a punchy closing takeaway using 'If there is one takeaway...' or 'What sets our partnership apart is...' and propose a next step.",
+      "userPromptMm": "'If there is one takeaway...' သို့မဟုတ် 'What sets our partnership apart is...' ကို သုံးပြီး ထိထိမိမိ အဆုံးသတ်ကာ နောက်တစ်ဆင့် အကြံပြုပါ။",
+      "expectedKeywords": ["takeaway", "what", "apart", "next"]
+    },
+    {
+      "id": "b2-u1-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Most Professional Objection Response",
+      "titleMm": "ပရော်ဖက်ရှင်နယ်အကျဆုံး ကန့်ကွက်ချက်အဖြေကို ရွေးပါ",
+      "promptEn": "An audience member questions your timeline during Q&A. Which opening sounds most composed and persuasive?",
+      "promptMm": "အမေးအဖြေကဏ္ဍမှာ နားထောင်သူတစ်ဦးက သင့်အချိန်ဇယားကို မေးခွန်းထုတ်လာတယ်။ ဘယ်အစချီပုံက အတည်ငြိမ်ဆုံးနဲ့ အဆွဲဆောင်နိုင်ဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "You clearly didn't read slide four properly." },
+        { "id": "b", "textEn": "That's a fair concern, and it brings me to the buffer we built into Phase 2." },
+        { "id": "c", "textEn": "Actually, our timeline is completely impossible to question." },
+        { "id": "d", "textEn": "Maybe we can talk about something easier instead." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Validating the question first ('That's a fair concern') builds trust before you present your evidence.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ မေးခွန်းကို အရင်အသိအမှတ်ပြုပြီးမှ ကိုယ့်ရဲ့ဖြေရှင်းချက်ကို ချိတ်ဆက်တင်ပြတာ အထိရောက်ဆုံးပါ။"
+    },
+    {
+      "id": "b2-u1-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Each Signpost to Its Purpose",
+      "titleMm": "တင်ဆက်မှုလမ်းညွှန်စကားစုနှင့် ရည်ရွယ်ချက်ကို တွဲပါ",
+      "promptEn": "Match each B2 presentation signpost with its rhetorical purpose.",
+      "promptMm": "B2 တင်ဆက်မှု လမ်းညွှန်စကားစုတစ်ခုချင်းစီကို သက်ဆိုင်ရာရည်ရွယ်ချက်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "Turning now to our Q3 data...", "rightText": "Moving smoothly to a new section" },
+        { "id": "p2", "leftText": "To put that figure in perspective...", "rightText": "Helping the audience understand a statistic" },
+        { "id": "p3", "leftText": "That's a fair concern; let me clarify...", "rightText": "Handling a skeptical objection calmly" },
+        { "id": "p4", "leftText": "If there is one takeaway today, it is...", "rightText": "Reinforcing the core closing message" }
+      ],
+      "feedbackEn": "All four signposts matched to their exact presentation roles!",
+      "feedbackMm": "လမ်းညွှန်စကားစု လေးခုစလုံးကို မှန်ကန်တဲ့ရည်ရွယ်ချက်တွေနဲ့ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l3-s9",
+      "type": "word_order",
+      "titleEn": "Spoken Pitch Builder",
+      "titleMm": "တင်ဆက်မှုဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the words to deliver a punchy What-cleft pitch line.",
+      "promptMm": "ထိမိတဲ့ What-cleft တင်ဆက်မှုဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့လုပ်ဆောင်ရမယ့် အရေးအကြီးဆုံးအချက်က ဖောက်သည်စတင်အသုံးပြုချိန်ကို ရိုးရှင်းအောင်လုပ်ဖို့ပါ။",
+      "scrambledWords": ["is", "most", "matters", "simplifying", "What", "onboarding.", "customer"],
+      "correctOrder": ["What", "matters", "most", "is", "simplifying", "customer", "onboarding."],
+      "feedbackEn": "Crisp and memorable! 'What matters most is + V-ing' lands with real authority.",
+      "feedbackMm": "တိုတိုနဲ့ ထိမိပါတယ်။ 'What matters most is + V-ing' ပုံစံက နားထောင်သူစိတ်ထဲ စွဲကျန်စေပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Signpost transitions ('Turning now to...', 'That brings me to...') so stakeholders follow effortlessly.",
+          "mm": "အပိုင်းကူးပြောင်းတိုင်း 'Turning now to...', 'That brings me to...' နဲ့ လမ်းညွှန်ပြောပါ။"
+        },
+        {
+          "en": "Validate objections ('That's a fair concern...') before pivoting to data.",
+          "mm": "ကန့်ကွက်မေးခွန်းကို အရင်အသိအမှတ်ပြုပြီးမှ အချက်အလက်နဲ့ ပြန်ဖြေပါ။"
+        },
+        {
+          "en": "End with one memorable cleft takeaway ('If there is one takeaway...').",
+          "mm": "အဆုံးသတ်မှာ မှတ်မိလွယ်တဲ့ အဓိကအချက်တစ်ခုနဲ့ ပိတ်ပါ။"
+        }
+      ],
+      "closingNoteEn": "Next, read a B2 business article on why data alone rarely persuades a room in Lesson 4.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၄ မှာ ဒေတာသက်သက်နဲ့တင် ဘာကြောင့် ဆွဲဆောင်ဖို့မလုံလောက်လဲဆိုတဲ့ B2 ဆောင်းပါးကို ဖတ်ရှုပါမယ်။"
+    }
+  ]
+}

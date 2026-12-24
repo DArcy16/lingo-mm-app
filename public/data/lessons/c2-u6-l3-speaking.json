@@ -1,0 +1,202 @@
+{
+  "lessonId": "c2-u6-l3",
+  "unitId": "c2-u6",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Literary Stylistics, Irony & Aesthetic Criticism: Speaking & Shadowing",
+  "titleMm": "စာပေဟန်ပန်ဗေဒ၊ သရော်မှုအနုပညာနှင့် အလှဗေဒဝေဖန်ရေး — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u6-l4",
+  "slides": [
+    {
+      "id": "c2-u6-l3-s1",
+      "type": "intro",
+      "titleEn": "Expressing Nuanced Aesthetic Judgment Aloud",
+      "titleMm": "အနုစိတ်အလှဗေဒ သုံးသပ်ချက်ကို အသံထွက်ကျွမ်းကျင်စွာ ပြောဆိုခြင်း",
+      "scenarioEn": "Moving beyond 'it was good' or 'I liked the ending' takes control of syntax and cadence. Here you will deliver authoritative film and literary criticism aloud.",
+      "scenarioMm": "'ကောင်းပါတယ်' သို့မဟုတ် 'အဆုံးသတ်ကို ကြိုက်ပါတယ်' ဆိုသည့် သာမန်အဆင့်ထက် ကျော်လွန်၍ ဝါကျတည်ဆောက်ပုံနှင့် စည်းချက်ကို ထိန်းချုပ်ပြီး ဩဇာရှိသော ဝေဖန်ချက်များကို လေ့ကျင့်ပါမည်။",
+      "goalEn": "Deliver 'Seldom has', pseudo-cleft focus, and 'More than merely' criticism at 1.1x native pace.",
+      "goalMm": "1.1x မြန်နှုန်းဖြင့် 'Seldom has'၊ pseudo-cleft focus နှင့် 'More than merely' ဝေဖန်ချက်များကို သဘာဝကျစွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "c2-u6-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C2 Aesthetic Criticism Model",
+      "titleMm": "C2 အလှဗေဒဝေဖန်ရေး စံပြဝါကျ",
+      "targetPhrase": "What distinguishes this evocative novel is its austere juxtaposition of pastoral warmth and biting irony.",
+      "syllables": "What dis-TIN-guish-es this e-VOC-a-tive NOV-el | is its aw-STEER jux-ta-po-SI-tion | of PAS-to-ral warmth and BI-ting I-ro-ny.",
+      "mmPhonetic": "ဝှော့တ် ဒစ်-စတင်-ဂွစ်ရှ်-အက်စ် သစ်စ် အီ-ဗော့-က-တစ်ဗ် နော့-ဗယ်လ် | အစ် အစ်စ် အော-စတီးယား ဂျက်ခ်-စတ-ပ-ဇစ်-ရှင်း | အော့ဖ် ပတ်စ်-တ-ရယ်လ် ဝေါ့မ်သ် အန် ဘိုင်း-တင်း အိုင်း-ရ-နီ",
+      "meaningMm": "ခံစားမှုနိုးကြားစေသော ဤဝတ္ထုကို ထူးခြားစေသည်မှာ ကျေးလက်နွေးထွေးမှုနှင့် ထိမိသော သရော်မှုတို့ကို ရိုးရှင်းတည်ကြည်စွာ ယှဉ်တွဲထားခြင်းဖြစ်သည်။",
+      "usageTipMm": "'novel' အပြီးတွင် ခဏရပ်ပြီး 'austere' နှင့် 'juxtaposition' တို့ကို ကြည်လင်ပြတ်သားစွာ ဖိထွက်ပါ။"
+    },
+    {
+      "id": "c2-u6-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 1: Sweeping Inversion",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — Emphatic Inversion",
+      "promptEn": "Maintain poised rhythm, hitting 'mo-TEEF' and 'aw-STEER' cleanly.",
+      "promptMm": "တည်ငြိမ်သော စည်းချက်ဖြင့် 'motif' ('မို-တိဖ်') နှင့် 'austere' ('အော-စတီးယား') တို့ကို ကြည်လင်စွာ လိုက်ဆိုပါ။",
+      "targetText": "Seldom has a short story used a single visual motif to sustain such austere emotional weight.",
+      "mmPhonetic": "ဆဲလ်-ဒမ် ဟက်စ် အ ရှော့တ် စတို-ရီ ယုစ်ဒ် အ ဆင်-ဂယ်လ် ဗီ-ဂျူ-ရယ်လ် မို-တိဖ် | တူ ဆပ်-စတိန်း ဆပ်ချ် အော-စတီးယား အီ-မိုး-ရှင်-နယ်လ် ဝိတ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u6-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 2: Thematic Elevation",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — အကြောင်းအရာမြှင့်တင်ခြင်း",
+      "promptEn": "Contrast the lighter tone of 'charming pastoral portrait' with the weightier landing on 'quiet erasure'.",
+      "promptMm": "'charming pastoral portrait' နှင့် 'quiet erasure' တို့၏ လေသံကွာဟချက်ကို ပေါ်လွင်စွာ လိုက်ဆိုပါ။",
+      "targetText": "More than merely painting a charming pastoral portrait, the essay exposes the quiet erasure of local craft.",
+      "mmPhonetic": "မော သန် မီယာ-လီ ပိန့်-တင်း အ ချား-မင်း ပတ်စ်-တ-ရယ်လ် ပေါ့-ထရိတ် | သ အက်-ဆေး အစ်ခ်-စပိုး-ဇက်စ် သ ကွိုင်း-အက် အီ-ရေး-ရှား အော့ဖ် လို-ကယ်လ် ခရက်ဖ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u6-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Defending Restrained Cinema",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ — ထိန်းချုပ်ဟန်ရှိသော ရုပ်ရှင်ကို သုံးသပ်ပြောဆိုခြင်း",
+      "partnerName": "U Aung Kyaw",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "I found 'Monsoon Ferry' too slow—there was barely any music or big dramatic confrontation. What made critics praise it so highly?",
+      "partnerLineMm": "'မုတ်သုံကူးတို့' ရုပ်ရှင်က အရမ်းနှေးနေသလိုပဲ — တေးဂီတလည်း မပါသလောက်ပဲ၊ ဒရာမာကြီးကြီးမားမားလည်း မတွေ့ရဘူး။ ဝေဖန်ရေးဆရာတွေက ဘာလို့အရမ်းချီးကျူးကြတာလဲ။",
+      "userPromptEn": "Use a pseudo-cleft ('What makes it...') and 'austere' or 'juxtaposition' to explain how restraint amplifies emotional tension.",
+      "userPromptMm": "pseudo-cleft ('What makes it...') နှင့် 'austere' သို့မဟုတ် 'juxtaposition' တို့ကိုသုံး၍ ထိန်းချုပ်ဟန်က စိတ်ခံစားမှုကို မည်သို့ပိုမိုထက်မြက်စေကြောင်း ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "what",
+        "austere",
+        "juxtaposition",
+        "motif",
+        "irony"
+      ]
+    },
+    {
+      "id": "c2-u6-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Elevated Literary Recommendation",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ — အဆင့်မြင့် စာပေညွှန်းဆိုချက်",
+      "partnerName": "Daw Hnin Ei",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Could you summarize in one breath why this short-story collection belongs on our university reading list?",
+      "partnerLineMm": "ဒီဝတ္ထုတိုပေါင်းချုပ်ကို တက္ကသိုလ်ဖတ်စာစာရင်းထဲ ဘာကြောင့်ထည့်သင့်လဲဆိုတာ တစ်ခွန်းတည်းနဲ့ ရှင်းပြပေးနိုင်မလား။",
+      "userPromptEn": "Combine 'More than merely...' or 'Seldom has...' with 'evocative' and 'pastoral' to deliver an unforgettable pitch.",
+      "userPromptMm": "'More than merely...' သို့မဟုတ် 'Seldom has...' နှင့်အတူ 'evocative'၊ 'pastoral' တို့ကိုသုံး၍ ဆွဲဆောင်မှုရှိသော ညွှန်းဆိုချက်ပေးပါ။",
+      "expectedKeywords": [
+        "more than merely",
+        "seldom",
+        "evocative",
+        "pastoral"
+      ]
+    },
+    {
+      "id": "c2-u6-l3-s7",
+      "type": "mcq",
+      "titleEn": "Aesthetic Register Calibration",
+      "titleMm": "အလှဗေဒလေသံ ချိန်ညှိမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which spoken critique delivers the sharpest, most insightful C2 literary analysis?",
+      "promptMm": "အထက်မြက်ဆုံးနှင့် အနက်ရှိုင်းဆုံး C2 စာပေဝေဖန်ချက်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The book was super awesome and had nice rain scenes that I really liked.",
+          "textMm": "စာအုပ်က အရမ်းမိုက်ပြီး ကျွန်တော်ကြိုက်တဲ့ မိုးရွာတဲ့အခန်းလေးတွေ ပါပါတယ်။"
+        },
+        {
+          "id": "b",
+          "textEn": "More than merely evoking pastoral nostalgia, the author deploys rain as an ironic motif exposing quiet urban alienation.",
+          "textMm": "ကျေးလက်လွမ်းဆွတ်မှုကို နှိုးဆွရုံထက် ကျော်လွန်၍ စာရေးသူက မိုးရေကို မြို့ပြအထီးကျန်မှုအား ဖော်ထုတ်သည့် သရော်မှုနိမိတ်ပုံအဖြစ် အသုံးချထားသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "There were too many words about rain and it got boring fast.",
+          "textMm": "မိုးအကြောင်း စကားလုံးတွေ အရမ်းများပြီး မြန်မြန်ပျင်းစရာကောင်းသွားတယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Every reader who dislikes it simply does not understand art.",
+          "textMm": "မကြိုက်တဲ့စာဖတ်သူတိုင်းဟာ အနုပညာကို နားမလည်လို့ပါ။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on—connects surface imagery ('rain') directly to ironic function and thematic depth.",
+      "feedbackMm": "မှန်ကန်ပါသည် — အပေါ်ယံပုံရိပ်ကို သရော်မှုနှင့် အကြောင်းအရာအနက်ရှိုင်းမှုနှင့် တိုက်ရိုက်ချိတ်ဆက်ပြနိုင်သည်။"
+    },
+    {
+      "id": "c2-u6-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Stylistic Devices to Effect",
+      "titleMm": "ဟန်ပန်နည်းစနစ်များနှင့် အနုပညာအာနိသင် တွဲစပ်ခြင်း",
+      "promptEn": "Match each literary term to its aesthetic function.",
+      "promptMm": "စာပေဝေါဟာရတစ်ခုစီကို ၎င်း၏ အလှဗေဒလုပ်ဆောင်ချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "juxtaposition",
+          "rightMm": "နှိုင်းယှဉ်အားပေါ်လွင်စေရန် မတူညီသောပုံရိပ်နှစ်ခုကို ယှဉ်တွဲခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "recurring motif",
+          "rightMm": "အဓိကအတွေးအခေါ်ကို အားဖြည့်ရန် အထပ်ထပ်ပါဝင်သော နိမိတ်ပုံ"
+        },
+        {
+          "id": "p3",
+          "leftEn": "austere style",
+          "rightMm": "အပိုအဆာမပါဘဲ ရိုးရှင်းတည်ကြည်လေးနက်သောဟန်"
+        },
+        {
+          "id": "p4",
+          "leftEn": "quiet irony",
+          "rightMm": "အပြင်ပန်းချီးမွမ်းမှုအောက်တွင် ဆန့်ကျင်ဘက်အနက်ကို မြှုပ်ထားခြင်း"
+        }
+      ],
+      "feedbackEn": "All four stylistic devices accurately mapped.",
+      "feedbackMm": "ဟန်ပန်နည်းစနစ် ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u6-l3-s9",
+      "type": "word_order",
+      "titleEn": "Construct a Pseudo-Cleft Film Critique",
+      "titleMm": "Pseudo-Cleft ရုပ်ရှင်ဝေဖန်ချက် တည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to highlight the film's defining strength.",
+      "promptMm": "ရုပ်ရှင်၏ အဓိကအားသာချက်ကို မီးမောင်းထိုးပြသည့် ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ဤရုပ်ရှင်ကို မမေ့နိုင်စရာဖြစ်စေသည်မှာ သံချေးတက်ကူးတို့ဆိပ် နိမိတ်ပုံကို တည်ငြိမ်စွာ အသုံးချထားခြင်းဖြစ်သည်။",
+      "scrambledWords": [
+        "is its restrained use",
+        "What makes the film unforgettable",
+        "of the rusted ferry motif."
+      ],
+      "correctOrder": [
+        "What makes the film unforgettable",
+        "is its restrained use",
+        "of the rusted ferry motif."
+      ],
+      "feedbackEn": "Crisp pseudo-cleft emphasis ready for live panel discussion.",
+      "feedbackMm": "ဆွေးနွေးပွဲတွင် ချက်ချင်းသုံးနိုင်သော ထိမိသည့် pseudo-cleft ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u6-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "What distinguishes this work is…",
+          "mm": "ဤလက်ရာကို ထူးခြားစေသည်မှာ…"
+        },
+        {
+          "en": "Seldom has a director captured…",
+          "mm": "ဒါရိုက်တာတစ်ဦးက …ကို ပုံဖော်နိုင်ခဲ့သည်မှာ ရှားပါးလှသည်"
+        },
+        {
+          "en": "More than merely evoking nostalgia, …",
+          "mm": "လွမ်းဆွတ်မှုကို နှိုးဆွရုံထက် ကျော်လွန်၍…"
+        }
+      ],
+      "closingNoteEn": "Next, you will read a critical essay on deadpan irony, verisimilitude, and tonal discipline.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် တည်ငြိမ်သော သရော်မှု၊ သဘာဝကျမှုနှင့် လေသံထိန်းချုပ်မှုဆိုင်ရာ ဝေဖန်ရေးဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

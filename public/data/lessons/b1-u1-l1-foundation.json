@@ -1,0 +1,200 @@
+{
+  "lessonId": "b1-u1-l1",
+  "unitId": "b1-u1",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Work Meetings & Emails: Foundation & Core Vocab",
+  "titleMm": "အလုပ်အစည်းအဝေးနှင့် အီးမေးလ်များ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u1-l2",
+  "slides": [
+    {
+      "id": "b1-u1-l1-s1",
+      "type": "intro",
+      "titleEn": "Professional Meetings & Clear Emails",
+      "titleMm": "လုပ်ငန်းခွင် အစည်းအဝေးနှင့် ထိရောက်သော အီးမေးလ်များ",
+      "scenarioEn": "Welcome to CEFR B1! In international workplaces, sounding polite yet direct is key. Instead of blunt questions like 'When is the deadline?', B1 speakers use indirect questions and clear workplace verbs.",
+      "scenarioMm": "CEFR B1 အဆင့်မှ ကြိုဆိုပါတယ်။ လုပ်ငန်းခွင်မှာ တိုက်ရိုက်မေးခွန်းကြမ်းကြမ်းတွေအစား ယဉ်ကျေးပြီး ရှင်းလင်းတဲ့ indirect questions တွေနဲ့ ရုံးသုံးဝေါဟာရတွေကို သုံးတတ်ဖို့ လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Learn 6 essential meeting/email verbs and nouns, and master indirect polite questions and 'Would you mind + V-ing?'.",
+      "goalMm": "အစည်းအဝေးနှင့် အီးမေးလ်သုံး ဝေါဟာရ (၆) လုံးနှင့် indirect questions / 'Would you mind + V-ing?' သုံးနည်းကို ကျွမ်းကျင်မည်။",
+      "previewWords": [
+        { "word": "agenda", "mm": "အစည်းအဝေးအစီအစဉ်", "phonetic": "/əˈdʒen.də/" },
+        { "word": "reschedule", "mm": "အချိန်ပြန်ညှိသည် / ရက်ရွှေ့သည်", "phonetic": "/ˌriːˈʃed.juːl/" },
+        { "word": "follow up", "mm": "နောက်ဆက်တွဲ စုံစမ်းအကြောင်းကြားသည်", "phonetic": "/ˈfɒl.əʊ ʌp/" }
+      ]
+    },
+    {
+      "id": "b1-u1-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Essential Workplace Vocabulary",
+      "titleMm": "လုပ်ငန်းခွင် မရှိမဖြစ် ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v-agenda",
+          "word": "agenda",
+          "partOfSpeech": "noun",
+          "phonetic": "/əˈdʒen.də/",
+          "mm": "အစည်းအဝေး အစီအစဉ်စာရင်း",
+          "exampleEn": "I've sent the meeting agenda to everyone before our 10 AM call.",
+          "exampleMm": "မနက် ၁၀ နာရီ အစည်းအဝေးမတိုင်ခင် အားလုံးဆီ agenda ပို့ထားပြီးပါပြီ။"
+        },
+        {
+          "id": "v-deadline",
+          "word": "deadline",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈded.laɪn/",
+          "mm": "နောက်ဆုံးသတ်မှတ်ရက်",
+          "exampleEn": "We need to finish the client proposal before Friday's deadline.",
+          "exampleMm": "သောကြာနေ့ deadline မတိုင်ခင် client proposal ကို အပြီးသတ်ရပါမယ်။"
+        },
+        {
+          "id": "v-reschedule",
+          "word": "reschedule",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˌriːˈʃed.juːl/",
+          "mm": "အချိန်ပြောင်းရွှေ့သတ်မှတ်သည်",
+          "exampleEn": "Could we reschedule our sync from Tuesday to Wednesday afternoon?",
+          "exampleMm": "အင်္ဂါနေ့အစည်းအဝေးကို ဗုဒ္ဓဟူးနေ့ မွန်းလွဲပိုင်း ပြန်ရွှေ့လို့ရမလား။"
+        },
+        {
+          "id": "v-followup",
+          "word": "follow up",
+          "partOfSpeech": "phrasal verb",
+          "phonetic": "/ˈfɒl.əʊ ʌp/",
+          "mm": "နောက်ဆက်တွဲ စုံစမ်းသည် / ပြန်လည်ဆက်သွယ်သည်",
+          "exampleEn": "I'm writing to follow up on the budget report I sent last week.",
+          "exampleMm": "ပြီးခဲ့တဲ့အပတ်က ပို့ထားတဲ့ ဘတ်ဂျက်အစီရင်ခံစာနဲ့ပတ်သက်ပြီး နောက်ဆက်တွဲ မေးမြန်းတာပါ။"
+        },
+        {
+          "id": "v-attach",
+          "word": "attach",
+          "partOfSpeech": "verb",
+          "phonetic": "/əˈtætʃ/",
+          "mm": "ဖိုင်ပူးတွဲပေးပို့သည်",
+          "exampleEn": "Please find the updated project timeline attached to this email.",
+          "exampleMm": "ပြင်ဆင်ပြီးသား ပရောဂျက်အချိန်ဇယားကို ဒီအီးမေးလ်မှာ ပူးတွဲပေးပို့ထားပါတယ်။"
+        },
+        {
+          "id": "v-confirm",
+          "word": "confirm",
+          "partOfSpeech": "verb",
+          "phonetic": "/kənˈfɜːm/",
+          "mm": "အတည်ပြုသည်",
+          "exampleEn": "Could you please confirm if 3 PM works for your team?",
+          "exampleMm": "နေ့လယ် ၃ နာရီက မင်းတို့အဖွဲ့အတွက် အဆင်ပြေမပြေ အတည်ပြုပေးလို့ရမလား။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Indirect Polite Questions & 'Would you mind + V-ing'",
+      "titleMm": "ယဉ်ကျေးသော Indirect Questions နှင့် 'Would you mind + V-ing'",
+      "ruleTitleEn": "Statement Word Order Inside Polite Questions",
+      "ruleTitleMm": "Indirect Question ထဲတွင် သာမန်ဝါကျအစီအစဉ် (S + V) သုံးခြင်း",
+      "explanationEn": "After polite openers like 'Could you let me know...' or 'I was wondering if...', use normal statement word order (Subject + Verb)—do NOT use 'do/does/did' inversion. For polite favors, use 'Would you mind + V-ing?'.",
+      "explanationMm": "'Could you let me know...' သို့မဟုတ် 'I was wondering if...' နောက်မှာ မေးခွန်းပုံစံ (do/does/did) ပြန်မသုံးဘဲ သာမန်ဝါကျအစီအစဉ် (Subject + Verb) အတိုင်း ရေးရပါတယ်။ အကူအညီတောင်းဖို့ 'Would you mind + V-ing?' ကို သုံးပါ။",
+      "formula": "Could you let me know + Wh-word + S + V? | Would you mind + V-ing?",
+      "examples": [
+        {
+          "en": "Could you let me know when the meeting starts? (NOT: when does the meeting start?)",
+          "mm": "အစည်းအဝေး ဘယ်အချိန်စမလဲ အကြောင်းကြားပေးလို့ရမလား။",
+          "highlight": "when the meeting starts"
+        },
+        {
+          "en": "I was wondering if you received my email.",
+          "mm": "ကျွန်တော့်အီးမေးလ် ရောက်မရောက် သိချင်လို့ပါ။",
+          "highlight": "if you received"
+        },
+        {
+          "en": "Would you mind sending me the revised slides?",
+          "mm": "ပြင်ဆင်ထားတဲ့ slide တွေ ပို့ပေးလို့ရမလား။",
+          "highlight": "Would you mind sending"
+        }
+      ]
+    },
+    {
+      "id": "b1-u1-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Indirect Question",
+      "titleMm": "မှန်ကန်သော Indirect Question ကို ရွေးပါ",
+      "promptEn": "Which email sentence uses the correct B1 indirect question word order?",
+      "promptMm": "ဘယ်အီးမေးလ်ဝါကျက indirect question ဝါကျအစီအစဉ် မှန်ကန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Could you let me know where is the conference room?" },
+        { "id": "b", "textEn": "Could you let me know where the conference room is?" },
+        { "id": "c", "textEn": "Could you let me know where does the conference room?" },
+        { "id": "d", "textEn": "Could you let me know that where the conference room is?" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Inside an indirect question, keep Subject + Verb order: 'where the conference room is'.",
+      "feedbackMm": "မှန်ပါတယ်။ Indirect question ထဲမှာ Subject + Verb အစဉ်အတိုင်း 'where the conference room is' လို့ ရေးရပါတယ်။",
+      "srsSeed": {
+        "term": "Could you let me know + wh-word + S + V?",
+        "meaningMm": "...အကြောင်းကြားပေးလို့ရမလား (ယဉ်ကျေးသော indirect question)",
+        "exampleEn": "Could you let me know where the conference room is?"
+      }
+    },
+    {
+      "id": "b1-u1-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Polite Request with 'Would you mind'",
+      "titleMm": "'Would you mind' ဖြင့် ကွက်လပ်ဖြည့်ပါ",
+      "promptEn": "Type the correct verb form after 'Would you mind' (base verb: review).",
+      "promptMm": "'Would you mind' နောက်မှာ 'review' ရဲ့ မှန်ကန်တဲ့ ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Would you mind ",
+        " the attached agenda before noon?"
+      ],
+      "correctAnswers": ["reviewing"],
+      "hintMm": "'Would you mind' နောက်မှာ အမြဲတမ်း V-ing ပုံစံ လိုက်ရပါတယ်။",
+      "feedbackEn": "Correct! 'Would you mind + V-ing' ('reviewing') is polite and natural in workplace emails.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Would you mind' နောက်မှာ V-ing (reviewing) ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u1-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Polite Reschedule Request",
+      "titleMm": "အစည်းအဝေးအချိန်ပြောင်းရန် ယဉ်ကျေးဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to politely ask about rescheduling a call.",
+      "promptMm": "ဖုန်းခေါ်ဆိုမှုကို ရက်ရွှေ့လို့ရမရ ယဉ်ကျေးစွာ မေးတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့အစည်းအဝေးကို ကြာသပတေးနေ့ ပြောင်းရွှေ့လို့ရမလား သိချင်လို့ပါ။",
+      "scrambledWords": ["if", "wondering", "could", "I", "we", "was", "reschedule", "to", "Thursday."],
+      "correctOrder": ["I", "was", "wondering", "if", "we", "could", "reschedule", "to", "Thursday."],
+      "feedbackEn": "Excellent! 'I was wondering if we could...' is one of the most diplomatic B1 phrases.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'I was wondering if we could...' က လုပ်ငန်းခွင်မှာ အယဉ်ကျေးဆုံးနဲ့ အသုံးအများဆုံး စကားစုပါ။",
+      "srsSeed": {
+        "term": "I was wondering if we could...",
+        "meaningMm": "ကျွန်တော်တို့ ... လုပ်လို့ရမလား သိချင်လို့ပါ",
+        "exampleEn": "I was wondering if we could reschedule to Thursday."
+      }
+    },
+    {
+      "id": "b1-u1-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Could you let me know when the meeting starts? (S + V)",
+          "mm": "Indirect question ထဲတွင် သာမန် S + V အစီအစဉ်သုံးပါ"
+        },
+        {
+          "en": "I was wondering if we could reschedule...",
+          "mm": "ရက်ရွှေ့လို့ရမရ ယဉ်ကျေးစွာ မေးမြန်းခြင်း"
+        },
+        {
+          "en": "Would you mind + V-ing?",
+          "mm": "...လုပ်ပေးလို့ရမလား (V-ing အမြဲလိုက်)"
+        },
+        {
+          "en": "follow up on / attach / confirm / agenda / deadline",
+          "mm": "လုပ်ငန်းခွင် အီးမေးလ်နှင့် အစည်းအဝေး အဓိကဝေါဟာရများ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a real-speed (1.0x) weekly product sync meeting.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ပုံမှန်စကားပြောနှုန်း (1.0x) နဲ့ အပတ်စဉ်အလုပ်အစည်းအဝေးတစ်ခုကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

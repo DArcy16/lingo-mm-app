@@ -1,0 +1,209 @@
+{
+  "lessonId": "b2-u10-l3",
+  "unitId": "b2-u10",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Defending Ethical & Privacy Standards",
+  "titleMm": "ကျင့်ဝတ်နှင့် ကိုယ်ရေးလုံခြုံမှုစံနှုန်းများကို ပြောဆိုကာကွယ်ခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u10-l4",
+  "slides": [
+    {
+      "id": "b2-u10-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking with Ethical Clarity",
+      "titleMm": "ကျင့်ဝတ်ဆိုင်ရာ ရှင်းလင်းခိုင်မာစွာ ပြောဆိုခြင်း",
+      "scenarioEn": "In meetings, you may need to push back against risky data-sharing requests or reassure a concerned client about how their information is safeguarded.",
+      "scenarioMm": "အစည်းအဝေးများတွင် အန္တရာယ်ရှိသော ဒေတာမျှဝေမှုတောင်းဆိုချက်များကို ငြင်းဆိုရခြင်း သို့မဟုတ် စိုးရိမ်နေသောဖောက်သည်ကို ဒေတာလုံခြုံရေးအတွက် စိတ်ချစေရန် ရှင်းပြရခြင်းများ ကြုံရနိုင်သည်။",
+      "goalEn": "Deliver firm compliance boundaries diplomatically and handle client privacy questions confidently.",
+      "goalMm": "စည်းမျဉ်းဆိုင်ရာ ကန့်သတ်ချက်များကို ယဉ်ကျေးခိုင်မာစွာ ပြောဆိုတတ်ပြီး ဖောက်သည်မေးခွန်းများကို ယုံကြည်မှုရှိရှိ ဖြေကြားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u10-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Key Compliance Boundary Phrase",
+      "titleMm": "အဓိက စည်းမျဉ်းကန့်သတ်ချက် စကားစု",
+      "targetPhrase": "Under no circumstances should user data be shared without explicit consent.",
+      "syllables": "UN-der NO CIR-cum-stan-ces should U-ser DA-ta be SHARED with-OUT ex-PLI-cit con-SENT.",
+      "mmPhonetic": "အန်ဒါ နိုး ဆာကမ်စတန့်စ် ရှုဒ် ယူဇာ ဒေတာ ဘီ ရှဲဒ် ဝစ်သ်အောက် အိတ်စ်ပလစ်ဆစ် ကန်ဆန့်တ်။",
+      "meaningMm": "မည်သည့်အခြေအနေမျိုးတွင်မျှ တိကျသောသဘောတူညီချက်မရှိဘဲ အသုံးပြုသူဒေတာကို မမျှဝေသင့်ပါ။",
+      "usageTipMm": "'Under no circumstances' ကို တည်ငြိမ်ပြီး လေးနက်သောလေသံဖြင့် ဖိထွက်ပါက ဒေါသထွက်သည့်ပုံစံမဖြစ်ဘဲ ပရော်ဖက်ရှင်နယ်ကျကျ ခိုင်မာမှုကို ပြသနိုင်သည်။"
+    },
+    {
+      "id": "b2-u10-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Pushing Back Diplomatically",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၁ - ယဉ်ကျေးစွာ ကန့်ကွက်ခြင်း",
+      "promptEn": "Listen and shadow this diplomatic pushback at natural speed.",
+      "promptMm": "ယဉ်ကျေးခိုင်မာသော ကန့်ကွက်စကားကို သဘာဝအမြန်နှုန်းအတိုင်း လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "I understand the marketing goal, but we are legally obliged to obtain explicit consent first.",
+      "mmPhonetic": "အိုင် အန်ဒါစတန့်ဒ် သယ် မားကတ်တင်း ဂိုးလ်၊ ဘတ် ဝီ အာ လီဂယ်လီ အော့ဘလိုက်ဂျ်ဒ် တူ အော့ဘတိန်း အိတ်စ်ပလစ်ဆစ် ကန်ဆန့်တ် ဖတ်စ်တ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u10-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Reassuring a Client",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၂ - ဖောက်သည်ကို စိတ်ချစေခြင်း",
+      "promptEn": "Shadow this calm, reassuring explanation of data security.",
+      "promptMm": "ဒေတာလုံခြုံရေးအတွက် တည်ငြိမ်စွာ စိတ်ချစေသော ရှင်းပြချက်ကို လိုက်ဆိုပါ။",
+      "targetText": "All sensitive files are protected by encryption, and in the event of a breach, we notify clients immediately.",
+      "mmPhonetic": "အောလ် ဆန်ဆစ်တစ် ဖိုင်းလ်စ် အာ ပရိုတက်တက်ဒ် ဘိုင် အင်ခရစ်ပ်ရှင်၊ အန် အင် သယ် အီဗန့် အော့ဖ် အ ဘရိချ်၊ ဝီ နိုတီဖိုင်း ကလိုင်းယန့်စ် အီမီဒီယိတ်လီ။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u10-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Pushing Back on Data Sharing",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၁ - ဒေတာမျှဝေမှုကို ကန့်ကွက်ခြင်း",
+      "partnerName": "Ko Htet Aung",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Can we export our customer phone numbers and share them with an external ad agency to boost sales this week?",
+      "partnerLineMm": "ဒီတစ်ပတ် အရောင်းတက်အောင် ဖောက်သည်ဖုန်းနံပါတ်တွေကို ထုတ်ပြီး ပြင်ပကြော်ငြာအေဂျင်စီတစ်ခုနဲ့ မျှဝေလိုက်လို့ ရမလား။",
+      "userPromptEn": "Decline firmly and politely, explaining that sharing without consent violates compliance and creates liability.",
+      "userPromptMm": "သဘောတူညီချက်မရှိဘဲ မျှဝေခြင်းသည် စည်းမျဉ်းချိုးဖောက်ရာရောက်ပြီး ဥပဒေအရတာဝန်ရှိမှုဖြစ်စေကြောင်း ယဉ်ကျေးခိုင်မာစွာ ငြင်းဆိုပါ။",
+      "expectedKeywords": [
+        "consent",
+        "compliance",
+        "liability"
+      ]
+    },
+    {
+      "id": "b2-u10-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Answering a Client's Security Question",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၂ - ဖောက်သည်၏ လုံခြုံရေးမေးခွန်းကို ဖြေခြင်း",
+      "partnerName": "Ma Thinzar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Before our school signs up, how do you guarantee that student records stay safe if someone tries to hack your servers?",
+      "partnerLineMm": "ကျွန်မတို့ကျောင်း စာရင်းမသွင်းခင် တစ်ယောက်ယောက်က ဆာဗာကို ဟက်ဖို့ကြိုးစားရင် ကျောင်းသားမှတ်တမ်းတွေ လုံခြုံမယ်လို့ ဘယ်လိုအာမခံနိုင်မလဲ။",
+      "userPromptEn": "Reassure Ma Thinzar by mentioning encryption, strict staff access rules, and remaining accountable in the event of a breach.",
+      "userPromptMm": "ဒေတာကုဒ်ဝှက်ကာကွယ်ခြင်း၊ ဝန်ထမ်းဝင်ရောက်ခွင့်စည်းကမ်းနှင့် ဒေတာပေါက်ကြားမှုဖြစ်ပါက တာဝန်ခံမှုရှိကြောင်း ပြောပြ၍ စိတ်ချစေပါ။",
+      "expectedKeywords": [
+        "encryption",
+        "breach",
+        "accountable"
+      ]
+    },
+    {
+      "id": "b2-u10-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Most Diplomatic Refusal",
+      "titleMm": "အယဉ်ကျေးဆုံးနှင့် အခိုင်မာဆုံး ငြင်းဆိုချက်ကို ရွေးပါ",
+      "promptEn": "A teammate asks you to bypass privacy checks to save time. Which response is both professional and firm?",
+      "promptMm": "လုပ်ဖော်ကိုင်ဖက်တစ်ဦးက အချိန်ကုန်သက်သာအောင် ကိုယ်ရေးလုံခြုံမှုစစ်ဆေးချက်ကို ကျော်သွားရန် ပြောလာသည်။ မည်သည့်အဖြေက ပရော်ဖက်ရှင်နယ်ကျပြီး ခိုင်မာသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "No way, that's a terrible idea and you should know better.",
+          "textMm": "လုံးဝမဖြစ်နိုင်ဘူး၊ အဲဒါ အရမ်းဆိုးတဲ့အကြံပဲ။"
+        },
+        {
+          "id": "b",
+          "textEn": "I appreciate the tight deadline, but we cannot bypass compliance checks without exposing the team to legal liability.",
+          "textMm": "အချိန်ကပ်နေတာ နားလည်ပါတယ်၊ ဒါပေမဲ့ စည်းမျဉ်းစစ်ဆေးမှုကို ကျော်လိုက်ရင် အဖွဲ့အတွက် ဥပဒေဆိုင်ရာတာဝန်ရှိမှု ဖြစ်စေနိုင်လို့ မကျော်နိုင်ပါဘူး။"
+        },
+        {
+          "id": "c",
+          "textEn": "Maybe we can skip it just this once if nobody notices.",
+          "textMm": "ဘယ်သူမှ မသိရင် ဒီတစ်ခါတော့ ကျော်လိုက်ကြတာပေါ့။"
+        },
+        {
+          "id": "d",
+          "textEn": "Privacy rules are boring, so let's ask later.",
+          "textMm": "စည်းကမ်းတွေက ပျင်းဖို့ကောင်းတယ်၊ နောက်မှမေးကြမယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Well chosen! Acknowledging the deadline first lowers defensiveness while keeping the compliance boundary non-negotiable.",
+      "feedbackMm": "ရွေးချယ်မှု အလွန်ကောင်းပါတယ်။ အချိန်ကပ်နေကြောင်း အရင်နားလည်ပေးပြီးမှ စည်းမျဉ်းကန့်သတ်ချက်ကို ခိုင်မာစွာပြောခြင်းက ပရော်ဖက်ရှင်နယ်အကျဆုံးဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u10-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Speaking Functions",
+      "titleMm": "ပြောဆိုမှုရည်ရွယ်ချက်များကို တွဲစပ်ပါ",
+      "promptEn": "Match each spoken compliance phrase with its communicative purpose.",
+      "promptMm": "စကားစုတစ်ခုချင်းစီကို ၎င်း၏ပြောဆိုမှုရည်ရွယ်ချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "Under no circumstances should we...",
+          "rightMm": "လုံးဝမဖြစ်နိုင်သော တားမြစ်ချက်ကို အလေးပေးခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "We are legally obliged to...",
+          "rightMm": "ဥပဒေအရ မဖြစ်မနေလုပ်ဆောင်ရမည့် တာဝန်ကို ရှင်းပြခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "In the event of a breach, we...",
+          "rightMm": "အရေးပေါ်ဒေတာပေါက်ကြားမှု ဖြေရှင်းပုံကို အာမခံခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "I appreciate the urgency, however...",
+          "rightMm": "ယဉ်ကျေးစွာ အသိအမှတ်ပြုပြီးမှ ကန့်ကွက်ခြင်း"
+        }
+      ],
+      "feedbackEn": "Great matching! These four frames let you handle almost any workplace ethics or privacy conversation smoothly.",
+      "feedbackMm": "အားလုံးမှန်ကန်ပါတယ်။ ဒီစကားစု ၄ မျိုးက လုပ်ငန်းခွင်ကျင့်ဝတ်နဲ့ ကိုယ်ရေးလုံခြုံမှု ဆွေးနွေးပွဲတိုင်းမှာ အသုံးဝင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u10-l3-s9",
+      "type": "word_order",
+      "titleEn": "Assemble a Spoken Reassurance",
+      "titleMm": "စိတ်ချစေသော ပြောစကား တည်ဆောက်ပါ",
+      "promptEn": "Put the words in order to form a clear client reassurance.",
+      "promptMm": "ဖောက်သည်ကို စိတ်ချစေမည့် ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ကျွန်ုပ်တို့၏ စည်းမျဉ်းအရ ကိုယ်ရေးအချက်အလက်အားလုံးကို ကုဒ်ဝှက်ကာကွယ်ထားရမည်ဖြစ်သည်။",
+      "scrambledWords": [
+        "data",
+        "by",
+        "protected",
+        "must",
+        "All",
+        "encryption.",
+        "be",
+        "personal"
+      ],
+      "correctOrder": [
+        "All",
+        "personal",
+        "data",
+        "must",
+        "be",
+        "protected",
+        "by",
+        "encryption."
+      ],
+      "feedbackEn": "Clean and authoritative! Passive modals ('must be protected') sound objective and trustworthy to clients.",
+      "feedbackMm": "ရှင်းလင်းပြီး ယုံကြည်စိတ်ချရသော ဝါကျဖြစ်ပါတယ်။ Passive Modal ('must be protected') က ဖောက်သည်များအတွက် စိတ်ချမှုပေးသည်။"
+    },
+    {
+      "id": "b2-u10-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I appreciate the goal, but we are legally obliged to...",
+          "mm": "ရည်ရွယ်ချက်ကို နားလည်ပေမဲ့ ဥပဒေအရ ... လုပ်ဖို့ တာဝန်ရှိပါတယ်"
+        },
+        {
+          "en": "Under no circumstances should user data be shared...",
+          "mm": "မည်သည့်အခြေအနေမျိုးတွင်မျှ အသုံးပြုသူဒေတာကို မမျှဝေသင့်ပါ"
+        },
+        {
+          "en": "In the event of a breach, we notify clients immediately.",
+          "mm": "ဒေတာပေါက်ကြားမှုဖြစ်ပါက ဖောက်သည်များကို ချက်ချင်းအကြောင်းကြားပါသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read an editorial on why 'Agree and Continue' boxes matter more than most users realize.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် 'Agree and Continue' ခလုတ်များ၏ နောက်ကွယ်မှ ဒစ်ဂျစ်တယ်ကျင့်ဝတ်အကြောင်း ဆောင်းပါးတစ်ပုဒ်ကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

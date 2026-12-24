@@ -1,0 +1,240 @@
+{
+  "lessonId": "c1-u7-l2",
+  "unitId": "c1-u7",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Regional Energy Summit Briefing",
+  "titleMm": "ဒေသတွင်း စွမ်းအင်ထိပ်သီးအစည်းအဝေး ရှင်းလင်းတင်ပြချက်",
+  "xpReward": 25,
+  "nextLessonId": "c1-u7-l3",
+  "slides": [
+    {
+      "id": "c1-u7-l2-s1",
+      "type": "intro",
+      "titleEn": "Following Multi-Stakeholder Energy Debates",
+      "titleMm": "ကဏ္ဍစုံပါဝင်သော စွမ်းအင်ဆွေးနွေးပွဲကို နားထောင်လေ့လာခြင်း",
+      "scenarioEn": "Daw Khin Mar (Energy Policy Director), U Ye Htut (Grid Engineer), and Ko Sai Lin (Climate Finance Analyst) debate solar storage and subsidy reform.",
+      "scenarioMm": "ဒေါ်ခင်မာ (စွမ်းအင်မူဝါဒ ညွှန်ကြားရေးမှူး)၊ ဦးရဲထွဋ် (ဓာတ်အားလိုင်းအင်ဂျင်နီယာ) နှင့် ကိုစိုင်းလင်း (ရာသီဥတုဘဏ္ဍာရေး သုံးသပ်သူ) တို့က ဆိုလာသိုလှောင်မှုနှင့် ထောက်ပံ့ကြေးပြုပြင်ရေးကို ဆွေးနွေးနေကြသည်။",
+      "goalEn": "Catch exact financial figures, engineering caveats, and policy trade-offs at 1.05x speed.",
+      "goalMm": "1.05x အမြန်နှုန်းဖြင့် ပြောဆိုသော ဘဏ္ဍာရေးကိန်းဂဏန်းများ၊ အင်ဂျင်နီယာကန့်သတ်ချက်များနှင့် မူဝါဒအကျိုးအပြစ်များကို တိကျစွာ ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c1-u7-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Financing Compromise",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - ဘဏ္ဍာရေး ညှိနှိုင်းချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Listen without reading first. What percentage of diesel subsidies does Ko Sai Lin propose redirecting into village microgrids?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ ကိုစိုင်းလင်းက ဒီဇယ်ထောက်ပံ့ကြေး၏ မည်မျှရာခိုင်နှုန်းကို ကျေးရွာမိုက်ခရိုဂရစ်များထဲ ပြောင်းလဲထည့်ဝင်ရန် အဆိုပြုသနည်း။",
+      "transcript": [
+        {
+          "speaker": "Daw Khin Mar",
+          "gender": "female",
+          "en": "Faced with record summer temperatures, our national grid cannot absorb another year of peak cooling spikes without accelerating mitigation.",
+          "mm": "စံချိန်တင် နွေရာသီအပူချိန်တွေနဲ့ ရင်ဆိုင်နေရတာမို့ ကျွန်မတို့ရဲ့ အမျိုးသားဓာတ်အားလိုင်းက ထိခိုက်မှုလျော့ပါးစေရေးကို အရှိန်မမြှင့်ဘဲ နောက်တစ်နှစ်စာ အအေးပေးစနစ် လျှပ်စစ်သုံးစွဲမှုမြင့်တက်တာကို ခံနိုင်ရည်ရှိတော့မှာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "speaker": "U Ye Htut",
+          "gender": "male",
+          "en": "True, Director, yet expanding solar capacity is only viable insofar as we pair it with utility-scale battery storage to smooth out intermittent output.",
+          "mm": "မှန်ပါတယ် ညွှန်ကြားရေးမှူးကြီး၊ ဒါပေမဲ့ ဆိုလာစွမ်းအင် တိုးချဲ့တာဟာ အဆက်မပြတ်မဟုတ်တဲ့ ဓာတ်အားထုတ်လုပ်မှုကို ညှိပေးနိုင်မယ့် ကြီးမားတဲ့ ဘက်ထရီသိုလှောင်မှုစနစ်နဲ့ တွဲဖက်လုပ်ဆောင်နိုင်သမျှ အတိုင်းအတာအထိသာ လက်တွေ့အဆင်ပြေမှာပါ။"
+        },
+        {
+          "speaker": "Ko Sai Lin",
+          "gender": "male",
+          "en": "From a financing standpoint, battery costs have fallen forty-five percent in three years. What stalls investment is the outdated fossil-fuel subsidy structure.",
+          "mm": "ဘဏ္ဍာရေးရှုထောင့်က ကြည့်ရင်တော့ ဘက်ထရီကုန်ကျစရိတ်က သုံးနှစ်အတွင်း ၄၅ ရာခိုင်နှုန်းအထိ ကျဆင်းသွားပါပြီ။ ရင်းနှီးမြှုပ်နှံမှုကို နှောင့်နှေးစေတာက ခေတ်နောက်ကျနေတဲ့ ရုပ်ကြွင်းလောင်စာ ထောက်ပံ့ကြေးစနစ်ပါ။"
+        },
+        {
+          "speaker": "Daw Khin Mar",
+          "gender": "female",
+          "en": "We have to tread carefully there. We cannot decarbonize heavy industry at the expense of rural energy affordability or small-business stability.",
+          "mm": "အဲဒီအပိုင်းမှာ ကျွန်မတို့ သတိထားကိုင်တွယ်ရပါမယ်။ ကျေးလက်လျှပ်စစ်ဈေးနှုန်း သက်သာမှုနဲ့ အသေးစားလုပ်ငန်းတွေရဲ့ တည်ငြိမ်မှုကို စတေးပြီး အကြီးစားစက်မှုလုပ်ငန်းတွေကို ကာဗွန်လျှော့ချလို့ မရပါဘူး။"
+        },
+        {
+          "speaker": "Ko Sai Lin",
+          "gender": "male",
+          "en": "That is why phased reform matters. If we redirect just thirty percent of diesel subsidies into village microgrids, rural resilience actually improves.",
+          "mm": "ဒါကြောင့် အဆင့်လိုက် ပြုပြင်ပြောင်းလဲဖို့ အရေးကြီးတာပါ။ ဒီဇယ်ထောက်ပံ့ကြေးရဲ့ ၃၀ ရာခိုင်နှုန်းလောက်ကိုပဲ ကျေးရွာမိုက်ခရိုဂရစ်တွေထဲ ပြောင်းလဲထည့်ဝင်လိုက်ရင် ကျေးလက်ရဲ့ ကြံ့ကြံ့ခံနိုင်စွမ်းက ပိုတောင်ကောင်းလာမှာပါ။"
+        },
+        {
+          "speaker": "U Ye Htut",
+          "gender": "male",
+          "en": "I can back that plan. Left unchecked, diesel import bills will keep draining reserves while leaving remote townships vulnerable to every monsoon outage.",
+          "mm": "အဲဒီအစီအစဉ်ကို ကျွန်တော် ထောက်ခံနိုင်ပါတယ်။ မထိန်းချုပ်ဘဲ ထားမယ်ဆိုရင် ဒီဇယ်တင်သွင်းမှုစရိတ်တွေက နိုင်ငံခြားအရန်ငွေကို ဆက်လက်ကုန်ခန်းစေပြီး ဝေးလံတဲ့မြို့နယ်တွေကလည်း မုတ်သုံမီးပြတ်တိုင်း အခက်တွေ့နေရဦးမှာပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u7-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Policy Scoping & Trade-Offs",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - မူဝါဒကန့်သတ်ချက်နှင့် အကျိုးအပြစ်များကို လေ့လာပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Follow the transcript and notice how the speakers use 'Faced with', 'insofar as', 'at the expense of', and 'Left unchecked'.",
+      "contextHintMm": "စာသားကို လိုက်ကြည့်ရင်း ပြောဆိုသူများက 'Faced with'၊ 'insofar as'၊ 'at the expense of' နှင့် 'Left unchecked' တို့ကို မည်သို့ အသုံးပြုသည်ကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Khin Mar",
+          "gender": "female",
+          "en": "Faced with record summer temperatures, our national grid cannot absorb another year of peak cooling spikes without accelerating mitigation.",
+          "mm": "စံချိန်တင် နွေရာသီအပူချိန်တွေနဲ့ ရင်ဆိုင်နေရတာမို့ ကျွန်မတို့ရဲ့ အမျိုးသားဓာတ်အားလိုင်းက ထိခိုက်မှုလျော့ပါးစေရေးကို အရှိန်မမြှင့်ဘဲ နောက်တစ်နှစ်စာ အအေးပေးစနစ် လျှပ်စစ်သုံးစွဲမှုမြင့်တက်တာကို ခံနိုင်ရည်ရှိတော့မှာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "speaker": "U Ye Htut",
+          "gender": "male",
+          "en": "True, Director, yet expanding solar capacity is only viable insofar as we pair it with utility-scale battery storage to smooth out intermittent output.",
+          "mm": "မှန်ပါတယ် ညွှန်ကြားရေးမှူးကြီး၊ ဒါပေမဲ့ ဆိုလာစွမ်းအင် တိုးချဲ့တာဟာ အဆက်မပြတ်မဟုတ်တဲ့ ဓာတ်အားထုတ်လုပ်မှုကို ညှိပေးနိုင်မယ့် ကြီးမားတဲ့ ဘက်ထရီသိုလှောင်မှုစနစ်နဲ့ တွဲဖက်လုပ်ဆောင်နိုင်သမျှ အတိုင်းအတာအထိသာ လက်တွေ့အဆင်ပြေမှာပါ။"
+        },
+        {
+          "speaker": "Ko Sai Lin",
+          "gender": "male",
+          "en": "From a financing standpoint, battery costs have fallen forty-five percent in three years. What stalls investment is the outdated fossil-fuel subsidy structure.",
+          "mm": "ဘဏ္ဍာရေးရှုထောင့်က ကြည့်ရင်တော့ ဘက်ထရီကုန်ကျစရိတ်က သုံးနှစ်အတွင်း ၄၅ ရာခိုင်နှုန်းအထိ ကျဆင်းသွားပါပြီ။ ရင်းနှီးမြှုပ်နှံမှုကို နှောင့်နှေးစေတာက ခေတ်နောက်ကျနေတဲ့ ရုပ်ကြွင်းလောင်စာ ထောက်ပံ့ကြေးစနစ်ပါ။"
+        },
+        {
+          "speaker": "Daw Khin Mar",
+          "gender": "female",
+          "en": "We have to tread carefully there. We cannot decarbonize heavy industry at the expense of rural energy affordability or small-business stability.",
+          "mm": "အဲဒီအပိုင်းမှာ ကျွန်မတို့ သတိထားကိုင်တွယ်ရပါမယ်။ ကျေးလက်လျှပ်စစ်ဈေးနှုန်း သက်သာမှုနဲ့ အသေးစားလုပ်ငန်းတွေရဲ့ တည်ငြိမ်မှုကို စတေးပြီး အကြီးစားစက်မှုလုပ်ငန်းတွေကို ကာဗွန်လျှော့ချလို့ မရပါဘူး။"
+        },
+        {
+          "speaker": "Ko Sai Lin",
+          "gender": "male",
+          "en": "That is why phased reform matters. If we redirect just thirty percent of diesel subsidies into village microgrids, rural resilience actually improves.",
+          "mm": "ဒါကြောင့် အဆင့်လိုက် ပြုပြင်ပြောင်းလဲဖို့ အရေးကြီးတာပါ။ ဒီဇယ်ထောက်ပံ့ကြေးရဲ့ ၃၀ ရာခိုင်နှုန်းလောက်ကိုပဲ ကျေးရွာမိုက်ခရိုဂရစ်တွေထဲ ပြောင်းလဲထည့်ဝင်လိုက်ရင် ကျေးလက်ရဲ့ ကြံ့ကြံ့ခံနိုင်စွမ်းက ပိုတောင်ကောင်းလာမှာပါ။"
+        },
+        {
+          "speaker": "U Ye Htut",
+          "gender": "male",
+          "en": "I can back that plan. Left unchecked, diesel import bills will keep draining reserves while leaving remote townships vulnerable to every monsoon outage.",
+          "mm": "အဲဒီအစီအစဉ်ကို ကျွန်တော် ထောက်ခံနိုင်ပါတယ်။ မထိန်းချုပ်ဘဲ ထားမယ်ဆိုရင် ဒီဇယ်တင်သွင်းမှုစရိတ်တွေက နိုင်ငံခြားအရန်ငွေကို ဆက်လက်ကုန်ခန်းစေပြီး ဝေးလံတဲ့မြို့နယ်တွေကလည်း မုတ်သုံမီးပြတ်တိုင်း အခက်တွေ့နေရဦးမှာပါ။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u7-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Clarity in Climate & Engineering Vocabulary",
+      "titleMm": "ရာသီဥတုနှင့် အင်ဂျင်နီယာ ဝေါဟာရ အသံထွက် ကြည်လင်မှု",
+      "focusSound": "Stress & vowel clarity in in-ter-MIT-tent, re-SIL-ience & VI-a-ble",
+      "tipEn": "Watch out for three high-frequency C1 words: 'intermittent' stresses the THIRD syllable (in-ter-MIT-tent); 'resilience' has a crisp /z/ sound and stresses the SECOND syllable (re-ZIL-yuhns); and 'viable' starts with a long /vaɪ/ (VAI-uh-buhl), not 'vee-able'.",
+      "tipMm": "အသုံးများသော C1 ဝေါဟာရ ၃ လုံးကို သတိပြုပါ - 'intermittent' (အင်-တာ-မစ်-တန့်) တွင် တတိယအသံကို ဖိပါ၊ 'resilience' (ရီ-ဇီလ်-ယန့်စ်) တွင် /z/ သံထွက်ပြီး ဒုတိယအသံကို ဖိပါ၊ 'viable' (ဗိုင်း-အ-ဘယ်လ်) ကို 'ဗီ-အေ-ဘယ်လ်' ဟု မထွက်ဘဲ ပထမအသံ /vaɪ/ ဖြင့် ရှင်းရှင်းထွက်ပါ။",
+      "examples": [
+        {
+          "word": "intermittent",
+          "ipa": "/ˌɪn.təˈmɪt.ənt/",
+          "mmGuide": "အင်-တာ-မစ်-တန့် (တတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "resilience",
+          "ipa": "/rɪˈzɪl.jəns/",
+          "mmGuide": "ရီ-ဇီလ်-ယန့်စ် (/z/ သံဖြင့် ဒုတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "viable",
+          "ipa": "/ˈvaɪ.ə.bəl/",
+          "mmGuide": "ဗိုင်း-အ-ဘယ်လ် (ပထမအသံ 'ဗိုင်း' ဖိပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c1-u7-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Engineering Precondition",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ - အင်ဂျင်နီယာဆိုင်ရာ ကြိုတင်သတ်မှတ်ချက်",
+      "promptEn": "According to U Ye Htut, what makes expanding solar capacity genuinely viable?",
+      "promptMm": "ဦးရဲထွဋ်၏ အဆိုအရ ဆိုလာစွမ်းအင်တိုးချဲ့မှုသည် မည်သည့်အချက်နှင့် တွဲဖက်မှသာ လက်တွေ့အဆင်ပြေနိုင်မည်နည်း။",
+      "audioText": "True, Director, yet expanding solar capacity is only viable insofar as we pair it with utility-scale battery storage to smooth out intermittent output.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Eliminating all industrial cooling during summer",
+          "textMm": "နွေရာသီတွင် စက်မှုအအေးပေးစနစ်အားလုံးကို ပိတ်ပစ်ခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "Pairing it with utility-scale battery storage to smooth intermittent output",
+          "textMm": "အဆက်မပြတ်မဟုတ်သော ထုတ်လုပ်မှုကို ညှိပေးရန် ကြီးမားသော ဘက်ထရီသိုလှောင်မှုစနစ်နှင့် တွဲဖက်ခြင်း"
+        },
+        {
+          "id": "c",
+          "textEn": "Doubling fossil-fuel subsidies for diesel imports",
+          "textMm": "ဒီဇယ်တင်သွင်းမှုအတွက် ထောက်ပံ့ကြေးကို နှစ်ဆတိုးမြှင့်ခြင်း"
+        },
+        {
+          "id": "d",
+          "textEn": "Disconnecting rural villages from all power sources",
+          "textMm": "ကျေးလက်ရွာများကို လျှပ်စစ်အရင်းအမြစ်အားလုံးမှ ဖြတ်တောက်ခြင်း"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! U Ye Htut scopes solar viability with 'insofar as we pair it with utility-scale battery storage'.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ ဦးရဲထွဋ်က 'insofar as we pair it with utility-scale battery storage' ဟု ဆိုလာ၏ လက်တွေ့အဆင်ပြေမှုကို ဘက်ထရီသိုလှောင်မှုနှင့် ချိတ်ဆက်ပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c1-u7-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Battery Price Trend",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ - ဘက်ထရီဈေးနှုန်း အခြေအနေ",
+      "promptEn": "Listen to Ko Sai Lin's financing update and decide whether the statement is True or False.",
+      "promptMm": "ကိုစိုင်းလင်း၏ ဘဏ္ဍာရေးရှင်းလင်းချက်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "audioText": "From a financing standpoint, battery costs have fallen forty-five percent in three years. What stalls investment is the outdated fossil-fuel subsidy structure.",
+      "statementEn": "Ko Sai Lin says rising battery prices are the primary reason clean-energy investment has stalled.",
+      "statementMm": "ဘက်ထရီဈေးနှုန်းများ မြင့်တက်နေခြင်းသည် သန့်ရှင်းသောစွမ်းအင် ရင်းနှီးမြှုပ်နှံမှု နှောင့်နှေးရသည့် အဓိကအကြောင်းရင်းဖြစ်ကြောင်း ကိုစိုင်းလင်းက ပြောသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Battery costs actually fell 45% in three years; he points to the outdated fossil-fuel subsidy structure as the real bottleneck.",
+      "feedbackMm": "မှားပါသည်။ ဘက်ထရီကုန်ကျစရိတ်သည် ၃ နှစ်အတွင်း ၄၅% ကျဆင်းသွားပြီး ရင်းနှီးမြှုပ်နှံမှု နှောင့်နှေးရသည့် အဓိကအကြောင်းရင်းမှာ ခေတ်နောက်ကျနေသော ရုပ်ကြွင်းလောင်စာ ထောက်ပံ့ကြေးစနစ်ဖြစ်ကြောင်း သူက ပြောခဲ့သည်။"
+    },
+    {
+      "id": "c1-u7-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capture the Policy Trade-Off",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ - မူဝါဒအကျိုးအပြစ် စကားလုံးများကို ဖြည့်ပါ",
+      "promptEn": "Listen carefully and type the two exact words Daw Khin Mar uses.",
+      "promptMm": "သေချာနားထောင်ပြီး ဒေါ်ခင်မာ အသုံးပြုသွားသော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "audioText": "We cannot decarbonize heavy industry at the expense of rural energy affordability or small-business stability.",
+      "mode": "type",
+      "sentenceParts": [
+        "We cannot ",
+        " heavy industry at the ",
+        " of rural energy affordability."
+      ],
+      "correctAnswers": [
+        "decarbonize",
+        "expense"
+      ],
+      "hintMm": "ပထမကွက်လပ် 'ကာဗွန်လျှော့ချဖယ်ရှားသည်' (d...) နှင့် ဒုတိယကွက်လပ် '...ကို စတေး၍' (e...) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! Balancing decarbonization with social affordability is a central theme of C1 climate-policy discourse.",
+      "feedbackMm": "မှန်ကန်ပါသည်။ ကာဗွန်လျှော့ချရေးနှင့် လူမှုရေးအရ တတ်နိုင်မှုကို ချိန်ညှိခြင်းသည် C1 ရာသီဥတုမူဝါဒ ဆွေးနွေးမှုများ၏ အဓိကအချက်ဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u7-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Complete",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "Faced with record summer temperatures…",
+          "mm": "စံချိန်တင် နွေရာသီအပူချိန်များနှင့် ရင်ဆိုင်နေရသဖြင့်..."
+        },
+        {
+          "en": "viable insofar as we pair it with battery storage",
+          "mm": "ဘက်ထရီသိုလှောင်မှုနှင့် တွဲဖက်နိုင်သမျှ အတိုင်းအတာအထိသာ လက်တွေ့အဆင်ပြေသည်"
+        },
+        {
+          "en": "cannot decarbonize at the expense of affordability",
+          "mm": "ဈေးနှုန်းသက်သာမှုကို စတေး၍ ကာဗွန်မလျှော့ချနိုင်ပါ"
+        },
+        {
+          "en": "Left unchecked, diesel import bills will drain reserves",
+          "mm": "မထိန်းချုပ်ဘဲ ထားပါက ဒီဇယ်တင်သွင်းစရိတ်များက အရန်ငွေကို ကုန်ခန်းစေမည်"
+        }
+      ],
+      "closingNoteEn": "Next, practice defending phased energy transitions and microgrid viability in Speaking roleplays.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အဆင့်လိုက် စွမ်းအင်အသွင်ကူးပြောင်းမှုနှင့် မိုက်ခရိုဂရစ်များ၏ လက်တွေ့အသုံးဝင်ပုံကို စကားပြောသရုပ်ဆောင် လေ့ကျင့်ကြပါမည်။"
+    }
+  ]
+}

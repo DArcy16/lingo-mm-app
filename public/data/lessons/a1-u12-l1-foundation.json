@@ -1,0 +1,205 @@
+{
+  "lessonId": "a1-u12-l1",
+  "unitId": "a1-u12",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Plans & Weekend Trips: Foundation & Core Vocab",
+  "titleMm": "အစီအစဉ်များနှင့် စနေတနင်္ဂနွေ ခရီးစဉ်များ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u12-l2",
+  "slides": [
+    {
+      "id": "a1-u12-l1-s1",
+      "type": "intro",
+      "titleEn": "Ready for a Weekend Trip?",
+      "titleMm": "ပိတ်ရက်ခရီးထွက်ဖို့ အဆင်သင့်ပဲလား?",
+      "scenarioEn": "Welcome to the final unit of A1! Let's learn essential travel words and how to talk about your future plans with 'going to'.",
+      "scenarioMm": "A1 အဆင့်ရဲ့ နောက်ဆုံးအခန်းကနေ ကြိုဆိုပါတယ်! ခရီးသွားဝေါဟာရတွေနဲ့ အနာဂတ်အစီအစဉ်တွေကို 'going to' သုံးပြီး ဘယ်လိုပြောမလဲ လေ့လာကြရအောင်။",
+      "goalEn": "Name travel essentials and talk about future plans using 'be going to + Verb'.",
+      "goalMm": "ခရီးသွားဝေါဟာရတွေကို ပြောတတ်ပြီး 'be going to + Verb' နဲ့ အနာဂတ်အစီအစဉ်တွေကို မှန်ကန်စွာ ပြောတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "trip", "mm": "ခရီးစဉ်", "phonetic": "ထရစ်ပ်" },
+        { "word": "tomorrow", "mm": "မနက်ဖြန်", "phonetic": "တူမောရိုး" },
+        { "word": "ticket", "mm": "လက်မှတ်", "phonetic": "တစ်ကက်" },
+        { "word": "hotel", "mm": "ဟိုတယ်", "phonetic": "ဟိုတယ်လ်" }
+      ]
+    },
+    {
+      "id": "a1-u12-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Plans & Travel Words",
+      "titleMm": "အစီအစဉ်နှင့် ခရီးသွား ဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "plan",
+          "partOfSpeech": "noun / verb",
+          "phonetic": "/plæn/",
+          "mm": "အစီအစဉ် / စီစဉ်သည်",
+          "exampleEn": "What is your plan for Saturday?",
+          "exampleMm": "စနေနေ့အတွက် မင်းအစီအစဉ်က ဘာလဲ?"
+        },
+        {
+          "id": "v2",
+          "word": "trip",
+          "partOfSpeech": "noun",
+          "phonetic": "/trɪp/",
+          "mm": "ခရီးစဉ် / ခရီးတို",
+          "exampleEn": "We are planning a weekend trip to Bagan.",
+          "exampleMm": "ကျွန်တော်တို့ ပုဂံကို ပိတ်ရက်ခရီးတိုသွားဖို့ စီစဉ်နေတယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "tomorrow",
+          "partOfSpeech": "adverb / noun",
+          "phonetic": "/təˈmɒr.əʊ/",
+          "mm": "မနက်ဖြန်",
+          "exampleEn": "I am going to wake up early tomorrow.",
+          "exampleMm": "မနက်ဖြန် ကျွန်တော် စောစောထမယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "next week",
+          "partOfSpeech": "time phrase",
+          "phonetic": "/nekst wiːk/",
+          "mm": "နောက်တစ်ပတ်",
+          "exampleEn": "She is going to visit Mandalay next week.",
+          "exampleMm": "နောက်တစ်ပတ်ကျရင် သူမ မန္တလေးကို သွားလည်မယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "pack",
+          "partOfSpeech": "verb",
+          "phonetic": "/pæk/",
+          "mm": "အထုပ်အပိုးထည့်သည်",
+          "exampleEn": "Please pack your clothes tonight.",
+          "exampleMm": "ဒီည အဝတ်အစားတွေ အထုပ်ထည့်ထားနော်။"
+        },
+        {
+          "id": "v6",
+          "word": "ticket",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈtɪk.ɪt/",
+          "mm": "လက်မှတ်",
+          "exampleEn": "We are going to buy bus tickets online.",
+          "exampleMm": "ကျွန်တော်တို့ အွန်လိုင်းကနေ ကားလက်မှတ်ဝယ်ကြမယ်။"
+        },
+        {
+          "id": "v7",
+          "word": "beach",
+          "partOfSpeech": "noun",
+          "phonetic": "/biːtʃ/",
+          "mm": "ကမ်းခြေ",
+          "exampleEn": "They are going to relax at the beach.",
+          "exampleMm": "သူတို့ ကမ်းခြေမှာ အပန်းဖြေအနားယူကြမယ်။"
+        },
+        {
+          "id": "v8",
+          "word": "hotel",
+          "partOfSpeech": "noun",
+          "phonetic": "/həʊˈtel/",
+          "mm": "ဟိုတယ်",
+          "exampleEn": "The hotel is near the beach.",
+          "exampleMm": "ဟိုတယ်က ကမ်းခြေနဲ့ နီးတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u12-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Future Plans with 'be going to'",
+      "titleMm": "'be going to' ဖြင့် အနာဂတ်အစီအစဉ် ပြောနည်း",
+      "ruleTitleEn": "Subject + am / is / are + going to + Base Verb",
+      "ruleTitleMm": "ကတ္တား + am / is / are + going to + မူရင်းကြိယာ",
+      "explanationEn": "Use 'am / is / are + going to + base verb' to talk about plans you already decided. Never add '-s' or '-ing' to the verb after 'going to'!",
+      "explanationMm": "ကြိုတင်စီစဉ်ထားတဲ့ အနာဂတ်အစီအစဉ်တွေကို ပြောချင်ရင် 'am / is / are + going to + မူရင်းကြိယာ' ကို သုံးပါ။ 'going to' နောက်က ကြိယာကို မူရင်းအတိုင်းပဲ ထားရပါတယ်။",
+      "formula": "I am / He-She is / We-You-They are + going to + Verb",
+      "examples": [
+        {
+          "en": "I am going to pack my bag tonight.",
+          "mm": "ဒီည ကျွန်တော် အိတ်ထုပ်ပိုးမယ်။",
+          "highlight": "am going to pack"
+        },
+        {
+          "en": "She is going to visit Pyin Oo Lwin.",
+          "mm": "သူမ ပြင်ဦးလွင်ကို သွားလည်မယ်။",
+          "highlight": "is going to visit"
+        },
+        {
+          "en": "We are going to stay at a hotel.",
+          "mm": "ကျွန်တော်တို့ ဟိုတယ်မှာ တည်းကြမယ်။",
+          "highlight": "are going to stay"
+        }
+      ]
+    },
+    {
+      "id": "a1-u12-l1-s4",
+      "type": "match_pairs",
+      "titleEn": "Match Travel Words",
+      "titleMm": "ခရီးသွားဝေါဟာရများကို တွဲပါ",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "trip", "rightText": "ခရီးစဉ်", "audioText": "trip" },
+        { "id": "p2", "leftText": "tomorrow", "rightText": "မနက်ဖြန်", "audioText": "tomorrow" },
+        { "id": "p3", "leftText": "pack", "rightText": "အထုပ်အပိုးထည့်သည်", "audioText": "pack" },
+        { "id": "p4", "leftText": "ticket", "rightText": "လက်မှတ်", "audioText": "ticket" },
+        { "id": "p5", "leftText": "beach", "rightText": "ကမ်းခြေ", "audioText": "beach" }
+      ],
+      "feedbackEn": "Awesome! You know all five travel essentials.",
+      "feedbackMm": "တော်လိုက်တာ! ခရီးသွားဝေါဟာရ ၅ လုံးစလုံး မှန်အောင်တွဲနိုင်ခဲ့တယ်။",
+      "srsSeed": {
+        "term": "pack",
+        "meaningMm": "အထုပ်အပိုးထည့်သည်",
+        "exampleEn": "I am going to pack my bag tonight."
+      }
+    },
+    {
+      "id": "a1-u12-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Choose 'am', 'is', or 'are'",
+      "titleMm": "'am', 'is', 'are' ရွေးဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the future plan sentence for 'We'.",
+      "promptMm": "'We' နဲ့ ကိုက်ညီတဲ့စကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["We ", " going to visit Bagan next week."],
+      "correctAnswers": ["are"],
+      "wordBank": ["are", "is", "am"],
+      "hintMm": "'We' (ကျွန်တော်တို့) နဲ့ ဘယ်တစ်ခုတွဲသုံးမလဲ?",
+      "feedbackEn": "Spot on! With 'We / You / They', use 'are going to'.",
+      "feedbackMm": "မှန်ပါတယ်! 'We' နဲ့တွဲတဲ့အခါ 'are going to' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "We are going to visit...",
+        "meaningMm": "ကျွန်တော်တို့ ...ကို သွားလည်ကြမယ်",
+        "exampleEn": "We are going to visit Bagan next week."
+      }
+    },
+    {
+      "id": "a1-u12-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build the Future Plan",
+      "titleMm": "အနာဂတ်အစီအစဉ် ဝါကျစီပါ",
+      "promptEn": "Tap the tiles in order to make a clear plan sentence.",
+      "promptMm": "မနက်ဖြန် ကားလက်မှတ်ဝယ်မယ်လို့ ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "မနက်ဖြန် ကျွန်တော် ကားလက်မှတ်တစ်စောင် ဝယ်မယ်။",
+      "scrambledWords": ["tomorrow.", "a bus ticket", "am going to buy", "I"],
+      "correctOrder": ["I", "am going to buy", "a bus ticket", "tomorrow."],
+      "feedbackEn": "Great! 'I' + 'am going to buy' + 'a bus ticket' + 'tomorrow.'",
+      "feedbackMm": "အရမ်းကောင်းတယ်! 'I' + 'am going to buy' + 'a bus ticket' + 'tomorrow.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u12-l1-s7",
+      "type": "recap",
+      "titleEn": "Lesson 1 Cheat Sheet",
+      "titleMm": "သင်ခန်းစာ (၁) အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "plan / trip / ticket / hotel / beach", "mm": "အစီအစဉ် / ခရီးစဉ် / လက်မှတ် / ဟိုတယ် / ကမ်းခြေ" },
+        { "en": "tomorrow / next week", "mm": "မနက်ဖြန် / နောက်တစ်ပတ်" },
+        { "en": "I am going to pack my bag.", "mm": "ကျွန်တော် အိတ်ထုပ်ပိုးမယ်။" },
+        { "en": "We are going to visit Bagan.", "mm": "ကျွန်တော်တို့ ပုဂံကို သွားလည်ကြမယ်။" }
+      ],
+      "closingNoteEn": "Next, listen to three friends planning a weekend trip to Pyin Oo Lwin!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ သူငယ်ချင်းသုံးယောက် ပြင်ဦးလွင်ခရီးစဉ်အတွက် စီစဉ်နေတာကို နားထောင်ကြမယ်!"
+    }
+  ]
+}

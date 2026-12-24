@@ -1,0 +1,140 @@
+{
+  "lessonId": "b1-u5-l4",
+  "unitId": "b1-u5",
+  "level": "B1",
+  "skill": "reading",
+  "titleEn": "News, Processes & Passive Voice: Reading Comprehension",
+  "titleMm": "သတင်းများ၊ လုပ်ငန်းစဉ်များနှင့် Passive Voice — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "b1-u5-l5",
+  "slides": [
+    {
+      "id": "b1-u5-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading: From Shan Hills to Global Cafes",
+      "titleMm": "အဖတ်စွမ်းရည် — ရှမ်းတောင်တန်းမှ ကမ္ဘာ့ကော်ဖီဆိုင်များဆီသို့",
+      "scenarioEn": "Read a feature article explaining the step-by-step process behind Myanmar's award-winning specialty coffee. Notice how Passive Voice guides the reader smoothly through each stage.",
+      "scenarioMm": "ဆုတံဆိပ်ရ မြန်မာ့အထူးတန်းကော်ဖီ ထုတ်လုပ်မှုအဆင့်ဆင့်အကြောင်း ဆောင်းပါးကို ဖတ်ပါ။ Passive Voice တွေက အဆင့်တစ်ခုချင်းစီကို ဘယ်လိုရှင်းလင်းစေသလဲ သတိထားကြည့်ပါ။",
+      "goalEn": "Follow a multi-step industrial/agricultural process and decode B1 production vocabulary.",
+      "goalMm": "ထုတ်လုပ်မှုလုပ်ငန်းစဉ် အဆင့်ဆင့်နှင့် B1 ထုတ်လုပ်ရေးဝေါဟာရများကို ဖတ်ရှုနားလည်မည်။"
+    },
+    {
+      "id": "b1-u5-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "How Myanmar Specialty Coffee Reaches Global Cafes",
+      "titleMm": "မြန်မာ့အထူးတန်းကော်ဖီ ကမ္ဘာ့ကော်ဖီဆိုင်များဆီ ရောက်ရှိပုံ",
+      "format": "article",
+      "senderOrAuthor": "Business & Craft • Myanmar Weekly",
+      "paragraphs": [
+        {
+          "en": "High in the cool hills of Ywangan and Pyin Oo Lwin, thousands of smallholder farms grow Arabica coffee sustainably under shade trees. Every winter, only the ripest red coffee cherries are harvested by hand to protect their sweet flavor.",
+          "mm": "ရွာငံနဲ့ ပြင်ဦးလွင်ရဲ့ အေးမြတဲ့တောင်ကုန်းမြင့်တွေမှာ တောင်သူငယ်ထောင်ပေါင်းများစွာက အရိပ်ပင်တွေအောက်မှာ Arabica ကော်ဖီကို ရေရှည်တည်တံ့စွာ စိုက်ပျိုးကြပါတယ်။ ဆောင်းရာသီတိုင်း အချိုအရသာမပျက်အောင် အမှည့်ဆုံးကော်ဖီသီးနီနီတွေကိုပဲ လက်နဲ့ရွေးခူးကြပါတယ်။"
+        },
+        {
+          "en": "Right after picking, the cherries are taken to local washing stations where they are sorted carefully by hand and water tanks. Next, the beans are spread across raised bamboo beds and dried naturally in the sun for two to three weeks.",
+          "mm": "ခူးပြီးတာနဲ့ ကော်ဖီသီးတွေကို ဒေသတွင်းဆေးကြောရေးစခန်းတွေဆီ ပို့ပြီး လက်နဲ့ရော ရေကန်တွေနဲ့ပါ သေချာရွေးထုတ်သန့်စင်ကြပါတယ်။ ပြီးမှ ဝါးစင်မြင့်တွေပေါ်မှာ ဖြန့်ပြီး နေရောင်ခြည်နဲ့ နှစ်ပတ်ကနေ သုံးပတ်အထိ သဘာဝအတိုင်း အခြောက်လှန်းကြပါတယ်။"
+        },
+        {
+          "en": "Before any batch is exported, sample beans are roasted and scored by certified tasters to guarantee high quality. Only lots that score above 80 points are labeled as 'specialty grade' and sealed in moisture-proof bags.",
+          "mm": "ပြည်ပမတင်ပို့ခင် နမူနာကော်ဖီစေ့တွေကို လှော်ပြီး အသိအမှတ်ပြု အရသာစမ်းသပ်သူတွေက အရည်အသွေးအာမခံနိုင်ဖို့ အမှတ်ပေးစစ်ဆေးကြပါတယ်။ အမှတ် ၈၀ အထက်ရတဲ့ ကော်ဖီတွေကိုပဲ 'specialty grade' တံဆိပ်ကပ်ပြီး အစိုဓာတ်ကာအိတ်တွေနဲ့ ထုပ်ပိုးကြပါတယ်။"
+        },
+        {
+          "en": "Finally, the green beans are packaged in Yangon and shipped to specialty roasters in Tokyo, Seoul, and Melbourne. Thanks to this careful process, Myanmar coffee has been recognized internationally and now earns farmers far better prices than ten years ago.",
+          "mm": "နောက်ဆုံးမှာတော့ ကော်ဖီစေ့စိမ်းတွေကို ရန်ကုန်မှာထုပ်ပိုးပြီး တိုကျို၊ ဆိုးလ်နဲ့ မဲလ်ဘုန်းက ကော်ဖီလှော်လုပ်ငန်းတွေဆီ သင်္ဘောနဲ့တင်ပို့ကြပါတယ်။ ဒီစနစ်ကျတဲ့လုပ်ငန်းစဉ်ကြောင့် မြန်မာ့ကော်ဖီဟာ နိုင်ငံတကာအသိအမှတ်ပြုမှုရရှိလာပြီး တောင်သူတွေလည်း လွန်ခဲ့တဲ့ဆယ်နှစ်ကထက် အများကြီးပိုကောင်းတဲ့ဈေးနှုန်း ရရှိနေကြပါပြီ။"
+        }
+      ],
+      "glossary": [
+        { "word": "sustainably", "partOfSpeech": "adverb", "mm": "ရေရှည်တည်တံ့စွာ / သဘာဝပတ်ဝန်းကျင်မထိခိုက်ဘဲ", "phonetic": "/səˈsteɪ.nə.bli/" },
+        { "word": "harvest", "partOfSpeech": "verb", "mm": "ရိတ်သိမ်းသည် / ခူးဆွတ်သည်", "phonetic": "/ˈhɑː.vɪst/" },
+        { "word": "sort", "partOfSpeech": "verb", "mm": "အမျိုးအစားခွဲခြားရွေးထုတ်သည်", "phonetic": "/sɔːt/" },
+        { "word": "roast", "partOfSpeech": "verb", "mm": "လှော်သည် / ကင်သည်", "phonetic": "/rəʊst/" },
+        { "word": "quality", "partOfSpeech": "noun", "mm": "အရည်အသွေး", "phonetic": "/ˈkwɒl.ə.ti/" },
+        { "word": "package", "partOfSpeech": "verb", "mm": "ထုပ်ပိုးသည်", "phonetic": "/ˈpæk.ɪdʒ/" }
+      ]
+    },
+    {
+      "id": "b1-u5-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Drying Time",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "How long are the coffee beans dried in the sun on raised bamboo beds?",
+      "promptMm": "ကော်ဖီစေ့တွေကို ဝါးစင်မြင့်တွေပေါ်မှာ နေလှန်းတာ ဘယ်လောက်ကြာသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Two to three days" },
+        { "id": "b", "textEn": "Two to three weeks" },
+        { "id": "c", "textEn": "Two to three months" },
+        { "id": "d", "textEn": "Twenty-four hours" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Paragraph 2 states they are dried naturally in the sun for two to three weeks.",
+      "feedbackMm": "မှန်ပါတယ်။ နှစ်ပတ်ကနေ သုံးပတ်အထိ နေရောင်ခြည်နဲ့ သဘာဝအတိုင်း အခြောက်လှန်းကြတာပါ။"
+    },
+    {
+      "id": "b1-u5-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Specialty Grade Rule",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Read Paragraph 3 and decide if the statement is True or False.",
+      "promptMm": "စာပိုဒ် (၃) ကို ဖတ်ပြီး အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "excerptEn": "Only lots that score above 80 points are labeled as 'specialty grade' and sealed in moisture-proof bags.",
+      "statementEn": "Every single batch of coffee is automatically labeled as 'specialty grade' without testing.",
+      "statementMm": "ကော်ဖီအသုတ်တိုင်းကို မစစ်ဆေးဘဲ အလိုအလျောက် 'specialty grade' တံဆိပ်ကပ်ကြသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Sample beans are roasted and scored first, and ONLY lots scoring above 80 points get the 'specialty grade' label.",
+      "feedbackMm": "မှားပါတယ်။ စမ်းသပ်အမှတ်ပေးပြီး အမှတ် ၈၀ အထက်ရတဲ့ ကော်ဖီတွေကိုပဲ 'specialty grade' တံဆိပ်ကပ်တာပါ။"
+    },
+    {
+      "id": "b1-u5-l4-s5",
+      "type": "mcq",
+      "titleEn": "Reading Check 3: Correct Sequence",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၃)",
+      "promptEn": "What happens immediately AFTER the ripe cherries are picked?",
+      "promptMm": "ကော်ဖီသီးအမှည့်တွေ ခူးပြီးပြီးချင်း ဘာဆက်လုပ်ကြသလဲ။",
+      "options": [
+        { "id": "a", "textEn": "They are immediately shipped to Tokyo." },
+        { "id": "b", "textEn": "They are taken to local washing stations and sorted carefully." },
+        { "id": "c", "textEn": "They are sealed in moisture-proof bags." },
+        { "id": "d", "textEn": "They are ground into espresso powder." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Right after picking, they are taken to local washing stations and sorted.",
+      "feedbackMm": "မှန်ပါတယ်။ ခူးပြီးတာနဲ့ ဒေသတွင်းဆေးကြောရေးစခန်းတွေဆီပို့ပြီး သေချာရွေးထုတ်သန့်စင်ကြပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 4 (Typed)",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၄ — ကိုယ်တိုင်ရိုက်ထည့်ပါ)",
+      "promptEn": "Type two passive past participles from the article to complete this summary.",
+      "promptMm": "ဆောင်းပါးထဲက Passive V3 စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပြီး အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Sample beans are ",
+        " by certified tasters, and green beans are ",
+        " in Yangon before shipping."
+      ],
+      "correctAnswers": ["roasted", "packaged"],
+      "hintMm": "'လှော်သည်' (roasted) နဲ့ 'ထုပ်ပိုးသည်' (packaged) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Great reading! Both 'roasted' and 'packaged' match the exact process in the article.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'roasted' နဲ့ 'packaged' နှစ်လုံးလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u5-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုနားလည်မှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "First, ... are harvested -> Next, ... are sorted and dried -> Finally, ... are packaged.",
+          "mm": "လုပ်ငန်းစဉ်အဆင့်ဆင့်ကို Sequence words + Passive Voice ဖြင့် ရေးသားပုံ"
+        },
+        {
+          "en": "Myanmar coffee has been recognized internationally.",
+          "mm": "မြန်မာ့ကော်ဖီဟာ နိုင်ငံတကာအသိအမှတ်ပြုမှု ရရှိထားပါပြီ။"
+        }
+      ],
+      "closingNoteEn": "Next, practice transforming Active sentences into Passive and writing your own process or status report!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ Active ကနေ Passive ပြောင်းရေးတာနဲ့ ကိုယ်တိုင်လုပ်ငန်းစဉ်/status report ရေးသားလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

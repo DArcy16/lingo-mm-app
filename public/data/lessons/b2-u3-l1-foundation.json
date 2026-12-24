@@ -1,0 +1,223 @@
+{
+  "lessonId": "b2-u3-l1",
+  "unitId": "b2-u3",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Conditional Terms & Diplomatic Framing",
+  "titleMm": "စည်းကမ်းချက်များနှင့် သံတမန်ဆန်စွာ ညှိနှိုင်းပြောဆိုခြင်း",
+  "xpReward": 20,
+  "nextLessonId": "b2-u3-l2",
+  "slides": [
+    {
+      "id": "b2-u3-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome to Negotiation & Compromise",
+      "titleMm": "ညှိနှိုင်းဆွေးနွေးခြင်းနှင့် အပေးအယူလုပ်ခြင်း သင်ခန်းစာမှ ကြိုဆိုပါတယ်",
+      "scenarioEn": "Whether you are renegotiating a supplier contract, adjusting a project deadline, or resolving a team disagreement, B2 English equips you to set firm boundaries while keeping the relationship constructive.",
+      "scenarioMm": "ကုန်ပစ္စည်းပေးသွင်းသူ စာချုပ်ပြန်ညှိခြင်း၊ ပရောဂျက်အချိန်ဇယား ပြင်ဆင်ခြင်း သို့မဟုတ် အဖွဲ့အတွင်း သဘောထားကွဲလွဲမှု ဖြေရှင်းခြင်းတို့တွင် ဆက်ဆံရေးမပျက်စေဘဲ ခိုင်မာစွာ ညှိနှိုင်းနိုင်ရန် B2 အဆင့် အင်္ဂလိပ်စာက ကူညီပေးပါမယ်။",
+      "goalEn": "Master 6 high-value negotiation terms plus formal conditional structures (provided that, on condition that, Were we to…, and mixed conditionals).",
+      "goalMm": "အရေးပါသော ညှိနှိုင်းရေးဝေါဟာရ (၆) လုံးနှင့် တရားဝင်စည်းကမ်းချက် သဒ္ဒါပုံစံများ (provided that, on condition that, Were we to… နှင့် mixed conditionals) ကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "leverage",
+        "concession",
+        "deadlock",
+        "mutual",
+        "stipulate",
+        "feasible"
+      ]
+    },
+    {
+      "id": "b2-u3-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "6 Essential Negotiation Terms",
+      "titleMm": "ညှိနှိုင်းဆွေးနွေးရာတွင် မရှိမဖြစ် ဝေါဟာရ (၆) လုံး",
+      "cards": [
+        {
+          "id": "b2-u3-v1",
+          "word": "leverage",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈlev.ər.ɪdʒ/",
+          "mm": "ညှိနှိုင်းရာတွင် အသာစီးရစေသော အားသာချက်",
+          "exampleEn": "Having two competing bids gave our procurement team much stronger leverage.",
+          "exampleMm": "ယှဉ်ပြိုင်ကမ်းလှမ်းချက် နှစ်ခုရှိနေခြင်းက ကျွန်တော်တို့ဝယ်ယူရေးအဖွဲ့ကို ညှိနှိုင်းရာမှာ ပိုမိုအသာစီးရစေခဲ့သည်။"
+        },
+        {
+          "id": "b2-u3-v2",
+          "word": "concession",
+          "partOfSpeech": "noun",
+          "phonetic": "/kənˈseʃ.ən/",
+          "mm": "အပေးအယူအဖြစ် လျှော့ပေးလိုက်ရသောအချက်",
+          "exampleEn": "Never offer a major concession without asking for something specific in return.",
+          "exampleMm": "အပြန်အလှန် တိကျသောအချက်တစ်ခုခု မတောင်းဆိုဘဲ အဓိကလျှော့ပေးမှုကို ဘယ်တော့မှ မလုပ်ပါနှင့်။"
+        },
+        {
+          "id": "b2-u3-v3",
+          "word": "deadlock",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈded.lɒk/",
+          "mm": "ရှေ့မတိုးနိုင်သော ညှိနှိုင်းမှု အကျပ်အတည်း",
+          "exampleEn": "A phased rollout proposal finally broke the two-week deadlock.",
+          "exampleMm": "အဆင့်လိုက်အကောင်အထည်ဖော်မည့် အဆိုပြုချက်က နှစ်ပတ်ကြာ အကျပ်အတည်းကို နောက်ဆုံးတွင် ဖြေရှင်းပေးနိုင်ခဲ့သည်။"
+        },
+        {
+          "id": "b2-u3-v4",
+          "word": "mutual",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈmjuː.tʃu.əl/",
+          "mm": "နှစ်ဦးနှစ်ဖက် အပြန်အလှန်ဖြစ်သော",
+          "exampleEn": "Our goal is a mutual agreement that protects both quality and margins.",
+          "exampleMm": "ကျွန်တော်တို့၏ ရည်မှန်းချက်မှာ အရည်အသွေးနှင့် အမြတ်အစွန်း နှစ်ခုစလုံးကို ကာကွယ်ပေးသော နှစ်ဦးနှစ်ဖက် သဘောတူညီချက်ဖြစ်သည်။"
+        },
+        {
+          "id": "b2-u3-v5",
+          "word": "stipulate",
+          "partOfSpeech": "verb",
+          "phonetic": "/ˈstɪp.jə.leɪt/",
+          "mm": "စာချုပ် သို့မဟုတ် သဘောတူညီချက်တွင် အတိအလင်း သတ်မှတ်သည်",
+          "exampleEn": "The revised contract stipulates a 48-hour delivery guarantee.",
+          "exampleMm": "ပြင်ဆင်ထားသော စာချုပ်တွင် ၄၈ နာရီအတွင်း ပို့ဆောင်ပေးရမည့် အာမခံချက်ကို အတိအလင်း သတ်မှတ်ထားသည်။"
+        },
+        {
+          "id": "b2-u3-v6",
+          "word": "feasible",
+          "partOfSpeech": "adjective",
+          "phonetic": "/ˈfiː.zə.bəl/",
+          "mm": "လက်တွေ့ဖြစ်နိုင်ခြေရှိသော၊ အကောင်အထည်ဖော်နိုင်သော",
+          "exampleEn": "Finishing the audit by Friday is feasible only if we receive the data today.",
+          "exampleMm": "ဒီနေ့ ဒေတာရရှိမှသာ သောကြာနေ့အမီ စာရင်းစစ်အပြီးသတ်ရန် လက်တွေ့ဖြစ်နိုင်မည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Conditional Conjunctions, Inversion & Mixed Conditionals",
+      "titleMm": "စည်းကမ်းချက်ဆက်စပ်စကားလုံးများ၊ Inversion နှင့် Mixed Conditionals",
+      "ruleTitleEn": "Setting Firm Conditions Diplomatically",
+      "ruleTitleMm": "ခိုင်မာသော စည်းကမ်းချက်များကို သံတမန်ဆန်စွာ သတ်မှတ်ခြင်း",
+      "explanationEn": "Replace basic 'if' with precise conditional linkers ('provided that', 'on condition that') to tie every concession to a clear requirement. Use inverted 'Were we to + V1…' for tentative diplomatic proposals, and Mixed Conditionals ('If + Past Perfect, would + V1 now') to link past decisions to present consequences.",
+      "explanationMm": "ရိုးရိုး 'if' အစား 'provided that' သို့မဟုတ် 'on condition that' ကိုသုံးခြင်းဖြင့် မိမိလျှော့ပေးမှုကို တိကျသောစည်းကမ်းချက်နှင့် ချိတ်ဆက်နိုင်ပါသည်။ ယဉ်ကျေးသော အဆိုပြုချက်အတွက် 'Were we to + V1…' ကိုသုံးပြီး အတိတ်ဆုံးဖြတ်ချက်၏ လက်ရှိအကျိုးဆက်အတွက် Mixed Conditional ('If + had V3, would + V1 now') ကို အသုံးပြုပါ။",
+      "formula": "Concession + provided that / on condition that + requirement  |  Were we to + V1, we could + V1  |  If + had V3, would + V1 (now)",
+      "examples": [
+        {
+          "en": "We can accept a 5% increase on condition that delivery stays within 48 hours.",
+          "mm": "၄၈ နာရီအတွင်း ပို့ဆောင်ပေးမည်ဆိုသည့် စည်းကမ်းချက်ဖြင့် ၅% ဈေးတက်ခြင်းကို ကျွန်တော်တို့ လက်ခံနိုင်ပါသည်။"
+        },
+        {
+          "en": "Were we to extend the contract to 18 months, could you freeze the unit price?",
+          "mm": "စာချုပ်ကို ၁၈ လအထိ တိုးမြှင့်မည်ဆိုပါက တစ်ခုချင်းဈေးနှုန်းကို မပြောင်းလဲဘဲ ထားပေးနိုင်မလား။"
+        },
+        {
+          "en": "If we had stipulated penalties earlier, we wouldn't be facing delays now.",
+          "mm": "အစောပိုင်းကတည်းက ဒဏ်ကြေးစည်းကမ်းချက် သတ်မှတ်ခဲ့မည်ဆိုလျှင် အခုနှောင့်နှေးမှုများနှင့် ရင်ဆိုင်နေရမည်မဟုတ်ပါ။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u3-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Exact Negotiation Term",
+      "titleMm": "တိကျသော ညှိနှိုင်းရေးဝေါဟာရကို ရွေးပါ",
+      "promptEn": "Which word refers to a situation in which neither side can move forward because both refuse to compromise?",
+      "promptMm": "နှစ်ဖက်စလုံး အလျှော့မပေးနိုင်သဖြင့် ဆွေးနွေးမှု ရှေ့မတိုးနိုင်တော့သော အခြေအနေကို မည်သို့ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "leverage",
+          "textMm": "အသာစီးရစေသော အားသာချက်"
+        },
+        {
+          "id": "b",
+          "textEn": "deadlock",
+          "textMm": "ရှေ့မတိုးနိုင်သော အကျပ်အတည်း"
+        },
+        {
+          "id": "c",
+          "textEn": "concession",
+          "textMm": "အပေးအယူ လျှော့ပေးချက်"
+        },
+        {
+          "id": "d",
+          "textEn": "stipulation",
+          "textMm": "စာချုပ်ပါ သတ်မှတ်ချက်"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! A 'deadlock' is a complete standstill in negotiations until a creative compromise breaks it.",
+      "feedbackMm": "မှန်ပါတယ်။ 'deadlock' ဆိုတာ နှစ်ဖက်စလုံး ရှေ့မတိုးနိုင်ဘဲ ရပ်တန့်နေတဲ့ အကျပ်အတည်းကို ခေါ်ပါတယ်။",
+      "srsSeed": {
+        "word": "deadlock",
+        "mm": "ရှေ့မတိုးနိုင်သော ညှိနှိုင်းမှု အကျပ်အတည်း",
+        "exampleEn": "A phased rollout proposal finally broke the two-week deadlock."
+      }
+    },
+    {
+      "id": "b2-u3-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Build a Diplomatic Inverted Conditional",
+      "titleMm": "သံတမန်ဆန်သော Inverted Conditional ဝါကျဖြည့်စွက်ပါ",
+      "promptEn": "Type the two missing words to form a formal, tentative proposal without using 'if'.",
+      "promptMm": "'if' မသုံးဘဲ ယဉ်ကျေးတရားဝင်သော အဆိုပြုချက်ဖြစ်အောင် လိုအပ်သော စကားလုံး (၂) လုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " we ",
+        " commit to an annual order, would you waive the setup fee?"
+      ],
+      "correctAnswers": [
+        "Were",
+        "to"
+      ],
+      "hintMm": "Formal inversion: Were + subject + to + V1 ပုံစံကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'Were we to commit…' sounds polished, tentative, and professional in B2 negotiations.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'Were we to commit…' ဆိုတာ တရားဝင်ညှိနှိုင်းမှုတွေမှာ အလွန်ယဉ်ကျေးပြီး ပရော်ဖက်ရှင်နယ်ကျတဲ့ အသုံးအနှုန်းပါ။"
+    },
+    {
+      "id": "b2-u3-l1-s6",
+      "type": "word_order",
+      "titleEn": "Tie a Concession to a Condition",
+      "titleMm": "လျှော့ပေးမှုကို စည်းကမ်းချက်နှင့် ချိတ်ဆက်တည်ဆောက်ပါ",
+      "promptEn": "Arrange the chunks into a clear conditional offer.",
+      "promptMm": "စည်းကမ်းချက်ပါဝင်သော ကမ်းလှမ်းချက်ဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "ပထမအရစ်ငွေကို သောကြာနေ့မတိုင်မီ ရှင်းပေးမည်ဆိုပါက ကျွန်တော်တို့ တနင်္လာနေ့တွင် လုပ်ငန်းစတင်နိုင်ပါသည်။",
+      "scrambledWords": [
+        "the deposit clears",
+        "We can begin",
+        "provided that",
+        "by Friday.",
+        "on Monday"
+      ],
+      "correctOrder": [
+        "We can begin",
+        "on Monday",
+        "provided that",
+        "the deposit clears",
+        "by Friday."
+      ],
+      "feedbackEn": "Clean structure! 'Provided that' makes the condition unmistakable while keeping a cooperative tone.",
+      "feedbackMm": "ဝါကျဖွဲ့စည်းပုံ ရှင်းလင်းပါတယ်။ 'provided that' ကိုသုံးခြင်းဖြင့် ပူးပေါင်းလိုသော လေသံမပျက်ဘဲ စည်းကမ်းချက်ကို တိကျစွာ သတ်မှတ်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "leverage / concession / deadlock",
+          "mm": "အားသာချက် / လျှော့ပေးချက် / အကျပ်အတည်း"
+        },
+        {
+          "en": "provided that / on condition that",
+          "mm": "…ဆိုသည့် စည်းကမ်းချက်ဖြင့်သာ"
+        },
+        {
+          "en": "Were we to + V1, could you…?",
+          "mm": "ကျွန်တော်တို့ …လုပ်မည်ဆိုပါက …ပေးနိုင်မလား?"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a real-time supplier contract renegotiation where both sides break a pricing deadlock.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ကုန်ပစ္စည်းပေးသွင်းသူနဲ့ ဈေးနှုန်းအကျပ်အတည်းကို ဘယ်လိုညှိနှိုင်းဖြေရှင်းကြလဲ နားထောင်ကြပါမယ်။"
+    }
+  ]
+}

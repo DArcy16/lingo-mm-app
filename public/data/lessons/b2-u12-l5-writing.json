@@ -1,0 +1,169 @@
+{
+  "lessonId": "b2-u12-l5",
+  "unitId": "b2-u12",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "B2 Capstone: Writing an Executive Briefing Memo",
+  "titleMm": "B2 အနှစ်ချုပ် - အမှုဆောင်အစီရင်ခံစာတို ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u12-l6",
+  "slides": [
+    {
+      "id": "b2-u12-l5-s1",
+      "type": "intro",
+      "titleEn": "Synthesizing Your B2 Writing Skills",
+      "titleMm": "B2 စာရေးစွမ်းရည်အားလုံးကို ပေါင်းစပ်အသုံးချခြင်း",
+      "scenarioEn": "As a regional coordinator, you are drafting a concise Executive Briefing Memo proposing a multi-stakeholder community or cross-border initiative, complete with a pragmatic contingency plan.",
+      "scenarioMm": "ဒေသတွင်းညှိနှိုင်းရေးမှူးတစ်ဦးအနေဖြင့် ပါဝင်ပတ်သက်သူစုံလင်သော ရပ်ရွာ သို့မဟုတ် နယ်စပ်ဖြတ်ကျော်စီမံကိန်းတစ်ခုနှင့် လက်တွေ့ကျသော အရန်အစီအစဉ်ပါဝင်သည့် အမှုဆောင်အစီရင်ခံစာတိုတစ်စောင် ရေးသားရမည်။",
+      "goalEn": "Write a cohesive 40+ word Executive Briefing Memo combining inverted conditionals, formal subjunctive, and diplomacy vocabulary.",
+      "goalMm": "Inverted Conditionals ၊ Subjunctive နှင့် သံတမန်ရေးရာဝေါဟာရများ ပေါင်းစပ်ထားသော စကားလုံး ၄၀+ ရှိ အမှုဆောင်အစီရင်ခံစာတို ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u12-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Step Executive Briefing Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့် အမှုဆောင်အစီရင်ခံစာ ပုံစံ",
+      "patternTitleEn": "Shared Mandate → Pragmatic Contingency → Consensus & Stewardship",
+      "patternTitleMm": "ဘုံတာဝန်ပေးအပ်ချက် → လက်တွေ့ကျသော အရန်အစီအစဉ် → ဘုံသဘောတူညီချက်နှင့် ရေရှည်စောင့်ရှောက်မှု",
+      "burmeseOrderBlocks": [
+        "၁။ စီမံကိန်း၏ ဘုံရည်မှန်းချက်နှင့် ပါဝင်ပတ်သက်သူများ၏ အခန်းကဏ္ဍကို ဖော်ပြပါ",
+        "၂။ Should… / Had… သုံး၍ အရန်အစီအစဉ် သို့မဟုတ် အတိတ်သင်ခန်းစာကို တင်ပြပါ",
+        "၃။ It is imperative that… ဖြင့် ဘုံသဘောတူညီချက်နှင့် ရှေ့ဆက်ရမည့်အဆင့်ကို နိဂုံးချုပ်ပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Mandate & Coalition: Our shared mandate is to strengthen regional digital resilience through a pragmatic local coalition.",
+        "2. Contingency & Lesson: Should external funding be delayed, community hubs will launch offline modules immediately.",
+        "3. Call to Consensus: It is imperative that every stakeholder review the draft by Friday so we can finalize consensus."
+      ],
+      "noteMm": "အမှုဆောင်အစီရင်ခံစာကောင်းတစ်စောင်သည် တိုတောင်းကျစ်လျစ်ပြီး ဖြစ်နိုင်ခြေရှိသောအန္တရာယ် ('Should…') နှင့် တိကျသောနောက်တစ်ဆင့်ကို ရှင်းရှင်းလင်းလင်း ဖော်ပြရသည်။"
+    },
+    {
+      "id": "b2-u12-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Inverted Contingency Clause",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၁ - အရန်အစီအစဉ် ရှေ့နောက်ပြောင်းဝါကျ",
+      "promptEn": "Order the words to write an executive contingency sentence.",
+      "promptMm": "အမှုဆောင်အဆင့် အရန်အစီအစဉ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ထောက်ပံ့ကြေးခွင့်ပြုချက် နှောင့်နှေးခဲ့သည်ရှိသော် ကျွန်ုပ်တို့သည် ပိုသေးငယ်သော ရှေ့ပြေးစီမံကိန်းဖြင့် စတင်ပါမည်။",
+      "scrambledWords": [
+        "we",
+        "Should",
+        "pilot.",
+        "approval",
+        "a",
+        "will",
+        "be",
+        "launch",
+        "delayed,",
+        "smaller"
+      ],
+      "correctOrder": [
+        "Should",
+        "approval",
+        "be",
+        "delayed,",
+        "we",
+        "will",
+        "launch",
+        "a",
+        "smaller",
+        "pilot."
+      ],
+      "feedbackEn": "Crisp executive prose! 'Should approval be delayed…' saves words while sounding decisive.",
+      "feedbackMm": "ကျစ်လျစ်ပြီး အမှုဆောင်အဆင့်အသုံးအနှုန်း မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b2-u12-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Subjunctive Priority",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၂ - မဖြစ်မနေလိုအပ်ချက် ဖော်ပြခြင်း",
+      "promptEn": "Tap the right words to complete the formal subjunctive recommendation.",
+      "promptMm": "တရားဝင် Subjunctive အကြံပြုချက်ဝါကျ ပြည့်စုံစေရန် မှန်ကန်သောစကားလုံးများ နှိပ်ပါ။",
+      "mode": "tap",
+      "sentenceParts": [
+        "It is imperative that every regional ",
+        " ",
+        " to the shared resilience roadmap."
+      ],
+      "correctAnswers": [
+        "stakeholder",
+        "contribute"
+      ],
+      "wordBank": [
+        "stakeholder",
+        "contribute",
+        "contributes",
+        "unilateral"
+      ],
+      "hintMm": "ပါဝင်ပတ်သက်သူ (stakeholder) နှင့် Subjunctive base verb (contribute - s မပါ) ကို ရွေးပါ။",
+      "feedbackEn": "Spot on! Remember the formal subjunctive uses the bare infinitive ('contribute', never 'contributes') after 'It is imperative that…'.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'It is imperative that…' နောက်တွင် ကတ္တားအနည်းကိန်းဖြစ်သော်လည်း ကြိယာမူရင်း ('contribute') ကိုသာ သုံးရသည်။"
+    },
+    {
+      "id": "b2-u12-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Learning from Experience",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၃ - အတွေ့အကြုံမှ သင်ခန်းစာယူခြင်း",
+      "promptEn": "Type the missing auxiliary to open a formal past unreal reflection.",
+      "promptMm": "အတိတ်အတွေ့အကြုံကို တရားဝင်ပြန်လည်သုံးသပ်သည့် ကြိယာအကူကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " we invested in local mediation earlier, the coalition would have earned legitimacy much faster."
+      ],
+      "correctAnswers": [
+        "Had"
+      ],
+      "hintMm": "'If we had invested...' ကို ရှေ့နောက်ပြောင်းပါ (H...)",
+      "feedbackEn": "Exact! 'Had we invested…' is a smooth, reflective way to introduce lessons learned in an executive memo.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Had we invested…' သည် အစီရင်ခံစာများတွင် အတိတ်သင်ခန်းစာကို သိမ်မွေ့စွာထည့်သွင်းရာ၌ အလွန်ထိရောက်သည်။"
+    },
+    {
+      "id": "b2-u12-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write Your B2 Capstone Executive Memo",
+      "titleMm": "B2 အနှစ်ချုပ် အမှုဆောင်အစီရင်ခံစာတို ရေးသားပါ",
+      "promptEn": "Write a 40+ word Executive Briefing Memo proposing a regional or community initiative (e.g., digital literacy, climate resilience, or youth entrepreneurship). State your mandate, include an inverted conditional ('Should…' or 'Had…'), and call for pragmatic stakeholder consensus.",
+      "promptMm": "ဒေသတွင်း သို့မဟုတ် ရပ်ရွာစီမံကိန်းတစ်ခု (ဥပမာ - ဒစ်ဂျစ်တယ်တတ်မြောက်မှု၊ ရာသီဥတုကြံ့ကြံ့ခံနိုင်စွမ်း သို့မဟုတ် လူငယ်စွန့်ဦးတီထွင်မှု) အတွက် စကားလုံး ၄၀ အထက်ရှိ အမှုဆောင်အစီရင်ခံစာတိုတစ်စောင် ရေးသားပါ။ တာဝန်ပေးအပ်ချက်၊ Inverted Conditional ('Should…' သို့မဟုတ် 'Had…') နှင့် လက်တွေ့ကျသော ဘုံသဘောတူညီချက်တို့ ပါဝင်ပါစေ။",
+      "minWords": 40,
+      "placeholderEn": "To: Regional Steering Committee — Our shared mandate is to strengthen...",
+      "requiredKeywords": [
+        "stakeholder",
+        "pragmatic",
+        "consensus"
+      ],
+      "selfCheckItems": [
+        "Stated a clear mandate or coalition goal",
+        "Used at least one inverted conditional ('Should…' or 'Had…')",
+        "Included 'stakeholder', 'pragmatic', and 'consensus' naturally",
+        "Wrote at least 40 concise, executive-grade words"
+      ],
+      "modelAnswerEn": "To: Regional Steering Committee. Our shared mandate is to strengthen youth digital resilience across rural townships through a pragmatic local coalition. Had we relied on unilateral planning last year, we would have missed vital ground-level needs. Should external grant approval be delayed in Q1, partner hubs will launch offline workshops immediately. It is imperative that every stakeholder review this roadmap by Friday so we can finalize consensus and begin Phase One.",
+      "modelAnswerMm": "သို့ - ဒေသတွင်းဦးဆောင်ကော်မတီ။ ကျွန်ုပ်တို့၏ ဘုံတာဝန်ပေးအပ်ချက်မှာ လက်တွေ့ကျသော ဒေသတွင်းမဟာမိတ်အဖွဲ့မှတစ်ဆင့် ကျေးလက်မြို့နယ်များရှိ လူငယ်များ၏ ဒစ်ဂျစ်တယ်ကြံ့ကြံ့ခံနိုင်စွမ်းကို မြှင့်တင်ရန်ဖြစ်သည်။ မနှစ်ကသာ တစ်ဖက်သတ်အစီအစဉ်ကို အားကိုးခဲ့မိလျှင် အရေးကြီးသော မြေပြင်လိုအပ်ချက်များကို လွတ်သွားခဲ့မည်ဖြစ်သည်။ ပထမသုံးလပတ်တွင် ပြင်ပထောက်ပံ့ကြေးခွင့်ပြုချက် နှောင့်နှေးခဲ့သည်ရှိသော် မိတ်ဖက်စင်တာများက အော့ဖ်လိုင်းအလုပ်ရုံဆွေးနွေးပွဲများကို ချက်ချင်းစတင်ပါမည်။ ဘုံသဘောတူညီချက် အပြီးသတ်ပြီး အဆင့်တစ်စတင်နိုင်ရန် သက်ဆိုင်ရာပါဝင်ပတ်သက်သူတိုင်း သောကြာနေ့နောက်ဆုံးထား၍ ဤလမ်းပြမြေပုံကို သုံးသပ်ပေးရန် အလွန်အရေးကြီးပါသည်။",
+      "feedbackEn": "Executive-grade writing! You combined inverted conditionals, formal subjunctive, and diplomacy vocabulary seamlessly.",
+      "feedbackMm": "အမှုဆောင်အဆင့် ရေးသားနိုင်စွမ်း အလွန်ကောင်းမွန်ပါတယ်။ Inverted Conditionals ၊ Subjunctive နှင့် သံတမန်ရေးရာဝေါဟာရများကို ချောမွေ့စွာ ပေါင်းစပ်ရေးသားထားသည်။"
+    },
+    {
+      "id": "b2-u12-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "စာရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Our shared mandate is to...",
+          "mm": "ကျွန်ုပ်တို့၏ ဘုံတာဝန်ပေးအပ်ချက်မှာ ..."
+        },
+        {
+          "en": "Should approval be delayed, ... | Had we relied on...",
+          "mm": "ခွင့်ပြုချက်နှောင့်နှေးခဲ့သော် ... | ... ကိုသာ အားကိုးခဲ့မိလျှင် ..."
+        },
+        {
+          "en": "It is imperative that every stakeholder review...",
+          "mm": "ပါဝင်ပတ်သက်သူတိုင်း သုံးသပ်ပေးရန် အလွန်အရေးကြီးပါသည်"
+        }
+      ],
+      "closingNoteEn": "One last step! Pass the Unit 12 Capstone Boss Quiz with 80%+ to complete the entire CEFR B2 level and unlock C1!",
+      "closingNoteMm": "နောက်ဆုံးအဆင့်ပါ! CEFR B2 တစ်ဆင့်လုံးကို အောင်မြင်ပြီး C1 အဆင့်သို့ တက်လှမ်းရန် Unit 12 Capstone Boss Quiz တွင် ၈၀% နှင့်အထက် ရယူလိုက်ပါ!"
+    }
+  ]
+}

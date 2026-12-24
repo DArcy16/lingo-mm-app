@@ -1,0 +1,192 @@
+{
+  "lessonId": "b1-u3-l1",
+  "unitId": "b1-u3",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Career Goals & Job Interviews: Foundation & Core Vocab",
+  "titleMm": "အလုပ်အကိုင်ရည်မှန်းချက်များနှင့် အင်တာဗျူးဖြေဆိုခြင်း — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u3-l2",
+  "slides": [
+    {
+      "id": "b1-u3-l1-s1",
+      "type": "intro",
+      "titleEn": "Talking About Your Experience & Goals",
+      "titleMm": "လုပ်ငန်းအတွေ့အကြုံနှင့် ရည်မှန်းချက်များအကြောင်း ပြောဆိုခြင်း",
+      "scenarioEn": "In English job interviews, you need to describe what you started in the past and are still doing today. Present Perfect Continuous ('have been + V-ing') is the exact tense interviewers expect.",
+      "scenarioMm": "အင်္ဂလိပ်အင်တာဗျူးတွေမှာ အရင်ကစလုပ်ခဲ့ပြီး အခုထိဆက်လုပ်နေတဲ့ အတွေ့အကြုံတွေကို ပြောပြဖို့ Present Perfect Continuous ('have been + V-ing') ကို မှန်ကန်စွာသုံးတတ်ဖို့ လေ့ကျင့်ပါမယ်။",
+      "goalEn": "Learn 6 career/interview words and master 'have/has been + V-ing' with 'for' vs. 'since'.",
+      "goalMm": "အင်တာဗျူးသုံး ဝေါဟာရ (၆) လုံးနှင့် 'have/has been + V-ing' + 'for / since' သုံးနည်းကို ကျွမ်းကျင်မည်။",
+      "previewWords": [
+        { "word": "strength", "mm": "အားသာချက်", "phonetic": "/streŋθ/" },
+        { "word": "responsibility", "mm": "တာဝန်ဝတ္တရား", "phonetic": "/rɪˌspɒn.səˈbɪl.ə.ti/" },
+        { "word": "collaborate", "mm": "ပူးပေါင်းဆောင်ရွက်သည်", "phonetic": "/kəˈlæb.ə.reɪt/" }
+      ]
+    },
+    {
+      "id": "b1-u3-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Career & Interview Vocabulary",
+      "titleMm": "အလုပ်အကိုင်နှင့် အင်တာဗျူးဆိုင်ရာ အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v-strength",
+          "word": "strength",
+          "partOfSpeech": "noun",
+          "phonetic": "/streŋθ/",
+          "mm": "အားသာချက် / ကျွမ်းကျင်မှု",
+          "exampleEn": "My greatest strength is solving customer problems calmly.",
+          "exampleMm": "ကျွန်တော့်ရဲ့ အကြီးဆုံးအားသာချက်က ဖောက်သည်ပြဿနာတွေကို တည်တည်ငြိမ်ငြိမ် ဖြေရှင်းနိုင်တာပါ။"
+        },
+        {
+          "id": "v-candidate",
+          "word": "candidate",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈkæn.dɪ.dət/",
+          "mm": "အလုပ်လျှောက်ထားသူ",
+          "exampleEn": "We interviewed five strong candidates for the marketing role.",
+          "exampleMm": "Marketing ရာထူးအတွက် အရည်အချင်းရှိတဲ့ အလုပ်လျှောက်ထားသူ (၅) ဦးကို အင်တာဗျူးခဲ့တယ်။"
+        },
+        {
+          "id": "v-responsibility",
+          "word": "responsibility",
+          "partOfSpeech": "noun",
+          "phonetic": "/rɪˌspɒn.səˈbɪl.ə.ti/",
+          "mm": "တာဝန်ဝတ္တရား",
+          "exampleEn": "My main responsibility is managing weekly social media campaigns.",
+          "exampleMm": "ကျွန်မရဲ့ အဓိကတာဝန်က အပတ်စဉ် social media campaign တွေကို စီမံခန့်ခွဲရတာပါ။"
+        },
+        {
+          "id": "v-collaborate",
+          "word": "collaborate",
+          "partOfSpeech": "verb",
+          "phonetic": "/kəˈlæb.ə.reɪt/",
+          "mm": "ပူးပေါင်းလုပ်ဆောင်သည်",
+          "exampleEn": "I enjoy collaborating with designers and engineers on new launches.",
+          "exampleMm": "ပရောဂျက်အသစ်တွေမှာ ဒီဇိုင်နာတွေ၊ အင်ဂျင်နီယာတွေနဲ့ ပူးပေါင်းလုပ်ရတာကို နှစ်သက်ပါတယ်။"
+        },
+        {
+          "id": "v-challenge",
+          "word": "challenge",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈtʃæl.ɪndʒ/",
+          "mm": "စိန်ခေါ်မှု / အခက်အခဲ",
+          "exampleEn": "I'm looking for a new challenge where I can lead a larger team.",
+          "exampleMm": "ပိုကြီးတဲ့အဖွဲ့တစ်ခုကို ဦးဆောင်နိုင်မယ့် စိန်ခေါ်မှုအသစ်တစ်ခု ရှာဖွေနေပါတယ်။"
+        },
+        {
+          "id": "v-promote",
+          "word": "promote",
+          "partOfSpeech": "verb",
+          "phonetic": "/prəˈməʊt/",
+          "mm": "ရာထူးတိုးပေးသည် / မြှင့်တင်သည်",
+          "exampleEn": "She was promoted to senior analyst after two years.",
+          "exampleMm": "နှစ်နှစ်အကြာမှာ သူမကို senior analyst အဖြစ် ရာထူးတိုးပေးခဲ့တယ်။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Present Perfect Continuous: for vs. since",
+      "titleMm": "Present Perfect Continuous နှင့် for / since ကွာခြားချက်",
+      "ruleTitleEn": "have/has been + V-ing + for (duration) / since (start point)",
+      "ruleTitleMm": "အတိတ်မှစ၍ ယခုအထိ ဆက်လက်လုပ်နေသော အလုပ်အတွေ့အကြုံ",
+      "explanationEn": "Use 'have/has been + V-ing' for actions that started in the past and are STILL continuing now. Use 'for' with a length of time (for three years, for six months) and 'since' with a specific starting point (since 2023, since January, since I graduated).",
+      "explanationMm": "အရင်ကစလုပ်ခဲ့ပြီး အခုထိဆက်လုပ်နေတဲ့ အလုပ်/လေ့လာမှုတွေအတွက် 'have/has been + V-ing' ကို သုံးပါ။ ကြာမြင့်ချိန် (3 years, 6 months) ရှေ့မှာ 'for' နဲ့ စတင်တဲ့အချိန် (2023, January, I graduated) ရှေ့မှာ 'since' ကို သုံးပါ။",
+      "formula": "S + have/has been + V-ing + for [duration] / since [start point]",
+      "examples": [
+        {
+          "en": "I've been working in customer support for three years.",
+          "mm": "ကျွန်တော် customer support နယ်ပယ်မှာ အလုပ်လုပ်နေတာ သုံးနှစ်ရှိပါပြီ။",
+          "highlight": "have been working ... for three years"
+        },
+        {
+          "en": "She has been leading the design team since 2024.",
+          "mm": "သူမက ၂၀၂၄ ခုနှစ်ကတည်းက ဒီဇိုင်းအဖွဲ့ကို ဦးဆောင်နေတာပါ။",
+          "highlight": "has been leading ... since 2024"
+        },
+        {
+          "en": "How long have you been studying English?",
+          "mm": "အင်္ဂလိပ်စာ လေ့လာနေတာ ဘယ်လောက်ကြာပြီလဲ။",
+          "highlight": "have you been studying"
+        }
+      ]
+    },
+    {
+      "id": "b1-u3-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Right Tense & Preposition",
+      "titleMm": "မှန်ကန်သော ကာလနှင့် for/since ကို ရွေးပါ",
+      "promptEn": "You started working as an accountant in 2022 and still work there today. Which interview answer is correct?",
+      "promptMm": "၂၀၂၂ ကတည်းက စာရင်းကိုင်အဖြစ် အလုပ်စလုပ်ပြီး အခုထိလုပ်နေတုန်းဆိုရင် ဘယ်အင်တာဗျူးအဖြေက မှန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "I am working as an accountant since 2022." },
+        { "id": "b", "textEn": "I have been working as an accountant since 2022." },
+        { "id": "c", "textEn": "I have been working as an accountant for 2022." },
+        { "id": "d", "textEn": "I worked as an accountant since 2022." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Use 'have been working' (not 'am working') with 'since 2022' (a starting year).",
+      "feedbackMm": "မှန်ပါတယ်။ အခုထိဆက်လုပ်နေတဲ့အလုပ်အတွက် 'have been working' နဲ့ စတင်တဲ့နှစ်ရှေ့မှာ 'since' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "have been + V-ing + since",
+        "meaningMm": "...ကတည်းက ယခုအထိ ဆက်လက်လုပ်ကိုင်နေသည်",
+        "exampleEn": "I have been working as an accountant since 2022."
+      }
+    },
+    {
+      "id": "b1-u3-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete with 'for' or 'since' (Typed)",
+      "titleMm": "'for' သို့မဟုတ် 'since' ကို ရိုက်ထည့်ပါ",
+      "promptEn": "Type 'for' or 'since' in each blank.",
+      "promptMm": "ကွက်လပ်တစ်ခုချင်းစီမှာ 'for' သို့မဟုတ် 'since' ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "He has been learning Python ",
+        " six months, ",
+        " last June."
+      ],
+      "correctAnswers": ["for", "since"],
+      "hintMm": "ကြာမြင့်ချိန် (six months) ရှေ့မှာ 'for' နဲ့ စတင်ချိန် (last June) ရှေ့မှာ 'since' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Correct! 'for six months' (duration) and 'since last June' (starting point).",
+      "feedbackMm": "မှန်ပါတယ်။ ကြာချိန်အတွက် 'for' နဲ့ စတင်ချိန်အတွက် 'since' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build an Interview Experience Answer",
+      "titleMm": "အင်တာဗျူး အတွေ့အကြုံအဖြေ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to describe your ongoing team experience.",
+      "promptMm": "လက်ရှိဆက်လက်လုပ်နေတဲ့ အဖွဲ့လိုက်အတွေ့အကြုံကို ပြောတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "ကျွန်တော် နိုင်ငံတကာဖောက်သည်တွေနဲ့ အလုပ်လုပ်နေတာ နှစ်နှစ်ရှိပါပြီ။",
+      "scrambledWords": ["international", "I've", "with", "been", "two", "clients", "collaborating", "for", "years."],
+      "correctOrder": ["I've", "been", "collaborating", "with", "international", "clients", "for", "two", "years."],
+      "feedbackEn": "Strong B1 interview sentence! 'collaborating with' sounds much sharper than just 'working with'.",
+      "feedbackMm": "အင်တာဗျူးအတွက် အရမ်းကောင်းတဲ့ B1 ဝါကျပါ။"
+    },
+    {
+      "id": "b1-u3-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Cheat Sheet",
+      "titleMm": "အခြေခံသင်ခန်းစာ အကျဉ်းချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I've been + V-ing + for [3 years / 6 months]",
+          "mm": "ကြာမြင့်ချိန်အတွက် 'for' နှင့်တွဲသုံးပါ"
+        },
+        {
+          "en": "I've been + V-ing + since [2023 / I graduated]",
+          "mm": "စတင်သည့်အချိန်အတွက် 'since' နှင့်တွဲသုံးပါ"
+        },
+        {
+          "en": "strength / responsibility / collaborate / challenge / promote",
+          "mm": "အင်တာဗျူးတွင် မကြာခဏသုံးရသော အဓိကဝေါဟာရများ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a real-speed (1.0x) job interview for a Project Coordinator role.",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ Project Coordinator ရာထူးအတွက် ပုံမှန်နှုန်း (1.0x) အင်တာဗျူးတစ်ခုကို နားထောင်ပါမယ်။"
+    }
+  ]
+}

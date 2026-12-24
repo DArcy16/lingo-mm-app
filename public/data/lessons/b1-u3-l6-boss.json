@@ -1,0 +1,248 @@
+{
+  "lessonId": "b1-u3-l6",
+  "unitId": "b1-u3",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Career Goals & Job Interviews: Unit Boss Quiz",
+  "titleMm": "အလုပ်အကိုင်ရည်မှန်းချက်များနှင့် အင်တာဗျူးဖြေဆိုခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u4-l1",
+  "slides": [
+    {
+      "id": "b1-u3-l6-q1",
+      "type": "mcq",
+      "titleEn": "Boss Question 1",
+      "titleMm": "Boss မေးခွန်း (၁)",
+      "promptEn": "Choose the grammatically correct sentence for an ongoing job you started four years ago.",
+      "promptMm": "လွန်ခဲ့တဲ့လေးနှစ်ကစလုပ်ပြီး အခုထိဆက်လုပ်နေတဲ့အလုပ်အတွက် သဒ္ဒါမှန်ကန်သောဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I am teaching English for four years."
+        },
+        {
+          "id": "b",
+          "textEn": "I have been teaching English for four years."
+        },
+        {
+          "id": "c",
+          "textEn": "I have been teaching English since four years."
+        },
+        {
+          "id": "d",
+          "textEn": "I was teaching English since four years."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Use 'have been + V-ing' with 'for' before a duration ('four years').",
+      "feedbackMm": "မှန်ပါတယ်။ ကြာမြင့်ချိန် (four years) ရှေ့မှာ 'for' နဲ့ 'have been teaching' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l6-q2",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 2",
+      "titleMm": "Boss မေးခွန်း (၂)",
+      "promptEn": "Type 'for' or 'since' to complete this interview statement.",
+      "promptMm": "အင်တာဗျူးဝါကျမှာ 'for' သို့မဟုတ် 'since' ကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "I have been managing our Yangon office ",
+        " I graduated in 2023."
+      ],
+      "correctAnswers": [
+        "since"
+      ],
+      "hintMm": "'I graduated in 2023' က စတင်တဲ့အချိန်အမှတ်ဖြစ်လို့ 'since' ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Spot on! Always use 'since' before a starting event or year.",
+      "feedbackMm": "မှန်ပါတယ်။ စတင်တဲ့အချိန်/ဖြစ်ရပ်ရှေ့မှာ 'since' ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l6-q3",
+      "type": "word_order",
+      "titleEn": "Boss Question 3",
+      "titleMm": "Boss မေးခွန်း (၃)",
+      "promptEn": "Arrange the words to ask about someone's ongoing career experience.",
+      "promptMm": "အလုပ်သက်တမ်းဘယ်လောက်ကြာပြီလဲ မေးတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "မင်း ဒီအဖွဲ့ကို ဦးဆောင်နေတာ ဘယ်လောက်ကြာပြီလဲ။",
+      "scrambledWords": [
+        "have",
+        "How",
+        "leading",
+        "you",
+        "this",
+        "long",
+        "been",
+        "team?"
+      ],
+      "correctOrder": [
+        "How",
+        "long",
+        "have",
+        "you",
+        "been",
+        "leading",
+        "this",
+        "team?"
+      ],
+      "feedbackEn": "Great job! 'How long have you been + V-ing?' is the exact question form.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'How long have you been leading this team?' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l6-q4",
+      "type": "true_false",
+      "titleEn": "Boss Question 4",
+      "titleMm": "Boss မေးခွန်း (၄)",
+      "promptEn": "Decide if the following grammar rule is True or False.",
+      "promptMm": "အောက်ပါ သဒ္ဒါစည်းမျဉ်း မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "statementEn": "The sentence 'He has been working as a nurse since five years' is grammatically correct.",
+      "statementMm": "'He has been working as a nurse since five years' ဆိုတဲ့ဝါကျက သဒ္ဒါမှန်ကန်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'five years' is a length of time (duration), so it must be 'for five years', NOT 'since five years'.",
+      "feedbackMm": "မှားပါတယ်။ 'five years' က ကြာမြင့်ချိန်ဖြစ်လို့ 'for five years' လို့ပဲ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l6-q5",
+      "type": "match_pairs",
+      "titleEn": "Boss Question 5",
+      "titleMm": "Boss မေးခွန်း (၅)",
+      "promptEn": "Match each career word with its meaning.",
+      "promptMm": "အလုပ်အကိုင်သုံး ဝေါဟာရတစ်ခုချင်းစီကို မှန်ကန်တဲ့ အဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "collaborate",
+          "rightText": "Work together with others toward a shared goal"
+        },
+        {
+          "id": "b2",
+          "leftText": "adaptable",
+          "rightText": "Able to adjust smoothly to sudden changes"
+        },
+        {
+          "id": "b3",
+          "leftText": "efficient",
+          "rightText": "Working well without wasting time or resources"
+        },
+        {
+          "id": "b4",
+          "leftText": "candidate",
+          "rightText": "A person applying for a job"
+        }
+      ],
+      "feedbackEn": "Awesome vocabulary recall!",
+      "feedbackMm": "ဝေါဟာရအားလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l6-q6",
+      "type": "mcq",
+      "titleEn": "Boss Question 6 (Audio)",
+      "titleMm": "Boss မေးခွန်း (၆ — အသံနားထောင်ပါ)",
+      "promptEn": "Listen to the candidate's answer. Why did she apply for this role?",
+      "promptMm": "အလုပ်လျှောက်ထားသူရဲ့ အဖြေကို နားထောင်ပါ။ သူမက ဒီရာထူးကို ဘာကြောင့်လျှောက်ထားတာလဲ။",
+      "audioText": "I've been working in retail sales for three years and was promoted to shift supervisor last year. Now I'm looking for an opportunity to coordinate a larger regional team and learn digital analytics.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "She was fired from her retail job."
+        },
+        {
+          "id": "b",
+          "textEn": "She wants to coordinate a larger regional team and learn digital analytics."
+        },
+        {
+          "id": "c",
+          "textEn": "She wants to stop working with teams completely."
+        },
+        {
+          "id": "d",
+          "textEn": "She has never worked in retail before."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She is motivated by leading a larger regional team and learning digital analytics.",
+      "feedbackMm": "မှန်ပါတယ်။ ပိုကြီးတဲ့ဒေသတွင်းအဖွဲ့ကို ညှိနှိုင်းဦးဆောင်ပြီး digital analytics သင်ယူချင်လို့ လျှောက်ထားတာပါ။"
+    },
+    {
+      "id": "b1-u3-l6-q7",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 7",
+      "titleMm": "Boss မေးခွန်း (၇)",
+      "promptEn": "Type the missing verb (base form: promote -> past participle) to complete the passive career milestone.",
+      "promptMm": "'promote' ၏ past participle ပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "After two years of strong results, he was ",
+        " to team lead."
+      ],
+      "correctAnswers": [
+        "promoted"
+      ],
+      "hintMm": "'was ___ to team lead' (ရာထူးတိုးခံရသည် -> promoted) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Perfect! 'be promoted to [role]' is the standard career phrasing.",
+      "feedbackMm": "မှန်ပါတယ်။ 'was promoted to team lead' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l6-q8",
+      "type": "mcq",
+      "titleEn": "Boss Question 8",
+      "titleMm": "Boss မေးခွန်း (၈)",
+      "promptEn": "Which closing sentence is the strongest for a job application cover email?",
+      "promptMm": "အလုပ်လျှောက်လွှာ cover email အတွက် ဘယ်အဆုံးသတ်ဝါကျက အကောင်းဆုံးလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Give me the job soon, thanks."
+        },
+        {
+          "id": "b",
+          "textEn": "I would welcome the opportunity to discuss how I can contribute to your team."
+        },
+        {
+          "id": "c",
+          "textEn": "I am waiting you to call me today."
+        },
+        {
+          "id": "d",
+          "textEn": "Please hire me because I need money."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! Professional, confident, and focused on how you can add value to the team.",
+      "feedbackMm": "မှန်ပါတယ်။ ပရော်ဖက်ရှင်နယ်ဆန်ပြီး အဖွဲ့အတွက် ဘယ်လိုအကျိုးပြုနိုင်မလဲဆိုတာကို ဦးတည်ထားပါတယ်။"
+    },
+    {
+      "id": "b1-u3-l6-q9",
+      "type": "word_order",
+      "titleEn": "Boss Question 9",
+      "titleMm": "Boss မေးခွန်း (၉)",
+      "promptEn": "Arrange the words to highlight a key workplace strength.",
+      "promptMm": "အဓိကအားသာချက်တစ်ခုကို ဖော်ပြတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "ကျွန်တော့်အကြီးဆုံးအားသာချက်က အချိန်ကျပ်တဲ့အခါ တည်ငြိမ်နေနိုင်တာပါ။",
+      "scrambledWords": [
+        "calm",
+        "strength",
+        "tight",
+        "My",
+        "under",
+        "biggest",
+        "is",
+        "staying",
+        "deadlines."
+      ],
+      "correctOrder": [
+        "My",
+        "biggest",
+        "strength",
+        "is",
+        "staying",
+        "calm",
+        "under",
+        "tight",
+        "deadlines."
+      ],
+      "feedbackEn": "B1 Unit 3 Boss Quiz mastered! You're ready to present your career experience and goals with confidence.",
+      "feedbackMm": "B1 Unit 3 Boss Quiz ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။ အခု အလုပ်အင်တာဗျူးတွေကို ယုံကြည်မှုရှိရှိ ဖြေဆိုနိုင်ပါပြီ။"
+    }
+  ]
+}

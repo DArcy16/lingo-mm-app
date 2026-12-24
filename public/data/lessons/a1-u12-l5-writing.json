@@ -1,0 +1,127 @@
+{
+  "lessonId": "a1-u12-l5",
+  "unitId": "a1-u12",
+  "level": "A1",
+  "skill": "writing",
+  "titleEn": "Plans & Weekend Trips: Sentence Writing",
+  "titleMm": "အစီအစဉ်များနှင့် စနေတနင်္ဂနွေ ခရီးစဉ်များ — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a1-u12-l6",
+  "slides": [
+    {
+      "id": "a1-u12-l5-s1",
+      "type": "intro",
+      "titleEn": "Write Your Weekend Plan",
+      "titleMm": "ပိတ်ရက်အစီအစဉ် ရေးသားခြင်း",
+      "scenarioEn": "In Myanmar, 'မယ်' (future) sits at the end of the sentence. In English, put 'am / is / are going to + Verb' right after the subject!",
+      "scenarioMm": "မြန်မာလိုမှာ အနာဂတ်ပြ 'မယ်' က ဝါကျနောက်ဆုံးမှာ နေပါတယ်။ အင်္ဂလိပ်လိုမှာတော့ ကတ္တားနောက်မှာ 'am / is / are going to + Verb' ကို ချက်ချင်းကပ်ရေးပြီး အချိန်ကို နောက်ဆုံးမှာ ထားရပါတယ်။",
+      "goalEn": "Write clear future-plan sentences and a short paragraph about your next weekend.",
+      "goalMm": "အနာဂတ်အစီအစဉ်ဝါကျတွေကို မှန်ကန်စွာရေးပြီး လာမယ့်ပိတ်ရက်အစီအစဉ် စာတိုလေး ရေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "stay at", "mm": "...မှာ တည်းခိုသည်", "phonetic": "စတေး အက်" },
+        { "word": "seafood", "mm": "ပင်လယ်စာ", "phonetic": "စီးဖုဒ်" },
+        { "word": "tonight", "mm": "ဒီည", "phonetic": "တူနိုက်" }
+      ]
+    },
+    {
+      "id": "a1-u12-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese SOV → English SVO",
+      "titleMm": "မြန်မာ SOV မှ အင်္ဂလိပ် SVO သို့",
+      "patternTitleEn": "Subject + be going to + Verb + Object + Time",
+      "patternTitleMm": "ကတ္တား + be going to + ကြိယာ + နေရာ/ကံ + အချိန်",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "ကျွန်တော်တို့", "role": "subject" },
+        { "label": "Time", "textMm": "မနက်ဖြန်", "role": "time" },
+        { "label": "Place", "textMm": "ပုဂံကို", "role": "object" },
+        { "label": "Future Verb", "textMm": "သွားလည်မယ်။", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "We", "role": "subject" },
+        { "label": "Future Verb", "textEn": "are going to visit", "role": "verb" },
+        { "label": "Place", "textEn": "Bagan", "role": "object" },
+        { "label": "Time", "textEn": "tomorrow.", "role": "time" }
+      ],
+      "noteMm": "အနာဂတ်အစီအစဉ်ရေးရင် 'Subject + am/is/are going to + Verb' ကို အရှေ့မှာထားပြီး 'tomorrow / next week / this weekend' ကို နောက်ဆုံးမှာ ထားရေးပါ။"
+    },
+    {
+      "id": "a1-u12-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁)",
+      "promptEn": "Put the words in order to say you will pack tonight.",
+      "promptMm": "ဒီည အိတ်ထုပ်ပိုးမယ်လို့ ပြောတဲ့ဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ဒီည ကျွန်တော် အိတ်ထုပ်ပိုးမယ်။",
+      "scrambledWords": ["tonight.", "my bag", "am going to pack", "I"],
+      "correctOrder": ["I", "am going to pack", "my bag", "tonight."],
+      "feedbackEn": "Clean English order! 'I' + 'am going to pack' + 'my bag' + 'tonight.'",
+      "feedbackMm": "အစီအစဉ်အရမ်းမှန်ပါတယ်! 'I' + 'am going to pack' + 'my bag' + 'tonight.' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a1-u12-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂)",
+      "mode": "wordbank",
+      "promptEn": "Choose the right form of 'be' for 'They'.",
+      "promptMm": "'They' နဲ့ ကိုက်ညီတဲ့စကားလုံးကို ရွေးဖြည့်ပါ။",
+      "sentenceParts": ["They ", " going to stay at a small hotel."],
+      "correctAnswers": ["are"],
+      "wordBank": ["are", "is", "am"],
+      "hintMm": "'They' (သူတို့) နဲ့ 'are' ကို တွဲသုံးပါတယ်။",
+      "feedbackEn": "Spot on! 'They are going to stay at a small hotel.'",
+      "feedbackMm": "မှန်ပါတယ်! 'They are going to stay...' လို့ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "stay at a hotel",
+        "meaningMm": "ဟိုတယ်မှာ တည်းခိုသည်",
+        "exampleEn": "They are going to stay at a small hotel."
+      }
+    },
+    {
+      "id": "a1-u12-l5-s5",
+      "type": "word_order",
+      "titleEn": "Guided Builder 3",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃)",
+      "promptEn": "Arrange the tiles to describe a beach dinner plan.",
+      "promptMm": "ကမ်းခြေမှာ ပင်လယ်စာစားမယ့်အစီအစဉ် ဝါကျစီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ ကမ်းခြေမှာ ပင်လယ်စာ စားကြမယ်။",
+      "scrambledWords": ["at the beach.", "seafood", "We", "are going to eat"],
+      "correctOrder": ["We", "are going to eat", "seafood", "at the beach."],
+      "feedbackEn": "Awesome! 'We' + 'are going to eat' + 'seafood' + 'at the beach.'",
+      "feedbackMm": "အရမ်းကောင်းတယ်! 'We' + 'are going to eat' + 'seafood' + 'at the beach.' အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "a1-u12-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Your Next Weekend Plan",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — လာမယ့်ပိတ်ရက် အစီအစဉ်",
+      "promptEn": "Write 2–3 short sentences about your plans for this weekend or a trip you want to take. Use 'going to'.",
+      "promptMm": "ဒီပိတ်ရက်အတွက် သင့်အစီအစဉ် သို့မဟုတ် သွားချင်တဲ့ခရီးစဉ်တစ်ခုအကြောင်း 'going to' သုံးပြီး ဝါကျတို ၂–၃ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 10,
+      "placeholderEn": "This weekend, I am going to visit my friends. We are going to drink coffee and...",
+      "requiredKeywords": ["going", "to"],
+      "selfCheckItems": [
+        { "en": "I used 'am / is / are going to + base verb'.", "mm": "'am / is / are going to + မူရင်းကြိယာ' ကို မှန်ကန်စွာ သုံးထားတယ်။" },
+        { "en": "I included a time word (e.g., this weekend, Saturday, tomorrow).", "mm": "အချိန်ပြစကားလုံး (this weekend, Saturday, tomorrow) ထည့်ရေးထားတယ်။" },
+        { "en": "I wrote clear English SVO sentences.", "mm": "အင်္ဂလိပ် SVO ဝါကျအစီအစဉ်မှန်အောင် ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "This weekend, I am going to take a short trip to Pyin Oo Lwin with my family. We are going to visit the gardens and drink local coffee.",
+      "modelAnswerMm": "ဒီပိတ်ရက်မှာ မိသားစုနဲ့ ပြင်ဦးလွင်ကို ခရီးတိုထွက်မယ်။ ဥယျာဉ်တွေသွားလည်ပြီး ဒေသထွက်ကော်ဖီ သောက်ကြမယ်။",
+      "feedbackEn": "Fantastic writing! Compare your sentences with the model answer.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! နမူနာအဖြေလေးနဲ့ ယှဉ်ပြီး ပြန်စစ်ကြည့်ပါဦး။"
+    },
+    {
+      "id": "a1-u12-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "I am going to pack my bag tonight.", "mm": "ဒီည အိတ်ထုပ်ပိုးမယ်။" },
+        { "en": "They are going to stay at a hotel.", "mm": "သူတို့ ဟိုတယ်မှာ တည်းကြမယ်။" },
+        { "en": "We are going to visit Bagan tomorrow.", "mm": "မနက်ဖြန် ပုဂံကို သွားလည်ကြမယ်။" }
+      ],
+      "closingNoteEn": "Time for the final A1 Boss Quiz! Score 80% or higher to complete CEFR A1 and unlock CEFR A2!",
+      "closingNoteMm": "A1 ရဲ့ နောက်ဆုံး Boss Quiz ဖြေဖို့ အချိန်ရောက်ပါပြီ! ၈၀% နဲ့အထက်ရအောင် ဖြေပြီး CEFR A2 အဆင့်ကို ဖွင့်လိုက်ကြရအောင်!"
+    }
+  ]
+}

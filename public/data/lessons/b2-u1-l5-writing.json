@@ -1,0 +1,142 @@
+{
+  "lessonId": "b2-u1-l5",
+  "unitId": "b2-u1",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Writing a Persuasive Pitch Opening",
+  "titleMm": "ဆွဲဆောင်မှုရှိသော တင်ဆက်မှုအဖွင့်စာပိုဒ် ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u1-l6",
+  "slides": [
+    {
+      "id": "b2-u1-l5-s1",
+      "type": "intro",
+      "titleEn": "Upgrading Flat Statements to B2 Persuasion",
+      "titleMm": "သာမန်ဝါကျများကို B2 ဆွဲဆောင်မှုအဆင့်သို့ မြှင့်တင်ရေးသားခြင်း",
+      "scenarioEn": "A B1 sentence states a fact ('Our tool is fast and affordable'). A B2 sentence frames that same fact for impact using cleft emphasis, inversion, and clear signposting.",
+      "scenarioMm": "B1 ဝါကျက အချက်အလက်ကို ရိုးရိုးပဲ ဖော်ပြပါတယ် ('Our tool is fast and affordable')။ B2 အဆင့်မှာတော့ အဲဒီအချက်ကိုပဲ Cleft အလေးပေးပုံစံ၊ Inversion နဲ့ လမ်းညွှန်စကားစုတွေနဲ့ ထိမိအောင် မြှင့်တင်ရေးသားပါတယ်။",
+      "goalEn": "Write a 40+ word persuasive pitch opening using a What-cleft, an inverted 'Not only...' clause, and a signpost.",
+      "goalMm": "What-cleft, 'Not only...' Inversion နဲ့ လမ်းညွှန်စကားစုတွေ ပါဝင်တဲ့ စကားလုံး ၄၀ နှင့်အထက် ဆွဲဆောင်မှုရှိသော တင်ဆက်မှုအဖွင့်စာပိုဒ် ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u1-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Flat B1 Fact vs. Persuasive B2 Emphasis",
+      "titleMm": "သာမန် B1 ဝါကျနှင့် B2 အလေးပေးဝါကျ နှိုင်းယှဉ်ချက်",
+      "patternTitleEn": "Spotlighting Impact with Clefts + Inversion",
+      "patternTitleMm": "Cleft နှင့် Inversion တွဲ၍ အကျိုးသက်ရောက်မှုကို မီးမောင်းထိုးပြခြင်း",
+      "burmeseOrderBlocks": [
+        "[ကျွန်တော်တို့စနစ်ကို ထူးခြားစေတာက]",
+        "[ကုန်ကျစရိတ် လျှော့ချပေးရုံတင်မကဘဲ]",
+        "[အချိန်ကိုပါ တစ်ဝက်သက်သာစေတာပါ။]"
+      ],
+      "englishOrderBlocks": [
+        "[What sets our system apart is that]",
+        "[not only does it reduce costs,]",
+        "[but it also cuts turnaround time in half.]"
+      ],
+      "noteMm": "သတိပြုရန် — 'not only' နောက်မှာ inversion ('does it reduce') ကို မမေ့ဘဲ V1 ('reduce' — '-s' မပါ) ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Inverted 'Not only'",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၁ — Not only Inversion",
+      "promptEn": "Put the words in the exact B2 inverted order.",
+      "promptMm": "မှန်ကန်သော B2 Inversion အစီအစဉ်အတိုင်း စကားလုံးများ စီပါ။",
+      "meaningMm": "ဒီမူဘောင်က အချိန်သက်သာစေရုံတင်မကဘဲ ယုံကြည်စိတ်ချရမှုကိုပါ တည်ဆောက်ပေးပါတယ်။",
+      "scrambledWords": ["builds", "does", "save", "only", "it", "framework", "this", "Not", "but", "time,", "credibility.", "also"],
+      "correctOrder": ["Not", "only", "does", "this", "framework", "save", "time,", "but", "it", "also", "builds", "credibility."],
+      "feedbackEn": "Polished B2 rhythm! 'Not only does this framework save time, but it also builds credibility.'",
+      "feedbackMm": "B2 အဆင့် အရမ်းသပ်ရပ်ပါတယ်။ 'Not only does + S + V1, but it also...' အစီအစဉ် မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Combine Signpost & Cleft",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၂ — လမ်းညွှန်စကားစုနှင့် Cleft တွဲရေးခြင်း",
+      "promptEn": "Tap the exact words to complete this executive transition.",
+      "promptMm": "တင်ဆက်မှုအကူးအပြောင်းဝါကျကို ပြည့်စုံအောင် မှန်ကန်သော စကားလုံးများ ရွေးထည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "",
+        " now to our regional rollout, ",
+        " matters most is training local partners early."
+      ],
+      "correctAnswers": ["Turning", "what"],
+      "wordBank": ["Turning", "Turn", "what", "which", "that"],
+      "hintMm": "'Turning now to...' က အကူးအပြောင်းစကားစုဖြစ်ပြီး 'what matters most is...' က What-cleft ပါ။",
+      "feedbackEn": "Spot on! Smooth signposting followed immediately by a sharp What-cleft.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ လမ်းညွှန်စကားစုနဲ့ What-cleft ကို ချောမွေ့စွာ တွဲရေးထားပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Past Inversion Precision",
+      "titleMm": "လမ်းညွှန်ဝါကျတည်ဆောက်ခြင်း ၃ — အတိတ်ကာလ Inversion",
+      "promptEn": "Type the auxiliary ('did') and base verb ('beat') for past-tense inversion after 'Not only'.",
+      "promptMm": "'Not only' နောက်က အတိတ်ကာလ Inversion အတွက် အကူကြိယာ ('did') နဲ့ မူရင်းကြိယာ ('beat') ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Not only ",
+        " our pilot ",
+        " the regional benchmark, but it also came in under budget."
+      ],
+      "correctAnswers": ["did", "beat"],
+      "hintMm": "အတိတ်ကာလ Inversion မို့ 'did' + Subject + V1 ('beat') ကို သုံးပါ။",
+      "feedbackEn": "Sharp B2 grammar! 'Not only did our pilot beat...' is authentic executive English.",
+      "feedbackMm": "B2 သဒ္ဒါ အရမ်းတိကျပါတယ်။ 'Not only did our pilot beat...' ကို မှန်ကန်စွာ ဖြည့်စွက်နိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u1-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Persuasive Opening Pitch",
+      "titleMm": "လွတ်လပ်စွာ ရေးသားခြင်း — ဆွဲဆောင်မှုရှိသော တင်ဆက်မှုအဖွင့်စာပိုဒ်",
+      "promptEn": "Write a persuasive opening pitch paragraph (40+ words) proposing a new workplace tool, community project, or product. Include: (1) one What-cleft or It-cleft, (2) one inverted 'Not only... but also...' sentence, and (3) one signposting phrase (e.g., 'Turning now to...', 'If there is one takeaway...').",
+      "promptMm": "လုပ်ငန်းခွင်သုံးကိရိယာအသစ်၊ လူမှုအကျိုးပြုစီမံကိန်း ဒါမှမဟုတ် ထုတ်ကုန်တစ်ခုကို အဆိုပြုတဲ့ စကားလုံး ၄၀ နှင့်အထက် ဆွဲဆောင်မှုရှိသော အဖွင့်စာပိုဒ်တစ်ပိုဒ် ရေးပါ။ (၁) What-cleft သို့မဟုတ် It-cleft ၁ ခု၊ (၂) 'Not only... but also...' Inversion ၁ ခုနဲ့ (၃) လမ်းညွှန်စကားစု ၁ ခု ပါဝင်ပါစေ။",
+      "minWords": 40,
+      "placeholderEn": "Good morning everyone. If there is one takeaway from today's proposal...",
+      "requiredKeywords": ["not only", "what"],
+      "selfCheckItems": [
+        {
+          "en": "I used a What-cleft or It-cleft to spotlight the single strongest benefit.",
+          "mm": "အားအကောင်းဆုံးအချက်ကို မီးမောင်းထိုးပြဖို့ What-cleft သို့မဟုတ် It-cleft သုံးထားသည်။"
+        },
+        {
+          "en": "I inverted the auxiliary and subject after 'Not only' (e.g., 'Not only does this save...').",
+          "mm": "'Not only' နောက်မှာ အကူကြိယာ + Subject + V1 အစီအစဉ် မှန်ကန်စွာ သုံးထားသည်။"
+        },
+        {
+          "en": "I included a clear signposting phrase to guide my audience.",
+          "mm": "နားထောင်သူကို လမ်းညွှန်ပေးတဲ့ အကူးအပြောင်းစကားစု ၁ ခု ထည့်ရေးထားသည်။"
+        }
+      ],
+      "modelAnswerEn": "Good morning everyone. If there is one takeaway from today's proposal, it is that offline-first training saves both time and budget. What sets our new mobile learning hub apart is its bilingual design built specifically for regional staff. Not only does it cut onboarding time by 35%, but it also works reliably without constant Wi-Fi. Turning now to our pilot results, let's look at how three branches performed last quarter.",
+      "modelAnswerMm": "အားလုံးမင်္ဂလာနံနက်ခင်းပါ။ ဒီနေ့အဆိုပြုချက်ကနေ အဓိကမှတ်သားစရာတစ်ချက်ရှိရင် အော့ဖ်လိုင်းဦးစားပေး သင်တန်းစနစ်ဟာ အချိန်ရော ဘတ်ဂျက်ပါ သက်သာစေတယ်ဆိုတာပါပဲ။ ကျွန်တော်တို့ရဲ့ မိုဘိုင်းသင်ယူရေးစင်တာအသစ်ကို ထူးခြားစေတာက ဒေသတွင်းဝန်ထမ်းတွေအတွက် အထူးဖန်တီးထားတဲ့ နှစ်ဘာသာဒီဇိုင်းပါ။ ဝန်ထမ်းသစ်လေ့ကျင့်ချိန်ကို ၃၅% လျှော့ချပေးရုံတင်မကဘဲ Wi-Fi အမြဲမရှိလည်း စိတ်ချလက်ချ အသုံးပြုနိုင်ပါတယ်။ အခု စမ်းသပ်ရလဒ်ပိုင်းကို ဆက်ကြည့်ရအောင်။",
+      "feedbackEn": "Strong B2 pitch! Compare your inversion and signposting against the model answer to check flow and conciseness.",
+      "feedbackMm": "B2 အဆင့် ဆွဲဆောင်မှုကောင်းတဲ့ တင်ဆက်မှုပါ။ နမူနာအဖြေနဲ့ တိုက်စစ်ပြီး Inversion နဲ့ စာသားကျစ်လျစ်မှုကို စစ်ဆေးကြည့်ပါ။"
+    },
+    {
+      "id": "b2-u1-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "အရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Replace flat lists of adjectives with clefts ('What sets X apart is...').",
+          "mm": "သာမန်နာမဝိသေသနတွေ တန်းစီရေးမယ့်အစား Cleft ဝါကျနဲ့ အလေးပေးရေးပါ။"
+        },
+        {
+          "en": "Check verb form after inverted 'Not only': 'Not only does it cut...' (NOT 'cuts').",
+          "mm": "Inversion လုပ်တဲ့အခါ 'does/did' နောက်မှာ မူရင်းကြိယာ V1 ကိုပဲ သုံးပါ။"
+        },
+        {
+          "en": "Use signposts to connect paragraphs cleanly ('Turning now to...', 'Ultimately,...').",
+          "mm": "စာပိုဒ်အကူးအပြောင်းတွေ ချောမွေ့အောင် Signpost စကားစုတွေ သုံးပါ။"
+        }
+      ],
+      "closingNoteEn": "Ready for the B2 Unit 1 Boss Quiz? Score 80%+ to unlock B2 Unit 2!",
+      "closingNoteMm": "B2 Unit 1 Boss Quiz ဖြေဆိုဖို့ အဆင်သင့်ဖြစ်ပြီလား။ ၈၀% နဲ့အထက် ရအောင် ဖြေဆိုပြီး B2 Unit 2 ကို ဖွင့်လိုက်ပါ။"
+    }
+  ]
+}

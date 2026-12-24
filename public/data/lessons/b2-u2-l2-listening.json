@@ -1,0 +1,231 @@
+{
+  "lessonId": "b2-u2-l2",
+  "unitId": "b2-u2",
+  "level": "B2",
+  "skill": "listening",
+  "titleEn": "Newsroom Fact-Check Desk",
+  "titleMm": "သတင်းခန်း အချက်အလက်စိစစ်ရေး စားပွဲဝိုင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u2-l3",
+  "slides": [
+    {
+      "id": "b2-u2-l2-s1",
+      "type": "intro",
+      "titleEn": "Inside a Fact-Checking Newsroom",
+      "titleMm": "သတင်းခန်း အချက်အလက်စိစစ်ရေးအဖွဲ့အတွင်း",
+      "scenarioEn": "A dramatic video claiming a regional bridge collapsed overnight is trending online. Senior editor Ma Ei, fact-checker Ko Min, and digital analyst Daw Khin run a rapid verification check before publishing.",
+      "scenarioMm": "ညတွင်းချင်း တံတားတစ်စင်း ပြိုကျသွားသည်ဟု ဖော်ပြထားသော ဗီဒီယိုတစ်ခု အွန်လိုင်းတွင် ပျံ့နှံ့နေပါသည်။ အကြီးတန်းအယ်ဒီတာ မအိ၊ အချက်အလက်စိစစ်သူ ကိုမင်းနှင့် ဒစ်ဂျစ်တယ်ခွဲခြမ်းစိတ်ဖြာသူ ဒေါ်ခင်တို့ သတင်းမတင်မီ အမြန်စစ်ဆေးနေကြပုံကို နားထောင်ပါ။",
+      "goalEn": "Track how speakers distinguish unverified claims from verified metadata at natural 1.0x speed.",
+      "goalMm": "သဘာဝအမြန်နှုန်း (1.0x) ဖြင့် ပြောဆိုရာတွင် အတည်မပြုရသေးသော ပြောဆိုချက်နှင့် စစ်ဆေးပြီးသား အထောက်အထားကို ခွဲခြားနားထောင်နိုင်ရန်။"
+    },
+    {
+      "id": "b2-u2-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Main Verdict",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — အဓိက စစ်ဆေးတွေ့ရှိချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Focus on whether the viral bridge video is authentic and how the team verified it.",
+      "contextHintMm": "ပျံ့နှံ့နေသော တံတားပြိုကျသည့်ဗီဒီယိုသည် အစစ်အမှန်ဟုတ်မဟုတ်နှင့် အဖွဲ့က မည်သို့စစ်ဆေးခဲ့သည်ကို အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Ei",
+          "gender": "female",
+          "en": "Before we run anything on the bridge collapse, Ko Min, has any local authority corroborated the viral clip?",
+          "mm": "တံတားပြိုကျတဲ့သတင်း ဘာမှမတင်ခင် ကိုမင်းရေ၊ ဒီဗီဒီယိုကို ဒေသခံအာဏာပိုင်တွေဘက်က အတည်ပြုပေးတာ ရှိပြီလား။"
+        },
+        {
+          "speaker": "Ko Min",
+          "gender": "male",
+          "en": "Not at all. It is widely claimed online that the bridge gave way at 2 a.m., yet the highway department told me traffic is moving normally.",
+          "mm": "လုံးဝမရှိသေးပါဘူး။ အွန်လိုင်းမှာတော့ မနက် ၂ နာရီက တံတားပြိုကျသွားတယ်လို့ အများက ပြောနေကြပေမယ့် လမ်းဦးစီးဌာနကတော့ ကားတွေ ပုံမှန်သွားလာနေတယ်လို့ ပြောပါတယ်။"
+        },
+        {
+          "speaker": "Daw Khin",
+          "gender": "female",
+          "en": "I just ran a reverse image search on three keyframes. The footage appears to have been filmed in another country back in 2022.",
+          "mm": "ကျွန်မ ဗီဒီယိုရဲ့ အဓိကပုံရိပ် သုံးခုကို Reverse Image Search နဲ့ ရှာကြည့်လိုက်တယ်။ ဒီရိုက်ကူးမှုက ၂၀၂၂ ခုနှစ်တုန်းက တခြားနိုင်ငံတစ်ခုမှာ ရိုက်ခဲ့တာ ဖြစ်ပုံရပါတယ်။"
+        },
+        {
+          "speaker": "Ma Ei",
+          "gender": "female",
+          "en": "Look at the license plates and the road signs—that explains why the caption seemed suspicious. Did someone alter the audio too?",
+          "mm": "ကားနံပါတ်ပြားတွေနဲ့ လမ်းညွှန်ဆိုင်းဘုတ်တွေကို ကြည့်လိုက်—အဲဒါကြောင့် စာသားက သံသယဖြစ်စရာကောင်းနေတာကိုး။ အသံကိုပါ ပြင်ထားသေးလား။"
+        },
+        {
+          "speaker": "Daw Khin",
+          "gender": "female",
+          "en": "Yes, the original ambient sound was allegedly replaced with a local weather broadcast to make it look current.",
+          "mm": "ဟုတ်ကဲ့၊ မူလပတ်ဝန်းကျင်အသံကို လက်ရှိဖြစ်နေသယောင် ထင်ရအောင် ပြည်တွင်းမိုးလေဝသကြေညာချက်အသံနဲ့ အစားထိုးထားတယ်လို့ ယူဆရပါတယ်။"
+        },
+        {
+          "speaker": "Ko Min",
+          "gender": "male",
+          "en": "Then let's publish a short fact-check brief immediately so commuters don't panic or take unnecessary detours.",
+          "mm": "ဒါဆို ခရီးသွားပြည်သူတွေ မစိုးရိမ်ရအောင်နဲ့ လမ်းလွှဲတွေ မလိုအပ်ဘဲ မပတ်ရအောင် အချက်အလက်စိစစ်ချက် အကျဉ်းလေး အမြန်တင်လိုက်ကြစို့။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot the Distancing Cues",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — အတည်မပြုရသေးကြောင်း ပြသသော စကားလုံးများကို ရှာပါ",
+      "speechRate": 1.0,
+      "contextHintEn": "Notice phrases like 'It is widely claimed', 'appears to have been filmed', and 'allegedly replaced'.",
+      "contextHintMm": "'It is widely claimed'၊ 'appears to have been filmed' နှင့် 'allegedly replaced' တို့ကို ဘယ်နေရာမှာ သုံးသွားလဲ သတိထားပါ။",
+      "transcript": [
+        {
+          "speaker": "Ma Ei",
+          "gender": "female",
+          "en": "Before we run anything on the bridge collapse, Ko Min, has any local authority corroborated the viral clip?",
+          "mm": "တံတားပြိုကျတဲ့သတင်း ဘာမှမတင်ခင် ကိုမင်းရေ၊ ဒီဗီဒီယိုကို ဒေသခံအာဏာပိုင်တွေဘက်က အတည်ပြုပေးတာ ရှိပြီလား။"
+        },
+        {
+          "speaker": "Ko Min",
+          "gender": "male",
+          "en": "Not at all. It is widely claimed online that the bridge gave way at 2 a.m., yet the highway department told me traffic is moving normally.",
+          "mm": "လုံးဝမရှိသေးပါဘူး။ အွန်လိုင်းမှာတော့ မနက် ၂ နာရီက တံတားပြိုကျသွားတယ်လို့ အများက ပြောနေကြပေမယ့် လမ်းဦးစီးဌာနကတော့ ကားတွေ ပုံမှန်သွားလာနေတယ်လို့ ပြောပါတယ်။"
+        },
+        {
+          "speaker": "Daw Khin",
+          "gender": "female",
+          "en": "I just ran a reverse image search on three keyframes. The footage appears to have been filmed in another country back in 2022.",
+          "mm": "ကျွန်မ ဗီဒီယိုရဲ့ အဓိကပုံရိပ် သုံးခုကို Reverse Image Search နဲ့ ရှာကြည့်လိုက်တယ်။ ဒီရိုက်ကူးမှုက ၂၀၂၂ ခုနှစ်တုန်းက တခြားနိုင်ငံတစ်ခုမှာ ရိုက်ခဲ့တာ ဖြစ်ပုံရပါတယ်။"
+        },
+        {
+          "speaker": "Ma Ei",
+          "gender": "female",
+          "en": "Look at the license plates and the road signs—that explains why the caption seemed suspicious. Did someone alter the audio too?",
+          "mm": "ကားနံပါတ်ပြားတွေနဲ့ လမ်းညွှန်ဆိုင်းဘုတ်တွေကို ကြည့်လိုက်—အဲဒါကြောင့် စာသားက သံသယဖြစ်စရာကောင်းနေတာကိုး။ အသံကိုပါ ပြင်ထားသေးလား။"
+        },
+        {
+          "speaker": "Daw Khin",
+          "gender": "female",
+          "en": "Yes, the original ambient sound was allegedly replaced with a local weather broadcast to make it look current.",
+          "mm": "ဟုတ်ကဲ့၊ မူလပတ်ဝန်းကျင်အသံကို လက်ရှိဖြစ်နေသယောင် ထင်ရအောင် ပြည်တွင်းမိုးလေဝသကြေညာချက်အသံနဲ့ အစားထိုးထားတယ်လို့ ယူဆရပါတယ်။"
+        },
+        {
+          "speaker": "Ko Min",
+          "gender": "male",
+          "en": "Then let's publish a short fact-check brief immediately so commuters don't panic or take unnecessary detours.",
+          "mm": "ဒါဆို ခရီးသွားပြည်သူတွေ မစိုးရိမ်ရအောင်နဲ့ လမ်းလွှဲတွေ မလိုအပ်ဘဲ မပတ်ရအောင် အချက်အလက်စိစစ်ချက် အကျဉ်းလေး အမြန်တင်လိုက်ကြစို့။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Stressing Distancing Adverbs & Media Verbs",
+      "titleMm": "အသံထွက်လေ့ကျင့်ချက် — မီဒီယာဆိုင်ရာ စကားလုံးရှည်များတွင် အလေးသံထည့်ခြင်း",
+      "focusSound": "Second-syllable stress in 4-syllable adverbs & verbs",
+      "tipEn": "Many B2 reporting words carry strong stress on the second syllable while the first syllable weakens to a quick schwa /ə/. Stressing the right syllable signals caution and professionalism.",
+      "tipMm": "B2 အဆင့် သတင်းစိစစ်ရေး စကားလုံးရှည်အများစုမှာ ပထမအသံကို ပေါ့ပေါ့လေးထွက်ပြီး ဒုတိယအသံကို ပြတ်ပြတ်သားသား ဖိထွက်ရပါတယ်။ ဒါမှ နားထောင်သူက သတိထားဖော်ပြနေမှန်း ချက်ချင်းသိနိုင်ပါတယ်။",
+      "examples": [
+        {
+          "en": "al-LEG-ed-ly (/əˈledʒ.ɪd.li/)",
+          "mm": "အ-လက်ဂျ်-ဒ်-လီ (ဒုတိယအသံ LEG ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "re-PORT-ed-ly (/rɪˈpɔː.tɪd.li/)",
+          "mm": "ရီ-ပေါ့-တစ်-ဒ်-လီ (PORT ကို ဖိထွက်ပါ)"
+        },
+        {
+          "en": "cor-ROB-o-rate (/kəˈrɒb.ə.reɪt/)",
+          "mm": "ခ-ရော့-ဘ-ရိတ် (ROB ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "b2-u2-l2-s5",
+      "type": "mcq",
+      "titleEn": "Verify the Evidence",
+      "titleMm": "အထောက်အထားကို စစ်ဆေးပါ",
+      "promptEn": "How did Daw Khin discover that the bridge video was old?",
+      "promptMm": "ဒေါ်ခင်သည် တံတားဗီဒီယိုအဟောင်းဖြစ်ကြောင်း မည်သို့ ရှာဖွေတွေ့ရှိခဲ့သနည်း။",
+      "audioText": "I just ran a reverse image search on three keyframes. The footage appears to have been filmed in another country back in 2022.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "She called the highway department.",
+          "textMm": "လမ်းဦးစီးဌာနကို ဖုန်းဆက်မေးခဲ့သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "She ran a reverse image search on three keyframes.",
+          "textMm": "အဓိကပုံရိပ် သုံးခုကို Reverse Image Search လုပ်ခဲ့သည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "She interviewed the original uploader.",
+          "textMm": "မူလတင်သူကို အင်တာဗျူးခဲ့သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "She checked the weather forecast for 2 a.m.",
+          "textMm": "မနက် ၂ နာရီ မိုးလေဝသခန့်မှန်းချက်ကို စစ်ခဲ့သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Daw Khin used a reverse image search on three keyframes and traced the footage to 2022.",
+      "feedbackMm": "မှန်ပါတယ်။ ဒေါ်ခင်က ဗီဒီယိုရဲ့ အဓိကပုံရိပ် သုံးခုကို Reverse Image Search လုပ်ပြီး ၂၀၂၂ ခုနှစ်က ဗီဒီယိုဖြစ်ကြောင်း ဖော်ထုတ်ခဲ့တာပါ။"
+    },
+    {
+      "id": "b2-u2-l2-s6",
+      "type": "true_false",
+      "titleEn": "True or False: Audio Manipulation",
+      "titleMm": "မှန်/မှား စစ်ဆေးခြင်း — အသံပိုင်းဆိုင်ရာ ပြင်ဆင်မှု",
+      "promptEn": "Listen to the clip and decide whether the statement is true or false.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန်/မှား ရွေးချယ်ပါ။",
+      "audioText": "Yes, the original ambient sound was allegedly replaced with a local weather broadcast to make it look current.",
+      "statementEn": "The team found that the video kept its original untouched audio track.",
+      "statementMm": "ဗီဒီယိုတွင် မူလအသံအတိုင်း မပြုပြင်ဘဲ ထားရှိထားကြောင်း အဖွဲ့က တွေ့ရှိခဲ့သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! The original ambient sound was allegedly replaced with a local weather broadcast.",
+      "feedbackMm": "မှားပါတယ်။ မူလပတ်ဝန်းကျင်အသံကို ပြည်တွင်းမိုးလေဝသကြေညာချက်အသံနဲ့ အစားထိုးထားတယ်လို့ တွေ့ရှိခဲ့တာပါ။"
+    },
+    {
+      "id": "b2-u2-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Exact Phrase Recall",
+      "titleMm": "ကြားလိုက်ရသော စကားလုံးကို ပြန်လည်ဖြည့်စွက်ပါ",
+      "promptEn": "Listen and type the exact verb Ma Ei uses to ask whether officials confirmed the clip.",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပြီး အာဏာပိုင်များဘက်က အတည်ပြုပေးခြင်းရှိမရှိ မအိမေးလိုက်သော ကြိယာကို ရိုက်ထည့်ပါ။",
+      "audioText": "Before we run anything on the bridge collapse, Ko Min, has any local authority corroborated the viral clip?",
+      "mode": "type",
+      "sentenceParts": [
+        "Has any local authority ",
+        " the viral clip?"
+      ],
+      "correctAnswers": [
+        "corroborated"
+      ],
+      "hintMm": "Present perfect (has + V3) ပုံစံဖြင့် 'corroborate' ကို ပြောင်းရေးပါ။",
+      "feedbackEn": "Exactly right! 'Has any local authority corroborated the viral clip?' is natural newsroom English.",
+      "feedbackMm": "တိကျမှန်ကန်ပါတယ်။ 'corroborated' ဆိုတာ သီးခြားအတည်ပြုချက်ပေးပြီးပြီလားလို့ မေးတာပါ။"
+    },
+    {
+      "id": "b2-u2-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "reverse image search / keyframes",
+          "mm": "ပုံရိပ်ဖြင့် မူရင်းပြန်ရှာခြင်း / အဓိကဗီဒီယိုပုံရိပ်များ"
+        },
+        {
+          "en": "appears to have been filmed in…",
+          "mm": "…တွင် ရိုက်ကူးခဲ့ခြင်းဖြစ်ပုံရသည်"
+        },
+        {
+          "en": "was allegedly replaced with…",
+          "mm": "…ဖြင့် အစားထိုးခံခဲ့ရသည်ဟု ယူဆရသည်"
+        }
+      ],
+      "closingNoteEn": "Now let's practice questioning unverified claims tactfully in spoken conversations.",
+      "closingNoteMm": "အခုတော့ စကားပြောရာမှာ မသေချာတဲ့သတင်းတွေကို ယဉ်ကျေးသိမ်မွေ့စွာ ဘယ်လိုမေးခွန်းထုတ်မလဲ လေ့ကျင့်ကြပါမယ်။"
+    }
+  ]
+}

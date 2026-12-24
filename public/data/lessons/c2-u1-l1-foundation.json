@@ -1,0 +1,223 @@
+{
+  "lessonId": "c2-u1-l1",
+  "unitId": "c2-u1",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "Nuance, Tone & Rhetoric: Foundation & Core Vocab",
+  "titleMm": "အနုစိတ်အဓိပ္ပာယ်၊ လေသံနှင့် စကားအလှ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u1-l2",
+  "slides": [
+    {
+      "id": "c2-u1-l1-s1",
+      "type": "intro",
+      "titleEn": "Commanding Subtext, Tone & Rhetorical Precision",
+      "titleMm": "အတွင်းသဘော၊ လေသံနှင့် စကားအလှကို ကျွမ်းကျင်စွာ ပိုင်နိုင်ခြင်း",
+      "scenarioEn": "At C2 proficiency, what is left unsaid often carries more weight than what is stated outright. Whether delivering a diplomatic rebuttal, editing an op-ed, or reading between the lines of a boardroom briefing, you must control register, understatement, and cadence.",
+      "scenarioMm": "C2 အဆင့်တွင် တိုက်ရိုက်ပြောသော စကားထက် စကားအောက်၌ မြှုပ်ထားသော အတွင်းသဘော (subtext) က ပိုမိုအရေးပါတတ်သည်။ သံတမန်ရေးရာ တုံ့ပြန်ချက်ပေးရာတွင်ဖြစ်စေ၊ အယ်ဒီတာ့အာဘော် ရေးသားရာတွင်ဖြစ်စေ လေသံအဆင့်အတန်း (register)၊ တမင်လျှော့ပြောခြင်းနှင့် စကားစည်းချက်ကို တိကျစွာ ထိန်းချုပ်နိုင်ရမည်။",
+      "goalEn": "Master 6 high-precision rhetorical terms plus concessive fronting, litotes, and antithetical parallelism.",
+      "goalMm": "အဆင့်မြင့် စကားအလှဝေါဟာရ ၆ လုံးနှင့်အတူ Concessive fronting၊ Litotes နှင့် Antithetical parallelism တည်ဆောက်ပုံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်မည်။",
+      "previewWords": [
+        "subtext",
+        "understatement",
+        "equivocal",
+        "trenchant",
+        "euphemism",
+        "cadence"
+      ]
+    },
+    {
+      "id": "c2-u1-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Rhetorical Vocabulary",
+      "titleMm": "အဓိက စကားအလှနှင့် လေသံဆိုင်ရာ ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "subtext",
+          "ipa": "/ˈsʌbtekst/",
+          "mm": "စကားအောက်က ဖုံးကွယ်ထားသော အတွင်းသဘော / မပြောဘဲ နားလည်ရမည့် အဓိပ္ပာယ်",
+          "exampleEn": "Beneath the polite congratulatory note lay an unmistakable subtext of institutional warning.",
+          "exampleMm": "ယဉ်ကျေးသော ဂုဏ်ပြုစာအောက်တွင် အဖွဲ့အစည်းဆိုင်ရာ သတိပေးမှုဟူသော အတွင်းသဘောကို ရှင်းရှင်းလင်းလင်း မြင်နိုင်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "understatement",
+          "ipa": "/ˌʌndərˈsteɪtmənt/",
+          "mm": "တမင်လျှော့ပြောခြင်း / နှိမ့်ချဖော်ပြ၍ ထိရောက်မှုယူခြင်း",
+          "exampleEn": "To call a forty-percent revenue collapse a minor headwind is a masterclass in understatement.",
+          "exampleMm": "ဝင်ငွေ ၄၀ ရာခိုင်နှုန်း ပြိုလဲမှုကို အသေးစားအခက်အခဲဟု ခေါ်ဆိုခြင်းသည် တမင်လျှော့ပြောခြင်း၏ အထွတ်အထိပ် ဖြစ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "equivocal",
+          "ipa": "/ɪˈkwɪvəkl/",
+          "mm": "အဓိပ္ပာယ်နှစ်ခွထွက်သော / တိတိကျကျ မပြတ်သားသော",
+          "exampleEn": "Investors penalized the ministry for its equivocal stance on whether export tariffs would be lifted.",
+          "exampleMm": "ပို့ကုန်အခွန် ဖယ်ရှားမည်၊ မဖယ်ရှားမည်ကို မပြတ်မသား နှစ်ခွပြောဆိုခဲ့သော ဝန်ကြီးဌာနအပေါ် ရင်းနှီးမြှုပ်နှံသူများက ယုံကြည်မှုလျော့နည်းခဲ့သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "trenchant",
+          "ipa": "/ˈtrentʃənt/",
+          "mm": "ထက်မြက်ပြတ်သားသော / ထိထိမိမိ ဝေဖန်သုံးသပ်သော",
+          "exampleEn": "Her trenchant analysis exposed the circular logic hidden inside the consultant's glossy report.",
+          "exampleMm": "သူမ၏ ထက်မြက်ပြတ်သားသော သုံးသပ်ချက်က အတိုင်ပင်ခံ၏ ခမ်းနားသောအစီရင်ခံစာအတွင်းရှိ အကျိုးအကြောင်းမခိုင်လုံမှုကို ဖော်ထုတ်လိုက်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "euphemism",
+          "ipa": "/ˈjuːfəmɪzəm/",
+          "mm": "နားဝင်ချိုအောင် လှည့်ပတ်သုံးသော ယဉ်ကျေးစကား",
+          "exampleEn": "Staff immediately recognized 'rightsizing the workforce' as a corporate euphemism for mass layoffs.",
+          "exampleMm": "'လုပ်သားအင်အား အချိုးအစားပြန်ညှိခြင်း' ဆိုသည်မှာ အစုလိုက်အပြုံလိုက် အလုပ်ထုတ်ခြင်းအတွက် ကော်ပိုရိတ်ယဉ်ကျေးစကားဖြစ်ကြောင်း ဝန်ထမ်းများ ချက်ချင်းသိလိုက်ကြသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "cadence",
+          "ipa": "/ˈkeɪdns/",
+          "mm": "စကားပြော အနိမ့်အမြင့် စည်းချက် / လေယူလေသိမ်း ဟန်ချက်",
+          "exampleEn": "The measured cadence of her closing remarks lent quiet gravitas to an otherwise tense debate.",
+          "exampleMm": "သူမ၏ နိဂုံးချုပ်စကားရှိ တည်ငြိမ်သော စည်းချက်ဟန်ချက်က တင်းမာနေသော ဆွေးနွေးပွဲကို တည်ကြည်လေးနက်မှု ဖြစ်စေခဲ့သည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c2-u1-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C2 Rhetorical Architecture: Fronting, Litotes & Antithesis",
+      "titleMm": "C2 စကားအလှ ဖွဲ့စည်းပုံ — Fronting၊ Litotes နှင့် Antithesis",
+      "ruleTitleEn": "Controlling Register & Persuasive Weight",
+      "ruleTitleMm": "လေသံအဆင့်အတန်းနှင့် ဆွဲဆောင်အားကို ထိန်းချုပ်ခြင်း",
+      "explanationEn": "C2 speakers elevate prose and speech using three interlocking devices: (1) Concessive fronting ('Adj/Adv + though/as + S + V') acknowledges a merit before pivoting; (2) Litotes ('not + un-/in- + Adj' or 'hardly + Adj') delivers razor-sharp critique under a cool, diplomatic surface; (3) Antithetical parallelism ('Not merely X, but Y' / 'To V1 is A; to V2 is B') gives arguments memorable cadence.",
+      "explanationMm": "C2 အဆင့်တွင် အပြောအရေးကို အဆင့်မြှင့်တင်ရန် နည်းစနစ် ၃ ခုကို တွဲဖက်အသုံးပြုသည် — (၁) Concessive fronting ('Adj + though/as + S + V') ဖြင့် တစ်ဖက်၏ အားသာချက်ကို ဦးစွာအသိအမှတ်ပြုပြီးမှ ဝေဖန်ချက်သို့ ကူးပြောင်းခြင်း၊ (၂) Litotes ('not insignificant', 'hardly reassuring') ဖြင့် ပြင်းထန်သော ဝေဖန်မှုကို သံတမန်ဆန်စွာ လျှော့ပြော၍ ပိုမိုထိရောက်စေခြင်း၊ (၃) Antithesis ('Not merely X, but Y') ဖြင့် စကားစည်းချက်နှင့် ဆွဲဆောင်အားကို မြှင့်တင်ခြင်းတို့ဖြစ်သည်။",
+      "formula": "1) Adj + though/as + S + V, [trenchant pivot]\n2) not + un-/in- + Adj  /  hardly + Adj  (litotes)\n3) Not merely + [X], but + [Y]  (antithetical cadence)",
+      "examples": [
+        {
+          "en": "Eloquent though the keynote was, it sidestepped the central funding dilemma.",
+          "mm": "အဓိကမိန့်ခွန်းသည် အပြောအဟော ကောင်းမွန်သော်ငြားလည်း အဓိကရန်ပုံငွေအကျပ်အတည်းကို ရှောင်ကွင်းသွားခဲ့သည်။"
+        },
+        {
+          "en": "The committee's equivocal reply was hardly reassuring to regional partners.",
+          "mm": "ကော်မတီ၏ မပြတ်မသား ဖြေကြားမှုသည် ဒေသတွင်းမိတ်ဖက်များအတွက် စိတ်ချရဖွယ် လုံးဝမရှိခဲ့ပါ။"
+        },
+        {
+          "en": "Diplomacy demands not merely polished euphemisms, but disciplined clarity of subtext.",
+          "mm": "သံတမန်ရေးရာသည် ချောမွေ့သော ယဉ်ကျေးစကားများသာမက တိကျစည်းစနစ်ကျသော အတွင်းသဘောရှင်းလင်းမှုကိုပါ တောင်းဆိုသည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u1-l1-s4",
+      "type": "mcq",
+      "titleEn": "Register & Nuance Check",
+      "titleMm": "လေသံနှင့် အနုစိတ်အဓိပ္ပာယ် စစ်ဆေးခြင်း",
+      "promptEn": "Which sentence best uses diplomatic litotes to convey serious concern without sounding emotionally reactive?",
+      "promptMm": "စိတ်လှုပ်ရှားတုံ့ပြန်သည့်ဟန် မပေါ်စေဘဲ လေးနက်သော စိုးရိမ်မှုကို သံတမန်ဆန်သော litotes ဖြင့် အကောင်းဆုံးဖော်ပြထားသည့် ဝါကျမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The oversight is completely catastrophic and totally unacceptable.",
+          "textMm": "ဤပေါ့လျော့မှုသည် လုံးဝကပ်ဘေးကြီးဖြစ်ပြီး လက်ခံနိုင်ဖွယ်မရှိပါ။"
+        },
+        {
+          "id": "b",
+          "textEn": "The omission is not insignificant, and it warrants immediate review.",
+          "textMm": "ဤချန်လှပ်မှုသည် သေးငယ်သောကိစ္စမဟုတ်ဘဲ ချက်ချင်းပြန်လည်သုံးသပ်ရန် လိုအပ်ပါသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Maybe the oversight is a tiny bit bad if you look closely.",
+          "textMm": "အနီးကပ်ကြည့်လျှင် ပေါ့လျော့မှုက နည်းနည်းဆိုးနေနိုင်ပါသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "The oversight happened, and people have many opinions about it.",
+          "textMm": "ပေါ့လျော့မှုဖြစ်ပွားခဲ့ပြီး လူအများက ထင်မြင်ချက်အမျိုးမျိုးရှိကြသည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "'Not insignificant' is textbook litotes: negating the opposite conveys measured authority and serious concern in formal C2 register.",
+      "feedbackMm": "'Not insignificant' သည် အဆင့်မြင့် litotes သုံးနှုန်းမှုဖြစ်ပြီး ဆန့်ကျင်ဘက်စကားကို ငြင်းပယ်ခြင်းဖြင့် တည်ငြိမ်လေးနက်သော သံတမန်လေသံကို ဖန်တီးပေးသည်။",
+      "srsSeed": {
+        "en": "not insignificant",
+        "mm": "သေးငယ်သောကိစ္စမဟုတ်သော / အလွန်အရေးပါသော (litotes)",
+        "exampleEn": "The omission is not insignificant, and it warrants immediate review."
+      }
+    },
+    {
+      "id": "c2-u1-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Precision Lexical Control",
+      "titleMm": "ဝေါဟာရ တိကျစွာ ရွေးချယ်ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact C2 vocabulary words that fit the rhetorical context.",
+      "promptMm": "အကြောင်းအရာနှင့် ကိုက်ညီသော C2 ဝေါဟာရအတိအကျကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Rather than hiding behind corporate ",
+        ", the editor published a ",
+        " critique of the merger's hidden ",
+        "."
+      ],
+      "correctAnswers": [
+        "euphemisms",
+        "trenchant",
+        "subtext"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ယဉ်ကျေးစကားများ (plural) / ထက်မြက်ပြတ်သားသော / အတွင်းသဘော",
+      "feedbackEn": "Spot on: 'euphemisms', 'trenchant', and 'subtext' contrast evasive PR language with incisive editorial clarity.",
+      "feedbackMm": "မှန်ကန်ပါသည် — 'euphemisms'၊ 'trenchant' နှင့် 'subtext' တို့က ရှောင်လွှဲသော PR စကားနှင့် ထက်မြက်သော အယ်ဒီတာ့ဝေဖန်ချက်ကို ထင်ရှားစွာ နှိုင်းယှဉ်ပြသည်။"
+    },
+    {
+      "id": "c2-u1-l1-s6",
+      "type": "word_order",
+      "titleEn": "Concessive Fronting Syntax",
+      "titleMm": "Concessive Fronting ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the segments to form a polished C2 sentence using concessive fronting.",
+      "promptMm": "Concessive fronting ပုံစံဖြင့် အဆင့်မြင့် C2 ဝါကျတစ်ကြောင်းဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ထုတ်ပြန်ချက်သည် ယဉ်ကျေးသိမ်မွေ့သော်ငြားလည်း ၎င်း၏ မပြတ်မသားသော လေသံက ပိုမိုနက်ရှိုင်းသော သံသယများကို ဖြစ်ပေါ်စေခဲ့သည်။",
+      "scrambledWords": [
+        "its equivocal tone",
+        "though the statement was,",
+        "Polished",
+        "deeper skepticism.",
+        "provoked"
+      ],
+      "correctOrder": [
+        "Polished",
+        "though the statement was,",
+        "its equivocal tone",
+        "provoked",
+        "deeper skepticism."
+      ],
+      "feedbackEn": "Fronting the adjective ('Polished though the statement was, ...') creates immediate rhetorical tension before the critique lands.",
+      "feedbackMm": "နာမဝိသေသနကို ရှေ့ဆုံးထုတ်ထားသော ('Polished though the statement was, ...') ပုံစံက ဝေဖန်ချက်မလာမီ စကားအလှနှင့် အလေးချိန်ကို ဖန်တီးပေးသည်။"
+    },
+    {
+      "id": "c2-u1-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "subtext / euphemism / equivocal",
+          "mm": "အတွင်းသဘော / ယဉ်ကျေးစကား / မပြတ်မသားနှစ်ခွဖြစ်သော"
+        },
+        {
+          "en": "understatement / trenchant / cadence",
+          "mm": "တမင်လျှော့ပြောခြင်း / ထက်မြက်ပြတ်သားသော / စကားစည်းချက်"
+        },
+        {
+          "en": "Adj + though/as + S + V, ...",
+          "mm": "...သော်ငြားလည်း (concessive fronting)"
+        },
+        {
+          "en": "not insignificant / hardly reassuring",
+          "mm": "အရေးကြီးသော / စိတ်ချဖွယ်လုံးဝမရှိသော (litotes)"
+        }
+      ],
+      "closingNoteEn": "Next, you will dissect live diplomatic and editorial subtext at 1.1x native cadence.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် 1.1x မြန်နှုန်းဖြင့် သံတမန်ရေးရာနှင့် အယ်ဒီတာ့ဆွေးနွေးပွဲအတွင်းရှိ အတွင်းသဘောများကို နားထောင်လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

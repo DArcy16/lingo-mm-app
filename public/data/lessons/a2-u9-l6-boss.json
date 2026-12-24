@@ -1,0 +1,270 @@
+{
+  "lessonId": "a2-u9-l6",
+  "unitId": "a2-u9",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Describing People & Places: Unit Boss Quiz",
+  "titleMm": "လူနှင့် နေရာများ ဖော်ပြပြောဆိုခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u10-l1",
+  "slides": [
+    {
+      "id": "a2-u9-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — ဝေါဟာရ",
+      "promptEn": "Which word describes a warm, comfortable, and welcoming little cafe?",
+      "promptMm": "နွေးထွေးပြီး သက်သောင့်သက်သာရှိတဲ့ ကော်ဖီဆိုင်လေးကို ဘယ်စကားလုံးနဲ့ ဖော်ပြသလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "cozy",
+          "textMm": "နွေးထွေးသက်သောင့်သက်သာရှိသော"
+        },
+        {
+          "id": "b",
+          "textEn": "crispy",
+          "textMm": "ကြွပ်ရွသော"
+        },
+        {
+          "id": "c",
+          "textEn": "prohibited",
+          "textMm": "တားမြစ်ထားသော"
+        },
+        {
+          "id": "d",
+          "textEn": "colleague",
+          "textMm": "လုပ်ဖော်ကိုင်ဖက်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! 'cozy' describes a warm, comfortable, inviting space.",
+      "feedbackMm": "မှန်ပါတယ်! 'cozy' ဆိုတာ နွေးထွေးသက်သောင့်သက်သာရှိတဲ့ နေရာလေးကို ဖော်ပြတာပါ။"
+    },
+    {
+      "id": "a2-u9-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: who vs where",
+      "titleMm": "စိန်ခေါ်မှု ၂ — who နှင့် where",
+      "promptEn": "Complete the description with the right relative pronouns.",
+      "promptMm": "မှန်ကန်တဲ့ ချိတ်ဆက်စကားလုံးတွေနဲ့ ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "U Ba is the generous owner ",
+        " runs the corner tea shop ",
+        " neighbors gather every morning."
+      ],
+      "correctAnswers": [
+        "who",
+        "where"
+      ],
+      "wordBank": [
+        "who",
+        "which",
+        "where",
+        "what"
+      ],
+      "hintMm": "လူ (who) + နေရာ (where)",
+      "feedbackEn": "Spot on! 'owner who runs...' + 'tea shop where neighbors gather...'",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! လူအတွက် 'who'၊ နေရာအတွက် 'where' ပါ။"
+    },
+    {
+      "id": "a2-u9-l6-s3",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 3: Listening — Local Recommendation",
+      "titleMm": "စိန်ခေါ်မှု ၃ — နားထောင်မှု (နေရာညွှန်းဆိုချက်)",
+      "promptEn": "Listen to Min Khant. Why does he recommend Green Leaf Cafe?",
+      "promptMm": "မင်းခန့်ပြောတာကို နားထောင်ပါ။ Green Leaf Cafe ကို ဘာကြောင့် ညွှန်းသလဲ။",
+      "audioText": "Definitely try Green Leaf Cafe on the corner. It's a cozy spot that has fast Wi-Fi and great iced coffee.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It serves free homemade snacks on Fridays",
+          "textMm": "သောကြာနေ့တိုင်း အိမ်လုပ်မုန့်အခမဲ့ကျွေးလို့"
+        },
+        {
+          "id": "b",
+          "textEn": "It is cozy and has fast Wi-Fi and great iced coffee",
+          "textMm": "သက်သောင့်သက်သာရှိပြီး Wi-Fi မြန်ကာ ကော်ဖီအေးကောင်းလို့"
+        },
+        {
+          "id": "c",
+          "textEn": "It is a scenic hill for watching sunset",
+          "textMm": "နေဝင်ချိန်ကြည့်တဲ့ တောင်ကုန်းဖြစ်လို့"
+        },
+        {
+          "id": "d",
+          "textEn": "It is a family noodle shop",
+          "textMm": "မိသားစုခေါက်ဆွဲဆိုင်ဖြစ်လို့"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Sharp listening! Cozy spot, fast Wi-Fi, and great iced coffee.",
+      "feedbackMm": "နားအရမ်းကောင်းပါတယ်! သက်သောင့်သက်သာရှိပြီး Wi-Fi မြန်ကာ ကော်ဖီအေးကောင်းလို့ပါ။"
+    },
+    {
+      "id": "a2-u9-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Listening — Colleague Role",
+      "titleMm": "စိန်ခေါ်မှု ၄ — နားထောင်မှု (လုပ်ဖော်ကိုင်ဖက် တာဝန်)",
+      "promptEn": "Listen and decide if the statement is True or False.",
+      "promptMm": "အသံဖိုင်နားထောင်ပြီး မှန်/မှား ရွေးပါ။",
+      "audioText": "Daw Thida is the manager who handles all our design projects, and she always brings homemade snacks on Fridays.",
+      "statementEn": "Daw Thida handles design projects and brings homemade snacks on Fridays.",
+      "statementMm": "ဒေါ်သီတာက ဒီဇိုင်းပရောဂျက်တွေကိုင်တွယ်ပြီး သောကြာနေ့တိုင်း အိမ်လုပ်မုန့်တွေ ယူလာပေးတတ်ပါတယ်။",
+      "excerptEn": "handles all our design projects, and she always brings homemade snacks on Fridays.",
+      "correctAnswer": true,
+      "feedbackEn": "True! Both details match the audio.",
+      "feedbackMm": "မှန်ပါတယ်! အချက်နှစ်ခုလုံး အသံဖိုင်နဲ့ ကိုက်ညီပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l6-s5",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 5: Build a Place Description",
+      "titleMm": "စိန်ခေါ်မှု ၅ — နေရာဖော်ပြဝါကျ စီပါ",
+      "promptEn": "Arrange the words to describe the cafe where you usually meet.",
+      "promptMm": "ငါတို့ပုံမှန်ဆုံတဲ့ ကော်ဖီဆိုင်ပါဆိုတဲ့ ဝါကျကို စီပါ။",
+      "meaningMm": "အဲဒါက ငါတို့ပုံမှန်ဆုံတဲ့ ကော်ဖီဆိုင်ပါ။",
+      "scrambledWords": [
+        "where",
+        "the",
+        "That's",
+        "usually",
+        "we",
+        "cafe",
+        "meet."
+      ],
+      "correctOrder": [
+        "That's",
+        "the",
+        "cafe",
+        "where",
+        "we",
+        "usually",
+        "meet."
+      ],
+      "feedbackEn": "Smooth and natural: That's the cafe where we usually meet.",
+      "feedbackMm": "အရမ်းမှန်ပါတယ်! That's the cafe where we usually meet."
+    },
+    {
+      "id": "a2-u9-l6-s6",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 6: Descriptive Vocabulary Match",
+      "titleMm": "စိန်ခေါ်မှု ၆ — ဖော်ပြဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "generous",
+          "rightText": "ရက်ရောသော / သဘောကောင်းသော"
+        },
+        {
+          "id": "m2",
+          "leftText": "landmark",
+          "rightText": "အထင်ကရနေရာ"
+        },
+        {
+          "id": "m3",
+          "leftText": "neighborhood",
+          "rightText": "ရပ်ကွက် / အနီးအနားဝန်းကျင်"
+        },
+        {
+          "id": "m4",
+          "leftText": "scenic",
+          "rightText": "ရှုခင်းသာယာလှပသော"
+        }
+      ],
+      "feedbackEn": "4/4! Great command of A2 descriptive vocabulary.",
+      "feedbackMm": "၄ ခုလုံး မှန်ပါတယ်! A2 ဖော်ပြဝေါဟာရတွေကို ကောင်းကောင်းကျွမ်းကျင်သွားပါပြီ။"
+    },
+    {
+      "id": "a2-u9-l6-s7",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 7: Spot the Error-Free Sentence",
+      "titleMm": "စိန်ခေါ်မှု ၇ — သဒ္ဒါမှန်ဝါကျ ရွေးပါ",
+      "promptEn": "Which sentence uses a relative clause 100% correctly?",
+      "promptMm": "Relative clause ၁၀၀% မှန်ကန်တဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "She is the friend who she recommended this app.",
+          "textMm": "'she' နှစ်ထပ်ပါနေလို့ မှား"
+        },
+        {
+          "id": "b",
+          "textEn": "This is the app which helps me review vocabulary.",
+          "textMm": "ဒါက ဝေါဟာရပြန်နွှေးဖို့ ကူညီပေးတဲ့ အက်ပ်ပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "That's the park where has many big trees.",
+          "textMm": "ကြိယာ 'has' တန်းလိုက်လို့ that/which သုံးရမယ်"
+        },
+        {
+          "id": "d",
+          "textEn": "He is the colleague which works in marketing.",
+          "textMm": "လူအတွက် which မသုံးရ"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'which helps me' — clean, accurate, and no redundant pronoun.",
+      "feedbackMm": "မှန်ပါတယ်! 'which helps me' က သဒ္ဒါ ၁၀၀% မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a2-u9-l6-s8",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 8: 'that' vs 'where'",
+      "titleMm": "စိန်ခေါ်မှု ၈ — that နှင့် where ခွဲခြားဖြည့်ပါ",
+      "promptEn": "Choose the right connector for each blank.",
+      "promptMm": "ကွက်လပ်တစ်ခုချင်းစီအတွက် မှန်ကန်တဲ့ ချိတ်ဆက်စကားလုံး ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "I love the bookstore ",
+        " sells travel guides, especially the quiet upstairs balcony ",
+        " I read on Sundays."
+      ],
+      "correctAnswers": [
+        "that",
+        "where"
+      ],
+      "wordBank": [
+        "that",
+        "where",
+        "who",
+        "what"
+      ],
+      "hintMm": "sells ကြိယာတန်းလိုက် (that) + I read (Subject + Verb လိုက် = where)",
+      "feedbackEn": "Spot on! 'bookstore that sells...' + 'balcony where I read...'",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! ကြိယာတန်းလိုက်လို့ 'that sells'၊ Subject + Verb လိုက်လို့ 'where I read' ပါ။"
+    },
+    {
+      "id": "a2-u9-l6-s9",
+      "type": "short_answer",
+      "titleEn": "Boss Challenge 9: Recommend a Person or Place",
+      "titleMm": "စိန်ခေါ်မှု ၉ — လူ သို့မဟုတ် နေရာတစ်ခု ဖော်ပြရေးပါ",
+      "promptEn": "Write 2 sentences: one describing a helpful person in your life (using 'who') and one recommending a favorite place (using 'where' or 'that').",
+      "promptMm": "ကိုယ့်ဘဝထဲက ကူညီတတ်တဲ့လူတစ်ယောက် ('who' သုံးပြီး) နဲ့ အကြိုက်ဆုံးနေရာတစ်ခု ('where' သို့မဟုတ် 'that' သုံးပြီး) အကြောင်း စာကြောင်း ၂ ကြောင်း ရေးပါ။",
+      "minWords": 12,
+      "placeholderEn": "My sister is a kind person who... My favorite place is...",
+      "requiredKeywords": [
+        "who"
+      ],
+      "selfCheckItems": [
+        {
+          "en": "Used 'who' after a person with no extra he/she",
+          "mm": "လူနောက်မှာ 'who' သုံးပြီး he/she ထပ်မထည့်မိအောင် ရေးထားသလား"
+        },
+        {
+          "en": "Used 'where' or 'that' accurately for a place",
+          "mm": "နေရာအတွက် 'where' သို့မဟုတ် 'that' မှန်ကန်စွာ သုံးထားသလား"
+        }
+      ],
+      "modelAnswerEn": "My mentor Ko Zin is a generous colleague who always explains tricky work tasks patiently. We often talk at a peaceful park near the moat where we can relax after office hours.",
+      "modelAnswerMm": "ကျွန်တော့်ဆရာ ကိုဇင်က ခက်ခဲတဲ့အလုပ်တွေကို အမြဲစိတ်ရှည်ရှည် ရှင်းပြပေးတတ်တဲ့ သဘောကောင်းတဲ့လုပ်ဖော်ကိုင်ဖက်ပါ။ ကျွန်တော်တို့ ရုံးဆင်းပြီးနောက် အပန်းဖြေလို့ရတဲ့ ကျုံးနားက အေးချမ်းတဲ့ပန်းခြံမှာ မကြာခဏ စကားပြောဖြစ်ပါတယ်။",
+      "feedbackEn": "Unit 9 Boss Quiz complete! You can now describe people, dishes, and places smoothly with relative clauses.",
+      "feedbackMm": "အခန်း ၉ Boss Quiz ပြီးဆုံးပါပြီ! အခုဆို လူတွေ၊ အစားအစာတွေနဲ့ နေရာတွေကို Relative Clauses တွေနဲ့ ချောချောမွေ့မွေ့ ဖော်ပြပြောဆိုနိုင်ပါပြီ။"
+    }
+  ]
+}

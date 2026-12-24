@@ -1,0 +1,221 @@
+{
+  "lessonId": "c2-u5-l1",
+  "unitId": "c2-u5",
+  "level": "C2",
+  "skill": "foundation",
+  "titleEn": "High-Stakes Diplomacy, Arbitration & Treaty Craft: Foundation & Core Vocab",
+  "titleMm": "အဆင့်မြင့် သံတမန်ရေးရာ၊ ခုံသမာဓိစီရင်ခြင်းနှင့် စာချုပ်ရေးဆွဲမှုအတတ်ပညာ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "c2-u5-l2",
+  "slides": [
+    {
+      "id": "c2-u5-l1-s1",
+      "type": "intro",
+      "titleEn": "Drafting & Mediating Binding International Agreements",
+      "titleMm": "နိုင်ငံတကာ စည်းနှောင်မှုရှိသော သဘောတူညီချက်များကို ရေးဆွဲညှိနှိုင်းခြင်း",
+      "scenarioEn": "In treaty drafting and international commercial arbitration, a single preposition can decide billions in liability or preserve regional peace. At C2, you must wield diplomatic reserve clauses, reciprocity terms, and formal counterfactuals with legal-grade precision.",
+      "scenarioMm": "စာချုပ်ရေးဆွဲခြင်းနှင့် နိုင်ငံတကာ ခုံသမာဓိစီရင်မှုများတွင် ဝိဘတ်စကားလုံးတစ်လုံးတည်းကပင် ဒေါ်လာဘီလီယံချီသော တာဝန်ယူမှု သို့မဟုတ် ဒေသတွင်းငြိမ်းချမ်းရေးကို အဆုံးအဖြတ်ပေးနိုင်သည်။ C2 အဆင့်တွင် သံတမန်ရေးရာ ကာကွယ်စကားရပ်များနှင့် ဥပဒေအဆင့် တိကျသောဝါကျများကို ကျွမ်းကျင်စွာ သုံးနိုင်ရမည်။",
+      "goalEn": "Master 6 diplomacy and arbitration terms plus 'Without prejudice to', 'Subject to', and formal 'Were + S + to + V1' syntax.",
+      "goalMm": "သံတမန်ရေးရာနှင့် ခုံသမာဓိဝေါဟာရ ၆ လုံးနှင့်အတူ 'Without prejudice to'၊ 'Subject to' နှင့် 'Were + S + to + V1' တည်ဆောက်ပုံများကို ကျွမ်းကျင်စွာ အသုံးပြုနိုင်မည်။",
+      "previewWords": [
+        "arbitration",
+        "ratify",
+        "reciprocity",
+        "sovereignty",
+        "deadlock",
+        "communique"
+      ]
+    },
+    {
+      "id": "c2-u5-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Core Diplomacy & Arbitration Vocabulary",
+      "titleMm": "အဓိက သံတမန်ရေးရာနှင့် ခုံသမာဓိ ဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "arbitration",
+          "ipa": "/ˌɑːbɪˈtreɪʃn/",
+          "mm": "တရားရုံးပြင်ပ၌ ကြားနေခုံသမာဓိအဖွဲ့ဖြင့် အငြင်းပွားမှုဖြေရှင်းစီရင်ခြင်း",
+          "exampleEn": "Both ministries agreed to refer the cross-border pipeline dispute to neutral international arbitration in Singapore.",
+          "exampleMm": "ဝန်ကြီးဌာနနှစ်ခုစလုံးသည် နယ်စပ်ဖြတ်ကျော်ပိုက်လိုင်း အငြင်းပွားမှုကို စင်ကာပူရှိ ကြားနေနိုင်ငံတကာ ခုံသမာဓိအဖွဲ့ထံ လွှဲပြောင်းဖြေရှင်းရန် သဘောတူခဲ့ကြသည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "ratify",
+          "ipa": "/ˈrætɪfaɪ/",
+          "mm": "စာချုပ် သို့မဟုတ် သဘောတူညီချက်ကို တရားဝင်အတည်ပြု လက်မှတ်ရေးထိုးသည်",
+          "exampleEn": "The trade accord enters into force only after all five signatory parliaments ratify the final protocol.",
+          "exampleMm": "လက်မှတ်ရေးထိုးထားသော နိုင်ငံ ၅ နိုင်ငံ၏ လွှတ်တော်အားလုံးက နောက်ဆုံးသဘောတူညီချက်ကို တရားဝင်အတည်ပြုပြီးမှသာ ကုန်သွယ်ရေးစာချုပ် စတင်အသက်ဝင်မည်ဖြစ်သည်။",
+          "partOfSpeech": "verb"
+        },
+        {
+          "en": "reciprocity",
+          "ipa": "/ˌresɪˈprɒsəti/",
+          "mm": "အပြန်အလှန် တူညီသောအခွင့်အရေးနှင့် တာဝန်ပေးအပ်မှု",
+          "exampleEn": "Tariff concessions were granted strictly on the basis of verified reciprocity across customs checkpoints.",
+          "exampleMm": "အကောက်ခွန်လျှော့ပေါ့မှုများကို နယ်စပ်ဂိတ်များတစ်လျှောက် အတည်ပြုထားသော အပြန်အလှန်အကျိုးပြုမှုအပေါ် အခြေခံ၍သာ ခွင့်ပြုခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "sovereignty",
+          "ipa": "/ˈsɒvrənti/",
+          "mm": "နိုင်ငံတော်၏ အချုပ်အခြာအာဏာပိုင်ဆိုင်မှု",
+          "exampleEn": "Regional grid integration must advance without infringing upon any member state's regulatory sovereignty.",
+          "exampleMm": "ဒေသတွင်းလျှပ်စစ်ကွန်ရက် ပေါင်းစည်းမှုသည် မည်သည့်အဖွဲ့ဝင်နိုင်ငံ၏ ဥပဒေပြုအချုပ်အခြာအာဏာကိုမျှ မထိပါးစေဘဲ တိုးတက်ရမည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "deadlock",
+          "ipa": "/ˈdedlɒk/",
+          "mm": "နှစ်ဖက်ညှိနှိုင်း၍မရဘဲ ရှေ့မတိုးနောက်မဆုတ် လိပ်ခဲတည်းလည်းဖြစ်နေမှု",
+          "exampleEn": "A phased water-sharing formula finally broke the six-month diplomatic deadlock.",
+          "exampleMm": "အဆင့်လိုက် ရေအရင်းအမြစ်ခွဲဝေမှုပုံစံက ခြောက်လကြာ သံတမန်ရေးရာ လိပ်ခဲတည်းလည်းဖြစ်နေမှုကို နောက်ဆုံးတွင် ဖြေရှင်းနိုင်ခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "communique",
+          "ipa": "/kəˈmjuːnɪkeɪ/",
+          "mm": "ထိပ်သီးအစည်းအဝေး သို့မဟုတ် သံတမန်ဆွေးနွေးပွဲအပြီး ထုတ်ပြန်သော တရားဝင်ပူးတွဲကြေညာချက်",
+          "exampleEn": "Envoys spent three hours refining a single adjective in the joint communique before facing reporters.",
+          "exampleMm": "သံတမန်များသည် သတင်းထောက်များနှင့် မတွေ့မီ ပူးတွဲကြေညာချက်ထဲမှ နာမဝိသေသနစကားလုံးတစ်လုံးတည်းကို သုံးနာရီကြာ ညှိနှိုင်းပြင်ဆင်ခဲ့ကြသည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "c2-u5-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "C2 Treaty & Arbitration Syntax: Reserve Clauses, Conditions & Formal Counterfactuals",
+      "titleMm": "C2 စာချုပ်နှင့် ခုံသမာဓိသဒ္ဒါ — ကာကွယ်စကားရပ်၊ စည်းကမ်းချက်နှင့် Formal Counterfactual",
+      "ruleTitleEn": "Protecting Legal Standing While Enabling Compromise",
+      "ruleTitleMm": "ဥပဒေရပ်တည်ချက်ကို ကာကွယ်ရင်း ညှိနှိုင်းသဘောတူညီမှု ဖန်တီးခြင်း",
+      "explanationEn": "Diplomatic and arbitral drafting relies on three precision structures: (1) 'Without prejudice to + N' protects existing legal rights while making a temporary concession; (2) 'Subject to + N/V-ing' attaches binding preconditions to any commitment; (3) 'Were + S + to + V1, S + would + V1' projects hypothetical treaty breaches or breakthroughs formally.",
+      "explanationMm": "သံတမန်ရေးရာနှင့် ခုံသမာဓိစာချုပ်ရေးဆွဲရာတွင် တိကျသောပုံစံ ၃ မျိုးကို အဓိကသုံးသည် — (၁) 'Without prejudice to + N' ဖြင့် မူလဥပဒေအခွင့်အရေးကို မထိခိုက်စေဘဲ ယာယီညှိနှိုင်းမှုပြုလုပ်ခြင်း၊ (၂) 'Subject to + N/V-ing' ဖြင့် ကတိကဝတ်တိုင်းတွင် မဖြစ်မနေပြည့်စုံရမည့် ကြိုတင်စည်းကမ်းချက် တွဲဖက်ခြင်း၊ (၃) 'Were + S + to + V1, S + would + V1' ဖြင့် ဖြစ်လာနိုင်သော စာချုပ်ချိုးဖောက်မှု သို့မဟုတ် အောင်မြင်မှုကို တရားဝင်တင်ပြခြင်းတို့ဖြစ်သည်။",
+      "formula": "1) Without prejudice to + [N], [interim concession]\n2) [Commitment], subject to + [N / V-ing]\n3) Were + S + to + V1, S + would + V1",
+      "examples": [
+        {
+          "en": "Without prejudice to either state's maritime claims, both sides agreed to suspend exploratory drilling.",
+          "mm": "မည်သည့်နိုင်ငံ၏ ပင်လယ်ရေကြောင်းပိုင်ဆိုင်မှု အဆိုပြုချက်ကိုမျှ မထိခိုက်စေဘဲ နှစ်ဖက်စလုံးက စမ်းသပ်တူးဖော်မှုကို ယာယီရပ်ဆိုင်းရန် သဘောတူခဲ့ကြသည်။"
+        },
+        {
+          "en": "Customs privileges will expand in July, subject to mutual ratification of the audit annex.",
+          "mm": "စစ်ဆေးရေးနောက်ဆက်တွဲစာချုပ်ကို နှစ်ဖက်တရားဝင်အတည်ပြုမှုအပေါ် မူတည်၍ ဇူလိုင်လတွင် အကောက်ခွန်အခွင့်အရေးများ တိုးချဲ့မည်ဖြစ်သည်။"
+        },
+        {
+          "en": "Were either party to withdraw unilaterally, the reciprocity mechanism would automatically lapse.",
+          "mm": "မည်သည့်ဘက်ကမဆို တစ်ဖက်သတ်နုတ်ထွက်မည်ဆိုပါက အပြန်အလှန်အကျိုးပြုမှုယန္တရားသည် အလိုအလျောက် ပျက်ပြယ်သွားမည်ဖြစ်သည်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u5-l1-s4",
+      "type": "mcq",
+      "titleEn": "Treaty Precision Check",
+      "titleMm": "စာချုပ်တိကျမှု စစ်ဆေးခြင်း",
+      "promptEn": "What does the legal-diplomatic phrase 'without prejudice to' accomplish in a negotiation clause?",
+      "promptMm": "ညှိနှိုင်းမှုစာချုပ်ပုဒ်မတစ်ခုတွင် 'without prejudice to' ဟူသော ဥပဒေ-သံတမန်စကားရပ်က မည်သည့်အကျိုးသက်ရောက်မှု ရှိသနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "It permanently surrenders a party's legal rights in exchange for speed.",
+          "textMm": "မြန်ဆန်စေရန်အတွက် တစ်ဖက်၏ ဥပဒေအခွင့်အရေးကို အပြီးအပိုင်စွန့်လွှတ်လိုက်သည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "It allows a temporary compromise while preserving each side's underlying legal rights and claims.",
+          "textMm": "နှစ်ဖက်စလုံး၏ မူလဥပဒေအခွင့်အရေးနှင့် ရပ်တည်ချက်များကို မထိခိုက်စေဘဲ ယာယီညှိနှိုင်းသဘောတူညီမှု ရယူနိုင်စေသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "It declares that both delegations have refused to enter arbitration.",
+          "textMm": "ကိုယ်စားလှယ်အဖွဲ့နှစ်ဖွဲ့လုံး ခုံသမာဓိစီရင်မှုကို ငြင်းပယ်ကြောင်း ကြေညာသည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "It forbids publishing any joint communique after the summit.",
+          "textMm": "ထိပ်သီးအစည်းအဝေးအပြီး ပူးတွဲကြေညာချက်ထုတ်ပြန်ခြင်းကို တားမြစ်သည်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on—'without prejudice to' lets negotiators break a deadlock without forfeiting legal standing.",
+      "feedbackMm": "မှန်ကန်ပါသည် — 'without prejudice to' သည် မူလဥပဒေအခွင့်အရေး မဆုံးရှုံးစေဘဲ လိပ်ခဲတည်းလည်းဖြစ်နေမှုကို ကျော်လွှားနိုင်စေသည်။",
+      "srsSeed": {
+        "en": "without prejudice to",
+        "mm": "...ကို မထိခိုက်စေဘဲ / မူလအခွင့်အရေးကို မပျက်ပြယ်စေဘဲ",
+        "exampleEn": "Without prejudice to either state's maritime claims, both sides agreed to suspend exploratory drilling."
+      }
+    },
+    {
+      "id": "c2-u5-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Diplomatic Lexical Control",
+      "titleMm": "သံတမန်ဝေါဟာရ တိကျစွာ ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact C2 terms that complete this summit briefing.",
+      "promptMm": "ထိပ်သီးအစည်းအဝေး ရှင်းလင်းချက် ပြည့်စုံစေရန် C2 ဝေါဟာရအတိအကျများကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "To break the ",
+        ", both delegations issued a joint ",
+        " referring the tariff dispute to neutral ",
+        "."
+      ],
+      "correctAnswers": [
+        "deadlock",
+        "communique",
+        "arbitration"
+      ],
+      "hintMm": "အရိပ်အမြွက် — လိပ်ခဲတည်းလည်းဖြစ်နေမှု / ပူးတွဲကြေညာချက် / ခုံသမာဓိစီရင်ခြင်း",
+      "feedbackEn": "Exact—'deadlock', 'communique', and 'arbitration' capture the diplomatic breakthrough cleanly.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤဝေါဟာရ ၃ ခုက သံတမန်ရေးရာ ဖြေရှင်းမှုအဆင့်ဆင့်ကို ရှင်းလင်းစွာ ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u5-l1-s6",
+      "type": "word_order",
+      "titleEn": "Formal Conditional Inversion ('Were + S + to + V1')",
+      "titleMm": "'Were + S + to + V1' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to form a crisp C2 treaty contingency clause.",
+      "promptMm": "C2 အဆင့် စာချုပ်ဆိုင်ရာ ကြိုတင်ကာကွယ်ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "မည်သည့်နိုင်ငံကမဆို စာချုပ်ကို အတည်ပြုရန် နှောင့်နှေးမည်ဆိုပါက အပြန်အလှန်အကျိုးပြုမှုပုဒ်မသည် ခေတ္တရပ်ဆိုင်းသွားမည်ဖြစ်သည်။",
+      "scrambledWords": [
+        "delay ratification,",
+        "Were either state to",
+        "would remain suspended.",
+        "the reciprocity clause"
+      ],
+      "correctOrder": [
+        "Were either state to",
+        "delay ratification,",
+        "the reciprocity clause",
+        "would remain suspended."
+      ],
+      "feedbackEn": "Clean formal inversion—standard in diplomatic notes and arbitration submissions.",
+      "feedbackMm": "သံတမန်မှတ်တမ်းနှင့် ခုံသမာဓိတင်သွင်းချက်များတွင် စံအဖြစ်သုံးသော တိကျသည့် inversion ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u5-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "arbitration / ratify / reciprocity",
+          "mm": "ခုံသမာဓိစီရင်ခြင်း / တရားဝင်အတည်ပြုသည် / အပြန်အလှန်အကျိုးပြုမှု"
+        },
+        {
+          "en": "sovereignty / deadlock / communique",
+          "mm": "အချုပ်အခြာအာဏာ / လိပ်ခဲတည်းလည်းဖြစ်မှု / ပူးတွဲကြေညာချက်"
+        },
+        {
+          "en": "Without prejudice to + N",
+          "mm": "...ကို မထိခိုက်စေဘဲ (ဥပဒေကာကွယ်စကားရပ်)"
+        },
+        {
+          "en": "Were + S + to + V1, S + would + V1",
+          "mm": "...ပြုလုပ်မည်ဆိုပါက ...ဖြစ်လိမ့်မည်"
+        }
+      ],
+      "closingNoteEn": "Next, you will listen to a three-speaker international arbitration session breaking a regional river-trade deadlock at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဒေသတွင်းမြစ်ကြောင်းကုန်သွယ်ရေး လိပ်ခဲတည်းလည်းဖြစ်မှုကို ဖြေရှင်းသည့် ခုံသမာဓိဆွေးနွေးပွဲအား 1.1x မြန်နှုန်းဖြင့် နားထောင်ပါမည်။"
+    }
+  ]
+}

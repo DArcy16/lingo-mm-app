@@ -1,0 +1,168 @@
+{
+  "lessonId": "b1-u12-l3",
+  "unitId": "b1-u12",
+  "level": "B1",
+  "skill": "speaking",
+  "titleEn": "Presenting Timelines & Future Goals",
+  "titleMm": "အချိန်ဇယားနှင့် အနာဂတ်ရည်မှန်းချက်များ ပြောဆိုတင်ပြခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b1-u12-l4",
+  "slides": [
+    {
+      "id": "b1-u12-l3-s1",
+      "type": "intro",
+      "titleEn": "Sound Confident About Deadlines",
+      "titleMm": "သတ်မှတ်ရက်နှင့် ရည်မှန်းချက်များကို ယုံကြည်မှုရှိရှိ ပြောဆိုခြင်း",
+      "scenarioEn": "Being able to say 'By Friday, we'll have finished...' and 'This time next week, I'll be...' gives your English the precision and polish you need to step right into B2!",
+      "scenarioMm": "'By Friday, we'll have finished...' နဲ့ 'This time next week, I'll be...' တို့ကို သွက်သွက်လက်လက် ပြောတတ်ရင် B2 အဆင့်ကို တက်လှမ်းဖို့ လိုအပ်တဲ့ တိကျသပ်ရပ်မှုကို ရရှိပါလိမ့်မယ်။",
+      "goalEn": "Speak Future Perfect and Future Continuous milestones smoothly at 1.0x speed.",
+      "goalMm": "Future Perfect နဲ့ Future Continuous မှတ်တိုင်ဝါကျတွေကို ပုံမှန်အမြန်နှုန်း (1.0x) ဖြင့် ချောမွေ့စွာ ပြောဆိုနိုင်ရန်။"
+    },
+    {
+      "id": "b1-u12-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "Stress Pattern: Future Perfect Milestone",
+      "titleMm": "အသံဖိအားပုံစံ — Future Perfect မှတ်တိုင်ဝါကျ",
+      "targetPhrase": "By Friday afternoon, we'll have finalized the entire launch checklist.",
+      "syllables": [
+        { "text": "By", "stressed": false },
+        { "text": "FRI-", "stressed": true },
+        { "text": "day", "stressed": false },
+        { "text": "af-", "stressed": false },
+        { "text": "ter-", "stressed": false },
+        { "text": "NOON,", "stressed": true },
+        { "text": "we'll", "stressed": false },
+        { "text": "have", "stressed": false },
+        { "text": "FI-", "stressed": true },
+        { "text": "nalized", "stressed": false },
+        { "text": "the", "stressed": false },
+        { "text": "en-", "stressed": false },
+        { "text": "TIRE", "stressed": true },
+        { "text": "LAUNCH", "stressed": true },
+        { "text": "CHECK-", "stressed": true },
+        { "text": "list.", "stressed": false }
+      ],
+      "mmPhonetic": "ဘိုင် ဖရိုင်းဒေး အက်ဖ်တာနွန်း — ဝီးလဗ် ဖိုင်နယ်လိုက်ဇ်တ် သ အင်တိုင်းယား လောင့်ချ် ချက်ခ်လစ်စ်",
+      "meaningMm": "သောကြာနေ့နေ့လယ်အမီ launch စစ်ဆေးစာရင်းတစ်ခုလုံးကို အပြီးသတ်အတည်ပြုပြီးသား ဖြစ်နေပါလိမ့်မယ်။",
+      "usageTipMm": "'we'll have' ကို ဝီးလဗ် လို့ ပေါ့ပေါ့ဆက်ရွတ်ပြီး 'FRIday', 'FInalized', 'LAUNCH CHECKlist' ကို အသံဖိပြောပါ။"
+    },
+    {
+      "id": "b1-u12-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Future Continuous Snapshot",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၁ — အနာဂတ်အချိန်တစ်ခုတွင် လုပ်နေမည့်အရာ",
+      "promptEn": "Keep 'I'll be' light and smooth, and stress 'next week' and 'presenting'.",
+      "promptMm": "'I'll be' ကို ပေါ့ပေါ့ဆက်ရွတ်ပြီး 'next week' နဲ့ 'presenting' ကို အသံဖိလိုက်ဆိုပါ။",
+      "targetText": "This time next week, I'll be presenting our results in Mandalay.",
+      "mmPhonetic": "သစ်စ် တိုင်းမ် နက်စ် ဝိခ် — အိုင်းလ် ဘီ ပရီဇင့်တင်း အာဝါ ရီဇော့လ်စ် အင် မန္တလေး",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u12-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Clean Time Clause",
+      "titleMm": "အသံတူလိုက်ဆိုခြင်း ၂ — အချိန်ပြဝါကျဖြင့် ဆက်ပြောခြင်း",
+      "promptEn": "Remember: Present Simple ('approves') after 'as soon as', then 'we'll' in the main clause.",
+      "promptMm": "'as soon as' နောက်မှာ Present Simple ('approves') ကို သေချာရွတ်ပြီး လိုက်ဆိုပါ။",
+      "targetText": "As soon as the client approves the draft, we'll start printing.",
+      "mmPhonetic": "အက်စ် ဆွန်း အက်စ် သ ကလိုင်းယန့် အပရုဗ်စ် သ ဒရပ်ဖ် — ဝီးလ် စတတ် ပရင့်တင်း",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b1-u12-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Giving a Manager a Deadline Update",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၁ — မန်နေဂျာထံ သတ်မှတ်ရက်အခြေအနေ တင်ပြခြင်း",
+      "partnerName": "Ma Hnin",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our regional director arrives on Friday morning. Will the quarterly report be ready in time?",
+      "partnerLineMm": "ဒေသဆိုင်ရာ ဒါရိုက်တာက သောကြာနေ့မနက် ရောက်လာမယ်။ သုံးလပတ်အစီရင်ခံစာ အချိန်မီပြီးပါ့မလား။",
+      "userPromptEn": "Reassure her that you're on track—say by Thursday evening, you will have finalized the charts and sent the PDF.",
+      "userPromptMm": "အစီအစဉ်အတိုင်း ချောမွေ့နေကြောင်း ('on track') ပြောပြီး ကြာသပတေးနေ့ညနေအမီ ဇယားတွေ အပြီးသတ်ပြီး PDF ပို့ထားပြီးသားဖြစ်မယ် ('will have finalized') လို့ ပြန်ပြောပါ။",
+      "expectedKeywords": ["on track", "will have", "finalized", "Thursday"]
+    },
+    {
+      "id": "b1-u12-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Sharing Next Year's Goals",
+      "titleMm": "အပြန်အလှန်ပြောဆိုခြင်း ၂ — နောက်နှစ်ရည်မှန်းချက်များ မျှဝေခြင်း",
+      "partnerName": "Ko Pyae",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Congrats on finishing B1! Where do you see your English and career a year from now?",
+      "partnerLineMm": "B1 ပြီးသွားတာ ဂုဏ်ယူပါတယ်။ နောက်တစ်နှစ်လောက်နေရင် မင်းရဲ့ အင်္ဂလိပ်စာနဲ့ အလုပ်အကိုင် ဘယ်အဆင့်ရောက်နေမယ် ထင်လဲ။",
+      "userPromptEn": "Say by next year, you will have completed B2, and you'll be leading meetings in English with international clients.",
+      "userPromptMm": "နောက်နှစ်အမီ B2 ပြီးစီးထားပြီးသား ဖြစ်နေမယ် ('will have completed') ပြီးတော့ နိုင်ငံတကာဖောက်သည်တွေနဲ့ အင်္ဂလိပ်လို အစည်းအဝေးတွေ ဦးဆောင်နေလိမ့်မယ် ('will be leading') လို့ ပြန်ပြောပါ။",
+      "expectedKeywords": ["will have", "completed", "will be", "English"]
+    },
+    {
+      "id": "b1-u12-l3-s7",
+      "type": "mcq",
+      "titleEn": "Pick the Most Accurate Spoken Reply",
+      "titleMm": "အမှန်ကန်ဆုံး ပြောစကားအဖြေကို ရွေးပါ",
+      "promptEn": "Someone asks: 'Can I call you at 2 p.m. tomorrow?' You have a 1:30–3:00 workshop. What's the clearest reply?",
+      "promptMm": "'မနက်ဖြန် နေ့လယ် ၂ နာရီ ဖုန်းဆက်လို့ရမလား' လို့ မေးတဲ့အခါ ၁:၃၀ ကနေ ၃:၀၀ ထိ workshop ရှိနေတယ်။ ဘယ်အဖြေက အရှင်းလင်းဆုံးလဲ။",
+      "options": [
+        { "id": "a", "textEn": "Sorry, at 2 p.m. I'll be attending a workshop." },
+        { "id": "b", "textEn": "Sorry, at 2 p.m. I'll have attended a workshop." },
+        { "id": "c", "textEn": "Sorry, at 2 p.m. I'll attending a workshop." },
+        { "id": "d", "textEn": "Sorry, by 2 p.m. I'll be attend a workshop." }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! At 2 p.m. the workshop is IN PROGRESS, so use Future Continuous ('I'll be attending').",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ နေ့လယ် ၂ နာရီမှာ workshop တက်နေဆဲဖြစ်မှာမို့ Future Continuous ('I'll be attending') ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Time Cues to Future Verb Forms",
+      "titleMm": "အချိန်ပြစကားစုနှင့် အနာဂတ်ကြိယာပုံစံ တွဲပါ",
+      "promptEn": "Match each time starter on the left with the grammatically matching clause on the right.",
+      "promptMm": "ဘယ်ဘက်က အချိန်ပြစကားစုတစ်ခုချင်းစီကို ညာဘက်က ကိုက်ညီတဲ့ဝါကျနဲ့ တွဲပေးပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "At 8 a.m. tomorrow,", "rightText": "I'll be boarding my flight to Bangkok." },
+        { "id": "p2", "leftText": "By Friday at 5 p.m.,", "rightText": "we will have shipped every pre-order." },
+        { "id": "p3", "leftText": "By the time you wake up,", "rightText": "I'll have already left for the airport." },
+        { "id": "p4", "leftText": "As soon as the rain stops,", "rightText": "we'll head out for dinner." }
+      ],
+      "feedbackEn": "All four time cues matched cleanly to their exact tenses!",
+      "feedbackMm": "အချိန်ပြစကားစု လေးခုစလုံးကို မှန်ကန်တဲ့ ကာလတွေနဲ့ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u12-l3-s9",
+      "type": "word_order",
+      "titleEn": "Spoken Milestone Builder",
+      "titleMm": "ပြောစကား မှတ်တိုင်ဝါကျ တည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the words to state a clear future milestone.",
+      "promptMm": "ရှင်းလင်းတဲ့ အနာဂတ်မှတ်တိုင်ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ဒီလကုန်အမီ ကျွန်မ အင်္ဂလိပ်သင်ခန်းစာ ၇၀ ကျော် ပြီးစီးထားပြီးသား ဖြစ်နေလိမ့်မယ်။",
+      "scrambledWords": ["over", "month,", "I", "seventy", "this", "have", "of", "By", "will", "end", "completed", "the", "lessons."],
+      "correctOrder": ["By", "the", "end", "of", "this", "month,", "I", "will", "have", "completed", "over", "seventy", "lessons."],
+      "feedbackEn": "Brilliant! 'By the end of this month,' + 'I will have completed over seventy lessons.'",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ Future Perfect မှတ်တိုင်ဝါကျကို မှန်ကန်စွာ စီနိုင်ပါပြီ။"
+    },
+    {
+      "id": "b1-u12-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Use 'I'll be + V-ing' to politely decline a time slot ('At 2 p.m., I'll be presenting').",
+          "mm": "အချိန်တစ်ခုမအားကြောင်း ယဉ်ကျေးစွာငြင်းဖို့ 'I'll be + V-ing' ကို သုံးပါ။"
+        },
+        {
+          "en": "Use 'By [deadline], we'll have + V3' to give confident milestone updates.",
+          "mm": "သတ်မှတ်ရက်အမီ ပြီးစီးမယ့်အကြောင်း ယုံကြည်မှုရှိရှိပြောဖို့ 'By [deadline], we'll have + V3' ကို သုံးပါ။"
+        },
+        {
+          "en": "Keep contractions natural: 'I'll be' (/aɪlbi/) and 'we'll have' (/wiːləv/).",
+          "mm": "'I'll be' နဲ့ 'we'll have' တို့ကို ပေါ့ပေါ့ပါးပါး ဆက်ရွတ်ပြောပါ။"
+        }
+      ],
+      "closingNoteEn": "Next, read a Q4 launch roadmap briefing email in Lesson 4.",
+      "closingNoteMm": "နောက်သင်ခန်းစာ ၄ မှာ Q4 launch roadmap အီးမေးလ်ကို ဖတ်ရှုလေ့ကျင့်ပါမယ်။"
+    }
+  ]
+}

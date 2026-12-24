@@ -1,0 +1,137 @@
+{
+  "lessonId": "a2-u3-l4",
+  "unitId": "a2-u3",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Shopping & Services: Reading Comprehension",
+  "titleMm": "ဈေးဝယ်ခြင်းနှင့် ဝန်ဆောင်မှုများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u3-l5",
+  "slides": [
+    {
+      "id": "a2-u3-l4-s1",
+      "type": "intro",
+      "titleEn": "Online Order Confirmation",
+      "titleMm": "အွန်လိုင်းအော်ဒါ အတည်ပြုစာ",
+      "scenarioEn": "You just ordered a backpack online from Mingalar Online Store. Read their confirmation email to check delivery times, payment options, and exchange rules.",
+      "scenarioMm": "Mingalar Online Store ကနေ ကျောပိုးအိတ်တစ်လုံး မှာလိုက်ပါတယ်။ ပို့ဆောင်ချိန်၊ ငွေပေးချေမှုနဲ့ ပစ္စည်းပြန်လဲခွင့်စည်းကမ်းတွေကို သိရအောင် အတည်ပြုအီးမေးလ်လေး ဖတ်ကြည့်ရအောင်။",
+      "goalEn": "Read an online shopping email and locate shipping and return policy details.",
+      "goalMm": "အွန်လိုင်းဈေးဝယ်အီးမေးလ်ကို ဖတ်ပြီး ပို့ဆောင်ချိန်နဲ့ ပြန်လဲခွင့်စည်းကမ်းတွေကို မှန်ကန်စွာ ရှာဖွေနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "order", "mm": "အော်ဒါ / မှာယူမှု", "phonetic": "အော်ဒါ" },
+        { "word": "original", "mm": "မူရင်း", "phonetic": "အော်ရီဂျင်နယ်လ်" },
+        { "word": "tags", "mm": "ဈေးနှုန်း/တံဆိပ်ကတ်ပြား", "phonetic": "တက်ဂ်(စ်)" }
+      ]
+    },
+    {
+      "id": "a2-u3-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Subject: Your Order #4821 Is Confirmed!",
+      "titleMm": "အကြောင်းအရာ — သင့်အော်ဒါ #4821 အတည်ပြုပြီးပါပြီ!",
+      "format": "email",
+      "senderOrAuthor": "Mingalar Online Store Support",
+      "paragraphs": [
+        {
+          "en": "Thank you for shopping with Mingalar Online Store! Your order for one navy-blue laptop backpack is confirmed and currently in stock.",
+          "mm": "Mingalar Online Store မှာ ဝယ်ယူအားပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်! သင်မှာယူထားတဲ့ နက်ပြာရောင် Laptop ကျောပိုးအိတ်တစ်လုံး အတည်ပြုပြီးဖြစ်ပြီး လက်ကျန်အဆင်သင့်ရှိနေပါတယ်။"
+        },
+        {
+          "en": "Delivery & Payment: We offer same-day delivery in downtown Yangon, and delivery to Mandalay takes two to three business days. You can pay with cash on delivery or mobile payment (KBZPay or WavePay).",
+          "mm": "ပို့ဆောင်မှုနှင့် ငွေပေးချေမှု — ရန်ကုန်မြို့တွင်းဆိုရင် နေ့ချင်းရောက်ပို့ဆောင်ပေးပြီး မန္တလေးသို့ ပို့ဆောင်မှုကတော့ ရုံးဖွင့်ရက် ၂ ရက်မှ ၃ ရက် ကြာမြင့်ပါမယ်။ အိမ်ရောက်ငွေချေ (Cash on delivery) သို့မဟုတ် KBZPay/WavePay နဲ့ ပေးချေနိုင်ပါတယ်။"
+        },
+        {
+          "en": "Easy 7-Day Exchange: If the size is not big enough for your laptop, you can request a free exchange or a full refund within seven days. Please keep the original receipt and price tags attached.",
+          "mm": "၇ ရက်အတွင်း လွယ်ကူစွာပြန်လဲခွင့် — အိတ်အရွယ်အစားက သင့် Laptop နဲ့ မတော်ခဲ့ရင် ၇ ရက်အတွင်း အခမဲ့ပြန်လဲတာဖြစ်ဖြစ်၊ ငွေအပြည့်ပြန်အမ်းတာဖြစ်ဖြစ် တောင်းဆိုနိုင်ပါတယ်။ မူရင်းပြေစာနဲ့ တံဆိပ်ကတ်ပြားတွေကို မဖြုတ်ဘဲ သိမ်းထားပေးပါ။"
+        }
+      ],
+      "glossary": [
+        { "word": "order", "partOfSpeech": "noun", "mm": "အော်ဒါ / မှာယူမှု", "phonetic": "/ˈɔː.dər/" },
+        { "word": "in stock", "partOfSpeech": "phrase", "mm": "လက်ကျန်ရှိသော", "phonetic": "/ɪn stɒk/" },
+        { "word": "delivery", "partOfSpeech": "noun", "mm": "ပို့ဆောင်မှု", "phonetic": "/dɪˈlɪv.ər.i/" },
+        { "word": "exchange", "partOfSpeech": "noun / verb", "mm": "အစားထိုးပြန်လဲခြင်း", "phonetic": "/ɪksˈtʃeɪndʒ/" },
+        { "word": "refund", "partOfSpeech": "noun", "mm": "ငွေပြန်အမ်းခြင်း", "phonetic": "/ˈriː.fʌnd/" },
+        { "word": "original", "partOfSpeech": "adjective", "mm": "မူရင်း", "phonetic": "/əˈrɪdʒ.ɪ.nəl/" }
+      ]
+    },
+    {
+      "id": "a2-u3-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "How long does delivery to Mandalay take?",
+      "promptMm": "မန္တလေးသို့ ပို့ဆောင်မှုက ဘယ်နှရက်ကြာမလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Same day", "textMm": "နေ့ချင်းရောက်" },
+        { "id": "b", "textEn": "Two to three business days", "textMm": "ရုံးဖွင့်ရက် ၂ ရက်မှ ၃ ရက်" },
+        { "id": "c", "textEn": "Two weeks", "textMm": "နှစ်ပတ်" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Downtown Yangon has same-day delivery, while Mandalay takes 2–3 business days.",
+      "feedbackMm": "မှန်ပါတယ်! ရန်ကုန်မြို့တွင်းက နေ့ချင်းရောက်ဖြစ်ပြီး မန္တလေးက ရုံးဖွင့်ရက် ၂–၃ ရက် ကြာပါတယ်။"
+    },
+    {
+      "id": "a2-u3-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Based on the email, is this statement True or False?",
+      "promptMm": "အီးမေးလ်အရ အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Customers must keep the original receipt and price tags to exchange an item.",
+      "statementMm": "ပစ္စည်းပြန်လဲဖို့ မူရင်းပြေစာနဲ့ တံဆိပ်ကတ်ပြားတွေကို သိမ်းထားရမယ်။",
+      "excerptEn": "Please keep the original receipt and price tags attached.",
+      "correctAnswer": true,
+      "feedbackEn": "True! Both the original receipt and price tags are needed for a free exchange or refund.",
+      "feedbackMm": "မှန်ပါတယ်! အခမဲ့ပြန်လဲဖို့ မူရင်းပြေစာနဲ့ တံဆိပ်ကတ်ပြားတွေ ပါရှိရပါမယ်။"
+    },
+    {
+      "id": "a2-u3-l4-s5",
+      "type": "match_pairs",
+      "titleEn": "E-Commerce Vocabulary Match",
+      "titleMm": "အွန်လိုင်းဈေးဝယ်ဝေါဟာရ တွဲစပ်ပါ",
+      "promptEn": "Match each word from the email to its Myanmar meaning.",
+      "promptMm": "အီးမေးလ်ထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "in stock", "rightText": "လက်ကျန်ရှိသော", "audioText": "in stock" },
+        { "id": "p2", "leftText": "delivery", "rightText": "ပို့ဆောင်မှု", "audioText": "delivery" },
+        { "id": "p3", "leftText": "refund", "rightText": "ငွေပြန်အမ်းခြင်း", "audioText": "refund" },
+        { "id": "p4", "leftText": "original", "rightText": "မူရင်း", "audioText": "original" }
+      ],
+      "feedbackEn": "Great job! These four words appear on almost every online shopping receipt.",
+      "feedbackMm": "တော်လိုက်တာ! ဒီစကားလုံး ၄ လုံးက အွန်လိုင်းဈေးဝယ်အီးမေးလ်တိုင်းမှာ တွေ့ရလေ့ရှိပါတယ်။",
+      "srsSeed": {
+        "term": "in stock",
+        "meaningMm": "လက်ကျန်ရှိသော",
+        "exampleEn": "Your order is confirmed and currently in stock."
+      }
+    },
+    {
+      "id": "a2-u3-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Summary",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank based on the email's payment section.",
+      "promptMm": "အီးမေးလ်ထဲက ငွေပေးချေမှုအပိုင်းအရ ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["Customers can pay with ", " on delivery or mobile payment."],
+      "correctAnswers": ["cash"],
+      "wordBank": ["cash", "tickets", "tags"],
+      "hintMm": "အိမ်ရောက်ငွေချေ (... on delivery)",
+      "feedbackEn": "Spot on! 'cash on delivery' means paying in cash when the parcel arrives.",
+      "feedbackMm": "မှန်ပါတယ်! 'cash on delivery' ဆိုတာ ပစ္စည်းရောက်မှ ငွေသားနဲ့ချေတာပါ။"
+    },
+    {
+      "id": "a2-u3-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "order confirmed / in stock", "mm": "အော်ဒါအတည်ပြုပြီး / လက်ကျန်ရှိသော" },
+        { "en": "same-day delivery / business days", "mm": "နေ့ချင်းရောက်ပို့ဆောင်မှု / ရုံးဖွင့်ရက်များ" },
+        { "en": "cash on delivery / mobile payment", "mm": "အိမ်ရောက်ငွေချေ / မိုဘိုင်းငွေပေးချေမှု" },
+        { "en": "original receipt and price tags", "mm": "မူရင်းပြေစာနှင့် တံဆိပ်ကတ်ပြားများ" }
+      ],
+      "closingNoteEn": "Well read! Next, practice writing a polite customer-service message to exchange an item.",
+      "closingNoteMm": "ဖတ်ရှုနားလည်မှု ကောင်းမွန်ပါတယ်! နောက်သင်ခန်းစာမှာ ပစ္စည်းပြန်လဲဖို့ ယဉ်ကျေးတဲ့ Customer Service စာတိုလေး ရေးကြည့်ကြမယ်။"
+    }
+  ]
+}

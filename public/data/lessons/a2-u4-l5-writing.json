@@ -1,0 +1,125 @@
+{
+  "lessonId": "a2-u4-l5",
+  "unitId": "a2-u4",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Health, Clinic & Advice: Sentence Writing",
+  "titleMm": "ကျန်းမာရေး၊ ဆေးခန်းနှင့် အကြံပေးခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u4-l6",
+  "slides": [
+    {
+      "id": "a2-u4-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Health Messages & Advice",
+      "titleMm": "ကျန်းမာရေး မက်ဆေ့ချ်နှင့် အကြံပေးစာ ရေးသားခြင်း",
+      "scenarioEn": "Your teammate texts you that they have a fever and headache. You want to reply warmly, tell them they don't have to join today's meeting, and give helpful advice.",
+      "scenarioMm": "အလုပ်ဖော်တစ်ယောက်က ဖျားပြီး ခေါင်းကိုက်နေတယ်လို့ မက်ဆေ့ချ်ပို့လာပါတယ်။ ဒီနေ့အစည်းအဝေး တက်ဖို့မလိုကြောင်းနဲ့ နွေးထွေးတဲ့ ကျန်းမာရေးအကြံပေးစာ ပြန်ရေးပေးပါမယ်။",
+      "goalEn": "Compare Burmese vs English modal order, build 3 accurate sentences, and write a short caring health reply.",
+      "goalMm": "မြန်မာနဲ့ အင်္ဂလိပ် အကြံပေးဝါကျ စီစဉ်ပုံကွာခြားချက်ကို နှိုင်းယှဉ်ပြီး ဝါကျ ၃ ကြောင်း တည်ဆောက်ကာ မက်ဆေ့ချ်တိုတစ်စောင် ကိုယ်တိုင်ရေးပါမယ်။"
+    },
+    {
+      "id": "a2-u4-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese SOV vs English SVO with 'should'",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် 'should' ဝါကျတည်ဆောက်ပုံ",
+      "patternTitleEn": "Put 'should' right before the main verb",
+      "patternTitleMm": "'should' (သင့်တယ်) ကို အင်္ဂလိပ်မှာ အဓိကကြိယာရဲ့ ရှေ့တည့်တည့်မှာ ထားပါ",
+      "burmeseOrderBlocks": [
+        { "label": "Subject", "textMm": "မင်း", "role": "subject" },
+        { "label": "Object", "textMm": "ရေများများ", "role": "object" },
+        { "label": "Verb + Modal", "textMm": "သောက်သင့်တယ်", "role": "verb" },
+        { "label": "Time", "textMm": "ဒီနေ့", "role": "time" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Subject", "textEn": "You", "role": "subject" },
+        { "label": "Modal + Verb", "textEn": "should drink", "role": "verb" },
+        { "label": "Object", "textEn": "plenty of water", "role": "object" },
+        { "label": "Time", "textEn": "today.", "role": "time" }
+      ],
+      "noteMm": "မြန်မာလို 'သင့်တယ်' က ဝါကျအဆုံးမှာ နေပေမယ့် အင်္ဂလိပ်လို 'should' က Subject နောက်ကပ်လျက် Verb ရှေ့မှာ နေပါတယ်။ 'should' နောက်မှာ 'to' မထည့်ရပါဘူး ('should drink' — 'should to drink' မဟုတ်ပါ)။"
+    },
+    {
+      "id": "a2-u4-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Giving Rest Advice",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၁ — အနားယူရန် အကြံပေးခြင်း",
+      "promptEn": "Arrange the tiles to advise your friend to stay home and rest.",
+      "promptMm": "အိမ်မှာနေပြီး အနားယူသင့်တယ်လို့ အကြံပေးတဲ့ဝါကျကို စီပါ။",
+      "meaningMm": "မင်း ဒီနေ့ အိမ်မှာနေပြီး အနားယူသင့်တယ်။",
+      "scrambledWords": ["rest", "at", "home", "should", "You", "today."],
+      "correctOrder": ["You", "should", "rest", "at", "home", "today."],
+      "feedbackEn": "Clean SVO order! Subject (You) + should + verb (rest) + place (at home) + time (today).",
+      "feedbackMm": "ဝါကျစီစဉ်ပုံ အရမ်းသပ်ရပ်ပါတယ်! You + should + rest + at home + today။"
+    },
+    {
+      "id": "a2-u4-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Sick-Leave Reassurance",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၂ — အလုပ်အတွက် စိတ်မပူရန် ပြောခြင်း",
+      "promptEn": "Complete the reassuring message to a sick coworker.",
+      "promptMm": "နေမကောင်းတဲ့ အလုပ်ဖော်ကို စိတ်အေးအောင် ပြောတဲ့စာကြောင်းကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "You ",
+        " join the afternoon meeting, and you ",
+        " look at your laptop tonight."
+      ],
+      "correctAnswers": ["don't have to", "shouldn't"],
+      "wordBank": ["don't have to", "have to", "shouldn't", "should"],
+      "hintMm": "အစည်းအဝေးတက်ဖို့ မလိုဘူး (don't have to) + လက်ပ်တော့ မကြည့်သင့်ဘူး (shouldn't)",
+      "feedbackEn": "Great distinction! 'don't have to' removes obligation, while 'shouldn't' gives caring advice.",
+      "feedbackMm": "ခွဲခြားတတ်လိုက်တာ! 'don't have to' က မလိုအပ်ကြောင်းပြောတာဖြစ်ပြီး 'shouldn't' က မလုပ်သင့်ကြောင်း အကြံပေးတာပါ။"
+    },
+    {
+      "id": "a2-u4-l5-s5",
+      "type": "mcq",
+      "titleEn": "Guided Builder 3: Spot the Grammar Mistake",
+      "titleMm": "ဝါကျတည်ဆောက်မှု ၃ — သဒ္ဒါမှန်တဲ့ ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence has NO grammar mistake?",
+      "promptMm": "သဒ္ဒါအမှား လုံးဝမပါတဲ့ ဝါကျကို ရွေးပါ။",
+      "options": [
+        { "id": "a", "textEn": "You should to book a clinic appointment.", "textMm": "should နောက်မှာ to ပါနေလို့ မှား" },
+        { "id": "b", "textEn": "You have book a clinic appointment.", "textMm": "have နောက်မှာ to ပျောက်နေလို့ မှား" },
+        { "id": "c", "textEn": "You should book a clinic appointment.", "textMm": "မင်း ဆေးခန်းရက်ချိန်း ယူသင့်တယ်။" },
+        { "id": "d", "textEn": "You should booking a clinic appointment.", "textMm": "should နောက်မှာ -ing ပါနေလို့ မှား" }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! 'should' takes the bare base verb (no 'to'), while 'have to' always keeps 'to'.",
+      "feedbackMm": "မှန်ပါတယ်! 'should' နောက်မှာ 'to' မပါဘဲ ကြိယာမူရင်းတန်းထည့်ရပြီး 'have to' မှာတော့ 'to' အမြဲပါရပါတယ်။"
+    },
+    {
+      "id": "a2-u4-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Caring Health Reply",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — ကျန်းမာရေး အကြံပေးမက်ဆေ့ချ်",
+      "promptEn": "Your friend Ko Min texts: 'I have a fever and sore throat today.' Write a 2–3 sentence reply telling him he doesn't have to come out today and giving him two pieces of health advice.",
+      "promptMm": "သူငယ်ချင်း ကိုမင်းက 'ဒီနေ့ ဖျားပြီး လည်ချောင်းနာနေတယ်' လို့ မက်ဆေ့ချ်ပို့လာပါတယ်။ ဒီနေ့ အပြင်ထွက်စရာမလိုကြောင်းနဲ့ ကျန်းမာရေးအကြံပေးချက် ၂ ခုပါတဲ့ စာကြောင်း ၂–၃ ကြောင်း ပြန်ရေးပေးပါ။",
+      "minWords": 15,
+      "placeholderEn": "I'm sorry to hear that! You don't have to...",
+      "requiredKeywords": ["should", "rest"],
+      "selfCheckItems": [
+        { "en": "Used 'don't have to' to say something is not necessary", "mm": "မလိုအပ်ကြောင်းပြောဖို့ 'don't have to' သုံးထားသလား" },
+        { "en": "Used 'should' or 'shouldn't' with a base verb (no 'to')", "mm": "'should / shouldn't' နောက်မှာ 'to' မပါဘဲ ကြိယာမူရင်း သုံးထားသလား" },
+        { "en": "Included a warm closing (e.g., Get well soon!)", "mm": "အမြန်သက်သာပါစေလို့ နွေးထွေးတဲ့ အဆုံးသတ် ထည့်ထားသလား" }
+      ],
+      "modelAnswerEn": "I'm sorry to hear that, Ko Min! You don't have to come to dinner tonight. You should rest at home, drink warm water, and see a doctor if your fever gets worse. Get well soon!",
+      "modelAnswerMm": "ကြားရတာ စိတ်မကောင်းဘူး ကိုမင်းရေ! ဒီည ညစာစားဖို့ လာစရာမလိုပါဘူး။ အိမ်မှာ အနားယူသင့်တယ်၊ ရေနွေးသောက်ပြီး အဖျားပိုတက်လာရင် ဆရာဝန်သွားပြသင့်တယ်။ အမြန်ဆုံး သက်သာပါစေနော်!",
+      "feedbackEn": "Warm and natural! Compare your reply with the model answer above.",
+      "feedbackMm": "နွေးထွေးပြီး သဘာဝကျပါတယ်! ကိုယ်ရေးထားတာကို အပေါ်က နမူနာအဖြေနဲ့ ယှဉ်ကြည့်လိုက်ပါ။"
+    },
+    {
+      "id": "a2-u4-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "should + base verb (NO 'to')", "mm": "should drink / should rest (to မထည့်ရ)" },
+        { "en": "have to / don't have to + base verb", "mm": "have to fast / don't have to come" },
+        { "en": "I'm sorry to hear that. Get well soon!", "mm": "ကြားရတာ စိတ်မကောင်းပါဘူး။ အမြန်သက်သာပါစေ!" }
+      ],
+      "closingNoteEn": "You're ready for the A2 Unit 4 Boss Quiz! Score 80% or higher to complete this unit.",
+      "closingNoteMm": "A2 အခန်း ၄ ရဲ့ Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်ပါပြီ! ၈၀% နှင့်အထက်ရအောင် ဖြေပြီး ဒီအခန်းကို အောင်မြင်စွာ ပြီးဆုံးလိုက်ပါ။"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "lessonId": "a1-u8-l1",
+  "unitId": "a1-u8",
+  "level": "A1",
+  "skill": "foundation",
+  "titleEn": "Home & Rooms: Foundation & Core Vocab",
+  "titleMm": "အိမ်နှင့် အခန်းများ — အခြေခံနှင့် ဝေါဟာရ",
+  "xpReward": 20,
+  "nextLessonId": "a1-u8-l2",
+  "slides": [
+    {
+      "id": "a1-u8-l1-s1",
+      "type": "intro",
+      "titleEn": "Welcome Home!",
+      "titleMm": "အိမ်လေးကို မိတ်ဆက်ကြမယ်",
+      "scenarioEn": "Your friend visits your new apartment for the first time. Let's learn the names of rooms and furniture so you can show them around.",
+      "scenarioMm": "သင့်သူငယ်ချင်းက သင့်အိမ်အသစ်ကို ပထမဆုံးအကြိမ် အလည်လာပါတယ်။ အိမ်ခန်းတွေနဲ့ ပရိဘောဂတွေကို အင်္ဂလိပ်လို လိုက်ပြပြောတတ်အောင် လေ့လာကြရအောင်။",
+      "goalEn": "Name rooms and furniture, and use 'There is / There are' correctly.",
+      "goalMm": "အိမ်ခန်းနဲ့ ပရိဘောဂအမည်တွေကို ပြောတတ်ပြီး 'There is / There are' ကို မှန်ကန်စွာ သုံးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "living room", "mm": "ဧည့်ခန်း", "phonetic": "လစ်ဗင်း ရွမ်း" },
+        { "word": "bedroom", "mm": "အိပ်ခန်း", "phonetic": "ဘက်ဒ် ရွမ်း" },
+        { "word": "kitchen", "mm": "မီးဖိုချောင်", "phonetic": "ကစ်ချင်" },
+        { "word": "balcony", "mm": "ဝရန်တာ", "phonetic": "ဘယ်လ်ကနီ" }
+      ]
+    },
+    {
+      "id": "a1-u8-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Rooms & Furniture",
+      "titleMm": "အိမ်ခန်းများနှင့် ပရိဘောဂများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "living room",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈlɪv.ɪŋ ruːm/",
+          "mm": "ဧည့်ခန်း",
+          "exampleEn": "We watch TV in the living room.",
+          "exampleMm": "ကျွန်တော်တို့ ဧည့်ခန်းထဲမှာ တီဗီကြည့်ကြတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "bedroom",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbed.ruːm/",
+          "mm": "အိပ်ခန်း",
+          "exampleEn": "My bedroom is small and quiet.",
+          "exampleMm": "ကျွန်တော့်အိပ်ခန်းက သေးပြီး တိတ်ဆိတ်တယ်။"
+        },
+        {
+          "id": "v3",
+          "word": "kitchen",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈkɪtʃ.ən/",
+          "mm": "မီးဖိုချောင်",
+          "exampleEn": "Mom cooks breakfast in the kitchen.",
+          "exampleMm": "အမေက မီးဖိုချောင်ထဲမှာ မနက်စာချက်တယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "bathroom",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbɑːθ.ruːm/",
+          "mm": "ရေချိုးခန်း / သန့်စင်ခန်း",
+          "exampleEn": "The bathroom is next to my room.",
+          "exampleMm": "ရေချိုးခန်းက ကျွန်တော့်အခန်းဘေးမှာ ရှိတယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "balcony",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈbæl.kə.ni/",
+          "mm": "ဝရန်တာ",
+          "exampleEn": "I drink coffee on the balcony.",
+          "exampleMm": "ကျွန်တော် ဝရန်တာမှာ ကော်ဖီသောက်တယ်။"
+        },
+        {
+          "id": "v6",
+          "word": "sofa",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈsəʊ.fə/",
+          "mm": "ဆိုဖာထိုင်ခုံ",
+          "exampleEn": "There is a blue sofa in the living room.",
+          "exampleMm": "ဧည့်ခန်းထဲမှာ အပြာရောင်ဆိုဖာတစ်လုံး ရှိတယ်။"
+        },
+        {
+          "id": "v7",
+          "word": "table",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈteɪ.bəl/",
+          "mm": "စားပွဲ",
+          "exampleEn": "The tea cups are on the table.",
+          "exampleMm": "လက်ဖက်ရည်ခွက်တွေက စားပွဲပေါ်မှာ ရှိတယ်။"
+        },
+        {
+          "id": "v8",
+          "word": "window",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈwɪn.dəʊ/",
+          "mm": "ပြတင်းပေါက်",
+          "exampleEn": "Please open the window.",
+          "exampleMm": "ပြတင်းပေါက်လေး ဖွင့်ပေးပါဦး။"
+        }
+      ]
+    },
+    {
+      "id": "a1-u8-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Using 'There is' and 'There are'",
+      "titleMm": "'There is' နှင့် 'There are' သုံးနည်း",
+      "ruleTitleEn": "Singular vs. Plural Things in a Place",
+      "ruleTitleMm": "တစ်ခုတည်းနှင့် အများကို ဖော်ပြခြင်း",
+      "explanationEn": "Use 'There is + a/an' for one thing. Use 'There are + number/plural noun' for two or more things.",
+      "explanationMm": "တစ်ခုတည်းရှိတယ်လို့ ပြောချင်ရင် 'There is + a/an' ကို သုံးပါ။ နှစ်ခုနဲ့အထက် အများရှိတယ်ဆိုရင် 'There are' ကို သုံးပြီး နာမ်နောက်မှာ '-s' ထည့်ပါ။",
+      "formula": "There is + a/an + Singular Noun  |  There are + Plural Noun (-s)",
+      "examples": [
+        {
+          "en": "There is a big window in my bedroom.",
+          "mm": "ကျွန်တော့်အိပ်ခန်းထဲမှာ ပြတင်းပေါက်အကြီးကြီးတစ်ခု ရှိတယ်။",
+          "highlight": "There is a"
+        },
+        {
+          "en": "There are two bedrooms in my apartment.",
+          "mm": "ကျွန်တော့်တိုက်ခန်းမှာ အိပ်ခန်းနှစ်ခန်း ရှိတယ်။",
+          "highlight": "There are two bedrooms"
+        },
+        {
+          "en": "There is a sofa next to the table.",
+          "mm": "စားပွဲဘေးမှာ ဆိုဖာတစ်လုံး ရှိတယ်။",
+          "highlight": "There is a"
+        }
+      ]
+    },
+    {
+      "id": "a1-u8-l1-s4",
+      "type": "match_pairs",
+      "titleEn": "Match the Rooms",
+      "titleMm": "အခန်းအမည်များကို တွဲပါ",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ မှန်အောင်တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "living room", "rightText": "ဧည့်ခန်း", "audioText": "living room" },
+        { "id": "p2", "leftText": "kitchen", "rightText": "မီးဖိုချောင်", "audioText": "kitchen" },
+        { "id": "p3", "leftText": "balcony", "rightText": "ဝရန်တာ", "audioText": "balcony" },
+        { "id": "p4", "leftText": "bathroom", "rightText": "ရေချိုးခန်း", "audioText": "bathroom" },
+        { "id": "p5", "leftText": "window", "rightText": "ပြတင်းပေါက်", "audioText": "window" }
+      ],
+      "feedbackEn": "Nice work! You know the key rooms and parts of a home.",
+      "feedbackMm": "တော်လိုက်တာ! အိမ်ခန်းအမည်တွေကို ကောင်းကောင်းမှတ်မိနေပြီ။",
+      "srsSeed": {
+        "term": "living room",
+        "meaningMm": "ဧည့်ခန်း",
+        "exampleEn": "There is a sofa in the living room."
+      }
+    },
+    {
+      "id": "a1-u8-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Choose 'is' or 'are'",
+      "titleMm": "'is' သို့မဟုတ် 'are' ရွေးပါ",
+      "mode": "wordbank",
+      "promptEn": "Complete the sentence with the correct verb.",
+      "promptMm": "ဝါကျမှန်ကန်အောင် ကွက်လပ်ထဲမှာ မှန်တဲ့စကားလုံးကို ဖြည့်ပါ။",
+      "sentenceParts": ["There ", " a comfortable sofa in the living room."],
+      "correctAnswers": ["is"],
+      "wordBank": ["is", "are", "am"],
+      "hintMm": "'a comfortable sofa' က တစ်လုံးတည်းဖြစ်လို့ ဘယ်တစ်ခုကို သုံးမလဲ?",
+      "feedbackEn": "Correct! 'a comfortable sofa' is singular, so we use 'There is'.",
+      "feedbackMm": "မှန်ပါတယ်! ဆိုဖာတစ်လုံးတည်း (singular) မို့လို့ 'There is' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "There is a sofa",
+        "meaningMm": "ဆိုဖာတစ်လုံး ရှိတယ်",
+        "exampleEn": "There is a comfortable sofa in the living room."
+      }
+    },
+    {
+      "id": "a1-u8-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build the Sentence",
+      "titleMm": "ဝါကျစီကြည့်ရအောင်",
+      "promptEn": "Tap the tiles in the right order to make a sentence.",
+      "promptMm": "စကားလုံးတွေကို အစီအစဉ်မှန်အောင် နှိပ်ပြီး ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "ကျွန်တော့်အိမ်မှာ အိပ်ခန်းနှစ်ခန်း ရှိတယ်။",
+      "scrambledWords": ["in my house.", "two bedrooms", "There", "are"],
+      "correctOrder": ["There", "are", "two bedrooms", "in my house."],
+      "feedbackEn": "Great! Start with 'There are', then the plural noun, then the place.",
+      "feedbackMm": "အရမ်းကောင်းတယ်! 'There are' နဲ့စပြီး အများနာမ်၊ ပြီးမှ နေရာကို နောက်ဆုံးမှာ ထားရပါတယ်။",
+      "srsSeed": {
+        "term": "There are two bedrooms",
+        "meaningMm": "အိပ်ခန်းနှစ်ခန်း ရှိတယ်",
+        "exampleEn": "There are two bedrooms in my house."
+      }
+    },
+    {
+      "id": "a1-u8-l1-s7",
+      "type": "recap",
+      "titleEn": "Lesson 1 Cheat Sheet",
+      "titleMm": "သင်ခန်းစာ (၁) အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "living room / bedroom / kitchen / bathroom", "mm": "ဧည့်ခန်း / အိပ်ခန်း / မီးဖိုချောင် / ရေချိုးခန်း" },
+        { "en": "balcony / sofa / table / window", "mm": "ဝရန်တာ / ဆိုဖာ / စားပွဲ / ပြတင်းပေါက်" },
+        { "en": "There is a big window.", "mm": "ပြတင်းပေါက်အကြီးကြီးတစ်ခု ရှိတယ်။ (တစ်ခုတည်း)" },
+        { "en": "There are two bedrooms.", "mm": "အိပ်ခန်းနှစ်ခန်း ရှိတယ်။ (အများ)" }
+      ],
+      "closingNoteEn": "Next, listen to a real apartment tour in Yangon!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန်က တိုက်ခန်းအသစ်လေးအကြောင်း ပြောဆိုသံကို နားထောင်ကြမယ်!"
+    }
+  ]
+}

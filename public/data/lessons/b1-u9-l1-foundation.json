@@ -1,0 +1,199 @@
+{
+  "lessonId": "b1-u9-l1",
+  "unitId": "b1-u9",
+  "level": "B1",
+  "skill": "foundation",
+  "titleEn": "Third Conditional & Past Lessons",
+  "titleMm": "Third Conditional နှင့် အတိတ်မှ သင်ခန်းစာများ",
+  "xpReward": 20,
+  "nextLessonId": "b1-u9-l2",
+  "slides": [
+    {
+      "id": "b1-u9-l1-s1",
+      "type": "intro",
+      "titleEn": "Past Regrets, Lessons & Missed Chances",
+      "titleMm": "အတိတ်က နောင်တရမှုများ၊ သင်ခန်းစာများနှင့် လွဲချော်ခဲ့သော အခွင့်အလမ်းများ",
+      "scenarioEn": "After an exam, a trip, or a busy project, we often look back and imagine how things could have turned out differently—and what we should do better next time.",
+      "scenarioMm": "စာမေးပွဲတစ်ခု၊ ခရီးစဉ်တစ်ခု ဒါမှမဟုတ် အလုပ်စီမံကိန်းတစ်ခု ပြီးသွားတဲ့အခါ တစ်မျိုးလုပ်ခဲ့ရင် ဘယ်လိုရလဒ်ထွက်မလဲဆိုတာနဲ့ နောက်တစ်ခါ ဘာပြင်သင့်လဲဆိုတာ ပြန်သုံးသပ်ပြောဆိုလေ့ရှိပါတယ်။",
+      "goalEn": "Use Third Conditional (If + had + V3, would have + V3) and should have / shouldn't have + V3 accurately.",
+      "goalMm": "Third Conditional နှင့် should have / shouldn't have + V3 တို့ကို မှန်ကန်စွာ အသုံးပြုတတ်စေရန်။",
+      "previewWords": [
+        "regret",
+        "prevent",
+        "hindsight",
+        "lesson",
+        "rush",
+        "prepare"
+      ]
+    },
+    {
+      "id": "b1-u9-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Key Reflection Vocabulary",
+      "titleMm": "ပြန်လည်သုံးသပ်ရာတွင် သုံးသော အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "id": "v1",
+          "word": "regret",
+          "partOfSpeech": "verb",
+          "phonetic": "/rɪˈɡret/",
+          "mm": "နောင်တရသည် / စိတ်မကောင်းဖြစ်သည်",
+          "exampleEn": "I regret not booking the earlier train ticket.",
+          "exampleMm": "အစောပိုင်း ရထားလက်မှတ် ကြိုမဝယ်မိတာကို နောင်တရမိတယ်။"
+        },
+        {
+          "id": "v2",
+          "word": "prevent",
+          "partOfSpeech": "verb",
+          "phonetic": "/prɪˈvent/",
+          "mm": "ကာကွယ်တားဆီးသည်",
+          "exampleEn": "A quick checklist would have prevented that mistake.",
+          "exampleMm": "စစ်ဆေးရမယ့်စာရင်းတိုလေးသာ ရှိခဲ့ရင် အဲဒီအမှားကို ကာကွယ်နိုင်ခဲ့မှာပါ။"
+        },
+        {
+          "id": "v3",
+          "word": "hindsight",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈhaɪnd.saɪt/",
+          "mm": "ဖြစ်ပြီးမှ ပြန်တွေးမြင်နိုင်ခြင်း",
+          "exampleEn": "In hindsight, we should have tested the microphone earlier.",
+          "exampleMm": "ဖြစ်ပြီးမှ ပြန်တွေးကြည့်တော့ မိုက်ခရိုဖုန်းကို စောစောစမ်းသပ်ထားသင့်ခဲ့တယ်။"
+        },
+        {
+          "id": "v4",
+          "word": "lesson",
+          "partOfSpeech": "noun",
+          "phonetic": "/ˈles.ən/",
+          "mm": "သင်ခန်းစာ",
+          "exampleEn": "It was a tough week, but we learned a valuable lesson.",
+          "exampleMm": "ခက်ခဲတဲ့အပတ် ဖြစ်ခဲ့ပေမဲ့ တန်ဖိုးရှိတဲ့ သင်ခန်းစာတစ်ခု ရလိုက်ပါတယ်။"
+        },
+        {
+          "id": "v5",
+          "word": "rush",
+          "partOfSpeech": "verb",
+          "phonetic": "/rʌʃ/",
+          "mm": "အလျင်စလိုလုပ်သည်",
+          "exampleEn": "We shouldn't have rushed the final design check.",
+          "exampleMm": "နောက်ဆုံးဒီဇိုင်းစစ်ဆေးမှုကို အလျင်စလို မလုပ်ခဲ့သင့်ဘူး။"
+        },
+        {
+          "id": "v6",
+          "word": "prepare",
+          "partOfSpeech": "verb",
+          "phonetic": "/prɪˈpeər/",
+          "mm": "ကြိုတင်ပြင်ဆင်သည်",
+          "exampleEn": "If I had prepared a backup slide deck, I would have felt calmer.",
+          "exampleMm": "အရန် slide deck ကြိုပြင်ထားခဲ့ရင် ပိုပြီးစိတ်အေးလက်အေး ဖြစ်ခဲ့မှာပါ။"
+        }
+      ]
+    },
+    {
+      "id": "b1-u9-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Imagining a Different Past",
+      "titleMm": "အတိတ်ကို တစ်မျိုးစိတ်ကူးသုံးသပ်ခြင်း",
+      "ruleTitleEn": "Third Conditional & should have + V3",
+      "ruleTitleMm": "Third Conditional နှင့် should have + V3 ဖွဲ့စည်းပုံ",
+      "explanationEn": "Use the Third Conditional to talk about unreal past situations and their imagined past results: 'If + had + V3, would/could/might have + V3.' NEVER put 'would have' inside the 'if'-clause! Use 'should have + V3' or 'shouldn't have + V3' to express past advice or regret.",
+      "explanationMm": "အတိတ်မှာ တကယ်မဖြစ်ခဲ့တဲ့ အခြေအနေနဲ့ သူ့ရဲ့ ဖြစ်လာနိုင်ခဲ့မယ့် ရလဒ်ကို ပြောဖို့ Third Conditional ('If + had + V3, would/could/might have + V3') ကို သုံးပါ။ 'if'-clause ထဲမှာ 'would have' ကို ဘယ်တော့မှ မထည့်ရပါ။ အတိတ်က လုပ်သင့်ခဲ့တာ/မလုပ်သင့်ခဲ့တာအတွက် 'should have + V3' / 'shouldn't have + V3' ကို သုံးပါ။",
+      "formula": "If + S + had + V3, S + would / could / might + have + V3   |   S + should (not) + have + V3",
+      "examples": [
+        {
+          "en": "If we had left ten minutes earlier, we would have caught the ferry.",
+          "mm": "ဆယ်မိနစ်စောပြီး ထွက်ခဲ့ရင် ကူးတို့သင်္ဘောကို မီခဲ့မှာပါ။",
+          "highlight": "had left ... would have caught"
+        },
+        {
+          "en": "If she hadn't saved a backup, she could have lost the entire report.",
+          "mm": "သူမ အရန်မိတ္တူ မသိမ်းထားခဲ့ရင် အစီရင်ခံစာတစ်ခုလုံး ပျောက်သွားနိုင်ခဲ့တယ်။",
+          "highlight": "hadn't saved ... could have lost"
+        },
+        {
+          "en": "I should have checked the weather forecast before leaving.",
+          "mm": "မထွက်ခင် မိုးလေဝသခန့်မှန်းချက်ကို ကြည့်ထားသင့်ခဲ့တယ်။",
+          "highlight": "should have checked"
+        },
+        {
+          "en": "We shouldn't have promised next-day delivery without checking stock.",
+          "mm": "လက်ကျန်ပစ္စည်း မစစ်ဘဲ နောက်နေ့အရောက်ပို့မယ်လို့ ကတိမပေးခဲ့သင့်ဘူး။",
+          "highlight": "shouldn't have promised"
+        }
+      ]
+    },
+    {
+      "id": "b1-u9-l1-s4",
+      "type": "mcq",
+      "titleEn": "Spot the Correct Third Conditional",
+      "titleMm": "မှန်ကန်သော Third Conditional ဝါကျကို ရွေးပါ",
+      "promptEn": "Which sentence is grammatically correct?",
+      "promptMm": "ဘယ်ဝါကျက သဒ္ဒါမှန်ကန်သလဲ။",
+      "options": [
+        { "id": "a", "textEn": "If I would have known about the sale, I would have ordered sooner." },
+        { "id": "b", "textEn": "If I had known about the sale, I would have ordered sooner." },
+        { "id": "c", "textEn": "If I knew about the sale, I would have ordered sooner." },
+        { "id": "d", "textEn": "If I had knew about the sale, I would have ordered sooner." }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Use 'had + V3' ('had known') in the if-clause, and 'would have + V3' in the result clause.",
+      "feedbackMm": "မှန်ပါတယ်။ if-clause ထဲမှာ 'had + V3' ('had known') ကို သုံးပြီး ရလဒ်ပိုင်းမှာ 'would have + V3' ကို သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "If + had + V3, would have + V3",
+        "meaningMm": "...ခဲ့မယ်ဆိုရင် ...ခဲ့မှာပဲ (အတိတ်က မဖြစ်ခဲ့သော အခြေအနေ)",
+        "exampleEn": "If I had known about the sale, I would have ordered sooner."
+      }
+    },
+    {
+      "id": "b1-u9-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Type the Past Regret Form",
+      "titleMm": "အတိတ်နောင်တပုံစံကို ရိုက်ထည့်ပါ",
+      "promptEn": "Complete the sentence with two words (modal + have) to express a past lesson learned.",
+      "promptMm": "အတိတ်က လုပ်သင့်ခဲ့ကြောင်း ပြောတဲ့ စကားလုံးနှစ်လုံး (modal + have) ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "In hindsight, I ",
+        " double-checked the delivery address."
+      ],
+      "correctAnswers": ["should have"],
+      "hintMm": "လုပ်သင့်ခဲ့တယ်လို့ ပြောတဲ့အခါ 'should' + 'have' ကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'should have double-checked' expresses a clear, constructive lesson from the past.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'should have double-checked' က နှစ်ခါပြန်စစ်ထားသင့်ခဲ့တယ်လို့ သင်ခန်းစာယူပြောတာပါ။"
+    },
+    {
+      "id": "b1-u9-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Third Conditional Sentence",
+      "titleMm": "Third Conditional ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to imagine a better past outcome.",
+      "promptMm": "ပိုကောင်းတဲ့ အတိတ်ရလဒ်တစ်ခုကို စိတ်ကူးဖော်ပြနိုင်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ စောစောစခဲ့ရင် အချိန်မီပြီးခဲ့မှာပါ။",
+      "scrambledWords": ["we", "earlier,", "have", "If", "on", "started", "would", "we", "had", "finished", "time."],
+      "correctOrder": ["If", "we", "had", "started", "earlier,", "we", "would", "have", "finished", "on", "time."],
+      "feedbackEn": "Clean structure! 'If we had started earlier,' + 'we would have finished on time.'",
+      "feedbackMm": "ဖွဲ့စည်းပုံ အရမ်းကောင်းပါတယ်။ If + had + V3 နဲ့ would have + V3 ကို မှန်ကန်စွာ တွဲထားပါတယ်။"
+    },
+    {
+      "id": "b1-u9-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Third Conditional: If + had + V3, would / could / might + have + V3",
+          "mm": "Third Conditional — If + had + V3, would / could / might + have + V3"
+        },
+        {
+          "en": "NEVER put 'would have' inside the 'if'-clause.",
+          "mm": "'if'-clause ထဲမှာ 'would have' ကို ဘယ်တော့မှ မထည့်ပါနဲ့။"
+        },
+        {
+          "en": "should have + V3 (didn't do it, wish I had) vs. shouldn't have + V3 (did it, regret it)",
+          "mm": "should have + V3 (လုပ်သင့်ခဲ့တယ်) နှင့် shouldn't have + V3 (မလုပ်ခဲ့သင့်ဘူး)"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a Yangon pop-up booth team debriefing their busy weekend at 1.0x speed!",
+      "closingNoteMm": "နောက်သင်ခန်းစာမှာ ရန်ကုန် pop-up ဆိုင်ခန်းအဖွဲ့တစ်ဖွဲ့က သူတို့ရဲ့ စနေ၊ တနင်္ဂနွေ အတွေ့အကြုံကို ပြန်သုံးသပ်ပြောနေတာ နားထောင်ပါမယ်။"
+    }
+  ]
+}

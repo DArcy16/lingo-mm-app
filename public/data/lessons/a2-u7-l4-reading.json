@@ -1,0 +1,136 @@
+{
+  "lessonId": "a2-u7-l4",
+  "unitId": "a2-u7",
+  "level": "A2",
+  "skill": "reading",
+  "titleEn": "Making Plans & Arrangements: Reading Comprehension",
+  "titleMm": "အစီအစဉ်ဆွဲခြင်းနှင့် ချိန်းဆိုမှုများ — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a2-u7-l5",
+  "slides": [
+    {
+      "id": "a2-u7-l4-s1",
+      "type": "intro",
+      "titleEn": "Reading a Weekend Group Chat",
+      "titleMm": "စနေတနင်္ဂနွေ Group Chat ဖတ်ရှုခြင်း",
+      "scenarioEn": "Your English study group is organizing a Saturday afternoon speaking meetup in Mandalay. Read the group chat to check the final time, venue, and what each person is bringing.",
+      "scenarioMm": "မန္တလေးက အင်္ဂလိပ်စာလေ့လာရေးအဖွဲ့က စနေနေ့နေ့လယ် စကားပြောလေ့ကျင့်ဖို့ group chat ထဲမှာ ချိန်းနေကြပါတယ်။ နောက်ဆုံးအတည်ပြုထားတဲ့ အချိန်၊ နေရာနဲ့ တစ်ယောက်ချင်းယူလာမယ့်ပစ္စည်းတွေကို ဖတ်ကြည့်ပါ။",
+      "goalEn": "Read the group chat, tap 6 highlighted terms, and track who changed plans and what is confirmed.",
+      "goalMm": "Group chat ကို ဖတ်ပြီး မျဉ်းသားထားတဲ့ ဝေါဟာရ ၆ လုံးကို နှိပ်ကြည့်ကာ အပြောင်းအလဲနဲ့ အတည်ပြုထားတဲ့အချက်တွေကို စစ်ဆေးပါမယ်။"
+    },
+    {
+      "id": "a2-u7-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "Saturday Study Meetup Chat",
+      "titleMm": "စနေနေ့ စာလေ့လာရေး တွေ့ဆုံမှု Chat",
+      "format": "chat",
+      "senderOrAuthor": "Mandalay English Club Group",
+      "paragraphs": [
+        {
+          "en": "Su Wai (10:05 AM): Hi everyone! Just a quick reminder—we're meeting at Bean & Book Cafe this Saturday at 2:00 PM for our A2 speaking practice. Are you all still available?",
+          "mm": "စုဝေ (မနက် ၁၀:၀၅) — ဟေး အားလုံးပဲ! ဒီစနေနေ့ နေ့လယ် ၂ နာရီ Bean & Book Cafe မှာ A2 စကားပြောလေ့ကျင့်ဖို့ ချိန်းထားတာ သတိပေးတာပါ။ အားလုံး အားကြသေးလား။"
+        },
+        {
+          "en": "Kyaw Thu (10:12 AM): Count me in! I'm going to print ten copies of our roleplay cards tonight. Should I bring a portable speaker too?",
+          "mm": "ကျော်သူ (မနက် ၁၀:၁၂) — ငါပါတယ်! ဒီည roleplay ကတ် ၁၀ စုံ ပရင့်ထုတ်ထားမယ်။ စပီကာအသေးလေးပါ ယူလာရမလား။"
+        },
+        {
+          "en": "Hnin Wai (10:18 AM): Hey guys, sorry! My dentist just moved my appointment to 1:30 PM, so I'll be about 20 minutes late. Could we start the main roleplay at 2:30 instead, or should I join the second round?",
+          "mm": "နှင်းဝေ (မနက် ၁၀:၁၈) — ဆောရီးနော်! သွားဆရာဝန်က ငါ့ရက်ချိန်းကို ၁:၃၀ ပြောင်းလိုက်လို့ မိနစ် ၂၀ လောက် နောက်ကျမယ်။ အဓိက roleplay ကို ၂:၃၀ မှ စလို့ရမလား၊ ဒါမှမဟုတ် ဒုတိယအကျော့မှ ဝင်လိုက်ရမလား။"
+        },
+        {
+          "en": "Su Wai (10:22 AM): No problem at all, Hnin Wai! We'll do warm-up chats from 2:00 to 2:30, so you won't miss the main activity. Kyaw Thu, yes please—a speaker will be super helpful! I'll reserve the quiet corner table right now.",
+          "mm": "စုဝေ (မနက် ၁၀:၂၂) — ကိစ္စမရှိပါဘူး နှင်းဝေ! ၂:၀၀ ကနေ ၂:၃၀ အထိ အပူလျှော့စကားပြောကြမယ်ဆိုတော့ အဓိကအစီအစဉ်ကို မလွတ်ပါဘူး။ ကျော်သူ စပီကာယူလာခဲ့နော် အရမ်းအသုံးဝင်မယ်! ငါအခုချက်ချင်း ထောင့်စားပွဲတိတ်တိတ်လေး ဘွတ်ကင်လုပ်လိုက်မယ်။"
+        }
+      ],
+      "glossary": [
+        { "word": "reminder", "partOfSpeech": "noun", "mm": "သတိပေးချက်", "phonetic": "/rɪˈmaɪn.dər/" },
+        { "word": "Count me in", "partOfSpeech": "idiom", "mm": "ငါလည်းပါတယ် / စာရင်းထဲထည့်လိုက်ပါ", "phonetic": "/kaʊnt miː ɪn/" },
+        { "word": "portable", "partOfSpeech": "adjective", "mm": "သယ်ဆောင်ရလွယ်ကူသော", "phonetic": "/ˈpɔːr.tə.bəl/" },
+        { "word": "instead", "partOfSpeech": "adverb", "mm": "အဲဒီအစား", "phonetic": "/ɪnˈsted/" },
+        { "word": "warm-up", "partOfSpeech": "noun / adj", "mm": "အစပျိုးလေ့ကျင့်မှု", "phonetic": "/ˈwɔːrm.ʌp/" },
+        { "word": "reserve", "partOfSpeech": "verb", "mm": "ကြိုတင်ဘွတ်ကင်လုပ်သည်", "phonetic": "/rɪˈzɜːrv/" }
+      ]
+    },
+    {
+      "id": "a2-u7-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1: Why Will Hnin Wai Be Late?",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၁ — နှင်းဝေ ဘာကြောင့် နောက်ကျမလဲ",
+      "promptEn": "Why will Hnin Wai arrive about 20 minutes late on Saturday?",
+      "promptMm": "စနေနေ့မှာ နှင်းဝေက ဘာကြောင့် မိနစ် ၂၀ လောက် နောက်ကျမလဲ။",
+      "options": [
+        { "id": "a", "textEn": "She has to print ten roleplay cards", "textMm": "Roleplay ကတ် ၁၀ စုံ ပရင့်ထုတ်ရမှာမို့" },
+        { "id": "b", "textEn": "Her dentist moved her appointment to 1:30 PM", "textMm": "သွားဆရာဝန်က ရက်ချိန်းကို ၁:၃၀ ပြောင်းလိုက်လို့" },
+        { "id": "c", "textEn": "She couldn't find Bean & Book Cafe", "textMm": "ကော်ဖီဆိုင်ရှာမတွေ့လို့" },
+        { "id": "d", "textEn": "She postponed the meetup to Sunday", "textMm": "တွေ့ဆုံပွဲကို တနင်္ဂနွေရွှေ့လိုက်လို့" }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! Her dentist moved her appointment to 1:30 PM.",
+      "feedbackMm": "မှန်ပါတယ်! သွားဆရာဝန်က ရက်ချိန်းကို ၁:၃၀ ပြောင်းလိုက်လို့ပါ။"
+    },
+    {
+      "id": "a2-u7-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2: Main Roleplay Time",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၂ — အဓိက Roleplay အချိန်",
+      "promptEn": "Based on the chat, is this statement True or False?",
+      "promptMm": "Chat အရ အောက်ပါအချက် မှန်သလား၊ မှားသလား။",
+      "statementEn": "Hnin Wai will miss the main roleplay activity because it starts at 2:00 PM.",
+      "statementMm": "အဓိက roleplay က ၂:၀၀ နာရီစမှာမို့ နှင်းဝေ လွတ်သွားပါလိမ့်မယ်။",
+      "excerptEn": "We'll do warm-up chats from 2:00 to 2:30, so you won't miss the main activity.",
+      "correctAnswer": false,
+      "feedbackEn": "False! They will do warm-up chats until 2:30 PM so Hnin Wai won't miss the main activity.",
+      "feedbackMm": "မှားပါတယ်! ၂:၀၀ ကနေ ၂:၃၀ အထိ အစပျိုးစကားပြောကြမှာမို့ နှင်းဝေ မလွတ်ပါဘူး။"
+    },
+    {
+      "id": "a2-u7-l4-s5",
+      "type": "fill_blank",
+      "titleEn": "Reading Check 3: Who Is Doing What?",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၃ — ဘယ်သူဘာလုပ်မလဲ",
+      "promptEn": "Complete the summary using details from the group chat.",
+      "promptMm": "Group chat ထဲက အချက်အလက်တွေနဲ့ အကျဉ်းချုပ်ကို ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "Kyaw Thu is going to bring a portable ",
+        ", and Su Wai will ",
+        " the quiet corner table."
+      ],
+      "correctAnswers": ["speaker", "reserve"],
+      "wordBank": ["speaker", "reminder", "reserve", "postpone"],
+      "hintMm": "စပီကာအသေး (speaker) + စားပွဲကြိုတင်ဘွတ်ကင်လုပ်မယ် (reserve)",
+      "feedbackEn": "Spot on! Kyaw Thu brings the portable speaker and roleplay cards, while Su Wai reserves the table.",
+      "feedbackMm": "အတိအကျမှန်ပါတယ်! ကျော်သူက စပီကာယူလာမယ်၊ စုဝေက စားပွဲဘွတ်ကင်လုပ်မယ်။"
+    },
+    {
+      "id": "a2-u7-l4-s6",
+      "type": "match_pairs",
+      "titleEn": "Reading Check 4: Glossary Match",
+      "titleMm": "ဖတ်ရှုမှု စစ်ဆေးချက် ၄ — ဝေါဟာရ တွဲပါ",
+      "promptEn": "Match each chat expression to its Myanmar meaning.",
+      "promptMm": "Chat ထဲက အသုံးအနှုန်းတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "g1", "leftText": "Count me in", "rightText": "ငါလည်းပါတယ်" },
+        { "id": "g2", "leftText": "reserve", "rightText": "ကြိုတင်ဘွတ်ကင်လုပ်သည်" },
+        { "id": "g3", "leftText": "instead", "rightText": "အဲဒီအစား" },
+        { "id": "g4", "leftText": "reminder", "rightText": "သတိပေးချက်" }
+      ],
+      "feedbackEn": "Awesome! 'Count me in!' is one of the friendliest ways to accept an invitation.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်! 'Count me in!' က ဖိတ်ခေါ်မှုကို ပျော်ပျော်ရွှင်ရွှင် လက်ခံတဲ့အသုံးအနှုန်းပါ။"
+    },
+    {
+      "id": "a2-u7-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အကျဉ်းချုပ်",
+      "cheatSheet": [
+        { "en": "Count me in!", "mm": "ငါလည်းပါတယ်!" },
+        { "en": "I'll be about 20 minutes late.", "mm": "မိနစ် ၂၀ လောက် နောက်ကျမယ်။" },
+        { "en": "Could we start at 2:30 instead?", "mm": "အဲဒီအစား ၂:၃၀ မှ စလို့ရမလား။" },
+        { "en": "I'll reserve the corner table right now.", "mm": "ထောင့်စားပွဲကို အခုချက်ချင်း ဘွတ်ကင်လုပ်လိုက်မယ်။" }
+      ],
+      "closingNoteEn": "Next in Lesson 5: Write your own meetup confirmation and quick offer message!",
+      "closingNoteMm": "သင်ခန်းစာ ၅ မှာ တွေ့ဆုံပွဲအတည်ပြုတဲ့ မက်ဆေ့ချ်တစ်စောင် ကိုယ်တိုင်ရေးကြည့်ကြမယ်!"
+    }
+  ]
+}

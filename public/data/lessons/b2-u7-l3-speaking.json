@@ -1,0 +1,210 @@
+{
+  "lessonId": "b2-u7-l3",
+  "unitId": "b2-u7",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Setting Healthy Workplace Boundaries",
+  "titleMm": "လုပ်ငန်းခွင်တွင် ကျန်းမာသော စည်းကမ်းဘောင်များ သတ်မှတ်ပြောဆိုခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u7-l4",
+  "slides": [
+    {
+      "id": "b2-u7-l3-s1",
+      "type": "intro",
+      "titleEn": "Protecting Energy Without Sounding Uncommitted",
+      "titleMm": "အလုပ်မကြိုးစားသလိုမဖြစ်ဘဲ မိမိစွမ်းအင်ကို ကာကွယ်ပြောဆိုခြင်း",
+      "scenarioEn": "Many professionals stay silent about burnout because they fear sounding lazy. At B2, you frame rest, delegation, and boundaries around long-term quality and team stamina.",
+      "scenarioMm": "ပညာရှင်အများစုဟာ အလုပ်မလုပ်ချင်သလိုထင်ခံရမှာစိုးလို့ ပင်ပန်းနွမ်းနယ်မှုအကြောင်း မပြောဘဲ နေတတ်ကြပါတယ်။ B2 အဆင့်မှာ အနားယူခြင်းနဲ့ တာဝန်ခွဲဝေခြင်းကို ရေရှည်အလုပ်အရည်အသွေးအတွက် ဘယ်လိုယဉ်ကျေးစွာ ပြောဆိုမလဲ လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Practice boundary-setting phrasing, 1.0x shadowing, and two realistic workplace well-being roleplays.",
+      "goalMm": "စည်းဘောင်သတ်မှတ်ပြောဆိုပုံ၊ 1.0x အသံတုလေ့ကျင့်ခန်းနှင့် လုပ်ငန်းခွင်ကျန်းမာရေး Roleplay (၂) ခုကို လေ့ကျင့်ရန်။"
+    },
+    {
+      "id": "b2-u7-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "The Team-First Boundary Model",
+      "titleMm": "အဖွဲ့အကျိုးရှေးရှုသော စည်းဘောင်သတ်မှတ်ပုံ စံပြဝါကျ",
+      "targetPhrase": "I'd rather we delegated routine updates than risk burning out the whole team.",
+      "syllables": [
+        "I'd RA-ther",
+        "we DEL-e-ga-ted",
+        "rou-TINE UP-dates",
+        "than RISK",
+        "BURN-ing out",
+        "the whole TEAM."
+      ],
+      "mmPhonetic": "အိုင်ဒ် ရာ-သာ ဝီ ဒဲလ်-လီ-ဂိတ်-တက်ဒ် ရူ-တင်းန် အပ်-ဒိတ်စ် ဒန် ရစ်စ်ခ် ဘန်း-နင်း အောက်တ် ဒီ ဟိုးလ် တီးမ်။",
+      "meaningMm": "တစ်ဖွဲ့လုံး ပင်ပန်းနွမ်းနယ်ကုန်မယ့်အန္တရာယ် ယူမယ့်အစား ပုံမှန်အစီရင်ခံချက်တွေကို တာဝန်ခွဲဝေအပ်နှံလိုက်တာကို ကျွန်တော်ပိုလိုလားပါတယ်။",
+      "usageTipMm": "'I'd rather we delegated…' ဟု 'we' ဖြင့် တွဲပြောခြင်းက တစ်ဦးတည်းညည်းတွားသလိုမဖြစ်ဘဲ အဖွဲ့လိုက်ရေရှည်အကျိုးကို ဦးတည်ကြောင်း ပြသပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Formal Subjunctive Recommendation",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — တရားဝင် Subjunctive အကြံပြုပြောဆိုခြင်း",
+      "promptEn": "Shadow at 1.0x speed, giving clear stress to 'essential' and 'boundaries'.",
+      "promptMm": "'essential' နှင့် 'boundaries' ကို ရှင်းလင်းစွာဖိထွက်ပြီး 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "It is essential that every manager respect evening boundaries so the team can return fresh in the morning.",
+      "mmPhonetic": "အစ် အစ်စ် အီ-ဆန်-ရှယ်လ် ဒက် အက်ဗ်-ရီ မန်-နေ-ဂျာ ရီ-စပက်ခ်တ် အိဗ်-နင်း ဘောင်းန်-ဒ-ရီးစ် ဆို ဒီ တီးမ် ခန် ရီ-တန်း ဖရက်ရှ် အင် ဒီ မော-နင်း။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u7-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Setting a Polite Personal Boundary",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — ကိုယ်ပိုင်အချိန်စည်းဘောင်ကို ယဉ်ကျေးစွာ ပြောဆိုခြင်း",
+      "promptEn": "Keep your tone warm, reliable, and non-defensive.",
+      "promptMm": "စိတ်ဆိုးသလိုမဖြစ်ဘဲ နွေးထွေးပြီး တာဝန်ယူမှုရှိသော လေသံဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "I mute work notifications after eight to decompress, so I'll make this my top priority at nine tomorrow.",
+      "mmPhonetic": "အိုင် မျူ့တ် ဝပ်ခ် နို-တီ-ဖီ-ကေး-ရှင်းစ် အာ့ဖ်-တာ အိတ်တ် တူ ဒီ-ခမ်-ပရက်စ်၊ ဆို အိုင်လ် မိတ်ခ် ဒစ်စ် မိုင် တော့ပ် ပရိုင်-အော-ရ-တီ အက်တ် နိုင်းန် တူ-မော-ရိုး။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u7-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Handling an 11 p.m. Non-Urgent Ping",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၁) — ည ၁၁ နာရီ အရေးမကြီးသော မက်ဆေ့ချ်ကို တုံ့ပြန်ခြင်း",
+      "partnerName": "Ko Lin",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Sorry to ping you at 11 p.m., could you tweak the slide colors tonight? The meeting isn't until Thursday, I just wanted to get it off my plate.",
+      "partnerLineMm": "ည ၁၁ နာရီကြီး မက်ဆေ့ချ်ပို့မိလို့ အားနာပါတယ်၊ ဒီည ဆလိုက်အရောင်လေးတွေ ပြင်ပေးလို့ရမလား။ အစည်းအဝေးက ကြာသပတေးနေ့မှဆိုပေမယ့် ကျွန်တော်လက်စသတ်ထားချင်လို့ပါ။",
+      "userPromptEn": "Set a polite boundary: explain you are offline to decompress, reassure him it will be done first thing tomorrow morning, and suggest scheduled send next time.",
+      "userPromptMm": "အနားယူနေချိန်ဖြစ်ကြောင်း ယဉ်ကျေးစွာပြောပြီး မနက်ဖြန်မနက်အစောဆုံး လုပ်ပေးမည်ဖြစ်ကြောင်းနှင့် နောက်တစ်ခါ scheduled send သုံးရန် ကိုလင်းကို အကြံပြုပါ။",
+      "expectedKeywords": [
+        "boundary",
+        "decompress",
+        "morning",
+        "priority"
+      ]
+    },
+    {
+      "id": "b2-u7-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Encouraging a Teammate to Delegate",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၂) — လုပ်ဖော်ကိုင်ဖက်ကို တာဝန်ခွဲဝေအပ်နှံရန် တိုက်တွန်းခြင်း",
+      "partnerName": "Ma Wai",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "I'm exhausted, but I can't take Friday off—nobody else knows how to format the weekly client spreadsheet.",
+      "partnerLineMm": "ကျွန်မ အရမ်းပင်ပန်းနေပြီ၊ ဒါပေမဲ့ သောကြာနေ့ ခွင့်မယူနိုင်ဘူး—အပတ်စဉ် ဖောက်သည်စာရင်းဇယားကို တခြားဘယ်သူမှ မလုပ်တတ်ကြဘူးလေ။",
+      "userPromptEn": "Offer to learn the spreadsheet today so she can delegate it, take Friday off, and protect her stamina from burnout.",
+      "userPromptMm": "ဒီနေ့ စာရင်းဇယားလုပ်ပုံကို ကိုယ်တိုင်သင်ယူပြီး တာဝန်ခွဲဝေယူပေးမည်ဖြစ်ရာ သောကြာနေ့အနားယူပြီး burnout မဖြစ်အောင် ကာကွယ်ရန် မဝေကို အားပေးပြောဆိုပါ။",
+      "expectedKeywords": [
+        "delegate",
+        "burnout",
+        "stamina",
+        "recover"
+      ]
+    },
+    {
+      "id": "b2-u7-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Most Constructive Boundary Reply",
+      "titleMm": "အပြုသဘောဆောင်ဆုံး စည်းဘောင်သတ်မှတ်တုံ့ပြန်မှုကို ရွေးပါ",
+      "promptEn": "Your manager emails a non-urgent request at 9:30 p.m. Which response sets a healthy boundary while staying reliable?",
+      "promptMm": "မန်နေဂျာက ည ၉:၃၀ တွင် အရေးမကြီးသော အလုပ်တစ်ခု အီးမေးလ်ပို့လာပါသည်။ တာဝန်ကျေပွန်မှုမပျက်ဘဲ ကျန်းမာသောစည်းဘောင်သတ်မှတ်ပေးသည့် အဖြေမှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Stop emailing me at night—my workday ended at five!",
+          "textMm": "ညဘက်အီးမေးလ်မပို့ပါနဲ့—ကျွန်တော့်အလုပ်ချိန် ၅ နာရီကတည်းက ပြီးပြီ!"
+        },
+        {
+          "id": "b",
+          "textEn": "Thanks for sending this over—I've logged off for the evening to recharge, and I'll have the draft on your desk by 10 a.m. tomorrow.",
+          "textMm": "ပို့ပေးတဲ့အတွက် ကျေးဇူးပါ—ညနေပိုင်းအနားယူဖို့ အလုပ်ပိတ်ထားပြီမို့ မနက်ဖြန်မနက် ၁၀ နာရီအမီ မူကြမ်းပို့ပေးပါမယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "I'll stay up until 2 a.m. to finish this right now.",
+          "textMm": "အခုချက်ချင်း မနက် ၂ နာရီအထိ မအိပ်ဘဲ အပြီးလုပ်ပေးပါမယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "I'm too tired to care about this project anymore.",
+          "textMm": "အရမ်းပင်ပန်းနေလို့ ဒီပရောဂျက်ကို စိတ်မဝင်စားတော့ဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Textbook professionalism! You protect your evening boundary and give a clear, dependable delivery time.",
+      "feedbackMm": "ပရော်ဖက်ရှင်နယ် အလွန်ကျပါတယ်။ ညနေပိုင်းအနားယူချိန်ကို ကာကွယ်ရင်း စိတ်ချရတဲ့ ပေးပို့မယ့်အချိန်ကိုပါ တိကျစွာပြောပေးလိုက်တာပါ။"
+    },
+    {
+      "id": "b2-u7-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Boundary Moves to Spoken Phrases",
+      "titleMm": "စည်းဘောင်သတ်မှတ်နည်းဗျူဟာများနှင့် စကားစုများကို တွဲပါ",
+      "promptEn": "Pair each healthy workplace habit with the phrase that expresses it best.",
+      "promptMm": "ကျန်းမာသော လုပ်ငန်းခွင်အလေ့အကျင့်တစ်ခုစီကို အသင့်တော်ဆုံးစကားစုနှင့် တွဲပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "Recommend a team policy formally",
+          "right": "HR recommends that every lead take a recovery day."
+        },
+        {
+          "id": "p2",
+          "left": "Express a polite preference",
+          "right": "I'd rather we paused non-urgent pings after 8 p.m."
+        },
+        {
+          "id": "p3",
+          "left": "Protect evening mental rest",
+          "right": "I mute notifications after eight to decompress."
+        },
+        {
+          "id": "p4",
+          "left": "Share workload constructively",
+          "right": "Let's delegate routine QA checks across the team."
+        }
+      ],
+      "feedbackEn": "All four paired cleanly! These phrases make boundary conversations calm and effective.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ ဒီစကားစုတွေက လုပ်ငန်းခွင်စည်းဘောင်ဆွေးနွေးမှုတွေကို တည်ငြိမ်ထိရောက်စေပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a Polite Workload Preference",
+      "titleMm": "ယဉ်ကျေးသော အလုပ်ဝန်ဆန္ဒပြုဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the chunks using 'I'd rather + subject + Past Simple'.",
+      "promptMm": "'I'd rather + subject + Past Simple' ပုံစံဖြင့် ဝါကျတည်ဆောက်ပါ။",
+      "meaningMm": "တစ်ဖွဲ့လုံး ပင်ပန်းနွမ်းနယ်ကုန်မယ့်အစား ပုံမှန်အလုပ်တွေကို တာဝန်ခွဲဝေအပ်နှံလိုက်တာကို ကျွန်တော်ပိုလိုလားပါတယ်။",
+      "scrambledWords": [
+        "than risk burnout.",
+        "we delegated",
+        "routine tasks",
+        "I'd rather"
+      ],
+      "correctOrder": [
+        "I'd rather",
+        "we delegated",
+        "routine tasks",
+        "than risk burnout."
+      ],
+      "feedbackEn": "Smooth and persuasive! That structure works naturally in both meetings and one-on-ones.",
+      "feedbackMm": "ချောမွေ့ပြီး ဆွဲဆောင်မှုရှိပါတယ်။ အစည်းအဝေးရော တစ်ဦးချင်းဆွေးနွေးမှုမှာပါ သဘာဝကျကျ သုံးနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u7-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "I'd rather we delegated… than risk burnout.",
+          "mm": "ပင်ပန်းနွမ်းနယ်မယ့်အစား တာဝန်ခွဲဝေအပ်နှံတာကို ပိုလိုလားပါတယ်"
+        },
+        {
+          "en": "It is essential that every manager respect…",
+          "mm": "မန်နေဂျာတိုင်း …ကို လေးစားလိုက်နာရန် မဖြစ်မနေလိုအပ်ပါတယ်"
+        },
+        {
+          "en": "logged off to recharge / top priority at 9 a.m.",
+          "mm": "အားပြန်ဖြည့်ရန် အလုပ်ပိတ်ထားသည် / မနက် ၉ နာရီတွင် ဦးစားပေးလုပ်ဆောင်မည်"
+        }
+      ],
+      "closingNoteEn": "Next, read a workplace-health article explaining why constant availability lowers cognitive output.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ အချိန်ပြည့်အသင့်ရှိနေခြင်းက ဦးနှောက်စွမ်းဆောင်ရည်ကို ဘာကြောင့် ကျဆင်းစေလဲဆိုတဲ့ ဆောင်းပါးကို ဖတ်ရှုကြပါမယ်။"
+    }
+  ]
+}

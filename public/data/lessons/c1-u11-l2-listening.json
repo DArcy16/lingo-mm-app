@@ -1,0 +1,240 @@
+{
+  "lessonId": "c1-u11-l2",
+  "unitId": "c1-u11",
+  "level": "C1",
+  "skill": "listening",
+  "titleEn": "Newsroom Digital Verification Desk",
+  "titleMm": "သတင်းခန်း ဒစ်ဂျစ်တယ်သတင်းစိစစ်ရေး စားပွဲဝိုင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u11-l3",
+  "slides": [
+    {
+      "id": "c1-u11-l2-s1",
+      "type": "intro",
+      "titleEn": "Listening to Fast-Paced Editorial Verification",
+      "titleMm": "လျင်မြန်သော သတင်းစိစစ်ရေးဆွေးနွေးမှုကို နားထောင်လေ့လာခြင်း",
+      "scenarioEn": "Daw Thinzar (Managing Editor), Ko Aung Myo (Verification Lead), and Ma Phyu Sin (Platform Researcher) dissect a viral deepfake health clip.",
+      "scenarioMm": "ဒေါ်သင်ဇာ (အယ်ဒီတာချုပ်)၊ ကိုအောင်မျိုး (သတင်းစိစစ်ရေးဦးဆောင်သူ) နှင့် မဖြူစင် (ပလက်ဖောင်းမူဝါဒသုတေသီ) တို့က ပျံ့နှံ့နေသော အသံတုကျန်းမာရေးဖိုင်တစ်ခုကို စိစစ်နေကြသည်။",
+      "goalEn": "Catch forensic evidence, coordinated amplification numbers, and effective debunking strategy at 1.05x speed.",
+      "goalMm": "1.05x အမြန်နှုန်းဖြင့် ပြောဆိုသော နည်းပညာသက်သေများ၊ စုပေါင်းဖြန့်ဝေမှုကိန်းဂဏန်းများနှင့် ထိရောက်သော သတင်းမှားချေပနည်းဗျူဟာကို ဖမ်းယူနားလည်နိုင်ရန်။"
+    },
+    {
+      "id": "c1-u11-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Catch the Forensic Clue",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း - နည်းပညာသက်သေအချက်ကို ဖမ်းယူပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Listen without reading first. What flaw did Ko Aung Myo's spectral audio check uncover?",
+      "contextHintMm": "စာသားမကြည့်ဘဲ အရင်နားထောင်ပါ။ ကိုအောင်မျိုး၏ အသံလှိုင်းစစ်ဆေးမှုတွင် မည်သည့်အားနည်းချက်ကို တွေ့ရှိခဲ့သနည်း။",
+      "transcript": [
+        {
+          "speaker": "Daw Thinzar",
+          "gender": "female",
+          "en": "Let's pause before touching the publish button. That viral voice clip is purported to have been recorded during a ministry health briefing, yet no wire service has corroborated it.",
+          "mm": "ထုတ်ဝေတဲ့ခလုတ်ကို မနှိပ်ခင် ခဏရပ်ကြရအောင်။ အွန်လိုင်းမှာပျံ့နေတဲ့ အဲဒီအသံဖိုင်က ကျန်းမာရေးဝန်ကြီးဌာန ရှင်းလင်းပွဲမှာ အသံသွင်းထားတယ်လို့ ဆိုနေကြပေမဲ့ ဘယ်သတင်းဌာနကမှ ထပ်မံအတည်ပြုနိုင်တာ မရှိသေးပါဘူး။"
+        },
+        {
+          "speaker": "Ko Aung Myo",
+          "gender": "male",
+          "en": "Good call, Editor. No sooner had our verification desk run a spectral audio check than we spotted unnatural breathing gaps typical of synthetic voice cloning.",
+          "mm": "ဆုံးဖြတ်ချက် မှန်ပါတယ် အယ်ဒီတာ။ ကျွန်တော်တို့ သတင်းစိစစ်ရေးအဖွဲ့က အသံလှိုင်းစစ်ဆေးမှုလုပ်ပြီးလျှင်ပြီးချင်း AI အသံတုပဖန်တီးမှုတွေမှာ တွေ့ရတတ်တဲ့ သဘာဝမကျတဲ့ အသက်ရှူကွာဟချက်တွေကို တွေ့လိုက်ရပါတယ်။"
+        },
+        {
+          "speaker": "Ma Phyu Sin",
+          "gender": "female",
+          "en": "Even worse, the disinformation campaign didn't spread organically. Over two hundred coordinated accounts amplified the fabricated clip across messaging groups within fifteen minutes.",
+          "mm": "ပိုဆိုးတာက ဒီသတင်းမှားဖြန့်ဝေမှုက သဘာဝအတိုင်း ပျံ့သွားတာမဟုတ်ပါဘူး။ စုပေါင်းထိန်းချုပ်ထားတဲ့ အကောင့် ၂၀၀ ကျော်က ၁၅ မိနစ်အတွင်း စာတိုပို့အဖွဲ့တွေထဲ လုပ်ကြံဖန်တီးထားတဲ့ အသံဖိုင်ကို ချဲ့ထွင်ဖြန့်ဝေခဲ့ကြတာပါ။"
+        },
+        {
+          "speaker": "Daw Thinzar",
+          "gender": "female",
+          "en": "If we had rushed to repeat it, we would have traded our newsroom's credibility for ten minutes of clicks. So how should we publish the correction?",
+          "mm": "ကျွန်မတို့သာ အလျင်စလို ပြန်တင်လိုက်မိရင် ၁၀ မိနစ်စာ ကြည့်ရှုသူအရေအတွက်အတွက် သတင်းခန်းရဲ့ ယုံကြည်စိတ်ချရမှုကို လဲလိုက်သလို ဖြစ်သွားမှာ။ ဒါဆို အမှန်ပြင်ဆင်ချက်ကို ဘယ်လိုထုတ်ပြန်သင့်သလဲ။"
+        },
+        {
+          "speaker": "Ma Phyu Sin",
+          "gender": "female",
+          "en": "Contrary to common newsroom habits, slapping a blunt 'Fake' label on the rumor rarely works inside echo chambers. We should explain the exact manipulation tactic so readers recognize it next time.",
+          "mm": "သတင်းခန်းတွေရဲ့ ပုံမှန်အလေ့အထနဲ့ ဆန့်ကျင်ဘက်အားဖြင့် ကောလာဟလပေါ်မှာ 'သတင်းမှား' လို့ တံဆိပ်ကပ်ရုံနဲ့ echo chamber တွေထဲမှာ ထိရောက်လေ့မရှိပါဘူး။ နောက်တစ်ခါကြုံရင် စာဖတ်သူတွေကိုယ်တိုင် ခွဲခြားသိမြင်နိုင်အောင် လှည့်ဖြားတဲ့နည်းဗျူဟာကို အတိအကျရှင်းပြပေးသင့်ပါတယ်။"
+        },
+        {
+          "speaker": "Ko Aung Myo",
+          "gender": "male",
+          "en": "Agreed. I will attach a short visual breakdown of the audio provenance and link the official clinic schedule so families can verify the facts themselves.",
+          "mm": "သဘောတူပါတယ်။ မိသားစုတွေကိုယ်တိုင် အချက်အလက်တွေကို စစ်ဆေးအတည်ပြုနိုင်အောင် အသံဖိုင်ရင်းမြစ် ရှင်းလင်းချက်ပုံလေးနဲ့ တရားဝင်ဆေးခန်းအချိန်ဇယားလင့်ခ်ကိုပါ ပူးတွဲထည့်ပေးလိုက်ပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u11-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Spot Evidential & Inverted Structures",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း - သက်သေအခြေခံနှင့် ပြောင်းပြန်ဝါကျများကို လေ့လာပါ",
+      "speechRate": 1.05,
+      "contextHintEn": "Follow the transcript and notice 'purported to have been recorded', 'No sooner had… than…', and 'Contrary to…'.",
+      "contextHintMm": "စာသားကို လိုက်ကြည့်ရင်း 'purported to have been recorded'၊ 'No sooner had… than…' နှင့် 'Contrary to…' တို့ကို သတိပြုပါ။",
+      "transcript": [
+        {
+          "speaker": "Daw Thinzar",
+          "gender": "female",
+          "en": "Let's pause before touching the publish button. That viral voice clip is purported to have been recorded during a ministry health briefing, yet no wire service has corroborated it.",
+          "mm": "ထုတ်ဝေတဲ့ခလုတ်ကို မနှိပ်ခင် ခဏရပ်ကြရအောင်။ အွန်လိုင်းမှာပျံ့နေတဲ့ အဲဒီအသံဖိုင်က ကျန်းမာရေးဝန်ကြီးဌာန ရှင်းလင်းပွဲမှာ အသံသွင်းထားတယ်လို့ ဆိုနေကြပေမဲ့ ဘယ်သတင်းဌာနကမှ ထပ်မံအတည်ပြုနိုင်တာ မရှိသေးပါဘူး။"
+        },
+        {
+          "speaker": "Ko Aung Myo",
+          "gender": "male",
+          "en": "Good call, Editor. No sooner had our verification desk run a spectral audio check than we spotted unnatural breathing gaps typical of synthetic voice cloning.",
+          "mm": "ဆုံးဖြတ်ချက် မှန်ပါတယ် အယ်ဒီတာ။ ကျွန်တော်တို့ သတင်းစိစစ်ရေးအဖွဲ့က အသံလှိုင်းစစ်ဆေးမှုလုပ်ပြီးလျှင်ပြီးချင်း AI အသံတုပဖန်တီးမှုတွေမှာ တွေ့ရတတ်တဲ့ သဘာဝမကျတဲ့ အသက်ရှူကွာဟချက်တွေကို တွေ့လိုက်ရပါတယ်။"
+        },
+        {
+          "speaker": "Ma Phyu Sin",
+          "gender": "female",
+          "en": "Even worse, the disinformation campaign didn't spread organically. Over two hundred coordinated accounts amplified the fabricated clip across messaging groups within fifteen minutes.",
+          "mm": "ပိုဆိုးတာက ဒီသတင်းမှားဖြန့်ဝေမှုက သဘာဝအတိုင်း ပျံ့သွားတာမဟုတ်ပါဘူး။ စုပေါင်းထိန်းချုပ်ထားတဲ့ အကောင့် ၂၀၀ ကျော်က ၁၅ မိနစ်အတွင်း စာတိုပို့အဖွဲ့တွေထဲ လုပ်ကြံဖန်တီးထားတဲ့ အသံဖိုင်ကို ချဲ့ထွင်ဖြန့်ဝေခဲ့ကြတာပါ။"
+        },
+        {
+          "speaker": "Daw Thinzar",
+          "gender": "female",
+          "en": "If we had rushed to repeat it, we would have traded our newsroom's credibility for ten minutes of clicks. So how should we publish the correction?",
+          "mm": "ကျွန်မတို့သာ အလျင်စလို ပြန်တင်လိုက်မိရင် ၁၀ မိနစ်စာ ကြည့်ရှုသူအရေအတွက်အတွက် သတင်းခန်းရဲ့ ယုံကြည်စိတ်ချရမှုကို လဲလိုက်သလို ဖြစ်သွားမှာ။ ဒါဆို အမှန်ပြင်ဆင်ချက်ကို ဘယ်လိုထုတ်ပြန်သင့်သလဲ။"
+        },
+        {
+          "speaker": "Ma Phyu Sin",
+          "gender": "female",
+          "en": "Contrary to common newsroom habits, slapping a blunt 'Fake' label on the rumor rarely works inside echo chambers. We should explain the exact manipulation tactic so readers recognize it next time.",
+          "mm": "သတင်းခန်းတွေရဲ့ ပုံမှန်အလေ့အထနဲ့ ဆန့်ကျင်ဘက်အားဖြင့် ကောလာဟလပေါ်မှာ 'သတင်းမှား' လို့ တံဆိပ်ကပ်ရုံနဲ့ echo chamber တွေထဲမှာ ထိရောက်လေ့မရှိပါဘူး။ နောက်တစ်ခါကြုံရင် စာဖတ်သူတွေကိုယ်တိုင် ခွဲခြားသိမြင်နိုင်အောင် လှည့်ဖြားတဲ့နည်းဗျူဟာကို အတိအကျရှင်းပြပေးသင့်ပါတယ်။"
+        },
+        {
+          "speaker": "Ko Aung Myo",
+          "gender": "male",
+          "en": "Agreed. I will attach a short visual breakdown of the audio provenance and link the official clinic schedule so families can verify the facts themselves.",
+          "mm": "သဘောတူပါတယ်။ မိသားစုတွေကိုယ်တိုင် အချက်အလက်တွေကို စစ်ဆေးအတည်ပြုနိုင်အောင် အသံဖိုင်ရင်းမြစ် ရှင်းလင်းချက်ပုံလေးနဲ့ တရားဝင်ဆေးခန်းအချိန်ဇယားလင့်ခ်ကိုပါ ပူးတွဲထည့်ပေးလိုက်ပါမယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c1-u11-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Journalism Stress Patterns for Myanmar Speakers",
+      "titleMm": "မြန်မာစကားပြောသူများအတွက် သတင်းစာပညာ ဝေါဟာရ အသံဖိအားပုံစံများ",
+      "focusSound": "Stress in cor-ROB-o-rate (2nd), cre-di-BIL-i-ty (3rd) & FAB-ri-cate (1st)",
+      "tipEn": "Keep syllable stress crisp in editorial discussions: 'cor-ROB-o-rate' stresses the SECOND syllable (/kəˈrɒb.ə.reɪt/), 'cre-di-BIL-i-ty' stresses the THIRD syllable (/ˌkred.əˈbɪl.ə.ti/), and 'FAB-ri-cate' stresses the FIRST syllable (/ˈfæb.rɪ.keɪt/).",
+      "tipMm": "သတင်းခန်းဆွေးနွေးမှုများတွင် အသံဖိအားကို တိကျစွာထွက်ပါ - 'corroborate' (က-ရော့ဘ်-ဘ-ရိတ်) တွင် ဒုတိယအသံ၊ 'credibility' (ခရက်-ဒီ-ဘီလ်-လီ-တီ) တွင် တတိယအသံနှင့် 'fabricate' (ဖက်ဘ်-ရီ-ကိတ်) တွင် ပထမအသံကို ဖိပြောပါ။",
+      "examples": [
+        {
+          "word": "corroborate",
+          "ipa": "/kəˈrɒb.ə.reɪt/",
+          "mmGuide": "က-ရော့ဘ်-ဘ-ရိတ် (ဒုတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "credibility",
+          "ipa": "/ˌkred.əˈbɪl.ə.ti/",
+          "mmGuide": "ခရက်-ဒီ-ဘီလ်-လီ-တီ (တတိယအသံ ဖိပါ)"
+        },
+        {
+          "word": "fabricate",
+          "ipa": "/ˈfæb.rɪ.keɪt/",
+          "mmGuide": "ဖက်ဘ်-ရီ-ကိတ် (ပထမအသံ ဖိပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c1-u11-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Coordinated Amplification",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၁ - စုပေါင်းချဲ့ထွင်ဖြန့်ဝေမှု",
+      "promptEn": "What evidence shows the disinformation clip did NOT spread organically?",
+      "promptMm": "သတင်းမှားအသံဖိုင်သည် သဘာဝအတိုင်း ပျံ့နှံ့သွားခြင်းမဟုတ်ကြောင်း မည်သည့်အထောက်အထားက ပြသနေသနည်း။",
+      "audioText": "Even worse, the disinformation campaign didn't spread organically. Over two hundred coordinated accounts amplified the fabricated clip across messaging groups within fifteen minutes.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Two major newspapers printed it on their front pages.",
+          "textMm": "သတင်းစာကြီးနှစ်စောင်က မျက်နှာဖုံးတွင် ဖော်ပြခဲ့သောကြောင့်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Over 200 coordinated accounts amplified it across messaging groups within 15 minutes.",
+          "textMm": "စုပေါင်းထိန်းချုပ်ထားသော အကောင့် ၂၀၀ ကျော်က ၁၅ မိနစ်အတွင်း စာတိုပို့အဖွဲ့များထဲ ချဲ့ထွင်ဖြန့်ဝေခဲ့သောကြောင့်။"
+        },
+        {
+          "id": "c",
+          "textEn": "A health official confirmed the recording on live television.",
+          "textMm": "ကျန်းမာရေးအရာရှိတစ်ဦးက တိုက်ရိုက်ရုပ်သံတွင် အတည်ပြုခဲ့သောကြောင့်။"
+        },
+        {
+          "id": "d",
+          "textEn": "It took three weeks to reach twenty viewers.",
+          "textMm": "ကြည့်ရှုသူ ၂၀ ထံရောက်ရန် သုံးပတ်ကြာမြင့်ခဲ့သောကြောင့်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Exact! Over 200 coordinated accounts amplified the clip within just 15 minutes.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည်။ အကောင့် ၂၀၀ ကျော်က ၁၅ မိနစ်အတွင်း စုပေါင်းချဲ့ထွင်ဖြန့်ဝေခဲ့ခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u11-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Effective Debunking Strategy",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၂ - ထိရောက်သော သတင်းမှားချေပနည်းဗျူဟာ",
+      "promptEn": "Listen to Ma Phyu Sin's recommendation and decide whether the statement is True or False.",
+      "promptMm": "မဖြူစင်၏ အကြံပြုချက်ကို နားထောင်ပြီး အောက်ပါဖော်ပြချက် မှန် သို့မဟုတ် မှား ရွေးပါ။",
+      "audioText": "Contrary to common newsroom habits, slapping a blunt 'Fake' label on the rumor rarely works inside echo chambers. We should explain the exact manipulation tactic so readers recognize it next time.",
+      "statementEn": "Ma Phyu Sin advises simply stamping a blunt 'Fake' label on the rumor rather than explaining how it was manipulated.",
+      "statementMm": "မည်သို့လှည့်ဖြားထားကြောင်း ရှင်းပြမည့်အစား ကောလာဟလပေါ်တွင် 'သတင်းမှား' ဟု တံဆိပ်ကပ်လိုက်ရုံသာ လုပ်ဆောင်ရန် မဖြူစင်က အကြံပြုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! She says blunt 'Fake' labels rarely work inside echo chambers and recommends explaining the exact manipulation tactic.",
+      "feedbackMm": "မှားပါသည်။ ရိုးရှင်းသော 'သတင်းမှား' တံဆိပ်ကပ်ရုံဖြင့် ထိရောက်လေ့မရှိသဖြင့် လှည့်ဖြားသည့်နည်းဗျူဟာကို အတိအကျရှင်းပြရန် သူမက အကြံပြုခဲ့သည်။"
+    },
+    {
+      "id": "c1-u11-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capture the Evidential Structure",
+      "titleMm": "နားထောင်မှု စစ်ဆေးချက် ၃ - သက်သေအခြေခံ စကားလုံးများ ဖြည့်ပါ",
+      "promptEn": "Listen carefully and type the two exact words Daw Thinzar uses.",
+      "promptMm": "သေချာနားထောင်ပြီး ဒေါ်သင်ဇာ အသုံးပြုသွားသော စကားလုံး ၂ လုံးကို တိကျစွာ ရိုက်ထည့်ပါ။",
+      "audioText": "That viral voice clip is purported to have been recorded during a ministry health briefing, yet no wire service has corroborated it.",
+      "mode": "type",
+      "sentenceParts": [
+        "That viral voice clip is ",
+        " to have been recorded during a briefing, yet no wire service has ",
+        " it."
+      ],
+      "correctAnswers": [
+        "purported",
+        "corroborated"
+      ],
+      "hintMm": "ပထမကွက်လပ် '...ဟု ဆိုထားသော' (p...) နှင့် ဒုတိယကွက်လပ် 'ထပ်မံအတည်ပြုခဲ့သည်' (c... past participle) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Sharp listening! 'Is purported to have been recorded' + 'has corroborated' is textbook C1 journalistic English.",
+      "feedbackMm": "နားထောင်စွမ်းရည် အလွန်ကောင်းပါသည်။ 'is purported to have been recorded' နှင့် 'has corroborated' သည် စံပြ C1 သတင်းစာပညာ အင်္ဂလိပ်စာဖြစ်သည်။"
+    },
+    {
+      "id": "c1-u11-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Complete",
+      "titleMm": "နားထောင်မှု သင်ခန်းစာ ပြီးဆုံးပါပြီ",
+      "cheatSheet": [
+        {
+          "en": "purported to have been recorded…",
+          "mm": "...တွင် အသံသွင်းထားသည်ဟု ဆိုထားသော်လည်း..."
+        },
+        {
+          "en": "No sooner had our desk run a check than…",
+          "mm": "ကျွန်ုပ်တို့အဖွဲ့ စစ်ဆေးမှုလုပ်ပြီးလျှင်ပြီးချင်း..."
+        },
+        {
+          "en": "coordinated accounts amplified the fabricated clip",
+          "mm": "စုပေါင်းထိန်းချုပ်အကောင့်များက လုပ်ကြံဖန်တီးဖိုင်ကို ချဲ့ထွင်ဖြန့်ဝေခဲ့သည်"
+        },
+        {
+          "en": "Contrary to common newsroom habits…",
+          "mm": "သတင်းခန်းများ၏ ပုံမှန်အလေ့အထနှင့် ဆန့်ကျင်ဘက်အားဖြင့်..."
+        }
+      ],
+      "closingNoteEn": "Next, practice pushing back against rushed publishing and explaining media resilience in Speaking roleplays.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် အလျင်စလိုသတင်းတင်မှုကို ငြင်းဆိုခြင်းနှင့် မီဒီယာသတိရှိမှု ရှင်းပြခြင်းတို့ကို စကားပြောသရုပ်ဆောင် လေ့ကျင့်ကြပါမည်။"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "lessonId": "c2-u7-l3",
+  "unitId": "c2-u7",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "Scientific Synthesis, Peer Review & Frontier Research: Speaking & Shadowing",
+  "titleMm": "သိပ္ပံနည်းကျ ပေါင်းစပ်သုံးသပ်မှု၊ သုတေသနစိစစ်ချက်နှင့် ရှေ့ပြေးသုတေသန — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u7-l4",
+  "slides": [
+    {
+      "id": "c2-u7-l3-s1",
+      "type": "intro",
+      "titleEn": "Delivering Authoritative Scientific Briefings",
+      "titleMm": "ဩဇာရှိသော သိပ္ပံရှင်းလင်းချက်များကို ပြောဆိုတင်ပြခြင်း",
+      "scenarioEn": "Whether defending a thesis or briefing a health ministry, C2 scientists express confidence and uncertainty simultaneously without hedging vaguely.",
+      "scenarioMm": "စာတမ်းကာကွယ်ပြောဆိုရာတွင်ဖြစ်စေ၊ ကျန်းမာရေးဝန်ကြီးဌာနသို့ တင်ပြရာတွင်ဖြစ်စေ C2 သုတေသီများသည် ယုံကြည်မှုနှင့် မသေချာမှုကို ဝေဝါးခြင်းမရှိဘဲ တစ်ပြိုင်နက် တိကျစွာ ဖော်ပြနိုင်ကြသည်။",
+      "goalEn": "Deliver 'Consistent with', 'Notwithstanding', and 'It remains to be seen whether' at 1.1x native pace.",
+      "goalMm": "1.1x မြန်နှုန်းဖြင့် 'Consistent with'၊ 'Notwithstanding' နှင့် 'It remains to be seen whether' တို့ကို သဘာဝကျစွာ ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "c2-u7-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C2 Research Synthesis Model",
+      "titleMm": "C2 သုတေသနပေါင်းစပ်မှု စံပြဝါကျ",
+      "targetPhrase": "Consistent with prior meta-analyses, the twelve-year cohort offers granular evidence, notwithstanding several confounding factors.",
+      "syllables": "Con-SIS-tent with PRI-or met-a-a-NAL-y-ses, | the twelve-year CO-hort | OF-fers GRAN-u-lar EV-i-dence, | not-with-STAN-ding SEV-er-al con-FOUND-ing FAC-tors.",
+      "mmPhonetic": "ကွန်-ဆစ်စ်-တန့် ဝစ်သ် ပရိုင်း-ယား မက်-တာ-အ-နယ်လ်-လ-ဆစ်စ် | သ ထွဲလ်-ဗ်-ယီးယား ကို-ဟော့တ် | အော့-ဖာစ် ဂရန်-ညူ-လာ အက်ဗ်-ဗီ-ဒန့် | နော့တ်-ဝစ်သ်-စတန်း-ဒင်း ဆက်ဗ်-ဘ-ရယ်လ် ကွန်-ဖောင်း-ဒင်း ဖက်ခ်-တာစ်",
+      "meaningMm": "ယခင် စုစည်းခွဲခြမ်းစိတ်ဖြာမှုများနှင့်အညီ ၁၂ နှစ်ကြာ လေ့လာခံအုပ်စုသည် ရောထွေးအချက်အချို့ရှိသည့်တိုင် အသေးစိတ်အထောက်အထားများ ပေးစွမ်းနိုင်သည်။",
+      "usageTipMm": "'meta-analyses' အပြီးတွင် ခဏရပ်ပြီး 'GRAN-u-lar' နှင့် 'not-with-STAN-ding' တို့ကို ပြတ်သားစွာ ဖိထွက်ပါ။"
+    },
+    {
+      "id": "c2-u7-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 1: Conceding Study Limits",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — ကန့်သတ်ချက်လက်ခံ၍ အားသာချက်တင်ပြခြင်း",
+      "promptEn": "Hit '-BIL-' clearly in 'reproducibility' and pause before 'open scripts'.",
+      "promptMm": "'reproducibility' တွင် '-BIL-' ကို ကြည်လင်စွာဖိထွက်ပြီး 'open scripts' မပြောမီ ခဏရပ်လိုက်ဆိုပါ။",
+      "targetText": "Notwithstanding the limitations of uneven field stations, sharing open scripts decisively advances reproducibility.",
+      "mmPhonetic": "နော့တ်-ဝစ်သ်-စတန်း-ဒင်း သ လီ-မီ-တေး-ရှင်းစ် အော့ဖ် အန်-အီး-ဗန် ဖီးလ်ဒ် စတေး-ရှင်းစ် | ရှဲ-ရင်း အိုး-ပန် စခရစ်ပ်စ် ဒီ-ဆိုင်း-ဆစ်ဗ်-လီ အက်ဒ်-ဗန်း-ဆက်စ် ရီ-ပရို-ဂျူ-ဆ-ဘီး-လ-တီ",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u7-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 2: Open Research Question",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — ဖွင့်ထားသော သုတေသနမေးခွန်း",
+      "promptEn": "Deliver 'a-NOM-a-ly' crisply and maintain a composed, neutral close.",
+      "promptMm": "'anomaly' ('အ-နော့-မ-လီ') ကို ကြည်လင်စွာထွက်ပြီး တည်ငြိမ်စွာ ပိတ်သိမ်းလိုက်ဆိုပါ။",
+      "targetText": "It remains to be seen whether the coastal anomaly survives once irrigation controls are fully integrated.",
+      "mmPhonetic": "အစ် ရီ-မိန်းစ် တူ ဘီ ဆင်း ဝှဲ-သာ သ ကို့စ်-တယ်လ် အ-နော့-မ-လီ ဆာ-ဗိုက်စ် | ဝမ့်စ် အီ-ရီ-ဂေး-ရှင်း ကွန်-ထရိုးလ်စ် အာ ဖူး-လီ အင်-တီ-ဂရိတ်-တက်ဒ်",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u7-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Briefing a Ministry Panel",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ — ဝန်ကြီးဌာနအဖွဲ့သို့ ရှင်းလင်းတင်ပြခြင်း",
+      "partnerName": "U Tint Lwin",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Our early press brief called the heat-shift pilot an unqualified triumph. Should we keep that wording before the meta-analysis clears peer review?",
+      "partnerLineMm": "ကျွန်တော်တို့ ကနဦးသတင်းစာရှင်းလင်းပွဲမှာ ဒီအပူချိန်ပြောင်းအလုပ်ချိန် စမ်းသပ်မှုကို လုံးဝအောင်မြင်တယ်လို့ ကြေညာထားတယ်။ meta-analysis စိစစ်မှုမပြီးခင် အဲဒီအတိုင်း ဆက်ထားသင့်သလား။",
+      "userPromptEn": "Use 'Consistent with...' and 'It remains to be seen whether...' to advise measured, accurate wording.",
+      "userPromptMm": "'Consistent with...' နှင့် 'It remains to be seen whether...' တို့ကိုသုံး၍ ချိန်ညှိထားသော တိကျသည့်အသုံးအနှုန်းကို အကြံပြုပါ။",
+      "expectedKeywords": [
+        "consistent with",
+        "it remains to be seen",
+        "granular",
+        "confounding"
+      ]
+    },
+    {
+      "id": "c2-u7-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Defending Revision Over Rejection",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ — ပယ်ချမည့်အစား ပြင်ဆင်ချက်တောင်းခံရန် အဆိုပြုခြင်း",
+      "partnerName": "Dr. Phyo",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Reviewer One wants to reject this paper outright because two deltas lacked balanced weather sensors. Do you agree?",
+      "partnerLineMm": "သုံးသပ်သူအမှတ် ၁ က မြစ်ဝကျွန်းပေါ်နှစ်ခုမှာ မိုးလေဝသအာရုံခံကိရိယာ မညီမျှလို့ စာတမ်းကို လုံးဝပယ်ချချင်နေတယ်။ ခင်ဗျားသဘောတူလား။",
+      "userPromptEn": "Use 'Notwithstanding the limitations of...' to argue for 'major revision' because the team provided open code for reproducibility.",
+      "userPromptMm": "'Notwithstanding the limitations of...' ကိုသုံး၍ ပြန်လည်စမ်းသပ်နိုင်မှုအတွက် ကုဒ်မျှဝေပေးထားသဖြင့် 'major revision' ပေးသင့်ကြောင်း တင်ပြပါ။",
+      "expectedKeywords": [
+        "notwithstanding",
+        "reproducibility",
+        "cohort",
+        "anomaly"
+      ]
+    },
+    {
+      "id": "c2-u7-l3-s7",
+      "type": "mcq",
+      "titleEn": "Scholarly Tone Check",
+      "titleMm": "သုတေသနလေသံ စစ်ဆေးခြင်း",
+      "promptEn": "Which spoken summary best synthesizes promising yet provisional research?",
+      "promptMm": "အလားအလာကောင်းသော်လည်း အတည်မပြုရသေးသော သုတေသနကို အကောင်းဆုံးပေါင်းစပ်တင်ပြသည့် စကားရပ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Consistent with earlier work, the cohort shows real promise; still, it remains to be seen whether the anomaly persists under granular controls.",
+          "textMm": "ယခင်လေ့လာမှုများနှင့်အညီ လေ့လာခံအုပ်စုတွင် အလားအလာကောင်းများတွေ့ရသော်လည်း အသေးစိတ်ထိန်းချုပ်မှုအောက်တွင် ထူးခြားချက်ဆက်ရှိမရှိ စောင့်ကြည့်ရဦးမည်။"
+        },
+        {
+          "id": "b",
+          "textEn": "The study is completely proven and anyone asking for extra data is wasting time.",
+          "textMm": "လေ့လာမှုက လုံးဝသက်သေပြပြီးပြီမို့ အချက်အလက်ထပ်တောင်းသူတိုင်း အချိန်ဖြုန်းနေတာပါ။"
+        },
+        {
+          "id": "c",
+          "textEn": "Everything in the paper is garbage because it has one confounding variable.",
+          "textMm": "ရောထွေးအချက်တစ်ခုပါနေလို့ စာတမ်းထဲကအရာအားလုံး အမှိုက်တွေပါပဲ။"
+        },
+        {
+          "id": "d",
+          "textEn": "Let's guess the answer without reading any code or raw scripts.",
+          "textMm": "ကုဒ်တွေမဖတ်ဘဲ အဖြေကို ခန့်မှန်းလိုက်ကြရအောင်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Measured, fair, and scientifically exact.",
+      "feedbackMm": "တည်ငြိမ်မျှတပြီး သိပ္ပံနည်းကျ တိကျသော သုံးသပ်ချက်ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Scientific Terms to Meaning",
+      "titleMm": "သိပ္ပံဝေါဟာရများနှင့် အနက် တွဲစပ်ခြင်း",
+      "promptEn": "Match each research term to its accurate Myanmar explanation.",
+      "promptMm": "သုတေသနဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာရှင်းလင်းချက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "meta-analysis",
+          "rightMm": "သုတေသနအများအပြားကို စာရင်းအင်းနည်းဖြင့် စုစည်းခွဲခြမ်းမှု"
+        },
+        {
+          "id": "p2",
+          "leftEn": "confounding variable",
+          "rightMm": "အကြောင်းအကျိုးဆက်စပ်မှုကို ရှုပ်ထွေးစေသော ကြားခံအချက်"
+        },
+        {
+          "id": "p3",
+          "leftEn": "anomaly",
+          "rightMm": "ပုံမှန်ပုံစံမှ ကွဲထွက်နေသော ထူးခြားချက်"
+        },
+        {
+          "id": "p4",
+          "leftEn": "granular data",
+          "rightMm": "အသေးစိတ်အဆင့်အထိ ခွဲခြမ်းထားသော အချက်အလက်"
+        }
+      ],
+      "feedbackEn": "All four research terms accurately mapped.",
+      "feedbackMm": "သုတေသနဝေါဟာရ ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u7-l3-s9",
+      "type": "word_order",
+      "titleEn": "Construct a 'Notwithstanding' Concession",
+      "titleMm": "'Notwithstanding' ဝါကျတည်ဆောက်ခြင်း",
+      "promptEn": "Arrange the chunks to form a poised peer-review statement.",
+      "promptMm": "ဟန်ချက်ညီသော သုတေသနစိစစ်ချက် ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "နမူနာပမာဏ နည်းပါးသည့် ကန့်သတ်ချက်ရှိသည့်တိုင် စာရေးသူများက အဓိကရောထွေးအချက်တစ်ခုကို ဖော်ထုတ်နိုင်ခဲ့သည်။",
+      "scrambledWords": [
+        "a key confounding factor.",
+        "the authors isolated",
+        "Notwithstanding",
+        "the small sample size,"
+      ],
+      "correctOrder": [
+        "Notwithstanding",
+        "the small sample size,",
+        "the authors isolated",
+        "a key confounding factor."
+      ],
+      "feedbackEn": "Clean academic concession suitable for any top-tier journal review.",
+      "feedbackMm": "ထိပ်တန်းဂျာနယ်စိစစ်ချက်များတွင် သုံးနိုင်သော တိကျသည့် ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u7-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Consistent with prior meta-analyses, …",
+          "mm": "ယခင်စုစည်းသုံးသပ်ချက်များနှင့်အညီ…"
+        },
+        {
+          "en": "Notwithstanding the limitations of…, …",
+          "mm": "...၏ ကန့်သတ်ချက်များရှိသည့်တိုင်…"
+        },
+        {
+          "en": "It remains to be seen whether…",
+          "mm": "...ဖြစ်မည်၊ မဖြစ်မည်ကို စောင့်ကြည့်ရဦးမည်"
+        }
+      ],
+      "closingNoteEn": "Next, you will read a frontier research essay on open science, pre-registration, and publication bias.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ပွင့်လင်းသိပ္ပံ၊ ကြိုတင်မှတ်ပုံတင်ခြင်းနှင့် ထုတ်ဝေမှုဘက်လိုက်မှုဆိုင်ရာ ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

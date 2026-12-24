@@ -1,0 +1,224 @@
+{
+  "lessonId": "c2-u8-l2",
+  "unitId": "c2-u8",
+  "level": "C2",
+  "skill": "listening",
+  "titleEn": "Economic Strategy, Institutions & Long-Run Growth: Listening Practice",
+  "titleMm": "စီးပွားရေးမဟာဗျူဟာ၊ အဖွဲ့အစည်းများနှင့် ရေရှည်ဖွံ့ဖြိုးတိုးတက်မှု — နားထောင်မှု လေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u8-l3",
+  "slides": [
+    {
+      "id": "c2-u8-l2-s1",
+      "type": "intro",
+      "titleEn": "Weighing Tax Holidays Against Institutional Credibility",
+      "titleMm": "အခွန်ကင်းလွတ်ခွင့်နှင့် အဖွဲ့အစည်းယုံကြည်မှုကို ချိန်ဆနားထောင်ခြင်း",
+      "scenarioEn": "Listen to moderator Dr. Zaw Min, macro-strategist Daw Hsu Myat, and industrial economist U Nay Win assess why short-term subsidies often fail without institutional reform.",
+      "scenarioMm": "အစီအစဉ်မှူး ဒေါက်တာဇော်မင်း၊ မက်ခရိုမဟာဗျူဟာပညာရှင် ဒေါ်ဆုမြတ်နှင့် စက်မှုစီးပွားရေးပညာရှင် ဦးနေဝင်းတို့က ရေတိုထောက်ပံ့ကြေးများ အဘယ်ကြောင့် မလုံလောက်ကြောင်း ဆွေးနွေးသည်ကို နားထောင်ပါ။",
+      "goalEn": "Identify institutional constraints, perverse incentives, and externalities at 1.1x native speed.",
+      "goalMm": "1.1x မြန်နှုန်းတွင် အဖွဲ့အစည်းအဟန့်အတား၊ လွဲမှားသောမက်လုံးနှင့် ပြင်ပဆိုးကျိုးများကို တိကျစွာ ဖမ်းယူနိုင်မည်။"
+    },
+    {
+      "id": "c2-u8-l2-s2",
+      "type": "listening_audio",
+      "mode": "first_listen",
+      "titleEn": "First Listen: Dissecting the Growth Debate",
+      "titleMm": "ပထမအကြိမ် နားထောင်ခြင်း — ဖွံ့ဖြိုးမှုဆွေးနွေးပွဲ အနှစ်သာရ",
+      "speechRate": 1.1,
+      "contextHintEn": "Focus on what serious investors value more than tax discounts.",
+      "contextHintMm": "တကယ့်ရင်းနှီးမြှုပ်နှံသူများက အခွန်လျှော့ပေါ့မှုထက် မည်သည့်အရာကို ပိုမိုတန်ဖိုးထားကြောင်း အာရုံစိုက်ပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Zaw Min",
+          "gender": "male",
+          "en": "Welcome to our regional growth briefing. With headline GDP cooling this year, several ministries are proposing generous new tax holidays. Daw Hsu, will that revive investment?",
+          "mm": "ဒေသတွင်း ဖွံ့ဖြိုးတိုးတက်မှု ရှင်းလင်းပွဲမှ ကြိုဆိုပါတယ်။ ဒီနှစ် GDP တိုးတက်မှု နှေးကွေးလာချိန်မှာ ဝန်ကြီးဌာနအချို့က အခွန်ကင်းလွတ်ခွင့်အသစ်တွေ ပေးဖို့ အဆိုပြုနေကြပါတယ်။ ဒေါ်ဆု၊ အဲဒါက ရင်းနှီးမြှုပ်နှံမှုကို ပြန်လည်ဦးမော့စေနိုင်မလား။"
+        },
+        {
+          "speaker": "Daw Hsu Myat",
+          "gender": "female",
+          "en": "At the risk of sounding skeptical, no amount of short-term tax holidays can compensate for unpredictable licensing and eroded policy credibility. Serious investors price certainty above discounts.",
+          "mm": "သံသယကြီးသလို ဖြစ်နိုင်ပေမဲ့ မည်သည့်ရေတိုအခွန်ကင်းလွတ်ခွင့် ပမာဏကမျှ မခန့်မှန်းနိုင်တဲ့ လိုင်စင်ထုတ်ပေးမှုနဲ့ ပျက်ယွင်းနေတဲ့ မူဝါဒယုံကြည်မှုကို အစားမထိုးနိုင်ပါဘူး။ တကယ့်ရင်းနှီးမြှုပ်နှံသူတွေက လျှော့ဈေးထက် သေချာမှုကို ပိုတန်ဖိုးထားကြပါတယ်။"
+        },
+        {
+          "speaker": "U Nay Win",
+          "gender": "male",
+          "en": "Agreed. In light of our port and power bottlenecks, untargeted subsidies actually distort capital allocation—rewarding volume instead of productivity and creating perverse incentives.",
+          "mm": "သဘောတူပါတယ်။ ကျွန်တော်တို့ရဲ့ ဆိပ်ကမ်းနဲ့ လျှပ်စစ်ဓာတ်အား အဟန့်အတားတွေအရ ဦးတည်ချက်မတိကျတဲ့ ထောက်ပံ့ကြေးတွေက အရင်းအနှီးခွဲဝေမှုကို လွဲချော်စေပြီး ထုတ်လုပ်နိုင်စွမ်းအစား ပမာဏကိုသာ ဆုချတဲ့ လွဲမှားသောမက်လုံးတွေ ဖြစ်ပေါ်စေပါတယ်။"
+        },
+        {
+          "speaker": "Daw Hsu Myat",
+          "gender": "female",
+          "en": "We also need to price environmental externalities honestly, rather than letting short-run industrial gains shift cleanup costs onto rural delta communities.",
+          "mm": "ရေတိုစက်မှုအကျိုးအမြတ်တွေအတွက် သန့်ရှင်းရေးကုန်ကျစရိတ်ကို ကျေးလက်မြစ်ဝကျွန်းပေါ် လူ့အဖွဲ့အစည်းတွေအပေါ် ပုံချမည့်အစား သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ ပြင်ပဆိုးကျိုးတွေကိုလည်း ရိုးသားစွာ တန်ဖိုးသတ်မှတ်ဖို့ လိုပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Zaw Min",
+          "gender": "male",
+          "en": "So the strategic takeaway is unmistakable: long-run prosperity depends on endogenous institutional strength, not headline giveaways.",
+          "mm": "ဒါဆိုရင် မဟာဗျူဟာ အနှစ်သာရက ရှင်းလင်းပါတယ် — ရေရှည်သာယာဝပြောမှုဟာ အပေါ်ယံအခွန်လျှော့ပေးမှုတွေထက် စနစ်အတွင်းပိုင်း အဖွဲ့အစည်းခိုင်မာမှုအပေါ်မှာ မူတည်နေပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u8-l2-s3",
+      "type": "listening_audio",
+      "mode": "guided_listen",
+      "titleEn": "Guided Listen: Transcript & Strategic Framing",
+      "titleMm": "လမ်းညွှန်နားထောင်ခြင်း — စာသားနှင့် မဟာဗျူဟာအချက်ပြများ",
+      "speechRate": 1.1,
+      "contextHintEn": "Track 'At the risk of', 'no amount of', and 'In light of'.",
+      "contextHintMm": "'At the risk of'၊ 'no amount of' နှင့် 'In light of' တည်ဆောက်ပုံများကို လိုက်လံကြည့်ရှုပါ။",
+      "transcript": [
+        {
+          "speaker": "Dr. Zaw Min",
+          "gender": "male",
+          "en": "Welcome to our regional growth briefing. With headline GDP cooling this year, several ministries are proposing generous new tax holidays. Daw Hsu, will that revive investment?",
+          "mm": "ဒေသတွင်း ဖွံ့ဖြိုးတိုးတက်မှု ရှင်းလင်းပွဲမှ ကြိုဆိုပါတယ်။ ဒီနှစ် GDP တိုးတက်မှု နှေးကွေးလာချိန်မှာ ဝန်ကြီးဌာနအချို့က အခွန်ကင်းလွတ်ခွင့်အသစ်တွေ ပေးဖို့ အဆိုပြုနေကြပါတယ်။ ဒေါ်ဆု၊ အဲဒါက ရင်းနှီးမြှုပ်နှံမှုကို ပြန်လည်ဦးမော့စေနိုင်မလား။"
+        },
+        {
+          "speaker": "Daw Hsu Myat",
+          "gender": "female",
+          "en": "At the risk of sounding skeptical, no amount of short-term tax holidays can compensate for unpredictable licensing and eroded policy credibility. Serious investors price certainty above discounts.",
+          "mm": "သံသယကြီးသလို ဖြစ်နိုင်ပေမဲ့ မည်သည့်ရေတိုအခွန်ကင်းလွတ်ခွင့် ပမာဏကမျှ မခန့်မှန်းနိုင်တဲ့ လိုင်စင်ထုတ်ပေးမှုနဲ့ ပျက်ယွင်းနေတဲ့ မူဝါဒယုံကြည်မှုကို အစားမထိုးနိုင်ပါဘူး။ တကယ့်ရင်းနှီးမြှုပ်နှံသူတွေက လျှော့ဈေးထက် သေချာမှုကို ပိုတန်ဖိုးထားကြပါတယ်။"
+        },
+        {
+          "speaker": "U Nay Win",
+          "gender": "male",
+          "en": "Agreed. In light of our port and power bottlenecks, untargeted subsidies actually distort capital allocation—rewarding volume instead of productivity and creating perverse incentives.",
+          "mm": "သဘောတူပါတယ်။ ကျွန်တော်တို့ရဲ့ ဆိပ်ကမ်းနဲ့ လျှပ်စစ်ဓာတ်အား အဟန့်အတားတွေအရ ဦးတည်ချက်မတိကျတဲ့ ထောက်ပံ့ကြေးတွေက အရင်းအနှီးခွဲဝေမှုကို လွဲချော်စေပြီး ထုတ်လုပ်နိုင်စွမ်းအစား ပမာဏကိုသာ ဆုချတဲ့ လွဲမှားသောမက်လုံးတွေ ဖြစ်ပေါ်စေပါတယ်။"
+        },
+        {
+          "speaker": "Daw Hsu Myat",
+          "gender": "female",
+          "en": "We also need to price environmental externalities honestly, rather than letting short-run industrial gains shift cleanup costs onto rural delta communities.",
+          "mm": "ရေတိုစက်မှုအကျိုးအမြတ်တွေအတွက် သန့်ရှင်းရေးကုန်ကျစရိတ်ကို ကျေးလက်မြစ်ဝကျွန်းပေါ် လူ့အဖွဲ့အစည်းတွေအပေါ် ပုံချမည့်အစား သဘာဝပတ်ဝန်းကျင်ဆိုင်ရာ ပြင်ပဆိုးကျိုးတွေကိုလည်း ရိုးသားစွာ တန်ဖိုးသတ်မှတ်ဖို့ လိုပါတယ်။"
+        },
+        {
+          "speaker": "Dr. Zaw Min",
+          "gender": "male",
+          "en": "So the strategic takeaway is unmistakable: long-run prosperity depends on endogenous institutional strength, not headline giveaways.",
+          "mm": "ဒါဆိုရင် မဟာဗျူဟာ အနှစ်သာရက ရှင်းလင်းပါတယ် — ရေရှည်သာယာဝပြောမှုဟာ အပေါ်ယံအခွန်လျှော့ပေးမှုတွေထက် စနစ်အတွင်းပိုင်း အဖွဲ့အစည်းခိုင်မာမှုအပေါ်မှာ မူတည်နေပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "c2-u8-l2-s4",
+      "type": "mm_pronunciation_tip",
+      "titleEn": "Myanmar Pronunciation Tip: Stress in Economics Vocabulary",
+      "titleMm": "မြန်မာလေ့လာသူများအတွက် အသံထွက်လမ်းညွှန် — စီးပွားရေးဝေါဟာရ အသံဖိထွက်မှု",
+      "focusSound": "Stress in 'en-DOG-e-nous', 'ex-ter-NAL-i-ties', and 'al-lo-CA-tion'",
+      "tipEn": "Hit the second syllable in 'en-DOG-e-nous' (/enˈdɒdʒənəs/). In 'externalities', stress '-NAL-' (/ˌekstəˈnælətiz/). For 'allocation', place primary stress cleanly before '-tion': 'al-lo-CA-tion' (/ˌæləˈkeɪʃn/).",
+      "tipMm": "'endogenous' တွင် ဒုတိယအသံ ('DOG') ကို ဖိထွက်ပါ။ 'externalities' တွင် '-NAL-' အသံကို ဖိထွက်ပြီး 'allocation' တွင် '-tion' မတိုင်မီ 'CA' အသံကို ဖိထွက်ပါ။",
+      "examples": [
+        {
+          "word": "endogenous",
+          "ipa": "/enˈdɒdʒənəs/",
+          "mmGuide": "အင်-ဒေါ့ဂျ်-ဂျ-နပ်စ် ('ဒေါ့ဂျ်' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "externalities",
+          "ipa": "/ˌekstəˈnælətiz/",
+          "mmGuide": "အက်ခ်-စတာ-နယ်လ်-လ-တစ်စ် ('နယ်လ်' ကို ဖိထွက်ပါ)"
+        },
+        {
+          "word": "allocation",
+          "ipa": "/ˌæləˈkeɪʃn/",
+          "mmGuide": "အဲလ်-လို-ကေး-ရှင်း ('ကေး' ကို ဖိထွက်ပါ)"
+        }
+      ]
+    },
+    {
+      "id": "c2-u8-l2-s5",
+      "type": "mcq",
+      "titleEn": "Listening Check 1: Investor Priorities",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၁ — ရင်းနှီးမြှုပ်နှံသူများ၏ ဦးစားပေးချက်",
+      "promptEn": "What does Daw Hsu Myat say serious investors prioritize above tax discounts?",
+      "promptMm": "ဒေါ်ဆုမြတ်၏ ပြောကြားချက်အရ ရင်းနှီးမြှုပ်နှံသူများသည် အခွန်လျှော့ပေါ့မှုထက် မည်သည့်အရာကို ပိုမိုတန်ဖိုးထားကြသနည်း။",
+      "audioText": "Serious investors price certainty above discounts.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Policy certainty and predictable licensing",
+          "textMm": "မူဝါဒသေချာမှုနှင့် ခန့်မှန်းနိုင်သော လိုင်စင်ထုတ်ပေးမှု"
+        },
+        {
+          "id": "b",
+          "textEn": "Unpriced environmental pollution",
+          "textMm": "တန်ဖိုးမသတ်မှတ်ထားသော သဘာဝပတ်ဝန်းကျင်ညစ်ညမ်းမှု"
+        },
+        {
+          "id": "c",
+          "textEn": "Frequent regulatory reversals",
+          "textMm": "စည်းမျဉ်းစည်းကမ်းများ မကြာခဏပြောင်းလဲမှု"
+        },
+        {
+          "id": "d",
+          "textEn": "Untargeted volume subsidies",
+          "textMm": "ဦးတည်ချက်မတိကျသော ပမာဏအခြေပြုထောက်ပံ့ကြေး"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—predictable institutions beat temporary tax giveaways.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ခန့်မှန်းနိုင်သော အဖွဲ့အစည်းများက ယာယီအခွန်လျှော့ပေးမှုထက် ပိုမိုအရေးကြီးသည်။"
+    },
+    {
+      "id": "c2-u8-l2-s6",
+      "type": "true_false",
+      "titleEn": "Listening Check 2: Evaluating Untargeted Subsidies",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၂ — ဦးတည်ချက်မတိကျသော ထောက်ပံ့ကြေး",
+      "promptEn": "Decide whether the statement matches U Nay Win's diagnosis.",
+      "promptMm": "အောက်ပါဝါကျသည် ဦးနေဝင်း၏ သုံးသပ်ချက်နှင့် ကိုက်ညီခြင်း ရှိ၊ မရှိ ရွေးချယ်ပါ။",
+      "audioText": "Untargeted subsidies actually distort capital allocation—rewarding volume instead of productivity and creating perverse incentives.",
+      "statementEn": "U Nay Win argues that untargeted subsidies consistently optimize capital allocation and boost productivity.",
+      "statementMm": "ဦးနေဝင်းက ဦးတည်ချက်မတိကျသော ထောက်ပံ့ကြေးများသည် အရင်းအနှီးခွဲဝေမှုကို အမြဲတမ်း အကောင်းဆုံးဖြစ်စေသည်ဟု ဆိုသည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False. He argues they distort capital allocation and create perverse incentives.",
+      "feedbackMm": "မှားပါသည်။ အရင်းအနှီးခွဲဝေမှုကို လွဲချော်စေပြီး လွဲမှားသောမက်လုံးများ ဖြစ်စေကြောင်း ပြောကြားခဲ့သည်။"
+    },
+    {
+      "id": "c2-u8-l2-s7",
+      "type": "fill_blank",
+      "titleEn": "Listening Check 3: Capturing Environmental Externalities",
+      "titleMm": "နားထောင်မှုစစ်ဆေးချက် ၃ — ပြင်ပဆိုးကျိုး ဖြည့်သွင်းခြင်း",
+      "promptEn": "Listen to Daw Hsu Myat's warning and type the exact missing words.",
+      "promptMm": "ဒေါ်ဆုမြတ်၏ သတိပေးချက်ကို နားထောင်ပြီး ကွက်လပ်များကို ရိုက်ထည့်ပါ။",
+      "audioText": "We also need to price environmental externalities honestly, rather than letting short-run industrial gains shift cleanup costs onto rural delta communities.",
+      "mode": "type",
+      "sentenceParts": [
+        "We also need to price environmental ",
+        " honestly, rather than letting short-run industrial gains shift cleanup costs onto ",
+        " delta communities."
+      ],
+      "correctAnswers": [
+        "externalities",
+        "rural"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ပြင်ပအကျိုးအပြစ်များ (plural) / ကျေးလက်",
+      "feedbackEn": "Accurate—'externalities' and 'rural' capture the distributional trade-off cleanly.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — ဤစကားလုံးများက ပြင်ပဆိုးကျိုးဖြန့်ဝေမှုကို တိကျစွာ ဖော်ပြသည်။"
+    },
+    {
+      "id": "c2-u8-l2-s8",
+      "type": "recap",
+      "titleEn": "Listening Recap",
+      "titleMm": "နားထောင်မှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "policy certainty > tax discounts",
+          "mm": "အခွန်လျှော့ပေါ့မှုထက် မူဝါဒသေချာမှုက ပိုအရေးကြီး"
+        },
+        {
+          "en": "perverse incentives & distorted allocation",
+          "mm": "လွဲမှားသောမက်လုံး နှင့် အရင်းအနှီးခွဲဝေမှုလွဲချော်ခြင်း"
+        },
+        {
+          "en": "endogenous institutional strength",
+          "mm": "စနစ်အတွင်းပိုင်း အဖွဲ့အစည်းခိုင်မာမှု"
+        }
+      ],
+      "closingNoteEn": "Next, you will practice presenting strategic-economics critiques aloud at 1.1x native speed.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် စီးပွားရေးမဟာဗျူဟာ သုံးသပ်ချက်များကို 1.1x မြန်နှုန်းဖြင့် ကိုယ်တိုင်အသံထွက် လေ့ကျင့်ပါမည်။"
+    }
+  ]
+}

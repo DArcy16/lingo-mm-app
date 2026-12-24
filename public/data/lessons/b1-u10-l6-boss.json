@@ -1,0 +1,250 @@
+{
+  "lessonId": "b1-u10-l6",
+  "unitId": "b1-u10",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Unit 10 Boss Quiz: Gerunds & Infinitives",
+  "titleMm": "Unit 10 အပြီးသတ် စမ်းသပ်စစ်ဆေးချက်",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u11-l1",
+  "slides": [
+    {
+      "id": "b1-u10-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Q1: Preposition Trap",
+      "titleMm": "မေးခွန်း ၁ — ဝိဘတ်နောက်မှ ကြိယာပုံစံ",
+      "promptEn": "Choose the correct completion: 'Thank you for your help—we look forward to ___ with you again.'",
+      "promptMm": "မှန်ကန်သော စကားလုံးရွေးပါ — 'Thank you for your help—we look forward to ___ with you again.'",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "work"
+        },
+        {
+          "id": "b",
+          "textEn": "working"
+        },
+        {
+          "id": "c",
+          "textEn": "worked"
+        },
+        {
+          "id": "d",
+          "textEn": "to work"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'look forward to' always takes V-ing ('working').",
+      "feedbackMm": "မှန်ပါတယ်။ 'look forward to' နောက်မှာ အမြဲတမ်း V-ing ('working') လိုက်ပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Q2: Verb + Infinitive",
+      "titleMm": "မေးခွန်း ၂ — Infinitive တွဲဖက်ပုံ",
+      "promptEn": "Type two words ('to' + base verb 'fix') to complete the sentence after 'managed'.",
+      "promptMm": "'managed' နောက်မှာ 'fix' ရဲ့ မှန်ကန်သောပုံစံ (စကားလုံး ၂ လုံး) ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Despite the power cut, the engineer managed ",
+        " the server before noon."
+      ],
+      "correctAnswers": [
+        "to fix"
+      ],
+      "hintMm": "'manage' နောက်မှာ 'to + V1' လိုက်ပါတယ်။",
+      "feedbackEn": "Spot on! 'managed to fix' shows succeeding at something difficult.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'managed to fix' က ခက်ခဲတဲ့ကြားက အောင်မြင်စွာ ပြင်နိုင်ခဲ့ကြောင်း ပြပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Q3: Build a Gerund Sentence",
+      "titleMm": "မေးခွန်း ၃ — Gerund ဝါကျစီခြင်း",
+      "promptEn": "Arrange the words into a natural sentence with 'suggested'.",
+      "promptMm": "'suggested' ကို သုံးပြီး သဘာဝကျတဲ့ ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့မန်နေဂျာက အစည်းအဝေးတွေကို မိနစ် ၃၀ ထက်မပိုဘဲ တိုတိုထားဖို့ အကြံပြုခဲ့တယ်။",
+      "scrambledWords": [
+        "short.",
+        "suggested",
+        "Our",
+        "keeping",
+        "meetings",
+        "manager",
+        "weekly"
+      ],
+      "correctOrder": [
+        "Our",
+        "manager",
+        "suggested",
+        "keeping",
+        "weekly",
+        "meetings",
+        "short."
+      ],
+      "feedbackEn": "Clean and natural! 'suggest + V-ing' ('suggested keeping').",
+      "feedbackMm": "သဘာဝကျပြီး မှန်ကန်ပါတယ်။ 'suggest + V-ing' ('suggested keeping') အစီအစဉ်ပါ။"
+    },
+    {
+      "id": "b1-u10-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Q4: Common 'avoid' Error",
+      "titleMm": "မေးခွန်း ၄ — 'avoid' အမှားစစ်ဆေးခြင်း",
+      "promptEn": "Is this sentence grammatically correct in standard English?",
+      "promptMm": "အောက်ပါဝါကျက စံအင်္ဂလိပ်သဒ္ဒါအရ မှန်ကန်ပါသလား။",
+      "statementEn": "'I try to avoid to eat heavy meals right before sleeping.'",
+      "statementMm": "'I try to avoid to eat heavy meals right before sleeping.'",
+      "correctAnswer": false,
+      "feedbackEn": "False! 'avoid' must be followed by V-ing: 'I try to avoid eating heavy meals right before sleeping.'",
+      "feedbackMm": "မှားပါတယ်။ 'avoid' နောက်မှာ V-ing လိုက်ရမှာမို့ 'avoid eating' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Q5: Unit 10 Vocabulary",
+      "titleMm": "မေးခွန်း ၅ — ဝေါဟာရနှင့် အဓိပ္ပာယ် တွဲခြင်း",
+      "promptEn": "Match each Unit 10 word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်ဝေါဟာရတစ်ခုချင်းစီကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပေးပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftText": "distraction",
+          "rightText": "အာရုံပျံ့လွင့်စေသောအရာ"
+        },
+        {
+          "id": "m2",
+          "leftText": "routine",
+          "rightText": "နေ့စဉ်ပုံမှန်အစီအစဉ်"
+        },
+        {
+          "id": "m3",
+          "leftText": "productive",
+          "rightText": "အလုပ်တွင်ကျယ်သော / အကျိုးရှိသော"
+        },
+        {
+          "id": "m4",
+          "leftText": "recharge",
+          "rightText": "အားအင်ပြန်ဖြည့်သည်"
+        }
+      ],
+      "feedbackEn": "All four vocabulary terms matched accurately!",
+      "feedbackMm": "ဝေါဟာရ လေးခုစလုံး မှန်ကန်စွာ တွဲနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Q6: Audio Nuance Check",
+      "titleMm": "မေးခွန်း ၆ — အသံနားထောင်မှု အဓိပ္ပာယ်စစ်ဆေးချက်",
+      "promptEn": "Listen carefully to the sentence and choose what it means.",
+      "promptMm": "ဝါကျကို သေချာနားထောင်ပြီး မှန်ကန်သော အဓိပ္ပာယ်ကို ရွေးပါ။",
+      "audioText": "On our drive to Pyin Oo Lwin, we stopped to take photos at the viewpoint.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "They decided never to take photos again."
+        },
+        {
+          "id": "b",
+          "textEn": "They paused their drive in order to take photos."
+        },
+        {
+          "id": "c",
+          "textEn": "They forgot their camera at the viewpoint."
+        },
+        {
+          "id": "d",
+          "textEn": "They refused to stop at the viewpoint."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'stopped to take photos' means they paused their trip in order to take photos.",
+      "feedbackMm": "မှန်ပါတယ်။ 'stopped to take photos' ဆိုတာ ဓာတ်ပုံရိုက်ဖို့ ကားခဏရပ်ခဲ့ကြတာကို ဆိုလိုပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Q7: Preposition + V-ing",
+      "titleMm": "မေးခွန်း ၇ — 'without' နောက်မှ V-ing",
+      "promptEn": "Type the correct form of the verb 'save' after 'without'.",
+      "promptMm": "'without' နောက်မှာ 'save' ရဲ့ မှန်ကန်သောပုံစံကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Never close the document without ",
+        " your latest edits first."
+      ],
+      "correctAnswers": [
+        "saving"
+      ],
+      "hintMm": "'without' က ဝိဘတ်ဖြစ်တာမို့ နောက်မှာ V-ing လိုက်ပါတယ်။",
+      "feedbackEn": "Exact! Every preposition—including 'without', 'before', 'after', and 'instead of'—is followed by V-ing.",
+      "feedbackMm": "အတိအကျ မှန်ပါတယ်။ 'without' နောက်မှာ V-ing ('saving') ကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Q8: 'Remember doing' vs. 'Remember to do'",
+      "titleMm": "မေးခွန်း ၈ — 'Remember' အဓိပ္ပာယ်ခွဲခြားခြင်း",
+      "promptEn": "You clearly recall locking the office door before you left yesterday. Which sentence expresses that memory?",
+      "promptMm": "မနေ့က မပြန်ခင် ရုံးတံခါးသော့ခတ်ခဲ့တာကို သေချာမှတ်မိနေတယ်။ ဘယ်ဝါကျက အဲဒီမှတ်ဉာဏ်ကို ဖော်ပြသလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "I remember to lock the office door yesterday."
+        },
+        {
+          "id": "b",
+          "textEn": "I remember locking the office door yesterday."
+        },
+        {
+          "id": "c",
+          "textEn": "I remembered to locking the office door yesterday."
+        },
+        {
+          "id": "d",
+          "textEn": "I remember lock the office door yesterday."
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Right! 'remember + V-ing' refers to a memory of a past action.",
+      "feedbackMm": "မှန်ပါတယ်။ အတိတ်က လုပ်ခဲ့တာကို မှတ်မိနေကြောင်း ပြောရင် 'remember + V-ing' ('remember locking') ကို သုံးပါတယ်။"
+    },
+    {
+      "id": "b1-u10-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Q9: Final Challenge",
+      "titleMm": "မေးခွန်း ၉ — နောက်ဆုံးစိန်ခေါ်မှု",
+      "promptEn": "Assemble this polished B1 sentence combining both an infinitive and a gerund.",
+      "promptMm": "Infinitive နဲ့ Gerund နှစ်မျိုးလုံးပါတဲ့ သပ်ရပ်တဲ့ B1 ဝါကျဖြစ်အောင် စကားလုံးများ စီပါ။",
+      "meaningMm": "ကျွန်မတို့အဖွဲ့က အပိုကုန်ကျစရိတ်တွေကို ရှောင်ပြီး အချိန်မီပြီးအောင် ဆုံးဖြတ်ထားပါတယ်။",
+      "scrambledWords": [
+        "finish",
+        "avoid",
+        "decided",
+        "Our",
+        "on",
+        "to",
+        "time",
+        "wasting",
+        "team",
+        "and",
+        "budget."
+      ],
+      "correctOrder": [
+        "Our",
+        "team",
+        "decided",
+        "to",
+        "finish",
+        "on",
+        "time",
+        "and",
+        "avoid",
+        "wasting",
+        "budget."
+      ],
+      "feedbackEn": "Brilliant! 'decided to finish' (to + V1) paired cleanly with 'avoid wasting' (V-ing).",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'decided to finish' (to + V1) နဲ့ 'avoid wasting' (V-ing) ကို မှန်ကန်စွာ တွဲစပ်နိုင်ပါပြီ။"
+    }
+  ]
+}

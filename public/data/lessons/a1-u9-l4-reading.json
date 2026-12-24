@@ -1,0 +1,137 @@
+{
+  "lessonId": "a1-u9-l4",
+  "unitId": "a1-u9",
+  "level": "A1",
+  "skill": "reading",
+  "titleEn": "Hobbies & Free Time: Reading Comprehension",
+  "titleMm": "ဝါသနာနှင့် အားလပ်ချိန် — ဖတ်ရှုနားလည်မှု",
+  "xpReward": 25,
+  "nextLessonId": "a1-u9-l5",
+  "slides": [
+    {
+      "id": "a1-u9-l4-s1",
+      "type": "intro",
+      "titleEn": "Weekend Hobbies in Yangon",
+      "titleMm": "ရန်ကုန်မှ ပိတ်ရက်ဝါသနာများ",
+      "scenarioEn": "Read a short community post about how three young friends spend their weekends in Yangon. Tap any highlighted word to see its Myanmar meaning.",
+      "scenarioMm": "ရန်ကုန်က သူငယ်ချင်းသုံးယောက် ပိတ်ရက်ကို ဘယ်လိုကုန်ဆုံးကြလဲဆိုတဲ့ ဆောင်းပါးတိုလေးကို ဖတ်ကြည့်ပါ။ အရောင်တင်ထားတဲ့ စကားလုံးတွေကို နှိပ်ပြီး အဓိပ္ပာယ်ကြည့်နိုင်ပါတယ်။",
+      "goalEn": "Read a short article and match each person to their favorite hobby.",
+      "goalMm": "ဆောင်းပါးတိုလေးကို ဖတ်ပြီး တစ်ဦးချင်းစီရဲ့ ဝါသနာနဲ့ အချက်အလက်တွေကို မှန်ကန်စွာ ခွဲခြားနိုင်ပါမယ်။",
+      "previewWords": [
+        { "word": "park", "mm": "ပန်းခြံ", "phonetic": "ပါ့ခ်" },
+        { "word": "bake", "mm": "မုန့်ဖုတ်သည်", "phonetic": "ဘိတ်ခ်" },
+        { "word": "relax", "mm": "အနားယူသည်", "phonetic": "ရီလက်စ်" }
+      ]
+    },
+    {
+      "id": "a1-u9-l4-s2",
+      "type": "reading_passage",
+      "titleEn": "How We Spend Our Weekends",
+      "titleMm": "ပိတ်ရက်တွေကို ဘယ်လိုကုန်ဆုံးကြသလဲ",
+      "format": "article",
+      "senderOrAuthor": "Yangon Weekend Club",
+      "paragraphs": [
+        {
+          "en": "Everyone needs a fun hobby to relax after a busy week. In Yangon, many young people enjoy spending their free time outdoors or at home.",
+          "mm": "အလုပ်များတဲ့ တစ်ပတ်တာပြီးသွားရင် အနားယူဖို့ ပျော်စရာဝါသနာတစ်ခု လူတိုင်းလိုအပ်ပါတယ်။ ရန်ကုန်မှာ လူငယ်အများစုက အားလပ်ချိန်ကို အပြင်မှာဖြစ်ဖြစ်၊ အိမ်မှာဖြစ်ဖြစ် ပျော်ပျော်ရွှင်ရွှင် ကုန်ဆုံးကြတယ်။"
+        },
+        {
+          "en": "Kyaw Kyaw loves playing football near Kandawgyi Park every Saturday morning. After the game, he drinks iced tea with his teammates.",
+          "mm": "ကျော်ကျော်က စနေနေ့မနက်တိုင်း ကန်တော်ကြီးပန်းခြံအနီးမှာ ဘောလုံးကန်ရတာ အရမ်းကြိုက်တယ်။ ပွဲပြီးရင် အသင်းဖော်တွေနဲ့ လက်ဖက်ရည်အေး သောက်ကြတယ်။"
+        },
+        {
+          "en": "Ei Ei prefers staying at home. She likes baking chocolate cakes and listening to acoustic music. On Sunday mornings, her friend Ben enjoys photography and takes photos of city streets.",
+          "mm": "အိအိကတော့ အိမ်မှာနေရတာ ပိုကြိုက်တယ်။ သူမက ချောကလက်ကိတ်မုန့်ဖုတ်ရတာနဲ့ အကူးစတစ်သီချင်းတွေ နားထောင်ရတာ နှစ်သက်တယ်။ တနင်္ဂနွေမနက်တွေမှာတော့ သူ့သူငယ်ချင်း Ben က ဓာတ်ပုံရိုက်တာကို ဝါသနာပါပြီး မြို့တွင်းလမ်းမတွေကို ဓာတ်ပုံရိုက်လေ့ရှိတယ်။"
+        }
+      ],
+      "glossary": [
+        { "word": "relax", "partOfSpeech": "verb", "mm": "အနားယူသည်", "phonetic": "/rɪˈlæks/" },
+        { "word": "free time", "partOfSpeech": "noun", "mm": "အားလပ်ချိန်", "phonetic": "/ˌfriː ˈtaɪm/" },
+        { "word": "park", "partOfSpeech": "noun", "mm": "ပန်းခြံ", "phonetic": "/pɑːk/" },
+        { "word": "bake", "partOfSpeech": "verb", "mm": "မုန့်ဖုတ်သည်", "phonetic": "/beɪk/" },
+        { "word": "acoustic", "partOfSpeech": "adjective", "mm": "အကူးစတစ် (သဘာဝတူရိယာသံ)", "phonetic": "/əˈkuː.stɪk/" },
+        { "word": "photography", "partOfSpeech": "noun", "mm": "ဓာတ်ပုံပညာ / ဓာတ်ပုံရိုက်ခြင်း", "phonetic": "/fəˈtɒɡ.rə.fi/" }
+      ]
+    },
+    {
+      "id": "a1-u9-l4-s3",
+      "type": "mcq",
+      "titleEn": "Reading Check 1",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၁)",
+      "promptEn": "Where does Kyaw Kyaw play football on Saturday mornings?",
+      "promptMm": "ကျော်ကျော်က စနေနေ့မနက်တွေမှာ ဘယ်နားမှာ ဘောလုံးကန်သလဲ?",
+      "options": [
+        { "id": "a", "textEn": "Near Kandawgyi Park", "textMm": "ကန်တော်ကြီးပန်းခြံအနီးမှာ" },
+        { "id": "b", "textEn": "At his home", "textMm": "သူ့အိမ်မှာ" },
+        { "id": "c", "textEn": "Inside a coffee shop", "textMm": "ကော်ဖီဆိုင်ထဲမှာ" }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Correct! Kyaw Kyaw plays football near Kandawgyi Park every Saturday morning.",
+      "feedbackMm": "မှန်ပါတယ်! ကျော်ကျော်က စနေနေ့မနက်တိုင်း ကန်တော်ကြီးပန်းခြံအနီးမှာ ဘောလုံးကန်ပါတယ်။"
+    },
+    {
+      "id": "a1-u9-l4-s4",
+      "type": "true_false",
+      "titleEn": "Reading Check 2",
+      "titleMm": "ဖတ်ရှုနားလည်မှု စစ်ဆေးချက် (၂)",
+      "promptEn": "Based on the article, is this statement True or False?",
+      "promptMm": "ဆောင်းပါးအရ အောက်ပါဝါကျ မှန်/မှား ရွေးပါ။",
+      "statementEn": "Ei Ei likes baking chocolate cakes at home.",
+      "statementMm": "အိအိက အိမ်မှာ ချောကလက်ကိတ်မုန့်ဖုတ်ရတာ ကြိုက်တယ်။",
+      "excerptEn": "Ei Ei prefers staying at home. She likes baking chocolate cakes and listening to acoustic music.",
+      "correctAnswer": true,
+      "feedbackEn": "True! Ei Ei enjoys staying at home, baking chocolate cakes, and listening to acoustic music.",
+      "feedbackMm": "မှန်ပါတယ်! အိအိက အိမ်မှာနေပြီး ချောကလက်ကိတ်မုန့်ဖုတ်ရတာ ကြိုက်ပါတယ်။"
+    },
+    {
+      "id": "a1-u9-l4-s5",
+      "type": "match_pairs",
+      "titleEn": "Glossary Match",
+      "titleMm": "ဝေါဟာရ တွဲစပ်ပါ",
+      "promptEn": "Match the words from the article to their Myanmar meanings.",
+      "promptMm": "ဆောင်းပါးထဲက စကားလုံးတွေကို မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        { "id": "p1", "leftText": "relax", "rightText": "အနားယူသည်", "audioText": "relax" },
+        { "id": "p2", "leftText": "bake", "rightText": "မုန့်ဖုတ်သည်", "audioText": "bake" },
+        { "id": "p3", "leftText": "photography", "rightText": "ဓာတ်ပုံရိုက်ခြင်း", "audioText": "photography" },
+        { "id": "p4", "leftText": "free time", "rightText": "အားလပ်ချိန်", "audioText": "free time" }
+      ],
+      "feedbackEn": "Great vocabulary work! You know all four new hobby words.",
+      "feedbackMm": "ဝေါဟာရ မှတ်မိမှု အရမ်းကောင်းတယ်! စကားလုံးအသစ် ၄ လုံးစလုံးကို မှန်အောင်တွဲနိုင်ခဲ့တယ်။",
+      "srsSeed": {
+        "term": "photography",
+        "meaningMm": "ဓာတ်ပုံပညာ / ဓာတ်ပုံရိုက်ခြင်း",
+        "exampleEn": "Ben enjoys photography on Sunday mornings."
+      }
+    },
+    {
+      "id": "a1-u9-l4-s6",
+      "type": "fill_blank",
+      "titleEn": "Reading Summary",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်ဖြည့်ပါ",
+      "mode": "wordbank",
+      "promptEn": "Fill in the blank based on the article.",
+      "promptMm": "ဆောင်းပါးထဲက အချက်အလက်အတိုင်း ကွက်လပ်ဖြည့်ပါ။",
+      "sentenceParts": ["On Sunday mornings, Ben enjoys ", " in the city."],
+      "correctAnswers": ["photography"],
+      "wordBank": ["photography", "cooking", "football"],
+      "hintMm": "Ben က တနင်္ဂနွေမနက်တွေမှာ ဘာဝါသနာပါတာလဲ?",
+      "feedbackEn": "Correct! Ben enjoys photography and takes photos of city streets.",
+      "feedbackMm": "မှန်ပါတယ်! Ben က ဓာတ်ပုံရိုက်ခြင်း (photography) ကို ဝါသနာပါတာပါ။"
+    },
+    {
+      "id": "a1-u9-l4-s7",
+      "type": "recap",
+      "titleEn": "Reading Recap",
+      "titleMm": "ဖတ်ရှုမှု အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "relax after a busy week", "mm": "အလုပ်များတဲ့ တစ်ပတ်တာပြီးနောက် အနားယူသည်" },
+        { "en": "bake chocolate cakes", "mm": "ချောကလက်ကိတ်မုန့်ဖုတ်သည်" },
+        { "en": "enjoy photography", "mm": "ဓာတ်ပုံရိုက်ရတာ နှစ်သက်သည်" },
+        { "en": "spend free time outdoors", "mm": "အားလပ်ချိန်ကို အပြင်မှာ ကုန်ဆုံးသည်" }
+      ],
+      "closingNoteEn": "Well read! Next, let's practice writing clean English sentences about your hobbies.",
+      "closingNoteMm": "ဖတ်ရှုနားလည်မှု ကောင်းမွန်ပါတယ်! နောက်သင်ခန်းစာမှာ ကိုယ့်ဝါသနာအကြောင်း ဝါကျရေးကြည့်ကြမယ်။"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "lessonId": "c1-u4-l3",
+  "unitId": "c1-u4",
+  "level": "C1",
+  "skill": "speaking",
+  "titleEn": "Challenging Biases Tactfully in Strategy Meetings",
+  "titleMm": "မဟာဗျူဟာအစည်းအဝေးများတွင် ဘက်လိုက်ချက်များကို လိမ္မာပါးနပ်စွာ ထောက်ပြခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "c1-u4-l4",
+  "slides": [
+    {
+      "id": "c1-u4-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking Truth to Sunk Costs",
+      "titleMm": "တွေးခေါ်မှုဘက်လိုက်ချက်များကို ယဉ်ကျေးထက်မြက်စွာ ထောက်ပြခြင်း",
+      "scenarioEn": "Telling a senior executive 'you're being irrational' shuts down discussion. C1 strategists name the universal human bias ('sunk-cost bias', 'loss aversion') objectively so the whole room can rethink safely.",
+      "scenarioMm": "အကြီးတန်းအရာရှိတစ်ဦးကို 'ခင်ဗျားဆင်ခြင်တုံတရားမရှိဘူး' ဟုပြောခြင်းက ဆွေးနွေးပွဲကို ပိတ်ဆို့စေသည်။ C1 မဟာဗျူဟာပညာရှင်များသည် လူသားတိုင်းကြုံရတတ်သော ဘက်လိုက်ချက်ကို ဓမ္မဓိဋ္ဌာန်ကျကျ ထောက်ပြခြင်းဖြင့် အဖွဲ့လိုက်ပြန်လည်သုံးသပ်နိုင်အောင် လမ်းဖွင့်ပေးကြသည်။",
+      "goalEn": "Diagnose cognitive biases aloud with zero hostility and pitch counterintuitive design shifts persuasively.",
+      "goalMm": "ရန်လိုမှုမပါဘဲ တွေးခေါ်မှုဘက်လိုက်ချက်များကို ထောက်ပြပြီး ဆွဲဆောင်မှုရှိစွာ ဒီဇိုင်းပြောင်းလဲမှုများ တင်ပြနိုင်ရန်။"
+    },
+    {
+      "id": "c1-u4-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C1 Analytical Framing Model Phrase",
+      "titleMm": "C1 သုံးသပ်ချက် စံပြစကားစု",
+      "targetPhrase": "So pervasive is confirmation bias that even seasoned committees overlook counterintuitive evidence.",
+      "syllables": "So per-VA-sive is con-fir-MA-tion BI-as that E-ven SEA-soned com-MIT-tees o-ver-LOOK coun-ter-in-TU-i-tive E-vi-dence.",
+      "mmPhonetic": "ဆိုး ပဗေးဆစ်ဗ် အစ်စ် ကန်ဖာမေးရှင်း ဘိုင်းယက်စ် သက်တ် အီးဗင်း ဆီးဇန့်ဒ် ကမစ်တီစ် အိုဗာလွတ်ခ် ကောင်တာအင်တျူးအစ်တစ်ဗ် အဲဗီဒန့်စ်။",
+      "meaningMm": "မိမိအမြင်ကိုသာထောက်ခံသော ဘက်လိုက်မှုသည် အလွန်လွှမ်းမိုးနေသဖြင့် အတွေ့အကြုံရင့်ကော်မတီများပင် သာမန်အတွေးနှင့်ဆန့်ကျင်ဘက် အထောက်အထားများကို လွတ်သွားတတ်ကြသည်။",
+      "usageTipMm": "'even seasoned committees' ဟုထည့်ပြောခြင်းဖြင့် လူတစ်ဦးချင်းစီကို တိုက်ခိုက်ခြင်းမဟုတ်ဘဲ ကျွမ်းကျင်သူတိုင်းကြုံရသည့် သဘာဝဖြစ်ကြောင်း နားလည်စေသည်။"
+    },
+    {
+      "id": "c1-u4-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Reframing Sunk Costs",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၁ - ကုန်ကျပြီးစရိတ်ဘက်လိုက်မှုကို ပြန်လည်သုံးသပ်ခြင်း",
+      "promptEn": "Shadow this tactful sunk-cost intervention at 1.05x speed.",
+      "promptMm": "လိမ္မာပါးနပ်သော ကုန်ကျပြီးစရိတ်သုံးသပ်ချက်ကို 1.05x အမြန်နှုန်းဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Such is the pull of sunk-cost aversion that we risk funding next quarter based on past effort rather than future value.",
+      "mmPhonetic": "ဆတ်ချ် အစ်စ် သယ် ပူးလ် အော့ဖ် ဆန့်ခ်-ကော့စ်တ် အဗားရှင် သက်တ် ဝီ ရစ်စ်ခ် ဖန်းဒင်း နက်စ်တ် ကွာတာ ဘေ့စ်ဒ် အွန် ပါ့စ်တ် အက်ဖော့တ် ရာသာ သန် ဖျူးချာ ဗယ်လျူး။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u4-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Pitching a Default Nudge",
+      "titleMm": "လိုက်ဆိုလေ့ကျင့်ခြင်း ၂ - ပုံသေလမ်းညွှန်ချက် အဆိုပြုခြင်း",
+      "promptEn": "Shadow this crisp behavioral design pitch.",
+      "promptMm": "ကျစ်လျစ်သော အပြုအမူဒီဇိုင်းအဆိုပြုချက်ကို လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "Rather than adding complex cash incentives, simplifying the default choice removes cognitive friction immediately.",
+      "mmPhonetic": "ရာသာ သန် အက်ဒင်း ကွန်ပလက်စ် ကက်ရှ် အင်ဆန့်တစ်ဗ်စ်၊ ဆင်ပလီဖိုင်းအင်း သယ် ဒီဖော့လ်တ် ချွိုက်စ် ရီမူးဗ်စ် ကော့ဂ်နတစ်ဗ် ဖရစ်ရှင် အီမီဒီယိတ်လီ။",
+      "speechRate": 1.05
+    },
+    {
+      "id": "c1-u4-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Challenging Sunk-Cost Bias",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၁ - ကုန်ကျပြီးစရိတ်ဘက်လိုက်မှုကို ထောက်ပြခြင်း",
+      "partnerName": "U Aung Ko",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "We've already spent two years and forty thousand dollars building this legacy tool—we can't just shut it down now!",
+      "partnerLineMm": "ဒီစနစ်ဟောင်းကို တည်ဆောက်ဖို့ နှစ်နှစ်နဲ့ ဒေါ်လာလေးသောင်း သုံးထားပြီးပြီ—အခုချက်ချင်းကြီး ပိတ်ပစ်လို့မဖြစ်ဘူးလေ!",
+      "userPromptEn": "Acknowledge the effort respectfully, then name loss aversion or cognitive bias and refocus incentives on future impact.",
+      "userPromptMm": "ကြိုးစားမှုကို အသိအမှတ်ပြုပြီး 'aversion' ၊ 'cognitive' နှင့် 'incentive' တို့ကိုသုံး၍ အနာဂတ်အကျိုးရလဒ်ဘက် ပြန်လည်ဦးတည်ပြောဆိုပါ။",
+      "expectedKeywords": [
+        "aversion",
+        "cognitive",
+        "incentive"
+      ]
+    },
+    {
+      "id": "c1-u4-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Explaining Why Fewer Tiers Convert Better",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခြင်း ၂ - ရွေးချယ်စရာနည်းခြင်းက ဘာကြောင့်ပိုရောင်းကောင်းသလဲ ရှင်းပြခြင်း",
+      "partnerName": "Ma Hsu Latt",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Our marketing team thinks giving users twelve subscription tiers gives them more freedom. Why are you recommending we cut it to three?",
+      "partnerLineMm": "မားကတ်တင်းအဖွဲ့က စာရင်းသွင်းအစီအစဉ် ၁၂ မျိုးပေးထားတာ အသုံးပြုသူတွေ ပိုလွတ်လပ်တယ်လို့ထင်တယ်။ ရှင်က ဘာလို့ ၃ မျိုးပဲလျှော့ချဖို့ အကြံပေးနေတာလဲ။",
+      "userPromptEn": "Explain the counterintuitive psychology of choice overload using 'counterintuitive', 'heuristic', and 'pervasive'.",
+      "userPromptMm": "'counterintuitive' ၊ 'heuristic' နှင့် 'pervasive' တို့ကိုသုံး၍ ရွေးချယ်စရာများလွန်းခြင်း၏ စိတ်ပညာသဘောကို ရှင်းပြပါ။",
+      "expectedKeywords": [
+        "counterintuitive",
+        "heuristic",
+        "pervasive"
+      ]
+    },
+    {
+      "id": "c1-u4-l3-s7",
+      "type": "mcq",
+      "titleEn": "Tactfully Naming a Bias",
+      "titleMm": "ဘက်လိုက်ချက်ကို လိမ္မာပါးနပ်စွာ ထောက်ပြခြင်း",
+      "promptEn": "Your team is ignoring negative user feedback because they love their original idea. Which C1 remark prompts honest reflection without offending anyone?",
+      "promptMm": "သင့်အဖွဲ့က မူလစိတ်ကူးကို အရမ်းသဘောကျနေသဖြင့် အနုတ်လက္ခဏာတုံ့ပြန်ချက်များကို လျစ်လျူရှုနေသည်။ မည်သူ့ကိုမျှ မထိခိုက်ဘဲ ပြန်လည်သုံးသပ်စေမည့် C1 ပြောစကားကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "You're all blinded by bias and refusing to read the data.",
+          "textMm": "ခင်ဗျားတို့အားလုံး ဘက်လိုက်မှုကြောင့် မျက်စိကန်းပြီး ဒေတာမဖတ်ချင်ကြဘူး။"
+        },
+        {
+          "id": "b",
+          "textEn": "So pervasive is confirmation bias in product launches that it might help to assign one of us to argue the counterintuitive case.",
+          "textMm": "ထုတ်ကုန်မိတ်ဆက်ပွဲတွေမှာ မိမိအမြင်ကိုသာထောက်ခံတဲ့ ဘက်လိုက်မှုက အလွန်လွှမ်းမိုးတတ်လို့ ကျွန်တော်တို့ထဲကတစ်ယောက်ကို ဆန့်ကျင်ဘက်ရှုထောင့်ကနေ သုံးသပ်ခိုင်းကြည့်ရင် ကောင်းမယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Forget the user feedback—let's just ship it.",
+          "textMm": "အသုံးပြုသူတုံ့ပြန်ချက်တွေ မေ့လိုက်ပါ—ဒီအတိုင်းပဲ ထုတ်လိုက်ကြရအောင်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Maybe our original idea is terrible and we wasted our time.",
+          "textMm": "ကျွန်တော်တို့မူလစိတ်ကူးက ဆိုးရွားပြီး အချိန်ကုန်ခဲ့တာဖြစ်မယ်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Masterful leadership! Framing bias as universal and proposing a structured devil's advocate keeps the room psychologically safe.",
+      "feedbackMm": "ခေါင်းဆောင်မှုအလွန်ကောင်းပါတယ်။ ဘက်လိုက်မှုသည် လူတိုင်းကြုံရတတ်ကြောင်း ဖော်ပြပြီး ဆန့်ကျင်ဘက်ရှုထောင့်သုံးသပ်သူတစ်ဦး သတ်မှတ်ခြင်းက အဖွဲ့အတွက် အကျိုးရှိစေသည်။"
+    },
+    {
+      "id": "c1-u4-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Behavioral Concepts to Real Effects",
+      "titleMm": "အပြုအမူဆိုင်ရာ သဘောတရားများကို လက်တွေ့သက်ရောက်မှုနှင့် တွဲစပ်ပါ",
+      "promptEn": "Match each behavioral-economics concept to its everyday business symptom.",
+      "promptMm": "သဘောတရားတစ်ခုချင်းစီကို လုပ်ငန်းခွင်လက်တွေ့လက္ခဏာနှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "loss aversion",
+          "rightMm": "အမြတ်ရမည့်အခွင့်အလမ်းထက် လက်ရှိဆုံးရှုံးမှုကို ပိုမိုကြောက်ရွံ့ခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "choice overload",
+          "rightMm": "ရွေးချယ်စရာများလွန်းသဖြင့် ဘာမှမရွေးဘဲ ရွှေ့ဆိုင်းသွားခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "confirmation bias",
+          "rightMm": "မိမိယုံကြည်ချက်နှင့်ကိုက်ညီသော ဒေတာကိုသာ ရွေးချယ်မြင်ခြင်း"
+        },
+        {
+          "id": "p4",
+          "leftEn": "mental heuristic",
+          "rightMm": "အချိန်ကျပ်ချိန်တွင် ဈေးနှုန်းကြည့်၍ အရည်အသွေးအမြန်ဆုံးဖြတ်ခြင်း"
+        }
+      ],
+      "feedbackEn": "All four matched accurately!",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l3-s9",
+      "type": "word_order",
+      "titleEn": "Construct a 'Such is' Observation",
+      "titleMm": "'Such is' သုံးသပ်ချက်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to build an emphatic 'Such is…' sentence.",
+      "promptMm": "'Such is…' အလေးပေးဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "ဆုံးရှုံးမှုရှောင်ကြဉ်စိတ်၏ ဆွဲအားကြီးမားလွန်းသဖြင့် အဖွဲ့များသည် ရှုံးနေသောစီမံကိန်းများကို ဆက်လက်ရန်ပုံငွေထည့်တတ်ကြသည်။",
+      "scrambledWords": [
+        "pull",
+        "loss",
+        "fund",
+        "Such",
+        "that",
+        "failing",
+        "of",
+        "the",
+        "teams",
+        "is",
+        "aversion",
+        "projects."
+      ],
+      "correctOrder": [
+        "Such",
+        "is",
+        "the",
+        "pull",
+        "of",
+        "loss",
+        "aversion",
+        "that",
+        "teams",
+        "fund",
+        "failing",
+        "projects."
+      ],
+      "feedbackEn": "Sharp, persuasive, and unmistakably C1!",
+      "feedbackMm": "ထက်မြက်ပြီး ဆွဲဆောင်မှုရှိသော C1 ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "c1-u4-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "စကားပြောသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "So pervasive is confirmation bias that...",
+          "mm": "မိမိအမြင်ကိုသာထောက်ခံသော ဘက်လိုက်မှုသည် အလွန်လွှမ်းမိုးနေသဖြင့် ..."
+        },
+        {
+          "en": "Such is the pull of sunk-cost aversion that...",
+          "mm": "ကုန်ကျပြီးစရိတ်ဘက်လိုက်မှု၏ ဆွဲအားကြီးမားလွန်းသဖြင့် ..."
+        },
+        {
+          "en": "simplifying the default choice removes cognitive friction",
+          "mm": "ပုံသေရွေးချယ်မှုကို ရိုးရှင်းအောင်လုပ်ခြင်းက တွေးခေါ်မှုဝန်ထုပ်ဝန်ပိုးကို ဖယ်ရှားပေးသည်"
+        }
+      ],
+      "closingNoteEn": "Next, read a behavioral-policy essay on how subtle nudges often outperform rigid mandates.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ညင်သာသောလမ်းညွှန်ချက် (Nudge) များက တင်းကျပ်သောအမိန့်များထက် ဘာကြောင့်ပိုမိုထိရောက်တတ်သလဲဆိုသည့် ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

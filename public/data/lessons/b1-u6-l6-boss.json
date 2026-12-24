@@ -1,0 +1,248 @@
+{
+  "lessonId": "b1-u6-l6",
+  "unitId": "b1-u6",
+  "level": "B1",
+  "skill": "boss_quiz",
+  "titleEn": "Reporting Conversations & Updates: Unit Boss Quiz",
+  "titleMm": "စကားပြောများနှင့် အကြောင်းကြားချက်များကို ပြန်လည်ပြောပြခြင်း — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "b1-u7-l1",
+  "slides": [
+    {
+      "id": "b1-u6-l6-q1",
+      "type": "mcq",
+      "titleEn": "Boss Question 1",
+      "titleMm": "Boss မေးခွန်း (၁)",
+      "promptEn": "Choose the grammatically correct reported speech sentence.",
+      "promptMm": "သဒ္ဒါမှန်ကန်သော Reported Speech ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "The client said me that the shipment was late."
+        },
+        {
+          "id": "b",
+          "textEn": "The client told to me that the shipment was late."
+        },
+        {
+          "id": "c",
+          "textEn": "The client told me that the shipment was late."
+        },
+        {
+          "id": "d",
+          "textEn": "The client told that the shipment was late."
+        }
+      ],
+      "correctOptionId": "c",
+      "feedbackEn": "Correct! 'told me that...' takes the listener directly with no 'to'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'told me that...' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l6-q2",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 2",
+      "titleMm": "Boss မေးခွန်း (၂)",
+      "promptEn": "Report: \"I can send the export certificates tomorrow.\" Type the two missing words.",
+      "promptMm": "\"I can send the export certificates tomorrow.\" ကို ပြန်ပြောဖို့ လိုနေတဲ့ စကားလုံး (၂) လုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "He said that he ",
+        " ",
+        " the export certificates the next day."
+      ],
+      "correctAnswers": [
+        "could",
+        "send"
+      ],
+      "hintMm": "'can' ကို နောက်ဆုတ်ရင် 'could' ဖြစ်ပြီး နောက်မှာ 'send' လိုက်ရပါတယ်။",
+      "feedbackEn": "Spot on! 'can send' backshifts to 'could send'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'could send' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l6-q3",
+      "type": "word_order",
+      "titleEn": "Boss Question 3",
+      "titleMm": "Boss မေးခွန်း (၃)",
+      "promptEn": "Arrange the words to report a negative warning.",
+      "promptMm": "တားမြစ်သတိပေးချက်ကို ပြန်ပြောတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "IT ဌာနက ကျွန်တော်တို့ကို မသိတဲ့လင့်ခ်တွေ မနှိပ်ဖို့ သတိပေးခဲ့တယ်။",
+      "scrambledWords": [
+        "click",
+        "IT",
+        "unknown",
+        "warned",
+        "not",
+        "us",
+        "links.",
+        "to"
+      ],
+      "correctOrder": [
+        "IT",
+        "warned",
+        "us",
+        "not",
+        "to",
+        "click",
+        "unknown",
+        "links."
+      ],
+      "feedbackEn": "Clean structure! 'warned us not to + V1'.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'not to click' အစီအစဉ် မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l6-q4",
+      "type": "true_false",
+      "titleEn": "Boss Question 4",
+      "titleMm": "Boss မေးခွန်း (၄)",
+      "promptEn": "Decide if the following reported question is grammatically True (correct) or False (incorrect).",
+      "promptMm": "အောက်ပါ reported question ဝါကျ သဒ္ဒါမှန်သလား၊ မှားသလား ရွေးပါ။",
+      "statementEn": "The sentence 'She asked me where did I buy my laptop' is grammatically correct.",
+      "statementMm": "'She asked me where did I buy my laptop' ဆိုတဲ့ဝါကျက သဒ္ဒါမှန်ကန်သည်။",
+      "correctAnswer": false,
+      "feedbackEn": "False! Reported questions use statement word order with NO 'did'—it should be 'She asked me where I had bought / bought my laptop.'",
+      "feedbackMm": "မှားပါတယ်။ Reported question မှာ 'did' မသုံးဘဲ 'where I bought my laptop' လို့ သာမန်ဝါကျအစီအစဉ်အတိုင်း ရေးရပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l6-q5",
+      "type": "match_pairs",
+      "titleEn": "Boss Question 5",
+      "titleMm": "Boss မေးခွန်း (၅)",
+      "promptEn": "Match each reporting verb with its exact meaning.",
+      "promptMm": "Reporting verb တစ်ခုချင်းစီကို မှန်ကန်တဲ့ အဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "clarify",
+          "rightText": "Make a confusing point clear"
+        },
+        {
+          "id": "b2",
+          "leftText": "remind",
+          "rightText": "Help someone remember to do something"
+        },
+        {
+          "id": "b3",
+          "leftText": "warn",
+          "rightText": "Alert someone about a risk or mistake"
+        },
+        {
+          "id": "b4",
+          "leftText": "guarantee",
+          "rightText": "Give a firm promise that something will happen"
+        }
+      ],
+      "feedbackEn": "Awesome vocabulary mastery!",
+      "feedbackMm": "ဝေါဟာရအားလုံး မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l6-q6",
+      "type": "mcq",
+      "titleEn": "Boss Question 6 (Audio)",
+      "titleMm": "Boss မေးခွန်း (၆ — အသံနားထောင်ပါ)",
+      "promptEn": "Listen to the voice message. What did the HR manager ask the team to do?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ HR မန်နေဂျာက အဖွဲ့သားတွေကို ဘာလုပ်ဖို့ တောင်းဆိုသွားသလဲ။",
+      "audioText": "Quick update from HR: Daw Mya told me that the annual health checkup would take place next Thursday, and she reminded everyone to bring their staff ID cards.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Cancel the annual health checkup"
+        },
+        {
+          "id": "b",
+          "textEn": "Bring their staff ID cards next Thursday"
+        },
+        {
+          "id": "c",
+          "textEn": "Work from home next Thursday"
+        },
+        {
+          "id": "d",
+          "textEn": "Email their doctor before Monday"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She reminded everyone to bring their staff ID cards for next Thursday's checkup.",
+      "feedbackMm": "မှန်ပါတယ်။ နောက်တစ်ပတ် ကြာသပတေးနေ့ ကျန်းမာရေးစစ်ဆေးမှုအတွက် ဝန်ထမ်းကတ် (staff ID) ယူလာဖို့ သတိပေးသွားတာပါ။"
+    },
+    {
+      "id": "b1-u6-l6-q7",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 7",
+      "titleMm": "Boss မေးခွန်း (၇)",
+      "promptEn": "Type the missing word to report this Yes/No question: \"Did the samples arrive?\"",
+      "promptMm": "\"Did the samples arrive?\" ကို ပြန်ပြောဖို့ လိုနေတဲ့ စကားလုံး ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "He asked me ",
+        " the samples had arrived safely."
+      ],
+      "correctAnswers": [
+        "if"
+      ],
+      "hintMm": "Yes/No မေးခွန်းအတွက် စာလုံး (၂) လုံးပါ ဆက်စကားလုံး (if) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Perfect! 'He asked me if the samples had arrived safely.'",
+      "feedbackMm": "မှန်ပါတယ်။ 'if' မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l6-q8",
+      "type": "mcq",
+      "titleEn": "Boss Question 8",
+      "titleMm": "Boss မေးခွန်း (၈)",
+      "promptEn": "How is the past-tense verb 'said' pronounced in natural English?",
+      "promptMm": "အတိတ်ကာလကြိယာ 'said' ကို သဘာဝကျတဲ့ အင်္ဂလိပ်အသံထွက်မှာ ဘယ်လိုထွက်သလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Rhyming with 'paid' (/seɪd/)"
+        },
+        {
+          "id": "b",
+          "textEn": "Rhyming with 'bed' (/sed/)"
+        },
+        {
+          "id": "c",
+          "textEn": "Rhyming with 'seed' (/siːd/)"
+        },
+        {
+          "id": "d",
+          "textEn": "Rhyming with 'side' (/saɪd/)"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Spot on! 'said' rhymes with 'bed' (/sed/).",
+      "feedbackMm": "မှန်ပါတယ်။ 'said' ကို 'bed' နဲ့အသံတူတဲ့ 'ဆက်ဒ်' (/sed/) လို့ ထွက်ပါတယ်။"
+    },
+    {
+      "id": "b1-u6-l6-q9",
+      "type": "word_order",
+      "titleEn": "Boss Question 9",
+      "titleMm": "Boss မေးခွန်း (၉)",
+      "promptEn": "Arrange the words to report a supplier's promise.",
+      "promptMm": "Supplier ရဲ့ ကတိစကားကို ပြန်ပြောတဲ့ဝါကျ စီပါ။",
+      "meaningMm": "Supplier က ၁၅ ရက်အတွင်း ငွေရှင်းပေးဖို့ အာမခံမယ်လို့ ကတိပေးခဲ့တယ်။",
+      "scrambledWords": [
+        "within",
+        "promised",
+        "guarantee",
+        "fifteen",
+        "He",
+        "payment",
+        "to",
+        "days."
+      ],
+      "correctOrder": [
+        "He",
+        "promised",
+        "to",
+        "guarantee",
+        "payment",
+        "within",
+        "fifteen",
+        "days."
+      ],
+      "feedbackEn": "B1 Unit 6 Boss Quiz mastered! You can now report conversations, promises, warnings, and questions accurately.",
+      "feedbackMm": "B1 Unit 6 Boss Quiz ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။ အခု တစ်ဆင့်စကားတွေနဲ့ အကြောင်းကြားချက်တွေကို တိကျမှန်ကန်စွာ ပြန်ပြောနိုင်ပါပြီ။"
+    }
+  ]
+}

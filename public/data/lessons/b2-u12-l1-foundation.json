@@ -1,0 +1,229 @@
+{
+  "lessonId": "b2-u12-l1",
+  "unitId": "b2-u12",
+  "level": "B2",
+  "skill": "foundation",
+  "titleEn": "Diplomacy, Consensus & Inverted Conditionals",
+  "titleMm": "သံတမန်ရေးရာ ညှိနှိုင်းမှု၊ ဘုံသဘောတူညီချက်နှင့် Inverted Conditionals",
+  "xpReward": 20,
+  "nextLessonId": "b2-u12-l2",
+  "slides": [
+    {
+      "id": "b2-u12-l1-s1",
+      "type": "intro",
+      "titleEn": "B2 Capstone: Global Leadership & Diplomacy",
+      "titleMm": "B2 အနှစ်ချုပ် - ကမ္ဘာလုံးဆိုင်ရာ ဦးဆောင်မှုနှင့် သံတမန်ရေးရာ ညှိနှိုင်းမှု",
+      "scenarioEn": "In your final B2 unit, step into a regional leadership roundtable where you must align diverse stakeholders, present pragmatic contingency plans, and communicate with C1-ready precision.",
+      "scenarioMm": "B2 အဆင့်၏ နောက်ဆုံးယူနစ်တွင် ဒေသတွင်းခေါင်းဆောင်မှု စားပွဲဝိုင်းတစ်ခု၌ မတူညီသော ပါဝင်ပတ်သက်သူများကို ညှိနှိုင်းစုစည်းပြီး လက်တွေ့ကျသော အရန်အစီအစဉ်များကို C1 အဆင့်သို့ တက်လှမ်းနိုင်အောင် တိကျစွာတင်ပြတတ်စေမည်။",
+      "goalEn": "Master 6 leadership & diplomacy terms and use inverted conditionals ('Should…', 'Had…') for executive precision.",
+      "goalMm": "ဦးဆောင်မှုနှင့် သံတမန်ရေးရာ ဝေါဟာရ ၆ လုံးနှင့် Inverted Conditionals ('Should…', 'Had…') သဒ္ဒါပုံစံများကို ကျွမ်းကျင်စွာအသုံးပြုနိုင်ရန်။",
+      "previewWords": [
+        "consensus",
+        "diplomacy",
+        "stakeholder",
+        "mandate",
+        "pragmatic",
+        "resilience"
+      ]
+    },
+    {
+      "id": "b2-u12-l1-s2",
+      "type": "foundation_vocab",
+      "titleEn": "Executive Leadership & Diplomacy Vocabulary",
+      "titleMm": "ဦးဆောင်မှုနှင့် သံတမန်ရေးရာ အဓိကဝေါဟာရများ",
+      "cards": [
+        {
+          "en": "consensus",
+          "ipa": "/kənˈsen.səs/",
+          "mm": "ဘုံသဘောတူညီချက်",
+          "exampleEn": "After two days of dialogue, the delegates reached a broad consensus on the roadmap.",
+          "exampleMm": "နှစ်ရက်ကြာ ဆွေးနွေးပြီးနောက် ကိုယ်စားလှယ်များသည် လမ်းပြမြေပုံအပေါ် ကျယ်ပြန့်သော ဘုံသဘောတူညီချက် ရရှိခဲ့သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "diplomacy",
+          "ipa": "/dɪˈpləʊ.mə.si/",
+          "mm": "သံတမန်ရေးရာ လိမ္မာပါးနပ်မှု",
+          "exampleEn": "Resolving a cross-border dispute requires patience, listening, and quiet diplomacy.",
+          "exampleMm": "နယ်စပ်ဖြတ်ကျော်အငြင်းပွားမှုတစ်ခုကို ဖြေရှင်းရာတွင် စိတ်ရှည်မှု၊ နားထောင်မှုနှင့် လိမ္မာပါးနပ်သော သံတမန်ရေးရာကျွမ်းကျင်မှု လိုအပ်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "stakeholder",
+          "ipa": "/ˈsteɪkˌhəʊl.dər/",
+          "mm": "သက်ဆိုင်ရာပါဝင်ပတ်သက်သူ",
+          "exampleEn": "Every local stakeholder should have a voice before major infrastructure projects begin.",
+          "exampleMm": "အခြေခံအဆောက်အအုံစီမံကိန်းကြီးများ မစတင်မီ ဒေသခံပါဝင်ပတ်သက်သူတိုင်း၏ အသံကို နားထောင်သင့်သည်။",
+          "partOfSpeech": "noun"
+        },
+        {
+          "en": "mandate",
+          "ipa": "/ˈmæn.deɪt/",
+          "mm": "တရားဝင်လုပ်ပိုင်ခွင့် / တာဝန်ပေးအပ်ချက်",
+          "exampleEn": "The task force was given a clear mandate to strengthen regional disaster preparedness.",
+          "exampleMm": "အထူးလုပ်ငန်းအဖွဲ့ကို ဒေသတွင်းသဘာဝဘေးအန္တရာယ် ကြိုတင်ပြင်ဆင်မှုမြှင့်တင်ရန် တိကျသောလုပ်ပိုင်ခွင့် ပေးအပ်ခဲ့သည်။",
+          "partOfSpeech": "noun / verb"
+        },
+        {
+          "en": "pragmatic",
+          "ipa": "/præɡˈmæt.ɪk/",
+          "mm": "လက်တွေ့ကျသော",
+          "exampleEn": "We need a pragmatic solution that works within our current budget rather than an ideal theory.",
+          "exampleMm": "စိတ်ကူးယဉ်သီအိုရီထက် လက်ရှိဘတ်ဂျက်အတွင်း အမှန်တကယ်အလုပ်ဖြစ်မည့် လက်တွေ့ကျသော အဖြေတစ်ခု လိုအပ်သည်။",
+          "partOfSpeech": "adjective"
+        },
+        {
+          "en": "resilience",
+          "ipa": "/rɪˈzɪl.jəns/",
+          "mm": "ကြံ့ကြံ့ခံနိုင်စွမ်း / ပြန်လည်ထူထောင်နိုင်စွမ်း",
+          "exampleEn": "Diversifying supply chains greatly improved the region's economic resilience.",
+          "exampleMm": "ထောက်ပံ့ရေးကွင်းဆက်များကို ဖြန့်ကြက်ထားခြင်းက ဒေသ၏ စီးပွားရေးကြံ့ကြံ့ခံနိုင်စွမ်းကို များစွာတိုးတက်စေခဲ့သည်။",
+          "partOfSpeech": "noun"
+        }
+      ]
+    },
+    {
+      "id": "b2-u12-l1-s3",
+      "type": "foundation_grammar",
+      "titleEn": "Inverted Conditionals for Formal Leadership",
+      "titleMm": "တရားဝင်ခေါင်းဆောင်မှုအသုံးအနှုန်း Inverted Conditionals",
+      "ruleTitleEn": "'Should + S + V1' (Type 1) & 'Had + S + V3' (Type 3)",
+      "ruleTitleMm": "'Should + S + V1' နှင့် 'Had + S + V3' ရှေ့နောက်ပြောင်းဝါကျများ",
+      "explanationEn": "In formal speeches, diplomatic memos, and executive briefings, dropping 'if' and inverting 'Should' (possible future contingency) or 'Had' (past unreal reflection) makes your English sound authoritative and C1-ready.",
+      "explanationMm": "တရားဝင်မိန့်ခွန်းများ၊ သံတမန်ရေးရာမှတ်တမ်းများနှင့် အမှုဆောင်အစီရင်ခံစာများတွင် 'If' ကိုဖြုတ်၍ 'Should + S + V1' (အနာဂတ်အခြေအနေတစ်ခု ဖြစ်ပေါ်လာခဲ့သော်) သို့မဟုတ် 'Had + S + V3' (အတိတ်ကသာ ... ခဲ့မယ်ဆိုရင်) ဟု ရှေ့နောက်ပြောင်းသုံးခြင်းက အလွန်တည်ငြိမ်ခံ့ညားသော C1 အဆင့်သို့ တက်လှမ်းစေသည်။",
+      "formula": "Should + S + V1, S + will/can + V1 | Had + S + V3, S + would have + V3",
+      "examples": [
+        {
+          "en": "Should funding be delayed, we will activate our pragmatic phased rollout.",
+          "mm": "ရန်ပုံငွေ နှောင့်နှေးခဲ့သည်ရှိသော် လက်တွေ့ကျသော အဆင့်လိုက်အကောင်အထည်ဖော်မှုကို စတင်ပါမည်။"
+        },
+        {
+          "en": "Had we ignored local stakeholders, the initiative would have lost public trust.",
+          "mm": "ဒေသခံပါဝင်ပတ်သက်သူများကိုသာ လျစ်လျူရှုခဲ့မိလျှင် စီမံကိန်းသည် ပြည်သူ့ယုံကြည်မှု ဆုံးရှုံးသွားခဲ့မည်ဖြစ်သည်။"
+        },
+        {
+          "en": "It is imperative that every delegate respect the shared mandate.",
+          "mm": "ကိုယ်စားလှယ်တိုင်း ဘုံတာဝန်ပေးအပ်ချက်ကို လေးစားလိုက်နာရန် အလွန်အရေးကြီးပါသည်။"
+        }
+      ]
+    },
+    {
+      "id": "b2-u12-l1-s4",
+      "type": "mcq",
+      "titleEn": "Choose the Right Executive Term",
+      "titleMm": "တိကျသော ခေါင်းဆောင်မှုဝေါဟာရကို ရွေးပါ",
+      "promptEn": "Which word best fits: 'Instead of chasing an unrealistic ideal, the committee proposed a ___ three-month pilot.'",
+      "promptMm": "ဝါကျအတွက် အသင့်တော်ဆုံး စကားလုံးကို ရွေးချယ်ပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "pragmatic",
+          "textMm": "လက်တွေ့ကျသော"
+        },
+        {
+          "id": "b",
+          "textEn": "derivative",
+          "textMm": "မှီငြမ်းကူးယူထားသော"
+        },
+        {
+          "id": "c",
+          "textEn": "mandate",
+          "textMm": "တရားဝင်လုပ်ပိုင်ခွင့်"
+        },
+        {
+          "id": "d",
+          "textEn": "consensus",
+          "textMm": "ဘုံသဘောတူညီချက်"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on! 'Pragmatic' means practical, realistic, and focused on what actually works.",
+      "feedbackMm": "မှန်ပါတယ်။ 'pragmatic' ဆိုသည်မှာ လက်တွေ့အခြေအနေနှင့် ကိုက်ညီပြီး အမှန်တကယ်အလုပ်ဖြစ်သော နည်းလမ်းကို ဆိုလိုသည်။",
+      "srsSeed": {
+        "en": "pragmatic",
+        "mm": "လက်တွေ့ကျသော",
+        "exampleEn": "We need a pragmatic solution that works within our current budget."
+      }
+    },
+    {
+      "id": "b2-u12-l1-s5",
+      "type": "fill_blank",
+      "titleEn": "Complete the Inverted Conditional",
+      "titleMm": "Inverted Conditional ဝါကျကို ဖြည့်စွက်ပါ",
+      "promptEn": "Type the missing auxiliary verb to form a formal past unreal conditional without 'if'.",
+      "promptMm": "'If' မပါဘဲ အတိတ်အခြေအနေကို ပြန်လည်သုံးသပ်သည့် ကြိယာအကူကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " the committee consulted community leaders earlier, the consensus would have been reached weeks ago."
+      ],
+      "correctAnswers": [
+        "Had"
+      ],
+      "hintMm": "'If the committee had consulted...' ကို ရှေ့နောက်ပြောင်းပါ (H...)",
+      "feedbackEn": "Correct! 'Had + Subject + V3' replaces 'If + Subject + had + V3' seamlessly in formal English.",
+      "feedbackMm": "မှန်ကန်ပါတယ်။ 'Had + Subject + V3' သည် တရားဝင်အင်္ဂလိပ်စာတွင် 'If + Subject + had + V3' အစား သုံးသောပုံစံဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u12-l1-s6",
+      "type": "word_order",
+      "titleEn": "Build a Diplomatic Contingency Plan",
+      "titleMm": "သံတမန်ရေးရာ အရန်အစီအစဉ်ဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Arrange the words to form an inverted future conditional.",
+      "promptMm": "အနာဂတ်အရန်အစီအစဉ်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "မမျှော်လင့်သော နှောင့်နှေးမှုတစ်ခုခု ပေါ်ပေါက်လာခဲ့သော် ကျွန်ုပ်တို့သည် ပါဝင်ပတ်သက်သူအားလုံးကို ချက်ချင်းအကြောင်းကြားပါမည်။",
+      "scrambledWords": [
+        "we",
+        "arise,",
+        "Should",
+        "all",
+        "notify",
+        "any",
+        "immediately.",
+        "will",
+        "stakeholders",
+        "delays"
+      ],
+      "correctOrder": [
+        "Should",
+        "any",
+        "delays",
+        "arise,",
+        "we",
+        "will",
+        "notify",
+        "all",
+        "stakeholders",
+        "immediately."
+      ],
+      "feedbackEn": "Authoritative and concise! 'Should any delays arise…' is classic diplomatic and executive phrasing.",
+      "feedbackMm": "တည်ငြိမ်ခံ့ညားပြီး ကျစ်လျစ်သော ဝါကျဖြစ်ပါတယ်။"
+    },
+    {
+      "id": "b2-u12-l1-s7",
+      "type": "recap",
+      "titleEn": "Foundation Recap",
+      "titleMm": "အခြေခံသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "consensus / diplomacy / stakeholder",
+          "mm": "ဘုံသဘောတူညီချက် / သံတမန်ရေးရာကျွမ်းကျင်မှု / ပါဝင်ပတ်သက်သူ"
+        },
+        {
+          "en": "mandate / pragmatic / resilience",
+          "mm": "တရားဝင်လုပ်ပိုင်ခွင့် / လက်တွေ့ကျသော / ကြံ့ကြံ့ခံနိုင်စွမ်း"
+        },
+        {
+          "en": "Should + S + V1, S + will/can + V1",
+          "mm": "... ဖြစ်ပေါ်လာခဲ့သော် ... ဆောင်ရွက်ပါမည်"
+        },
+        {
+          "en": "Had + S + V3, S + would have + V3",
+          "mm": "... သာ ခဲ့မယ်ဆိုရင် ... ဖြစ်ခဲ့မှာပါ"
+        }
+      ],
+      "closingNoteEn": "Next, listen to a regional ASEAN-style summit roundtable building consensus across delegates.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် ဒေသတွင်းထိပ်သီးဆွေးနွေးပွဲတစ်ခု၌ ကိုယ်စားလှယ်များ ဘုံသဘောတူညီချက်ရအောင် ညှိနှိုင်းနေပုံကို နားထောင်ပါမည်။"
+    }
+  ]
+}

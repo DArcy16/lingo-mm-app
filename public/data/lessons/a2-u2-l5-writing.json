@@ -1,0 +1,127 @@
+{
+  "lessonId": "a2-u2-l5",
+  "unitId": "a2-u2",
+  "level": "A2",
+  "skill": "writing",
+  "titleEn": "Travel & Transport: Sentence Writing",
+  "titleMm": "ခရီးသွားခြင်းနှင့် သယ်ယူပို့ဆောင်ရေး — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "a2-u2-l6",
+  "slides": [
+    {
+      "id": "a2-u2-l5-s1",
+      "type": "intro",
+      "titleEn": "Write Clear Travel Comparisons",
+      "titleMm": "ခရီးသွားနှိုင်းယှဉ်ချက်များ ရေးသားခြင်း",
+      "scenarioEn": "In Myanmar, 'ထက်' (than) comes right after the second item and the adjective comes last. In English, put the comparative adjective BEFORE 'than'!",
+      "scenarioMm": "မြန်မာလိုမှာ 'ကားထက် ပိုမြန်တယ်' လို့ 'ထက်' ကို အရင်ထားပြီး နာမဝိသေသနကို နောက်ဆုံးထားပါတယ်။ အင်္ဂလိပ်လိုမှာတော့ 'faster than a bus' လို့ နှိုင်းယှဉ်စကားလုံးကို 'than' ရဲ့ အရှေ့မှာ ထားရေးရပါတယ်။",
+      "goalEn": "Write accurate comparative sentences and a short paragraph comparing two transport options.",
+      "goalMm": "နှိုင်းယှဉ်ဝါကျတွေကို မှန်ကန်စွာရေးပြီး ခရီးသွားနည်းလမ်းနှစ်ခုကို ယှဉ်ပြတဲ့ စာပိုဒ်တိုလေး ရေးတတ်လာပါမယ်။",
+      "previewWords": [
+        { "word": "cheaper than", "mm": "...ထက် ပိုဈေးသက်သာသော", "phonetic": "ချိပ်ပါ သန်း" },
+        { "word": "more comfortable", "mm": "ပိုသက်သောင့်သက်သာရှိသော", "phonetic": "မော(ရ်) ကမ်ဖော်တေဘယ်လ်" },
+        { "word": "prefer", "mm": "ပိုနှစ်သက်သည်", "phonetic": "ပရီဖား" }
+      ]
+    },
+    {
+      "id": "a2-u2-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "Burmese vs. English Comparisons",
+      "titleMm": "မြန်မာနှင့် အင်္ဂလိပ် နှိုင်းယှဉ်ဝါကျ အစီအစဉ်",
+      "patternTitleEn": "Item A + is + Comparative + than + Item B",
+      "patternTitleMm": "အရာ (က) + is + နှိုင်းယှဉ်စကားလုံး + than + အရာ (ခ)",
+      "burmeseOrderBlocks": [
+        { "label": "Item A", "textMm": "လေယာဉ်က", "role": "subject" },
+        { "label": "Item B + than", "textMm": "ဘတ်စ်ကားထက်", "role": "object" },
+        { "label": "Comparative", "textMm": "ပိုမြန်တယ်။", "role": "verb" }
+      ],
+      "englishOrderBlocks": [
+        { "label": "Item A", "textEn": "A plane", "role": "subject" },
+        { "label": "Verb", "textEn": "is", "role": "verb" },
+        { "label": "Comparative + than", "textEn": "faster than", "role": "other" },
+        { "label": "Item B", "textEn": "a bus.", "role": "object" }
+      ],
+      "noteMm": "အင်္ဂလိပ်လိုနှိုင်းယှဉ်ရင် 'is + faster/more comfortable + than' ကို အလယ်မှာထားပြီး ယှဉ်မယ့်အရာ (a bus) ကို နောက်ဆုံးမှာ ထားရေးပါ။"
+    },
+    {
+      "id": "a2-u2-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၁)",
+      "promptEn": "Put the tiles in order to compare the morning bus and the flight.",
+      "promptMm": "မနက်ကားက လေယာဉ်ထက် ပိုဈေးသက်သာတယ်လို့ ပြောတဲ့ဝါကျစီပါ။",
+      "meaningMm": "မနက်ဘတ်စ်ကားက လေယာဉ်ထက် ပိုဈေးသက်သာတယ်။",
+      "scrambledWords": ["than the flight.", "cheaper", "is", "The morning bus"],
+      "correctOrder": ["The morning bus", "is", "cheaper", "than the flight."],
+      "feedbackEn": "Spot on! 'The morning bus' + 'is' + 'cheaper' + 'than the flight.'",
+      "feedbackMm": "အစီအစဉ်အရမ်းမှန်ပါတယ်! 'The morning bus is cheaper than the flight.' လို့ ရေးရပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၂)",
+      "mode": "wordbank",
+      "promptEn": "Choose the right word before the long adjective 'comfortable'.",
+      "promptMm": "ရှည်တဲ့နာမဝိသေသန 'comfortable' ရှေ့မှာ မှန်တဲ့စကားလုံးကို ဖြည့်ပါ။",
+      "sentenceParts": ["The express train is ", " comfortable than the local bus."],
+      "correctAnswers": ["more"],
+      "wordBank": ["more", "much", "very"],
+      "hintMm": "'...than' နဲ့ နှိုင်းယှဉ်တဲ့အခါ 'comfortable' ရှေ့မှာ 'more' သုံးပါတယ်။",
+      "feedbackEn": "Correct! 'more comfortable than' is the exact comparative pattern.",
+      "feedbackMm": "မှန်ပါတယ်! ရှည်တဲ့စကားလုံးနဲ့ နှိုင်းယှဉ်ရင် 'more comfortable than' လို့ သုံးရပါတယ်။",
+      "srsSeed": {
+        "term": "more comfortable than",
+        "meaningMm": "...ထက် ပိုသက်သောင့်သက်သာရှိသော",
+        "exampleEn": "The express train is more comfortable than the local bus."
+      }
+    },
+    {
+      "id": "a2-u2-l5-s5",
+      "type": "word_order",
+      "titleEn": "Guided Builder 3",
+      "titleMm": "ဝါကျတည်ဆောက်ခြင်း (၃)",
+      "promptEn": "Arrange the tiles to make a polite check-in request.",
+      "promptMm": "ဒီအိတ်ကို အပ်နှံလို့ရမလားလို့ ယဉ်ယဉ်ကျေးကျေးမေးတဲ့ ဝါကျစီပါ။",
+      "meaningMm": "ဒီအိတ်ကို အပ်နှံလို့ရမလားခင်ဗျ/ရှင့်?",
+      "scrambledWords": ["this bag, please?", "check in", "Could I"],
+      "correctOrder": ["Could I", "check in", "this bag, please?"],
+      "feedbackEn": "Polite and clear! 'Could I check in this bag, please?'",
+      "feedbackMm": "ယဉ်ကျေးပြီး အရမ်းမှန်ပါတယ်! 'Could I check in this bag, please?' လို့ ပြောနိုင်ပါတယ်။"
+    },
+    {
+      "id": "a2-u2-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Free Write: Compare Two Ways to Travel",
+      "titleMm": "ကိုယ်တိုင်ရေးသားခြင်း — ခရီးသွားနည်းလမ်း နှစ်ခုနှိုင်းယှဉ်ခြင်း",
+      "promptEn": "Write 3–4 sentences comparing two ways to travel in Myanmar (e.g., bus vs. plane, or train vs. car) and say which one you prefer. Include 'travel' and 'than'.",
+      "promptMm": "မြန်မာပြည်တွင်း ခရီးသွားနည်းလမ်း နှစ်ခု (ဥပမာ — ကား နဲ့ လေယာဉ်) ကို နှိုင်းယှဉ်ပြီး သင်ဘယ်တစ်ခုပိုကြိုက်လဲ 'travel' နဲ့ 'than' သုံးပြီး ဝါကျ ၃–၄ ကြောင်း ရေးကြည့်ပါ။",
+      "minWords": 15,
+      "placeholderEn": "I often travel between Yangon and Mandalay. A plane is faster than an express bus, but...",
+      "requiredKeywords": ["than", "travel"],
+      "selfCheckItems": [
+        { "en": "I used at least one comparative ('faster than', 'cheaper than', or 'more ... than').", "mm": "နှိုင်းယှဉ်ပုံစံ အနည်းဆုံး ၁ ခု ('faster than', 'cheaper than', 'more ... than') ထည့်သုံးထားတယ်။" },
+        { "en": "I avoided double comparatives like 'more faster'.", "mm": "'more faster' လို နှစ်ထပ်မမှားအောင် သတိထားရေးထားတယ်။" },
+        { "en": "I stated which transport option I prefer and why.", "mm": "ကိုယ်ဘယ်တစ်ခု ပိုကြိုက်လဲနဲ့ အကြောင်းရင်းကို ထည့်ရေးထားတယ်။" }
+      ],
+      "modelAnswerEn": "When I travel from Yangon to Mandalay, I usually compare the plane and the express bus. A plane is much faster than a bus, but the overnight bus is cheaper than a flight. I prefer the express bus because it is comfortable and saves money.",
+      "modelAnswerMm": "ရန်ကုန်ကနေ မန္တလေးကို ခရီးသွားတဲ့အခါ လေယာဉ်နဲ့ အဝေးပြေးကားကို နှိုင်းယှဉ်ကြည့်လေ့ရှိတယ်။ လေယာဉ်က ကားထက် အများကြီးပိုမြန်ပေမဲ့ ညကားက လေယာဉ်ထက် ပိုဈေးသက်သာတယ်။ သက်သောင့်သက်သာရှိပြီး ငွေလည်းချွေတာနိုင်လို့ အဝေးပြေးကားကို ပိုကြိုက်ပါတယ်။",
+      "feedbackEn": "Great comparison! Check your paragraph against the model answer.",
+      "feedbackMm": "နှိုင်းယှဉ်ရေးသားပုံ အရမ်းကောင်းပါတယ်! နမူနာအဖြေလေးနဲ့ ယှဉ်ကြည့်ပြီး ပြန်စစ်ကြည့်ပါဦး။"
+    },
+    {
+      "id": "a2-u2-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ဝါကျရေးသားခြင်း အနှစ်ချုပ်",
+      "cheatSheet": [
+        { "en": "A plane is faster than a bus.", "mm": "လေယာဉ်က ဘတ်စ်ကားထက် ပိုမြန်တယ်။" },
+        { "en": "The morning bus is cheaper than the flight.", "mm": "မနက်ကားက လေယာဉ်ထက် ပိုဈေးသက်သာတယ်။" },
+        { "en": "The train is more comfortable than the local bus.", "mm": "ရထားက ရိုးရိုးဘတ်စ်ကားထက် ပိုသက်သောင့်သက်သာရှိတယ်။" },
+        { "en": "Could I check in this bag, please?", "mm": "ဒီအိတ်ကို အပ်နှံလို့ရမလား?" }
+      ],
+      "closingNoteEn": "Ready for the A2 Unit 2 Boss Quiz! Score 80% or higher to unlock CEFR B1!",
+      "closingNoteMm": "A2 Unit 2 Boss Quiz ဖြေဖို့ အဆင်သင့်ဖြစ်နေပါပြီ! ၈၀% နဲ့အထက်ရအောင် ဖြေပြီး CEFR B1 အဆင့်ကို ဖွင့်လိုက်ကြရအောင်!"
+    }
+  ]
+}

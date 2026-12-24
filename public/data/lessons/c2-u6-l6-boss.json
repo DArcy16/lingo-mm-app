@@ -1,0 +1,250 @@
+{
+  "lessonId": "c2-u6-l6",
+  "unitId": "c2-u6",
+  "level": "C2",
+  "skill": "boss_quiz",
+  "titleEn": "Literary Stylistics, Irony & Aesthetic Criticism: Unit Boss Quiz",
+  "titleMm": "စာပေဟန်ပန်ဗေဒ၊ သရော်မှုအနုပညာနှင့် အလှဗေဒဝေဖန်ရေး — အခန်းဆုံး စစ်ဆေးမှု",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "c2-u7-l1",
+  "slides": [
+    {
+      "id": "c2-u6-l6-s1",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 1: Aesthetic Vocabulary",
+      "titleMm": "စိန်ခေါ်မှု ၁ — အလှဗေဒဝေါဟာရ",
+      "promptEn": "Which term describes placing two sharply contrasting images or ideas side by side to intensify meaning?",
+      "promptMm": "အဓိပ္ပာယ်ပိုမိုပေါ်လွင်စေရန် ဆန့်ကျင်ဘက်ပုံရိပ် သို့မဟုတ် အတွေးအခေါ်နှစ်ခုကို ယှဉ်တွဲဖော်ပြခြင်းကို မည်သည့်ဝေါဟာရဖြင့် ခေါ်သနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "juxtaposition",
+          "textMm": "ယှဉ်တွဲဖော်ပြခြင်း"
+        },
+        {
+          "id": "b",
+          "textEn": "bathos",
+          "textMm": "ရယ်စရာအဖြစ် ရုတ်တရက်ကျဆင်းမှု"
+        },
+        {
+          "id": "c",
+          "textEn": "melodrama",
+          "textMm": "စိတ်ခံစားမှုချဲ့ကားဟန်"
+        },
+        {
+          "id": "d",
+          "textEn": "omission",
+          "textMm": "တမင်ချန်လှပ်ထားမှု"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "'Juxtaposition' puts contrasting elements side by side so tension and irony emerge naturally.",
+      "feedbackMm": "'Juxtaposition' သည် ဆန့်ကျင်ဘက်အရာနှစ်ခုကို ယှဉ်တွဲပြသခြင်းဖြင့် အဓိပ္ပာယ်ကို ထင်ရှားစေသည်။"
+    },
+    {
+      "id": "c2-u6-l6-s2",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 2: Pseudo-Cleft Focus",
+      "titleMm": "စိန်ခေါ်မှု ၂ — Pseudo-Cleft ဖြည့်သွင်းခြင်း",
+      "promptEn": "Type the exact words to complete this C2 stylistic critique.",
+      "promptMm": "C2 စာပေဟန်ပန်ဝေဖန်ချက် ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " sustains the novel's ",
+        " is the recurring ferry ",
+        "."
+      ],
+      "correctAnswers": [
+        "What",
+        "verisimilitude",
+        "motif"
+      ],
+      "hintMm": "အရိပ်အမြွက် — What (pseudo-cleft) / သဘာဝကျမှု (verisimilitude) / နိမိတ်ပုံ",
+      "feedbackEn": "Exact—crisp pseudo-cleft emphasis and precision diction.",
+      "feedbackMm": "တိကျမှန်ကန်ပါသည် — သဒ္ဒါနှင့် အလှဗေဒဝေါဟာရ ၃ မျိုးလုံး ကိုက်ညီပါသည်။"
+    },
+    {
+      "id": "c2-u6-l6-s3",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 3: Emphatic Critical Inversion",
+      "titleMm": "စိန်ခေါ်မှု ၃ — Emphatic Inversion တည်ဆောက်ခြင်း",
+      "promptEn": "Order the segments to build a polished C2 critical statement.",
+      "promptMm": "အဆင့်မြင့် C2 ဝေဖန်ရေးဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ဤမျှရိုးရှင်းတည်ကြည်စွာ သရုပ်ဖော်ထားသော ကျေးလက်ဝတ္ထုမှာ ရှားပါးလှသည်။",
+      "scrambledWords": [
+        "with such austere beauty.",
+        "captured pastoral silence",
+        "Seldom has",
+        "a novel"
+      ],
+      "correctOrder": [
+        "Seldom has",
+        "a novel",
+        "captured pastoral silence",
+        "with such austere beauty."
+      ],
+      "feedbackEn": "Clean literary inversion with poised cadence.",
+      "feedbackMm": "စည်းချက်ညီပြီး လေးနက်သော inversion ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u6-l6-s4",
+      "type": "true_false",
+      "titleEn": "Boss Challenge 4: Bathos vs. Restraint",
+      "titleMm": "စိန်ခေါ်မှု ၄ — Bathos နှင့် ထိန်းချုပ်ဟန်",
+      "promptEn": "Evaluate this statement based on the unit's stylistic principles.",
+      "promptMm": "ဤအခန်း၏ ဟန်ပန်သဘောတရားများအရ အောက်ပါအဆို မှန်၊ မမှန် ရွေးချယ်ပါ။",
+      "statementEn": "Exaggerated melodrama often undermines tragic tension by slipping into accidental bathos, whereas austere restraint preserves empathy.",
+      "statementMm": "အလွန်အကျွံ melodrama ဟန်သည် မတော်တဆ bathos အဖြစ်သို့ ကျဆင်းသွားစေနိုင်ပြီး ရိုးရှင်းတည်ကြည်သော ထိန်းချုပ်ဟန်ကသာ စာနာမှုကို ထိန်းသိမ်းပေးသည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True—tonal discipline prevents tragedy from tipping into unintended comedy.",
+      "feedbackMm": "မှန်ပါသည်။ လေသံထိန်းချုပ်မှုက ဝမ်းနည်းဖွယ်ရသကို မတော်တဆ ရယ်စရာဖြစ်မသွားအောင် ကာကွယ်ပေးသည်။"
+    },
+    {
+      "id": "c2-u6-l6-s5",
+      "type": "match_pairs",
+      "titleEn": "Boss Challenge 5: Literary Term Mapping",
+      "titleMm": "စိန်ခေါ်မှု ၅ — စာပေဝေါဟာရ တွဲစပ်ခြင်း",
+      "promptEn": "Match each C2 stylistics term to its accurate Myanmar meaning.",
+      "promptMm": "C2 စာပေဟန်ပန်ဝေါဟာရတစ်ခုစီကို တိကျသော မြန်မာအနက်နှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "m1",
+          "leftEn": "evocative",
+          "rightMm": "ခံစားချက်နှင့် အမှတ်တရပုံရိပ်ကို နိုးကြားစေသော"
+        },
+        {
+          "id": "m2",
+          "leftEn": "deadpan",
+          "rightMm": "မျက်နှာတည်ဖြင့် အရယ်အမောမပါဘဲ သရော်ပြောဆိုသောဟန်"
+        },
+        {
+          "id": "m3",
+          "leftEn": "allegorical",
+          "rightMm": "အပေါ်ယံဇာတ်လမ်းအောက်တွင် နက်ရှိုင်းသော သင်္ကေတအနက်မြှုပ်ထားသော"
+        },
+        {
+          "id": "m4",
+          "leftEn": "pastoral",
+          "rightMm": "ကျေးလက်သဘာဝအလှနှင့် အေးချမ်းမှုကို ပုံဖော်သော"
+        }
+      ],
+      "feedbackEn": "All four stylistics terms accurately mapped.",
+      "feedbackMm": "ဝေါဟာရ ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u6-l6-s6",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 6: Audio Criticism Inference",
+      "titleMm": "စိန်ခေါ်မှု ၆ — အသံဖိုင်မှ ဝေဖန်ချက် ဖော်ထုတ်ခြင်း",
+      "promptEn": "Listen to the critic's remark and identify the stylistic device being praised.",
+      "promptMm": "ဝေဖန်ရေးဆရာ၏ ပြောကြားချက်ကို နားထောင်ပြီး မည်သည့်ဟန်ပန်နည်းစနစ်ကို ချီးကျူးနေကြောင်း ရွေးချယ်ပါ။",
+      "audioText": "Every time the mayor promises limitless progress, the camera cuts silently to the crumbling wooden pier.",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Visual juxtaposition creating quiet irony",
+          "textMm": "သိမ်မွေ့သော သရော်မှုကို ဖန်တီးပေးသည့် အမြင်ဆိုင်ရာ ယှဉ်တွဲမှု"
+        },
+        {
+          "id": "b",
+          "textEn": "Loud melodramatic exposition",
+          "textMm": "အလွန်အကျွံ melodrama ရှင်းလင်းချက်"
+        },
+        {
+          "id": "c",
+          "textEn": "Accidental bathos",
+          "textMm": "မတော်တဆ ရယ်စရာဖြစ်သွားမှု"
+        },
+        {
+          "id": "d",
+          "textEn": "Literal non-fiction reporting",
+          "textMm": "တိုက်ရိုက်သတင်းတင်ပြမှု"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—cutting from grand rhetoric to the crumbling pier is pure ironic juxtaposition.",
+      "feedbackMm": "မှန်ကန်ပါသည် — ကြီးကျယ်သောမိန့်ခွန်းမှ ပြိုကျနေသောဆိပ်ခံတံတားသို့ ဖြတ်ပြခြင်းသည် ထိမိသော သရော်မှုယှဉ်တွဲခြင်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u6-l6-s7",
+      "type": "fill_blank",
+      "titleEn": "Boss Challenge 7: Thematic Elevation",
+      "titleMm": "စိန်ခေါ်မှု ၇ — အကြောင်းအရာမြှင့်တင်ခြင်း",
+      "promptEn": "Type the exact words to complete the elevated review statement.",
+      "promptMm": "အဆင့်မြှင့်တင်ထားသော ဝေဖန်ချက်ဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "More than ",
+        " offering ",
+        " charm, the story exposes the quiet ",
+        " of modernity."
+      ],
+      "correctAnswers": [
+        "merely",
+        "pastoral",
+        "irony"
+      ],
+      "hintMm": "အရိပ်အမြွက် — ...ရုံသက်သက် (merely) / ကျေးလက်သဘာဝဆိုင်ရာ / သရော်မှု",
+      "feedbackEn": "Flawless C2 critical phrasing.",
+      "feedbackMm": "အပြစ်အနာအဆာမရှိသော C2 ဝေဖန်ရေးအသုံးအနှုန်းဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u6-l6-s8",
+      "type": "mcq",
+      "titleEn": "Boss Challenge 8: Pronunciation Precision",
+      "titleMm": "စိန်ခေါ်မှု ၈ — အသံထွက်တိကျမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which pronunciation guide is accurate for these C2 stylistics terms?",
+      "promptMm": "ဤ C2 စာပေဟန်ပန်ဝေါဟာရများအတွက် မှန်ကန်သော အသံထွက်လမ်းညွှန်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Stress 'mo-TIF' (long /iː/), '/ɔːˈstɪə/' for 'austere', and 'jux-ta-po-SI-tion' (stress on '-SI-').",
+          "textMm": "'mo-TIF' (/iː/ ရှည်ရှည်ဖိထွက်)၊ 'austere' (/ɔːˈstɪə/) နှင့် 'jux-ta-po-SI-tion' ('SI' ဖိထွက်)။"
+        },
+        {
+          "id": "b",
+          "textEn": "Stress 'MO-tif' (1st syllable) and rhyme 'austere' with 'fire'.",
+          "textMm": "'MO-tif' ပထမအသံကို ဖိထွက်ပြီး 'austere' သည် 'fire' နှင့် ကာရန်တူသည်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Stress the first syllable of 'JUX-ta-po-si-tion'.",
+          "textMm": "'juxtaposition' တွင် ပထမအသံကို ဖိထွက်သည်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Drop the final 'f' sound in 'motif'.",
+          "textMm": "'motif' တွင် နောက်ဆုံး 'f' အသံကို ဖျောက်ထားသည်။"
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Spot on—'/məʊˈtiːf/', '/ɔːˈstɪə(r)/', and '/ˌdʒʌkstəpəˈzɪʃn/'.",
+      "feedbackMm": "မှန်ကန်ပါသည် — အလှဗေဒဝေါဟာရ ၃ ခုလုံး၏ အသံထွက် တိကျမှန်ကန်ပါသည်။"
+    },
+    {
+      "id": "c2-u6-l6-s9",
+      "type": "word_order",
+      "titleEn": "Boss Challenge 9: Capstone Aesthetic Synthesis",
+      "titleMm": "စိန်ခေါ်မှု ၉ — အထွတ်အထိပ် အလှဗေဒပေါင်းစပ်ဝါကျ",
+      "promptEn": "Order the segments to produce a final C2 reflection on critical reading.",
+      "promptMm": "ဝေဖန်ပိုင်းခြားဖတ်ရှုခြင်းဆိုင်ရာ နောက်ဆုံး C2 ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "ထက်မြက်သော ဝေဖန်ရေးသည် ဇာတ်လမ်းအကျဉ်းထက် ကျော်လွန်၍ တမင်ချန်လှပ်ထားမှု၏ အနုပညာဖွဲ့စည်းပုံကို ဖတ်ရှုသည်။",
+      "scrambledWords": [
+        "for the architecture of omission.",
+        "reads beyond plot",
+        "Incisive criticism",
+        "and listens"
+      ],
+      "correctOrder": [
+        "Incisive criticism",
+        "reads beyond plot",
+        "and listens",
+        "for the architecture of omission."
+      ],
+      "feedbackEn": "Outstanding—you have mastered CEFR C2 Unit 6: Literary Stylistics, Irony & Aesthetic Criticism!",
+      "feedbackMm": "အလွန်ထူးချွန်ပါသည် — CEFR C2 Unit 6 ကို အောင်မြင်စွာ ပြီးမြောက်ပါပြီ။"
+    }
+  ]
+}

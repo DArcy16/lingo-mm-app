@@ -1,0 +1,256 @@
+{
+  "lessonId": "a2-u11-l6",
+  "unitId": "a2-u11",
+  "level": "A2",
+  "skill": "boss_quiz",
+  "titleEn": "Invitations, Requests & Polite Offers: Unit Boss Quiz",
+  "titleMm": "ဖိတ်ခေါ်ခြင်း၊ တောင်းဆိုခြင်းနှင့် ကမ်းလှမ်းခြင်း — Unit Boss စာမေးပွဲ",
+  "xpReward": 50,
+  "passScorePercent": 80,
+  "nextLessonId": "a2-u12-l1",
+  "slides": [
+    {
+      "id": "a2-u11-l6-q1",
+      "type": "mcq",
+      "titleEn": "Boss Question 1",
+      "titleMm": "Boss မေးခွန်း (၁)",
+      "promptEn": "Choose the most polite way to invite your friend to a concert.",
+      "promptMm": "သူငယ်ချင်းကို ဂီတဖျော်ဖြေပွဲ ဖိတ်ခေါ်ဖို့ အယဉ်ကျေးဆုံးနဲ့ သဒ္ဒါအမှန်ဆုံး ဝါကျကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Would you like go to the concert with me?"
+        },
+        {
+          "id": "b",
+          "textEn": "Would you like to go to the concert with me?"
+        },
+        {
+          "id": "c",
+          "textEn": "Shall you like to go to the concert with me?"
+        },
+        {
+          "id": "d",
+          "textEn": "Could you liking to go to the concert?"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! 'Would you like + to + V1' is the exact structure for invitations.",
+      "feedbackMm": "မှန်ပါတယ်။ ဖိတ်ခေါ်ရာမှာ 'Would you like + to + V1' ပုံစံကို သုံးရပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l6-q2",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 2",
+      "titleMm": "Boss မေးခွန်း (၂)",
+      "promptEn": "Complete the offer and polite refusal.",
+      "promptMm": "ကမ်းလှမ်းချက်နှင့် ယဉ်ကျေးသော ငြင်းဆိုချက်ကို ကွက်လပ်ဖြည့်ပါ။",
+      "mode": "wordbank",
+      "sentenceParts": [
+        "",
+        " I carry that heavy box for you? — No, thank you, I'm ",
+        " I have to take it myself."
+      ],
+      "correctAnswers": [
+        "Shall",
+        "afraid"
+      ],
+      "wordBank": [
+        "Shall",
+        "afraid",
+        "Could",
+        "available"
+      ],
+      "hintMm": "ကူညီဖို့ ကမ်းလှမ်းရင် 'Shall I' နဲ့ ယဉ်ကျေးစွာ ငြင်းရင် 'I'm afraid' ကို သုံးပါ။",
+      "feedbackEn": "Spot on! 'Shall I...?' offers help and 'I'm afraid...' softens a refusal.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Shall I...?' က ကူညီဖို့ ကမ်းလှမ်းတာဖြစ်ပြီး 'I'm afraid...' က ယဉ်ကျေးစွာ ငြင်းတာပါ။"
+    },
+    {
+      "id": "a2-u11-l6-q3",
+      "type": "word_order",
+      "titleEn": "Boss Question 3",
+      "titleMm": "Boss မေးခွန်း (၃)",
+      "promptEn": "Arrange the words to make a polite request.",
+      "promptMm": "ယဉ်ကျေးသော တောင်းဆိုဝါကျဖြစ်အောင် စကားလုံးတွေကို စီပါ။",
+      "meaningMm": "ကျေးဇူးပြုပြီး ကျွန်တော့်ကို ဝိုင်ဖိုင်စကားဝှက် ပို့ပေးလို့ရမလား။",
+      "scrambledWords": [
+        "password,",
+        "Could",
+        "send",
+        "the",
+        "you",
+        "me",
+        "Wi-Fi",
+        "please?"
+      ],
+      "correctOrder": [
+        "Could",
+        "you",
+        "send",
+        "me",
+        "the",
+        "Wi-Fi",
+        "password,",
+        "please?"
+      ],
+      "feedbackEn": "Great job! 'Could you + V1 + Object + please?' is clear and polite.",
+      "feedbackMm": "အရမ်းကောင်းပါတယ်။ 'Could you + V1 + Object + please?' အစီအစဉ် မှန်ကန်ပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l6-q4",
+      "type": "true_false",
+      "titleEn": "Boss Question 4",
+      "titleMm": "Boss မေးခွန်း (၄)",
+      "promptEn": "Decide if the following statement about 'Do you mind?' is True or False.",
+      "promptMm": "'Do you mind?' နဲ့ပတ်သက်တဲ့ အောက်ပါအချက် မှန်သလား၊ မှားသလား ရွေးပါ။",
+      "statementEn": "If someone asks 'Do you mind if I open the window?' and you say 'No, not at all', you are giving them permission to open it.",
+      "statementMm": "'ပြတင်းပေါက်ဖွင့်ရင် စိတ်အနှောင့်အယှက်ဖြစ်မလား' လို့ မေးတာကို 'No, not at all' လို့ ဖြေရင် ဖွင့်ခွင့်ပေးလိုက်တာ ဖြစ်သည်။",
+      "correctAnswer": true,
+      "feedbackEn": "True! 'No, not at all' means 'No, I do NOT mind — please go ahead!'",
+      "feedbackMm": "မှန်ပါတယ်။ 'No, not at all' ဆိုတာ 'စိတ်အနှောင့်အယှက် လုံးဝမဖြစ်ပါဘူး၊ ဖွင့်လိုက်ပါ' လို့ ခွင့်ပြုတာပါ။"
+    },
+    {
+      "id": "a2-u11-l6-q5",
+      "type": "match_pairs",
+      "titleEn": "Boss Question 5",
+      "titleMm": "Boss မေးခွန်း (၅)",
+      "promptEn": "Match each English word to its Myanmar meaning.",
+      "promptMm": "အင်္ဂလိပ်စကားလုံးတစ်ခုချင်းစီကို မှန်ကန်တဲ့ မြန်မာအဓိပ္ပာယ်နဲ့ တွဲပါ။",
+      "pairs": [
+        {
+          "id": "b1",
+          "leftText": "treat",
+          "rightText": "ဒကာခံသည် / ကျွေးမွေးသည်"
+        },
+        {
+          "id": "b2",
+          "leftText": "available",
+          "rightText": "အားလပ်သော / အချိန်ရသော"
+        },
+        {
+          "id": "b3",
+          "leftText": "reservation",
+          "rightText": "ကြိုတင်ဘွတ်ကင်"
+        },
+        {
+          "id": "b4",
+          "leftText": "favor",
+          "rightText": "အကူအညီ"
+        }
+      ],
+      "feedbackEn": "Awesome vocabulary recall!",
+      "feedbackMm": "ဝေါဟာရတွေ အားလုံး မှန်ကန်စွာ မှတ်မိပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l6-q6",
+      "type": "mcq",
+      "titleEn": "Boss Question 6 (Audio)",
+      "titleMm": "Boss မေးခွန်း (၆ — အသံနားထောင်ပါ)",
+      "promptEn": "Listen to the voice message. What does the speaker want to do?",
+      "promptMm": "အသံဖိုင်ကို နားထောင်ပါ။ ပြောသူက ဘာလုပ်ချင်တာလဲ။",
+      "audioText": "Hi! I'd love to come to your birthday dinner, but I'm afraid I have to catch a flight on Friday. Shall we have coffee on Thursday morning instead?",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Cancel the flight and come on Friday"
+        },
+        {
+          "id": "b",
+          "textEn": "Meet for coffee on Thursday morning instead"
+        },
+        {
+          "id": "c",
+          "textEn": "Invite the friend to the airport"
+        },
+        {
+          "id": "d",
+          "textEn": "Book a table for Friday evening"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Correct! She politely declines Friday because of a flight and suggests coffee on Thursday morning.",
+      "feedbackMm": "မှန်ပါတယ်။ သောကြာနေ့ လေယာဉ်စီးရမှာမို့ ယဉ်ကျေးစွာငြင်းပြီး ကြာသပတေးမနက် ကော်ဖီသောက်ဖို့ အကြံပြုသွားပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l6-q7",
+      "type": "fill_blank",
+      "titleEn": "Boss Question 7",
+      "titleMm": "Boss မေးခွန်း (၇)",
+      "promptEn": "Type the missing modal verb to make a friendly suggestion for a group.",
+      "promptMm": "အတူတူလုပ်ဖို့ အကြံပြုတဲ့ ဝါကျဖြစ်အောင် လိုနေတဲ့ စကားလုံးကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "",
+        " we order some iced tea before the food arrives?"
+      ],
+      "correctAnswers": [
+        "Shall"
+      ],
+      "hintMm": "'အတူတူ ... ကြမလား' ဆိုတဲ့ အကြံပြုစကားလုံး (S နဲ့စ) ကို ရိုက်ထည့်ပါ။",
+      "feedbackEn": "Perfect! 'Shall we + V1?' is ideal for friendly suggestions.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Shall we + V1?' ကို အတူတူလုပ်ဖို့ အကြံပြုရာမှာ သုံးပါတယ်။"
+    },
+    {
+      "id": "a2-u11-l6-q8",
+      "type": "mcq",
+      "titleEn": "Boss Question 8",
+      "titleMm": "Boss မေးခွန်း (၈)",
+      "promptEn": "Your friend says: 'Could you do me a favor and check my email?' Which reply is natural and helpful?",
+      "promptMm": "သူငယ်ချင်းက 'Could you do me a favor and check my email?' လို့ တောင်းဆိုရင် ဘယ်အဖြေက သဘာဝကျပြီး ကူညီလိုစိတ်ရှိသလဲ။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Sure, I don't mind at all!"
+        },
+        {
+          "id": "b",
+          "textEn": "Yes, I mind very much!"
+        },
+        {
+          "id": "c",
+          "textEn": "Shall you check it?"
+        },
+        {
+          "id": "d",
+          "textEn": "I'm afraid yes."
+        }
+      ],
+      "correctOptionId": "a",
+      "feedbackEn": "Well done! 'Sure, I don't mind at all!' means you are happy to help.",
+      "feedbackMm": "မှန်ပါတယ်။ 'Sure, I don't mind at all!' ဆိုတာ ဝမ်းသာအားရ ကူညီပေးမယ်လို့ ဖြေတာပါ။"
+    },
+    {
+      "id": "a2-u11-l6-q9",
+      "type": "word_order",
+      "titleEn": "Boss Question 9",
+      "titleMm": "Boss မေးခွန်း (၉)",
+      "promptEn": "Arrange the words to politely ask if your friend is free.",
+      "promptMm": "သူငယ်ချင်း အားမအား အကြောင်းပြန်ပေးဖို့ ယဉ်ကျေးစွာ မေးတဲ့ဝါကျ တည်ဆောက်ပါ။",
+      "meaningMm": "မင်း အားမအား ငါ့ကို အကြောင်းကြားပေးလို့ရမလား။",
+      "scrambledWords": [
+        "know",
+        "me",
+        "you",
+        "Could",
+        "if",
+        "let",
+        "are",
+        "you",
+        "available?"
+      ],
+      "correctOrder": [
+        "Could",
+        "you",
+        "let",
+        "me",
+        "know",
+        "if",
+        "you",
+        "are",
+        "available?"
+      ],
+      "feedbackEn": "Unit 11 Boss Quiz mastered! You can now invite, offer, request, and decline politely in English.",
+      "feedbackMm": "Unit 11 Boss Quiz ကို အောင်မြင်စွာ ဖြေဆိုနိုင်ပါပြီ။ အခု ယဉ်ကျေးစွာ ဖိတ်ခေါ်၊ ကမ်းလှမ်း၊ တောင်းဆို၊ ငြင်းဆိုတတ်သွားပါပြီ။"
+    }
+  ]
+}

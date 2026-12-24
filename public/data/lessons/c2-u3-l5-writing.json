@@ -1,0 +1,167 @@
+{
+  "lessonId": "c2-u3-l5",
+  "unitId": "c2-u3",
+  "level": "C2",
+  "skill": "writing",
+  "titleEn": "Epistemology, Critical Inquiry & Evidence Evaluation: Sentence Writing",
+  "titleMm": "အသိပညာသီအိုရီ၊ ဝေဖန်ပိုင်းခြားစုံစမ်းမှုနှင့် အထောက်အထားဆန်းစစ်ခြင်း — ဝါကျရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "c2-u3-l6",
+  "slides": [
+    {
+      "id": "c2-u3-l5-s1",
+      "type": "intro",
+      "titleEn": "Drafting a C2 Methodological Audit Paragraph",
+      "titleMm": "C2 နည်းစနစ်စိစစ်ချက် အပိုဒ်တစ်ပိုဒ် ရေးသားခြင်း",
+      "scenarioEn": "A widely shared startup report claims its training program boosts revenue by 45%, but it surveyed only thriving alumni six months after graduation. Write a 60+ word C2 peer-review critique diagnosing the bias and recommending verification.",
+      "scenarioMm": "သင်တန်းတစ်ခုက ဝင်ငွေ ၄၅ ရာခိုင်နှုန်း တိုးစေသည်ဟု အစီရင်ခံစာတစ်ခုက ကြေညာသော်လည်း အောင်မြင်ကျန်ရစ်သော သင်တန်းဆင်းများကိုသာ စစ်တမ်းကောက်ယူထားသည်။ ဤဘက်လိုက်မှုကို ထောက်ပြပြီး အတည်ပြုစစ်ဆေးရန် အကြံပြုသည့် စကားလုံး ၆၀ ကျော်ပါ C2 သုံးသပ်ချက် ရေးသားပါ။",
+      "goalEn": "Compose a cohesive 60+ word critique using 'not least because', 'Had it not been for', and 'it would be premature to conclude'.",
+      "goalMm": "'not least because'၊ 'Had it not been for' နှင့် 'it would be premature to conclude' တို့ကို ပေါင်းစပ်၍ စကားလုံး ၆၀ ကျော်ပါ C2 သုံးသပ်ချက် ရေးသားနိုင်မည်။"
+    },
+    {
+      "id": "c2-u3-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "The 3-Move C2 Epistemic Audit Blueprint",
+      "titleMm": "C2 အထောက်အထားစိစစ်မှု ၃ ဆင့်ပုံစံ",
+      "patternTitleEn": "Diagnose Bias (not least because…) → Credit Audit (Had it not been for…) → Calibrate Verdict (premature to conclude…)",
+      "patternTitleMm": "ဘက်လိုက်မှုထောက်ပြ (not least because…) → စိစစ်မှုတန်ဖိုးပြ (Had it not been for…) → သေချာမှုချိန်ညှိ (premature to conclude…)",
+      "burmeseOrderBlocks": [
+        "၁။ အဆိုပြုချက်သည် သတိကြီးစွာချဉ်းကပ်ရန် လိုအပ်သည် — အဓိကအားဖြင့် ရှင်သန်ကျန်ရစ်သူဘက်လိုက်မှုရှိသောကြောင့် (not least because)",
+        "၂။ လွတ်လပ်သော အထောက်အထားတိုက်ဆိုင်မှုသာ မရှိခဲ့ပါက အမှားကို သတိထားမိမည်မဟုတ် (Had it not been for)",
+        "၃။ အချက်အလက်အသစ်များက ထပ်လောင်းအတည်မပြုနိုင်မီ အောင်မြင်သည်ဟု ကောက်ချက်ချရန် စောလွန်းသေးသည် (premature to conclude)"
+      ],
+      "englishOrderBlocks": [
+        "1. The headline claim warrants epistemic caution, not least because [methodological flaw].",
+        "2. Had it not been for [triangulation/audit], [fallacy] would have gone undetected.",
+        "3. Until [independent data] corroborates the gain, it would be premature to conclude that [claim]."
+      ],
+      "noteMm": "အထောက်အထားစိစစ်ချက်ရေးသားရာတွင် ပုဂ္ဂိုလ်ရေးဝေဖန်မှုကို ရှောင်ရှားပြီး နည်းစနစ်ပိုင်းဆိုင်ရာ အားနည်းချက်နှင့် အတည်ပြုရန်လိုအပ်သည့် အဆင့်ကိုသာ တိကျတည်ငြိမ်စွာ ဖော်ပြပါ။"
+    },
+    {
+      "id": "c2-u3-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Diagnosing Survivorship Bias",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၁ — ရှင်သန်ကျန်ရစ်သူဘက်လိုက်မှု ထောက်ပြခြင်း",
+      "promptEn": "Assemble Move 1 to ground your epistemic reservation.",
+      "promptMm": "နည်းစနစ်အားနည်းချက်ကို အခြေခံ၍ သတိပေးချက်ဝါကျ တည်ဆောက်ပါ။",
+      "meaningMm": "ထိုဝင်ငွေအဆိုပြုချက်သည် သတိကြီးစွာချဉ်းကပ်ရန် လိုအပ်ပြီး အဓိကအားဖြင့် အောင်မြင်ကျန်ရစ်သော သင်တန်းဆင်းများကိုသာ စစ်တမ်းကောက်ထားသောကြောင့်ဖြစ်သည်။",
+      "scrambledWords": [
+        "not least because",
+        "The revenue claim",
+        "it surveyed only thriving alumni.",
+        "warrants epistemic caution,"
+      ],
+      "correctOrder": [
+        "The revenue claim",
+        "warrants epistemic caution,",
+        "not least because",
+        "it surveyed only thriving alumni."
+      ],
+      "feedbackEn": "Exact—clean diagnosis targeting the design flaw rather than the authors.",
+      "feedbackMm": "လူပုဂ္ဂိုလ်ထက် နည်းစနစ်အားနည်းချက်ကိုသာ တိကျစွာ ထောက်ပြနိုင်သော စတင်ပုံဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u3-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Crediting Triangulation",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၂ — ဘက်စုံတိုက်ဆိုင်စစ်ဆေးမှုကို ဖော်ပြခြင်း",
+      "promptEn": "Select the exact words to construct the inverted counterfactual.",
+      "promptMm": "Inverted counterfactual ဝါကျဖြစ်အောင် စကားလုံးများ ရွေးချယ်ဖြည့်သွင်းပါ။",
+      "mode": "word_bank",
+      "sentenceParts": [
+        "Had it not ",
+        " for independent ",
+        ", that ",
+        " bias would have distorted the board's decision."
+      ],
+      "correctAnswers": [
+        "been",
+        "triangulation",
+        "survivorship"
+      ],
+      "wordBank": [
+        "been",
+        "triangulation",
+        "survivorship",
+        "was",
+        "causal"
+      ],
+      "hintMm": "အရိပ်အမြွက် — Had it not been for / ဘက်စုံတိုက်ဆိုင်အတည်ပြုမှု / ရှင်သန်ကျန်ရစ်သူဘက်လိုက်မှု",
+      "feedbackEn": "Spot on—textbook C2 counterfactual evaluation.",
+      "feedbackMm": "မှန်ကန်ပါသည် — စံပြ C2 counterfactual သုံးသပ်ချက်ဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u3-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Calibrated Epistemic Close",
+      "titleMm": "လမ်းညွှန်တည်ဆောက်မှု ၃ — သေချာမှုချိန်ညှိ၍ ပိတ်သိမ်းခြင်း",
+      "promptEn": "Type the missing words to complete the hedged conclusion.",
+      "promptMm": "သေချာမှုချိန်ညှိထားသော နိဂုံးချုပ်ဝါကျ ပြည့်စုံစေရန် ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "Until a ",
+        " control group can ",
+        " the trend, it would be ",
+        " to conclude that the program caused the gain."
+      ],
+      "correctAnswers": [
+        "falsifiable",
+        "corroborate",
+        "premature"
+      ],
+      "hintMm": "အရိပ်အမြွက် — မှားကြောင်းသက်သေပြနိုင်သော / ထပ်လောင်းအတည်ပြု / စောလွန်းသော",
+      "feedbackEn": "Crisp, defensible conclusion balancing skepticism with openness to future evidence.",
+      "feedbackMm": "အနာဂတ်အထောက်အထားကို လက်ခံနိုင်ပြီး သံသယကို စည်းစနစ်ကျကျ ချိန်ညှိထားသော ပိတ်သိမ်းဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u3-l5-s6",
+      "type": "short_answer",
+      "titleEn": "C2 Free-Write: Methodological Audit (60+ Words)",
+      "titleMm": "C2 ကိုယ်တိုင်ရေးသားခြင်း — နည်းစနစ်စိစစ်ချက် (စကားလုံး ၆၀ နှင့်အထက်)",
+      "promptEn": "Write a 60+ word peer-review critique of a report claiming a training program boosts revenue by 45% based only on thriving alumni. Include (1) 'not least because', (2) 'Had it not been for' inverted counterfactual, and (3) 'it would be premature to conclude'.",
+      "promptMm": "အောင်မြင်ကျန်ရစ်သော သင်တန်းဆင်းများကိုသာ စစ်တမ်းကောက်ယူပြီး ဝင်ငွေ ၄၅ ရာခိုင်နှုန်းတိုးသည်ဟု ဖော်ပြသော အစီရင်ခံစာကို ဝေဖန်သည့် စကားလုံး ၆၀ နှင့်အထက် စိစစ်ချက်တစ်ပိုဒ် ရေးသားပါ။ (၁) 'not least because'၊ (၂) 'Had it not been for' နှင့် (၃) 'it would be premature to conclude' တို့ ပါဝင်ရမည်။",
+      "minWords": 60,
+      "placeholderEn": "The report's forty-five-percent revenue claim warrants epistemic caution, not least because...",
+      "requiredKeywords": [
+        "not least because",
+        "had it not been for",
+        "premature",
+        "corroborate",
+        "bias"
+      ],
+      "selfCheckItems": [
+        "Diagnosed survivorship or confirmation bias using 'not least because'",
+        "Used 'Had it not been for + N, S + would have + V3' counterfactual inversion",
+        "Recommended falsifiable control testing or independent triangulation",
+        "Calibrated certainty with 'it would be premature to conclude that...'",
+        "Reached at least 60 words in crisp, objective C2 academic prose"
+      ],
+      "modelAnswerEn": "The report's forty-five-percent revenue claim warrants serious epistemic caution, not least because its sample includes only thriving alumni—a classic case of survivorship bias. Relying on a single heuristic snapshot obscures businesses that exited under identical market conditions. Had it not been for independent triangulation against municipal tax filings, that empirical fallacy would have shaped our funding strategy unnoticed. Until a falsifiable control study can corroborate durable gains over multiple quarters, it would be premature to conclude that the training program caused the reported growth.",
+      "modelAnswerMm": "အစီရင်ခံစာပါ ဝင်ငွေ ၄၅ ရာခိုင်နှုန်း တိုးတက်သည်ဟူသော အဆိုပြုချက်သည် အသိပညာဆိုင်ရာ သတိကြီးစွာချဉ်းကပ်ရန် လိုအပ်ပြီး အဓိကအားဖြင့် နမူနာတွင် အောင်မြင်ကျန်ရစ်သော သင်တန်းဆင်းများကိုသာ ထည့်သွင်းထားသောကြောင့် ထုံးစံအတိုင်း survivorship bias ဖြစ်နေပါသည်။ အမြန်သုံးသပ်ချက်တစ်ခုတည်းကို အားကိုးခြင်းက တူညီသောဈေးကွက်အခြေအနေတွင် ပိတ်သိမ်းသွားသည့် လုပ်ငန်းများကို ဖုံးကွယ်ထားသည်။ စည်ပင်အခွန်မှတ်တမ်းများဖြင့် လွတ်လပ်စွာ ဘက်စုံတိုက်ဆိုင်စစ်ဆေးမှုသာ မရှိခဲ့ပါက ထိုလက်တွေ့အချက်အလက်အမှားသည် ကျွန်ုပ်တို့၏ ရန်ပုံငွေမဟာဗျူဟာကို သတိမထားမိဘဲ လွှမ်းမိုးသွားလိမ့်မည်ဖြစ်သည်။ မှားကြောင်းသက်သေပြနိုင်သော နှိုင်းယှဉ်စမ်းသပ်မှုက သုံးလပတ်အများအပြားအတွင်း ရေရှည်တိုးတက်မှုကို ထပ်လောင်းအတည်မပြုနိုင်မီ သင်တန်းကြောင့် ထိုတိုးတက်မှုဖြစ်လာသည်ဟု ကောက်ချက်ချရန် စောလွန်းပါသေးသည်။",
+      "feedbackEn": "Outstanding C2 methodological writing—objective, rigorous, and precisely hedged.",
+      "feedbackMm": "အလွန်ကောင်းမွန်သော C2 နည်းစနစ်သုံးသပ်ချက်ဖြစ်သည် — ဘက်မလိုက်ဘဲ တိကျစည်းစနစ်ကျပါသည်။"
+    },
+    {
+      "id": "c2-u3-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "ရေးသားမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Move 1: warrants caution, not least because…",
+          "mm": "အဓိကနည်းစနစ်အားနည်းချက်ကို ထောက်ပြခြင်း"
+        },
+        {
+          "en": "Move 2: Had it not been for…, would have…",
+          "mm": "စိစစ်မှု၏အရေးကြီးပုံကို counterfactual ဖြင့် ပြသခြင်း"
+        },
+        {
+          "en": "Move 3: premature to conclude until… corroborate",
+          "mm": "ထပ်လောင်းအတည်မပြုနိုင်မီ သေချာမှုကို ချိန်ညှိခြင်း"
+        }
+      ],
+      "closingNoteEn": "You are ready for the C2 Unit 3 Boss Quiz (80% pass threshold)!",
+      "closingNoteMm": "C2 Unit 3 အခန်းဆုံး စစ်ဆေးမှု (အောင်မှတ် ၈၀%) အတွက် အသင့်ဖြစ်ပါပြီ။"
+    }
+  ]
+}

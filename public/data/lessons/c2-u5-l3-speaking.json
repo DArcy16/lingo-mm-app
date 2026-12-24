@@ -1,0 +1,204 @@
+{
+  "lessonId": "c2-u5-l3",
+  "unitId": "c2-u5",
+  "level": "C2",
+  "skill": "speaking",
+  "titleEn": "High-Stakes Diplomacy, Arbitration & Treaty Craft: Speaking & Shadowing",
+  "titleMm": "အဆင့်မြင့် သံတမန်ရေးရာ၊ ခုံသမာဓိစီရင်ခြင်းနှင့် စာချုပ်ရေးဆွဲမှုအတတ်ပညာ — ပြောဆိုမှုနှင့် အသံတုလေ့ကျင့်ခန်း",
+  "xpReward": 25,
+  "nextLessonId": "c2-u5-l4",
+  "slides": [
+    {
+      "id": "c2-u5-l3-s1",
+      "type": "intro",
+      "titleEn": "Speaking at the Diplomatic & Arbitral Table",
+      "titleMm": "သံတမန်နှင့် ခုံသမာဓိစားပွဲဝိုင်းတွင် ကျွမ်းကျင်စွာ ပြောဆိုခြင်း",
+      "scenarioEn": "In live bilateral talks, your phrasing must protect legal positions while keeping the door open for agreement. Practice calm, measured delivery of reserve clauses and conditional proposals.",
+      "scenarioMm": "နှစ်နိုင်ငံတိုက်ရိုက်ဆွေးနွေးပွဲများတွင် သင်၏စကားလုံးရွေးချယ်မှုသည် ဥပဒေရပ်တည်ချက်ကို ကာကွယ်နိုင်ရမည်ဖြစ်သကဲ့သို့ သဘောတူညီမှုအတွက် လမ်းဖွင့်ထားနိုင်ရမည်။",
+      "goalEn": "Deliver 'Without prejudice to', 'subject to', and 'Were + S + to + V1' with poised diplomatic cadence at 1.1x pace.",
+      "goalMm": "1.1x မြန်နှုန်းဖြင့် 'Without prejudice to'၊ 'subject to' နှင့် 'Were + S + to + V1' တို့ကို တည်ငြိမ်သော သံတမန်ဟန်ဖြင့် ပြောဆိုနိုင်မည်။"
+    },
+    {
+      "id": "c2-u5-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "C2 Diplomatic Compromise Model",
+      "titleMm": "C2 သံတမန်ညှိနှိုင်းမှု စံပြဝါကျ",
+      "targetPhrase": "Without prejudice to either party's sovereignty, our delegation proposes a phased reciprocity clause subject to independent verification.",
+      "syllables": "With-OUT PREJ-u-dice to EI-ther PAR-ty's SOV-er-eign-ty, | our del-e-GA-tion pro-PO-ses | a phased rec-i-PROC-i-ty clause | SUB-ject to in-de-PEN-dent ver-i-fi-CA-tion.",
+      "mmPhonetic": "ဝစ်သောက် ပရက်ဂျ်-ဂျူ-ဒစ်စ် တူ အိုင်း-သား ပါ-တီစ် ဆော့ဗ်-ရန်-တီ | အာဝါ ဒယ်လ်-လီ-ဂေး-ရှင်း ပရို-ပိုး-ဇက်စ် | အ ဖေ့စ်ဒ် ရက်စ်-ဆီ-ပရော့စ်-ဆ-တီ ကလော့စ် | ဆပ်-ဂျက်ခ် တူ အင်-ဒီ-ပန်း-ဒန့် ဗဲ-ရီ-ဖီ-ကေး-ရှင်း",
+      "meaningMm": "မည်သည့်ဘက်၏ အချုပ်အခြာအာဏာကိုမျှ မထိခိုက်စေဘဲ လွတ်လပ်သော စစ်ဆေးအတည်ပြုမှုအပေါ် မူတည်၍ အဆင့်လိုက် အပြန်အလှန်အကျိုးပြုမှုပုဒ်မတစ်ခုကို ကျွန်ုပ်တို့ကိုယ်စားလှယ်အဖွဲ့က အဆိုပြုပါသည်။",
+      "usageTipMm": "'sovereignty' တွင် 'g' အသံကိုဖျောက်ပြီး 'rec-i-PROC-i-ty' ၌ 'PROC' ကို ပြတ်သားစွာ ဖိထွက်ပါ။"
+    },
+    {
+      "id": "c2-u5-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 1: Conditional Treaty Contingency",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၁ — စာချုပ်ဆိုင်ရာ ကြိုတင်ကာကွယ်ဝါကျ",
+      "promptEn": "Keep an unhurried, authoritative cadence across 'ratify' and 'binding arbitration'.",
+      "promptMm": "'ratify' နှင့် 'binding arbitration' တို့ကို တည်ငြိမ်ဩဇာရှိသော စည်းချက်ဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Were either signatory to defer ratifying the annex, the dispute would automatically revert to binding international arbitration.",
+      "mmPhonetic": "ဝဲ အိုင်း-သား ဆစ်ဂ်-န-တို-ရီ တူ ဒီ-ဖား ရက်-တီ-ဖိုင်း-အင်း သ အန်-နက်ခ်စ် | သ ဒစ်-စပျု ဝုဒ် အော-တို-မက်-တစ်-က-လီ ရီ-ဗတ် တူ ဘိုင်း-ဒင်း အင်-တာ-နေ-ရှင်-နယ်လ် အာ-ဘီ-ထရေး-ရှင်း",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u5-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing Drill 2: Refining a Joint Communique",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း ၂ — ပူးတွဲကြေညာချက် ညှိနှိုင်းခြင်း",
+      "promptEn": "Land cleanly on '/keɪ/' in 'communique' and stress 'enforceability'.",
+      "promptMm": "'communique' ကို '/keɪ/' အသံဖြင့် ကြည်လင်စွာထွက်ပြီး 'enforceability' ကို ဖိထွက်လိုက်ဆိုပါ။",
+      "targetText": "Our joint communique should break the diplomatic deadlock while preserving crystal-clear enforceability on customs reciprocity.",
+      "mmPhonetic": "အာဝါ ဂျွိုင်း က-မျူး-နီ-ကေး ရှုဒ် ဘရိတ်ခ် သ ဒစ်ပ်-လို-မက်-တစ်ခ် ဒက်ဒ်-လော့ခ် | ဝှိုင်းလ် ပရီ-ဇာ့-ဗင်း ခရစ်-စတယ်လ်-ကလီးယား အင်-ဖော့စ်-ဆ-ဘီ-လီ-တီ အွန် ကတ်စ်-တမ်စ် ရက်စ်-ဆီ-ပရော့စ်-ဆ-တီ",
+      "speechRate": 1.1
+    },
+    {
+      "id": "c2-u5-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Proposing a Provisional Safeguard",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၁ — ယာယီအကာအကွယ်ပုဒ်မ အဆိုပြုခြင်း",
+      "partnerName": "Mr. David Chen",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "Your counterpart worries that accepting interim customs rules might weaken their legal claim later. How will you reassure them on the record?",
+      "partnerLineMm": "တစ်ဖက်ကိုယ်စားလှယ်အဖွဲ့က ယာယီအကောက်ခွန်စည်းမျဉ်းကို လက်ခံလိုက်ရင် နောက်ပိုင်း သူတို့ရဲ့ ဥပဒေရပ်တည်ချက် အားနည်းသွားမလားလို့ စိုးရိမ်နေတယ်။ မှတ်တမ်းတင်ပြီး ဘယ်လိုစိတ်ချအောင် ပြောမလဲ။",
+      "userPromptEn": "Use 'Without prejudice to...' and 'subject to...' to reassure the counterparty while locking in verified reciprocity.",
+      "userPromptMm": "'Without prejudice to...' နှင့် 'subject to...' တို့ကိုသုံး၍ တစ်ဖက်၏ ဥပဒေရပ်တည်ချက်မထိခိုက်ကြောင်း စိတ်ချစေပြီး အပြန်အလှန်အကျိုးပြုမှုကို ခိုင်မာစေပါ။",
+      "expectedKeywords": [
+        "without prejudice to",
+        "sovereignty",
+        "subject to",
+        "reciprocity"
+      ]
+    },
+    {
+      "id": "c2-u5-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Handling a Ratification Risk",
+      "titleMm": "သရုပ်ဆောင်လေ့ကျင့်ခန်း ၂ — အတည်ပြုမှုနှောင့်နှေးနိုင်ခြေကို ဖြေရှင်းခြင်း",
+      "partnerName": "Daw Su Yin",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "What happens if one legislature stalls ratification after we announce tonight's joint communique? Should we add an automatic fallback?",
+      "partnerLineMm": "ဒီည ပူးတွဲကြေညာချက်ထုတ်ပြန်ပြီးနောက် လွှတ်တော်တစ်ခုက တရားဝင်အတည်ပြုဖို့ နှောင့်နှေးနေရင် ဘာဖြစ်မလဲ။ အလိုအလျောက် အရန်ဖြေရှင်းနည်း ထည့်သင့်သလား။",
+      "userPromptEn": "Use 'Were + S + to + V1...' to propose an automatic arbitration fallback and provisional binding timeline.",
+      "userPromptMm": "'Were + S + to + V1...' ကိုသုံး၍ အလိုအလျောက် ခုံသမာဓိလွှဲပြောင်းမှုနှင့် ယာယီစည်းနှောင်မှုကာလကို အဆိုပြုပါ။",
+      "expectedKeywords": [
+        "were",
+        "ratify",
+        "arbitration",
+        "communique",
+        "deadlock"
+      ]
+    },
+    {
+      "id": "c2-u5-l3-s7",
+      "type": "mcq",
+      "titleEn": "Diplomatic Precision Check",
+      "titleMm": "သံတမန်တိကျမှု စစ်ဆေးခြင်း",
+      "promptEn": "Which spoken phrasing best preserves legal standing while proposing an immediate compromise?",
+      "promptMm": "ဥပဒေရပ်တည်ချက်ကို ကာကွယ်ထားရင်း ချက်ချင်းညှိနှိုင်းသဘောတူညီမှု အဆိုပြုရန် အသင့်တော်ဆုံး စကားရပ်မှာ အဘယ်နည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Forget about sovereignty for now and just sign whatever paper is on the table.",
+          "textMm": "အချုပ်အခြာအာဏာကို ခဏမေ့ထားပြီး စားပွဲပေါ်က ဘယ်စာရွက်မဆို လက်မှတ်ထိုးလိုက်ကြရအောင်။"
+        },
+        {
+          "id": "b",
+          "textEn": "Without prejudice to either side's long-term jurisdictional claim, we can launch a twelve-month pilot subject to mutual reciprocity.",
+          "textMm": "နှစ်ဖက်စလုံး၏ ရေရှည်စီရင်ပိုင်ခွင့်ရပ်တည်ချက်ကို မထိခိုက်စေဘဲ အပြန်အလှန်အကျိုးပြုမှုအပေါ် မူတည်၍ ၁၂ လ စမ်းသပ်အစီအစဉ် စတင်နိုင်ပါတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "We refuse to talk until your parliament unconditionally surrenders every claim.",
+          "textMm": "ခင်ဗျားတို့လွှတ်တော်က တောင်းဆိုချက်အားလုံးကို ခြွင်းချက်မရှိ စွန့်လွှတ်မှပဲ ဆွေးနွေးမယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "Let's leave the toll rates completely undefined so nobody can enforce them.",
+          "textMm": "ဘယ်သူမှ အရေးမယူနိုင်အောင် ဖြတ်သန်းခနှုန်းထားတွေကို လုံးဝမသတ်မှတ်ဘဲ ထားလိုက်ကြရအောင်။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Textbook diplomatic craft: protects jurisdiction, sets a clear timeline, and anchors mutual reciprocity.",
+      "feedbackMm": "စံပြသံတမန်ရေးရာ ပြောဆိုမှုဖြစ်သည် — စီရင်ပိုင်ခွင့်ကို ကာကွယ်ပြီး အချိန်ကာလနှင့် အပြန်အလှန်အကျိုးပြုမှုကို ခိုင်မာစေသည်။"
+    },
+    {
+      "id": "c2-u5-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Diplomatic Tools to Legal Function",
+      "titleMm": "သံတမန်နည်းလမ်းများနှင့် ဥပဒေလုပ်ဆောင်ချက် တွဲစပ်ခြင်း",
+      "promptEn": "Match each treaty phrase to its precise role.",
+      "promptMm": "စာချုပ်စကားရပ်တစ်ခုစီကို ၎င်း၏ တိကျသောအခန်းကဏ္ဍနှင့် တွဲစပ်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "leftEn": "without prejudice to",
+          "rightMm": "မူလဥပဒေအခွင့်အရေးကို မထိခိုက်စေဘဲ ယာယီညှိနှိုင်းခြင်း"
+        },
+        {
+          "id": "p2",
+          "leftEn": "subject to ratification",
+          "rightMm": "လွှတ်တော်တရားဝင်အတည်ပြုမှုအပေါ် မူတည်ခြင်း"
+        },
+        {
+          "id": "p3",
+          "leftEn": "joint communique",
+          "rightMm": "ဆွေးနွေးပွဲအပြီး နှစ်ဖက်တရားဝင်ပူးတွဲကြေညာချက်"
+        },
+        {
+          "id": "p4",
+          "leftEn": "binding arbitration",
+          "rightMm": "တရားဝင်လိုက်နာရမည့် ကြားနေခုံသမာဓိစီရင်ချက်"
+        }
+      ],
+      "feedbackEn": "All four diplomatic instruments accurately matched.",
+      "feedbackMm": "သံတမန်နည်းလမ်း ၄ ခုလုံးကို တိကျစွာ တွဲစပ်နိုင်ပါသည်။"
+    },
+    {
+      "id": "c2-u5-l3-s9",
+      "type": "word_order",
+      "titleEn": "Construct a 'Without prejudice to' Proposal",
+      "titleMm": "'Without prejudice to' အဆိုပြုချက် တည်ဆောက်ခြင်း",
+      "promptEn": "Order the segments to craft a polished C2 diplomatic offer.",
+      "promptMm": "အဆင့်မြင့် C2 သံတမန်အဆိုပြုချက် ဝါကျဖြစ်အောင် စီစဉ်ပါ။",
+      "meaningMm": "မည်သည့်နိုင်ငံ၏ အချုပ်အခြာအာဏာကိုမျှ မထိခိုက်စေဘဲ စစ်ဆေးအတည်ပြုထားသော အပြန်အလှန်အကျိုးပြုမှုအပေါ် မူတည်၍ အကောက်ခွန်လျှော့ပေါ့မှုများကို ကျွန်ုပ်တို့ထောက်ခံပါသည်။",
+      "scrambledWords": [
+        "either state's sovereignty,",
+        "Without prejudice to",
+        "subject to verified reciprocity.",
+        "we endorse tariff relief"
+      ],
+      "correctOrder": [
+        "Without prejudice to",
+        "either state's sovereignty,",
+        "we endorse tariff relief",
+        "subject to verified reciprocity."
+      ],
+      "feedbackEn": "Crisp, balanced diplomatic syntax combining both reserve and precondition clauses.",
+      "feedbackMm": "ကာကွယ်စကားရပ်နှင့် ကြိုတင်စည်းကမ်းချက်နှစ်ခုလုံးကို ဟန်ချက်ညီစွာ ပေါင်းစပ်ထားသော ဝါကျဖြစ်သည်။"
+    },
+    {
+      "id": "c2-u5-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှုသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "Without prejudice to either party's sovereignty, ...",
+          "mm": "မည်သည့်ဘက်၏ အချုပ်အခြာအာဏာကိုမျှ မထိခိုက်စေဘဲ..."
+        },
+        {
+          "en": "... subject to independent verification",
+          "mm": "...လွတ်လပ်သော စစ်ဆေးအတည်ပြုမှုအပေါ် မူတည်၍"
+        },
+        {
+          "en": "Were either signatory to defer ratification, ...",
+          "mm": "မည်သည့်လက်မှတ်ထိုးနိုင်ငံကမဆို အတည်ပြုမှုနှောင့်နှေးမည်ဆိုပါက..."
+        }
+      ],
+      "closingNoteEn": "Next, you will read an analytical review on constructive ambiguity, jurisdiction, and binding arbitral awards.",
+      "closingNoteMm": "နောက်သင်ခန်းစာတွင် constructive ambiguity၊ စီရင်ပိုင်ခွင့်နှင့် စည်းနှောင်မှုရှိသော ခုံသမာဓိစီရင်ချက်များဆိုင်ရာ ဆောင်းပါးကို ဖတ်ရှုပါမည်။"
+    }
+  ]
+}

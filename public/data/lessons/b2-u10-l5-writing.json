@@ -1,0 +1,171 @@
+{
+  "lessonId": "b2-u10-l5",
+  "unitId": "b2-u10",
+  "level": "B2",
+  "skill": "writing",
+  "titleEn": "Drafting a Clear Privacy & Compliance Notice",
+  "titleMm": "ရှင်းလင်းသော ကိုယ်ရေးလုံခြုံမှုနှင့် စည်းမျဉ်းအသိပေးစာ ရေးသားခြင်း",
+  "xpReward": 30,
+  "nextLessonId": "b2-u10-l6",
+  "slides": [
+    {
+      "id": "b2-u10-l5-s1",
+      "type": "intro",
+      "titleEn": "Writing Transparent Policy Copy",
+      "titleMm": "ပွင့်လင်းမြင်သာသော မူဝါဒစာသား ရေးသားခြင်း",
+      "scenarioEn": "Your team is launching a new Myanmar digital learning or payment app. You need to write a concise, trustworthy Data Privacy Notice for users—clear enough for everyday readers yet legally precise.",
+      "scenarioMm": "သင့်အဖွဲ့က မြန်မာဒစ်ဂျစ်တယ်သင်ကြားရေး သို့မဟုတ် ငွေပေးချေမှုအက်ပ်အသစ်တစ်ခု မိတ်ဆက်တော့မည်ဖြစ်သည်။ သာမန်အသုံးပြုသူများ နားလည်လွယ်ပြီး ဥပဒေအရလည်း တိကျသော ဒေတာကိုယ်ရေးလုံခြုံမှု အသိပေးစာတစ်စောင် ရေးသားရမည်။",
+      "goalEn": "Follow a 3-step policy blueprint and write a 40+ word Privacy Notice using passive modals and 'Under no circumstances'.",
+      "goalMm": "အဆင့် ၃ ဆင့် မူဝါဒရေးသားနည်းကို အသုံးပြု၍ Passive Modals နှင့် 'Under no circumstances' ပါဝင်သော စကားလုံး ၄၀+ ရှိ အသိပေးစာ ရေးသားနိုင်ရန်။"
+    },
+    {
+      "id": "b2-u10-l5-s2",
+      "type": "writing_pattern",
+      "titleEn": "3-Step Privacy Notice Blueprint",
+      "titleMm": "အဆင့် ၃ ဆင့် ကိုယ်ရေးလုံခြုံမှုအသိပေးစာ ပုံစံ",
+      "patternTitleEn": "Protection → Strict Prohibition → Breach & Accountability",
+      "patternTitleMm": "ကာကွယ်မှု → တင်းကျပ်သောတားမြစ်ချက် → ပေါက်ကြားမှုနှင့် တာဝန်ခံမှု",
+      "burmeseOrderBlocks": [
+        "၁။ ဒေတာကို ကုဒ်ဝှက်ကာကွယ်ထားကြောင်း ဖော်ပြပါ",
+        "၂။ သဘောတူညီချက်မရှိဘဲ လုံးဝမမျှဝေကြောင်း တားမြစ်ချက်ထည့်ပါ",
+        "၃။ ပေါက်ကြားမှုဖြစ်ပါက အကြောင်းကြားမှုနှင့် နုတ်ထွက်ခွင့်ကို ရှင်းပြပါ"
+      ],
+      "englishOrderBlocks": [
+        "1. Scope & Encryption: All personal records are protected by end-to-end encryption.",
+        "2. Strict Prohibition: Under no circumstances will user data be sold without explicit consent.",
+        "3. Breach & Control: In the event of a breach, affected users will be notified within 72 hours, and anyone may opt out at any time."
+      ],
+      "noteMm": "မူဝါဒစာသားရေးသားရာတွင် ရှုပ်ထွေးသော စကားလုံးကြီးများထက် တိကျသော Passive Modals ('will be notified', 'are prohibited from') နှင့် ရှင်းလင်းသော ကတိကဝတ်များကို သုံးပါ။"
+    },
+    {
+      "id": "b2-u10-l5-s3",
+      "type": "word_order",
+      "titleEn": "Guided Builder 1: Strict Prohibition Line",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၁ - တင်းကျပ်သော တားမြစ်ချက်ဝါကျ",
+      "promptEn": "Order the words to create a clear prohibition clause.",
+      "promptMm": "ရှင်းလင်းသော တားမြစ်ချက်ဝါကျဖြစ်အောင် စကားလုံးများကို စီပါ။",
+      "meaningMm": "မည်သည့်အခြေအနေမျိုးတွင်မျှ သင့်တိကျသောသဘောတူညီချက်မရှိဘဲ ကိုယ်ရေးမှတ်တမ်းများကို မျှဝေမည်မဟုတ်ပါ။",
+      "scrambledWords": [
+        "will",
+        "circumstances",
+        "be",
+        "Under",
+        "personal",
+        "consent.",
+        "no",
+        "records",
+        "shared",
+        "without",
+        "explicit"
+      ],
+      "correctOrder": [
+        "Under",
+        "no",
+        "circumstances",
+        "will",
+        "personal",
+        "records",
+        "be",
+        "shared",
+        "without",
+        "explicit",
+        "consent."
+      ],
+      "feedbackEn": "Strong and crystal-clear! 'Under no circumstances will + S + be + V3' is a gold-standard B2 policy structure.",
+      "feedbackMm": "အလွန်ခိုင်မာရှင်းလင်းပါတယ်။ 'Under no circumstances will + S + be + V3' သည် B2 အဆင့် မူဝါဒရေးသားရာတွင် အထိရောက်ဆုံးပုံစံဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u10-l5-s4",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 2: Staff Compliance Clause",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၂ - ဝန်ထမ်းစည်းမျဉ်းအချက်",
+      "promptEn": "Tap the right words to complete the internal compliance commitment.",
+      "promptMm": "အတွင်းပိုင်း စည်းမျဉ်းလိုက်နာမှု ကတိကဝတ်ဝါကျကို မှန်ကန်သောစကားလုံးများ နှိပ်၍ဖြည့်ပါ။",
+      "mode": "tap",
+      "sentenceParts": [
+        "All employees are strictly ",
+        " from accessing raw user files unless explicitly ",
+        " for security audits."
+      ],
+      "correctAnswers": [
+        "prohibited",
+        "authorized"
+      ],
+      "wordBank": [
+        "prohibited",
+        "authorized",
+        "monetized",
+        "checked"
+      ],
+      "hintMm": "တားမြစ်ထားသည် (prohibited) နှင့် ခွင့်ပြုချက်ရထားသည် (authorized) ကို ရွေးပါ။",
+      "feedbackEn": "Exact legal tone! 'Prohibited from + V-ing' paired with 'unless explicitly authorized' leaves zero ambiguity.",
+      "feedbackMm": "ဥပဒေဆိုင်ရာ အသုံးအနှုန်း တိကျမှန်ကန်ပါတယ်။ 'prohibited from' နှင့် 'unless explicitly authorized' တွဲသုံးခြင်းက ရှင်းလင်းပြတ်သားစေသည်။"
+    },
+    {
+      "id": "b2-u10-l5-s5",
+      "type": "fill_blank",
+      "titleEn": "Guided Builder 3: Breach Notification Clause",
+      "titleMm": "လမ်းညွှန်ရေးသားခြင်း ၃ - ဒေတာပေါက်ကြားမှု အကြောင်းကြားချက်",
+      "promptEn": "Type the missing phrase starter for a formal conditional event.",
+      "promptMm": "တရားဝင်အခြေအနေတစ်ခုကို ဖော်ပြသည့် စကားစုအစကို ရိုက်ထည့်ပါ။",
+      "mode": "type",
+      "sentenceParts": [
+        "In the ",
+        " of a security breach, affected users will be notified within 72 hours."
+      ],
+      "correctAnswers": [
+        "event"
+      ],
+      "hintMm": "'... ဖြစ်ပွားခဲ့ပါက' (In the e... of)",
+      "feedbackEn": "Spot on! 'In the event of + noun' is the formal equivalent of 'If [noun] happens'.",
+      "feedbackMm": "မှန်ပါတယ်။ 'In the event of + noun' သည် 'အကယ်၍ ... ဖြစ်ပွားပါက' ဟု ဆိုလိုသည့် တရားဝင်အသုံးအနှုန်းဖြစ်သည်။"
+    },
+    {
+      "id": "b2-u10-l5-s6",
+      "type": "short_answer",
+      "titleEn": "Write a Data Privacy & Security Notice",
+      "titleMm": "ဒေတာကိုယ်ရေးလုံခြုံမှု အသိပေးစာ ရေးသားပါ",
+      "promptEn": "Draft a concise Data Privacy Notice (40+ words) for a new Myanmar mobile app. State how user data is protected (encryption), include an 'Under no circumstances' prohibition on sharing without consent, and explain your breach notification & opt-out commitment.",
+      "promptMm": "မြန်မာမိုဘိုင်းအက်ပ်အသစ်တစ်ခုအတွက် စကားလုံး ၄၀ အထက်ရှိသော ဒေတာကိုယ်ရေးလုံခြုံမှု အသိပေးစာတစ်စောင် ရေးသားပါ။ ဒေတာကုဒ်ဝှက်ကာကွယ်မှု၊ သဘောတူညီချက်မရှိဘဲ မမျှဝေကြောင်း 'Under no circumstances' တားမြစ်ချက်နှင့် ဒေတာပေါက်ကြားမှု အကြောင်းကြားရေး/နုတ်ထွက်ခွင့်တို့ ပါဝင်ပါစေ။",
+      "minWords": 40,
+      "placeholderEn": "At [App Name], we are committed to transparent data compliance. All personal records are protected by...",
+      "requiredKeywords": [
+        "encryption",
+        "consent",
+        "breach"
+      ],
+      "selfCheckItems": [
+        "Mentioned encryption or how personal data is safeguarded",
+        "Used 'Under no circumstances' or a passive modal ('must not be', 'prohibited from')",
+        "Included a clear breach notification window or opt-out right",
+        "Wrote at least 40 clear, professional words"
+      ],
+      "modelAnswerEn": "At LingoPay, we are committed to transparent data compliance. All personal records and payment details are protected by end-to-end encryption, and staff are prohibited from viewing raw user files. Under no circumstances will your information be sold or shared with third parties without your explicit consent. In the event of a security breach, we remain fully accountable and will notify affected users within 72 hours. You may also opt out of optional analytics at any time in Settings.",
+      "modelAnswerMm": "LingoPay တွင် ပွင့်လင်းမြင်သာသော ဒေတာစည်းမျဉ်းလိုက်နာမှုကို အလေးထားပါသည်။ ကိုယ်ရေးမှတ်တမ်းနှင့် ငွေပေးချေမှုအချက်အလက်အားလုံးကို အစအဆုံး ကုဒ်ဝှက်ကာကွယ်ထားပြီး ဝန်ထမ်းများ မူရင်းအသုံးပြုသူဖိုင်များကို ကြည့်ရှုခွင့် တားမြစ်ထားပါသည်။ မည်သည့်အခြေအနေမျိုးတွင်မျှ သင်၏တိကျသောသဘောတူညီချက်မရှိဘဲ သင့်အချက်အလက်များကို ပြင်ပအဖွဲ့အစည်းများထံ ရောင်းချခြင်း သို့မဟုတ် မျှဝေခြင်း မပြုလုပ်ပါ။ လုံခြုံရေးပေါက်ကြားမှုဖြစ်ပွားပါက ကျွန်ုပ်တို့အနေဖြင့် အပြည့်အဝတာဝန်ခံပြီး သက်ရောက်မှုရှိသူများကို ၇၂ နာရီအတွင်း အကြောင်းကြားပါမည်။ အချိန်မရွေး Settings တွင် ခွဲခြမ်းစိတ်ဖြာမှုဒေတာစုဆောင်းခြင်းမှ နုတ်ထွက်နိုင်ပါသည်။",
+      "feedbackEn": "Well drafted! Clear structure, firm legal phrasing, and plain-language reassurance make a privacy notice genuinely trustworthy.",
+      "feedbackMm": "ရေးသားပုံ အလွန်ကောင်းမွန်ပါတယ်။ ရှင်းလင်းသောဖွဲ့စည်းပုံ၊ ခိုင်မာသောဥပဒေအသုံးအနှုန်းနှင့် နားလည်လွယ်သော ကတိကဝတ်များက အသုံးပြုသူယုံကြည်မှုကို တည်ဆောက်ပေးသည်။"
+    },
+    {
+      "id": "b2-u10-l5-s7",
+      "type": "recap",
+      "titleEn": "Writing Recap",
+      "titleMm": "စာရေးသင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "protected by end-to-end encryption",
+          "mm": "အစအဆုံး ကုဒ်ဝှက်ကာကွယ်ထားသည်"
+        },
+        {
+          "en": "Under no circumstances will ... be shared without explicit consent",
+          "mm": "မည်သည့်အခြေအနေမျိုးတွင်မျှ တိကျသောသဘောတူညီချက်မရှိဘဲ မျှဝေမည်မဟုတ်ပါ"
+        },
+        {
+          "en": "In the event of a breach, affected users will be notified...",
+          "mm": "ဒေတာပေါက်ကြားမှုဖြစ်ပွားပါက သက်ရောက်မှုရှိသူများကို အကြောင်းကြားပါမည်"
+        }
+      ],
+      "closingNoteEn": "You're ready for the Unit 10 Boss Quiz! Pass with 80% or higher to complete B2 Unit 10.",
+      "closingNoteMm": "Unit 10 Boss Quiz ဖြေဆိုရန် အဆင်သင့်ဖြစ်ပါပြီ။ B2 Unit 10 အောင်မြင်ရန် ၈၀% နှင့်အထက် ရယူလိုက်ပါ။"
+    }
+  ]
+}

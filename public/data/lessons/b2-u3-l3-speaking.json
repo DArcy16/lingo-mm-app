@@ -1,0 +1,212 @@
+{
+  "lessonId": "b2-u3-l3",
+  "unitId": "b2-u3",
+  "level": "B2",
+  "skill": "speaking",
+  "titleEn": "Making Concessions & Breaking Deadlocks",
+  "titleMm": "အပေးအယူလုပ်ခြင်းနှင့် အကျပ်အတည်းဖြေရှင်းခြင်း",
+  "xpReward": 25,
+  "nextLessonId": "b2-u3-l4",
+  "slides": [
+    {
+      "id": "b2-u3-l3-s1",
+      "type": "intro",
+      "titleEn": "Holding Boundaries Without Sounding Rigid",
+      "titleMm": "တင်းမာသလိုမဖြစ်ဘဲ မိမိစည်းကမ်းချက်ကို ခိုင်မာစွာပြောဆိုခြင်း",
+      "scenarioEn": "In live negotiations, saying 'No, impossible' shuts down dialogue, while saying 'Okay, fine' gives away too much. B2 speakers use conditional bridges ('meet you halfway, provided that…') to keep talks productive.",
+      "scenarioMm": "လက်တွေ့ညှိနှိုင်းမှုတွေမှာ 'လုံးဝမဖြစ်နိုင်ဘူး' လို့ပြောရင် ဆွေးနွေးမှုရပ်သွားတတ်ပြီး 'ရပါတယ်' လို့ အလွယ်တကူလက်ခံလိုက်ရင်လည်း မိမိဘက်က နစ်နာတတ်ပါတယ်။ B2 အဆင့်မှာ စည်းကမ်းချက်နဲ့ချိတ်ဆက်ပြီး နှစ်ဖက်အဆင်ပြေအောင် ပြောဆိုတတ်ဖို့ လေ့ကျင့်ကြပါမယ်။",
+      "goalEn": "Master diplomatic compromise phrasing, natural 1.0x shadowing, and two realistic workplace negotiation roleplays.",
+      "goalMm": "သံတမန်ဆန်သော အပေးအယူစကားစုများ၊ 1.0x အသံတုလေ့ကျင့်ခန်းနှင့် လုပ်ငန်းခွင်ညှိနှိုင်းမှု Roleplay (၂) ခုကို လေ့ကျင့်ရန်။"
+    },
+    {
+      "id": "b2-u3-l3-s2",
+      "type": "speaking_model",
+      "titleEn": "The Conditional Compromise Model",
+      "titleMm": "စည်းကမ်းချက်ပါ အပေးအယူ စံပြဝါကျ",
+      "targetPhrase": "We could meet you halfway, provided that the delivery timeline stays fixed.",
+      "syllables": [
+        "We could MEET",
+        "you HALF-way,",
+        "pro-VI-ded that",
+        "the de-LIV-er-y",
+        "TIME-line",
+        "stays FIXED."
+      ],
+      "mmPhonetic": "ဝီ ခွတ်ဒ် မိ(တ်) ယူ ဟာ့ဖ်-ဝေး၊ ပရို-ဗိုက်-ဒက်ဒ် ဒက် ဒီ ဒီ-လစ်-ဗ-ရီ တိုင်းမ်-လိုင်း စတေးစ် ဖစ်က်စ်တ်။",
+      "meaningMm": "ပို့ဆောင်မည့် အချိန်ဇယား မပြောင်းလဲဘူးဆိုရင် ကျွန်တော်တို့ နှစ်ဖက်အလယ်အလတ် ညှိနှိုင်းပေးနိုင်ပါတယ်။",
+      "usageTipMm": "'meet you halfway' ဆိုတာ နှစ်ဖက်စလုံး အလယ်အလတ်ရောက်အောင် တစ်ဝက်စီလျှော့ပေးညှိနှိုင်းတာကို ဖော်ပြတဲ့ သဘာဝကျတဲ့ အင်္ဂလိပ်အသုံးအနှုန်းပါ။"
+    },
+    {
+      "id": "b2-u3-l3-s3",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 1: Proposing a Creative Trade-Off",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၁) — ဖန်တီးမှုရှိသော အပေးအယူ အဆိုပြုခြင်း",
+      "promptEn": "Shadow the sentence at 1.0x speed, pausing gently before 'could you'.",
+      "promptMm": "'could you' မတိုင်ခင် ခဏရပ်ပြီး 1.0x အမြန်နှုန်းဖြင့် လိုက်ဆိုလေ့ကျင့်ပါ။",
+      "targetText": "Were we to sign an eighteen-month agreement, could you freeze our current unit pricing?",
+      "mmPhonetic": "ဝဲ ဝီ တူ ဆိုင်းန် အန် အိတ်-တင်းန်-မန့်သ် အ-ဂရီး-မန့်တ်၊ ခွတ်ဒ် ယူ ဖရီးဇ် အာဝါ ခါး-ရန့်တ် ယူ-နစ်တ် ပရိုက်-ဆင်း?",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u3-l3-s4",
+      "type": "speaking_shadowing",
+      "titleEn": "Shadowing 2: Reframing a Deadlock",
+      "titleMm": "အသံတုလေ့ကျင့်ခန်း (၂) — အကျပ်အတည်းကို ပြန်လည်လမ်းဖွင့်ပေးခြင်း",
+      "promptEn": "Keep a calm, problem-solving tone across the entire sentence.",
+      "promptMm": "ဝါကျတစ်ခုလုံးကို တည်ငြိမ်ပြီး ပြဿနာဖြေရှင်းလိုသော လေသံဖြင့် လိုက်ဆိုပါ။",
+      "targetText": "Rather than letting this reach a deadlock, let's explore a phased timeline that feels feasible for both teams.",
+      "mmPhonetic": "ရာ-သာ ဒန် လက်-တင်း ဒစ်စ် ရိချ် အ ဒက်ဒ်-လော့ခ်၊ လက်စ် အစ်ခ်စ်-ပလော အ ဖေ့စ်ဒ် တိုင်းမ်-လိုင်း ဒက် ဖီးလ်စ် ဖီး-ဇ-ဘယ်လ် ဖော ဘို့သ် တီးမ်စ်။",
+      "speechRate": 1.0
+    },
+    {
+      "id": "b2-u3-l3-s5",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 1: Responding to a Steep Discount Request",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၁) — လျှော့ဈေးအများကြီး တောင်းဆိုမှုကို တုံ့ပြန်ခြင်း",
+      "partnerName": "Ko Kyaw",
+      "partnerGender": "male",
+      "userGender": "female",
+      "partnerLineEn": "We love your design proposal, but our budget is tight. Can you give us a twenty-percent discount and still deliver by next Thursday?",
+      "partnerLineMm": "ခင်ဗျားတို့ရဲ့ ဒီဇိုင်းအဆိုပြုချက်ကို သဘောကျပါတယ်၊ ဒါပေမဲ့ ဘတ်ဂျက်နည်းနည်းကျပ်နေလို့ ၂၀% လျှော့ပေးပြီး နောက်ကြာသပတေးနေ့အမီ ပို့ပေးနိုင်မလား။",
+      "userPromptEn": "Decline 20% politely, and offer a 10% concession on condition that the deadline moves back one week or the scope is trimmed.",
+      "userPromptMm": "၂၀% မဖြစ်နိုင်ကြောင်း ယဉ်ကျေးစွာငြင်းပြီး အချိန်တစ်ပတ်တိုးပေးမည် သို့မဟုတ် လုပ်ငန်းပမာဏလျှော့မည်ဆိုသည့် စည်းကမ်းချက်ဖြင့် ၁၀% လျှော့ပေးနိုင်ကြောင်း ပြန်လည်ညှိနှိုင်းပါ။",
+      "expectedKeywords": [
+        "feasible",
+        "condition",
+        "discount",
+        "deadline"
+      ]
+    },
+    {
+      "id": "b2-u3-l3-s6",
+      "type": "speaking_roleplay",
+      "titleEn": "Roleplay 2: Breaking an Internal Team Deadlock",
+      "titleMm": "စကားပြောလေ့ကျင့်ခန်း (၂) — အဖွဲ့တွင်း အကျပ်အတည်းကို ဖြေရှင်းခြင်း",
+      "partnerName": "Ma Thuzar",
+      "partnerGender": "female",
+      "userGender": "male",
+      "partnerLineEn": "Sales insists on launching the app on the 1st, while Engineering says they need two more weeks for testing. We're stuck in a deadlock.",
+      "partnerLineMm": "အရောင်းအဖွဲ့က ၁ ရက်နေ့မှာ အက်ပ်ကို မဖြစ်မနေဖြန့်ချိချင်ပြီး အင်ဂျင်နီယာအဖွဲ့ကတော့ စမ်းသပ်ဖို့ နောက်ထပ်နှစ်ပတ်လိုသေးတယ်တဲ့။ ကျွန်မတို့ အကျပ်အတည်းဖြစ်နေပြီ။",
+      "userPromptEn": "Suggest a beta launch for select clients on the 1st, provided that the full public rollout waits two weeks.",
+      "userPromptMm": "၁ ရက်နေ့တွင် ရွေးချယ်ထားသော ဖောက်သည်အချို့အတွက် Beta စတင်ပြီး အများပြည်သူဖြန့်ချိမှုကို နှစ်ပတ်စောင့်မည်ဆိုသည့် နှစ်ဖက်အဆင်ပြေမည့် အကြံပြုချက်ပေးပါ။",
+      "expectedKeywords": [
+        "provided that",
+        "phased",
+        "beta",
+        "mutual"
+      ]
+    },
+    {
+      "id": "b2-u3-l3-s7",
+      "type": "mcq",
+      "titleEn": "Choose the Best Diplomatic Counteroffer",
+      "titleMm": "အကောင်းဆုံး သံတမန်ဆန်သော တန်ပြန်ကမ်းလှမ်းချက်ကို ရွေးပါ",
+      "promptEn": "A partner asks for free weekend support that isn't in your contract. Which response sets a clear boundary professionally?",
+      "promptMm": "မိတ်ဖက်တစ်ဦးက စာချုပ်ထဲမပါသော စနေတနင်္ဂနွေ အခမဲ့ဝန်ဆောင်မှု တောင်းဆိုလာပါသည်။ မည်သည့်တုံ့ပြန်မှုက ပရော်ဖက်ရှင်နယ် အကျဆုံးနည်း။",
+      "options": [
+        {
+          "id": "a",
+          "textEn": "Read the contract—weekend support is not our problem.",
+          "textMm": "စာချုပ်ကို ပြန်ဖတ်ပါ—စနေတနင်္ဂနွေဝန်ဆောင်မှုက ကျွန်တော်တို့ပြဿနာမဟုတ်ဘူး။"
+        },
+        {
+          "id": "b",
+          "textEn": "We can include weekend coverage on condition that we add an on-call retainer to the agreement.",
+          "textMm": "သဘောတူညီချက်ထဲမှာ အရေးပေါ်ဝန်ဆောင်ခ ထပ်ထည့်မယ်ဆိုတဲ့ စည်းကမ်းချက်နဲ့ စနေတနင်္ဂနွေဝန်ဆောင်မှု ပေးနိုင်ပါတယ်။"
+        },
+        {
+          "id": "c",
+          "textEn": "Sure, we'll do it for free this month and next month too.",
+          "textMm": "ရပါတယ်၊ ဒီလရော နောက်လပါ အခမဲ့လုပ်ပေးပါမယ်။"
+        },
+        {
+          "id": "d",
+          "textEn": "That request is completely unreasonable.",
+          "textMm": "ဒီတောင်းဆိုချက်က လုံးဝမမျှတပါဘူး။"
+        }
+      ],
+      "correctOptionId": "b",
+      "feedbackEn": "Textbook B2 negotiation! You turn a flat 'no' into a conditional 'yes, if…' that protects your team's value.",
+      "feedbackMm": "B2 ညှိနှိုင်းရေးစံနှုန်းနဲ့ အပြည့်အဝကိုက်ညီပါတယ်။ တိုက်ရိုက်ငြင်းမယ့်အစား စည်းကမ်းချက်နဲ့ချိတ်ဆက်ပြီး နှစ်ဖက်တန်ဖိုးကို ကာကွယ်ပေးလိုက်တာပါ။"
+    },
+    {
+      "id": "b2-u3-l3-s8",
+      "type": "match_pairs",
+      "titleEn": "Match Negotiation Phrases to Their Moves",
+      "titleMm": "ညှိနှိုင်းရေးစကားစုများနှင့် ၎င်းတို့၏ လုပ်ဆောင်ချက်ကို တွဲပါ",
+      "promptEn": "Pair each spoken phrase with its strategic role in a negotiation.",
+      "promptMm": "စကားစုတစ်ခုစီကို ညှိနှိုင်းမှုအတွင်း ၎င်း၏ ဗျူဟာမြောက်အခန်းကဏ္ဍနှင့် တွဲဖက်ပါ။",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "We could meet you halfway…",
+          "right": "Signal willingness to compromise"
+        },
+        {
+          "id": "p2",
+          "left": "That simply isn't feasible…",
+          "right": "Reject an unrealistic term calmly"
+        },
+        {
+          "id": "p3",
+          "left": "Were we to extend the term…",
+          "right": "Float a tentative formal offer"
+        },
+        {
+          "id": "p4",
+          "left": "…provided that it's in writing.",
+          "right": "Lock in a binding requirement"
+        }
+      ],
+      "feedbackEn": "All four matched! Having these four moves ready keeps any tough conversation constructive.",
+      "feedbackMm": "လေးခုစလုံး မှန်ကန်ပါတယ်။ ဒီနည်းဗျူဟာ (၄) ခုကို အသင့်သုံးတတ်ရင် ခက်ခဲတဲ့စကားဝိုင်းတိုင်းကို အပြုသဘောဆောင်အောင် ထိန်းနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l3-s9",
+      "type": "word_order",
+      "titleEn": "Build a Spoken Conditional Compromise",
+      "titleMm": "စကားပြော အပေးအယူဝါကျ တည်ဆောက်ပါ",
+      "promptEn": "Order the chunks to offer a polite conditional compromise.",
+      "promptMm": "ယဉ်ကျေးသော အပေးအယူဝါကျဖြစ်အောင် စကားစုများကို စီပါ။",
+      "meaningMm": "ကျွန်တော်တို့ အချိန်ဇယားကို ပြောင်းလွယ်ပြင်လွယ် ညှိပေးနိုင်ပါတယ်၊ ဒါပေမဲ့ အဓိကလုပ်ငန်းပမာဏ မပြောင်းလဲဘူးဆိုမှပါ။",
+      "scrambledWords": [
+        "provided that",
+        "the core scope",
+        "We can be flexible",
+        "stays unchanged.",
+        "on the timeline"
+      ],
+      "correctOrder": [
+        "We can be flexible",
+        "on the timeline",
+        "provided that",
+        "the core scope",
+        "stays unchanged."
+      ],
+      "feedbackEn": "Smooth and firm! You show flexibility on one variable while protecting the other.",
+      "feedbackMm": "ချောမွေ့ပြီး ခိုင်မာပါတယ်။ တစ်ဖက်မှာ လျှော့ပေးနိုင်ကြောင်းပြရင်း အဓိကအချက်ကို ကာကွယ်ထားနိုင်ပါတယ်။"
+    },
+    {
+      "id": "b2-u3-l3-s10",
+      "type": "recap",
+      "titleEn": "Speaking Recap",
+      "titleMm": "ပြောဆိုမှု သင်ခန်းစာ အနှစ်ချုပ်",
+      "cheatSheet": [
+        {
+          "en": "We could meet you halfway, provided that…",
+          "mm": "…ဆိုရင် ကျွန်တော်တို့ အလယ်အလတ် ညှိပေးနိုင်ပါတယ်"
+        },
+        {
+          "en": "Rather than letting this reach a deadlock…",
+          "mm": "အကျပ်အတည်းဖြစ်သွားမယ့်အစား…"
+        },
+        {
+          "en": "on condition that we add…",
+          "mm": "…ထပ်ထည့်မယ်ဆိုတဲ့ စည်းကမ်းချက်နဲ့"
+        }
+      ],
+      "closingNoteEn": "Next, read an executive briefing on why skilled negotiators focus on underlying interests rather than rigid positions.",
+      "closingNoteMm": "နောက်တစ်ဆင့်မှာတော့ ကျွမ်းကျင်တဲ့ညှိနှိုင်းသူတွေက ရပ်တည်ချက်သက်သက်ထက် အခြေခံအကျိုးစီးပွားကို ဘာကြောင့် အာရုံစိုက်ကြလဲဆိုတဲ့ ဆောင်းပါးကို ဖတ်ရှုကြပါမယ်။"
+    }
+  ]
+}
